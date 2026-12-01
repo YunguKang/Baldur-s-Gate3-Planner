@@ -127,7 +127,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 
 ## Removed and unused
 
-> See [Backgrounds (Legacy)](https://bg3.wiki/wiki/Backgrounds_(Legacy))
+> See [Backgrounds (Legacy)](../unsorted/backgrounds-cut-content.md)
 
 Some backgrounds present in the pre-release versions of the game still exist in the game files, but are otherwise unusable without modifications.
 
