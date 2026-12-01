@@ -18,7 +18,7 @@ wiki_categories:
 
 - [Resources](resources.md)
 - Core actions
-- • [Action](resources.md)<br>• [Bonus Action](https://bg3.wiki/wiki/Bonus_Action)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
+- • [Action](resources.md)<br>• [Bonus Action](resources.md)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
 - Spell slot resources
 - • [Shadow Spell Slot](https://bg3.wiki/wiki/Shadow_Spell_Slot)<br>• [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)<br>• [Warlock Spell Slot](https://bg3.wiki/wiki/Warlock_Spell_Slot)
 - Class specific
@@ -31,7 +31,7 @@ wiki_categories:
 
 ## Gaining Inspiration Points
 
-Inspiration points are gained by completing specific actions in keeping with a character's [background](https://bg3.wiki/wiki/Background) while that character is in the active party. These actions vary considerably; they can be anything from helping someone in need to finding certain loot, talking to certain characters or solving a problem using [skills](https://bg3.wiki/wiki/Skills) relevant to the character's background. If two characters have the same background, they can both gain an Inspiration point for the same action; occasionally some actions count for multiple backgrounds as well. Most backgrounds have pairs of mutually exclusive actions which both grant Inspiration points, making it impossible to achieve all of the goals for those backgrounds in a single playthrough.
+Inspiration points are gained by completing specific actions in keeping with a character's [background](../backgrounds/backgrounds.md) while that character is in the active party. These actions vary considerably; they can be anything from helping someone in need to finding certain loot, talking to certain characters or solving a problem using [skills](https://bg3.wiki/wiki/Skills) relevant to the character's background. If two characters have the same background, they can both gain an Inspiration point for the same action; occasionally some actions count for multiple backgrounds as well. Most backgrounds have pairs of mutually exclusive actions which both grant Inspiration points, making it impossible to achieve all of the goals for those backgrounds in a single playthrough.
 
 The party cannot have more than 4 Inspiration points at any time. If an Inspiration trigger is hit while there are already 4 Inspiration points held by the party, the character still earns experience points (see below) but no Inspiration point is rewarded. The number of Inspiration points currently held by the party is tracked on the top right corner of the inventory sheet, between camp supplies and gold.
 
@@ -64,7 +64,7 @@ The following pages list all known sources of Inspiration points per act:
 
 When a party member earns an Inspiration they also gain a fixed amount of experience based on the action they completed. The experience rewards begin at 20 experience and increase in fixed increments up to 275, with the amount granted generally increasing for sources of inspiration found further into the game.
 
-Inspiration is the only source of experience in the game not normally shared amongst all characters. Specifically, as a rule of thumb, only the character earning an Inspiration gets experience from doing so (which often leads to some party members having more experience than others). However, it is often possible for the player character in question to share experience earned from inspirations with others. To do so, the lead player character must be alone and the ***only*** member of the active party at the time the experience from the inspiration is granted (no [companions](https://bg3.wiki/wiki/Companion)). Afterwards, other companions gain this experience upon rejoining the party.
+Inspiration is the only source of experience in the game not normally shared amongst all characters. Specifically, as a rule of thumb, only the character earning an Inspiration gets experience from doing so (which often leads to some party members having more experience than others). However, it is often possible for the player character in question to share experience earned from inspirations with others. To do so, the lead player character must be alone and the ***only*** member of the active party at the time the experience from the inspiration is granted (no [companions](../characters/companions.md)). Afterwards, other companions gain this experience upon rejoining the party.
 
 ## Spending Inspiration
 
@@ -72,6 +72,6 @@ Inspiration can be used with any roll made through the d20 roll menu. These roll
 
 When a character fails an eligible roll and an Inspiration is available, the player is presented with the option to "**Roll Again**" by spending an Inspiration point. The number of currently available Inspiration points is shown in parentheses after the "Use Inspiration" text.
 
-All modifiers for the original roll apply to the re-roll, including [Advantage](advantage.md) or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) and additional dice from [Guidance](../spells/level-0/guidance.md) and similar effects such as [Lucky](https://bg3.wiki/wiki/Lucky_(Feat)). A failed check can be re-rolled multiple times until the player character runs out of Inspiration or succeeds.
+All modifiers for the original roll apply to the re-roll, including [Advantage](advantage.md) or [Disadvantage](advantage.md) and additional dice from [Guidance](../spells/level-0/guidance.md) and similar effects such as [Lucky](https://bg3.wiki/wiki/Lucky_(Feat)). A failed check can be re-rolled multiple times until the player character runs out of Inspiration or succeeds.
 
 If the failed roll is a [Sleight of Hand](skills/sleight-of-hand.md) check to pick a lock or disarm a trap, the option to roll again using Inspiration is presented alongside the option to roll again using another [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) or set of [Thieves' Tools](../items/consumables/thieves-tools.md), if any are available. Note that attempting to use another Trap Disarm Toolkit results in the trap triggering on the player character, whereas using an inspiration does not trigger the trap.

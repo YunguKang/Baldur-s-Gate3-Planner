@@ -15,7 +15,7 @@ wiki_categories:
 
 **Animal Handling** is a [Wisdom](../abilities/wisdom.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Wisdom Score, the more likely they will succeed on Animal Handling [Checks](https://bg3.wiki/wiki/Checks) to deal with animals.
+The higher a creature's Wisdom Score, the more likely they will succeed on Animal Handling [Checks](../abilities.md) to deal with animals.
 
 > “ Influence animals. Pet all of the dogs. „
 
@@ -80,5 +80,5 @@ Raising or lowering [Wisdom](../abilities/wisdom.md) will also boost/penalize th
 | [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
 | [Dark One's Own Luck](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | All ability checks once per short rest |
 | [Forbidden Knowledge](https://bg3.wiki/wiki/Forbidden_Knowledge) | +1 | All Wisdom ability checks |
-| [Hoots' Hooch: Beast Tongue](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | Disadvantage | Against [Beasts](https://bg3.wiki/wiki/Beasts) only |
+| [Hoots' Hooch: Beast Tongue](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | Disadvantage | Against [Beasts](../../creatures/beast.md) only |
 | [Jack of All Trades](../../features/passive/jack-of-all-trades.md) | Proficiency bonus/2 | All skills not proficient in |

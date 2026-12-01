@@ -15,7 +15,7 @@ wiki_categories:
 
 *Baldur's Gate 3* has five **difficulty** settings, or **modes**: the preset Explorer, Balanced, Tactician and Honour modes – as well Custom mode, which lets the player tweak various gameplay elements.
 
-When starting a new game, players are prompted to select a difficulty. With the exception of [Honour mode](https://bg3.wiki/wiki/Honour_mode) mode and certain aspects of [Custom](https://bg3.wiki/wiki/Custom_mode) mode, this selection can be changed at any time from the *Difficulty* option of the pause menu. Any resulting changes to creature statistics are immediate.
+When starting a new game, players are prompted to select a difficulty. With the exception of [Honour mode](https://bg3.wiki/wiki/Honour_mode) mode and certain aspects of [Custom](difficulty.md) mode, this selection can be changed at any time from the *Difficulty* option of the pause menu. Any resulting changes to creature statistics are immediate.
 
 ## Difficulty modes
 
@@ -44,9 +44,9 @@ Balanced mode is the baseline mode to which all other modes are compared.
 - More aggressive enemy NPC behavior, such as targeting spellcasters more often and attempting to finish off downed characters.
   - This could also be somewhat beneficial as they end up triggering attack of opportunity reactions more frequently.
 - Some enemies gain special attacks or passive features which are not present in the other difficulties.
-  - Examples from the Prologue: [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer) gain a ranged psychic attack, [Cambions](https://bg3.wiki/wiki/Cambion) can cast [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt), [Commander Zhalk](https://bg3.wiki/wiki/Commander_Zhalk) can attack twice.
+  - Examples from the Prologue: [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer) gain a ranged psychic attack, [Cambions](https://bg3.wiki/wiki/Cambion) can cast [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt), [Commander Zhalk](../creatures/zhalk.md) can attack twice.
 - All non-party characters receive modifiers that, when examined, are noted as "Difficulty: Tactician" in the combat log.
-  - All enemies gain +2 to attack rolls and +2 [DC](https://bg3.wiki/wiki/DC) to their spells and abilities.
+  - All enemies gain +2 to attack rolls and +2 [DC](dice-rolls.md) to their spells and abilities.
   - Other modifiers can be additional attack rolls, AC, resistances, better saving throws and sometimes unique modifiers that are not present in the other difficulties.
 - [Camp Supplies](../items/consumables/camp-supplies.md) requirements for a [Long Rest](https://bg3.wiki/wiki/Long_Rest) increased from 40 to 80.
   - Insufficient camp supplies rules remain the same (restore half HP and half one's spell slots rounded down).
@@ -65,7 +65,7 @@ Players who beat the game in Tactician Mode earn the **Critical Hit** [achieveme
 |---|---|
 
 - 30 tweaks to boss fights, giving bosses [Legendary Actions](https://bg3.wiki/wiki/Legendary_action): actions that the boss can take at the end of another creature's turn.
-- Stricter action economy and [damage bonuses](https://bg3.wiki/wiki/Drs) as the game progresses.
+- Stricter action economy and [damage bonuses](damage-mechanics.md) as the game progresses.
 - The player only gets a *single save file* for the entire campaign, with many special conditions:
   - The save file cannot be loaded outside the main menu.
   - The game overwrites the save in the following situations:
@@ -187,7 +187,7 @@ The following options can be tweaked:
 
 - Default: Off.
 
-- **Hide Difficulty Class during rolls**: Obscure the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) while making ability checks during dialogues, as well as when lockpicking and disarming traps.
+- **Hide Difficulty Class during rolls**: Obscure the [Difficulty Class](dice-rolls.md) while making ability checks during dialogues, as well as when lockpicking and disarming traps.
 
 - Default: Off.
 

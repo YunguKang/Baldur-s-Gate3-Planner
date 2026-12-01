@@ -13,9 +13,9 @@ wiki_categories:
 
 # Advantage
 
-> For a comprehensive summary of the mechanics behind all rolls and modifiers, see: [Dice Rolls](https://bg3.wiki/wiki/Dice_Rolls)
+> For a comprehensive summary of the mechanics behind all rolls and modifiers, see: [Dice Rolls](dice-rolls.md)
 
-**Advantage** and **[Disadvantage](https://bg3.wiki/wiki/Disadvantage)** are terms used for two different gameplay mechanics that can greatly affect the success of dice rolls. First they are used for rolling two dice, second they are used for contesting ability checks.
+**Advantage** and **[Disadvantage](advantage.md)** are terms used for two different gameplay mechanics that can greatly affect the success of dice rolls. First they are used for rolling two dice, second they are used for contesting ability checks.
 
 ## Used with two dice
 
@@ -28,7 +28,7 @@ For an exhaustive list of sources of advantage and disadvantage, see the followi
 - For attack rolls: [Advantage](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md) and [Disadvantage](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md)
 - For saving throws: [Advantage](../lists/list-of-features-and-items-that-affect-saving-throws.md) and [Disadvantage](../lists/list-of-features-and-items-that-affect-saving-throws.md)
 
-Rolling two dice only applies to d20 rolls: [Attack Rolls](attacks.md), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Ability Checks](abilities.md). They never apply to [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll), though other features and effects can make a character re-roll damage dice in other ways.
+Rolling two dice only applies to d20 rolls: [Attack Rolls](attacks.md), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Ability Checks](abilities.md). They never apply to [Damage Rolls](damage.md), though other features and effects can make a character re-roll damage dice in other ways.
 
 ### Advantage
 
@@ -46,13 +46,13 @@ Examples of situations that grant Advantage on attack rolls:
 
 ### Disadvantage
 
-When you roll with [Disadvantage](https://bg3.wiki/wiki/Disadvantage), you roll two dice and use the **lower** result. As with advantage, you either have disadvantage or you don't: it doesn't stack to force you to roll more than a second die, regardless of how many sources of disadvantage you have.
+When you roll with [Disadvantage](advantage.md), you roll two dice and use the **lower** result. As with advantage, you either have disadvantage or you don't: it doesn't stack to force you to roll more than a second die, regardless of how many sources of disadvantage you have.
 
 Example: You roll two d20 for an Attack Roll. The results are 16 and 4. Your effective result is 4.
 
 **On a D20, having disadvantage lowers the average of your roll by 3.325 to 7.175.** (For the math, see below.)
 
-Examples of situations that grant [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls:
+Examples of situations that grant [Disadvantage](advantage.md) on attack rolls:
 
 - Trying to make a [ranged attack](../features/actions/ranged-attack.md) against an enemy while you are [Threatened](../conditions/threatened.md).
 - Trying to make a ranged attack against an enemy that is within 3 m (10 ft) (i.e. "Target is too close").
@@ -61,7 +61,7 @@ Examples of situations that grant [Disadvantage](https://bg3.wiki/wiki/Disadvant
 
 ### Advantage and Disadvantage
 
-Having both Advantage and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) means they cancel each other out, and you roll one die as if you had neither. Because neither advantage or disadvantage stack, having multiple sources of either doesn't change this: even if you have three sources of Advantage, a single source of Disadvantage will cancel it, and vice versa.
+Having both Advantage and [Disadvantage](advantage.md) means they cancel each other out, and you roll one die as if you had neither. Because neither advantage or disadvantage stack, having multiple sources of either doesn't change this: even if you have three sources of Advantage, a single source of Disadvantage will cancel it, and vice versa.
 
 ### Math
 
@@ -141,7 +141,7 @@ Effectively, rolling with advantage means that critical failures are 20 times *l
 
 ### Similar effects
 
-While advantage and disadvantage only apply to d20 rolls, some character features can grant a similar bonus to other rolls. The clearest example is [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker), a [feat](https://bg3.wiki/wiki/Feat) which has a character roll all melee damage dice twice, taking the highest result. This is effectively advantage on melee [damage rolls](https://bg3.wiki/wiki/Damage_rolls), though none of the advantage rules apply: the effect can stack with others that double damage dice, and there is no similar negative effect that gives you the equivalent of disadvantage on damage.
+While advantage and disadvantage only apply to d20 rolls, some character features can grant a similar bonus to other rolls. The clearest example is [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker), a [feat](../feats/feats.md) which has a character roll all melee damage dice twice, taking the highest result. This is effectively advantage on melee [damage rolls](damage.md), though none of the advantage rules apply: the effect can stack with others that double damage dice, and there is no similar negative effect that gives you the equivalent of disadvantage on damage.
 
 Using the result of the calculations above to see what the average bonus to our damage becomes, depending on what dice the weapon uses.
 
@@ -160,7 +160,7 @@ For example, the [Halberd of Vigilance](https://bg3.wiki/wiki/Halberd_of_Vigilan
 
 ## Used with contesting ability checks
 
-A contest is a special type of ability check where one creature rolls an ability check against another creature's skill. Rather than rolling, the opposing creature uses a *passive skill* value given by 10 + skill bonus with Advantage on the relevant skill check adding 5 or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) subtracting 5. The passive skill value serves as the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) (DC) of the skill check.
+A contest is a special type of ability check where one creature rolls an ability check against another creature's skill. Rather than rolling, the opposing creature uses a *passive skill* value given by 10 + skill bonus with Advantage on the relevant skill check adding 5 or [Disadvantage](advantage.md) subtracting 5. The passive skill value serves as the [Difficulty Class](dice-rolls.md) (DC) of the skill check.
 
 - An example of this with [Shove](../features/actions/shove.md). The creature attempting the shove makes an [Athletics](skills/athletics.md) check versus the target's passive Athletics *or* [Acrobatics](skills/acrobatics.md), whichever is higher. Another example is with [Hide](../features/actions/hide.md) where the sneaking creature makes a [Stealth](skills/stealth.md) check against an enemy's passive [Perception](skills/perception.md) while in their cone of vision to avoid being detected.
 

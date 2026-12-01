@@ -15,7 +15,7 @@ wiki_categories:
 
 **Perception** is a [Wisdom](../abilities/wisdom.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Wisdom Score, the more likely it will succeed on Perception [Checks](https://bg3.wiki/wiki/Checks) to spot hidden objects or creatures.
+The higher a creature's Wisdom Score, the more likely it will succeed on Perception [Checks](../abilities.md) to spot hidden objects or creatures.
 
 > “ Observe your environment. Spot hidden details. „
 
@@ -45,7 +45,7 @@ The following [races](../../races/races.md) are proficient in **Perception**:
 
 World or environment perception checks are used to determine whether a player character successfully detects [traps](https://bg3.wiki/wiki/Traps), hidden containers or mechanisms, ambushes, or other details in their environment. These are regular [skill checks](https://bg3.wiki/wiki/Skill_check) that are performed automatically when the player character is close enough to the thing that can be detected.
 
-Characters with [Dungeon Delver: Perception](https://bg3.wiki/wiki/Dungeon_Delver:_Perception) from the [Dungeon Delver](https://bg3.wiki/wiki/Dungeon_Delver) feat have [Advantage](../advantage.md) on these checks.
+Characters with [Dungeon Delver: Perception](https://bg3.wiki/wiki/Dungeon_Delver:_Perception) from the [Dungeon Delver](../../feats/feats.md) feat have [Advantage](../advantage.md) on these checks.
 
 *Note:* These are sometimes erroneously referred to as passive perception checks, which they typically are in D&D tabletop, but in Baldur's Gate 3 they are instead implemented as automatic rolls. In the game engine, they are referred to as `KnowledgeCheck`.
 
@@ -57,13 +57,13 @@ When a roll of this nature is made, a dice roll audio effect is played and a sma
 
 10 + [Wisdom](../abilities/wisdom.md) modifier + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) (if proficient) + advantage modifier + (any other modifiers)
 
-In Baldur's Gate 3, passive perception is mostly used by non-player creatures to determine the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of the [Stealth](stealth.md) check that a player character needs to make to remain [hidden](../../features/actions/hide.md). The roll made by the player character is listed as a *Hiding Check* in the combat log.
+In Baldur's Gate 3, passive perception is mostly used by non-player creatures to determine the [Difficulty Class](../dice-rolls.md) of the [Stealth](stealth.md) check that a player character needs to make to remain [hidden](../../features/actions/hide.md). The roll made by the player character is listed as a *Hiding Check* in the combat log.
 
 Many creatures also have unlisted flat bonuses to their perception. For example, [owlbears](https://bg3.wiki/wiki/Owlbear) have a +5 bonus and [worgs](https://bg3.wiki/wiki/Worg) have a +4 bonus. However, since skills are not shown when inspecting an enemy, this information is not readily available in game.
 
 ### Stealth perception
 
-When a player character performs a [stealth attack](https://bg3.wiki/wiki/Stealth_attack), they roll a Stealth check to remain undetected. Though not shown explicitly, the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of the *Stealth Check* displayed in the combat log is determined by an active Perception check made by the target or a witness. The creature-specific flat bonuses mentioned in the previous section apply.
+When a player character performs a [stealth attack](https://bg3.wiki/wiki/Stealth_attack), they roll a Stealth check to remain undetected. Though not shown explicitly, the [Difficulty Class](../dice-rolls.md) of the *Stealth Check* displayed in the combat log is determined by an active Perception check made by the target or a witness. The creature-specific flat bonuses mentioned in the previous section apply.
 
 ## Ways to boost or penalize
 

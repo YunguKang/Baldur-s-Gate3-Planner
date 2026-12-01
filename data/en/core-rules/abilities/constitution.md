@@ -47,7 +47,7 @@ The following items/entities can be consumed/used for a permanent bonus to Const
 The following [feats](../../feats/feats.md) can increase Constitution up to a *base* value of 20:
 
 - [Ability Improvement](../../feats/feats.md): +2 to one chosen ability, or +1 to two chosen abilities, up to a maximum of 20
-- [Durable](https://bg3.wiki/wiki/Durable_(feat)): +1 to Constitution
+- [Durable](../../feats/feats.md): +1 to Constitution
 - [Resilient](https://bg3.wiki/wiki/Resilient): +1 to any chosen ability
 - [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler_(feat)) +1 to either Strength or Constitution
 
@@ -98,7 +98,7 @@ The following items grant [Advantage](../advantage.md) on Constitution saving th
 - [Barkskin Armour](https://bg3.wiki/wiki/Barkskin_Armour)
 - [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare))
 - [Dark Justiciar Half-Plate (Very Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare))
-- [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth) *while [Drunk](https://bg3.wiki/wiki/Drunk)*
+- [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth) *while [Drunk](../../conditions/drunk.md)*
 - [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe)
 - [Spidersilk Armour](https://bg3.wiki/wiki/Spidersilk_Armour)
 - [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet)
@@ -149,10 +149,10 @@ The following conditions incur a -1 penalty to saving throws:
 - [Bloodless](https://bg3.wiki/wiki/Bloodless)
 - [Reverberation](https://bg3.wiki/wiki/Reverberation)
 
-The following conditions incur [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution saving throws:
+The following conditions incur [Disadvantage](../advantage.md) on Constitution saving throws:
 
 - [Arcane Hunger](https://bg3.wiki/wiki/Arcane_Hunger)
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
+- [Bleeding](../../conditions/bleeding.md)
 - [Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma)
 - [Cursed: Constitution](https://bg3.wiki/wiki/Cursed:_Constitution)
 - [Heavily Encumbered](../../conditions/heavily-encumbered.md)

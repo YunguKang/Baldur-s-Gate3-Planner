@@ -16,7 +16,7 @@ wiki_categories:
 
 **Intelligence** is an [ability score](../abilities.md) and the primary ability of [wizards](../../classes/wizard.md).
 
-Intelligence affects the [Arcana](../skills/arcana.md), [History](../skills/history.md), [Investigation](../skills/investigation.md), [Nature](../skills/nature.md), and [Religion](../skills/religion.md) skills. It also improves spellcasting for wizards, [Eldritch Knights](https://bg3.wiki/wiki/Eldritch_Knight), and [Arcane Tricksters](https://bg3.wiki/wiki/Arcane_Trickster) by increasing the [attack roll modifier](../attacks.md) of their spell attacks and by increasing the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of saving throws against their spells. In addition, it increases the maximum number of prepared spells for wizards.
+Intelligence affects the [Arcana](../skills/arcana.md), [History](../skills/history.md), [Investigation](../skills/investigation.md), [Nature](../skills/nature.md), and [Religion](../skills/religion.md) skills. It also improves spellcasting for wizards, [Eldritch Knights](https://bg3.wiki/wiki/Eldritch_Knight), and [Arcane Tricksters](https://bg3.wiki/wiki/Arcane_Trickster) by increasing the [attack roll modifier](../attacks.md) of their spell attacks and by increasing the [Difficulty Class](../dice-rolls.md) of saving throws against their spells. In addition, it increases the maximum number of prepared spells for wizards.
 
 > “ Memory and mental power. Improves spellcasting for wizards. „
 
@@ -59,7 +59,7 @@ The following sources can permanently increase a character's Intelligence score:
 - [Cerebral Citadel Armour](https://bg3.wiki/wiki/Cerebral_Citadel_Armour) grants +1 to Intelligence saves (must have parasite)
 - [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet) provides [Advantage](../advantage.md) on Intelligence saves
 - [Githzerai Mind Barrier](https://bg3.wiki/wiki/Githzerai_Mind_Barrier) provides [Advantage](../advantage.md) on Intelligence saves
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) provides [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Intelligence saves
+- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) provides [Disadvantage](../advantage.md) on Intelligence saves
 
 For [githyanki](../../races/githyanki.md) characters only:
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 **Religion** is an [Intelligence](../abilities/intelligence.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Intelligence Score, the more likely they will succeed on Religion [Checks](https://bg3.wiki/wiki/Checks) to recognize religious details.
+The higher a creature's Intelligence Score, the more likely they will succeed on Religion [Checks](../abilities.md) to recognize religious details.
 
 > “ Recognise deities. Understand holy rites. „
 
@@ -41,7 +41,7 @@ The following classes can choose to select **Religion** as a proficient skill at
 - [Warlock](../../classes/warlock.md)
 - [Wizard](../../classes/wizard.md)
 
-[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](https://bg3.wiki/wiki/Clerics) can choose to gain proficiency in Religion at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Religion, they gain [Expertise](https://bg3.wiki/wiki/Expertise) in the skill, allowing them to add *double* their proficiency bonus to Religion checks.
+[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](../../classes/cleric.md) can choose to gain proficiency in Religion at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Religion, they gain [Expertise](../proficiency.md) in the skill, allowing them to add *double* their proficiency bonus to Religion checks.
 
 ## Uses
 

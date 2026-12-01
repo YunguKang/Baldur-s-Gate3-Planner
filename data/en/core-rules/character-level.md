@@ -22,7 +22,7 @@ wiki_categories:
 Only a limited number of [gameplay mechanics](gameplay-mechanics.md) are affected by character level. Listed below are known examples:
 
 - [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is +2 for character levels 1 through 4; it increases to +3 for levels 5 through 8, and +4 for levels 9 through 12.
-- [Cantrips](https://bg3.wiki/wiki/Cantrip) which deal damage gain an additional damage die at character level 5, and another at level 10. For example, [Poison Spray](https://bg3.wiki/wiki/Poison_Spray) starts at 1d12 damage; it increases to 2d12 at level 5, and 3d12 at level 10. There are two known exceptions to this rule:
+- [Cantrips](../spells/lists/list-of-cantrips.md) which deal damage gain an additional damage die at character level 5, and another at level 10. For example, [Poison Spray](https://bg3.wiki/wiki/Poison_Spray) starts at 1d12 damage; it increases to 2d12 at level 5, and 3d12 at level 10. There are two known exceptions to this rule:
 
 1. [Eldritch Blast](../spells/level-0/eldritch-blast.md) – instead of dealing more damage per beam, it shoots additional beams: 2 at level 5, and 3 at level 10.
 2. [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) – increases both its initial damage and the damage of its secondary effect by 1d8. It also receives its final upgrade at level 11, not level 10.
@@ -30,7 +30,7 @@ Only a limited number of [gameplay mechanics](gameplay-mechanics.md) are affecte
 - [Hit points](hit-points.md) increase with each additional character level, though the amount gained per level depends on the class chosen at level-up.
 - The [Life Domain](../classes/subclasses/life-domain.md) Cleric class action [Preserve Life](https://bg3.wiki/wiki/Preserve_Life) heals allies for an amount of hit points based on the cleric's character level.
 - Some [race](https://bg3.wiki/wiki/Race)-specific features are based on character level. These include:
-  - Innate spells learned by [drow](../races/drow.md), [duergar](https://bg3.wiki/wiki/Duergar), [tieflings](../races/tiefling.md), and [githyanki](../races/githyanki.md) at levels 1, 3, and 5.
+  - Innate spells learned by [drow](../races/drow.md), [duergar](../races/dwarf.md), [tieflings](../races/tiefling.md), and [githyanki](../races/githyanki.md) at levels 1, 3, and 5.
   - Breath attacks of [dragonborn](../races/dragonborn.md), whose damage scales similarly to cantrips, but increases at levels 6 and 11 instead.
 - [Experience](experience.md) rewarded for discovering [locations](https://bg3.wiki/wiki/List_of_locations) is based on the lead party member's character level. For example, when discovering [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek), the game grants 120 experience if the lead character is level 4, 240 experience if they are level 5, 280 experience if they are level 6, and 300 experience if they are level 7.
 - Certain items of a merchant's [inventory](traders.md) are based on the character level of the first party member who trades with them (or pickpockets them) after their inventory has refreshed. Merchant inventory is refreshed at each long rest or upon any character level-up, although items previously sold or traded to them usually remain available.

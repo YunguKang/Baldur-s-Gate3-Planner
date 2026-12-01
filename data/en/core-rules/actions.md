@@ -18,7 +18,7 @@ wiki_categories:
 
 - [Resources](resources.md)
 - Core actions
-- • [Action](resources.md)<br>• [Bonus Action](https://bg3.wiki/wiki/Bonus_Action)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
+- • [Action](resources.md)<br>• [Bonus Action](resources.md)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
 - Spell slot resources
 - • [Shadow Spell Slot](https://bg3.wiki/wiki/Shadow_Spell_Slot)<br>• [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)<br>• [Warlock Spell Slot](https://bg3.wiki/wiki/Warlock_Spell_Slot)
 - Class specific

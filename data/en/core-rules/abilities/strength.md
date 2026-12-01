@@ -57,7 +57,7 @@ Exceeding **80%** of a character's [carrying capacity](../carrying-capacity.md) 
 **[Heavily Encumbered](../../conditions/heavily-encumbered.md)**
 
 - Carrying far too much weight.
-- [Movement Speed](../resources.md) heavily reduced, and you can no longer climb or [Jump](../../features/actions/jump.md). You also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../abilities.md) and [Attack Rolls](../attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Movement Speed](../resources.md) heavily reduced, and you can no longer climb or [Jump](../../features/actions/jump.md). You also have [Disadvantage](../advantage.md) on [Ability Checks](../abilities.md) and [Attack Rolls](../attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
 
 ## Ways to increase
 

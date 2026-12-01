@@ -15,7 +15,7 @@ wiki_categories:
 
 **Arcana** is an [Intelligence](../abilities/intelligence.md)-based [skill](https://bg3.wiki/wiki/Skill).
 
-It represents an academic understanding of arcane magic and the Weave, but it is not required to cast spells. The higher a creature's Intelligence Score, the more likely they will succeed on Arcana [Checks](https://bg3.wiki/wiki/Checks).
+It represents an academic understanding of arcane magic and the Weave, but it is not required to cast spells. The higher a creature's Intelligence Score, the more likely they will succeed on Arcana [Checks](../abilities.md).
 
 > “ Recognise magic. Interact with enchanted items. „
 
@@ -25,7 +25,7 @@ It represents an academic understanding of arcane magic and the Weave, but it is
 
 Characters who are **proficient** in Arcana can add their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) when making [Ability Checks](../abilities.md).
 
-The following [backgrounds](https://bg3.wiki/wiki/Background) grant proficiency in Arcana:
+The following [backgrounds](../../backgrounds/backgrounds.md) grant proficiency in Arcana:
 
 - [Sage](../../backgrounds/sage.md)
 
@@ -38,7 +38,7 @@ The following classes can choose to select Arcana as a proficient skill at Level
 - [Warlock](../../classes/warlock.md)
 - [Wizard](../../classes/wizard.md)
 
-[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](https://bg3.wiki/wiki/Clerics) can choose to gain proficiency in Arcana at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Arcana, they gain [Expertise](https://bg3.wiki/wiki/Expertise) in the skill, allowing them to add *double* their proficiency bonus to Arcana checks.
+[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](../../classes/cleric.md) can choose to gain proficiency in Arcana at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Arcana, they gain [Expertise](../proficiency.md) in the skill, allowing them to add *double* their proficiency bonus to Arcana checks.
 
 ## Uses
 

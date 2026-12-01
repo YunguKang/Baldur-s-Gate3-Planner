@@ -93,7 +93,7 @@ The following items grant [Advantage](../advantage.md) on Dexterity saving throw
 - [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield)
 - [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar's_Spear_of_Evening) if the wielder is [Obscured](https://bg3.wiki/wiki/Obscured)
 
-The following items grant [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity saving throws:
+The following items grant [Disadvantage](../advantage.md) on Dexterity saving throws:
 
 - [Reaper's Embrace](https://bg3.wiki/wiki/Reaper's_Embrace) if the [Reaper's Rigidity](https://bg3.wiki/wiki/Reaper's_Rigidity) passive feature is activated
 

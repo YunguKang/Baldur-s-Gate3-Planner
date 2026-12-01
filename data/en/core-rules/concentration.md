@@ -37,7 +37,7 @@ If a caster tries to cast a spell which requires concentration while already con
 
 - **Taking damage**
 
-When a caster is concentrating on a spell and takes damage, they attempt a Constitution [save](saving-throws.md) against a [DC](https://bg3.wiki/wiki/Difficulty_Class) equal to half the damage taken, or 10, whichever is higher. If the save fails, concentration ends.[2] If the damage taken is reduced to zero (for example, due to certain [equipment](../equipment/equipment.md) or [feats](../feats/feats.md)), a concentration saving throw is not triggered. Note also that a roll of 1 on a concentration saving throw is a critical failure and almost always breaks concentration,[3] regardless of whether the bonus would have exceeded the [DC](https://bg3.wiki/wiki/Difficulty_Class).[4] Conversely, a roll of 20 on a concentration saving throw is a critical success.[5]
+When a caster is concentrating on a spell and takes damage, they attempt a Constitution [save](saving-throws.md) against a [DC](dice-rolls.md) equal to half the damage taken, or 10, whichever is higher. If the save fails, concentration ends.[2] If the damage taken is reduced to zero (for example, due to certain [equipment](../equipment/equipment.md) or [feats](../feats/feats.md)), a concentration saving throw is not triggered. Note also that a roll of 1 on a concentration saving throw is a critical failure and almost always breaks concentration,[3] regardless of whether the bonus would have exceeded the [DC](dice-rolls.md).[4] Conversely, a roll of 20 on a concentration saving throw is a critical success.[5]
 
 - **Leaving the party**
 
@@ -52,8 +52,8 @@ Concentration is broken automatically after a character flees from combat using 
 Some conditions also break concentration, without allowing a save:
 
 - Anything in [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated)
-- [Downed](https://bg3.wiki/wiki/Downed_(condition))
-- [Banished](https://bg3.wiki/wiki/Banished_(condition))
+- [Downed](../conditions/downed.md)
+- [Banished](../conditions/banished.md)
 - [Sleeping](https://bg3.wiki/wiki/Sleeping_(condition))
 - [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition))
 - [Prone](https://bg3.wiki/wiki/Prone_(condition))
@@ -71,7 +71,7 @@ Some conditions also break concentration, without allowing a save:
 
 ### 1st level spells
 
-- [Bane](https://bg3.wiki/wiki/Bane_(spell))
+- [Bane](../spells/level-1/bane-spell.md)
 - [Bless](https://bg3.wiki/wiki/Bless)
 - [Charm Person](https://bg3.wiki/wiki/Charm_Person)
 - [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel)

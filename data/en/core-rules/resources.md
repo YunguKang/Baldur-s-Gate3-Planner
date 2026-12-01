@@ -16,7 +16,7 @@ wiki_categories:
 
 - Resources
 - Core actions
-- • [Action](resources.md)<br>• [Bonus Action](https://bg3.wiki/wiki/Bonus_Action)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
+- • [Action](resources.md)<br>• [Bonus Action](resources.md)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
 - Spell slot resources
 - • [Shadow Spell Slot](https://bg3.wiki/wiki/Shadow_Spell_Slot)<br>• [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)<br>• [Warlock Spell Slot](https://bg3.wiki/wiki/Warlock_Spell_Slot)
 - Class specific
@@ -51,7 +51,7 @@ Some actions, frequently referred to as *bonus actions*, require a bonus action 
 
 - **Bonus action**: Recharge: turn (1 bonus action) Secondary combat resource
 
-Some [class features](https://bg3.wiki/wiki/Class_features) allow a creature to take specific actions which normally cost an action by expending a bonus action instead. For example, the [rogue](../classes/rogue.md) class’s Cunning Action features allows a character to [Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash), [Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage), or [Hide](https://bg3.wiki/wiki/Cunning_Action:_Hide) as a bonus action.
+Some [class features](features.md) allow a creature to take specific actions which normally cost an action by expending a bonus action instead. For example, the [rogue](../classes/rogue.md) class’s Cunning Action features allows a character to [Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash), [Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage), or [Hide](https://bg3.wiki/wiki/Cunning_Action:_Hide) as a bonus action.
 
 Additionally, a few actions require *both* an action and a bonus action to be expended when they are taken. This typically represents doing two things simultaneously, for example, making a physical attack while casting a spell to enhance it (as with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) and other [smite](https://bg3.wiki/wiki/Smite) spells).
 
@@ -73,7 +73,7 @@ A creature's [race](https://bg3.wiki/wiki/Race) determines whether their default
 - Normal: 9 m (30 ft)
 - Fast: 10.5 m (35 ft)
 
-Most playable races have normal movement speed, but [dwarves](https://bg3.wiki/wiki/Dwarves), [halflings](https://bg3.wiki/wiki/Halflings), and [gnomes](https://bg3.wiki/wiki/Gnomes) have slower movement speeds, whereas [wood elves](https://bg3.wiki/wiki/Wood_elves) and [wood half-elves](https://bg3.wiki/wiki/Wood_half-elves) have faster movement speeds.
+Most playable races have normal movement speed, but [dwarves](../races/dwarf.md), [halflings](https://bg3.wiki/wiki/Halflings), and [gnomes](../races/gnome.md) have slower movement speeds, whereas [wood elves](https://bg3.wiki/wiki/Wood_elves) and [wood half-elves](https://bg3.wiki/wiki/Wood_half-elves) have faster movement speeds.
 
 Certain types of [Difficult Terrain](../conditions/difficult-terrain.md) can impair movement, while some [conditions](conditions.md) temporarily increase or decrease a creature's movement speed. All creatures can [Dash](https://bg3.wiki/wiki/Dash) to double their movement speed for that turn. There are also multiple [ways of increasing movement speed](https://bg3.wiki/wiki/List_of_sources_of_movement_speed), both temporarily and permanently.
 
@@ -97,11 +97,11 @@ Spell slots, provided they are the right level, can be expended to cast *any* sp
 
 > Main article: [Inspiration](inspiration.md)
 
-Inspiration points can be spent to re-roll certain failed d20 rolls, and are earned by making choices which fit the player characters' [backgrounds](https://bg3.wiki/wiki/Background); they are shared between all active party members.
+Inspiration points can be spent to re-roll certain failed d20 rolls, and are earned by making choices which fit the player characters' [backgrounds](../backgrounds/backgrounds.md); they are shared between all active party members.
 
 - **[Inspiration Points](inspiration.md)**: Recharge: turn (4 reroll d20s) Allows re-rolling a failed d20 roll.
 
-Inspiration points are gained by completing specific actions in keeping with a character's [background](https://bg3.wiki/wiki/Background) while they are in the active party. These actions vary considerably; they can be anything from helping someone in need to finding certain loot, talking to certain characters or solving a problem using [skills](https://bg3.wiki/wiki/Skills) relevant to the character's background.
+Inspiration points are gained by completing specific actions in keeping with a character's [background](../backgrounds/backgrounds.md) while they are in the active party. These actions vary considerably; they can be anything from helping someone in need to finding certain loot, talking to certain characters or solving a problem using [skills](https://bg3.wiki/wiki/Skills) relevant to the character's background.
 
 The party cannot have more than 4 Inspiration points at any time. The number of Inspiration points currently held by the party is tracked on the top right corner of the inventory sheet, between camp supplies and gold.
 
@@ -121,7 +121,7 @@ Inspiration can be used with any roll made through the d20 roll menu. These roll
 
 - **[Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power)**
   - The resource used to cast [Bladesong](https://bg3.wiki/wiki/Bladesong).
-  - Used and acquired by [Bladesinging](https://bg3.wiki/wiki/Bladesinging) wizards. The number of available charges starts at 2 and increases by 1 at levels 5 and 9.
+  - Used and acquired by [Bladesinging](../classes/subclasses/bladesinging.md) wizards. The number of available charges starts at 2 and increases by 1 at levels 5 and 9.
 
 - **[Cosmic Omens](https://bg3.wiki/wiki/Cosmic_Omen_(resource))**
   - Omens of the future that you gain from consulting the stars. They let you use a reaction to affect the outcome of certain roles.
@@ -227,7 +227,7 @@ These are resources which are in the game files and are either inaccessible and 
 
 - **Hit Dice: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)**
 
-*"Hit points represent how much damage you can take before you are [Downed](https://bg3.wiki/wiki/Downed_(condition))."* Used by the class action [Regain Hit Points](https://bg3.wiki/wiki/Regain_Hit_Points). This action is not accessible in-game without third-party tools; *using it will crash the game.*
+*"Hit points represent how much damage you can take before you are [Downed](../conditions/downed.md)."* Used by the class action [Regain Hit Points](https://bg3.wiki/wiki/Regain_Hit_Points). This action is not accessible in-game without third-party tools; *using it will crash the game.*
 
 - **Ritual Point: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)**
 
@@ -244,5 +244,5 @@ These are resources which are in the game files and are either inaccessible and 
 
 ## Notes and references
 
-1. ↑ This is called "disable free first strikes" and can be turned off in [Custom mode](https://bg3.wiki/wiki/Custom_mode).
+1. ↑ This is called "disable free first strikes" and can be turned off in [Custom mode](difficulty.md).
 2. ↑ Some, but not all, spells benefit from being cast at higher levels than their native level of availability; this is called [Upcasting](https://bg3.wiki/wiki/Upcasting).

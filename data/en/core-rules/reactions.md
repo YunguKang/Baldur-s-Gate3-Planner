@@ -47,7 +47,7 @@ Reactions that trigger on damage or saving throws generally only trigger on the 
 - Passive features (except as noted below)
 - Special weapon hit effects ("weapon functors"), such as the save against [Silenced](../conditions/silenced.md) from [Sussur weapons](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon#Quest_rewards)
 
-[Concentration](concentration.md) saves and [death saves](https://bg3.wiki/wiki/Death_Saving_Throw) are ignored.
+[Concentration](concentration.md) saves and [death saves](death-saving-throw.md) are ignored.
 
 Saving throws of passive features are ignored except for the following:
 
@@ -70,7 +70,7 @@ Saving throws of passive features are ignored except for the following:
 
 - The following NPC passive features:
 
-- [BOOOAL's Faithful](https://bg3.wiki/wiki/BOOOAL's_Faithful)
+- [BOOOAL's Faithful](../conditions/boooals-faithful-condition.md)
 - [Caustic Strikes](https://bg3.wiki/wiki/Caustic_Strikes)
 - [Dazzling Blows](https://bg3.wiki/wiki/Dazzling_Blows)
 - [Fishfolk Faithful](https://bg3.wiki/wiki/Fishfolk_Faithful)
@@ -86,7 +86,7 @@ Creatures can be prevented from taking many reactions, even [legendary actions](
 
 - Any [fleeing condition](https://bg3.wiki/wiki/Fleeing_(status_group)) such as [Fearful](../conditions/fearful.md)
 - Any [incapacitating condition](https://bg3.wiki/wiki/Incapacitated_(status_group)) such as [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition))
-- Any [invisibility condition](https://bg3.wiki/wiki/SG_Invisible), which prevents all reactions besides [Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)), [Blinding Ambush](https://bg3.wiki/wiki/Blinding_Ambush), and [Weird Magic Surge](https://bg3.wiki/wiki/Weird_Magic_Surge)
+- Any [invisibility condition](https://bg3.wiki/wiki/SG_Invisible), which prevents all reactions besides [Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)), [Blinding Ambush](../features/actions/blinding-ambush-melee.md), and [Weird Magic Surge](https://bg3.wiki/wiki/Weird_Magic_Surge)
 - Any [polymorph condition](https://bg3.wiki/wiki/Polymorphed_(status_group)) besides [disguises](https://bg3.wiki/wiki/SG_Disguise) and [Starry Forms](https://bg3.wiki/wiki/Starry_Form) *[See: Bugs]*
 - Any [restraining condition](https://bg3.wiki/wiki/Restrained_(status_group)) such as [Ensnared](https://bg3.wiki/wiki/Ensnared)
 - Any [stunning condition](https://bg3.wiki/wiki/Stunned_(status_group)), namely [Stunned](https://bg3.wiki/wiki/Stunned)
@@ -95,7 +95,7 @@ Creatures can be prevented from taking many reactions, even [legendary actions](
 Other conditions prevent creatures from spending [Reaction](resources.md) resources. These include:
 
 - [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar_(condition))
-- [Dazed](https://bg3.wiki/wiki/Dazed)
+- [Dazed](../conditions/dazed.md)
 - [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp_(condition))
 - [Slowed](https://bg3.wiki/wiki/Slowed)
 - [Surprised](../conditions/surprised.md)
@@ -112,20 +112,20 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Armour of Hexes](https://bg3.wiki/wiki/Armour_of_Hexes) | Reaction | When a creature you cursed with [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse_(Condition)) attacks you, potentially nullify the attack. This has a 50% chance of succeeding. |
 | [Bardic Attack](https://bg3.wiki/wiki/Bardic_Attack) | Bardic Inspiration | Add a +1d6 bonus to your [Attack Roll](attacks.md). |
 | [Bardic Defence](https://bg3.wiki/wiki/Bardic_Defence) | Bardic Inspiration | Add a +1d6 bonus to your [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
-| [Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke_(reaction)) |  | [Beguile](https://bg3.wiki/wiki/Beguiled_(Condition)) your attacker and its nearby allies, possibly preventing them from attacking you again. |
+| [Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke_(reaction)) |  | [Beguile](../conditions/beguiled.md) your attacker and its nearby allies, possibly preventing them from attacking you again. |
 | [Bend Luck](https://bg3.wiki/wiki/Bend_Luck_(passive_feature)) | Reaction + 2 Sorcery Point | When an ally makes an [Attack Roll](attacks.md) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it receives a +1d4 bonus. |
 | [Bend Luck](https://bg3.wiki/wiki/Bend_Luck_(passive_feature)) | Reaction + 2 Sorcery Point | When an enemy makes an [Attack Roll](attacks.md) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it receives a -1d4 penalty. |
 | [Blinding Ambush](https://bg3.wiki/wiki/Legendary_Action:_Blinding_Ambush_(condition)) |  | Try to [Blind](../conditions/blinded.md) and deal 5d10 [Radiant](https://bg3.wiki/wiki/Radiant) to a [Hunted](https://bg3.wiki/wiki/Hunted) creature when it attacks or casts a spell against you. |
 | [Bulwark Rebuke](https://bg3.wiki/wiki/Rebuke_of_the_Mighty) | Reaction | When a creature damages you, deal it 2d4 [Force](https://bg3.wiki/wiki/Force) and possibly knock it [Prone](https://bg3.wiki/wiki/Prone_(Condition)). |
 | [Call Consort](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort_(condition)) |  | [Summon your mate](https://bg3.wiki/wiki/Call_Consort) to protect you in battle. |
-| [Charm](https://bg3.wiki/wiki/Charm) | Reaction | [Charm](https://bg3.wiki/wiki/Charmed_(condition)) an enemy that attacks you, preventing them from attacking you until their next turn. |
+| [Charm](https://bg3.wiki/wiki/Charm) | Reaction | [Charm](../conditions/charmed.md) an enemy that attacks you, preventing them from attacking you until their next turn. |
 | [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack) |  | Use your swarm to attack the same target and deal 1d6 [Lightning](../unsorted/lightning.md) damage. |
-| [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting) |  | Use your swarm to [Shock](https://bg3.wiki/wiki/Shocked_(Condition)) and [Disarm](https://bg3.wiki/wiki/Disarmed_(Condition)) your target. |
+| [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting) |  | Use your swarm to [Shock](https://bg3.wiki/wiki/Shocked_(Condition)) and [Disarm](../conditions/disarmed.md) your target. |
 | [Cloud of Jellyfish: Mighty Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](armour-class.md). |
 | [Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting) |  | Use your swarm [Shock](https://bg3.wiki/wiki/Shocked_(Condition)) your target. |
 | [Cloud of Jellyfish: Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport_(class_action)) you to a new location. |
 | [Controlled Chaos](https://bg3.wiki/wiki/Controlled_Chaos) | Reaction | Induce a [Wild Magic Surge](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) on the nearby spellcaster. |
-| [Corpulent Rage](https://bg3.wiki/wiki/Berserk) |  | As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](https://bg3.wiki/wiki/Berserk_(Condition)). |
+| [Corpulent Rage](https://bg3.wiki/wiki/Berserk) |  | As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](../conditions/berserk-condition.md). |
 | [Cosmic Omen of Weal: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Attack_Roll) | Reaction + Cosmic Omen | Add a +1d6 bonus to an [Attack Roll](attacks.md). |
 | [Cosmic Omen of Weal: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Saving_Throw) | Reaction + Cosmic Omen | Add a +1d6 bonus to a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
 | [Cosmic Omen of Woe: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Attack_Roll) | Reaction + Cosmic Omen | Subtract 1d6 from an [Attack Roll](attacks.md). |
@@ -142,8 +142,8 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Destructive Wrath](https://bg3.wiki/wiki/Destructive_Wrath) | Channel Divinity Charge | When you roll Thunder or Lightning damage, you can use your [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) to deal maximum damage instead. |
 | [Divine Allegiance](https://bg3.wiki/wiki/Divine_Allegiance) | Reaction | When an ally within 1.5 m (5 ft) of you takes damage, you can use your [Reaction](resources.md) to magically substitute your own health for your ally's, healing them by 2 × (Paladin level) [Hit Points](hit-points.md) at the cost of taking 2 × (Paladin level) [Radiant](https://bg3.wiki/wiki/Radiant) damage yourself. |
 | [Divine Retaliation](https://bg3.wiki/wiki/Divine_Retaliation) |  | Strike back at the enemy that attacked you or your ally. |
-| [Divine Smite](https://bg3.wiki/wiki/Divine_Smite_(reaction)) | Level 1 Spell Slot | Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead). |
-| [Divine Smite on Critical Hit](https://bg3.wiki/wiki/Divine_Smite_on_Critical_Hit) | Level 1 Spell Slot | Your weapon deals an additional 4d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage, increased by 2d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead). |
+| [Divine Smite](https://bg3.wiki/wiki/Divine_Smite_(reaction)) | Level 1 Spell Slot | Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](../races/fiend.md) or [Undead](https://bg3.wiki/wiki/Undead). |
+| [Divine Smite on Critical Hit](https://bg3.wiki/wiki/Divine_Smite_on_Critical_Hit) | Level 1 Spell Slot | Your weapon deals an additional 4d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage, increased by 2d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](../races/fiend.md) or [Undead](https://bg3.wiki/wiki/Undead). |
 | [Divine Strike on Critical: Cold](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold) |  | Deal an additional 2d8 [Cold](../unsorted/cold.md). |
 | [Divine Strike on Critical: Fire](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire) |  | Deal an additional 2d8 [Fire](../unsorted/fire.md). |
 | [Divine Strike on Critical: Lightning](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning) |  | Deal an additional 2d8 [Lightning](../unsorted/lightning.md). |
@@ -162,15 +162,15 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Divine Strike: Thunder](https://bg3.wiki/wiki/Divine_Strike:_Thunder) |  | Deal an additional 1d8 [Thunder](https://bg3.wiki/wiki/Thunder). |
 | [Divine Strike: Weapon (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Melee)) |  | Deal an additional 1d8 [Weapon](https://bg3.wiki/wiki/Weapon). |
 | [Divine Strike: Weapon (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Ranged)) |  | Deal an additional 1d8 [Weapon](https://bg3.wiki/wiki/Weapon). |
-| [Drunkard's Luck](https://bg3.wiki/wiki/Drunkard's_Luck) | 2 Ki Point | When you make an [Ability Check](abilities.md), [Attack Roll](attacks.md), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the roll, you can spend 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point) to negate the Disadvantage for that roll. |
+| [Drunkard's Luck](https://bg3.wiki/wiki/Drunkard's_Luck) | 2 Ki Point | When you make an [Ability Check](abilities.md), [Attack Roll](attacks.md), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) and have [Disadvantage](advantage.md) on the roll, you can spend 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point) to negate the Disadvantage for that roll. |
 | [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance) | Sorcery Point | When you cast a spell that deals damage matching your draconic ancestry, you can spend 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Resistance](https://bg3.wiki/wiki/Resistance) to that damage type. |
 | [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort_(passive_feature)) | Reaction | When attacked, the affected entity can draw on Siphoned magic to cast [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort). |
-| [Entropic Ward](https://bg3.wiki/wiki/Entropic_Ward) | Reaction | Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an [Attack Roll](attacks.md) against you.If the attack misses, you gain [Advantage](advantage.md) on your next Attack Roll against the attacker for 1 turn. |
-| [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) |  | Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) when you kill a creature, your next [Attack Roll](attacks.md) will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit). |
+| [Entropic Ward](https://bg3.wiki/wiki/Entropic_Ward) | Reaction | Impose [Disadvantage](advantage.md) on an [Attack Roll](attacks.md) against you.If the attack misses, you gain [Advantage](advantage.md) on your next Attack Roll against the attacker for 1 turn. |
+| [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) |  | Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) when you kill a creature, your next [Attack Roll](attacks.md) will be a [Critical Hit](critical-hit.md). |
 | [Fanatic Retaliation](https://bg3.wiki/wiki/Legendary_Action:_Fanatic_Retaliation_(condition)) |  | Avenge a fallen [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) with a psionic barrage that can [Silence](../conditions/silenced.md) its killer. |
 | [Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack) |  | Use your swarm to attack the same target and deal 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
-| [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm) |  | Use your swarm to [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) your target. |
-| [Flurry of Moths: Mighty Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Blinding_Swarm) |  | Use your swarm to [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) and [Slow](https://bg3.wiki/wiki/Slowed_(Condition)) your target. |
+| [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm) |  | Use your swarm to [Blind](../conditions/blinded.md) your target. |
+| [Flurry of Moths: Mighty Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Blinding_Swarm) |  | Use your swarm to [Blind](../conditions/blinded.md) and [Slow](https://bg3.wiki/wiki/Slowed_(Condition)) your target. |
 | [Flurry of Moths: Mighty Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport_(class_action)) you to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](armour-class.md). |
 | [Flurry of Moths: Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport_(class_action)) you to a new location. |
 | [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation_(reaction)) | Reaction + Fungal Infestation Charge | When an enemy dies, turn their corpse into a mildewed, mould-encrusted zombie. |
@@ -185,12 +185,12 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Heart of the Storm: Thunder](https://bg3.wiki/wiki/Heart_of_the_Storm) |  | When you cast a spell of Level 1 or higher that deals [Thunder](https://bg3.wiki/wiki/Thunder) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Thunder](https://bg3.wiki/wiki/Thunder). |
 | [Heartwrench](https://bg3.wiki/wiki/Legendary_Action:_Heartwrench_(condition)) |  | [Rend](https://bg3.wiki/wiki/Heartwrench) a target with a psychic barrage after you or an ally is struck by a [Heartform Mapped](https://bg3.wiki/wiki/Heartform_Mapped) creature. |
 | [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke) | Reaction + Level 1 Spell Slot | React to your next attacker with flames that deal 2d10 [Fire](../unsorted/fire.md). |
-| [Hordestrike](https://bg3.wiki/wiki/Legendary_Action:_Hordestrike_(condition)) |  | Launch a spectral hammer that inflicts [Bane](https://bg3.wiki/wiki/Bane_(condition)) and deals 4d8 [Force](https://bg3.wiki/wiki/Force) when your minions attack on your command. |
+| [Hordestrike](https://bg3.wiki/wiki/Legendary_Action:_Hordestrike_(condition)) |  | Launch a spectral hammer that inflicts [Bane](../conditions/bane-condition.md) and deals 4d8 [Force](https://bg3.wiki/wiki/Force) when your minions attack on your command. |
 | [Illusory Self](https://bg3.wiki/wiki/Illusory_Self) | Reaction | Interpose an illusory duplicate of yourself between you and an attacker's strike, making them miss their attack. |
-| [Improved Warding Flare](https://bg3.wiki/wiki/Improved_Warding_Flare) | Reaction | Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an ally's attacker, possibly causing their attack to miss. |
+| [Improved Warding Flare](https://bg3.wiki/wiki/Improved_Warding_Flare) | Reaction | Impose [Disadvantage](advantage.md) on an ally's attacker, possibly causing their attack to miss. |
 | [Indomitable](https://bg3.wiki/wiki/Indomitable) |  | Whenever you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can roll again, using the new result instead. |
 | [Infernal Resistance](https://bg3.wiki/wiki/Infernal_Resistance) | Reaction | Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you may succeed instead. |
-| [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) | Reaction | [Charm](https://bg3.wiki/wiki/Charmed_(Condition)) an enemy attacking you. They will attack a new target if possible. |
+| [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) | Reaction | [Charm](../conditions/charmed.md) an enemy attacking you. They will attack a new target if possible. |
 | [Interposing Protector](https://bg3.wiki/wiki/Interposing_Protector) | Reaction | Strike back with [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(spell)) at an attacker with holy righteousness. |
 | [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter) | Reaction | While [Patient Defence](https://bg3.wiki/wiki/Patient_Defence_(Condition)) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses. |
 | [Leaping Static](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static_(condition)) |  | Strike an attacker with lightning, dealing 3d8 [Lightning](../unsorted/lightning.md). Three more bolts will leap from the target, electrifying as many as three other characters within 18 m (60 ft). |
@@ -201,7 +201,7 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Legion of Bees: Mighty Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Knockback) |  | Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](https://bg3.wiki/wiki/Prone_(Condition)). |
 | [Legion of Bees: Mighty Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport_(class_action)) you to a new location. |
 | [Legion of Bees: Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport_(class_action)) you to a new location. |
-| [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms) | Reaction | When you make a successful [Attack Roll](attacks.md) against a foe, you can change that hit into a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit). |
+| [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms) | Reaction | When you make a successful [Attack Roll](attacks.md) against a foe, you can change that hit into a [Critical Hit](critical-hit.md). |
 | [Lucky: Reroll Attacker's Die](https://bg3.wiki/wiki/Lucky:_Reroll_Attacker's_Die) | Luck Point | Spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to force a creature to reroll its [Attack Roll](attacks.md). |
 | [Lucky: Reroll with Advantage](https://bg3.wiki/wiki/Lucky:_Reroll_with_Advantage) | Luck Point | Spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to gain [Advantage](advantage.md) on your [Attack Roll](attacks.md) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
 | [Mage Slayer](https://bg3.wiki/wiki/Mage_Slayer:_Attack_Caster) | Reaction | Attack an enemy as a [Reaction](resources.md) if they cast a spell near you. |
@@ -213,11 +213,11 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Murderous Retort](https://bg3.wiki/wiki/Murderous_Retort_(Orin)) |  | Immediately strike back at an attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer's_Legacy_(condition,_Orin)) is active, use [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin)) instead. |
 | [Opportunity Attack](../features/passive/opportunity-attack.md) | Reaction | Attack an enemy moving out of your reach. |
 | [Pacify](https://bg3.wiki/wiki/Pacify) |  | Inflict [Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism_(Condition)) on an attacker after being hit. |
-| [Paralysing Critical](https://bg3.wiki/wiki/Paralysing_Critical) |  | Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) on a humanoid, you can [Paralyse](https://bg3.wiki/wiki/Paralysed_(Condition)) the target for 2 turns. |
+| [Paralysing Critical](https://bg3.wiki/wiki/Paralysing_Critical) |  | Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when scoring a [Critical Hit](critical-hit.md) on a humanoid, you can [Paralyse](https://bg3.wiki/wiki/Paralysed_(Condition)) the target for 2 turns. |
 | [Polearm Master: Opportunity Attack](https://bg3.wiki/wiki/Polearm_Master:_Opportunity_Attack) | Reaction | Make an [Opportunity Attack](../features/passive/opportunity-attack.md) whenever a creature enters your reach. |
 | [Portent Die](https://bg3.wiki/wiki/Portent_Die) |  | Change the die of a nearby [Attack Roll](attacks.md) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to the portent die. |
 | [Projected Ward](https://bg3.wiki/wiki/Projected_Ward) | Reaction | When a nearby ally takes damage, you can use your Arcane Ward to reduce the damage equal to its charges and then lose 1 charge. |
-| [Protection](https://bg3.wiki/wiki/Protection) | Reaction | When you have a shield, impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attack against your allies when you are within 1.5 m (5 ft). You must be able to see the attacker. |
+| [Protection](https://bg3.wiki/wiki/Protection) | Reaction | When you have a shield, impose [Disadvantage](advantage.md) on an attack against your allies when you are within 1.5 m (5 ft). You must be able to see the attacker. |
 | [Psionic Backlash](https://bg3.wiki/wiki/Psionic_Backlash) | Reaction | When a nearby enemy casts a spell, you use your reaction to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) for every level of that spell. |
 | [Psionic Dominance](https://bg3.wiki/wiki/Psionic_Dominance) | Reaction | When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus), you can use your reaction to nullify the spell. |
 | [Psionic Visage](https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage_(condition)) |  | Summon 3 psychic copies of yourself to protect you. As long as one of those copies remain, you are [Immune](https://bg3.wiki/wiki/Immune) to Bludgeoning, Piercing and Slashing damage, but [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage. |
@@ -274,7 +274,7 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss) |  | Malus Thorm has made all his assistants cast [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) simultaneously. |
 | [War Caster: Opportunity Spell](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell) | Reaction | Cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a creature moving out of range. |
 | [War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) | Reaction + Channel Divinity Charge | Grant a nearby ally a +10 bonus to their [Attack Roll](attacks.md). |
-| [Warding Flare](https://bg3.wiki/wiki/Warding_Flare) | Reaction | Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss. |
+| [Warding Flare](https://bg3.wiki/wiki/Warding_Flare) | Reaction | Impose [Disadvantage](advantage.md) on an attacker, possibly causing their attack to miss. |
 | [Withering Cut](https://bg3.wiki/wiki/Withering_Cut) | Reaction | When you hit a creature with melee weapon, you can spend a reaction to deal additional Necrotic damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus). |
 | [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm) | Reaction | If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) that deals 2d8 [Lightning](../unsorted/lightning.md). |
 | [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm) | Reaction | If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder) that deals 2d8 [Thunder](https://bg3.wiki/wiki/Thunder). |

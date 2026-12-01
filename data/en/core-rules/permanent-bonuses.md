@@ -13,7 +13,7 @@ wiki_categories:
 
 # Permanent bonuses
 
-**Permanent bonuses** are special [conditions](conditions.md), character enhancements, or other abilities. With very rare exceptions, these bonuses remain with the character after [long resting](https://bg3.wiki/wiki/Long_rest). Some but not all remain even after [death](https://bg3.wiki/wiki/Dead_(condition)).
+**Permanent bonuses** are special [conditions](conditions.md), character enhancements, or other abilities. With very rare exceptions, these bonuses remain with the character after [long resting](https://bg3.wiki/wiki/Long_rest). Some but not all remain even after [death](../conditions/dead.md).
 
 There are many different permanent character enhancements or bonuses that can be obtained throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*. See below for details on these bonuses and how they can be obtained.
 
@@ -31,7 +31,7 @@ Defeat [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) during [Save Mayrina](
 
 ### Awakened
 
-[Awakened](https://bg3.wiki/wiki/Awakened) - use all illithid powers as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
+[Awakened](https://bg3.wiki/wiki/Awakened) - use all illithid powers as a [bonus action](resources.md).
 
 #### How to unlock
 
@@ -41,17 +41,17 @@ Failing any of the saving throws for the Zaith'isk inflicts stacking penalties t
 
 ### BOOOAL's Benediction
 
-[BOOOAL's Benediction](https://bg3.wiki/wiki/BOOOAL's_Benediction) - gain advantage on [attack rolls](attacks.md) against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) targets.
+[BOOOAL's Benediction](https://bg3.wiki/wiki/BOOOAL's_Benediction) - gain advantage on [attack rolls](attacks.md) against [Bleeding](../conditions/bleeding.md) targets.
 
 #### How to unlock
 
-Sacrifice a companion to [BOOOAL](https://bg3.wiki/wiki/BOOOAL) in [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove) ([hirelings](https://bg3.wiki/wiki/Hirelings) cannot be sacrificed). The effect is granted to all present party members, but is removed if all [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) in the Cove are killed.
+Sacrifice a companion to [BOOOAL](https://bg3.wiki/wiki/BOOOAL) in [The Festering Cove](../locations/the-festering-cove.md) ([hirelings](https://bg3.wiki/wiki/Hirelings) cannot be sacrificed). The effect is granted to all present party members, but is removed if all [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) in the Cove are killed.
 
 Alternatively, a party member can pickpocket the [Sickle of BOOOAL](https://bg3.wiki/wiki/Sickle_of_BOOOAL) from [Pooldripp](https://bg3.wiki/wiki/Pooldripp) while another is in the conversation. Then, the interacting party member can say they have a better offer when asked to be a sacrifice and pass a Persuasion check, *or* shake the Kuo-toa's faith in BOOOAL and then agree to BOOOAL's offer to become his Chosen.
 
 ### Brand of the Absolute
 
-[Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute) - allows the benefits from Absolute equipment and unlocks unique dialogue options when speaking to followers of the Absolute.
+[Brand of the Absolute](../features/passive/brand-of-the-absolute.md) - allows the benefits from Absolute equipment and unlocks unique dialogue options when speaking to followers of the Absolute.
 
 #### How to unlock
 
@@ -81,7 +81,7 @@ Find the unique [Scroll of Summon Quasit](https://bg3.wiki/wiki/Scroll_of_Summon
 
 #### How to unlock
 
-Pass one of two Charisma (Performance) checks while helping [Alfira](../creatures/alfira.md) with her song in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+Pass one of two Charisma (Performance) checks while helping [Alfira](../creatures/alfira.md) with her song in the [Emerald Grove](../locations/emerald-grove.md).
 
 As [Bards](../classes/bard.md) already have this proficiency, the meeting with Alfira provides no additional benefit to them.
 
@@ -189,7 +189,7 @@ Convince [Astarion](../creatures/astarion.md) to bite [Araj Oblodra](https://bg3
 
 #### How to unlock
 
-Only available while playing the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) Origin.
+Only available while playing the [Dark Urge](../characters/the-dark-urge-origin.md) Origin.
 
 Kill either [Isobel](https://bg3.wiki/wiki/Isobel_Thorm), their lover, or the companion with the highest approval toward them, as part of [The Urge](https://bg3.wiki/wiki/The_Urge) quest. Alternatively, it can be acquired alongside the one-time-use spell [Power Word Kill](../spells/level-9/power-word-kill.md) by agreeing to become [Bhaal's](https://bg3.wiki/wiki/Bhaal) Chosen after defeating [Orin](https://bg3.wiki/wiki/Orin) in Act Three.
 
@@ -225,7 +225,7 @@ Alternatively, [Gale](https://bg3.wiki/wiki/Gale) can get this permanent bonus t
 
 #### How to unlock
 
-Consume the [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole) offered by [the Emperor](https://bg3.wiki/wiki/The_Emperor).
+Consume the [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole) offered by [the Emperor](../creatures/the-emperor.md).
 
 ### Danse Macabre
 
@@ -263,7 +263,7 @@ The interacting character receives the [Patriar's Memory](https://bg3.wiki/wiki/
 
 [Regarding the Slayer](https://bg3.wiki/wiki/Regarding_the_Slayer) - gain advantage against Slayer abilities.
 
-When playing as the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) with the [Slayer](https://bg3.wiki/wiki/Slayer) form unlocked, it also grants the [Piercing Growl](https://bg3.wiki/wiki/Piercing_Growl) skill.
+When playing as the [Dark Urge](../characters/the-dark-urge-origin.md) with the [Slayer](https://bg3.wiki/wiki/Slayer) form unlocked, it also grants the [Piercing Growl](https://bg3.wiki/wiki/Piercing_Growl) skill.
 
 #### How to unlock
 
@@ -283,7 +283,7 @@ Prior to Patch 7, this effect was overwritten if the character was affected by [
 
 #### Astarion: Special interaction
 
-If Astarion is the one depicted as a statue, the Sweet Stone Features condition overrules the [Curse of the Sired](https://bg3.wiki/wiki/Curse_of_the_Sired) condition he otherwise acquires in [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace). The Curse of the Sired status gives Astarion disadvantage on all saving throws while in a place of trauma. With a statue of himself at camp, Astarion does not suffer that penalty and gets to keep the effect of the Sweet Stone Features condition instead, even while in the palace.
+If Astarion is the one depicted as a statue, the Sweet Stone Features condition overrules the [Curse of the Sired](https://bg3.wiki/wiki/Curse_of_the_Sired) condition he otherwise acquires in [Szarr Palace](../locations/szarr-palace.md). The Curse of the Sired status gives Astarion disadvantage on all saving throws while in a place of trauma. With a statue of himself at camp, Astarion does not suffer that penalty and gets to keep the effect of the Sweet Stone Features condition instead, even while in the palace.
 
 ### The Tharchiate Codex: Blessing
 
@@ -299,7 +299,7 @@ Read *The Tharchiate Codex* (found at the end of the Vault puzzle in [Ramazith's
 
 #### How to unlock
 
-Give the interacting party member's blood to [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in Act 2, then meet her again east of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) in Act 3 and help her again. She then gives a potion that grants this feature after it is consumed.
+Give the interacting party member's blood to [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in Act 2, then meet her again east of [The Blushing Mermaid](../locations/the-blushing-mermaid.md) in Act 3 and help her again. She then gives a potion that grants this feature after it is consumed.
 
 ### Vampire
 
@@ -319,7 +319,7 @@ Allow romanced Astarion to complete the ascension ritual and comply with the req
 
 Only available to Astarion (companion or origin).
 
-Defeat [Cazador](https://bg3.wiki/wiki/Cazador) without killing any of his [spawn](https://bg3.wiki/wiki/Vampire_spawn) (or at most one, in which case Cazador can take their place) while having [Astarion](../creatures/astarion.md) in your party. Afterward, allow Astarion to complete the ascension ritual.
+Defeat [Cazador](../creatures/cazador-szarr.md) without killing any of his [spawn](https://bg3.wiki/wiki/Vampire_spawn) (or at most one, in which case Cazador can take their place) while having [Astarion](../creatures/astarion.md) in your party. Afterward, allow Astarion to complete the ascension ritual.
 
 ## See Also
 

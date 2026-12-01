@@ -14,7 +14,7 @@ wiki_categories:
 
 # Charisma
 
-**Charisma** is an [ability score](../abilities.md) and the primary ability of [Bards](../../classes/bard.md), [Warlocks](../../classes/warlock.md), and [Sorcerers](../../classes/sorcerer.md). Charisma affects its related skills ([Deception](../skills/deception.md), [Intimidation](../skills/intimidation.md), [Performance](../skills/performance.md), [Persuasion](../skills/persuasion.md)) and improves spellcasting for Bards, [Paladins](../../classes/paladin.md), Warlocks and Sorcerers (better chance to hit enemies with spell attack rolls; increases the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of spells with [saving throws](https://bg3.wiki/wiki/Saving_throw)).
+**Charisma** is an [ability score](../abilities.md) and the primary ability of [Bards](../../classes/bard.md), [Warlocks](../../classes/warlock.md), and [Sorcerers](../../classes/sorcerer.md). Charisma affects its related skills ([Deception](../skills/deception.md), [Intimidation](../skills/intimidation.md), [Performance](../skills/performance.md), [Persuasion](../skills/persuasion.md)) and improves spellcasting for Bards, [Paladins](../../classes/paladin.md), Warlocks and Sorcerers (better chance to hit enemies with spell attack rolls; increases the [Difficulty Class](../dice-rolls.md) of spells with [saving throws](https://bg3.wiki/wiki/Saving_throw)).
 
 Increasing one's Charisma *Modifier* also improves the prices offered by Traders (by increasing the Persuasion skill bonus).
 
@@ -85,7 +85,7 @@ The following items grant [Advantage](../advantage.md) on Charisma saving throws
 - [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet) via [Semblance of Fey](https://bg3.wiki/wiki/Semblance_of_Fey)
 - [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) via [Githborn Psionic Resistance](https://bg3.wiki/wiki/Githborn_Psionic_Resistance) *(only if githyanki)*
 
-The following items grant [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma saving throws:
+The following items grant [Disadvantage](../advantage.md) on Charisma saving throws:
 
 - [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone)
 

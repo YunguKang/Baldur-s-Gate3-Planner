@@ -21,7 +21,7 @@ Every creature have assortment of properties that can be inspected by the player
 
 ### Race and creature type
 
-Every creature has a [race](https://bg3.wiki/wiki/Race) and a [creature type](https://bg3.wiki/wiki/Creature_type):
+Every creature has a [race](https://bg3.wiki/wiki/Race) and a [creature type](../lists/list-of-creature-types.md):
 
 - **Creature type**: All creatures are categorised as belonging to a creature type. A creature's type may affect how certain [conditions](conditions.md) or [spells](../spells/spells.md) affect them, and may give access to special [features](features.md).
 - **Race**
@@ -55,13 +55,13 @@ An [ability check](abilities.md) is d20 roll made when a creature attempts to pe
 
 Characters have a proficiency bonus, determined by their level, that they may add to any rolls involving tasks they are proficient with. Proficiency also enables a creature to use various [equipment](../equipment/equipment.md).
 
-Creatures usually gain proficiency from their [background](https://bg3.wiki/wiki/Background), class, but features, feats,
+Creatures usually gain proficiency from their [background](../backgrounds/backgrounds.md), class, but features, feats,
 
 ## Class
 
 > See also: [Classes](../classes/classes.md)
 
-Each time a playable character gains a level, they can take a [class](https://bg3.wiki/wiki/Class). Classes give creatures access to class features and actions.. A creature isn't limited to a single class, and can take levels in multiple classes.[1]
+Each time a playable character gains a level, they can take a [class](../classes/classes.md). Classes give creatures access to class features and actions.. A creature isn't limited to a single class, and can take levels in multiple classes.[1]
 
 Classes can also give access to [feats](../feats/feats.md) and spell.
 
@@ -91,4 +91,4 @@ Feats gained at various class levels, and give creatures access to special featu
 
 ## Notes and references
 
-1. ↑ Not available on [Explorer](https://bg3.wiki/wiki/Explorer) mode.
+1. ↑ Not available on [Explorer](difficulty.md) mode.

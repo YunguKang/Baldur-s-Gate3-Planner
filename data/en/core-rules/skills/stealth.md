@@ -15,7 +15,7 @@ wiki_categories:
 
 **Stealth** is a [Dexterity](../abilities/dexterity.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Dexterity Score, the more likely they will succeed on Stealth [Checks](https://bg3.wiki/wiki/Checks) to stay hidden from enemies or other NPCs.
+The higher a creature's Dexterity Score, the more likely they will succeed on Stealth [Checks](../abilities.md) to stay hidden from enemies or other NPCs.
 
 > “ Stay out of sight. Melt into the shadows. „
 
@@ -38,7 +38,7 @@ The following [races](../../races/races.md) are proficient in **Stealth**:
 The following [races](../../races/races.md) have [advantage](../advantage.md) in **Stealth**:
 
 - [Lightfoot Halfling](https://bg3.wiki/wiki/Lightfoot_Halfling)
-- [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome)
+- [Deep Gnome](../../races/gnome.md)
 
 The following classes can choose to select **Stealth** as a proficient skill at Level 1:
 
@@ -54,7 +54,7 @@ The following classes can choose to select **Stealth** as a proficient skill at 
 Stealth is used to remain undetected while using [Hide](../../features/actions/hide.md) within the line of sight of non-allied creatures. If a hiding character enters a non-allied creature's line of sight and is:
 
 - In a [Clear Area](https://bg3.wiki/wiki/Clear_Area) or within melee range, they are spotted immediately, without a Stealth check.
-- [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured), a Stealth check is made every turn, or every 6 seconds outside turn-based mode. The [DC](https://bg3.wiki/wiki/Difficulty_Class) is the other creature's [Passive Perception](https://bg3.wiki/wiki/Passive_Perception).
+- [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured), a Stealth check is made every turn, or every 6 seconds outside turn-based mode. The [DC](../dice-rolls.md) is the other creature's [Passive Perception](https://bg3.wiki/wiki/Passive_Perception).
 - [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured), a Stealth check is not made.
 - Note: Many creatures have a hidden 2 m (7 ft) [Darkvision](../../features/passive/darkvision.md) passive, and in this range it will be treated as below.
 
@@ -76,9 +76,9 @@ A character hiding outside all lines of sight is never spotted; Stealth checks a
 
 Stealth checks enable a character to remain undetected after making a ranged attack from outside the line of sight of enemies. This does *not* require [Hiding](../../features/actions/hide.md), although doing so provides [Advantage](../advantage.md) on the [attack roll](../attacks.md) and is therefore advisable anyway. Note that attacking immediately ends hiding, so undetected stealth attacks cannot be made while hiding within line of sight.
 
-Once the player character performs the attack, if they are not in the line of sight (aka 'vision cone') of the target or any non-allied creature who could witness the attack, the character then performs a *Stealth Check* as shown in the combat log. This happens regardless of whether the attack hits or misses. The Stealth check has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) by default and can be cancelled by having any source of [Advantage](../advantage.md) on the check.
+Once the player character performs the attack, if they are not in the line of sight (aka 'vision cone') of the target or any non-allied creature who could witness the attack, the character then performs a *Stealth Check* as shown in the combat log. This happens regardless of whether the attack hits or misses. The Stealth check has [Disadvantage](../advantage.md) by default and can be cancelled by having any source of [Advantage](../advantage.md) on the check.
 
-The [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) (DC) is determined by a [Perception](perception.md) check made by the target and / or witnesses, though this roll is not shown in the combat log; its result is merely shown as the DC of the subsequent Stealth check by the attacker. In other words, the attacker's Stealth [contests](https://bg3.wiki/wiki/Contest) the Perception of the target and / or witnesses. Due to a bug, the target of the attack also benefits from [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck) or [Reliable Talent](https://bg3.wiki/wiki/Reliable_Talent) on their Perception check along with the attacker on their Stealth check. These effects are of benefit to the attacker regardless of the bug due to the ability to avoid critical fails and accumulate more Stealth bonuses than the target's Perception bonuses.
+The [Difficulty Class](../dice-rolls.md) (DC) is determined by a [Perception](perception.md) check made by the target and / or witnesses, though this roll is not shown in the combat log; its result is merely shown as the DC of the subsequent Stealth check by the attacker. In other words, the attacker's Stealth [contests](../dice-rolls.md) the Perception of the target and / or witnesses. Due to a bug, the target of the attack also benefits from [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck) or [Reliable Talent](https://bg3.wiki/wiki/Reliable_Talent) on their Perception check along with the attacker on their Stealth check. These effects are of benefit to the attacker regardless of the bug due to the ability to avoid critical fails and accumulate more Stealth bonuses than the target's Perception bonuses.
 
 If the check succeeds, the attacker remains undetected and the target begins searching for the source of the attack. For five turns after a successful check, or 30 seconds if not in turn-based mode, the target will have [Advantage](../advantage.md) on any subsequent [Perception](perception.md) checks.
 
@@ -86,7 +86,7 @@ In what may be a bug, failing the check begins combat immediately, even if attac
 
 In what is very likely a bug, the raw result (before bonuses) of the Perception roll made by the target or witness often seems to equal the raw result of the subsequent Stealth check made by the attacker. This does not always happen, but happens much more frequently than would be expected by chance alone.
 
-- This counter-stochastic behaviour is difficult to isolate via in-game testing, since the Perception roll is invisible, and its result is only shown with modifiers already applied: as the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of the *Stealth Check* made by the attacker.
+- This counter-stochastic behaviour is difficult to isolate via in-game testing, since the Perception roll is invisible, and its result is only shown with modifiers already applied: as the [Difficulty Class](../dice-rolls.md) of the *Stealth Check* made by the attacker.
 - For example, when attacking [Helsik](https://bg3.wiki/wiki/Helsik) from outside her line of sight, the *Stealth Check* in the combat log will often display a Difficulty Class and raw d20 result (before bonuses) such as: 14 vs. 11, 15 vs. 12, 21 vs. 18, and so on. This is because Helsik has a +3 bonus on Perception rolls from Wisdom, meaning the raw d20 results for her Perception roll and the player's Stealth roll are *actually equal* in these examples.
 - At this time, this is presumed to be an intermittent bug which often causes the two d20 rolls to have the same result - a failure in the game's randomization logic.
 
@@ -94,7 +94,7 @@ Lines of sight of non-party creatures can be viewed by holding the **Show Sneak 
 
 ### Invisibility
 
-Stealth checks are used to maintain [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility_(condition)) when performing an action while under its effect. The [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) (DC) for this kind of check begins at 15, then becomes 17, then increases by 1 for each subsequent check.
+Stealth checks are used to maintain [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility_(condition)) when performing an action while under its effect. The [Difficulty Class](../dice-rolls.md) (DC) for this kind of check begins at 15, then becomes 17, then increases by 1 for each subsequent check.
 
 - Outside of [Honour](https://bg3.wiki/wiki/Honour) mode, the DC scales *linearly*: DC=15+(number of previous successful Stealth checks)
 - In Honour mode, the DC scales *quadratically*: DC=15+(number of previous successful Stealth checks)2
@@ -133,7 +133,7 @@ Actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) flag 
 
 #### Disadvantage on Skill Checks
 
-With the exception of the following items, all [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) and all variations of [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) and [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour) provide [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Stealth checks.
+With the exception of the following items, all [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) and all variations of [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) and [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour) provide [Disadvantage](../advantage.md) on Stealth checks.
 
 - [Armour of Agility](https://bg3.wiki/wiki/Armour_of_Agility)
 - [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
@@ -171,7 +171,7 @@ With the exception of the following items, all [Heavy Armour](https://bg3.wiki/w
 | [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | All ability checks |
 | [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
 | [Dark One's Own Luck](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | All ability checks once per short rest |
-| [Drunk](https://bg3.wiki/wiki/Drunk) | Disadvantage | All Dexterity ability checks |
+| [Drunk](../../conditions/drunk.md) | Disadvantage | All Dexterity ability checks |
 | [Jack of All Trades](../../features/passive/jack-of-all-trades.md) | Proficiency bonus/2 | All skills not proficient in |
 | [Off Balance](https://bg3.wiki/wiki/Off_Balance) | Disadvantage | All Dexterity ability checks |
 | [Remarkable Athlete: Proficiency](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | Proficiency bonus/2 | All Strength/Dexterity/Constitution skills not proficient in |

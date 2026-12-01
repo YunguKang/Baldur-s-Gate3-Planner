@@ -32,13 +32,13 @@ The bonus is applied to the following rolls:
 - Attack rolls made when casting spells.
 - [Saving throws](saving-throws.md) (e.g., Strength saves, Dexterity saves, etc.) that the creature is proficient in.
 
-Creatures with spellcasting proficiency also add the bonus to the saving throw [difficulty class](https://bg3.wiki/wiki/Difficulty_class) (DC) of spells they cast, for a total DC of:
+Creatures with spellcasting proficiency also add the bonus to the saving throw [difficulty class](dice-rolls.md) (DC) of spells they cast, for a total DC of:
 
 8 + spellcasting ability modifier + proficiency bonus
 
 ## Weapon proficiency
 
-A creature can be proficient in entire categories of [weapons](../equipment/weapons/weapons.md) (martial or simple), or it can be proficient in specific weapon types such as Longswords, Shortbows, etc. These proficiencies can be granted by the creature's [race](https://bg3.wiki/wiki/Race), [class](https://bg3.wiki/wiki/Class), or [feats](../feats/feats.md) chosen when leveling up, and even by some equipment.
+A creature can be proficient in entire categories of [weapons](../equipment/weapons/weapons.md) (martial or simple), or it can be proficient in specific weapon types such as Longswords, Shortbows, etc. These proficiencies can be granted by the creature's [race](https://bg3.wiki/wiki/Race), [class](../classes/classes.md), or [feats](../feats/feats.md) chosen when leveling up, and even by some equipment.
 
 When a creature is proficient in a wielded weapon, they add their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to [attack rolls](attacks.md) with that weapon. When the weapon is equipped in the main hand, it also enables special properties and actions of that weapon type, such as [Flourish](https://bg3.wiki/wiki/Flourish), [Lacerate](https://bg3.wiki/wiki/Lacerate), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike), [Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike), [Tenacity](https://bg3.wiki/wiki/Tenacity), and so on.
 
@@ -62,7 +62,7 @@ When a creature is proficient in a wielded weapon, they add their [proficiency b
 
 A creature may have proficiency in Light, Medium, or Heavy armour. A creature with Heavy armour proficiency also has proficiency in Light and Medium armour, and a creature with Medium armour proficiency also has proficiency in Light armour.
 
-A creature wearing armour it is not proficient with suffers [disadvantage](https://bg3.wiki/wiki/Disadvantage) on all of its [ability checks](abilities.md), saving throws, and attack rolls, and is prevented from casting spells.
+A creature wearing armour it is not proficient with suffers [disadvantage](advantage.md) on all of its [ability checks](abilities.md), saving throws, and attack rolls, and is prevented from casting spells.
 
 ## Shield proficiency
 
@@ -119,7 +119,7 @@ All creatures in Baldur’s Gate 3 have proficiency in spellcasting. This means 
 
 ## Saving throw proficiency
 
-Creatures with proficiency in an ability-based saving throw (Strength save, Dexterity save, etc.) add their proficiency bonus to the results of respective saving throws. Each [class](https://bg3.wiki/wiki/Class) provides proficiency in two types of saving throws, and there are some ways to get [additional saving throw proficiencies](../lists/list-of-features-and-items-that-affect-saving-throws.md).
+Creatures with proficiency in an ability-based saving throw (Strength save, Dexterity save, etc.) add their proficiency bonus to the results of respective saving throws. Each [class](../classes/classes.md) provides proficiency in two types of saving throws, and there are some ways to get [additional saving throw proficiencies](../lists/list-of-features-and-items-that-affect-saving-throws.md).
 
 | Class | [Strength](abilities/strength.md) | [Dexterity](abilities/dexterity.md) | [Constitution](abilities/constitution.md) | [Intelligence](abilities/intelligence.md) | [Wisdom](abilities/wisdom.md) | [Charisma](abilities/charisma.md) | Abilities |
 |---|---|---|---|---|---|---|---|
@@ -141,7 +141,7 @@ Creatures with proficiency in an ability-based saving throw (Strength save, Dext
 
 ## Skill proficiency
 
-A creature proficient in a skill adds its proficiency bonus to any ability checks that use the respective skill. [Backgrounds](https://bg3.wiki/wiki/Background), races, classes, and some class features can grant proficiency in specific skills.
+A creature proficient in a skill adds its proficiency bonus to any ability checks that use the respective skill. [Backgrounds](../backgrounds/backgrounds.md), races, classes, and some class features can grant proficiency in specific skills.
 
 ### Background skill proficiencies
 
@@ -209,7 +209,7 @@ A [Bard](../classes/bard.md) of the [College of Lore](https://bg3.wiki/wiki/Coll
 
 #### Warlock
 
-[Warlocks](../classes/warlock.md) can gain proficiency in [Deception](skills/deception.md) and [Persuasion](skills/persuasion.md) by selecting the **Beguiling Influence** [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) when leveling up.
+[Warlocks](../classes/warlock.md) can gain proficiency in [Deception](skills/deception.md) and [Persuasion](skills/persuasion.md) by selecting the **Beguiling Influence** [Eldritch Invocation](../features/other/eldritch-invocation.md) when leveling up.
 
 ### Expertise
 
@@ -233,7 +233,7 @@ Sources of expertise which *do not* require prior proficiency in the respective 
 
 [Instruments](https://bg3.wiki/wiki/Instruments) can be used to entertain and distract crowds. When a character proficient in an instrument [Performs](https://bg3.wiki/wiki/Perform), nearby people might approach and gather to listen. If they roll well on a [Performance](skills/performance.md) check, those gathered might toss gold to the performer as well.
 
-Proficiency with [Musical Instruments](../items/other/musical-instruments.md) is granted by taking one level in [bard](../classes/bard.md), taking the [Performer](https://bg3.wiki/wiki/Performer_(feat)) feat, or passing one of two [Performance](skills/performance.md) checks while helping [Alfira](../creatures/alfira.md) with her song in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+Proficiency with [Musical Instruments](../items/other/musical-instruments.md) is granted by taking one level in [bard](../classes/bard.md), taking the [Performer](https://bg3.wiki/wiki/Performer_(feat)) feat, or passing one of two [Performance](skills/performance.md) checks while helping [Alfira](../creatures/alfira.md) with her song in the [Emerald Grove](../locations/emerald-grove.md).
 
 ## Unused proficiencies
 

@@ -17,7 +17,7 @@ Transcribing scrolls is game mechanic which allows [wizard](../classes/wizard.md
 
 ## Overview
 
-[Wizards](../classes/wizard.md) who find a scroll for a spell may *permanently* transcribe (copy) it into their spellbook at the cost of consuming the scroll plus 50 gp per level of the spell.[1] Wizards (except for [Bladesingers](https://bg3.wiki/wiki/Bladesinger)) get a discount of 50% when transcribing spells from the [school of magic](https://bg3.wiki/wiki/School_of_magic) associated with their subclass. A wizard must have at least one spell slot of the same level as the spell to be able to transcribe it, meaning it is not possible to transcribe the scroll of a level 3 spell without first having a level 3 spell slot.
+[Wizards](../classes/wizard.md) who find a scroll for a spell may *permanently* transcribe (copy) it into their spellbook at the cost of consuming the scroll plus 50 gp per level of the spell.[1] Wizards (except for [Bladesingers](../classes/subclasses/bladesinging.md)) get a discount of 50% when transcribing spells from the [school of magic](https://bg3.wiki/wiki/School_of_magic) associated with their subclass. A wizard must have at least one spell slot of the same level as the spell to be able to transcribe it, meaning it is not possible to transcribe the scroll of a level 3 spell without first having a level 3 spell slot.
 
 ## Game mechanic
 
@@ -29,7 +29,7 @@ Spell transcribing may be done in one of two ways:
 ### Multiclassing
 
 - A [multiclassed](https://bg3.wiki/wiki/Multiclass) character can use any transcribed wizard spell with any of their own spell slots. However, transcribed spells must be prepared as wizard spells, and so are limited by the number of wizard spell preparation slots available. The quantity of these slots is determined by the sum of a character's wizard level and Intelligence modifier.[2]
-  - If a wizard tries to transcribe the scroll of a wizard spell with too high a level, "Learn Spell" is greyed out and says "Wizard level too low", however, this is not necessarily true. In fact, to transcribe a higher-level spell scroll, the [effective spellcaster level](https://bg3.wiki/wiki/Effective_spellcaster_level) of that character's spellcasting classes must be high enough to cast that spell. A character only needs one wizard level to transcribe any wizard spell contained on a scroll.[3] For example, a *wizard 1/bard 2* character has 2nd-level spell slots, and thus can transcribe the 2nd-level wizard spell [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts); although, in this case they would not be able to learn 2nd-level spells from either class during level up.
+  - If a wizard tries to transcribe the scroll of a wizard spell with too high a level, "Learn Spell" is greyed out and says "Wizard level too low", however, this is not necessarily true. In fact, to transcribe a higher-level spell scroll, the [effective spellcaster level](../spells/spells.md) of that character's spellcasting classes must be high enough to cast that spell. A character only needs one wizard level to transcribe any wizard spell contained on a scroll.[3] For example, a *wizard 1/bard 2* character has 2nd-level spell slots, and thus can transcribe the 2nd-level wizard spell [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts); although, in this case they would not be able to learn 2nd-level spells from either class during level up.
   - A character's effective spellcaster level is largely dependant on which of their [spellcaster](https://bg3.wiki/wiki/Spellcaster) classes are full-, half-, and one-third casters.
 - In the event of a [class change](https://bg3.wiki/wiki/Respec), if a character is no longer a wizard, they lose access to their transcribed spells. However, if the same character later takes at least 1 level in wizard, previously transcribed spells can be prepared again.
 
@@ -57,7 +57,7 @@ The following wizard spells do not have an acquirable scroll, and thus cannot be
 ### First Level
 
 - [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+- [Find Familiar](../spells/level-1/find-familiar.md)
 - [Longstrider](https://bg3.wiki/wiki/Longstrider)
 - [Shield](https://bg3.wiki/wiki/Shield_(spell))
 

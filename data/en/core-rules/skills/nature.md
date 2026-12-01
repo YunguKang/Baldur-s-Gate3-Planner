@@ -15,7 +15,7 @@ wiki_categories:
 
 **Nature** is an [Intelligence](../abilities/intelligence.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Intelligence Score, the more likely they will succeed on Nature [Checks](https://bg3.wiki/wiki/Checks) to recognize plants and natural creatures.
+The higher a creature's Intelligence Score, the more likely they will succeed on Nature [Checks](../abilities.md) to recognize plants and natural creatures.
 
 > “ Recognise plants and animals. Hug trees. „
 
@@ -33,7 +33,7 @@ The following classes can choose to select **Nature** as a proficient skill at L
 - [Ranger](../../classes/ranger.md)
 - [Warlock](../../classes/warlock.md)
 
-[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](https://bg3.wiki/wiki/Clerics) can choose to gain proficiency in Nature at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Nature, they gain [Expertise](https://bg3.wiki/wiki/Expertise) in the skill, allowing them to add *double* their proficiency bonus to Nature checks.
+[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](../../classes/cleric.md) can choose to gain proficiency in Nature at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Nature, they gain [Expertise](../proficiency.md) in the skill, allowing them to add *double* their proficiency bonus to Nature checks.
 
 [Nature](https://bg3.wiki/wiki/Nature_Domain) domain Clerics gain [Acolyte of Nature](https://bg3.wiki/wiki/Acolyte_of_Nature) which grants **Nature** proficiency.
 

@@ -19,7 +19,7 @@ wiki_categories:
 
 Features give [creatures](creatures.md) access to passive effects or actions. Features that come from [classes](../classes/classes.md) are called **class features**, whereas features that come from [race](https://bg3.wiki/wiki/Race) are called **racial features**.
 
-Many features are called class features despite not originating from a class. [Class actions](https://bg3.wiki/wiki/Class_actions) are a common example of this.[1]
+Many features are called class features despite not originating from a class. [Class actions](actions.md) are a common example of this.[1]
 
 ## See also
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 **Investigation** is an [Intelligence](../abilities/intelligence.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Intelligence Score, the more likely they will succeed Investigation [Checks](https://bg3.wiki/wiki/Checks) to uncover hidden clues or objects.
+The higher a creature's Intelligence Score, the more likely they will succeed Investigation [Checks](../abilities.md) to uncover hidden clues or objects.
 
 > “ Analyse clues. Solve mysteries. „
 
@@ -81,7 +81,7 @@ Raising or lowering [Intelligence](../abilities/intelligence.md) will also boost
 
 A character's response to successfully finding a hidden object, door, etc[1]:
 
-[Generic](https://bg3.wiki/wiki/Custom)
+[Generic](../../character-creation/origins.md)
 
 -
   - "Think I found something."

@@ -13,7 +13,7 @@ wiki_categories:
 
 # Point Buy
 
-**Point Buy** is the method used by Baldur's Gate 3 to determine a character's [Ability Scores](https://bg3.wiki/wiki/Character_Creation#Ability_scores) during [Character Creation](https://bg3.wiki/wiki/Character_Creation).
+**Point Buy** is the method used by Baldur's Gate 3 to determine a character's [Ability Scores](../character-creation/character-creation.md) during [Character Creation](../character-creation/character-creation.md).
 
 The rules of Point Buy when assigning Ability Scores are:
 

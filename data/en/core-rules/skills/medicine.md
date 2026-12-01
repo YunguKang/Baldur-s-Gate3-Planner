@@ -15,7 +15,7 @@ wiki_categories:
 
 **Medicine** is a [Wisdom](../abilities/wisdom.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Wisdom Score, the more likely they will succeed on Medicine [Checks](https://bg3.wiki/wiki/Checks) to diagnose diseases or recognize illnesses.
+The higher a creature's Wisdom Score, the more likely they will succeed on Medicine [Checks](../abilities.md) to diagnose diseases or recognize illnesses.
 
 > “ Recognise symptoms. Diagnose diseases. „
 
@@ -27,7 +27,7 @@ Characters who are **proficient** in Medicine can add their [Proficiency Bonus](
 
 The following backgrounds grant proficiency in **Medicine**:
 
-- [Haunted One](../../backgrounds/haunted-one.md) ([Dark Urge](https://bg3.wiki/wiki/Dark_Urge) only)
+- [Haunted One](../../backgrounds/haunted-one.md) ([Dark Urge](../../characters/the-dark-urge-origin.md) only)
 
 The following classes can choose to select **Medicine** as a proficient skill at Level 1:
 

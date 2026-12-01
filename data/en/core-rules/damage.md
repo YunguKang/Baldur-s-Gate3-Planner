@@ -15,7 +15,7 @@ wiki_categories:
 
 > For a comprehensive overview of the game's damage calculations, see [Damage mechanics](damage-mechanics.md).
 
-**Damage** is a number which represents how deadly a threat is. When a [creature](https://bg3.wiki/wiki/Creature) *takes damage*, their current [hit point](https://bg3.wiki/wiki/Hit_point) total is reduced by the amount specified.
+**Damage** is a number which represents how deadly a threat is. When a [creature](creatures.md) *takes damage*, their current [hit point](https://bg3.wiki/wiki/Hit_point) total is reduced by the amount specified.
 
 Damage is *dealt* with [attacks](attacks.md) and other harmful [actions](actions.md), as well as by a variety of [conditions](conditions.md).
 
@@ -23,7 +23,7 @@ Damage is *dealt* with [attacks](attacks.md) and other harmful [actions](actions
 
 > This section is an excerpt from [Dice rolls § Damage rolls](dice-rolls.md).[edit]
 
-The base damage dealt by a [weapon](https://bg3.wiki/wiki/Weapon), [spell](https://bg3.wiki/wiki/Spell), class [action](resources.md), or [condition](https://bg3.wiki/wiki/Condition) is usually determined by a damage roll. Damage rolls always have an associated [damage type](https://bg3.wiki/wiki/Damage_type) that is given in dice notation, e.g., 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) or 2d6 [Fire](../unsorted/fire.md).
+The base damage dealt by a [weapon](https://bg3.wiki/wiki/Weapon), [spell](https://bg3.wiki/wiki/Spell), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) or 2d6 [Fire](../unsorted/fire.md).
 
 ### Damage modifiers
 
@@ -53,7 +53,7 @@ Attack rolls are always made using an associated ability:
 - Unarmed attacks, melee weapon attacks, and thrown weapon attacks generally add the attacking creature's [Strength](abilities/strength.md) modifier.
 - Attacks made with ranged weapons add the creature's [Dexterity](abilities/dexterity.md) modifier.
 - Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), add either the attacker's Strength or Dexterity modifier, whichever is higher.
-- Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](https://bg3.wiki/wiki/Class).
+- Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](../classes/classes.md).
 
 Spell attacks, unarmed attacks, and attacks with weapons that the attacker is proficient with also add their [proficiency](proficiency.md) bonus. Certain attacks add extra modifiers as well:
 
@@ -62,7 +62,7 @@ Spell attacks, unarmed attacks, and attacks with weapons that the attacker is pr
 
 Attack rolls are also modified by:
 
-- [Class](https://bg3.wiki/wiki/Class) [Features](features.md) - e.g., [Archery](https://bg3.wiki/wiki/Archery)
+- [Class](../classes/classes.md) [Features](features.md) - e.g., [Archery](https://bg3.wiki/wiki/Archery)
 - [Coatings](../items/consumables/coatings.md) - e.g., [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
 - [Conditions](conditions.md) - e.g., [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
 - [Feats](../feats/feats.md) - e.g., [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter)
@@ -81,7 +81,7 @@ When a creature rolls a natural 20 on an attack roll, the attack is a critical h
 
 Modifiers and flat bonuses (i.e., any bonus that does not involve dice) – including the creature's relevant ability score modifier – are not doubled.
 
-Some feats, class features, and items [reduce the critical hit threshold](https://bg3.wiki/wiki/Critical_Hit_threshold_reduction) by 1, allowing attack rolls to land critical hits by rolling either 19 or 20. Multiple sources of this effect stack, allowing the critical hit threshold to go below 19.
+Some feats, class features, and items [reduce the critical hit threshold](critical-hit.md) by 1, allowing attack rolls to land critical hits by rolling either 19 or 20. Multiple sources of this effect stack, allowing the critical hit threshold to go below 19.
 
 If an [adamantine](https://bg3.wiki/wiki/Adamantine) weapon strikes an object, the hit is always critical.
 

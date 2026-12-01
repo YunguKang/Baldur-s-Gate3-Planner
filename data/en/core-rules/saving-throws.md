@@ -14,7 +14,7 @@ wiki_categories:
 
 # Saving throws
 
-**Saving throws** are automatic dice rolls representing a creature’s attempt to “**save**” themselves from harm. They are provoked by [spells](../spells/spells.md), the hostile actions (other than [attacks](attacks.md)) of other creatures, or hazards like [traps](https://bg3.wiki/wiki/Traps) and [surfaces](https://bg3.wiki/wiki/Surface). Saves are always associated with a specific [ability](abilities.md) (except for death saving throws), and are always rolled against a target [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) (DC), both determined by the triggering effect. When successful, they reduce or prevent harmful effects.
+**Saving throws** are automatic dice rolls representing a creature’s attempt to “**save**” themselves from harm. They are provoked by [spells](../spells/spells.md), the hostile actions (other than [attacks](attacks.md)) of other creatures, or hazards like [traps](https://bg3.wiki/wiki/Traps) and [surfaces](https://bg3.wiki/wiki/Surface). Saves are always associated with a specific [ability](abilities.md) (except for death saving throws), and are always rolled against a target [Difficulty Class](dice-rolls.md) (DC), both determined by the triggering effect. When successful, they reduce or prevent harmful effects.
 
 ## Overview
 
@@ -42,7 +42,7 @@ A [number of features](../lists/list-of-features-and-items-that-affect-saving-th
 
 Each class grants proficiency in saving throws with two abilities. Though when multiclassing, only the first class taken grants saving throw proficiencies (unless they come from a separate feature, like [Iron Mind](../features/passive/iron-mind.md)). An additional save proficiency can be gained by taking the [Resilient](https://bg3.wiki/wiki/Resilient) feat.
 
-| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](https://bg3.wiki/wiki/DEX) | [CON](https://bg3.wiki/wiki/CON) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](https://bg3.wiki/wiki/CHA) |
+| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](abilities/dexterity.md) | [CON](abilities/constitution.md) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](abilities/charisma.md) |
 |---|---|---|---|---|---|---|
 | [Barbarian](../classes/barbarian.md) | ✓ |  | ✓ |  |  |  |
 | [Bard](../classes/bard.md) |  | ✓ |  |  |  | ✓ |
@@ -89,7 +89,7 @@ Different mechanics calculate save DC differently:*[See: Bugs]*
 
 Death saving throws are a special type of saving throw made by playable characters after they have been [Downed](../conditions/downed.md). Death saves are made once per turn while the character remains Downed. Death saves are always DC 10. If a Downed character receives damage from any source that is not a critical hit, they automatically fail one death saving throw. A critical hit against a Downed character results in 2 failed saves. Melee attacks against a Downed target are always classified as critical hits.
 
-Playable characters [die](https://bg3.wiki/wiki/Dead) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
+Playable characters [die](../conditions/dead.md) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
 
 Death saving throws are not associated with an ability score and so do not get any ability score modifiers, nor do they benefit from a proficiency bonus. They only benefit from bonuses which apply to all saving throws (such as [Bless](https://bg3.wiki/wiki/Bless)) or specifically to death saves (such as from the [Family Ring](https://bg3.wiki/wiki/Family_Ring)).
 
@@ -98,7 +98,7 @@ Death saving throws are not associated with an ability score and so do not get a
 - Charisma saving throws
 - [Concentration saving throws](concentration.md)
 - Constitution saving throws
-- [Death saving throws](https://bg3.wiki/wiki/Death_Saving_Throw)
+- [Death saving throws](death-saving-throw.md)
 - Dexterity saving throws
 - Intelligence saving throws
 - Strength saving throws

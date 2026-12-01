@@ -13,13 +13,13 @@ wiki_categories:
 
 # Death saving throw
 
-A **death saving throw** is a special type of [saving throw](https://bg3.wiki/wiki/Saving_throw) that a [Downed](../conditions/downed.md) creature must make to avoid dying. Typically, death saving throws are only performed by player characters, [companions](https://bg3.wiki/wiki/Companion), and certain notable [non-player characters](https://bg3.wiki/wiki/Non-Player_Characters). Most enemy creatures simply die when reduced to 0 [hit points](hit-points.md) from [damage](damage.md) that is not [non-lethal](https://bg3.wiki/wiki/Non-Lethal_Damage).
+A **death saving throw** is a special type of [saving throw](https://bg3.wiki/wiki/Saving_throw) that a [Downed](../conditions/downed.md) creature must make to avoid dying. Typically, death saving throws are only performed by player characters, [companions](../characters/companions.md), and certain notable [non-player characters](https://bg3.wiki/wiki/Non-Player_Characters). Most enemy creatures simply die when reduced to 0 [hit points](hit-points.md) from [damage](damage.md) that is not [non-lethal](https://bg3.wiki/wiki/Non-Lethal_Damage).
 
 ## Rolling death saving throws
 
 When an eligible creature is reduced to 0 [hit points](hit-points.md), they fall unconscious and become downed. While downed, the creature must use their full turn to roll one death saving throw per round.
 
-The die rolled is a d20 and the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of the roll is 10. A roll of 9 or lower results in one failed save, and 10 or higher results in one successful save. A "critical failure", a roll of 1, results in failure regardless of the modifiers to the roll.
+The die rolled is a d20 and the [Difficulty Class](dice-rolls.md) of the roll is 10. A roll of 9 or lower results in one failed save, and 10 or higher results in one successful save. A "critical failure", a roll of 1, results in failure regardless of the modifiers to the roll.
 
 - Bonuses to saving throws from conditions (e.g. [Bless](https://bg3.wiki/wiki/Bless) or [Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection)) and bonuses from items that specifically add to death saving throw (e.g. [Family Ring](https://bg3.wiki/wiki/Family_Ring)) are added to this roll.
 - [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is *not* added to the roll, as characters cannot be proficient in death saving throws.
@@ -44,7 +44,7 @@ A critical hit against a Downed target results in 2 failed saves. Further, melee
 
 ## Reviving the dead
 
-[Dead](https://bg3.wiki/wiki/Dead) creatures cannot be healed by normal means, but dead player characters and companions can be resurrected with powerful magic including:
+[Dead](../conditions/dead.md) creatures cannot be healed by normal means, but dead player characters and companions can be resurrected with powerful magic including:
 
 - [Revivify](../spells/level-3/revivify.md)
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)

@@ -67,7 +67,7 @@ For example, a detected [Vent](https://bg3.wiki/wiki/Vent) that continuously emi
 
 ## Related features
 
-- [Dungeon Delver](https://bg3.wiki/wiki/Dungeon_Delver) feat which has two components:
+- [Dungeon Delver](../feats/feats.md) feat which has two components:
   - [Dungeon Delver: Perception](https://bg3.wiki/wiki/Dungeon_Delver:_Perception) grants [Advantage](advantage.md) on [Perception](skills/perception.md) checks to detect traps
   - [Dungeon Delver: Resist Traps](https://bg3.wiki/wiki/Dungeon_Delver:_Resist_Traps) grants [Advantage](advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against traps and halves their damage.
 
@@ -84,10 +84,10 @@ This section contains a list of all known traps throughout Baldur's Gate 3.
 | [Gargoyle Statue](https://bg3.wiki/wiki/Gargoyle_Statue) | 10+ | Common | Attacks creatures that enter its area. | - |
 | [Marble Plate](https://bg3.wiki/wiki/Marble_Plate) | 10+ | Common | Trigger mechanism that activates one or more connected traps or environmental mechanisms. | - |
 | [Trapped Object](https://bg3.wiki/wiki/Trapped_Object) | 10+ | Common | Activating the object triggers its associated spell or hazard. Some trapped containers can be destroyed along with their contents. | Examples include trapped chest, door, bookshelf and other objects |
-| [Peculiar Flower](https://bg3.wiki/wiki/Peculiar_Flower) | 10 | [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) / [Putrid Bog](https://bg3.wiki/wiki/Putrid_Bog) <br> [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) | Explodes when triggered, forming part of a trap system with nearby Gas Vents. | - |
+| [Peculiar Flower](https://bg3.wiki/wiki/Peculiar_Flower) | 10 | [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) / [Putrid Bog](https://bg3.wiki/wiki/Putrid_Bog) <br> [Blushing Mermaid](../locations/the-blushing-mermaid.md) | Explodes when triggered, forming part of a trap system with nearby Gas Vents. | - |
 | [Proximity Explosive](https://bg3.wiki/wiki/Proximity_Explosive) | 10 | [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout) | Explodes when approached or otherwise triggered. | - |
 | [Repulsion Mine](https://bg3.wiki/wiki/Repulsion_Mine) | 10 | [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) <br> [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek) | Emits a psychic blast that pushes nearby creatures away. | - |
-| [Teleporting Trap](https://bg3.wiki/wiki/Teleporting_Trap) | - | [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek) <br> [Counting House](https://bg3.wiki/wiki/Counting_House) | Teleports the triggering creature to a predetermined location. | Cannot be destroyed or disarmed. |
+| [Teleporting Trap](https://bg3.wiki/wiki/Teleporting_Trap) | - | [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek) <br> [Counting House](../locations/the-counting-house.md) | Teleports the triggering creature to a predetermined location. | Cannot be destroyed or disarmed. |
 | [Gas Pit](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek#Hatchery) | - | [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek#Hatchery) | A pit which releases [Strange Gas](https://bg3.wiki/wiki/Strange_Gas) into the area. | - |
 | [Dawnbreaker](https://bg3.wiki/wiki/Dawnbreaker) | 14 | [Secret Chamber](https://bg3.wiki/wiki/Secret_Chamber) | Emits a radiant attack that deals 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage and can [Knock Prone](../conditions/prone.md) and push creatures. | - |
 | [Selûnite Outpost statue](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) | - | [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) | Fires radiant blasts at creatures approaching the portcullis while powered by the [Moonstone](https://bg3.wiki/wiki/Moonstone). | - |
@@ -95,7 +95,7 @@ This section contains a list of all known traps throughout Baldur's Gate 3.
 | [Trapped Beacon](https://bg3.wiki/wiki/Trapped_Beacon) | 15 | [Grymforge](https://bg3.wiki/wiki/Grymforge) | Projects a damaging attack across its firing line when triggered. | - |
 | [Spike Trap](https://bg3.wiki/wiki/Sunlit_Wetlands#Spike_traps) | 10 | [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) / [Putrid Bog](https://bg3.wiki/wiki/Putrid_Bog) | Damages creatures entering the trapped area while submerged. | Nearby barbed bulrush cause a similar effect |
 | [Boulder Trap](https://bg3.wiki/wiki/The_Risen_Road#Trapped_in_cave) | - | [Risen Road](https://bg3.wiki/wiki/Risen_Road) | Releases a large boulder that rolls through the trapped area, damaging creatures in its path. | - |
-| [Alarm Machine](https://bg3.wiki/wiki/Alarm_Machine) | 15 | [Counting House](https://bg3.wiki/wiki/Counting_House) <br> [Counting House](https://bg3.wiki/wiki/Counting_House) docks | Activates an alarm when triggered, alerting nearby creatures or guards. | - |
+| [Alarm Machine](https://bg3.wiki/wiki/Alarm_Machine) | 15 | [Counting House](../locations/the-counting-house.md) <br> [Counting House](../locations/the-counting-house.md) docks | Activates an alarm when triggered, alerting nearby creatures or guards. | - |
 | [Aspect of Athkatla](https://bg3.wiki/wiki/Aspect_of_Athkatla) | - | [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith's_Tower) | Casts [Disintegrate](https://bg3.wiki/wiki/Disintegrate) when its associated defensive mechanism is unsuccessfully disabled. | - |
 | [Grenade Impeller](https://bg3.wiki/wiki/Grenade_Impeller) | 10[*verify*] | [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) | Launches grenades as part of the fortress's defensive mechanisms. | - |
 | [Incineration Caster](https://bg3.wiki/wiki/Incineration_Caster) | 10[*verify*] | [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) | Projects a powerful fire attack as part of the fortress's defensive mechanisms. | - |

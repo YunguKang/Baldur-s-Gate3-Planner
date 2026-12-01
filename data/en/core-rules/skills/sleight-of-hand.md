@@ -90,7 +90,7 @@ The following classes can choose to select Sleight of Hand as a proficient skill
 | [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | All ability checks |
 | [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
 | [Dark One's Own Luck](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | All ability checks once per short rest |
-| [Drunk](https://bg3.wiki/wiki/Drunk) | Disadvantage | All Dexterity ability checks |
+| [Drunk](../../conditions/drunk.md) | Disadvantage | All Dexterity ability checks |
 | [Jack of All Trades](../../features/passive/jack-of-all-trades.md) | Proficiency bonus/2 | All skills not proficient in |
 | [Off Balance](https://bg3.wiki/wiki/Off_Balance) | Disadvantage | All Dexterity ability checks |
 | [Remarkable Athlete: Proficiency](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | Proficiency bonus/2 | All Strength/Dexterity/Constitution skills not proficient in |

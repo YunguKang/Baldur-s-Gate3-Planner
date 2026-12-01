@@ -73,4 +73,4 @@ Reactions are a form of action that can be taken by creatures as a response to c
 2. ↑ Certain [feats](../feats/feats.md), passives, and items prevent surprise.
 3. ↑ [Certain combat encounters](https://bg3.wiki/wiki/Surprise_(game_mechanic)#List_of_encounters_with_surprised_participants) are rigged to always Surprise either the player's party or the enemy party when the proper conditions are met.
 4. ↑ While surprised creatures are unable to take actions, some can warn nearby allies, preventing them from becoming surprised too.
-5. ↑ [Movement speed](resources.md) can be modified by a wide variety of circumstances such as [areas](areas.md), [class](https://bg3.wiki/wiki/Class) features, [feats](../feats/feats.md), [items](https://bg3.wiki/wiki/List_of_magic_items), [races](https://bg3.wiki/wiki/Race), and [spells](../spells/spells.md).
+5. ↑ [Movement speed](resources.md) can be modified by a wide variety of circumstances such as [areas](areas.md), [class](../classes/classes.md) features, [feats](../feats/feats.md), [items](https://bg3.wiki/wiki/List_of_magic_items), [races](https://bg3.wiki/wiki/Race), and [spells](../spells/spells.md).

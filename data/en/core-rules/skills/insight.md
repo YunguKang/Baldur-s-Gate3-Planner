@@ -15,7 +15,7 @@ wiki_categories:
 
 **Insight** is a [Wisdom](../abilities/wisdom.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Wisdom Score, the more likely they are to succeed on Insight [Checks](https://bg3.wiki/wiki/Checks) to detect lies and read people's body language.
+The higher a creature's Wisdom Score, the more likely they are to succeed on Insight [Checks](../abilities.md) to detect lies and read people's body language.
 
 > “ Read people and situations. Detect lies. „
 

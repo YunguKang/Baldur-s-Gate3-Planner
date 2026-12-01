@@ -28,7 +28,7 @@ Ability scores are bought with points during [character creation](../character-c
 
 ### Ability score modifiers
 
-Each ability has an ability score modifier, derived from its ability score. Ability score modifiers are added to nearly all ability checks, [saving throws](saving-throws.md), and [attacks](attacks.md) a creature makes associated with that ability, as well as to the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) (DC) of any spells they cast.
+Each ability has an ability score modifier, derived from its ability score. Ability score modifiers are added to nearly all ability checks, [saving throws](saving-throws.md), and [attacks](attacks.md) a creature makes associated with that ability, as well as to the [Difficulty Class](dice-rolls.md) (DC) of any spells they cast.
 
 Creatures also add an ability score modifier to some [damage rolls](damage.md) they make. Some [features](features.md) allow creatures to add additional or alternative ability score modifiers to specific rolls. Creatures add their dexterity modifier to [initiative rolls](initiative.md)
 
@@ -69,9 +69,9 @@ Characters add their proficiency bonus to any ability checks they make using ski
 | **[Strength](abilities/strength.md)** | • [Athletics](skills/athletics.md) |
 | **[Wisdom](abilities/wisdom.md)** | • [Animal Handling](skills/animal-handling.md)<br>• [Insight](skills/insight.md)<br>• [Medicine](skills/medicine.md)<br>• [Perception](skills/perception.md)<br>• [Survival](skills/survival.md) |
 
-Custom characters gain proficiency in two skills based on their chosen [background](https://bg3.wiki/wiki/Background) during character creation, with [origin](https://bg3.wiki/wiki/Origin) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](https://bg3.wiki/wiki/Class) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
+Custom characters gain proficiency in two skills based on their chosen [background](../backgrounds/backgrounds.md) during character creation, with [origin](https://bg3.wiki/wiki/Origin) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](../classes/classes.md) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
 
-Additionally, some [races](../races/races.md), subclasses, and [feats](../feats/feats.md) also grant proficiency in specific skills, and [bards](https://bg3.wiki/wiki/Bards) receive the class feature [Jack of All Trades](../features/passive/jack-of-all-trades.md) at level 2, allowing them to add half their proficiency bonus (rounded down) to ability checks they make using skills they *are not* proficient in.
+Additionally, some [races](../races/races.md), subclasses, and [feats](../feats/feats.md) also grant proficiency in specific skills, and [bards](../classes/bard.md) receive the class feature [Jack of All Trades](../features/passive/jack-of-all-trades.md) at level 2, allowing them to add half their proficiency bonus (rounded down) to ability checks they make using skills they *are not* proficient in.
 
 Proficiency does not stack – there is no benefit to having multiple sources of proficiency for a skill.
 
@@ -96,7 +96,7 @@ Sources of expertise that do not require prior proficiency in the respective ski
 - **Automatic rolls**: Some ability checks are automatic. For example, when a creature approaches a trap, a [Perception](skills/perception.md) check is rolled to determine whether they notice it. Perception is a Wisdom skill, so the creature adds their Wisdom modifier and, if proficient in Perception, their proficiency bonus to the ability check.
 - **During dialogue**: Ability checks are also common during dialogue, where some responses require an ability check to determine the outcome. Examples include using Charisma skills like [Persuasion](skills/persuasion.md), [Deception](skills/deception.md), or [Intimidation](skills/intimidation.md) to influence others, or Intelligence skills like [Arcana](skills/arcana.md), [History](skills/history.md), or [Religion](skills/religion.md) to determine or remember facts. Before these checks, a button labelled "Add Bonus" appears along the bottom of the screen,[3] allowing the player character and other party members to use certain spells and / or items to grant bonuses to the check. This is also possible when making ability checks while interacting with objects, such as when disarming traps or picking locks.
 - **Contests**
-  - A contest is a situation in which two creatures both make a roll, and the one with the better roll wins. One could also say that one creature makes a roll to determine the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) for the other creature's roll. An example is attacking while [hidden](../features/actions/hide.md), in which case the target rolls Perception and the attacker rolls Stealth to contest it.
+  - A contest is a situation in which two creatures both make a roll, and the one with the better roll wins. One could also say that one creature makes a roll to determine the [Difficulty Class](dice-rolls.md) for the other creature's roll. An example is attacking while [hidden](../features/actions/hide.md), in which case the target rolls Perception and the attacker rolls Stealth to contest it.
   - This may also involve a [passive check](https://bg3.wiki/wiki/Passive_check) instead of an active roll. For example, a hiding player character in the line of sight of a non-allied creature must make a Stealth check contesting the other creature's passive Perception score. Another example is attempting to [Shove](../features/actions/shove.md) or [Throw](../features/actions/throw.md) a creature, in which case the creature making the attempt rolls an [Athletics](skills/athletics.md) check, which contests the other creature's passive Athletics or [Acrobatics](skills/acrobatics.md) score (whichever is higher).
 
 #### Frequency of checks
@@ -125,7 +125,7 @@ A [number of features](../lists/list-of-features-and-items-that-affect-saving-th
 
 Each class grants proficiency in saving throws with two abilities. Though when multiclassing, only the first class taken grants saving throw proficiencies (unless they come from a separate feature, like [Iron Mind](../features/passive/iron-mind.md)). An additional save proficiency can be gained by taking the [Resilient](https://bg3.wiki/wiki/Resilient) feat.
 
-| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](https://bg3.wiki/wiki/DEX) | [CON](https://bg3.wiki/wiki/CON) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](https://bg3.wiki/wiki/CHA) |
+| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](abilities/dexterity.md) | [CON](abilities/constitution.md) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](abilities/charisma.md) |
 |---|---|---|---|---|---|---|
 | [Barbarian](../classes/barbarian.md) | ✓ |  | ✓ |  |  |  |
 | [Bard](../classes/bard.md) |  | ✓ |  |  |  | ✓ |
@@ -172,7 +172,7 @@ Different mechanics calculate save DC differently:*[See: Bugs]*
 
 Death saving throws are a special type of saving throw made by playable characters after they have been [Downed](../conditions/downed.md). Death saves are made once per turn while the character remains Downed. Death saves are always DC 10. If a Downed character receives damage from any source that is not a critical hit, they automatically fail one death saving throw. A critical hit against a Downed character results in 2 failed saves. Melee attacks against a Downed target are always classified as critical hits.
 
-Playable characters [die](https://bg3.wiki/wiki/Dead) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
+Playable characters [die](../conditions/dead.md) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
 
 Death saving throws are not associated with an ability score and so do not get any ability score modifiers, nor do they benefit from a proficiency bonus. They only benefit from bonuses which apply to all saving throws (such as [Bless](https://bg3.wiki/wiki/Bless)) or specifically to death saves (such as from the [Family Ring](https://bg3.wiki/wiki/Family_Ring)).
 
@@ -190,7 +190,7 @@ Spells from sources other than class instead use the spellcasting ability of the
 
 ## Interactions with classes
 
-Each [class](https://bg3.wiki/wiki/Class) has designated primary and secondary abilities. While these designations have no particular mechanical significance, they are mentioned in character creation, and serve as recommendations for players unfamiliar with the rules of the game. Classes do, however, frequently have features that rely on these abilities.
+Each [class](../classes/classes.md) has designated primary and secondary abilities. While these designations have no particular mechanical significance, they are mentioned in character creation, and serve as recommendations for players unfamiliar with the rules of the game. Classes do, however, frequently have features that rely on these abilities.
 
 ## Overview of abilities and skills
 
@@ -317,7 +317,7 @@ Charisma represents a creature's ability to exert their will when interacting wi
 
 #### Charisma saves
 
-Charisma saves are rare, generally found only on effects which inflict the [Banished](https://bg3.wiki/wiki/Banished) condition or given as class-based alternatives to sorcerers, warlocks, or bards on Wisdom or Intelligence saves found in dialogue, such as when reading the [Necromancy of Thay](../items/books/necromancy-of-thay.md).
+Charisma saves are rare, generally found only on effects which inflict the [Banished](../conditions/banished.md) condition or given as class-based alternatives to sorcerers, warlocks, or bards on Wisdom or Intelligence saves found in dialogue, such as when reading the [Necromancy of Thay](../items/books/necromancy-of-thay.md).
 
 ## Improving or reducing ability scores
 
@@ -368,7 +368,7 @@ Ability scores of player characters are calculated by applying all effects in th
   - If the ability score calculated so far is greater than or equal to an increase's maximum, then that increase is not applied.
   - If the ability score calculated so far is less than an increase's maximum, but applying the full increase would bring the ability score above that maximum, then the increase is partially applied by increasing the ability score an amount that brings it to that maximum.
   - The feats whose increases are are applied at this stage are:[11]*[See: Bugs]*
-    - [Durable](https://bg3.wiki/wiki/Durable_(Feat))
+    - [Durable](../feats/feats.md)
     - [Heavily Armoured](https://bg3.wiki/wiki/Heavily_Armoured_(Feat))
     - [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master_(Feat))
     - [Resilient](https://bg3.wiki/wiki/Resilient)
@@ -403,7 +403,7 @@ The character's total and final Strength score is 21.
 ## Bugs
 
 - The [Actor](../feats/feats.md) feat's description states it can only increase Charisma up to a maximum of 20, but it actually has no maximum.
-- The ability score increases from the [Durable](https://bg3.wiki/wiki/Durable_(Feat)), [Heavily Armoured](https://bg3.wiki/wiki/Heavily_Armoured_(Feat)), [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master_(Feat)), and [Resilient](https://bg3.wiki/wiki/Resilient) feats behave differently from most increases granted by feats.[13]
+- The ability score increases from the [Durable](../feats/feats.md), [Heavily Armoured](https://bg3.wiki/wiki/Heavily_Armoured_(Feat)), [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master_(Feat)), and [Resilient](https://bg3.wiki/wiki/Resilient) feats behave differently from most increases granted by feats.[13]
   - They can apply while shapeshifted, even when that shapeshift changes the relevant ability score. This happens if and only if the increase would apply while not shapeshifted. It also happens regardless of whether the actual ability score calculated at that point is already above 20.
   - Due to the late stage at which they are applied when calculating the score:
     - They can be replaced by ability score increases with no maximum, instead of always summing with them.
@@ -416,7 +416,7 @@ The character's total and final Strength score is 21.
 2. ↑ These rolls are often referred to as "skill checks" by the community, although they are not referred to as such in-game.
 3. ↑ Certain story events do not allow adding bonuses in this way, such as some checks to resist the [Dark Urge](../characters/the-dark-urge-origin.md).
 4. ↑ The primary ability of caster classes always corresponds to their spellcasting ability, with the exception of Rangers and classes that gain spellcasting via a subclass class feature.
-5. ↑ Racial spells may use their own designated ability. For example, the [cantrip](https://bg3.wiki/wiki/Cantrip) granted during character creation by the [elf](../races/elf.md) and [half-elf](https://bg3.wiki/wiki/Half-elf) races always uses Intelligence, regardless of a character's class.
+5. ↑ Racial spells may use their own designated ability. For example, the [cantrip](../spells/lists/list-of-cantrips.md) granted during character creation by the [elf](../races/elf.md) and [half-elf](../races/half-elf.md) races always uses Intelligence, regardless of a character's class.
 6. ↑ 6.0 6.1 The [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss) can both permanently increase and temporarily decrease ability scores.
 7. ↑ 7.0 7.1 When a character is recruited into the party, their ability scores may change to different values compared to when they were non-player-controlled.
 8. ↑ 8.0 8.1 Tooltips include these ability score increases in a single "from Class" line.

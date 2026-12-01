@@ -32,7 +32,7 @@ A creature lacking a source of Darkvision still has a "minimum detection range" 
 
 ## Impact on combat
 
-When a creature has Darkvision, the game effectively alters the [obscurity level](obscurity.md) of other creatures for that creature, provided that the other creature is within `DarkvisionRangeMin`. This affects [stealth](skills/stealth.md), and can also add a source of [Advantage](advantage.md) or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks:
+When a creature has Darkvision, the game effectively alters the [obscurity level](obscurity.md) of other creatures for that creature, provided that the other creature is within `DarkvisionRangeMin`. This affects [stealth](skills/stealth.md), and can also add a source of [Advantage](advantage.md) or [Disadvantage](advantage.md) on attacks:
 
 - *Attacking from Shadows:* If the attacker has Darkvision and the target does not, and the attacker is [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured), this counts as a source of advantage for the attacker. This also works if the attacker has a longer Darkvision range than the target, and is far enough to be outside the target's Darkvision range, but close enough that the target is within the attacker's Darkvision range.[*verify*]
 - *Too Dark:* If a character lacks Darkvision, or the target is beyond their Darkvision range, and the target is Heavily Obscured, this counts as a source of disadvantage.
@@ -45,7 +45,7 @@ The following table shows the Darkvision range granted by a creature's race.
 |---|---|---|
 | [Dragonborn](../races/dragonborn.md), [Githyanki](../races/githyanki.md), [Halfling](../races/halfling.md), [Human](../races/human.md) | Effectively 2 m (7 ft) | Though these races don't have Darkvision, melee range always counts as visible. |
 | [Dwarf](../races/dwarf.md), [Elf](../races/elf.md), [Gnome](../races/gnome.md), [Half-Elf](https://bg3.wiki/wiki/Half-Elf), [Half-Orc](../races/half-orc.md), [Tiefling](../races/tiefling.md) | [Darkvision](../features/passive/darkvision.md) – 12 m (40 ft) |  |
-| [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome), [Drow](../races/drow.md) (full-elf only), [Duergar](https://bg3.wiki/wiki/Duergar) | [Superior Darkvision](../features/passive/superior-darkvision.md) – 24 m (80 ft) |  |
+| [Deep Gnome](../races/gnome.md), [Drow](../races/drow.md) (full-elf only), [Duergar](../races/dwarf.md) | [Superior Darkvision](../features/passive/superior-darkvision.md) – 24 m (80 ft) |  |
 
 ## Other sources of Darkvision
 
@@ -59,5 +59,5 @@ The following table shows the Darkvision range granted by a creature's race.
 
 ## Bugs
 
-- The [Duergar](https://bg3.wiki/wiki/Duergar) sub-race gains [Darkvision](../features/passive/darkvision.md) from their [Dwarf](../races/dwarf.md) base race while also having [Superior Darkvision](../features/passive/superior-darkvision.md) as a sub-race bonus. This causes their `ActiveCharacterLight` (see above) to be only 12 m (40 ft) even though their effective Darkvision range for the purpose of combat mechanics is 24 m (80 ft) as per `DarkvisionRangeMin`.
+- The [Duergar](../races/dwarf.md) sub-race gains [Darkvision](../features/passive/darkvision.md) from their [Dwarf](../races/dwarf.md) base race while also having [Superior Darkvision](../features/passive/superior-darkvision.md) as a sub-race bonus. This causes their `ActiveCharacterLight` (see above) to be only 12 m (40 ft) even though their effective Darkvision range for the purpose of combat mechanics is 24 m (80 ft) as per `DarkvisionRangeMin`.
 - The in-game description of [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) claims that it can boost the range of an existing source of Darkvision from 12 m (40 ft) to 15 m (50 ft), but this does not work.

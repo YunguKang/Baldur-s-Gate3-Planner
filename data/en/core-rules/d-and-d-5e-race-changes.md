@@ -93,7 +93,7 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 ## Half-elves
 
-> See also: [Half-elf](https://bg3.wiki/wiki/Half-elf)
+> See also: [Half-elf](../races/half-elf.md)
 
 - [Civil Militia](../features/passive/civil-militia.md), which grants proficiency in Light Armour, Shields, Spears, Pikes, Halberds, and Glaives, is a new feature granted to humans and half-elves.
 - Skill Versatility is not in the game.

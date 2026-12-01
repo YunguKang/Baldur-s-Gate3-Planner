@@ -21,7 +21,7 @@ Taking [damage](damage.md) reduces current hit points and affects how injured a 
 
 ## Determining a character's hit points
 
-A character's hit point maximum is primarily determined by their [class](https://bg3.wiki/wiki/Class). Martial classes have more – spellcasters less.
+A character's hit point maximum is primarily determined by their [class](../classes/classes.md). Martial classes have more – spellcasters less.
 
 - [Barbarians](../classes/barbarian.md) start with 12 HP and gain 7 with every level up.
 - [Fighters](../classes/fighter.md), [Paladins](../classes/paladin.md), and [Rangers](../classes/ranger.md) start with 10 HP and gain 6 with every level up.
@@ -44,7 +44,7 @@ There are several ways this basic Hit Point maximum can change:
 If a character's [Constitution](abilities/constitution.md) modifier changes, it changes their Hit Point maximum retroactively, as though they had this modifier from the start, at level 1.
 
 - For example, take the level 3 [Fighter](../classes/fighter.md) from above, with a Hit Point maximum of 28 HP. When they reach level 4, they normally add another 8 HP, for a total of 36 HP max. If they take [Ability Improvement](../feats/feats.md) as their Feat it increase their Constitution by 2, to 17. Now their Constitution modifier is +3, and their new Hit Point maximum is (10 + 3) + (6 + 3) + (6 + 3) + (6 + 3) = 40 HP.
-- At the same time, the [Wizard](../classes/wizard.md) takes the [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept) Feat. They gain their normal +3 HP, for a maximum of only 14 HP, barely a third of what the Fighter now has at the same level.
+- At the same time, the [Wizard](../classes/wizard.md) takes the [Elemental Adept](../feats/feats.md) Feat. They gain their normal +3 HP, for a maximum of only 14 HP, barely a third of what the Fighter now has at the same level.
 
 This also applies to [permanent](abilities/constitution.md) or [temporary](abilities/constitution.md) Constitution adjustments, such as those granted by spells or items.
 
@@ -56,7 +56,7 @@ This also applies to [permanent](abilities/constitution.md) or [temporary](abili
 
 ### Passive features
 
-- [Dwarven Toughness](https://bg3.wiki/wiki/Dwarven_Toughness), a passive feature for [Gold Dwarves](https://bg3.wiki/wiki/Gold_Dwarf) which increases their maximum Hit Points by 1 per level.
+- [Dwarven Toughness](https://bg3.wiki/wiki/Dwarven_Toughness), a passive feature for [Gold Dwarves](../races/dwarf.md) which increases their maximum Hit Points by 1 per level.
 - [Draconic Resilience](https://bg3.wiki/wiki/Draconic_Resilience), a passive feature for the [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) subclass which increase their Hit Points by 1 per [Sorcerer](../classes/sorcerer.md) level.
 - [Inured to Undeath](https://bg3.wiki/wiki/Inured_to_Undeath), a level 10 [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) wizard passive feature which prevents maximum Hit Points from being reduced.
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 **History** is an [Intelligence](../abilities/intelligence.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Intelligence Score, the more likely they will succeed on History [Checks](https://bg3.wiki/wiki/Checks) to recall history on a particular topic.
+The higher a creature's Intelligence Score, the more likely they will succeed on History [Checks](../abilities.md) to recall history on a particular topic.
 
 > “ Remember the past -- of the world and its people. „
 
@@ -39,11 +39,11 @@ The following classes can choose to select **History** as a proficient skill at 
 - [Warlock](../../classes/warlock.md)
 - [Wizard](../../classes/wizard.md)
 
-[Rock Gnomes](https://bg3.wiki/wiki/Rock_Gnome) have [Expertise](https://bg3.wiki/wiki/Expertise) in History, adding twice their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) to **History** checks.
+[Rock Gnomes](https://bg3.wiki/wiki/Rock_Gnome) have [Expertise](../proficiency.md) in History, adding twice their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) to **History** checks.
 
 [Rangers](../../classes/ranger.md) who choose [Ranger Knight](https://bg3.wiki/wiki/Ranger_Knight) as a **Favoured Enemy** gain proficiency in History.
 
-[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](https://bg3.wiki/wiki/Clerics) can choose to gain proficiency in History at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose History, they gain [Expertise](https://bg3.wiki/wiki/Expertise) in the skill, allowing them to add *double* their proficiency bonus to History checks.
+[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](../../classes/cleric.md) can choose to gain proficiency in History at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose History, they gain [Expertise](../proficiency.md) in the skill, allowing them to add *double* their proficiency bonus to History checks.
 
 ## Uses
 

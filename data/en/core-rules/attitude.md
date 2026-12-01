@@ -35,7 +35,7 @@ Trading with someone who has a High level of attitude towards the player charact
 ## Notes
 
 - Attitude is trade specific and does not generally reflect a non-player character's opinion (i.e., [approval](approval.md)) of the active character, unless sufficiently negative. In this case, the given NPC will not converse with the offending character unless remedied with a gift of enough value to bring their attitude sufficiently positive again.
-- If an offense is committed by a [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) or [Familiar](https://bg3.wiki/wiki/Find_Familiar), then the Mage Hand or Familiar takes the attitude loss instead.
+- If an offense is committed by a [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) or [Familiar](../spells/level-1/find-familiar.md), then the Mage Hand or Familiar takes the attitude loss instead.
 - If the trading party member is [disguised](../spells/level-1/disguise-self.md) when attitude changes happen, those changes only affect that specific disguise - not the character as a whole.
 
 ## References

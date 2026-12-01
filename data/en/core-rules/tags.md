@@ -18,7 +18,7 @@ wiki_categories:
 
 ## Overview
 
-Tags are attached to characters and serve a few different purposes. Most tags are used for dialogue options; for example, [monk](../classes/monk.md)-specific dialogue options are enabled via the Monk tag. Tags like [Branded](https://bg3.wiki/wiki/Branded) are required to use certain features of items. Which tags apply to a character can be found at the bottom of the 'Detailed View' in the character panel. Note that not all tags that appear next to dialogue options are necessarily linked to a character tag; for instance, the [Illithid](https://bg3.wiki/wiki/Illithid_Persuasion) option shows up in conversations but is not a tag in the character panel.
+Tags are attached to characters and serve a few different purposes. Most tags are used for dialogue options; for example, [monk](../classes/monk.md)-specific dialogue options are enabled via the Monk tag. Tags like [Branded](../features/passive/brand-of-the-absolute.md) are required to use certain features of items. Which tags apply to a character can be found at the bottom of the 'Detailed View' in the character panel. Note that not all tags that appear next to dialogue options are necessarily linked to a character tag; for instance, the [Illithid](https://bg3.wiki/wiki/Illithid_Persuasion) option shows up in conversations but is not a tag in the character panel.
 
 Below follows a list of all possible tags in the game:
 
@@ -48,15 +48,15 @@ Most subraces grant a tag as well. Notably, dragonborn subraces do not have any 
 - [Seldarine Drow](https://bg3.wiki/wiki/Seldarine_Drow)
 - [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf)
 - [Wood Half-Elf](https://bg3.wiki/wiki/Wood_Half-Elf)
-- [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf)
+- [Drow Half-Elf](../races/half-elf.md)
 - [Lightfoot Halfling](https://bg3.wiki/wiki/Lightfoot_Halfling)
 - [Strongheart Halfling](https://bg3.wiki/wiki/Strongheart_Halfling)
-- [Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+- [Gold Dwarf](../races/dwarf.md)
 - [Shield Dwarf](https://bg3.wiki/wiki/Shield_Dwarf)
-- [Duergar](https://bg3.wiki/wiki/Duergar)
+- [Duergar](../races/dwarf.md)
 - [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome)
-- [Forest Gnome](https://bg3.wiki/wiki/Forest_Gnome)
-- [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome)
+- [Forest Gnome](../races/gnome.md)
+- [Deep Gnome](../races/gnome.md)
 - [Asmodeus Tiefling](../races/tiefling.md)
 - [Mephistopheles Tiefling](https://bg3.wiki/wiki/Mephistopheles_Tiefling)
 - [Zariel Tiefling](https://bg3.wiki/wiki/Zariel_Tiefling)
@@ -95,10 +95,10 @@ Only paladins and warlocks have tags for each of their subclasses. For barbarian
 
 Clerics get their class tag named after their chosen deity. The [Cleric of Shar](../unsorted/shar.md) is a special tag exclusive to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) for as long as she stays loyal to Shar during the game.[1] After a [specific moment](https://bg3.wiki/wiki/Shadowheart#Act_Two) in Act Two, she can switch her tag to [Cleric of Selûne](../unsorted/selune.md).
 
-- [Cleric of Bahamut](https://bg3.wiki/wiki/Bahamut)
+- [Cleric of Bahamut](../lore/deities.md)
 - [Cleric of Corellon Larethian](../unsorted/corellon-larethian.md)
 - [Cleric of Eilistraee](../unsorted/eilistraee.md)
-- [Cleric of Garl Glittergold](https://bg3.wiki/wiki/Garl_Glittergold)
+- [Cleric of Garl Glittergold](../lore/deities.md)
 - [Cleric of Gruumsh](https://bg3.wiki/wiki/Gruumsh)
 - [Cleric of Helm](../unsorted/helm-deity.md)
 - [Cleric of Ilmater](../unsorted/ilmater.md)
@@ -121,10 +121,10 @@ Clerics get their class tag named after their chosen deity. The [Cleric of Shar]
 
 Additionally, characters multiclassed into both cleric *and* paladin receive another tag corresponding to their deity. The ability for paladins to choose a deity was removed after [Early Access](https://bg3.wiki/wiki/Early_Access), but paladins with cleric levels may still receive these tags. Similar to the cleric tag, there exists a special [Paladin of Shar](../unsorted/shar.md) tag exclusive to [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
 
-- [Paladin of Bahamut](https://bg3.wiki/wiki/Bahamut)
+- [Paladin of Bahamut](../lore/deities.md)
 - [Paladin of Corellon Larethian](../unsorted/corellon-larethian.md)
 - [Paladin of Eilistraee](../unsorted/eilistraee.md)
-- [Paladin of Garl Glittergold](https://bg3.wiki/wiki/Garl_Glittergold)
+- [Paladin of Garl Glittergold](../lore/deities.md)
 - [Paladin of Gruumsh](https://bg3.wiki/wiki/Gruumsh)
 - [Paladin of Helm](../unsorted/helm-deity.md)
 - [Paladin of Ilmater](../unsorted/ilmater.md)
@@ -165,9 +165,9 @@ All [origin](https://bg3.wiki/wiki/Origin) characters and [companions](../charac
 
 Outside of the tags mentioned above, additional tags exist which do not fall into any category.
 
-- Baldurian – granted if a character's race is not from the [Underdark](https://bg3.wiki/wiki/Underdark) ([Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome), [Drow](../races/drow.md), [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf), [Duergar](https://bg3.wiki/wiki/Duergar)) or [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) ([Githyanki](../races/githyanki.md))
-- [Branded](https://bg3.wiki/wiki/Branded) – getting branded by [Gut](https://bg3.wiki/wiki/Gut) or [Greez](https://bg3.wiki/wiki/Greez) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
-- [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) – given to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) upon staying loyal to Shar and killing the [Nightsong](https://bg3.wiki/wiki/Aylin)
+- Baldurian – granted if a character's race is not from the [Underdark](https://bg3.wiki/wiki/Underdark) ([Deep Gnome](../races/gnome.md), [Drow](../races/drow.md), [Drow Half-Elf](../races/half-elf.md), [Duergar](../races/dwarf.md)) or [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) ([Githyanki](../races/githyanki.md))
+- [Branded](../features/passive/brand-of-the-absolute.md) – getting branded by [Gut](https://bg3.wiki/wiki/Gut) or [Greez](https://bg3.wiki/wiki/Greez) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+- [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) – given to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) upon staying loyal to Shar and killing the [Nightsong](../creatures/aylin.md)
   - This can also be acquired by any character for attacking Nightsong from beyond normal [Ranged Attack](../features/actions/ranged-attack.md) distance while she is still caged.
 - [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) – while under the effects of the spell or having the means to cast it
 - Faithwarden – completing [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha) as a druid, if [Kagha](https://bg3.wiki/wiki/Kagha) survives
@@ -178,13 +178,13 @@ Outside of the tags mentioned above, additional tags exist which do not fall int
   - Character is [Wyll](https://bg3.wiki/wiki/Wyll) (he has one stone eye that is actually a [sending stone](https://forgottenrealms.fandom.com/wiki/sending_stones))
   - Character has [Volo's Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)) after agreeing to [Volo's](https://bg3.wiki/wiki/Volo) surgery during Act One or Act Two
 - [True Soul](https://bg3.wiki/wiki/True_Soul) – granted after using [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) seven times[*verify*]
-- [Underdark](https://bg3.wiki/wiki/Underdark) – granted if a character's race is from the Underdark ([Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome), [Drow](../races/drow.md), [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf), [Duergar](https://bg3.wiki/wiki/Duergar))
+- [Underdark](https://bg3.wiki/wiki/Underdark) – granted if a character's race is from the Underdark ([Deep Gnome](../races/gnome.md), [Drow](../races/drow.md), [Drow Half-Elf](../races/half-elf.md), [Duergar](../races/dwarf.md))
 
 ## Special interactions
 
 ### Disguise self
 
-While using [Disguise Self](../spells/level-1/disguise-self.md) or similar effects, tags granted by race and subrace will be removed and replaced by the race of the chosen disguise. The subrace of the disguise is predetermined and cannot be changed. For instance, [Disguise Self: Masc Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Dwarf) turns the player into a [Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf), granting both the Dwarf and Gold Dwarf tags.
+While using [Disguise Self](../spells/level-1/disguise-self.md) or similar effects, tags granted by race and subrace will be removed and replaced by the race of the chosen disguise. The subrace of the disguise is predetermined and cannot be changed. For instance, [Disguise Self: Masc Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Dwarf) turns the player into a [Gold Dwarf](../races/dwarf.md), granting both the Dwarf and Gold Dwarf tags.
 
 Similarly, disguise effects temporarily remove the Branded tag, causing effects which require the Brand of the Absolute to no longer work, such as the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power).
 

@@ -17,7 +17,7 @@ wiki_categories:
 
 **Wisdom** is an [ability score](../abilities.md), and the primary ability of [Clerics](../../classes/cleric.md) and [Druids](../../classes/druid.md).
 
-Wisdom affects your [Animal Handling](../skills/animal-handling.md), [Insight](../skills/insight.md), [Medicine](../skills/medicine.md), [Perception](../skills/perception.md), and [Survival](../skills/survival.md) skills and improves spellcasting for [Clerics](../../classes/cleric.md), [Druids](../../classes/druid.md), [Monks](../../classes/monk.md) and [Rangers](../../classes/ranger.md) (better chance to hit enemies with spell attack rolls; increases the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of spells with [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)).
+Wisdom affects your [Animal Handling](../skills/animal-handling.md), [Insight](../skills/insight.md), [Medicine](../skills/medicine.md), [Perception](../skills/perception.md), and [Survival](../skills/survival.md) skills and improves spellcasting for [Clerics](../../classes/cleric.md), [Druids](../../classes/druid.md), [Monks](../../classes/monk.md) and [Rangers](../../classes/ranger.md) (better chance to hit enemies with spell attack rolls; increases the [Difficulty Class](../dice-rolls.md) of spells with [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)).
 
 > “ Senses and intuition. Improves spellcasting for clerics, druids, and rangers. „
 
@@ -81,7 +81,7 @@ The following items grant [Advantage](../advantage.md) on Wisdom saving throws:
 - [Selune's Spear of Night](https://bg3.wiki/wiki/Selune's_Spear_of_Night)
 - [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) *(if [githyanki](../../races/githyanki.md) or [disguised](../../spells/level-1/disguise-self.md) as one)*
 
-The following items grant [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom saving throws:
+The following items grant [Disadvantage](../advantage.md) on Wisdom saving throws:
 
 - [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone)
 
@@ -96,7 +96,7 @@ Conditions:
 - **[Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue)**
 
 - Affected entity has a -1 penalty to Wisdom, [Intelligence](intelligence.md) and [Charisma](charisma.md) [saving throws](../saving-throws.md) for every turn remaining.
-- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and is no longer mentally fatigued.
+- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](../damage-mechanics.md) damage and is no longer mentally fatigued.
 - Mental Fatigue has a maximum Duration: 7 turns.
 
 ### Benefiting from Wisdom

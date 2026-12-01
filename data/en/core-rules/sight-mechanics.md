@@ -13,7 +13,7 @@ wiki_categories:
 
 # Sight mechanics
 
-**Sight** or **Vision** in *Baldur's Gate 3* is governed by a combination of *physical lines of sight*, *environmental lighting (obscurity)*, and specific *surface/area properties*. These interacting systems dictate whether a creature can be targeted, whether an attack receives a [bonus](advantage.md) or a [penalty](https://bg3.wiki/wiki/Disadvantage), and whether a character can successfully [hide](../features/actions/hide.md).
+**Sight** or **Vision** in *Baldur's Gate 3* is governed by a combination of *physical lines of sight*, *environmental lighting (obscurity)*, and specific *surface/area properties*. These interacting systems dictate whether a creature can be targeted, whether an attack receives a [bonus](advantage.md) or a [penalty](advantage.md), and whether a character can successfully [hide](../features/actions/hide.md).
 
 ## Overview
 
@@ -26,7 +26,7 @@ A **line of sight** is needed to spot a sneaking character, and use ranged "targ
 Understanding how the game engine processes vision requires knowing its distinction between total concealment and obscuration:
 
 - **Total Concealment** occurs when a physical object or specific magical area ends or otherwise interrupts the **line of sight** between a source and the target of its observation. Total Concealment can be caused by obstacles such as walls, closed doors, trees and large rocks.
-- **[Obscuration](obscurity.md)** is a measure of brightness with three stages: [Clear](https://bg3.wiki/wiki/Clear_Area), [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured), and [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured). It is caused by naturally dark areas, clouds and fog, and areas of certain spells (e.g., [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area))). Many creatures have a basic 2m (7ft) of [Darkvision](../features/passive/darkvision.md), which reduces obscuration by 1 level for the viewer. Attack rolls have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against a [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) target ("too dark"), and [Advantage](advantage.md) when the attacker is heavily obscured from the perspective of their target ("attacking from shadows").
+- **[Obscuration](obscurity.md)** is a measure of brightness with three stages: [Clear](https://bg3.wiki/wiki/Clear_Area), [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured), and [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured). It is caused by naturally dark areas, clouds and fog, and areas of certain spells (e.g., [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area))). Many creatures have a basic 2m (7ft) of [Darkvision](../features/passive/darkvision.md), which reduces obscuration by 1 level for the viewer. Attack rolls have [Disadvantage](advantage.md) against a [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) target ("too dark"), and [Advantage](advantage.md) when the attacker is heavily obscured from the perspective of their target ("attacking from shadows").
 
 ### Target actions and Projectile actions
 

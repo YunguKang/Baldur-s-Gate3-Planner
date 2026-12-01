@@ -15,9 +15,9 @@ wiki_categories:
 
 > This article is about the concept. For lists of all characters, see [List of characters](https://bg3.wiki/wiki/List_of_characters) and Category:Characters.
 
-**Non-player characters** (also known as **NPCs**) are characters not controlled by the player. They have pre-determined behaviours and defined [ability scores](abilities.md), [class actions](https://bg3.wiki/wiki/Class_action), and inventories. NPCs commonly have dialogue and voice lines, and many NPCs in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3) are involved in [quests](../quests/quests.md).
+**Non-player characters** (also known as **NPCs**) are characters not controlled by the player. They have pre-determined behaviours and defined [ability scores](abilities.md), [class actions](actions.md), and inventories. NPCs commonly have dialogue and voice lines, and many NPCs in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3) are involved in [quests](../quests/quests.md).
 
-Some NPCs, particularly humanoid ones, have sets of abilities that mimic [player character](https://bg3.wiki/wiki/Custom) progression. A [ranger](../classes/ranger.md) archetype NPC might have ranger-like abilities such as [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) or [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike). Other NPCs can have class actions that are unique to them and cannot be learned by player characters.
+Some NPCs, particularly humanoid ones, have sets of abilities that mimic [player character](../character-creation/origins.md) progression. A [ranger](../classes/ranger.md) archetype NPC might have ranger-like abilities such as [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) or [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike). Other NPCs can have class actions that are unique to them and cannot be learned by player characters.
 
 ## Types of NPC
 
@@ -61,7 +61,7 @@ NPCs can be divided into a number of archetypes that are not necessarily mutuall
 
 - Camp followers are characters that remain at camp and cannot be invited to the player's party. They usually have [Quests](../quests/quests.md) tied to them, provide lore and may provide services.
 
-> See [Camp Followers](https://bg3.wiki/wiki/Camp_Followers).
+> See [Camp Followers](../characters/camp-followers.md).
 
 ### Common Citizens
 

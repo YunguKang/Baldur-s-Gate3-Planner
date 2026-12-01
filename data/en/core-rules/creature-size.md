@@ -26,14 +26,14 @@ The weight of a creature affects who or what can [Throw](../features/actions/thr
 - A creature may throw items and other creatures weighing up to 0.2×Strength2kg or 0.4×Strength2lbs.
   - For example, with 18 Strength, one can throw objects weighing up to 0.2×182kg=64.8kg (or 130 lbs).
 - When a creature's size changes, its weight is also adjusted as necessary to conform with the categories below.
-- When a creature is [Dead](https://bg3.wiki/wiki/Dead), the weight of all items in its inventory are added to the weight of the creature's body (as if it were a [container](../items/other/containers.md)) and requires increased Strength to throw or otherwise move it compared to when it was alive.
+- When a creature is [Dead](../conditions/dead.md), the weight of all items in its inventory are added to the weight of the creature's body (as if it were a [container](../items/other/containers.md)) and requires increased Strength to throw or otherwise move it compared to when it was alive.
 
 ## Size categories
 
 | Size | kg | lbs | kg | lbs | Example creatures |
 |---|---|---|---|---|---|
 | Tiny | 0 | 0 | 6 | 12 | [Cats](https://bg3.wiki/wiki/Cat), [crag spiders](https://bg3.wiki/wiki/Crag_Spider), [frogs](https://bg3.wiki/wiki/Frog), and [air elementals](https://bg3.wiki/wiki/Air_Elemental) |
-| Small | 11 | 22 | 40 | 80 | [Halflings](../races/halfling.md), [gnomes](../races/gnome.md), [goblins](https://bg3.wiki/wiki/Goblin), and [dire ravens](https://bg3.wiki/wiki/Dire_Raven) |
+| Small | 11 | 22 | 40 | 80 | [Halflings](../races/halfling.md), [gnomes](../races/gnome.md), [goblins](../races/goblin.md), and [dire ravens](https://bg3.wiki/wiki/Dire_Raven) |
 | Medium | 45 | 90 | 200 | 400 | [Humans](../races/human.md), [dwarves](../races/dwarf.md)[1], and most other [playable races](https://bg3.wiki/wiki/Race) |
 | Large | 205 | 410 | 5,000 | 10,000 | [Ogres](https://bg3.wiki/wiki/Ogre_(creature)), [owlbears](https://bg3.wiki/wiki/Owlbear), [Ansur](https://bg3.wiki/wiki/Ansur)[2] |
 | Huge | 5,005 | 10,010 | 50,000 | 100,000 | [Red dragons](https://bg3.wiki/wiki/Red_Dragon) |
@@ -88,7 +88,7 @@ Furthermore, additional modifications can be made to a creature's size to shift 
 - Enlarged weight=original weight×2.35 or the minimum weight of the new size, whichever is larger.
 - Reduced weight=original weight2.35 or the maximum weight of the new size, whichever is smaller.
 - Conditions with the *same* [Stack ID](https://bg3.wiki/wiki/Stack_ID) (see table below) are replaced if another one is applied; they do not stack.
-  - For instance, a [duergar](https://bg3.wiki/wiki/Duergar) inflicted with [Enlarged](https://bg3.wiki/wiki/Enlarged_(duergar)) is Large, and using [Whossa Large Fellow?](https://bg3.wiki/wiki/Whossa_Large_Fellow%3F) first cancels Enlarged, then applies it anew.
+  - For instance, a [duergar](../races/dwarf.md) inflicted with [Enlarged](https://bg3.wiki/wiki/Enlarged_(duergar)) is Large, and using [Whossa Large Fellow?](https://bg3.wiki/wiki/Whossa_Large_Fellow%3F) first cancels Enlarged, then applies it anew.
   - Using [Enlarge](https://bg3.wiki/wiki/Enlarge) on a [Reduced](https://bg3.wiki/wiki/Reduced) creature first cancels Reduced (regardless of initial source), then applies Enlarged, changing their overall size by 2 categories. Using [Reduce](https://bg3.wiki/wiki/Reduce) on an Enlarged creature does the opposite, reducing a creature's size by 2 categories.
   - Despite being separate conditions with additional effects, [Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition)) and [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)) still overwrite Enlarged and Reduced.
 - Conditions with *different* Stack IDs *can* stack, changing a creature's size as appropriate.
@@ -106,7 +106,7 @@ Furthermore, additional modifications can be made to a creature's size to shift 
 | `SIZE` | [Enlarged](https://bg3.wiki/wiki/Enlarged) | +1 | [Enlarge](https://bg3.wiki/wiki/Enlarge) | Duration: 10 turns |
 | `SIZE` | [Enlarged](https://bg3.wiki/wiki/Enlarged) | +1 | [Enlarge (duergar)](https://bg3.wiki/wiki/Enlarge_(duergar)) | Duration: 10 turns |
 | `SIZE` | [Enlarged](https://bg3.wiki/wiki/Enlarged) | +1 | [Bigboy's Chew Toy](https://bg3.wiki/wiki/Bigboy's_Chew_Toy) ([Whossa Large Fellow?](https://bg3.wiki/wiki/Whossa_Large_Fellow%3F)) | Duration: 10 turns |
-| `SIZE` | [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)) | +1 | [Giant Barbarian](https://bg3.wiki/wiki/Giant_Barbarian)'s [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage) | Duration: 10 turns |
+| `SIZE` | [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)) | +1 | [Giant Barbarian](../classes/subclasses/giant-barbarian-subclass.md)'s [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage) | Duration: 10 turns |
 | `SIZE` | [Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition)) | +1 | [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran's_Giantslayer) ([Giant Form](https://bg3.wiki/wiki/Giant_Form)) | Duration: 10 turns |
 | `ALCH_ELIXIR` | [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) | +1 | [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus) | Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest) |
 

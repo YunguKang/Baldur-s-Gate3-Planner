@@ -39,7 +39,7 @@ Participants who join after the first round of combat can be placed anywhere in 
 
 ## Initiative bonuses
 
-Many class features, [feats](../feats/feats.md), magic items and consumables can improve a character’s initiative by granting additional bonuses to the roll. Many of these are also used by [NPCs](https://bg3.wiki/wiki/Non-Player_Characters). Unlike in tabletop rules, it is *not* considered a Dexterity check, and so initiative is not affected by features or effects like [Jack of All Trades](../features/passive/jack-of-all-trades.md) or [Enhance Ability: Cat's Grace (condition)](https://bg3.wiki/wiki/Enhance_Ability:_Cat's_Grace_(condition)).
+Many class features, [feats](../feats/feats.md), magic items and consumables can improve a character’s initiative by granting additional bonuses to the roll. Many of these are also used by [NPCs](https://bg3.wiki/wiki/Non-Player_Characters). Unlike in tabletop rules, it is *not* considered a Dexterity check, and so initiative is not affected by features or effects like [Jack of All Trades](../features/passive/jack-of-all-trades.md) or [Enhance Ability: Cat's Grace (condition)](../conditions/cats-grace-condition.md).
 
 | Source | Value | Type | Subtype | Other |
 |---|---|---|---|---|
@@ -101,7 +101,7 @@ This can make it challenging and counter-intuitive to successfully surprise a gr
   6. For [Ambushing](https://bg3.wiki/wiki/Ambushing) enemies, every type of attack, even grenades, work, as long as enemies have not spotted the party. This is true even if having failed the [Perception](skills/perception.md) check and attack the currently empty location where the enemy will turn out to be.
 6. Once the enemy is surprised, the rest of the party can be moved into position to join the fight. They are drawn into the fight once they either enter an enemy's vision cone or attack them.
 
-If a character's Stealth is high enough then enemies sometimes fail to notice them even as their allies are being attacked and killed from a distance. This can even work with Area of Effect spells such as [Fireball](../spells/level-3/fireball.md) as long as the party member casting it remains hidden. The enemies run around in a desperate search for the party member but cannot find them. This can be accomplished with a high [Dexterity](abilities/dexterity.md) score, [Proficiency](proficiency.md) and [Expertise](https://bg3.wiki/wiki/Expertise) in stealth, [Advantage](advantage.md) in dexterity or stealth checks, and certain spells and abilities such as [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace).
+If a character's Stealth is high enough then enemies sometimes fail to notice them even as their allies are being attacked and killed from a distance. This can even work with Area of Effect spells such as [Fireball](../spells/level-3/fireball.md) as long as the party member casting it remains hidden. The enemies run around in a desperate search for the party member but cannot find them. This can be accomplished with a high [Dexterity](abilities/dexterity.md) score, [Proficiency](proficiency.md) and [Expertise](proficiency.md) in stealth, [Advantage](advantage.md) in dexterity or stealth checks, and certain spells and abilities such as [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace).
 
 ### Triggering Surprised from Invisibility
 
@@ -111,7 +111,7 @@ The most reliable way to surprise an enemy is to become Invisible and attack the
 
 ### Act 1
 
-- Sneaking into the [Overgrown Ruins Refectory](https://bg3.wiki/wiki/Overgrown_Ruins#Refectory) leaves [Andorn](https://bg3.wiki/wiki/Andorn) surprised.
+- Sneaking into the [Overgrown Ruins Refectory](../locations/overgrown-ruins.md) leaves [Andorn](https://bg3.wiki/wiki/Andorn) surprised.
 - Approaching [Nadira](https://bg3.wiki/wiki/Nadira) surprises the [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin) trying to ambush her.
 - Interacting with certain caskets in the cave inside the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary's_Cellar) causes an [Agile Guardian](https://bg3.wiki/wiki/Agile_Guardian) to burst out and surprise the party.
 - Attacking the bloated [hyenas](https://bg3.wiki/wiki/Hyena) along the [Risen Road](https://bg3.wiki/wiki/Risen_Road) leaves them surprised.

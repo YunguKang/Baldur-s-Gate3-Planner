@@ -21,11 +21,11 @@ Rests can be either long or short. **Long rests** restore all lost hit points an
 
 ## Long rest
 
-Long rests are primarily taken [at camp](../locations/campsite.md). Taking a long rest passes the night, and costs 40 (80 in tactician or honour difficulty, up to 120 in custom difficulty) [camp supplies](https://bg3.wiki/wiki/Camp_supplies).
+Long rests are primarily taken [at camp](../locations/campsite.md). Taking a long rest passes the night, and costs 40 (80 in tactician or honour difficulty, up to 120 in custom difficulty) [camp supplies](../items/consumables/camp-supplies.md).
 
 ### Full rest
 
-If possessing the required [supplies](https://bg3.wiki/wiki/Camp_supplies), the party can take a long rest, which restores the following:
+If possessing the required [supplies](../items/consumables/camp-supplies.md), the party can take a long rest, which restores the following:
 
 - [Hit points](hit-points.md) - all
 - [Spell slots](../spells/spells.md) - all
@@ -50,7 +50,7 @@ Short rests are *not* restored when performing a partial long rest.
 
 > See also: [Camp Events](../world/camp-events.md)
 
-Many [origin](https://bg3.wiki/wiki/Origin), [companion](../characters/companions.md) and [camp follower](https://bg3.wiki/wiki/Camp_followers) interactions occur on long resting. Long rests can also advance certain [time-sensitive content](https://bg3.wiki/wiki/Time-sensitive_activities); additionally each act has a handful of [quests](../quests/quests.md) which advance upon long resting.
+Many [origin](https://bg3.wiki/wiki/Origin), [companion](../characters/companions.md) and [camp follower](../characters/camp-followers.md) interactions occur on long resting. Long rests can also advance certain [time-sensitive content](https://bg3.wiki/wiki/Time-sensitive_activities); additionally each act has a handful of [quests](../quests/quests.md) which advance upon long resting.
 
 Any [Temporary bonuses](https://bg3.wiki/wiki/Temporary_bonuses) with "Duration: Until Long rest" end.
 

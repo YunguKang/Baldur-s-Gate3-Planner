@@ -15,7 +15,7 @@ wiki_categories:
 
 **Survival** is a [Wisdom](../abilities/wisdom.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Wisdom Score, the more likely they will succeed on Survival [Checks](https://bg3.wiki/wiki/Checks) pertaining to hunting and the wilderness.
+The higher a creature's Wisdom Score, the more likely they will succeed on Survival [Checks](../abilities.md) pertaining to hunting and the wilderness.
 
 > “ Stay alive in the wilds. Track prey. „
 

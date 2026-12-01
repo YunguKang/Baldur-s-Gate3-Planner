@@ -15,7 +15,7 @@ wiki_categories:
 
 **Athletics** is a [Strength](../abilities/strength.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Strength Score, the more likely they will succeed Athletics [Checks](https://bg3.wiki/wiki/Checks), including resisting being shoved.
+The higher a creature's Strength Score, the more likely they will succeed Athletics [Checks](../abilities.md), including resisting being shoved.
 
 > “ Stay fit. Perform physical stunts. „
 

@@ -68,7 +68,7 @@ Unlike attack rolls and ability checks, most saving throws are not guaranteed to
 
 ### Advantage and disadvantage
 
-Many situations and conditions give creatures [Advantage](advantage.md) or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on d20 rolls. A creature that makes a roll with advantage rolls two d20s separately, and uses the higher of the two results. If they have disadvantage, they use the lower of the two.
+Many situations and conditions give creatures [Advantage](advantage.md) or [Disadvantage](advantage.md) on d20 rolls. A creature that makes a roll with advantage rolls two d20s separately, and uses the higher of the two results. If they have disadvantage, they use the lower of the two.
 
 Creatures receive no additional benefit or penalty from having multiple sources of advantage or disadvantage on a dice roll, and still only roll twice. In addition, if creatures have both advantage and disadvantage on a roll, these conditions cancel each other out, and only a single d20 is rolled, even if they have multiple sources of either.
 
@@ -101,9 +101,9 @@ Characters add their proficiency bonus to any ability checks they make using ski
 | **[Strength](abilities/strength.md)** | • [Athletics](skills/athletics.md) |
 | **[Wisdom](abilities/wisdom.md)** | • [Animal Handling](skills/animal-handling.md)<br>• [Insight](skills/insight.md)<br>• [Medicine](skills/medicine.md)<br>• [Perception](skills/perception.md)<br>• [Survival](skills/survival.md) |
 
-Custom characters gain proficiency in two skills based on their chosen [background](https://bg3.wiki/wiki/Background) during character creation, with [origin](https://bg3.wiki/wiki/Origin) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](https://bg3.wiki/wiki/Class) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
+Custom characters gain proficiency in two skills based on their chosen [background](../backgrounds/backgrounds.md) during character creation, with [origin](https://bg3.wiki/wiki/Origin) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](../classes/classes.md) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
 
-Additionally, some [races](../races/races.md), subclasses, and [feats](../feats/feats.md) also grant proficiency in specific skills, and [bards](https://bg3.wiki/wiki/Bards) receive the class feature [Jack of All Trades](../features/passive/jack-of-all-trades.md) at level 2, allowing them to add half their proficiency bonus (rounded down) to ability checks they make using skills they *are not* proficient in.
+Additionally, some [races](../races/races.md), subclasses, and [feats](../feats/feats.md) also grant proficiency in specific skills, and [bards](../classes/bard.md) receive the class feature [Jack of All Trades](../features/passive/jack-of-all-trades.md) at level 2, allowing them to add half their proficiency bonus (rounded down) to ability checks they make using skills they *are not* proficient in.
 
 Proficiency does not stack – there is no benefit to having multiple sources of proficiency for a skill.
 
@@ -128,7 +128,7 @@ Sources of expertise that do not require prior proficiency in the respective ski
 - **Automatic rolls**: Some ability checks are automatic. For example, when a creature approaches a trap, a [Perception](skills/perception.md) check is rolled to determine whether they notice it. Perception is a Wisdom skill, so the creature adds their Wisdom modifier and, if proficient in Perception, their proficiency bonus to the ability check.
 - **During dialogue**: Ability checks are also common during dialogue, where some responses require an ability check to determine the outcome. Examples include using Charisma skills like [Persuasion](skills/persuasion.md), [Deception](skills/deception.md), or [Intimidation](skills/intimidation.md) to influence others, or Intelligence skills like [Arcana](skills/arcana.md), [History](skills/history.md), or [Religion](skills/religion.md) to determine or remember facts. Before these checks, a button labelled "Add Bonus" appears along the bottom of the screen,[4] allowing the player character and other party members to use certain spells and / or items to grant bonuses to the check. This is also possible when making ability checks while interacting with objects, such as when disarming traps or picking locks.
 - **Contests**
-  - A contest is a situation in which two creatures both make a roll, and the one with the better roll wins. One could also say that one creature makes a roll to determine the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) for the other creature's roll. An example is attacking while [hidden](../features/actions/hide.md), in which case the target rolls Perception and the attacker rolls Stealth to contest it.
+  - A contest is a situation in which two creatures both make a roll, and the one with the better roll wins. One could also say that one creature makes a roll to determine the [Difficulty Class](dice-rolls.md) for the other creature's roll. An example is attacking while [hidden](../features/actions/hide.md), in which case the target rolls Perception and the attacker rolls Stealth to contest it.
   - This may also involve a [passive check](https://bg3.wiki/wiki/Passive_check) instead of an active roll. For example, a hiding player character in the line of sight of a non-allied creature must make a Stealth check contesting the other creature's passive Perception score. Another example is attempting to [Shove](../features/actions/shove.md) or [Throw](../features/actions/throw.md) a creature, in which case the creature making the attempt rolls an [Athletics](skills/athletics.md) check, which contests the other creature's passive Athletics or [Acrobatics](skills/acrobatics.md) score (whichever is higher).
 
 #### Frequency of checks
@@ -155,7 +155,7 @@ A [number of features](../lists/list-of-features-and-items-that-affect-saving-th
 
 Each class grants proficiency in saving throws with two abilities. Though when multiclassing, only the first class taken grants saving throw proficiencies (unless they come from a separate feature, like [Iron Mind](../features/passive/iron-mind.md)). An additional save proficiency can be gained by taking the [Resilient](https://bg3.wiki/wiki/Resilient) feat.
 
-| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](https://bg3.wiki/wiki/DEX) | [CON](https://bg3.wiki/wiki/CON) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](https://bg3.wiki/wiki/CHA) |
+| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](abilities/dexterity.md) | [CON](abilities/constitution.md) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](abilities/charisma.md) |
 |---|---|---|---|---|---|---|
 | [Barbarian](../classes/barbarian.md) | ✓ |  | ✓ |  |  |  |
 | [Bard](../classes/bard.md) |  | ✓ |  |  |  | ✓ |
@@ -202,7 +202,7 @@ Different mechanics calculate save DC differently:*[See: Bugs]*
 
 Death saving throws are a special type of saving throw made by playable characters after they have been [Downed](../conditions/downed.md). Death saves are made once per turn while the character remains Downed. Death saves are always DC 10. If a Downed character receives damage from any source that is not a critical hit, they automatically fail one death saving throw. A critical hit against a Downed character results in 2 failed saves. Melee attacks against a Downed target are always classified as critical hits.
 
-Playable characters [die](https://bg3.wiki/wiki/Dead) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
+Playable characters [die](../conditions/dead.md) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
 
 Death saving throws are not associated with an ability score and so do not get any ability score modifiers, nor do they benefit from a proficiency bonus. They only benefit from bonuses which apply to all saving throws (such as [Bless](https://bg3.wiki/wiki/Bless)) or specifically to death saves (such as from the [Family Ring](https://bg3.wiki/wiki/Family_Ring)).
 
@@ -219,7 +219,7 @@ Attack rolls are always made using an associated ability:
 - Unarmed attacks, melee weapon attacks, and thrown weapon attacks generally add the attacking creature's [Strength](abilities/strength.md) modifier.
 - Attacks made with ranged weapons add the creature's [Dexterity](abilities/dexterity.md) modifier.
 - Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), add either the attacker's Strength or Dexterity modifier, whichever is higher.
-- Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](https://bg3.wiki/wiki/Class).
+- Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](../classes/classes.md).
 
 Spell attacks, unarmed attacks, and attacks with weapons that the attacker is proficient with also add their [proficiency](proficiency.md) bonus. Certain attacks add extra modifiers as well:
 
@@ -228,7 +228,7 @@ Spell attacks, unarmed attacks, and attacks with weapons that the attacker is pr
 
 Attack rolls are also modified by:
 
-- [Class](https://bg3.wiki/wiki/Class) [Features](features.md) - e.g., [Archery](https://bg3.wiki/wiki/Archery)
+- [Class](../classes/classes.md) [Features](features.md) - e.g., [Archery](https://bg3.wiki/wiki/Archery)
 - [Coatings](../items/consumables/coatings.md) - e.g., [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
 - [Conditions](conditions.md) - e.g., [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
 - [Feats](../feats/feats.md) - e.g., [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter)
@@ -245,7 +245,7 @@ When a creature rolls a natural 20 on an attack roll, the attack is a critical h
 
 Modifiers and flat bonuses (i.e., any bonus that does not involve dice) – including the creature's relevant ability score modifier – are not doubled.
 
-Some feats, class features, and items [reduce the critical hit threshold](https://bg3.wiki/wiki/Critical_Hit_threshold_reduction) by 1, allowing attack rolls to land critical hits by rolling either 19 or 20. Multiple sources of this effect stack, allowing the critical hit threshold to go below 19.
+Some feats, class features, and items [reduce the critical hit threshold](critical-hit.md) by 1, allowing attack rolls to land critical hits by rolling either 19 or 20. Multiple sources of this effect stack, allowing the critical hit threshold to go below 19.
 
 If an [adamantine](https://bg3.wiki/wiki/Adamantine) weapon strikes an object, the hit is always critical.
 
@@ -289,7 +289,7 @@ The spell [Barkskin](https://bg3.wiki/wiki/Barkskin) sets the affected creature'
 
 ## Damage rolls
 
-The base damage dealt by a [weapon](https://bg3.wiki/wiki/Weapon), [spell](https://bg3.wiki/wiki/Spell), class [action](resources.md), or [condition](https://bg3.wiki/wiki/Condition) is usually determined by a damage roll. Damage rolls always have an associated [damage type](https://bg3.wiki/wiki/Damage_type) that is given in dice notation, e.g., 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) or 2d6 [Fire](../unsorted/fire.md).
+The base damage dealt by a [weapon](https://bg3.wiki/wiki/Weapon), [spell](https://bg3.wiki/wiki/Spell), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) or 2d6 [Fire](../unsorted/fire.md).
 
 ### Damage modifiers
 
@@ -305,7 +305,7 @@ Proficiency bonuses are not added to damage rolls unless the attack being used s
 ## Other rolls
 
 - **Healing**: [Healing](healing.md) restores a target's [hit points](hit-points.md) similarly to damage rolls. Healing rolls may also add modifiers, but there is no general rule for this; any bonuses are determined by the source of the healing. For example, a [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) restores 2d4+2 [Hit Points](hit-points.md). There are magic items, class features, and other effects which provide bonuses to healing, for example, the [Life Domain](../classes/subclasses/life-domain.md) cleric's [Disciple of Life](../features/passive/disciple-of-life.md) feature.
-- **Wild Magic**: When a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) sorcerer casts a levelled spell, a d20 is rolled to determine if they will trigger a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) surge. A surge is triggered only when the outcome is 20. The resulting effect is also determined with a dice roll, as are the similar [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) barbarian surge effects for [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic).
+- **Wild Magic**: When a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) sorcerer casts a levelled spell, a d20 is rolled to determine if they will trigger a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) surge. A surge is triggered only when the outcome is 20. The resulting effect is also determined with a dice roll, as are the similar [Wild Magic](../classes/subclasses/wild-magic-barbarian-subclass.md) barbarian surge effects for [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic).
 
 ## Karmic Dice
 

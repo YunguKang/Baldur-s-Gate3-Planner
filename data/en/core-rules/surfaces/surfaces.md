@@ -19,7 +19,7 @@ wiki_categories:
 
 A surface is a flat layer of some type of substance that covers the ground, and has a unique effect when a creature steps on it. Many abilities and magical effects can create a surface, and they can sometimes be removed or converted into different surfaces with other elements or substances. The effects of surfaces can be avoided with abilities such as [Fly](https://bg3.wiki/wiki/Fly).
 
-The party can [Dip](../../features/actions/dip.md) their weapons into Fire and Hellfire surfaces to receive [Dipped in Fire](https://bg3.wiki/wiki/Dipped_in_Fire), and Simple Toxin surfaces to receive [Dipped in Poison](https://bg3.wiki/wiki/Dipped_in_Poison).
+The party can [Dip](../../features/actions/dip.md) their weapons into Fire and Hellfire surfaces to receive [Dipped in Fire](https://bg3.wiki/wiki/Dipped_in_Fire), and Simple Toxin surfaces to receive [Dipped in Poison](../../conditions/dipped-in-poison.md).
 
 Ice, Lava and Web surfaces also impose [Difficult Terrain](../../conditions/difficult-terrain.md), which doubles the cost of moving while on the surface.
 
@@ -34,7 +34,7 @@ Ice, Lava and Web surfaces also impose [Difficult Terrain](../../conditions/diff
 | [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles) | • [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)) - Take 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine) | • [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition)) - Take 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn. |
 | [Deep Water](https://bg3.wiki/wiki/Deep_Water) | • [Wet](../../conditions/wet.md)<br>• [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) |
-| [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) | • [Electrocuted](https://bg3.wiki/wiki/Electrocuted) - Take 1d4 [Lightning](../../unsorted/lightning.md) damage per turn. |
+| [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) | • [Electrocuted](../../conditions/electrocuted.md) - Take 1d4 [Lightning](../../unsorted/lightning.md) damage per turn. |
 | [Fire](https://bg3.wiki/wiki/Fire_(surface)) | • [Burning](../../conditions/burning.md) - Take 1d4 [Fire](../../unsorted/fire.md) damage per turn.<br>• [Dippable](../../features/actions/dip.md): 1d4 Fire |
 | [Grease](https://bg3.wiki/wiki/Grease_(surface)) | • [Prone](../../conditions/prone.md)<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Hellfire](https://bg3.wiki/wiki/Hellfire) | • [Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire) - Take 6d6 [Fire](../../unsorted/fire.md) damage per turn.<br>• [Dippable](../../features/actions/dip.md): 1d4 Fire |
@@ -49,7 +49,7 @@ Ice, Lava and Web surfaces also impose [Difficult Terrain](../../conditions/diff
 | [Purple Worm Poison](https://bg3.wiki/wiki/Purple_Worm_Poison) | • [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) - Take 1d10 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. |
 | [Serpent Venom](https://bg3.wiki/wiki/Serpent_Venom) | • [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) - Take 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. |
 | [Sewage](https://bg3.wiki/wiki/Sewage) | • [Prone](../../conditions/prone.md)<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
-| [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) | • [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) - Can't move and takes 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn.<br>• [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) |
+| [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) | • [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) - Can't move and takes 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn.<br>• [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) |
 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)) | • Deals 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage each round.<br>• [Dippable](../../features/actions/dip.md): 1d4 Poison |
 | [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) | • Explodes when lit by Fire damage, creating a Fire surface and dealing 2d6 [Fire](../../unsorted/fire.md) + 2d6 [Force](https://bg3.wiki/wiki/Force) damage |
 | [Spikes](https://bg3.wiki/wiki/Spikes) | • Takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) travelled.<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |

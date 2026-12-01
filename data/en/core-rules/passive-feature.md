@@ -17,7 +17,7 @@ wiki_categories:
 
 ## Overview
 
-Most passive features are applied via [items](../items/items.md), [class](https://bg3.wiki/wiki/Class), [race](https://bg3.wiki/wiki/Race), decisions made throughout the story, or other game actions. Many [NPCs](https://bg3.wiki/wiki/NPC) have passives unique to them, including some that are specific to certain [difficulties](difficulty.md).
+Most passive features are applied via [items](../items/items.md), [class](../classes/classes.md), [race](https://bg3.wiki/wiki/Race), decisions made throughout the story, or other game actions. Many [NPCs](https://bg3.wiki/wiki/NPC) have passives unique to them, including some that are specific to certain [difficulties](difficulty.md).
 
 Passive features differ primarily from other [features](features.md) by affecting an entity constantly, without the need to take any actions. However, some passive features themselves enable actions to be taken, such as the passive features exclusive to [honour mode](https://bg3.wiki/wiki/Honour_mode) that enable certain NPCs to use [legendary actions](https://bg3.wiki/wiki/Legendary_action).
 

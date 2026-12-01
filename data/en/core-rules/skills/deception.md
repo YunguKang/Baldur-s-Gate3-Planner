@@ -15,7 +15,7 @@ wiki_categories:
 
 **Deception** is a [Charisma](../abilities/charisma.md)-based [Skill](https://bg3.wiki/wiki/Skills).
 
-The higher a creature's Charisma Score, the more likely they will succeed on Deception [Checks](https://bg3.wiki/wiki/Checks) to mislead others in conversations.
+The higher a creature's Charisma Score, the more likely they will succeed on Deception [Checks](../abilities.md) to mislead others in conversations.
 
 > “ Lie and cheat. Manipulate the truth. „
 
@@ -39,7 +39,7 @@ The following classes can choose to select **Deception** as a proficient skill a
 
 [Warlocks](../../classes/warlock.md) who choose the [Beguiling Influence](https://bg3.wiki/wiki/Beguiling_Influence) Eldritch Invocation gain proficiency in **Deception** and [Persuasion](persuasion.md).
 
-Characters who take the **Actor** [feat](https://bg3.wiki/wiki/Feat) gain [Expertise](https://bg3.wiki/wiki/Expertise) (and proficiency) in **Deception** and [Performance](performance.md).
+Characters who take the **Actor** [feat](../../feats/feats.md) gain [Expertise](../proficiency.md) (and proficiency) in **Deception** and [Performance](performance.md).
 
 Characters who take the [Illithid power](../../features/illithid-powers/illithid-powers.md) [Illithid Expertise](../../features/illithid-powers/illithid-expertise.md) gain expertise (and proficiency) in [Persuasion](persuasion.md), Deception, or [Intimidation](intimidation.md) [checks](../abilities.md).
 
@@ -64,7 +64,7 @@ Raising or lowering [Charisma](../abilities/charisma.md) also boosts/penalizes t
 
 | Name | Bonus or<br> Penalty | Notes |
 |---|---|---|
-| [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) | Advantage | All Charisma ability checks in dialogue ([beast](https://bg3.wiki/wiki/Beast) only) |
+| [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) | Advantage | All Charisma ability checks in dialogue ([beast](../../creatures/beast.md) only) |
 | [Arcane Shot: Beguiling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | Advantage | All Charisma ability checks in dialogue |
 | [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (target)<br>+1 (user) | All ability checks |
 | [Astral Knowledge: Charisma](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma) | Proficiency |  |
@@ -98,7 +98,7 @@ Raising or lowering [Charisma](../abilities/charisma.md) also boosts/penalizes t
 | [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | All ability checks |
 | [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
 | [Dark One's Own Luck](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | All ability checks once per short rest |
-| [Drunk](https://bg3.wiki/wiki/Drunk) | Disadvantage | All Dexterity/Charisma ability checks |
+| [Drunk](../../conditions/drunk.md) | Disadvantage | All Dexterity/Charisma ability checks |
 | [Favourable Beginnings](https://bg3.wiki/wiki/Favourable_Beginnings) | +Proficiency Bonus | First attack roll/persuasion/deception check against any target |
 | [Fetcher's Favour](https://bg3.wiki/wiki/Fetcher's_Favour) | 1d4 | All Charisma ability checks |
 | [Flesh Rot](https://bg3.wiki/wiki/Flesh_Rot) | Disadvantage | All Charisma ability checks |

@@ -15,7 +15,7 @@ wiki_categories:
 
 > For the achievement, see [Critical Hit](../unsorted/achievements.md).
 
-**Critical hits** occur when an attacker [rolls a natural 20](https://bg3.wiki/wiki/Dice_roll) on their [attack roll](attacks.md). Critical hits automatically land regardless of the target's [armour class](armour-class.md), and the attacker also rolls twice the normal number of dice to determine damage dealt.
+**Critical hits** occur when an attacker [rolls a natural 20](dice-rolls.md) on their [attack roll](attacks.md). Critical hits automatically land regardless of the target's [armour class](armour-class.md), and the attacker also rolls twice the normal number of dice to determine damage dealt.
 
 While initially a stochastic game mechanic, a number of features, abilities, and items allow one to manipulate the odds of scoring a critical hit. Combined with effects that make critical hits themselves stronger, building around critical hits can be a valid strategic option.
 
@@ -23,7 +23,7 @@ While initially a stochastic game mechanic, a number of features, abilities, and
 
 Any ability which uses an attack roll, including spell attacks, is capable of landing a critical hit. Any dice that are rolled for damage, including additional dice such as those from [smites](https://bg3.wiki/wiki/Divine_Smite) or [combat manoeuvres](../classes/subclasses/battle-master.md), are rolled twice. Abilities with multiple attack rolls like [Slashing Flourish](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged)) or [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) can have multiple critical hits, with each attack rolling independently of the other.
 
-Flat modifiers and bonuses to damage – including one's relevant [ability score modifier](abilities.md) and [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) – are not doubled. Attacks that deal a flat amount of damage rather than a die roll, such as [Familiars](https://bg3.wiki/wiki/Familiar), can roll critical hits but do not deal extra damage on doing so.
+Flat modifiers and bonuses to damage – including one's relevant [ability score modifier](abilities.md) and [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) – are not doubled. Attacks that deal a flat amount of damage rather than a die roll, such as [Familiars](../spells/level-1/find-familiar.md), can roll critical hits but do not deal extra damage on doing so.
 
 ## Reducing critical threshold
 
@@ -55,7 +55,7 @@ Some feats, passive features, and items reduce the critical hit threshold by 1, 
 
 ### Consumables
 
-- [Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness) - Reduces the number needed to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) by 1.
+- [Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness) - Reduces the number needed to roll a [Critical Hit](critical-hit.md) by 1.
 
 ### Class features
 

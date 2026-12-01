@@ -20,7 +20,7 @@ In [*Baldur's Gate 3*](https://bg3.wiki/wiki/Baldur's_Gate_3), every [companion]
 
 This system plays a pivotal role in each character's personal quest and how they react to the player character's actions; certain outcomes can only occur if the companion has high enough approval with the player character.
 
-Dialogue with companions changes based on their current approval rating with the player character, and might also affect the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) required to [persuade](skills/persuasion.md) them. Companions also have different thresholds required in order to begin or continue a [romance](../world/romance.md) with them.
+Dialogue with companions changes based on their current approval rating with the player character, and might also affect the [Difficulty Class](dice-rolls.md) required to [persuade](skills/persuasion.md) them. Companions also have different thresholds required in order to begin or continue a [romance](../world/romance.md) with them.
 
 ## Overview
 
@@ -99,7 +99,7 @@ Approval values are divided into broad categories. When not using a mouse (on co
 
 ## Notes and references
 
-1. ↑ Approval typically changes based on the proximity of eligible companions to the player character during qualifying events. If a companion's distance from the player character is great enough when an eligible event occurs, approval does not change. The [condition](conditions.md) of the companion does not matter. For example, being [asleep](../conditions/sleeping.md) or [dead](https://bg3.wiki/wiki/Dead) has no bearing on changes in approval, though it does prevent certain conversations from taking place that otherwise result in such changes.
+1. ↑ Approval typically changes based on the proximity of eligible companions to the player character during qualifying events. If a companion's distance from the player character is great enough when an eligible event occurs, approval does not change. The [condition](conditions.md) of the companion does not matter. For example, being [asleep](../conditions/sleeping.md) or [dead](../conditions/dead.md) has no bearing on changes in approval, though it does prevent certain conversations from taking place that otherwise result in such changes.
 2. ↑ It is well documented that there are numerous instances in the game where changes in approval likely *should* fire, but do not. This [Nexusmods page](https://www.nexusmods.com/baldursgate3/mods/17297) explains the problem and offers a solution via a mod.
 3. ↑ Companions who join the party later in the game sometimes have opportunities for large shifts in approval based on the player character's choices. For example, being kind or magnanimous with [Thaniel](https://bg3.wiki/wiki/Thaniel) after lifting the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) from the land in [Act Two](https://bg3.wiki/wiki/Act_Two) results in a gain of 20 approval with [Halsin](https://bg3.wiki/wiki/Halsin/approval) from that conversation event alone.
 4. ↑ Once maximum approval is obtained with a companion, the only ("vanilla") way to continue seeing positive approval messages for them is by first reducing their approval below maximum, such as via [Friends](https://bg3.wiki/wiki/Friends). A [mod](https://www.nexusmods.com/baldursgate3/mods/4675/) is also available.

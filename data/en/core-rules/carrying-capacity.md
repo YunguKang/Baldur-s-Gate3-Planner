@@ -34,7 +34,7 @@ wiki_categories:
 | [Enlarged](https://bg3.wiki/wiki/Enlarged) | x1.25 | [Bigboy's Chew Toy](https://bg3.wiki/wiki/Bigboy's_Chew_Toy) ([Whossa Large Fellow?](https://bg3.wiki/wiki/Whossa_Large_Fellow%3F)) | Duration: 10 turns |
 | [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) | x1.25 | [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus) | Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest) |
 | [Human Versatility](https://bg3.wiki/wiki/Human_Versatility) | x1.25 | [Human](../races/human.md) Passive Racial feature. | Permanent |
-| [Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed) | x1.25 | [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) passive. | While using the Subclass |
+| [Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed) | x1.25 | [Giant (barbarian subclass)](../classes/subclasses/giant-barbarian-subclass.md) passive. | While using the Subclass |
 | [Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed) + [Human Versatility](https://bg3.wiki/wiki/Human_Versatility) | x1.50 |  | Special case |
 | [Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(condition)) | x2.00 | [Enhance Ability: Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength) | Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest) |
 | [Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(condition)) | x2.00 | [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth) | While Equipped |

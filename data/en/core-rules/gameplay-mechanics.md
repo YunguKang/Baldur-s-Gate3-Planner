@@ -88,7 +88,7 @@ Additional modifiers can be applied, which are either bonuses which add to the r
 
 > Main article: [Advantage](advantage.md)
 
-[Advantage](advantage.md) and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) only apply to d20 rolls for [Attack Rolls](attacks.md), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Ability Checks](abilities.md). The die is rolled twice and the higher or lower number is applied respectively. This mechanic does not apply to [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll).
+[Advantage](advantage.md) and [Disadvantage](advantage.md) only apply to d20 rolls for [Attack Rolls](attacks.md), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Ability Checks](abilities.md). The die is rolled twice and the higher or lower number is applied respectively. This mechanic does not apply to [Damage Rolls](damage.md).
 
 ### Attacks
 
@@ -108,7 +108,7 @@ Critical hits occur when a creature [rolls](dice-rolls.md) a 20 before the addit
 
 > Main article: [Non-player characters](non-player-characters.md)
 
-Non-player characters are characters not controlled by the player. They have pre-determined behaviours and defined [ability scores](abilities.md), [class actions](https://bg3.wiki/wiki/Class_action), and inventories. NPCs can be divided into a number of archetypes that are not necessarily mutually exclusive, such as Traders and Bosses.
+Non-player characters are characters not controlled by the player. They have pre-determined behaviours and defined [ability scores](abilities.md), [class actions](actions.md), and inventories. NPCs can be divided into a number of archetypes that are not necessarily mutually exclusive, such as Traders and Bosses.
 
 ## Player Character
 
@@ -122,7 +122,7 @@ When starting the game, the player is prompted to create their own character. Th
 
 A character's class in Baldur's Gate 3 is one of their primary defining features. Each class represents a different calling, and each offers a number of unique abilities, powers, and skills that influence how that character interacts with the world.
 
-Player characters and all companions also have a [background](https://bg3.wiki/wiki/Background), [race](https://bg3.wiki/wiki/Race) and can use [equipment](../equipment/equipment.md). Having levels in a class allows access to *class features*, which are the features that set classes apart from each other.
+Player characters and all companions also have a [background](../backgrounds/backgrounds.md), [race](https://bg3.wiki/wiki/Race) and can use [equipment](../equipment/equipment.md). Having levels in a class allows access to *class features*, which are the features that set classes apart from each other.
 
 The [Character level](character-level.md) can be increased by gaining [Experience](experience.md), characters start at 0 experience and can gain up to 100,000 experience, which is the experience required to reach level 12.
 
@@ -150,7 +150,7 @@ Every creature has a set of basic statistics:
 
 > Main article: [Hit points](hit-points.md)
 
-Hit points (or HP), given in numbers, represent a creature's life force, or an object's structural integrity. They indicate how much damage you or a party member can take before being [Downed](https://bg3.wiki/wiki/Downed_(condition)), and how much damage creatures and items can take before being killed or destroyed.
+Hit points (or HP), given in numbers, represent a creature's life force, or an object's structural integrity. They indicate how much damage you or a party member can take before being [Downed](../conditions/downed.md), and how much damage creatures and items can take before being killed or destroyed.
 
 #### Armour Class
 
