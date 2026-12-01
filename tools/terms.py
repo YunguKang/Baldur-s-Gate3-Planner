@@ -5,6 +5,10 @@
       Page titles in the section plus the text of every internal link in those
       pages, minus terms already in the glossary. Output: en<TAB>count<TAB>kind
 
+  python3 tools/terms.py check
+      Report compound terms whose Korean does not contain the Korean of a
+      component term (e.g. "Hex (Strength)" must use the Korean of "Strength").
+
   python3 tools/terms.py merge new_terms.tsv
       Merge en<TAB>ko<TAB>confidence[<TAB>note] rows into terms.tsv
       (existing verified rows are never overwritten).
@@ -87,10 +91,26 @@ def merge(path: str):
     print(f"glossary: +{added} new, {updated} updated, {len(g)} total")
 
 
+def check():
+    g = load()
+    base = {k: v for k, v in g.items() if 1 <= len(k.split()) <= 3 and len(k) >= 4}
+    issues = 0
+    for k, row in sorted(g.items()):
+        for bk, brow in base.items():
+            if bk == k or not brow["ko"]:
+                continue
+            if re.search(rf"(?<![a-z]){re.escape(bk)}(?![a-z])", k) and brow["ko"] not in row["ko"]:
+                print(f"{row['en']} = {row['ko']}\t<- '{brow['en']}' is '{brow['ko']}'")
+                issues += 1
+    print(f"{issues} possible inconsistencies")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "candidates":
         candidates(sys.argv[2])
+    elif cmd == "check":
+        check()
     elif cmd == "merge":
         merge(sys.argv[2])
     else:
