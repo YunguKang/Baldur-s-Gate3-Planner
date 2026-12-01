@@ -279,7 +279,7 @@ Dialogue:
 
 **Result:**
 
-- Orin abducts one of the companions or [Yenna](https://bg3.wiki/wiki/Yenna). She then tries to coerce the party into killing [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) by threatening to kill her victim should they come for her first. The preceding scene differs depending on who is abducted.
+- Orin abducts one of the companions or [Yenna](https://bg3.wiki/wiki/Yenna). She then tries to coerce the party into killing [Enver Gortash](../creatures/enver-gortash.md) by threatening to kill her victim should they come for her first. The preceding scene differs depending on who is abducted.
 
 ## Technical details
 
@@ -384,7 +384,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering [Cazador's Palace](https://bg3.wiki/wiki/Cazador's_Palace).
+- Entering [Cazador's Palace](../locations/szarr-palace.md).
 
 **Result:**
 
@@ -426,7 +426,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering [Cazador's Palace](https://bg3.wiki/wiki/Cazador's_Palace).
+- Entering [Cazador's Palace](../locations/szarr-palace.md).
 
 **Result:**
 
@@ -515,7 +515,7 @@ Dialogue:
 
 **Requirements:**
 
-- Defeat [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- Defeat [Cazador Szarr](../creatures/cazador-szarr.md)
 
 **Cancelled by:** None
 
@@ -572,7 +572,7 @@ Dialogue:
 **Requirements:**
 
 - Having read [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus)
-- Being summoned to [Mystra](../characters/mystra.md) by [Elminster](https://bg3.wiki/wiki/Elminster)
+- Being summoned to [Mystra](../characters/mystra.md) by [Elminster](../creatures/elminster.md)
 
 **Cancelled by:** None
 
@@ -1120,7 +1120,7 @@ Dialogue:
 
 **Requirements:**
 
-- Kill [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) without Karlach being present
+- Kill [Enver Gortash](../creatures/enver-gortash.md) without Karlach being present
 
 **Cancelled by:** None
 
@@ -1265,7 +1265,7 @@ Dialogue:
 **Requirements:**
 
 - Romance Shadowheart and partner with her in Act Two
-- Shadowheart spared the [Nightsong](https://bg3.wiki/wiki/Aylin)
+- Shadowheart spared the [Nightsong](../creatures/aylin.md)
 - 40 Approval or higher with Shadowheart
 - Knowing that Shadowheart cannot swim
 
@@ -1320,7 +1320,7 @@ Dialogue:
 **Requirements:**
 
 - Romance Shadowheart and partner with her in Act Two
-- Shadowheart spared the [Nightsong](https://bg3.wiki/wiki/Aylin)
+- Shadowheart spared the [Nightsong](../creatures/aylin.md)
 - The player helping Shadowheart to swim in the previous night
 
 **Cancelled by:** None
@@ -1372,7 +1372,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) and completing [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
+- Entering the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) and completing [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
 
 **Result:**
 
@@ -1424,7 +1424,7 @@ Dialogue:
 
 **Result:**
 
-- Romance scene with Shadowheart. Shadowheart explains to the player character that she wants to do a Nightfall ritual to gain [Shar's](../unsorted/shar.md) blessing. This ritual requires the participants do a wicked deed, followed by a feast. In this case, the wicked dead is smearing [Aylin's](https://bg3.wiki/wiki/Aylin) blood onto a statue of [Selune](https://bg3.wiki/wiki/Selune). This is followed by Shadowheart and the player character having sex.
+- Romance scene with Shadowheart. Shadowheart explains to the player character that she wants to do a Nightfall ritual to gain [Shar's](../unsorted/shar.md) blessing. This ritual requires the participants do a wicked deed, followed by a feast. In this case, the wicked dead is smearing [Aylin's](../creatures/aylin.md) blood onto a statue of [Selune](https://bg3.wiki/wiki/Selune). This is followed by Shadowheart and the player character having sex.
 
 ## Technical details
 
@@ -1518,7 +1518,7 @@ Dialogue:
 
 **Result:**
 
-- If Shadowheart is not present in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) and the party kills her parents, or if she saves her parents but they are killed at camp, Shadowheart will be angry and leave the party permanently.
+- If Shadowheart is not present in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) and the party kills her parents, or if she saves her parents but they are killed at camp, Shadowheart will be angry and leave the party permanently.
 
 ## Technical details
 
@@ -1557,7 +1557,7 @@ Dialogue:
 **Requirements:**
 
 - Recruiting Wyll
-- Talking with [Mizora](https://bg3.wiki/wiki/Mizora) on [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm's_Crossing) bridge to [Lower City](https://bg3.wiki/wiki/Lower_City) after [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)'s coronation.
+- Talking with [Mizora](https://bg3.wiki/wiki/Mizora) on [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm's_Crossing) bridge to [Lower City](https://bg3.wiki/wiki/Lower_City) after [Enver Gortash](../creatures/enver-gortash.md)'s coronation.
 
 **Cancelled by:** None
 
@@ -1740,7 +1740,7 @@ Dialogue:
 
 > See also: [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
 
-**Aylin's attempted abduction** is a **camp follower** camp night featuring [Aylin](https://bg3.wiki/wiki/Aylin).
+**Aylin's attempted abduction** is a **camp follower** camp night featuring [Aylin](../creatures/aylin.md).
 
 ## Details
 
@@ -1788,7 +1788,7 @@ Dialogue:
 
 ## The Emperor reminisces
 
-**The Emperor reminisces** is a **general** camp night featuring [The Emperor](https://bg3.wiki/wiki/The_Emperor).
+**The Emperor reminisces** is a **general** camp night featuring [The Emperor](../creatures/the-emperor.md).
 
 ## Details
 
@@ -1836,7 +1836,7 @@ Dialogue:
 
 > See also: [The Emperor/Romance](https://bg3.wiki/wiki/The_Emperor/Romance)
 
-**The Emperor's romance night** is a **romance, general** camp night featuring [The Emperor](https://bg3.wiki/wiki/The_Emperor).
+**The Emperor's romance night** is a **romance, general** camp night featuring [The Emperor](../creatures/the-emperor.md).
 
 ## Details
 
@@ -1897,7 +1897,7 @@ Dialogue:
 
 **Cancelled by:** Volo's death in the fight<br>**Result:**
 
-- Volo joins the camp as a permanent [Camp Follower](https://bg3.wiki/wiki/Camp_Follower).
+- Volo joins the camp as a permanent [Camp Follower](../characters/camp-followers.md).
 - Volo relates the player character of the [Slayer](https://bg3.wiki/wiki/Slayer) and gives them the book [Regarding the Slayer](https://bg3.wiki/wiki/Regarding_the_Slayer).
 
 ## Technical details
@@ -2057,4 +2057,4 @@ Dialogue:
 ## Notes and references
 
 1. ↑ Doing so will play her reaction scene similar as if she was in the active party during his death.
-2. ↑ Outside of Shadowheart killing them herself in the [Chamber of Loss](https://bg3.wiki/wiki/Chamber_of_Loss).
+2. ↑ Outside of Shadowheart killing them herself in the [Chamber of Loss](../locations/cloister-of-sombre-embrace.md).

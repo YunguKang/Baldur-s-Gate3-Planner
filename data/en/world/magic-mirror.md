@@ -45,7 +45,7 @@ wiki_categories:
 
 `OBJ_GenericImmutableObject`
 
-The **Magic Mirror** is an environmental object in the [Campsite](../locations/campsite.md) which can be used to change the appearance of a [Custom](../character-creation/origins.md) or [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) player character, or a [hireling](https://bg3.wiki/wiki/Hirelings), but not other [origin characters](../character-creation/origins.md).
+The **Magic Mirror** is an environmental object in the [Campsite](../locations/campsite.md) which can be used to change the appearance of a [Custom](../character-creation/origins.md) or [Dark Urge](../characters/the-dark-urge-origin.md) player character, or a [hireling](https://bg3.wiki/wiki/Hirelings), but not other [origin characters](../character-creation/origins.md).
 
 ## Involvement
 

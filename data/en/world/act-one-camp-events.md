@@ -355,7 +355,7 @@ Dialogue:
 **Cancelled by:**
 
 - Entering the [forest](https://bg3.wiki/wiki/Forest)
-- Entering the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- Entering the [Emerald Grove](../locations/emerald-grove.md)
 - The Third ceremorphosis night
 
 **Result:**
@@ -418,7 +418,7 @@ ID:
 
 - The First night's contemplation
 - The First ceremorphosis night
-- Entering the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- Entering the [Emerald Grove](../locations/emerald-grove.md)
 
 **Cancelled by:**
 
@@ -736,7 +736,7 @@ Dialogue:
 - At least one of the following:
   - First night contemplation
   - First ceremorphosis camp night
-  - Entering the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+  - Entering the [Emerald Grove](../locations/emerald-grove.md)
 
 **Cancelled by:**
 
@@ -942,7 +942,7 @@ Dialogue:
 
 **Result:**
 
-- During the next long rest Astarion will be reading the necromancy, hoping it will give him an edge over [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+- During the next long rest Astarion will be reading the necromancy, hoping it will give him an edge over [Cazador Szarr](../creatures/cazador-szarr.md).
 
 ## Technical details
 
@@ -1371,7 +1371,7 @@ Dialogue:
 **Requirements:**
 
 - Giving Gale at least one Magic Item
-- Finding [Elminster](https://bg3.wiki/wiki/Elminster) near the entrance to the [Shadow Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), either at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) or after taking the elevator from [Grymforge](https://bg3.wiki/wiki/Grymforge), and inviting him to camp. This event is notable for triggering during the day. It can also trigger when taking a Long Rest if the party has ignored Elminster at both of his possible locations.
+- Finding [Elminster](../creatures/elminster.md) near the entrance to the [Shadow Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), either at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) or after taking the elevator from [Grymforge](https://bg3.wiki/wiki/Grymforge), and inviting him to camp. This event is notable for triggering during the day. It can also trigger when taking a Long Rest if the party has ignored Elminster at both of his possible locations.
 
 **Cancelled by:**
 
@@ -1473,7 +1473,7 @@ Dialogue:
 
 **Requirements:**
 
-- Completing [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove), while siding with [Minthara](https://bg3.wiki/wiki/Minthara) and the [Goblins](https://bg3.wiki/wiki/Goblins)
+- Completing [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove), while siding with [Minthara](https://bg3.wiki/wiki/Minthara) and the [Goblins](../races/goblin.md)
 - Talking to Minthara to initiate the party.
 
 **Cancelled by:**
@@ -2179,7 +2179,7 @@ Dialogue:
 
 **Result:**
 
-- The player character and Minthara two meet later at night at the campsite altar. After the sex cutscene, the player character wakes up with Minthara in their arms. They can choose to focus on her desire, or do a DC 15 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) to push deeper into her fears. Minthara admits she did not feel the presence of the [Absolute](https://bg3.wiki/wiki/Absolute) and confesses she felt strangely comfortable in her moments free from it.
+- The player character and Minthara two meet later at night at the campsite altar. After the sex cutscene, the player character wakes up with Minthara in their arms. They can choose to focus on her desire, or do a DC 15 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) to push deeper into her fears. Minthara admits she did not feel the presence of the [Absolute](../unsorted/absolute.md) and confesses she felt strangely comfortable in her moments free from it.
 
 - The [The Dark Urge](../characters/the-dark-urge-origin.md) can choose to give in to The Urge and kill her - granting the player character her [Mind Flayer tadpole](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen).
 
@@ -2212,7 +2212,7 @@ Post-Dialogue:
 
 **Result:**
 
-- Oathbreaker Knight joins the camp as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower), offering to restore the player character's Oath or to help them become a Paladin [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker).
+- Oathbreaker Knight joins the camp as [Camp Follower](../characters/camp-followers.md), offering to restore the player character's Oath or to help them become a Paladin [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker).
 
 ## Technical details
 
@@ -2238,7 +2238,7 @@ Dialogue:
 
 **Result:**
 
-- Scratch permanently joins the camp as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower).
+- Scratch permanently joins the camp as [Camp Follower](../characters/camp-followers.md).
 
 ## Technical details
 
@@ -2345,7 +2345,7 @@ Dialogue:
 
 **Result:**
 
-- The Owlbear Cub returns and is wounded on one of his legs. If the player character succeeds a skill check to heal him, the Owlbear Cub becomes a permanent [Camp Follower](https://bg3.wiki/wiki/Camp_followers). Like the previous event, the options differ using [Speak with Animals](../spells/level-1/speak-with-animals.md).
+- The Owlbear Cub returns and is wounded on one of his legs. If the player character succeeds a skill check to heal him, the Owlbear Cub becomes a permanent [Camp Follower](../characters/camp-followers.md). Like the previous event, the options differ using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
 ## Technical details
 
@@ -2731,7 +2731,7 @@ Post-Dialogue:
 
 **Result:**
 
-- Volo joins the camp as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower) temporarily (until he fulfils his surgery attempt, or until the interlude at [Wyrm's Lookout](https://bg3.wiki/wiki/Wyrm's_Lookout)).
+- Volo joins the camp as [Camp Follower](../characters/camp-followers.md) temporarily (until he fulfils his surgery attempt, or until the interlude at [Wyrm's Lookout](https://bg3.wiki/wiki/Wyrm's_Lookout)).
 
 ## Technical details
 
@@ -2756,7 +2756,7 @@ Dialogue:
 **Cancelled by:** Arriving to the [Wyrm's Lookout](https://bg3.wiki/wiki/Wyrm's_Lookout)<br>**Result:**
 
 - Either:
-  - Volo remains at the camp as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower) temporarily (until he fulfils his surgery attempt, or until the interlude at [Wyrm's Lookout](https://bg3.wiki/wiki/Wyrm's_Lookout)).
+  - Volo remains at the camp as [Camp Follower](../characters/camp-followers.md) temporarily (until he fulfils his surgery attempt, or until the interlude at [Wyrm's Lookout](https://bg3.wiki/wiki/Wyrm's_Lookout)).
   - Volo flees, leaving [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye) to the player character as a compensation for unsuccessful surgery
 
 ## Technical details
@@ -2785,7 +2785,7 @@ Dialogue:
 
 **Result:**
 
-- Withers joins the camp permanently as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower) and offers his services.
+- Withers joins the camp permanently as [Camp Follower](../characters/camp-followers.md) and offers his services.
 
 ## Technical details
 
@@ -3071,7 +3071,7 @@ Post-Dialogue:
 
 **Result:**
 
-- Astarion dreams about his past with [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) and how the vampire lord forbade him from drinking the blood of sentient beings. When Astarion wakes up, he realizes he is free from Cazador, allowing him to drink the blood of one of the companions. Choosing to do so, prompts a skill check. If Lae'zel, Shadowheart or Wyll are chosen and the skill check succeeds, Astarion is able to feed and must pass a Saving Throw or the affected companion permanently dies. If the skill check fails, they wake up and confront Astarion about his vampirism. If the Persuasion or Deception check are failed, the affected companion leaves the party. Gale always wakes up since Astarion cannot feed on him because of the Orb and Astarion does not bother with Karlach because of the infernal engine in her chest. While Karlach technically *can* be chosen as the victim and has lines for it if he is caught, doing so requires very specific actions such as not Long Resting until the party return to the Wilderness from the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) *after she gets her second upgrade* from [Dammon](https://bg3.wiki/wiki/Dammon) and avoiding any companion confronting him on his identity.
+- Astarion dreams about his past with [Cazador Szarr](../creatures/cazador-szarr.md) and how the vampire lord forbade him from drinking the blood of sentient beings. When Astarion wakes up, he realizes he is free from Cazador, allowing him to drink the blood of one of the companions. Choosing to do so, prompts a skill check. If Lae'zel, Shadowheart or Wyll are chosen and the skill check succeeds, Astarion is able to feed and must pass a Saving Throw or the affected companion permanently dies. If the skill check fails, they wake up and confront Astarion about his vampirism. If the Persuasion or Deception check are failed, the affected companion leaves the party. Gale always wakes up since Astarion cannot feed on him because of the Orb and Astarion does not bother with Karlach because of the infernal engine in her chest. While Karlach technically *can* be chosen as the victim and has lines for it if he is caught, doing so requires very specific actions such as not Long Resting until the party return to the Wilderness from the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) *after she gets her second upgrade* from [Dammon](https://bg3.wiki/wiki/Dammon) and avoiding any companion confronting him on his identity.
 
 ## Technical details
 
@@ -3216,7 +3216,7 @@ Dialogue:
 
 **Result:**
 
-- Karlach tries to sleep, but has difficulties due to her infernal engine heating up. She blames [Zariel](https://bg3.wiki/wiki/Zariel) and [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) for it and recalls trying to catch up with Dammon.
+- Karlach tries to sleep, but has difficulties due to her infernal engine heating up. She blames [Zariel](https://bg3.wiki/wiki/Zariel) and [Enver Gortash](../creatures/enver-gortash.md) for it and recalls trying to catch up with Dammon.
 
 ## Technical details
 
@@ -3260,7 +3260,7 @@ Dialogue:
 
 **Result:**
 
-- Upon the first [Long Rest](https://bg3.wiki/wiki/Long_Rest) [Tara](https://bg3.wiki/wiki/Tara) appears. She notes Gale's somewhat ill appearance, and expresses concern. She also provides Gale with a magic item, the [Ring of Evasion](https://bg3.wiki/wiki/Ring_of_Evasion), that he can consume when he awakes, to prevent the Netherese Orb from detonating. She remains within the [Campsite](../locations/campsite.md) as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower).
+- Upon the first [Long Rest](https://bg3.wiki/wiki/Long_Rest) [Tara](https://bg3.wiki/wiki/Tara) appears. She notes Gale's somewhat ill appearance, and expresses concern. She also provides Gale with a magic item, the [Ring of Evasion](https://bg3.wiki/wiki/Ring_of_Evasion), that he can consume when he awakes, to prevent the Netherese Orb from detonating. She remains within the [Campsite](../locations/campsite.md) as [Camp Follower](../characters/camp-followers.md).
 
 ## Technical details
 

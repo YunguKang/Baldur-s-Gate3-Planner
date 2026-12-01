@@ -49,7 +49,7 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Lae'zel reflects on Crèche visit](act-one-camp-events.md) | Origin | • [Lae'zel](https://bg3.wiki/wiki/Lae'zel) |  | 1 |
 | [Wyll is rewarded for killing Karlach](act-one-camp-events.md) | Origin | • [Wyll](https://bg3.wiki/wiki/Wyll)<br>• [Mizora](https://bg3.wiki/wiki/Mizora) |  | 1 |
 | [First Dream Guardian dream](act-one-camp-events.md) | General, Companion | • [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian)<br>• [Lae'zel](https://bg3.wiki/wiki/Lae'zel) |  | 1 |
-| [First ceremorphosis night](act-one-camp-events.md) | General |  | • Entering the [forest](https://bg3.wiki/wiki/Forest)<br>• Entering the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)<br>• The Third ceremorphosis night | 1 |
+| [First ceremorphosis night](act-one-camp-events.md) | General |  | • Entering the [forest](https://bg3.wiki/wiki/Forest)<br>• Entering the [Emerald Grove](../locations/emerald-grove.md)<br>• The Third ceremorphosis night | 1 |
 | [Second ceremorphosis night](act-one-camp-events.md) | General |  | • Entering the [forest](https://bg3.wiki/wiki/Forest)<br>• The Third ceremorphosis night | 1 |
 | [Third ceremorphosis night](act-one-camp-events.md) | General |  | • Entering the [forest](https://bg3.wiki/wiki/Forest)<br>• First Dream Guardian dream | 1 |
 | [Second Dream Guardian dream](act-one-camp-events.md) | General | • [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) | • Meeting the Dream Guardian through the Planecaster in [Crèche Y'llek's Inquisitor's Chamber](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek#Inquisitor's_Chamber) or entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell) | 1 |
@@ -112,10 +112,10 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Gale reflects on Elminster's letter](act-two-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 2 |
 | [Gale's last night alive (Origin)](act-two-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 2 |
 | [Shadowheart recalls a dream of her past](act-two-camp-events.md) | Origin | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) |  | 2 |
-| [Githyanki attack at Wyrm's Lookout](act-two-camp-events.md) | General | • [The Emperor](https://bg3.wiki/wiki/The_Emperor) |  | 2 |
+| [Githyanki attack at Wyrm's Lookout](act-two-camp-events.md) | General | • [The Emperor](../creatures/the-emperor.md) |  | 2 |
 | [Dream Guardian shows vulnerability](act-two-camp-events.md) | General | • [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) | • Defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) | 2 |
 | [Ogres demand payment](act-two-camp-events.md) | General | • [Lump](https://bg3.wiki/wiki/Lump) |  | 2 |
-| [The Emperor's true nature](act-two-camp-events.md) | General | • [The Emperor](https://bg3.wiki/wiki/The_Emperor) |  | 2 |
+| [The Emperor's true nature](act-two-camp-events.md) | General | • [The Emperor](../creatures/the-emperor.md) |  | 2 |
 | [Gale's last night alive](act-two-camp-events.md) | Companion, Romance | • [Gale](https://bg3.wiki/wiki/Gale) | • Entering the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) | 2 |
 | [Astarion met Araj (Friendship)](act-two-camp-events.md) | Companion | • [Astarion](../creatures/astarion.md) | • Dating Astarion | 2 |
 | [Astarion discusses controlling the tadpoles](act-two-camp-events.md) | Companion | • [Astarion](../creatures/astarion.md) |  | 2 |
@@ -125,7 +125,7 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Shadowheart discovers her past](act-two-camp-events.md) | Companion | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) |  | 2 |
 | [Shadowheart is not affected by the Shadow Curse](act-two-camp-events.md) | Companion | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) | • Either: • Entering [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) or [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)<br>• Shadowheart knowing that she's immune to the curse | 2 |
 | [Rescuing Zariel's asset](act-two-camp-events.md) | Companion | • [Wyll](https://bg3.wiki/wiki/Wyll) |  | 2 |
-| [The Emperor's romance night](act-three-camp-events.md) | Romance, General | • [The Emperor](https://bg3.wiki/wiki/The_Emperor) |  | 3 |
+| [The Emperor's romance night](act-three-camp-events.md) | Romance, General | • [The Emperor](../creatures/the-emperor.md) |  | 3 |
 | [Astarion's morbid date](act-three-camp-events.md) | Romance | • [Astarion](../creatures/astarion.md) |  | 3 |
 | [Gale romantic boat ride](act-three-camp-events.md) | Romance | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
 | [Halsin's romantic night](act-three-camp-events.md) | Romance | • [Halsin](https://bg3.wiki/wiki/Halsin) |  | 3 |
@@ -135,10 +135,10 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Mizora's romance night](act-three-camp-events.md) | Romance | • [Mizora](https://bg3.wiki/wiki/Mizora) |  | 3 |
 | [Sharran Shadowheart's Nightfall Ritual](act-three-camp-events.md) | Romance | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) |  | 3 |
 | [Selûnite Shadowheart wants a shared future](act-three-camp-events.md) | Romance | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) |  | 3 |
-| [Sharran Shadowheart puts deity before date](act-three-camp-events.md) | Romance | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) | • Entering the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) and completing [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness). | 3 |
+| [Sharran Shadowheart puts deity before date](act-three-camp-events.md) | Romance | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) | • Entering the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) and completing [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness). | 3 |
 | [Selûnite Shadowheart goes swimming](act-three-camp-events.md) | Romance | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) |  | 3 |
 | [Wyll proposes at the Wilden Oak](act-three-camp-events.md) | Romance | • [Wyll](https://bg3.wiki/wiki/Wyll) |  | 3 |
-| [Astarion's attempted abduction (Origin)](act-three-camp-events.md) | Origin | • [Astarion](../creatures/astarion.md) | • Entering [Cazador's Palace](https://bg3.wiki/wiki/Cazador's_Palace). | 3 |
+| [Astarion's attempted abduction (Origin)](act-three-camp-events.md) | Origin | • [Astarion](../creatures/astarion.md) | • Entering [Cazador's Palace](../locations/szarr-palace.md). | 3 |
 | [Jaheira confronts the Dark Urge](act-three-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md)<br>• [Jaheira](https://bg3.wiki/wiki/Jaheira)<br>• [Minsc](https://bg3.wiki/wiki/Minsc) | • Long Resting while Jaheira is not in the party after experiencing the vision. | 3 |
 | [Bhaal sends his spawn a vision](act-three-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) | • Entering [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress). | 3 |
 | [Orin is defeated without the Dark Urge present](act-three-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) |  | 3 |
@@ -146,12 +146,12 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Gale is informed the Crown of Karsus exists](act-three-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
 | [Karlach reflects on the House of Hope (Origin)](act-three-camp-events.md) | Origin | • [Karlach](../creatures/karlach.md) |  | 3 |
 | [Orin impersonates her victim](act-three-camp-events.md) | General | • [Orin](https://bg3.wiki/wiki/Orin) | • Having already encountered Orin in the sewers. | 3 |
-| [The Emperor reminisces](act-three-camp-events.md) | General | • [The Emperor](https://bg3.wiki/wiki/The_Emperor) | • Completing [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout) | 3 |
+| [The Emperor reminisces](act-three-camp-events.md) | General | • [The Emperor](../creatures/the-emperor.md) | • Completing [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout) | 3 |
 | [Yurgir visits camp](act-three-camp-events.md) | General | • [Yurgir](https://bg3.wiki/wiki/Yurgir) | • Entering the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). | 3 |
 | [Orin displays Zevlor's corpse](act-three-camp-events.md) | General | • [Zevlor](https://bg3.wiki/wiki/Zevlor) |  | 3 |
 | [Jaheira's and Minsc's reunion](act-three-camp-events.md) | Companion | • [Jaheira](https://bg3.wiki/wiki/Jaheira)<br>• [Minsc](https://bg3.wiki/wiki/Minsc) |  | 3 |
 | [Astarion reflects on defeating Cazador](act-three-camp-events.md) | Companion | • [Astarion](../creatures/astarion.md) |  | 3 |
-| [Astarion's attempted abduction](act-three-camp-events.md) | Companion | • [Astarion](../creatures/astarion.md) | • Entering [Cazador's Palace](https://bg3.wiki/wiki/Cazador's_Palace). | 3 |
+| [Astarion's attempted abduction](act-three-camp-events.md) | Companion | • [Astarion](../creatures/astarion.md) | • Entering [Cazador's Palace](../locations/szarr-palace.md). | 3 |
 | [Gale learns about the Crown from Raphael](act-three-camp-events.md) | Companion | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
 | [Gale reads The Annals of Karsus](act-three-camp-events.md) | Companion | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
 | [Gale objects to Raphael's contract](act-three-camp-events.md) | Companion | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
@@ -161,6 +161,6 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Shadowheart reflects on leaving Shar](act-three-camp-events.md) | Companion | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) | • Allowing Shadowheart to sacrifice her parents in [Shar's](../unsorted/shar.md) name or another party member kill the parents themselves | 3 |
 | [Shadowheart leaves after her parents are killed](act-three-camp-events.md) | Companion | • [Shadowheart](https://bg3.wiki/wiki/Shadowheart) |  | 3 |
 | [Wyll's choice: father or freedom?](act-three-camp-events.md) | Companion | • [Wyll](https://bg3.wiki/wiki/Wyll) |  | 3 |
-| [Aylin's attempted abduction](act-three-camp-events.md) | Camp follower | • [Aylin](https://bg3.wiki/wiki/Aylin) | • Aylin leaving camp to confront [Lorroakan](https://bg3.wiki/wiki/Lorroakan). | 3 |
+| [Aylin's attempted abduction](act-three-camp-events.md) | Camp follower | • [Aylin](../creatures/aylin.md) | • Aylin leaving camp to confront [Lorroakan](https://bg3.wiki/wiki/Lorroakan). | 3 |
 | [Mizora offers to resurrect Ulder Ravengard](act-three-camp-events.md) | Camp follower | • [Mizora](https://bg3.wiki/wiki/Mizora) |  | 3 |
 | [Volo joins camp again](act-three-camp-events.md) | Camp follower | • [Volo](https://bg3.wiki/wiki/Volo) | Volo's death in the fight | 3 |

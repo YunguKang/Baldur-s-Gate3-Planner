@@ -21,9 +21,9 @@ wiki_categories:
 
 ## Overview
 
-All romances are available to all player characters regardless of race, sex, or whether they are a [Custom](https://bg3.wiki/wiki/Custom) or [Origin](https://bg3.wiki/wiki/Origin) character.[1] All origin companions, Halsin, and Minthara can be romanced; Jaheira and Minsc can not. Romance is available in multiplayer, but player characters cannot start a romance with each other.
+All romances are available to all player characters regardless of race, sex, or whether they are a [Custom](../character-creation/origins.md) or [Origin](https://bg3.wiki/wiki/Origin) character.[1] All origin companions, Halsin, and Minthara can be romanced; Jaheira and Minsc can not. Romance is available in multiplayer, but player characters cannot start a romance with each other.
 
-Some relationships can find their peak in sexual scenes, while others follow different paths. More significant relationships occur only with [Companions](https://bg3.wiki/wiki/Companion). If a romance progresses sufficiently, kissing animations may become available.[2]
+Some relationships can find their peak in sexual scenes, while others follow different paths. More significant relationships occur only with [Companions](../characters/companions.md). If a romance progresses sufficiently, kissing animations may become available.[2]
 
 While the player character is in a relationship with one or more companions and is travelling (or has just left camp) they may hear other party members comment or banter on the relationship in some way, if the romanced companion is present. The content of these conversations vary depending on the makeup of the party, the events that have transpired and the companion being romanced. Also, while in camp, conversations with other companions may adjust if the player character is in a relationship, and as it progresses.
 
@@ -58,7 +58,7 @@ The following scenes are only available if the [Dark Urge](../characters/the-dar
 5. ↑ Player characters can engage in a one-night stand with Mizora during Act Three, but only if Wyll is in the party.
 6. ↑ Naoise is a courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), a brothel just outside Baldur's Gate. She is on the third floor in her room, Nymph's Grotto.
 7. ↑ 7.0 7.1 Nym and Sorn Orlith are twins and courtesans working at Sharess' Caress. The player character can pay for their services, or earn them as a reward in the quest [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_'Stern_Librarian'_Ffion).
-8. ↑ After completing the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout), the player character can choose to have an [intimate encounter](https://bg3.wiki/wiki/The_Emperor#Romance_2) with the Emperor in a dream during a long rest.
+8. ↑ After completing the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout), the player character can choose to have an [intimate encounter](../creatures/the-emperor.md) with the Emperor in a dream during a long rest.
 9. ↑ [Pushing BG3's Romance System To The Breaking Point](https://www.youtube.com/watch?v=mAZEVWRzSps) – SlimX
 10. ↑ This event almost always happens for the Dark Urge unless the party resolves Act Two with minimal or no resting after Ketheric Thorm is defeated.
 

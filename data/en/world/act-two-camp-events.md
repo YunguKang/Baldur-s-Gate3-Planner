@@ -355,7 +355,7 @@ Dialogue:
 
 **Result:**
 
-- Astarion has a dream where he remembers [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) carving runes on his back. With a DC 14 [Intelligence](../core-rules/abilities/intelligence.md) [Check](../core-rules/abilities.md), he can understand they are infernal.
+- Astarion has a dream where he remembers [Cazador Szarr](../creatures/cazador-szarr.md) carving runes on his back. With a DC 14 [Intelligence](../core-rules/abilities/intelligence.md) [Check](../core-rules/abilities.md), he can understand they are infernal.
 
 ## Technical details
 
@@ -740,7 +740,7 @@ Dialogue:
 
 **Requirements:**
 
-- Long rest after the conversation with [Elminster](https://bg3.wiki/wiki/Elminster)
+- Long rest after the conversation with [Elminster](../creatures/elminster.md)
 
 **Cancelled by:** None
 
@@ -898,7 +898,7 @@ Pre-Dialogue:
 
 **Result:**
 
-- When meeting Karlach back at camp, she questions the players character if everything she has been going through is due to [Gortash](https://bg3.wiki/wiki/Enver_Gortash). She will remark her engine is getting hotter and it will explode if they do not find a way to fix it.
+- When meeting Karlach back at camp, she questions the players character if everything she has been going through is due to [Gortash](../creatures/enver-gortash.md). She will remark her engine is getting hotter and it will explode if they do not find a way to fix it.
 
 ## Technical details
 
@@ -1031,7 +1031,7 @@ Dialogue:
 
 **Requirements:**
 
-- Sparing [Aylin](https://bg3.wiki/wiki/Aylin)
+- Sparing [Aylin](../creatures/aylin.md)
 - Defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
 
 **Cancelled by:** None
@@ -1278,7 +1278,7 @@ Dialogue:
 
 - Either:
   - [Isobel](https://bg3.wiki/wiki/Isobel) is abducted by Marcus
-  - She survives until after freeing the [Nightsong](https://bg3.wiki/wiki/Aylin)
+  - She survives until after freeing the [Nightsong](../creatures/aylin.md)
 
 **Cancelled by:**
 
@@ -1326,7 +1326,7 @@ Dialogue:
 
 > See also: [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector)
 
-**Githyanki attack at Wyrm's Lookout** is a **general** camp night featuring [The Emperor](https://bg3.wiki/wiki/The_Emperor).
+**Githyanki attack at Wyrm's Lookout** is a **general** camp night featuring [The Emperor](../creatures/the-emperor.md).
 
 ## Details
 
@@ -1370,7 +1370,7 @@ Dialogue:
 
 ## The Emperor's true nature
 
-**The Emperor's true nature** is a **general** camp night featuring [The Emperor](https://bg3.wiki/wiki/The_Emperor).
+**The Emperor's true nature** is a **general** camp night featuring [The Emperor](../creatures/the-emperor.md).
 
 ## Details
 

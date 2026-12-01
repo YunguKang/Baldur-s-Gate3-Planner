@@ -17,7 +17,7 @@ wiki_categories:
 
 ## Overview
 
-Interacting with most characters opens a dialogue cutscene where the active party member can choose from a given set of questions, comments and responses. The game can be highly reactive to choices made during dialogue, in both short and long term repercussions. The speaker’s [class](https://bg3.wiki/wiki/Class) and [race](https://bg3.wiki/wiki/Race) often unlock new options, and additional choices can appear based on discoveries made in game[1].
+Interacting with most characters opens a dialogue cutscene where the active party member can choose from a given set of questions, comments and responses. The game can be highly reactive to choices made during dialogue, in both short and long term repercussions. The speaker’s [class](../classes/classes.md) and [race](https://bg3.wiki/wiki/Race) often unlock new options, and additional choices can appear based on discoveries made in game[1].
 
 Occasionally a conversation option may include [ability checks](../core-rules/abilities.md) such as [Dexterity](../core-rules/abilities/dexterity.md), [Strength](../core-rules/abilities/strength.md), or [Wisdom](../core-rules/abilities/wisdom.md). Sometimes the interacting party member may rely on skills, including [Intimidation](../core-rules/skills/intimidation.md), [History](../core-rules/skills/history.md), or [Persuasion](../core-rules/skills/persuasion.md). Certain spells can also be cast during dialogue, such as [Guidance](../spells/level-0/guidance.md). Other spells, like [Friends](https://bg3.wiki/wiki/Friends) or [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) might be frowned upon if discovered, especially in Tactician and Honour [mode](../core-rules/difficulty.md). Additionally, the spells [Speak with Animals](../spells/level-1/speak-with-animals.md) or [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) are required for certain dialogues.
 
@@ -31,7 +31,7 @@ See below for pages detailing each companion's banter
 
 [Astarion Banter](../unsorted/astarion-banter.md)
 
-[Gale Banter](https://bg3.wiki/wiki/Gale/banter)
+[Gale Banter](../unsorted/gale-banter.md)
 
 [Halsin Banter](https://bg3.wiki/wiki/Halsin/banter)
 
