@@ -229,7 +229,7 @@ wiki_categories:
 민첩은 크리처의 날렵함과 반사 신경을 나타내며, [몽크](../classes/monk.md), [레인저](../classes/ranger.md), [로그](../classes/rogue.md)에게 게임이 추천하는 주 능력치다.
 
 - **명중 및 피해 굴림**: 크리처는 원거리 무기의 명중 및 피해 굴림 결과에 민첩 수정치를 더하며, 민첩 수치가 근력 수치보다 높으면 [교묘함](../unsorted/finesse.md) 속성이 있는 근접 무기에도 더한다.
-- **방어력**: 크리처는 [방어력](armour-class.md) (AC)에도 민첩 수정치를 더해 공격에 맞기 더 어려워진다. 이 보너스는 평갑 [방어구](../equipment/armour/armour.md)를 입으면 최대 *+2*까지만 적용되고([특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 특성이 있는 방어구는 제외), 중갑을 입으면 무시된다.
+- **방어력**: 크리처는 [방어력](armour-class.md) (AC)에도 민첩 수정치를 더해 공격에 맞기 더 어려워진다. 이 보너스는 평갑 [갑옷](../equipment/armour/armour.md)을 입으면 최대 *+2*까지만 적용되고([특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 특성이 있는 방어구는 제외), 중갑을 입으면 무시된다.
 - **우선권**: 크리처는 전투 중 [턴 순서](https://bg3.wiki/wiki/Turn_order)를 정하는 [우선권](initiative.md)을 굴릴 때 민첩 수정치를 더한다.
 
 - **민첩 판정**: 민첩 판정은 날렵하게 움직이려 할 때 이루어진다.

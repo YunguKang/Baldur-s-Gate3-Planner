@@ -72,8 +72,8 @@ wiki_categories:
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 민첩](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity) | 숙련 | 모든 민첩 기술 |
 | [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
-| [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
-| [행운 왜곡: 능력 판정 페널티](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty) | -1d4 | 모든 능력 판정 |
+| [행운 비틀기: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
+| [행운 비틀기: 능력 판정 페널티](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty) | -1d4 | 모든 능력 판정 |
 | [저주 부여: 민첩 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Dexterity_Disadvantage) | 불리점 | 모든 민첩 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
 | [고양이의 우아함](https://bg3.wiki/wiki/Cat's_Grace) | 이점 | 모든 민첩 능력 판정 |

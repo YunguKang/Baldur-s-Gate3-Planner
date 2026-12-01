@@ -62,7 +62,7 @@ wiki_categories:
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 지혜](https://bg3.wiki/wiki/Astral_Knowledge:_Wisdom) | 숙련 |  |
 | [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
-| [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
+| [행운 비틀기: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 지혜 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Wisdom_Disadvantage) | 불리점 | 모든 지혜 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
 | [전염: 실명병](https://bg3.wiki/wiki/Contagion:_Blinding_Sickness) | 불리점 | 모든 지혜 능력 판정 |
