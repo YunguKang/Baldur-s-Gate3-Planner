@@ -23,7 +23,7 @@ properties:
 
 # Dip
 
-**Dip** is a common [bonus action](https://bg3.wiki/wiki/Bonus_action) that allows the user to dip their weapons into a [surface](https://bg3.wiki/wiki/Surface), causing them to deal extra damage.
+**Dip** is a common [bonus action](../../core-rules/resources.md) that allows the user to dip their weapons into a [surface](https://bg3.wiki/wiki/Surface), causing them to deal extra damage.
 
 ## Description
 

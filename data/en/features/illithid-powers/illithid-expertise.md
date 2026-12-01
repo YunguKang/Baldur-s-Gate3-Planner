@@ -16,7 +16,7 @@ uids:
 
 # Illithid Expertise
 
-**Illithid Expertise** is a passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) available to [Partial-Illithids](https://bg3.wiki/wiki/Partial-Illithid). This feature gives a character [Expertise](https://bg3.wiki/wiki/Expertise) in [Persuasion](../../core-rules/skills/persuasion.md), [Deception](../../core-rules/skills/deception.md) and [Intimidation](../../core-rules/skills/intimidation.md) [Checks](https://bg3.wiki/wiki/Checks).
+**Illithid Expertise** is a passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) available to [Partial-Illithids](https://bg3.wiki/wiki/Partial-Illithid). This feature gives a character [Expertise](../../core-rules/proficiency.md) in [Persuasion](../../core-rules/skills/persuasion.md), [Deception](../../core-rules/skills/deception.md) and [Intimidation](../../core-rules/skills/intimidation.md) [Checks](../../core-rules/abilities.md).
 
 ## Description
 

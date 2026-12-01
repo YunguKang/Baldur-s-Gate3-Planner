@@ -55,7 +55,7 @@ The rule changes described on this page and related pages are written with the a
 - The physical totem object required for the 5e Path of the Totem Warrior subclass is not used.
 - The level 1 feature Spirit Seeker was renamed [Speak with Animals](../../spells/level-1/speak-with-animals.md), as the Beast Sense spell is not in the game.
   - Speak with Animals can be cast only once per long rest using this feature, but the spell's effects last until the next long rest.
-- The level 3 feature Totem Spirit was renamed [Bestial Heart](https://bg3.wiki/wiki/Bestial_Heart) and has the following changes:
+- The level 3 feature Totem Spirit was renamed [Bestial Heart](../../classes/subclasses/wildheart.md) and has the following changes:
   - Each option provides a new unique class action.
   - The Tiger option increases the Barbarian's jump distance by 4.5 m / 15 ft (instead of a 10 ft increase to long jumps and 3 ft to high jumps).
   - The Wolf option affects enemies within 2 m / 7 ft (instead of 5 ft).
@@ -95,13 +95,13 @@ The rule changes described on this page and related pages are written with the a
   - The Weapon Infusion option causes the weapon to deal an extra 1d6 Force damage, instead of just changing the weapon's existing damage to Force.
   - Difficult terrain created by the Vine Growth option affects everyone other than the Barbarian, instead of just enemies.
   - The Dark Tendrils option affects everyone in range other than the Barbarian, instead of just enemies.
-- [Bolstering Magic](https://bg3.wiki/wiki/Bolstering_Magic) works somewhat differently; instead of being able to use it a number of times equal to the Barbarian's Wisdom modifier and choosing the effect each time, each effect is a separate option that can be used once per long rest.
+- [Bolstering Magic](../../classes/subclasses/wild-magic-barbarian-subclass.md) works somewhat differently; instead of being able to use it a number of times equal to the Barbarian's Wisdom modifier and choosing the effect each time, each effect is a separate option that can be used once per long rest.
   - The option that improves attack rolls and ability checks grants a bonus of +1d4 instead of +1d3.
   - There are separate options for recovering spell slots of levels 1, 2, and 3 (instead of rolling 1d3 to determine the slot level recovered). The option to recover a level 3 spell slot is granted at class level 9.
 
 ### Giant (Path of the Giant)
 
-> See also: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+> See also: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
 - [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy) is granted automatically at level 3; there is no option to choose Druidcraft, which doesn't exist in BG3.
 - [Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed) is a new level 3 feature that increases the character's carrying capacity by 25%.
@@ -131,7 +131,7 @@ The rule changes described on this page and related pages are written with the a
 - [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration) has a few changes:
   - The number of targets that can be affected is a fixed 2, rather than being the Bard's Charisma modifier. However, it increases to 3 at level 6 and again to 4 at level 10.
   - This does not allow the affected targets to use a reaction to move around without provoking opportunity attacks as the 5e version does.
-  - However, it does provide an additional benefit wherein if the affected target is hit with a melee attack while they still have the temporary hit points, the attacker becomes [Charmed](https://bg3.wiki/wiki/Charmed).
+  - However, it does provide an additional benefit wherein if the affected target is hit with a melee attack while they still have the temporary hit points, the attacker becomes [Charmed](../../conditions/charmed.md).
 - The level 3 "Enthralling Performance" feature is not available.
 
 ### College of Lore
@@ -313,7 +313,7 @@ The rule changes described on this page and related pages are written with the a
 - The level 3 circle spell Gentle Repose is replaced with [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts).
 - The level 6 reaction [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) underwent multiple poorly documented changes:
   - The raised zombies have more than 1 HP.
-  - Zombies can infect creatures they attack with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(condition)) condition, which causes them to become zombies if they die before it wears off.
+  - Zombies can infect creatures they attack with the [Crawling Gnaw](../../conditions/crawling-gnaw.md) condition, which causes them to become zombies if they die before it wears off.
   - The number of Fungal Infestation Charges is 4 instead of the Wisdom Ability Score Modifier.
   - Fungal Infestation Charges are Recharge: Once per Long Rest.
 - The level 10 feature [Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores) always deals 2d8 necrotic damage to affected creatures, instead of using the level-scaled Halo of Spores damage roll.
@@ -333,7 +333,7 @@ The rule changes described on this page and related pages are written with the a
 
 > See also: [Fighter](../../classes/fighter.md)
 
-- Some changes to [Fighting Style](https://bg3.wiki/wiki/Fighting_Style) options:
+- Some changes to [Fighting Style](fighting-style.md) options:
   - The [Great Weapon Fighting](../passive/great-weapon-fighting.md) fighting style allows rerolling add-on damage dice (such as Superiority Dice or Divine Smite) instead of just the weapon's own dice.
     - The 5e rule on this is somewhat ambiguous, but *Sage Advice* clarifies that the fighting style is only meant to benefit the weapon's own damage roll.
   - The additional fighting style options from *Tasha's Cauldron of Everything* are not available.
@@ -351,7 +351,7 @@ The rule changes described on this page and related pages are written with the a
 - [Curving Shot](https://bg3.wiki/wiki/Curving_Shot) always redirects a missed attack toward the closest enemy to the original target; the character does not get to pick the second target.
   - This also has an odd and inconsistent set of things it applies to; see the ability page for details.
 - Changes to Arcane Shot options:
-  - [Arcane Shot: Beguiling Arrow's](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) target is [Charmed](https://bg3.wiki/wiki/Charmed) by the character, rather than by an ally they designate.
+  - [Arcane Shot: Beguiling Arrow's](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) target is [Charmed](../../conditions/charmed.md) by the character, rather than by an ally they designate.
   - The radius of [Arcane Shot: Bursting Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Bursting_Arrow)'s damage effect is 5m / 17 ft, rather than only 10 ft.
   - [Arcane Shot: Seeking Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Seeking_Arrow) works somewhat differently than in 5e. It *automatically* hits and full damage (including the extra Force damage) is always dealt. The target then rolls a Dexterity save; if they fail, they are subject to [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)), eliminating any invisibility and providing advantage on subsequent attacks against them.
   - Failing the save against [Arcane Shot: Shadow Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Shadow_Arrow) makes the target completely [Blinded](../../conditions/blinded.md), rather than just unable to see anything more than 5 feet away.
@@ -408,7 +408,7 @@ The rule changes described on this page and related pages are written with the a
   - This means that they benefit from the effects of a variety of items, such as [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers) or [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant), which improve all unarmed attacks.
 - [Slow Fall](https://bg3.wiki/wiki/Slow_Fall) grants resistance to falling damage, rather than reducing fall damage by 5 times the class level.
   - Although multiple sources of resistance to the same type of damage generally do not stack with each other, resistance to falling damage *does* stack with general resistance to bludgeoning damage. As such, a Monk with Slow Fall who has bludgeoning resistance from some other source has falling damage reduced by 75% rather than 50%. However, multiple effects that grant resistance to falling damage specifically still don't stack with each other.
-- [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) is automatically cast to end the [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) conditions at the cost of an [Action](../../core-rules/resources.md) at the start of turn. There is no way to disable this feature in game.
+- [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) is automatically cast to end the [Charmed](../../unsorted/charmed-status-group.md) or [Frightened](../../unsorted/frightened-status-group.md) conditions at the cost of an [Action](../../core-rules/resources.md) at the start of turn. There is no way to disable this feature in game.
 - [Advanced Unarmoured Movement](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement) eliminates the movement penalty from difficult terrain and provides a jump distance bonus, rather than allowing walking on vertical surfaces and liquids.
 
 ### Way of the Four Elements
@@ -458,9 +458,9 @@ The rule changes described on this page and related pages are written with the a
 > See also: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
 
 - This subclass was added in [Patch 8](https://bg3.wiki/wiki/Patch_8).
-- [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple) is a new level 3 feature that eliminates the negative effects of the BG3-exclusive [Drunk](https://bg3.wiki/wiki/Drunk) condition. Once per long rest, acquiring the Drunk condition regenerates half of the Monk's Ki Points.
+- [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple) is a new level 3 feature that eliminates the negative effects of the BG3-exclusive [Drunk](../../conditions/drunk.md) condition. Once per long rest, acquiring the Drunk condition regenerates half of the Monk's Ki Points.
   - The Drunk condition still triggers beneficial effects (e.g. [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard)).
-- [Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike) is a new level 4 feature that uses an action to make a single unarmed strike. If the attack hits, the Monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party), which improves AC and attacks against Drunk targets. The target must also make a Constitution saving throw; on a failure they become [Drunk](https://bg3.wiki/wiki/Drunk).
+- [Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike) is a new level 4 feature that uses an action to make a single unarmed strike. If the attack hits, the Monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party), which improves AC and attacks against Drunk targets. The target must also make a Constitution saving throw; on a failure they become [Drunk](../../conditions/drunk.md).
 - [Redirect Attack](https://bg3.wiki/wiki/Redirect_Attack) uses a reaction to make an unarmed strike against the attacker, rather than redirecting the original attack at a target of the character's choice.
 - [Drunkard's Luck](https://bg3.wiki/wiki/Drunkard's_Luck) can only be used once per round.
 
@@ -543,7 +543,7 @@ The rule changes described on this page and related pages are written with the a
 
 | Archetypes | Description | Grants |
 |---|---|---|
-| [Bounty Hunter](https://bg3.wiki/wiki/Bounty_Hunter) | Gain [Proficiency](../../core-rules/proficiency.md) in [Investigation](../../core-rules/skills/investigation.md). Creatures you hit with [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (either ranged or melee) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). | • [Investigation](../../core-rules/skills/investigation.md) Proficiency |
+| [Bounty Hunter](https://bg3.wiki/wiki/Bounty_Hunter) | Gain [Proficiency](../../core-rules/proficiency.md) in [Investigation](../../core-rules/skills/investigation.md). Creatures you hit with [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (either ranged or melee) have [Disadvantage](../../core-rules/advantage.md) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). | • [Investigation](../../core-rules/skills/investigation.md) Proficiency |
 | [Keeper of the Veil](https://bg3.wiki/wiki/Keeper_of_the_Veil) | You specialize in hunting creatures from other planes of existence. You gain [Proficiency](../../core-rules/proficiency.md) in [Arcana](../../core-rules/skills/arcana.md) and can grant protection against aberrations, celestials, elementals, fey, fiends, and undead. | • [Arcana](../../core-rules/skills/arcana.md) Proficiency Gain a free spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)): • [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) |
 | [Mage Breaker](https://bg3.wiki/wiki/Mage_Breaker) | You have a history of battling spellcasters. Gain [Proficiency](../../core-rules/proficiency.md) with [Arcana](../../core-rules/skills/arcana.md) and [True Strike](https://bg3.wiki/wiki/True_Strike), which gives you [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against a creature. | • [Arcana](../../core-rules/skills/arcana.md) Proficiency Gain a free cantrip: • [True Strike](https://bg3.wiki/wiki/True_Strike) |
 | [Ranger Knight](https://bg3.wiki/wiki/Ranger_Knight) | You have sworn to serve a crown or nation and seek to bring its foes to ruin. Gain [Proficiency](../../core-rules/proficiency.md) with [History](../../core-rules/skills/history.md) and [Proficiency](../../core-rules/proficiency.md) with [Heavy Armour](../../equipment/armour/armour.md). | • [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) Proficiency<br>• [History](../../core-rules/skills/history.md) Proficiency |
@@ -553,11 +553,11 @@ The rule changes described on this page and related pages are written with the a
 
 | Archetypes | Description | Grants |
 |---|---|---|
-| [Beast Tamer](https://bg3.wiki/wiki/Beast_Tamer) | You have cultivated a strong bond with animals. You can cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) as a ritual. | • Cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) once per short rest |
+| [Beast Tamer](https://bg3.wiki/wiki/Beast_Tamer) | You have cultivated a strong bond with animals. You can cast [Find Familiar](../../spells/level-1/find-familiar.md) as a ritual. | • Cast [Find Familiar](../../spells/level-1/find-familiar.md) once per short rest |
 | [Urban Tracker](https://bg3.wiki/wiki/Urban_Tracker) | An expert at navigating the wild within the city, you gain [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Proficiency](../../core-rules/proficiency.md). | • [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) Proficiency |
-| [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold) | You have spent endless days surviving desolate tundras. Gain resistance to [Cold](../../unsorted/cold.md) damage, taking only half damage from it. | • [Cold](../../unsorted/cold.md) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
-| [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire) | You have spent endless days surviving forbidding deserts. Gain resistance to [Fire](../../unsorted/fire.md), taking only half damage from it. | • [Fire](../../unsorted/fire.md) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
-| [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison) | You have spent endless days surviving fetid swamps. Gain resistance to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it. | • [Poison](https://bg3.wiki/wiki/Poison) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
+| [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold) | You have spent endless days surviving desolate tundras. Gain resistance to [Cold](../../unsorted/cold.md) damage, taking only half damage from it. | • [Cold](../../unsorted/cold.md) [Resistance](../../core-rules/damage.md) |
+| [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire) | You have spent endless days surviving forbidding deserts. Gain resistance to [Fire](../../unsorted/fire.md), taking only half damage from it. | • [Fire](../../unsorted/fire.md) [Resistance](../../core-rules/damage.md) |
+| [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison) | You have spent endless days surviving fetid swamps. Gain resistance to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it. | • [Poison](https://bg3.wiki/wiki/Poison) [Resistance](../../core-rules/damage.md) |
 
 - The Primeval Awareness feature is not in the game.
 - See Fighter above for Fighting Style changes.
@@ -568,7 +568,7 @@ The rule changes described on this page and related pages are written with the a
 
 ### Hunter
 
-> See also: [Hunter](https://bg3.wiki/wiki/Hunter)
+> See also: [Hunter](../../classes/subclasses/hunter.md)
 
 - The reaction attack granted by [Giant Killer](https://bg3.wiki/wiki/Giant_Killer) option must be an actual melee attack, not just an attack from within melee range.
 - Hunters get both [Volley](https://bg3.wiki/wiki/Volley) and [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack) at level 11, rather than having choose one or the other.
@@ -620,7 +620,7 @@ The rule changes described on this page and related pages are written with the a
 - Changes to [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)):
   - Two special actions are provided, [Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) and [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)), which can only be used in situations where Sneak Attack damage can be applied.
     - It is not necessary to actually use these actions to apply Sneak Attack damage, but they help identify which targets are eligible for it. When using other actions to attack, there is no feedback that Sneak Attack damage has been dealt, but it does appear in the Combat Log as a separate, unnamed damage roll after the normal weapon damage roll.
-    - In some circumstances these special actions are disabled even if a target is actually eligible for Sneak Attack. This occurs when there is an ally adjacent to the target and the attack has *both* [Disadvantage](https://bg3.wiki/wiki/Disadvantage) and [Advantage](../../core-rules/advantage.md) (e.g. if both the attacker and the target are [Blinded](../../conditions/blinded.md)). In this situation, the advantage and disadvantage cancel each other out, which should make the target eligible for Sneak Attack due to the adjacent ally, but the special actions are disabled with the message "Can't have Disadvantage against target". However, using the *normal* melee or ranged attack action still applies Sneak Attack damage, which can be seen in the Combat Log.
+    - In some circumstances these special actions are disabled even if a target is actually eligible for Sneak Attack. This occurs when there is an ally adjacent to the target and the attack has *both* [Disadvantage](../../core-rules/advantage.md) and [Advantage](../../core-rules/advantage.md) (e.g. if both the attacker and the target are [Blinded](../../conditions/blinded.md)). In this situation, the advantage and disadvantage cancel each other out, which should make the target eligible for Sneak Attack due to the adjacent ally, but the special actions are disabled with the message "Can't have Disadvantage against target". However, using the *normal* melee or ranged attack action still applies Sneak Attack damage, which can be seen in the Combat Log.
   - Although described as a once-per-turn ability, Sneak Attack is actually implemented as a once-per-*round* ability; once Sneak Attack damage is dealt, it is not available again until the next combat round. In tabletop D&D it is possible to activate Sneak Attack a second time in a round as long as it is on someone else's turn (usually via an Opportunity Attack).
   - When using two-weapon fighting, Sneak Attack damage is not applied to attacks with a second weapon made using the [Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) or [Off-Hand Attack (Ranged)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged)) actions. Tabletop D&D allows Sneak Attack damage to be applied to an off-hand weapon attack if it wasn't already applied to a main-hand attack on the same turn (usually if the main-hand attack missed).
 - Thieves' Cant (and languages in general) are not available.
@@ -760,7 +760,7 @@ The rule changes described on this page and related pages are written with the a
 | [Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning) | 2 | ✓ | Each creature and item within 6 m (20 ft) starts burning and takes 1d6 [Fire](../../unsorted/fire.md) per turn. |
 | [Cambion](https://bg3.wiki/wiki/Wild_Magic:_Cambion) | 10 | ✓ | Summon a cambion from the fiery nexus of the Nine Hells. It is hostile to everyone. |
 | [Cats and Dogs](https://bg3.wiki/wiki/Wild_Magic:_Cats_and_Dogs) | 2 | ✓ | Each creature within 9 m (30 ft) is randomly transformed into either a cat or a dog. |
-| [Enchant Weapons](https://bg3.wiki/wiki/Wild_Magic:_Enchant_Weapons) | 1 |  | Enchant the weapon of each creature within 6 m (20 ft). Their next attack is a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) and deals an additional 1d4 [Force](https://bg3.wiki/wiki/Force). |
+| [Enchant Weapons](https://bg3.wiki/wiki/Wild_Magic:_Enchant_Weapons) | 1 |  | Enchant the weapon of each creature within 6 m (20 ft). Their next attack is a [Critical Hit](../../core-rules/critical-hit.md) and deals an additional 1d4 [Force](https://bg3.wiki/wiki/Force). |
 | [Enlarge/Reduce](https://bg3.wiki/wiki/Wild_Magic:_Enlarge/Reduce) | 2 |  | Each creature within 9 m (30 ft) is randomly [Enlarged](https://bg3.wiki/wiki/Enlarged) or [Reduced](https://bg3.wiki/wiki/Reduced). |
 | [Entangle](https://bg3.wiki/wiki/Wild_Magic:_Entangle) | 2 | ✓ | Create a vine surface around yourself, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Ensnared) them. |
 | [Explosive Healing](https://bg3.wiki/wiki/Wild_Magic:_Explosive_Healing) | 1 |  | When you hit a target with a spell, heal all creatures within 3 m (10 ft) for 1d4 [Hit Points](../../core-rules/hit-points.md) per [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) level used. |
@@ -774,7 +774,7 @@ The rule changes described on this page and related pages are written with the a
 | [Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals) | 2 |  | Gain the ability to comprehend and communicate with beasts. |
 | [Spike Growth](https://bg3.wiki/wiki/Wild_Magic:_Spike_Growth) | 2 | ✓ | Shape a piece of ground around yourself into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) it moves. |
 | [Summon Mephit](https://bg3.wiki/wiki/Wild_Magic:_Summon_Mephit) | 1 | ✓ | Summon a hostile mephit. |
-| [Swap](https://bg3.wiki/wiki/Wild_Magic:_Swap) | 1 |  | Swap positions with a target each time you cast a spell or [cantrip](https://bg3.wiki/wiki/Cantrip). |
+| [Swap](https://bg3.wiki/wiki/Wild_Magic:_Swap) | 1 |  | Swap positions with a target each time you cast a spell or [cantrip](../../spells/lists/list-of-cantrips.md). |
 | [Telekinesis](https://bg3.wiki/wiki/Wild_Magic:_Telekinesis) | 2 |  | Able to lift and throw objects and creatures with your mind until the end of your turn. |
 | [Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(sorcerer)) | 1 |  | Until the end of your next turn, you can use a bonus action to teleport up to 9 m (30 ft) |
 | [Turn Magic](https://bg3.wiki/wiki/Wild_Magic:_Turn_Magic) | 2 |  | At the start of each turn, trigger a new random magical effect. |
@@ -783,9 +783,9 @@ The rule changes described on this page and related pages are written with the a
 
 > See also: [Warlock](../../classes/warlock.md)
 
-- It is not possible to swap out a known [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) for another one when gaining a Warlock level. The only way to change selected invocations is to have [Withers](../../creatures/withers.md) respec the character.
+- It is not possible to swap out a known [Eldritch Invocation](eldritch-invocation.md) for another one when gaining a Warlock level. The only way to change selected invocations is to have [Withers](../../creatures/withers.md) respec the character.
 - Changes to [Pact Boon](https://bg3.wiki/wiki/Pact_Boon):
-  - [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain) is limited to the [Imp](https://bg3.wiki/wiki/Find_Familiar#Imp_Familiar) and [Quasit](https://bg3.wiki/wiki/Find_Familiar#Quasit_Familiar) options along with those offered by the normal [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) spell. Pseudodragons and sprites are not available.
+  - [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain) is limited to the [Imp](../../spells/level-1/find-familiar.md) and [Quasit](../../spells/level-1/find-familiar.md) options along with those offered by the normal [Find Familiar](../../spells/level-1/find-familiar.md) spell. Pseudodragons and sprites are not available.
     - The Quasit's [scare](https://bg3.wiki/wiki/Scare) ability is recharged on a Short Rest rather than a Long Rest.
     - The Imp's [Sting](https://bg3.wiki/wiki/Sting_(Imp)) ability deals 1d6 poison damage on a failed save and none on success, rather than 3d6 on failure and half that on success.
   - [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade_(Passive_Feature)) and [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon) are both immediate rather than taking 1 hour.
@@ -793,7 +793,7 @@ The rule changes described on this page and related pages are written with the a
     - Pact weapons use the wielder's Spellcasting [Ability Modifier](../../core-rules/abilities.md) (instead of [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md)) for attack and damage rolls. The save DC for weapon actions is still calculated using Strength or Dexterity.
     - Conjured Pact Weapons are limited to battleaxes, glaives, greatswords, rapiers, tridents, and warhammers. 5e allows the choice of any melee weapon, though mechanically speaking most others are essentially inferior versions of one of these.
   - [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome) only grants the cantrips [Guidance](../../spells/level-0/guidance.md), [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery), and [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) rather than any 3 Cantrips from all classes.
-- Changes to [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocation):
+- Changes to [Eldritch Invocations](eldritch-invocation.md):
   - [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) does not add the caster's Charisma modifier to the damage roll if the modifier is negative.
   - [Book of Ancient Secrets](https://bg3.wiki/wiki/Book_of_Ancient_Secrets) is not available until level 7, and grants three specific spells ([Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness), [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb), and [Silence](https://bg3.wiki/wiki/Silence), of which only Silence is normally a ritual spell) that can be cast once per long rest without using a spell slot. This invocation does not require having taken Pact of the Tome as it does in 5e.
   - The range of [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight) is reduced to 80 feet instead of 120, in line with the [Superior Darkvision](../passive/superior-darkvision.md) range reduction.
@@ -809,7 +809,7 @@ The rule changes described on this page and related pages are written with the a
 > See also: [Archfey](../../classes/subclasses/the-archfey.md)
 
 - [Misty Escape](https://bg3.wiki/wiki/Misty_Escape) lets the Warlock cast [Misty Step](https://bg3.wiki/wiki/Misty_Step) on their next turn rather than immediately, and the invisibility lasts one turn.
-- [Beguiling Defenses](https://bg3.wiki/wiki/Beguiling_Defenses) just makes the Warlock immune to the [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) condition; it does not also allow the [Warlock](../../classes/warlock.md) to turn the charm back on the attacker.
+- [Beguiling Defenses](../passive/beguiling-defences.md) just makes the Warlock immune to the [Charmed](../../conditions/charmed.md) condition; it does not also allow the [Warlock](../../classes/warlock.md) to turn the charm back on the attacker.
 
 ### Fiend
 
@@ -824,7 +824,7 @@ The rule changes described on this page and related pages are written with the a
 > See also: [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
 
 - Awakened Mind, which allowed telepathic communication with creatures, is replaced by [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder).
-  - Mortal Reminder causes the target of a critical hit and nearby enemies to be [frightened](https://bg3.wiki/wiki/Frightened_(condition)) until the end of their next turn.
+  - Mortal Reminder causes the target of a critical hit and nearby enemies to be [frightened](../../conditions/frightened.md) until the end of their next turn.
 - The expanded spell list has [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) and [Slow](https://bg3.wiki/wiki/Slow) as 3rd level spells, replacing Clairvoyance and Sending.
 - The level 10 feature Thought Shield does not provide immunity to having one's thoughts read, which would really throw some wrenches into the plot of this game.
 
@@ -866,7 +866,7 @@ The rule changes described on this page and related pages are written with the a
 
 ### Bladesinging
 
-> See also: [Bladesinging](https://bg3.wiki/wiki/Bladesinging)
+> See also: [Bladesinging](../../classes/subclasses/bladesinging.md)
 
 - This subclass was added in [Patch 8](https://bg3.wiki/wiki/Patch_8).
 - Grants proficiency in several one-handed melee weapons, rather than making the character choose one.
@@ -881,15 +881,15 @@ The rule changes described on this page and related pages are written with the a
 
 ### Conjuration
 
-> See also: [Conjuration School](https://bg3.wiki/wiki/Conjuration_School)
+> See also: [Conjuration School](../../classes/subclasses/conjuration-school.md)
 
 - [Minor Conjuration](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water) grants the ability to cast [Create Water](https://bg3.wiki/wiki/Create_Water) without using a spell slot once per short rest, instead of creating inanimate objects out of nothing.
 
 ### Divination
 
-> See also: [Divination School](https://bg3.wiki/wiki/Divination_School)
+> See also: [Divination School](../../classes/subclasses/divination-school.md)
 
-- [Divination Savant](https://bg3.wiki/wiki/Divination_Savant) is technically unchanged, but it should be noted that there are *very* few Divination spells in *Baldur's Gate 3* to use with it, and none above level 2. This is likely because many of the Divination spells in tabletop D&D require complex open-ended interactions between a player and the dungeon master, making them difficult to implement in a video game without a live DM.
+- [Divination Savant](../../classes/subclasses/divination-school.md) is technically unchanged, but it should be noted that there are *very* few Divination spells in *Baldur's Gate 3* to use with it, and none above level 2. This is likely because many of the Divination spells in tabletop D&D require complex open-ended interactions between a player and the dungeon master, making them difficult to implement in a video game without a live DM.
 - Using a [Portent](https://bg3.wiki/wiki/Portent) die requires a reaction, and can only be used on attack rolls and saving throws, not on ability checks.
 - [Expert Divination](https://bg3.wiki/wiki/Expert_Divination) grants an extra portent die, rather than regaining an expended spell slot when casting a Divination spell of 2nd level or higher.
   - As part of this feature, taking a Short Rest applies a randomly selected [Prophecy](https://bg3.wiki/wiki/Prophecy) condition for each expended Portent die. Completing the task associated with the prophecy causes the expended die to be restored. Most involve casting spells of specific schools or dealing damage of specific types.
@@ -902,14 +902,14 @@ The rule changes described on this page and related pages are written with the a
 
 ### Enchantment
 
-> See also: [Enchantment School](https://bg3.wiki/wiki/Enchantment_School)
+> See also: [Enchantment School](../../classes/subclasses/enchantment-school.md)
 
 - [Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze) can only be used once per long rest.
-- [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) actually applies the [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) condition to the target, which it doesn't in 5e.
+- [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) actually applies the [Charmed](../../conditions/charmed.md) condition to the target, which it doesn't in 5e.
 
 ### Evocation
 
-> See also: [Evocation School](https://bg3.wiki/wiki/Evocation_School)
+> See also: [Evocation School](../../classes/subclasses/evocation-school.md)
 
 - [Sculpt Spells](https://bg3.wiki/wiki/Sculpt_Spells) applies to all allies affected by an evocation spell, and is not limited by the spell's level.
 - [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation) applies to all damage rolls for evocation spells, not just one per spell.

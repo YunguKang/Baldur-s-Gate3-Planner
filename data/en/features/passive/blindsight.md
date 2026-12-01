@@ -36,7 +36,7 @@ Used by creatures:
 
 ## Notes
 
-- Grants immunity to the [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) status group and prevents disadvantage against targets affected by the [Blur](https://bg3.wiki/wiki/Blur) spell.
+- Grants immunity to the [Blinded](../../unsorted/blinded-status-group.md) status group and prevents disadvantage against targets affected by the [Blur](https://bg3.wiki/wiki/Blur) spell.
 
 ## Bugs
 

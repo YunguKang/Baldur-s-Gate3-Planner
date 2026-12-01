@@ -20,11 +20,11 @@ properties:
 
 # Evasive Footwork
 
-**Evasive Footwork** is a [Battle Master](../../classes/subclasses/battle-master.md) combat manoeuvre usable as a free action. All enemies targeting the Battle Master suffer [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their melee attacks for one turn.
+**Evasive Footwork** is a [Battle Master](../../classes/subclasses/battle-master.md) combat manoeuvre usable as a free action. All enemies targeting the Battle Master suffer [Disadvantage](../../core-rules/advantage.md) on their melee attacks for one turn.
 
 ## Description
 
-Evade attacks; enemies receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on melee attacks against you.
+Evade attacks; enemies receive [Disadvantage](../../core-rules/advantage.md) on melee attacks against you.
 
 ## Properties
 
@@ -43,7 +43,7 @@ UID
 
 Duration: 1 turn
 
-Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on melee attacks against the affected entity.
+Enemies have [Disadvantage](../../core-rules/advantage.md) on melee attacks against the affected entity.
 
 ## How to learn
 

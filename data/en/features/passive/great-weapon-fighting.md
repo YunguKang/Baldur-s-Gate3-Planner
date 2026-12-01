@@ -18,7 +18,7 @@ uids:
 
 # Great Weapon Fighting
 
-**Great Weapon Fighting** is a [Fighting Style](https://bg3.wiki/wiki/Fighting_Style) passive feature.
+**Great Weapon Fighting** is a [Fighting Style](../other/fighting-style.md) passive feature.
 
 ## Description
 

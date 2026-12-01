@@ -26,7 +26,7 @@ properties:
 
 ## Description
 
-[Attack Rolls](../../core-rules/attacks.md) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage), and you have [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+[Attack Rolls](../../core-rules/attacks.md) against you have [Disadvantage](../../core-rules/advantage.md), and you have [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
 
 ## Properties
 
@@ -51,7 +51,7 @@ Spell flags
 
 Duration: 1 turn
 
-- [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Disadvantage](../../core-rules/advantage.md).
 - The entity has [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
 
 ## How to learn

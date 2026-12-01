@@ -67,7 +67,7 @@ The formula's output is adjusted to 3 meters if it would have been lower and 18 
 
 Duration: 1 turn
 
-- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
 - Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
 - A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
 - Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
@@ -94,7 +94,7 @@ Duration: 1 turn
 - The [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler) feat significantly improves throwing damage.
 - Throw can trigger a [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(reaction)) reaction when using weapons with the [Finesse](../../unsorted/finesse.md) property. The damage type is that of the ranged weapon equipped in the main hand (usually [Piercing](https://bg3.wiki/wiki/Piercing)). It does not trigger if no ranged weapon is equipped.
 - Thrown objects and creatures take [falling damage](../../core-rules/falling-damage.md) (and can inflict crushing damage) if thrown from a sufficient height.
-- [Bound Weapons](https://bg3.wiki/wiki/Bound_Weapon) return to their wielder when thrown, but do *not* receive the Thrown property if they do not already have it.
+- [Bound Weapons](../../conditions/bound-weapon.md) return to their wielder when thrown, but do *not* receive the Thrown property if they do not already have it.
 - Throwing a [homing weapon](https://bg3.wiki/wiki/Homing_weapon) or Bound Weapon from a character's inventory causes them to equip it to their main hand without expending an action.
 
 ## Bugs

@@ -23,7 +23,7 @@ properties:
 
 > See also: [Jump (Frog)](https://bg3.wiki/wiki/Jump_(Frog)) and [Jump (Running)](https://bg3.wiki/wiki/Jump_(Running))
 
-**Jump** is a common [Bonus Action](https://bg3.wiki/wiki/Bonus_Action) that allows characters to jump vertically or horizontally, up to a distance determined by their [Strength](../../core-rules/abilities/strength.md) score.
+**Jump** is a common [Bonus Action](../../core-rules/resources.md) that allows characters to jump vertically or horizontally, up to a distance determined by their [Strength](../../core-rules/abilities/strength.md) score.
 
 ## Description
 

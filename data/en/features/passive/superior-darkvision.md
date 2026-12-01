@@ -20,7 +20,7 @@ uids:
 
 > For the same passive grants to Shadow Magic sorcerers, see [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark).
 
-**Superior Darkvision** is a passive feature that prevents [Disadvantage](https://bg3.wiki/wiki/Disadvantage) when attacking creatures in the dark within 24 m (80 ft), double the distance of normal [Darkvision](darkvision.md).
+**Superior Darkvision** is a passive feature that prevents [Disadvantage](../../core-rules/advantage.md) when attacking creatures in the dark within 24 m (80 ft), double the distance of normal [Darkvision](darkvision.md).
 
 ## Description
 
@@ -42,7 +42,7 @@ Classes:
 
 Races:
 
-- Character level 1: [Drow](../../races/drow.md), [Duergar](https://bg3.wiki/wiki/Duergar), and [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome)
+- Character level 1: [Drow](../../races/drow.md), [Duergar](../../races/dwarf.md), and [Deep Gnome](../../races/gnome.md)
 
 ([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 

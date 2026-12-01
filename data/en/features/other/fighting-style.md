@@ -14,7 +14,7 @@ wiki_categories:
 
 # Fighting style
 
-A **fighting style** is a class feature available to multiple [classes](https://bg3.wiki/wiki/Class) and subclasses, which increases their combat efficacy with certain weapons and armour.
+A **fighting style** is a class feature available to multiple [classes](../../classes/classes.md) and subclasses, which increases their combat efficacy with certain weapons and armour.
 
 - Once learned, fighting styles are permanently active and cannot be disabled.
   - Respeccing with [Withers](../../creatures/withers.md) can remove or change a chosen fighting style.
@@ -31,5 +31,5 @@ A **fighting style** is a class feature available to multiple [classes](https://
 | [Defence](../passive/defence.md) | ✓ | ✓ | ✓ |  | ✓ | You gain a +1 bonus to [Armour Class](../../core-rules/armour-class.md) while wearing [Armour](../../equipment/armour/armour.md). |
 | [Duelling](https://bg3.wiki/wiki/Duelling) | ✓ | ✓ | ✓ | ✓ | ✓ | When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. |
 | [Great Weapon Fighting](../passive/great-weapon-fighting.md) | ✓ | ✓ |  |  | ✓ | When you roll a 1 or 2 on a damage die for an attack with a [Two-Handed melee weapon](../../equipment/weapons/weapons.md), that die is rerolled once. |
-| [Protection](https://bg3.wiki/wiki/Protection) | ✓ | ✓ |  |  | ✓ | When you have a [Shield](https://bg3.wiki/wiki/Shields), impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an enemy who attacks one of your allies when you are within 1.5 m (5 ft). You must be able to see the enemy. |
+| [Protection](https://bg3.wiki/wiki/Protection) | ✓ | ✓ |  |  | ✓ | When you have a [Shield](https://bg3.wiki/wiki/Shields), impose [Disadvantage](../../core-rules/advantage.md) on an enemy who attacks one of your allies when you are within 1.5 m (5 ft). You must be able to see the enemy. |
 | [Two-Weapon Fighting](../passive/two-weapon-fighting.md) | ✓ |  | ✓ | ✓ | ✓ | When you make an offhand attack, you can add your [Ability Score Modifier](../../core-rules/abilities.md) to the damage of the attack. |

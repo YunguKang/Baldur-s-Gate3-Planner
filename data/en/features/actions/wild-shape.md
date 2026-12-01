@@ -123,7 +123,7 @@ Classes:
 - [Aberrant Shape](https://bg3.wiki/wiki/Aberrant_Shape) was an [Illithid Power](https://bg3.wiki/wiki/Illithid_Powers) [Druid](../../classes/druid.md) Bonus Action in [Early Access](https://bg3.wiki/wiki/Early_Access) that morphed the Druid into an [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer).
 - Based on unused icons in the game's files, there are several Wild Shape forms that were cut from the game before release. Notably, there are fully designed icons for rat, bat, and boar Wild Shapes. Rather perplexingly, there also exists a Wild Shape icon for [Sights of the Seelie: Summon Deva](https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva). An unused spell description in the official Toolkit indicates there was a way to acquire the ability to Wild Shape into a [Deva](https://bg3.wiki/wiki/Deva) once per short rest.
 - On PS5, a character in Wild Shape, when controlled, changes the light colour on the controller from Blue to Purple.
-- Wild Shape actions which use a non-fixed [DC](https://bg3.wiki/wiki/DC) for saving throws use the character's spellcasting ability modifier of the last class the character took a first level in. This may not be Wisdom if the character multiclassed from Druid to another class.
+- Wild Shape actions which use a non-fixed [DC](../../core-rules/dice-rolls.md) for saving throws use the character's spellcasting ability modifier of the last class the character took a first level in. This may not be Wisdom if the character multiclassed from Druid to another class.
 
 ## See also
 

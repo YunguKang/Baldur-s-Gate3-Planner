@@ -23,7 +23,7 @@ properties:
 
 # Shove
 
-**Shove** is a common [bonus action](https://bg3.wiki/wiki/Bonus_action) which allows the user to shove an creature or object, pushing it away (and possibly off ledges or into harmful effects).
+**Shove** is a common [bonus action](../../core-rules/resources.md) which allows the user to shove an creature or object, pushing it away (and possibly off ledges or into harmful effects).
 
 ## Description
 
@@ -60,7 +60,7 @@ Attempting to push a creature into an invalid location (for example, into a wall
 
 ## Roll
 
-When attempting to shove a non-allied creature, both the target and the shover make skill checks in a *contested* roll. The shover makes a normal [Athletics](../../core-rules/skills/athletics.md) check against a DC determined by the target's passive skill using either Athletics *or* [Acrobatics](../../core-rules/skills/acrobatics.md), whichever is higher.[1]*[See: Bugs]* This passive skill is equal to 10 + skill bonus with [Advantage](../../core-rules/advantage.md) on the relevant skill checks adding 5 and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) subtracting 5. For example, a barbarian at level 1, with 17 Strength, proficiency in Athletics, and currently [Raging](https://bg3.wiki/wiki/Rage_(condition)) has a passive Athletics skill of:
+When attempting to shove a non-allied creature, both the target and the shover make skill checks in a *contested* roll. The shover makes a normal [Athletics](../../core-rules/skills/athletics.md) check against a DC determined by the target's passive skill using either Athletics *or* [Acrobatics](../../core-rules/skills/acrobatics.md), whichever is higher.[1]*[See: Bugs]* This passive skill is equal to 10 + skill bonus with [Advantage](../../core-rules/advantage.md) on the relevant skill checks adding 5 and [Disadvantage](../../core-rules/advantage.md) subtracting 5. For example, a barbarian at level 1, with 17 Strength, proficiency in Athletics, and currently [Raging](https://bg3.wiki/wiki/Rage_(condition)) has a passive Athletics skill of:
 
 10 + 3 (STR modifier) + 2 (Proficiency) + 5 (Advantage on STR checks) = 20
 
@@ -68,7 +68,7 @@ If the shover's roll meets or exceeds the target's passive skill, the shove is s
 
 Information on the contested skill check is not readily visible in-game since, in the combat log, the DC of a shove skill check is always erroneously shown as 0. The percentage chance preview before making a shove is accurate, however.
 
-Shoving is one of the few cases where skill checks are made in combat. As a result, this is one of the few uses for the component of [Hex](https://bg3.wiki/wiki/Hex) which imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on skill checks of a specified ability. Hexing [Strength](../../core-rules/abilities/strength.md) greatly reduces the chance of an enemy successfully shoving you and makes it easier to shove high Strength enemies. Hexing [Dexterity](../../core-rules/abilities/dexterity.md) makes it significantly easier to shove high Dexterity enemies. Note that it is not possible to see an enemy's skill bonuses in the inspect window. Therefore, in absence of such information, it may be advisable to hex the higher of these two [abilities](../../core-rules/abilities.md).
+Shoving is one of the few cases where skill checks are made in combat. As a result, this is one of the few uses for the component of [Hex](https://bg3.wiki/wiki/Hex) which imposes [Disadvantage](../../core-rules/advantage.md) on skill checks of a specified ability. Hexing [Strength](../../core-rules/abilities/strength.md) greatly reduces the chance of an enemy successfully shoving you and makes it easier to shove high Strength enemies. Hexing [Dexterity](../../core-rules/abilities/dexterity.md) makes it significantly easier to shove high Dexterity enemies. Note that it is not possible to see an enemy's skill bonuses in the inspect window. Therefore, in absence of such information, it may be advisable to hex the higher of these two [abilities](../../core-rules/abilities.md).
 
 When targeting an ally, Shove does not require a skill check and always succeeds, provided all other prerequisites for a successful shove are met. This behaviour was added in Patch 6; prior to this, shoving allies required passing a skill check.
 
@@ -97,7 +97,7 @@ Aside from the obvious use of pushing enemies to their deaths, Shove has a wide 
 - Shoving can be used to avoid [Opportunity Attacks](../passive/opportunity-attack.md) by pushing a threatening enemy out of range before retreating, and opponents of the party may use this tactic.
 - It can be used to rouse a creature from [Sleeping](../../conditions/sleeping.md) or help them shake off the effects of certain spells like [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern).
 - Shoving (or even just attempting a shove) counts as an attack for the purposes of maintaining [Rage](https://bg3.wiki/wiki/Rage_(condition)).
-- Allies can be shoved out of range of dangerous effects. For example, a player character can shove an ally [Garrotted](https://bg3.wiki/wiki/Garrotted) by a [Meazel](https://bg3.wiki/wiki/Meazel_(creature)) to break the effect.
+- Allies can be shoved out of range of dangerous effects. For example, a player character can shove an ally [Garrotted](../../conditions/garrotted.md) by a [Meazel](https://bg3.wiki/wiki/Meazel_(creature)) to break the effect.
 
 ## Related features
 

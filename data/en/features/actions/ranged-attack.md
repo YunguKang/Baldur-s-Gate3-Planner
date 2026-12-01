@@ -39,7 +39,7 @@ Make a ranged attack with your equipped weapon.
 
 - Short-Ranged Weapons: Range: 15 m (50 ft)
 - Long-Ranged Weapons: Range: 18 m (60 ft)
-- Ranged attacks receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on targets within 3 m (10 ft), including elevation, measured from the centre of the attacker to the target, regardless of the [Threatened](../../conditions/threatened.md) condition.
+- Ranged attacks receive [Disadvantage](../../core-rules/advantage.md) on targets within 3 m (10 ft), including elevation, measured from the centre of the attacker to the target, regardless of the [Threatened](../../conditions/threatened.md) condition.
 - See also:
   - [Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack)
   - [Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))

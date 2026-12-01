@@ -46,7 +46,7 @@ Spell flags
 Removes the following statuses:
 
 - [Burning](../../conditions/burning.md)
-- [Dazed](https://bg3.wiki/wiki/Dazed)
+- [Dazed](../../conditions/dazed.md)
 - [Downed](../../conditions/downed.md)
 - [Ensnared](../../conditions/ensnared-ensnaring-strike.md)
 - [Entangled](https://bg3.wiki/wiki/Entangled)

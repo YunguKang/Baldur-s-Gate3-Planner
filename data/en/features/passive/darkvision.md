@@ -21,7 +21,7 @@ uids:
 
 > This article is about the passive feature found on many creatures/races. For other uses, see [Darkvision (disambiguation)](https://bg3.wiki/wiki/Darkvision_(disambiguation)).
 
-**Darkvision** is a passive feature that prevents [Disadvantage](https://bg3.wiki/wiki/Disadvantage) when attacking creatures in the dark within 12 m (40 ft), or 24 m (80 ft) for [Superior Darkvision](superior-darkvision.md). Some creatures have darkvision with custom range. Darkvision also affects [obscurity](../../core-rules/obscurity.md) mechanics.
+**Darkvision** is a passive feature that prevents [Disadvantage](../../core-rules/advantage.md) when attacking creatures in the dark within 12 m (40 ft), or 24 m (80 ft) for [Superior Darkvision](superior-darkvision.md). Some creatures have darkvision with custom range. Darkvision also affects [obscurity](../../core-rules/obscurity.md) mechanics.
 
 ## Description
 
@@ -39,7 +39,7 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Elf](../../races/elf.md), [Tiefling](../../races/tiefling.md), [Dwarf](../../races/dwarf.md), [Half-Elf](https://bg3.wiki/wiki/Half-Elf), [Forest Gnome](https://bg3.wiki/wiki/Forest_Gnome), [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome), and [Half-Orc](../../races/half-orc.md)
+- Character level 1: [Elf](../../races/elf.md), [Tiefling](../../races/tiefling.md), [Dwarf](../../races/dwarf.md), [Half-Elf](https://bg3.wiki/wiki/Half-Elf), [Forest Gnome](../../races/gnome.md), [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome), and [Half-Orc](../../races/half-orc.md)
 
 ([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
@@ -55,7 +55,7 @@ Granted by the weapons:
   - Being [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) counts as being [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured) instead.
 - The same applies to [Superior Darkvision](superior-darkvision.md), just with a longer range.
 - Also granted by [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) and [Sunwalker's Gift](https://bg3.wiki/wiki/Sunwalker's_Gift).
-- More information on Darkvision mechanics and its potential combat implications can be found [here](https://bg3.wiki/wiki/Darkvision_Mechanics).
+- More information on Darkvision mechanics and its potential combat implications can be found [here](../../core-rules/darkvision-mechanics.md).
 
 ## Bugs
 
