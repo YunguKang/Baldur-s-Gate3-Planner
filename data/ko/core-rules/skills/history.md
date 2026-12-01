@@ -41,7 +41,7 @@ wiki_categories:
 - [워락](https://bg3.wiki/wiki/Warlock)
 - [위저드](https://bg3.wiki/wiki/Wizard)
 
-[록 노움](https://bg3.wiki/wiki/Rock_Gnome)은 역사에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)가 있어 **역사** 판정에 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)의 두 배를 더한다.
+[바위 노움](https://bg3.wiki/wiki/Rock_Gnome)은 역사에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)가 있어 **역사** 판정에 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)의 두 배를 더한다.
 
 **선호하는 적**으로 [레인저 기사](https://bg3.wiki/wiki/Ranger_Knight)를 선택한 [레인저](https://bg3.wiki/wiki/Ranger)는 역사 숙련을 얻는다.
 

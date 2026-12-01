@@ -169,7 +169,7 @@ wiki_categories:
 - [기스양키](../races/githyanki.md)는 [아스트랄 지식](https://bg3.wiki/wiki/Astral_Knowledge)을 사용해, 선택한 능력치에 해당하는 모든 기술의 숙련을 일시적으로 얻을 수 있다.
 - [하프오크](../races/half-orc.md)는 [협박](skills/intimidation.md)에 숙련이 있다.
 - [인간](../races/human.md)은 원하는 기술 숙련 하나를 추가로 선택할 수 있다.
-- [록 노움](https://bg3.wiki/wiki/Rock_Gnome)은 [역사](skills/history.md)에 숙련 보너스의 두 배를 더한다.
+- [바위 노움](https://bg3.wiki/wiki/Rock_Gnome)은 [역사](skills/history.md)에 숙련 보너스의 두 배를 더한다.
 - [우드 엘프](../races/elf.md)와 [우드 하프엘프](https://bg3.wiki/wiki/Half-Elf#Wood_Half-Elves)는 [은신](skills/stealth.md)에 숙련이 있다.
 
 ### 클래스 기술 숙련
@@ -226,7 +226,7 @@ wiki_categories:
 
 해당 기술에 숙련이 먼저 있을 필요가 *없는* 전문화의 출처는 다음과 같다.
 
-- 모든 [록 노움](../races/gnome.md)은 [역사](skills/history.md)에 전문화가 있다.
+- 모든 [바위 노움](../races/gnome.md)은 [역사](skills/history.md)에 전문화가 있다.
 - [지식 권역](../classes/subclasses/knowledge-domain.md) 클레릭은 레벨 1에 [비전](skills/arcana.md), [역사](skills/history.md), [자연](skills/nature.md), [종교](skills/religion.md) 중 두 개를 골라 전문화를 얻는다.
 - [배우](../feats/feats.md) 재주는 [기만](skills/deception.md)과 [공연](skills/performance.md)에 전문화를 준다.
 - [일리시드 전문화](../features/illithid-powers/illithid-expertise.md)는 [설득](skills/persuasion.md), [기만](skills/deception.md), [협박](skills/intimidation.md)에 전문화를 준다.

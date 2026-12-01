@@ -145,8 +145,8 @@ wiki_categories:
   - [격노](https://bg3.wiki/wiki/Rage)에 돌입할 수 있는 횟수.
   - [바바리안](../classes/barbarian.md)이 얻어 사용한다. 충전 수는 2에서 시작해 3, 6, 12레벨에 1씩 늘어난다. 또한 [야생 변신: 아울베어](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) 상태의 드루이드는 [분노](https://bg3.wiki/wiki/Enrage)에 쓸 격노 충전 3개를 얻는다.
 
-- **[마법 점수](https://bg3.wiki/wiki/Sorcery_Point)**
-  - 마법 점수는 소서러가 지닌 힘의 중요한 한 축이다. 주문을 강화하거나 더 높은 레벨의 주문 슬롯을 얻는 데 쓸 수 있다.
+- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point)**
+  - 마술 점수는 소서러가 지닌 힘의 중요한 한 축이다. 주문을 강화하거나 더 높은 레벨의 주문 슬롯을 얻는 데 쓸 수 있다.
   - [소서러](../classes/sorcerer.md)가 얻어 사용한다. [변형 마법](https://bg3.wiki/wiki/Metamagic) 선택지, [주문 슬롯 생성](https://bg3.wiki/wiki/Create_Spell_Slot), 일부 하위 클래스 특성에 쓸 수 있다. 2레벨부터 충전 수는 소서러 레벨과 같다. 주문 슬롯을 소모해 [마법 점수 생성](https://bg3.wiki/wiki/Create_Sorcery_Points)으로 점수를 더 만들 수 있다.
 
 - **[별 지도](https://bg3.wiki/wiki/Star_Map)**
@@ -171,7 +171,7 @@ wiki_categories:
   - 신성한 힘을 끌어 쓸 수 있는 횟수.
   - [클레릭](../classes/cleric.md)이 얻어 사용한다. 충전 수는 1에서 시작해 6레벨에 2로 늘어난다. 또한 [독실한 자의 목걸이](https://bg3.wiki/wiki/Amulet_of_the_Devout)가 충전 하나를 추가로 준다.
 
-- **[맹세 전달 충전](https://bg3.wiki/wiki/Channel_Oath_Charge)**
+- **[맹세 변환 충전](https://bg3.wiki/wiki/Channel_Oath_Charge)**
   - 맹세의 힘을 끌어내 행동에 힘을 실을 수 있는 횟수.
   - [팔라딘](../classes/paladin.md)이 얻어 [맹세 변환](https://bg3.wiki/wiki/Channel_Oath_Charge) 행동에 사용한다. 충전 1개를 얻는다. 긴 휴식마다 한 번, [헌신의 갑옷](https://bg3.wiki/wiki/Armour_of_Devotion)으로 충전 하나를 회복할 수 있다.
 
@@ -179,8 +179,8 @@ wiki_categories:
   - 기는 모든 생명체에 흐르는 마법이다. 기 점수를 사용해 몽크의 고급 기술을 쓸 수 있다.
   - [몽크](../classes/monk.md)가 얻어 사용한다. 몽크의 클래스 행동 대부분에 쓰인다. 사용 가능한 점수는 (몽크 레벨 + 1)이다. 또한 일부 하위 클래스는 클래스 특성으로 기 점수를 일부 회복할 수 있다: [불과 물의 조화](https://bg3.wiki/wiki/Harmony_of_Fire_and_Water), [온전한 신체](https://bg3.wiki/wiki/Wholeness_of_Body), [대담한 한 잔](https://bg3.wiki/wiki/Cheeky_Tipple).
 
-- **[전투 기법 주사위](https://bg3.wiki/wiki/Superiority_Die)**
-  - 전투 기법 주사위를 소모해 전투의 대가의 전투 기법을 강화하고 전투 숙련도를 높인다.
+- **[전투 우위 주사위](https://bg3.wiki/wiki/Superiority_Die)**
+  - 전투 우위 주사위를 소모해 전투의 대가의 전투 기법을 강화하고 전투 숙련도를 높인다.
   - [전투의 대가](../classes/subclasses/battle-master.md) 파이터가 얻어 사용하며, [전투 숙련자](https://bg3.wiki/wiki/Martial_Adept) 재주로도 얻는다. 전투의 대가는 주사위 4개를 얻고 7레벨에 5개로 늘어난다. 재주는 1개만 준다. 이 자원의 효과는 전투의 대가 레벨에 따라서도 커져, **d8**에서 시작해 10레벨에 [향상된 전투 우위](https://bg3.wiki/wiki/Improved_Combat_Superiority)로 **d10**이 된다.
 
 - **[혼돈의 조류 충전](https://bg3.wiki/wiki/Tides_of_Chaos_Charge)**
