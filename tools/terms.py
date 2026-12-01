@@ -11,7 +11,8 @@
 
   python3 tools/terms.py merge new_terms.tsv
       Merge en<TAB>ko<TAB>confidence[<TAB>note] rows into terms.tsv
-      (existing verified rows are never overwritten).
+      Adds new terms only; with --update, also replaces existing draft rows
+      (verified rows are never overwritten).
 """
 from __future__ import annotations
 
@@ -68,6 +69,9 @@ def candidates(section: str):
             print(f"{term}\t{n}\t{kinds[term]}")
 
 
+UPDATE = "--update" in sys.argv
+
+
 def merge(path: str):
     g = load()
     added = updated = 0
@@ -79,7 +83,7 @@ def merge(path: str):
         conf = parts[2].strip() if len(parts) > 2 else "medium"
         note = parts[3].strip() if len(parts) > 3 else ""
         cur = g.get(en.lower())
-        if cur and cur.get("status") == "verified":
+        if cur and (cur.get("status") == "verified" or not UPDATE):
             continue
         if cur:
             updated += 1

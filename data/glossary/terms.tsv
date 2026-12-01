@@ -22,6 +22,7 @@ Acrobatics	곡예	draft	high	skill
 action	행동	draft	high	rule
 Actor	배우	draft	medium	feature; 재주
 Advantage	이점	draft	high	rule
+ally	아군	draft	high	rule
 Ambusher	매복자	draft	low	feature
 Amulet of Greater Health	상급 건강의 목걸이	draft	low	item
 Amulet of the Harpers	하퍼의 목걸이	draft	low	item
@@ -62,6 +63,7 @@ background	출신 배경	draft	medium	rule; 단순히 '배경'일 수 있음
 backgrounds	출신	draft	high	background
 Balance	균형	draft	low	feature; item passive
 Balanced	균형	draft	medium	other; 난이도
+Baldur's Gate 3	발더스 게이트 3	draft	high	title
 Balduran's Giantslayer	발두란의 거인 학살자	draft	medium	item
 Barbarian	바바리안	draft	high	class
 Bard	바드	draft	high	class
@@ -82,6 +84,7 @@ Birthright	타고난 권리	draft	low	item
 Blackguard's Gauntlets	암흑기사의 건틀릿	draft	low	item
 Blackguard's Greaves	암흑기사의 각반	draft	low	item
 Blackguard's Plate	암흑기사의 판금 갑옷	draft	low	item
+Bladesinger	블레이드싱어	draft	low	subclass
 Bladesong	검의 노래	draft	low	feature
 Bleeding	출혈	draft	medium	condition
 Blessing of the Trickster	기만자의 축복	draft	medium	feature
@@ -95,6 +98,7 @@ Body Aid	신체 보조	draft	low	feature; item passive
 Bolstering Magic: Boon	강화 마법: 은총	draft	low	feature
 Bolstering Smite	강화의 강타	draft	low	feature
 Bonespike Helmet	뼈가시 투구	draft	low	item
+Bonus	보너스	draft	high	rule
 bonus action	추가 행동	draft	high	rule
 Boots of Elemental Momentum	원소 추진력의 장화	draft	low	item
 Boots of Persistence	끈기의 장화	draft	low	item
@@ -126,6 +130,7 @@ Checks	판정	draft	medium	rule
 Chest Trauma	흉부 외상	draft	low	condition
 Circlet of Psionic Revenge	초능력 복수의 머리띠	draft	low	item
 class	클래스	draft	high	rule
+class feature	클래스 특성	draft	medium	rule
 Clear Area	구역 정리	draft	low	feature
 Cleric	클레릭	draft	high	class
 Clerics	클레릭	draft	high	class
@@ -134,6 +139,7 @@ Club of Hill Giant Strength	언덕 거인의 힘 곤봉	draft	low	item
 Cocooned	고치에 갇힘	draft	low	condition
 Cold	냉기	draft	high	damage-type
 Combat Inspiration	전투 고양감	draft	medium	feature
+combat log	전투 기록	draft	medium	ui
 Common	일반	draft	high	other; 희귀도
 companion	동료	draft	high	other
 Concentration	집중	draft	high	rule
@@ -150,7 +156,9 @@ contests	대결 판정	draft	low	rule
 Cosmic Omen: Ability Check	우주의 징조: 능력 판정	draft	low	feature
 Covert Cowl	은밀한 두건	draft	low	item
 Craterflesh Gloves	분화구 살점 장갑	draft	low	item
+creature	크리처	draft	medium	rule
 Criminal	범죄자	draft	medium	background
+Critical Failure	치명적 실패	draft	medium	rule
 critical hit	치명타	draft	high	rule
 critical miss	치명적 실패	draft	medium	rule
 Cursed: Constitution	저주: 건강	draft	medium	condition
@@ -185,6 +193,7 @@ Devil's Sight	악마의 시야	draft	medium	feature; eldritch invocation
 Devilfoil Mask	악마 저지 가면	draft	low	item
 Devoured Intellect	먹힌 지성	draft	low	condition
 Dexterity	민첩	draft	high	ability
+dialogue	대화	draft	high	rule
 dice roll	주사위 굴림	draft	medium	rule
 Difficulty Class	난이도	draft	medium	rule; DC
 Dip	담그기	draft	medium	rule
@@ -193,6 +202,7 @@ Disengage	퇴각	draft	medium	rule
 disguised	변장	draft	low	condition
 Divination	예지술	draft	medium	other; 마법 학파
 Dodge	회피	draft	medium	rule
+domain	권역	draft	medium	rule
 Dominate Beast	야수 지배	draft	medium	spell
 Dominate Person	인간형 지배	draft	medium	spell
 Downed	쓰러짐	draft	medium	condition
@@ -209,6 +219,7 @@ Duke Ravengard's Longsword	레이븐가드 공작의 장검	draft	low	item
 Dungeon Delver	던전 탐구자	draft	medium	feature; feat
 Dungeon Delver: Perception	던전 탐구자: 포착	draft	low	feature
 Durable	튼튼함	draft	low	feature; 재주
+Duration	지속 시간	draft	high	rule
 Dwarf	드워프	draft	high	race
 Dwarven Splintmail	드워프 판금띠 갑옷	draft	low	item
 dwarves	드워프	draft	high	race
@@ -237,6 +248,7 @@ Enlarge	확대	draft	medium	spell
 Enraging Heart Garb	격분하는 심장의 의복	draft	low	item
 Entertainer	예능인	draft	low	background
 Envoy's Amulet	사절의 목걸이	draft	low	item
+equipped	장착	draft	medium	rule
 Ethel's Insect Plague	에델의 곤충 떼	draft	low	spell
 Evasive Shoes	회피의 신발	draft	low	item
 Evocation	방출술	draft	medium	other; 마법 학파
@@ -248,6 +260,7 @@ Explorer	탐험가	draft	medium	other; 난이도
 Explorer's Ring	탐험가의 반지	draft	low	item
 Faltering Will	흔들리는 의지	draft	low	condition
 Favourable Beginnings	순조로운 시작	draft	low	feature; illithid power
+Favoured Enemy	선호하는 적	draft	medium	feature
 feat	재주	draft	high	rule
 feats	재주	draft	high	rule
 Fetcher's Favour	페처의 호의	draft	low	condition
@@ -343,6 +356,7 @@ Hide Armour +1	생가죽 갑옷 +1	draft	low	item
 Hide Armour +2	생가죽 갑옷 +2	draft	low	item
 Hide in Plain Sight	평범한 풍경 속에 숨기	draft	low	feature
 Hiding	숨기	draft	medium	rule
+Hiding Check	숨기 판정	draft	low	rule
 high ground	고지대	draft	medium	rule
 History	역사	draft	high	skill
 hit points	생명력	draft	medium	rule; HP
@@ -373,7 +387,9 @@ Instinctive Charm	본능적 매혹	draft	low	feature
 Intelligence	지능	draft	high	ability
 Intimidation	협박	draft	high	skill
 Investigation	조사	draft	high	skill
+Invisibility	투명	draft	medium	condition
 Invisible	투명	draft	medium	condition
+item	아이템	draft	medium	rule
 Jack of All Trades	다재다능	draft	medium	feature
 Jannath's Hat	자나스의 모자	draft	low	item
 Juicy Apple	즙 많은 사과	draft	low	item
@@ -387,6 +403,7 @@ Khalid's Gift	칼리드의 선물	draft	low	item
 Ki Points	기 점수	draft	medium	feature
 Knock Knuckle Gloves	노크 너클 장갑	draft	low	item
 Knowledge	지식	draft	medium	subclass; Knowledge Domain (지식 권역)
+Knowledge Domain	지식 권역	draft	medium	subclass
 Knowledge of the Ages: Charisma	시대의 지식: 매력	draft	low	feature
 Knowledge of the Ages: Dexterity	시대의 지식: 민첩	draft	low	feature
 Knowledge of the Ages: Intelligence	시대의 지식: 지능	draft	low	feature
@@ -405,6 +422,7 @@ Light Armour	경갑	draft	high	item
 Light Sensitivity	빛 민감성	draft	low	feature
 Lightfoot Halfling	라이트풋 하플링	draft	medium	race
 Lightly Armoured	경갑 숙련	draft	low	feature; 재주
+Lightly Encumbered	가벼운 과적	draft	low	condition
 Lightly Obscured	약간 가려짐	draft	low	rule
 Lightning	번개	draft	high	damage-type
 line of sight	시야	draft	medium	rule
@@ -440,6 +458,7 @@ movement speed	이동 속도	draft	high	rule
 multiclassing	멀티클래스	draft	high	rule
 Mutilated Carapace	훼손된 등딱지	draft	low	item
 Narrator	내레이터	draft	medium	character
+Natural Explorer	타고난 탐험가	draft	medium	class-feature
 Nature	자연	draft	high	skill
 Necromancy	사령술	draft	high	other; 마법 학파
 Necromancy of Thay	세이의 사령술	draft	medium	item
@@ -447,6 +466,8 @@ Necrotic	사령	draft	high	damage-type
 Nightlight Fronds	밤빛 엽상체	draft	low	item
 Nimblefinger Gloves	날랜 손가락 장갑	draft	low	item
 Noble	귀족	draft	high	background
+Notes	비고	draft	low	ui
+NPC	NPC	draft	high	rule
 Obscured	가려짐	draft	medium	condition; obscured area
 Off Balance	균형 상실	draft	low	condition
 off-hand	보조 손	draft	medium	other
@@ -462,11 +483,17 @@ Paladin	팔라딘	draft	high	class
 Paladins	팔라딘	draft	high	class
 Panache	위풍당당	draft	low	feature
 Paralysed	마비	draft	medium	condition
+parasite	기생충	draft	medium	lore
 partial rest	부분 휴식	draft	medium	rule
 Partial-illithid	반 일리시드	draft	low	other
+party member	파티원	draft	medium	rule
 Pass Without Trace	흔적 없는 이동	draft	medium	spell
+passive	지속 효과	draft	medium	rule
 Passive checks	수동 판정	draft	medium	rule
+passive feature	패시브 특성	draft	low	rule
 Passive Perception	수동 포착	draft	medium	rule
+passive Perception check	수동 포착 판정	draft	medium	rule
+Penalty	페널티	draft	medium	rule
 Penumbral Armour	반그림자 갑옷	draft	low	item
 Perception	포착	draft	medium	skill; 감지 표기 가능성
 Performance	공연	draft	medium	skill
@@ -475,14 +502,19 @@ Performing	공연 중	draft	low	condition; performing
 Persuasion	설득	draft	high	skill
 Petrified	석화	draft	medium	condition
 Phalar Aluve	팔라 알루브	draft	low	item
+physical ability checks	신체 능력 판정	draft	low	rule
 Pickpocketing	소매치기	draft	high	rule
 Piercing	관통	draft	high	damage-type
+plane	차원	draft	medium	lore
+player character	플레이어 캐릭터	draft	high	rule
 Point Buy	포인트 구매	draft	low	rule
 Poison	독	draft	high	damage-type
 Poisoned	중독	draft	medium	condition
 Poisoned Apple	독사과	draft	low	item
 Potent Robe	강력한 로브	draft	low	item
 Potion of Everlasting Vigour	영원한 활력의 물약	draft	medium	item
+prepared spells	준비된 주문	draft	medium	rule
+primary ability	주 능력치	draft	medium	rule
 proficiency	숙련	draft	high	rule
 proficiency bonus	숙련 보너스	draft	high	rule
 Prone	넘어짐	draft	medium	condition
@@ -544,6 +576,7 @@ saving throws	내성 굴림	draft	high	rule
 Scale Mail	미늘 갑옷	draft	low	item; may be 스케일 메일 in game
 Scarlet Leather Armour	진홍색 가죽 갑옷	draft	low	item
 Scintillating	번뜩임	draft	low	condition
+Score	수치	draft	low	rule
 Seemingly Gleaming Ring	반짝이는 듯한 반지	draft	low	item
 Selune's Spear of Night	셀루네의 밤의 창	draft	low	item
 Selûne's Spear of Night	셀루네의 밤의 창	draft	low	item
@@ -552,6 +585,7 @@ Sentinel Shield	파수꾼의 방패	draft	low	item
 Septic	패혈	draft	low	condition
 Shadeclinger Armour	그림자에 매달리는 갑옷	draft	low	item
 Shadowheart	섀도하트	draft	high	character
+shapeshifted	변신	draft	low	rule
 Shapeshifter Hat	변신술사의 모자	draft	low	item
 Shapeshifter's Boon Ring	변신술사의 은총 반지	draft	low	item
 Shar's Spear of Evening	샤의 저녁의 창	draft	low	item
@@ -561,6 +595,7 @@ Shocked	감전	draft	medium	condition
 short rest	짧은 휴식	draft	high	rule
 Shove	밀치기	draft	high	rule
 Shoved	밀쳐짐	draft	low	condition
+Show Sneak Cones	시야 원뿔 표시	draft	low	ui
 Silenced	침묵	draft	medium	condition
 Silver Sword of the Astral Plane	아스트랄계의 은검	draft	low	item
 Simple Weapons	단순 무기	draft	high	item
@@ -572,6 +607,7 @@ Sleight of Hand	손재주	draft	high	skill
 Slightly Drunk	약간 취함	draft	low	condition
 Slinging Shoes	투척의 신발	draft	low	item
 Slowed	감속	draft	medium	condition
+Smite	강타	draft	medium	spell
 Smuggler's Ring	밀수꾼의 반지	draft	low	item
 Sneak Attack	암습	draft	medium	feature
 Soldier	군인	draft	high	background
@@ -579,18 +615,24 @@ Sorcerer	소서러	draft	high	class
 Sorcerers	소서러	draft	high	class
 Sorcery Points	마법 점수	draft	medium	feature
 Speak with Animals	동물과 대화	draft	high	spell
+spell attack	주문 공격	draft	medium	rule
 spell attack roll	주문 명중 굴림	draft	medium	rule
 spell save DC	주문 내성 난이도	draft	medium	rule
 spell slot	주문 슬롯	draft	high	rule
+spellcasting	주문 시전	draft	medium	rule
 spellcasting ability	주문 시전 능력치	draft	medium	rule
 Spidersilk Armour	거미줄 갑옷	draft	low	item
 Spirit of the Land	대지의 정령	draft	low	feature
 Splint Armour +2	판금띠 갑옷 +2	draft	low	item
 Spoiled Treacle Tart	상한 당밀 타르트	draft	low	item
+stack	중첩	draft	medium	rule
+stage	단계	draft	medium	condition
 Starry Form: Dragon	별의 형상: 용	draft	low	feature
 Stealing	절도	draft	medium	rule
 Stealth	은신	draft	high	skill
 stealth attack	은신 공격	draft	low	rule
+Stealth Check	은신 판정	draft	medium	rule
+Stealth perception	은신 포착	draft	low	rule
 Steelwatcher Helmet	강철 감시자 투구	draft	low	item
 Stirring Execution	고무적인 처형	draft	low	feature
 Stolen Vigour	훔친 활력	draft	low	condition
@@ -606,9 +648,11 @@ Superiority Dice	전투 기법 주사위	draft	low	feature
 Surprised	기습당함	draft	medium	condition
 Survival	생존	draft	high	skill
 Swiresy Shoes	스위레시 신발	draft	low	item
+tabletop	테이블탑	draft	medium	general
 Tactician	전술가	draft	medium	other; 난이도
 tadpole	올챙이	draft	high	other
 Tadpole Charm	올챙이 매혹	draft	low	feature
+target	대상	draft	high	rule
 Tavern Brawler	술집 싸움꾼	draft	medium	feature; 재주
 temporary hit points	임시 생명력	draft	medium	rule
 Tharchiate Withering	타르키에이트의 쇠약	draft	low	condition
@@ -631,6 +675,7 @@ traders	상인	draft	medium	other
 Trading and item pricing	거래와 물품 가격	draft	low	other; wiki page title
 Training in War and Song	전쟁과 노래의 훈련	draft	low	feature
 Transmutation	변환술	draft	medium	other; 마법 학파
+Transmutation School	변환술 학파	draft	medium	subclass
 Transmuter's Stone (Constitution)	변환술사의 돌 (건강)	draft	low	feature
 Trap Disarm Toolkit	함정 해체 도구	draft	high	item
 traps	함정	draft	high	other
@@ -641,6 +686,7 @@ Two-Handed	양손	draft	medium	other; 무기 속성
 Tyrannical Jackboots	폭군의 군화	draft	low	item
 Tyrant Tongue	폭군의 혀	draft	low	feature
 unarmed attack	비무장 공격	draft	high	rule
+unarmed strike	비무장 타격	draft	low	rule
 Uncommon	고급	draft	high	other; 희귀도
 Unconscious	의식 불명	draft	medium	condition
 Unlucky Thief's Gloves	불운한 도둑의 장갑	draft	low	item
@@ -649,11 +695,14 @@ Unwanted Masterwork Greaves	원치 않는 걸작 각반	draft	low	item
 Unwanted Masterwork Scalemail	원치 않는 걸작 미늘 갑옷	draft	low	item
 Urban Tracker	도시 추적자	draft	medium	feature; ranger natural explorer
 Urchin	부랑아	draft	medium	background
+Uses	용도	draft	low	ui
 Vampire Bite	흡혈귀의 물기	draft	medium	feature
 Versatile	다용도	draft	medium	other; 무기 속성
 Very Rare	매우 희귀	draft	high	other; 희귀도
 Viconia's Priestess Robe	비코니아의 여사제 로브	draft	low	item
+vision cone	시야 원뿔	draft	low	ui
 Vital Conduit Boots	생명 도관 장화	draft	low	item
+Voice lines	음성 대사	draft	low	ui
 Voice of the Circle	회합의 목소리	draft	low	feature
 vulnerability	취약	draft	high	rule
 War Caster	전쟁 시전자	draft	medium	feature; 재주
@@ -667,6 +716,7 @@ Weakened Intelligence	지능 약화	draft	low	condition
 Weakened Wisdom	지혜 약화	draft	low	condition
 weapon action	무기 행동	draft	medium	rule
 Weapon Master	무기의 달인	draft	low	feature; 재주
+Weave	위브	draft	high	lore
 Well-Liked and Well-Fortified	호감과 방비를 모두 갖춤	draft	low	feature
 Wet	젖음	draft	medium	condition
 Whispers of Madness	광기의 속삭임	draft	low	condition
@@ -678,5 +728,6 @@ wizards	위저드	draft	high	class
 Wood Elf	우드 엘프	draft	medium	race
 Wood Half-Elf	우드 하프엘프	draft	medium	race
 worgs	워그	draft	medium	other; creature
+World perception	세계 포착	draft	low	rule
 Wyll	윌	draft	high	character
 Yuan-Ti Scale Mail	유안티 미늘 갑옷	draft	low	item
