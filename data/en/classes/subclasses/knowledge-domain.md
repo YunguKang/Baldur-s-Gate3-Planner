@@ -25,7 +25,7 @@ Player selectable [Deities](../../lore/deities.md) associated with this domain: 
 
 ### Level 1
 
-- **[Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge)**: Gain [Expertise](https://bg3.wiki/wiki/Expertise) in two of the following Skills: [Arcana](../../core-rules/skills/arcana.md), [History](../../core-rules/skills/history.md), [Nature](../../core-rules/skills/nature.md), or [Religion](../../core-rules/skills/religion.md). Your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is doubled for [Ability Checks](../../core-rules/abilities.md) made using these Skills.
+- **[Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge)**: Gain [Expertise](../../core-rules/proficiency.md) in two of the following Skills: [Arcana](../../core-rules/skills/arcana.md), [History](../../core-rules/skills/history.md), [Nature](../../core-rules/skills/nature.md), or [Religion](../../core-rules/skills/religion.md). Your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is doubled for [Ability Checks](../../core-rules/abilities.md) made using these Skills.
 
 - **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Command](https://bg3.wiki/wiki/Command)<br>• [Sleep](https://bg3.wiki/wiki/Sleep)
 

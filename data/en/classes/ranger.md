@@ -28,7 +28,7 @@ The Ranger Subclasses are:
 
 - [Beast Master](https://bg3.wiki/wiki/Beast_Master)
 - [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
-- [Hunter](https://bg3.wiki/wiki/Hunter)
+- [Hunter](subclasses/hunter.md)
 - [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
 
 ## Class progression
@@ -36,7 +36,7 @@ The Ranger Subclasses are:
 | Level | Proficiency Bonus | Features | Spells Known | 1st | 2nd | 3rd |
 |---|---|---|---|---|---|---|
 | 1st | +2 | [Favoured Enemy](https://bg3.wiki/wiki/Favoured_Enemy), [Natural Explorer](https://bg3.wiki/wiki/Natural_Explorer) | - | - | - | - |
-| 2nd | +2 | [Fighting Style](https://bg3.wiki/wiki/Fighting_Style), Spellcasting | 2 | 2 | - | - |
+| 2nd | +2 | [Fighting Style](../features/other/fighting-style.md), Spellcasting | 2 | 2 | - | - |
 | 3rd | +2 | Choose a subclass | 3 | 3 | - | - |
 | 4th | +2 | [Feat](../feats/feats.md) | 3 | 3 | - | - |
 | 5th | +3 | [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Subclass Feature | 4 | 4 | 2 | - |
@@ -79,7 +79,7 @@ Rangers are primarily martial fighters; they gain Spell Slots at 1/2 the rate of
   - [Shields](https://bg3.wiki/wiki/Shields)
 - **Skill proficiencies (Choose 3)**
   - [Animal Handling](../core-rules/skills/animal-handling.md), [Athletics](../core-rules/skills/athletics.md), [Insight](../core-rules/skills/insight.md), [Investigation](../core-rules/skills/investigation.md), [Nature](../core-rules/skills/nature.md), [Perception](../core-rules/skills/perception.md), [Stealth](../core-rules/skills/stealth.md), [Survival](../core-rules/skills/survival.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
 - **Starting Equipment**: [Shortbow](https://bg3.wiki/wiki/Shortbow), [Leather Armour](../equipment/armour/leather-armour.md) (green variant), [Leather Boots](https://bg3.wiki/wiki/Leather_Boots), [Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice)
 
 ### Multiclass Proficiencies
@@ -100,7 +100,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 | Archetypes | Description | Grants |
 |---|---|---|
-| [Bounty Hunter](https://bg3.wiki/wiki/Bounty_Hunter) | Gain [Proficiency](../core-rules/proficiency.md) in [Investigation](../core-rules/skills/investigation.md). Creatures you hit with [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (either ranged or melee) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). | • [Investigation](../core-rules/skills/investigation.md) Proficiency |
+| [Bounty Hunter](https://bg3.wiki/wiki/Bounty_Hunter) | Gain [Proficiency](../core-rules/proficiency.md) in [Investigation](../core-rules/skills/investigation.md). Creatures you hit with [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (either ranged or melee) have [Disadvantage](../core-rules/advantage.md) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). | • [Investigation](../core-rules/skills/investigation.md) Proficiency |
 | [Keeper of the Veil](https://bg3.wiki/wiki/Keeper_of_the_Veil) | You specialize in hunting creatures from other planes of existence. You gain [Proficiency](../core-rules/proficiency.md) in [Arcana](../core-rules/skills/arcana.md) and can grant protection against aberrations, celestials, elementals, fey, fiends, and undead. | • [Arcana](../core-rules/skills/arcana.md) Proficiency Gain a free spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)): • [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) |
 | [Mage Breaker](https://bg3.wiki/wiki/Mage_Breaker) | You have a history of battling spellcasters. Gain [Proficiency](../core-rules/proficiency.md) with [Arcana](../core-rules/skills/arcana.md) and [True Strike](https://bg3.wiki/wiki/True_Strike), which gives you [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against a creature. | • [Arcana](../core-rules/skills/arcana.md) Proficiency Gain a free cantrip: • [True Strike](https://bg3.wiki/wiki/True_Strike) |
 | [Ranger Knight](https://bg3.wiki/wiki/Ranger_Knight) | You have sworn to serve a crown or nation and seek to bring its foes to ruin. Gain [Proficiency](../core-rules/proficiency.md) with [History](../core-rules/skills/history.md) and [Proficiency](../core-rules/proficiency.md) with [Heavy Armour](../equipment/armour/armour.md). | • [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) Proficiency<br>• [History](../core-rules/skills/history.md) Proficiency |
@@ -110,15 +110,15 @@ Through experience, you acquire new power. You gain the following traits.
 
 | Archetypes | Description | Grants |
 |---|---|---|
-| [Beast Tamer](https://bg3.wiki/wiki/Beast_Tamer) | You have cultivated a strong bond with animals. You can cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) as a ritual. | • Cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) once per short rest |
+| [Beast Tamer](https://bg3.wiki/wiki/Beast_Tamer) | You have cultivated a strong bond with animals. You can cast [Find Familiar](../spells/level-1/find-familiar.md) as a ritual. | • Cast [Find Familiar](../spells/level-1/find-familiar.md) once per short rest |
 | [Urban Tracker](https://bg3.wiki/wiki/Urban_Tracker) | An expert at navigating the wild within the city, you gain [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Proficiency](../core-rules/proficiency.md). | • [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) Proficiency |
-| [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold) | You have spent endless days surviving desolate tundras. Gain resistance to [Cold](../unsorted/cold.md) damage, taking only half damage from it. | • [Cold](../unsorted/cold.md) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
-| [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire) | You have spent endless days surviving forbidding deserts. Gain resistance to [Fire](../unsorted/fire.md), taking only half damage from it. | • [Fire](../unsorted/fire.md) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
-| [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison) | You have spent endless days surviving fetid swamps. Gain resistance to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it. | • [Poison](https://bg3.wiki/wiki/Poison) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
+| [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold) | You have spent endless days surviving desolate tundras. Gain resistance to [Cold](../unsorted/cold.md) damage, taking only half damage from it. | • [Cold](../unsorted/cold.md) [Resistance](../core-rules/damage.md) |
+| [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire) | You have spent endless days surviving forbidding deserts. Gain resistance to [Fire](../unsorted/fire.md), taking only half damage from it. | • [Fire](../unsorted/fire.md) [Resistance](../core-rules/damage.md) |
+| [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison) | You have spent endless days surviving fetid swamps. Gain resistance to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it. | • [Poison](https://bg3.wiki/wiki/Poison) [Resistance](../core-rules/damage.md) |
 
 ### Level 2
 
-- **[Fighting Style](https://bg3.wiki/wiki/Fighting_Style)**
+- **[Fighting Style](../features/other/fighting-style.md)**
   - Gain 1 of the fighting styles:
   - [Archery](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md). [Defence](../features/passive/defence.md)You gain a +1 bonus to [Armour Class](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md). [Duelling](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. [Two-Weapon Fighting](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
@@ -146,13 +146,13 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Select a subclass
 
-| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](https://bg3.wiki/wiki/Hunter) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
+| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](subclasses/hunter.md) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
 |---|---|---|---|
 | [Ranger's Companion](https://bg3.wiki/wiki/Ranger's_Companion) • [Bear Companion](https://bg3.wiki/wiki/Bear_Companion)<br>• [Boar Companion](https://bg3.wiki/wiki/Boar_Companion)<br>• [Dire Raven Companion](https://bg3.wiki/wiki/Dire_Raven_Companion)<br>• [Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion)<br>• [Wolf Spider Companion](https://bg3.wiki/wiki/Wolf_Spider_Companion) | • [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher)<br>• [Dread Ambusher: Hide](https://bg3.wiki/wiki/Dread_Ambusher:_Hide)<br>• [Superior Darkvision](../features/passive/superior-darkvision.md)<br>• [Umbral Shroud](https://bg3.wiki/wiki/Umbral_Shroud) Gain a free spell (always prepared): • [Disguise Self](../spells/level-1/disguise-self.md) | Hunter’s Prey (Choose 1): • [Colossus Slayer](https://bg3.wiki/wiki/Colossus_Slayer)<br>• [Giant Killer](https://bg3.wiki/wiki/Giant_Killer)<br>• [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker) | [Prey's Scent](https://bg3.wiki/wiki/Prey's_Scent_(Swarmkeeper))Gathered Swarm (Choose 1): • [Cloud of Jellyfish](https://bg3.wiki/wiki/Cloud_of_Jellyfish)<br>• [Flurry of Moths](https://bg3.wiki/wiki/Flurry_of_Moths)<br>• [Legion of Bees](https://bg3.wiki/wiki/Legion_of_Bees) Gain two free spells (always prepared): • [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)<br>• [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) |
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Replacement Spell *(Optional)***: Choose 1 known Spell and replace it with another Spell in the [Ranger Spell List](https://bg3.wiki/wiki/List_of_Ranger_spells).
 
@@ -174,7 +174,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Subclass features
 
-| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](https://bg3.wiki/wiki/Hunter) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
+| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](subclasses/hunter.md) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
 |---|---|---|---|
 | [Companion's Bond](https://bg3.wiki/wiki/Companion's_Bond) | Gain a free spell (always prepared): • [Misty Step](https://bg3.wiki/wiki/Misty_Step) | (none) | Gain a free spell (always prepared): • [Web](https://bg3.wiki/wiki/Web) |
 
@@ -191,15 +191,15 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Subclass features
 
-| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](https://bg3.wiki/wiki/Hunter) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
+| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](subclasses/hunter.md) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
 |---|---|---|---|
-| [Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training) | [Iron Mind](../features/passive/iron-mind.md) | [Defensive Tactics](https://bg3.wiki/wiki/Defensive_Tactics) (Choose 1): • [Escape the Horde](https://bg3.wiki/wiki/Escape_the_Horde)<br>• [Steel Will](https://bg3.wiki/wiki/Steel_Will)<br>• [Multiattack Defence](https://bg3.wiki/wiki/Multiattack_Defence) | [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide) |
+| [Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training) | [Iron Mind](../features/passive/iron-mind.md) | [Defensive Tactics](subclasses/hunter.md) (Choose 1): • [Escape the Horde](https://bg3.wiki/wiki/Escape_the_Horde)<br>• [Steel Will](https://bg3.wiki/wiki/Steel_Will)<br>• [Multiattack Defence](https://bg3.wiki/wiki/Multiattack_Defence) | [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide) |
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
-- **[Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land's_Stride:_Difficult_Terrain)**: You have become an expert at moving through the wilderness. [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) no longer slows you down.
+- **[Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land's_Stride:_Difficult_Terrain)**: You have become an expert at moving through the wilderness. [Difficult Terrain](../conditions/difficult-terrain.md) no longer slows you down.
 
 This feature is hidden and will not appear anywhere, but is nonetheless granted.
 
@@ -221,7 +221,7 @@ This feature is hidden and will not appear anywhere, but is nonetheless granted.
 
 #### Subclass features
 
-| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](https://bg3.wiki/wiki/Hunter) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
+| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](subclasses/hunter.md) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
 |---|---|---|---|
 | (none) | Gain a free spell (always prepared) • [Fear](https://bg3.wiki/wiki/Fear) | (none) | Gain a free spell (always prepared) • [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) |
 
@@ -240,13 +240,13 @@ This feature is hidden and will not appear anywhere, but is nonetheless granted.
 
 #### Subclass features
 
-| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](https://bg3.wiki/wiki/Hunter) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
+| [Beast Master](https://bg3.wiki/wiki/Beast_Master) | [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) | [Hunter](subclasses/hunter.md) | [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper) |
 |---|---|---|---|
 | [Bestial Fury](https://bg3.wiki/wiki/Bestial_Fury) | [Stalker's Flurry](https://bg3.wiki/wiki/Stalker's_Flurry) | • [Volley](https://bg3.wiki/wiki/Volley)<br>• [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack) | [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) |
 
 ### Level 12
 
-- **Choose a [Feat](https://bg3.wiki/wiki/Feat).**
+- **Choose a [Feat](../feats/feats.md).**
 
 - **Spellcasting**: Level 3 Spell Slots Unlocked: 4 You gain an additional Level 3 Spell Slot.*
 

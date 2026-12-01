@@ -37,7 +37,7 @@ The Paladin subclasses are:
 | Level | Proficiency Bonus | Features | [Lay on Hands Charges](https://bg3.wiki/wiki/Lay_on_Hands_Charge) | 1st | 2nd | 3rd |
 |---|---|---|---|---|---|---|
 | 1st | +2 | [Divine Sense](https://bg3.wiki/wiki/Divine_Sense), [Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands), Channel Oath Charge Channel Oath, Choose a subclass | 3 | - | - | - |
-| 2nd | +2 | [Fighting Style](https://bg3.wiki/wiki/Fighting_Style), Spellcasting, [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) | 3 | 2 | - | - |
+| 2nd | +2 | [Fighting Style](../features/other/fighting-style.md), Spellcasting, [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) | 3 | 2 | - | - |
 | 3rd | +2 | [Divine Health](https://bg3.wiki/wiki/Divine_Health), Subclass Feature | 3 | 3 | - | - |
 | 4th | +2 | [Feat](../feats/feats.md) | 4 | 3 | - | - |
 | 5th | +3 | [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) | 4 | 4 | 2 | - |
@@ -82,7 +82,7 @@ Paladins are primarily martial fighters; they gain Spell Slots at 1/2 the rate o
   - [Shields](https://bg3.wiki/wiki/Shields)
 - **Skills with proficiency (Choose 2)**
   - [Athletics](../core-rules/skills/athletics.md), [Insight](../core-rules/skills/insight.md), [Intimidation](../core-rules/skills/intimidation.md), [Medicine](../core-rules/skills/medicine.md), [Persuasion](../core-rules/skills/persuasion.md), [Religion](../core-rules/skills/religion.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
 - **Starting Equipment**: [Warhammer](https://bg3.wiki/wiki/Warhammer), [Wooden Shield](https://bg3.wiki/wiki/Wooden_Shield), [Javelin](https://bg3.wiki/wiki/Javelin) x2, [Scale Mail of the Ancients](https://bg3.wiki/wiki/Scale_Mail_of_the_Ancients) *or* [Scale Mail of Devotion](https://bg3.wiki/wiki/Scale_Mail_of_Devotion) *or* [Scale Mail of Vengeance](https://bg3.wiki/wiki/Scale_Mail_of_Vengeance) *or* [Scale Mail of the Crown](https://bg3.wiki/wiki/Scale_Mail_of_the_Crown), [Leather Boots](https://bg3.wiki/wiki/Leather_Boots) and [Paladin Oaths and their Tenets](https://bg3.wiki/wiki/Paladin_Oaths_and_their_Tenets)
 
 ### Multiclass Proficiencies
@@ -96,7 +96,7 @@ Paladins are primarily martial fighters; they gain Spell Slots at 1/2 the rate o
 
 ### Keeping Your Oath
 
-Your choice of subclass during [Character Creation](https://bg3.wiki/wiki/Character_Creation) determines the Oath you have taken. See [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients), [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion), [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance), or [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) for the full text of each Oath. The basic tenets can also be found embroidered on your starting [Armour](../equipment/armour/armour.md) – except for [Scale Mail of the Crown](https://bg3.wiki/wiki/Scale_Mail_of_the_Crown); the starting armour of the [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) has a bug where it displays the [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) quote instead.
+Your choice of subclass during [Character Creation](../character-creation/character-creation.md) determines the Oath you have taken. See [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients), [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion), [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance), or [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) for the full text of each Oath. The basic tenets can also be found embroidered on your starting [Armour](../equipment/armour/armour.md) – except for [Scale Mail of the Crown](https://bg3.wiki/wiki/Scale_Mail_of_the_Crown); the starting armour of the [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) has a bug where it displays the [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) quote instead.
 
 As a Paladin, you must constantly adhere to the tenets of your Oath or you will lose the power it grants you. Taking any action that breaks your Oath will summon the [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight) and temporarily prevent you from using your Channel Oath Charge Channel Oath abilities. (Other Paladin class features and always-prepared Oath spells will remain available.)
 
@@ -111,7 +111,7 @@ Each subclass has different actions that will cause its oath to be broken. Here 
 
 > **A spasm grips your chest. Your strength falters. An emptiness grows within you, Paladin. Something has been lost.**
 
-Unlike the other Paladin subclasses, the [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) subclass is not available during [Character Creation](https://bg3.wiki/wiki/Character_Creation). Once you take an action that breaks your Oath, the [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight) will appear before you and let you know he will be waiting in your [Camp](../locations/campsite.md). Speak with him to learn about Oathbreaking and, if you so desire, unlock the [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) subclass. This replaces the Channel Oath Charge Channel Oath abilities and Spells from your previous Oath with new abilities and Spells available only to [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker).
+Unlike the other Paladin subclasses, the [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) subclass is not available during [Character Creation](../character-creation/character-creation.md). Once you take an action that breaks your Oath, the [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight) will appear before you and let you know he will be waiting in your [Camp](../locations/campsite.md). Speak with him to learn about Oathbreaking and, if you so desire, unlock the [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) subclass. This replaces the Channel Oath Charge Channel Oath abilities and Spells from your previous Oath with new abilities and Spells available only to [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker).
 
 *[Withers](../creatures/withers.md) will not respec a Paladin who has the Oathbreaker subclass.* Restoring their original Oath (see below) will enable the respec service again.
 
@@ -128,9 +128,9 @@ Through experience, you acquire new power. You gain the following traits.
 - **[Lay on Hands Charges](https://bg3.wiki/wiki/Lay_on_Hands_Charge): 3**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
 - **[Channel Oath Charges](https://bg3.wiki/wiki/Channel_Oath_Charge): 1**: Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
 
-- **[Divine Sense](https://bg3.wiki/wiki/Divine_Sense) (Bonus Action)**: Tap into your spiritual awareness to gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against [celestials](https://bg3.wiki/wiki/Celestials), [fiends](https://bg3.wiki/wiki/Fiends), and [undead](https://bg3.wiki/wiki/Undead). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Divine Sense](https://bg3.wiki/wiki/Divine_Sense) (Bonus Action)**: Tap into your spiritual awareness to gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against [celestials](../races/celestial.md), [fiends](../races/fiend.md), and [undead](https://bg3.wiki/wiki/Undead). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
 
-- **[Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands) (Action + Lay on Hands Charge)**: Use your blessed touch to heal a creature or cure it of all [diseases](https://bg3.wiki/wiki/Diseases) and [poisons](https://bg3.wiki/wiki/Poisoned_(status_group)).
+- **[Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands) (Action + Lay on Hands Charge)**: Use your blessed touch to heal a creature or cure it of all [diseases](../unsorted/diseased-status-group.md) and [poisons](https://bg3.wiki/wiki/Poisoned_(status_group)).
 
 #### Select a subclass
 
@@ -140,11 +140,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 2
 
-- **[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot)**: Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead).
+- **[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot)**: Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](../core-rules/damage-mechanics.md) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](../races/fiend.md) or [Undead](https://bg3.wiki/wiki/Undead).
 
-- **[Fighting Style](https://bg3.wiki/wiki/Fighting_Style)**
+- **[Fighting Style](../features/other/fighting-style.md)**
   - Choose a fighting style:
-  - [Defence](../features/passive/defence.md)You gain a +1 bonus to [Armour Class](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md). [Duelling](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. [Great Weapon Fighting](../features/passive/great-weapon-fighting.md)When you roll a 1 or 2 on a damage die for an attack with a [Two-Handed](https://bg3.wiki/wiki/Two-Handed) melee weapon, that die is rerolled once. [Protection](https://bg3.wiki/wiki/Protection)When you have a [shield](https://bg3.wiki/wiki/Shields), impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an enemy who attacks one of your allies when you are within 1.5 m (5 ft). You must be able to see the enemy.
+  - [Defence](../features/passive/defence.md)You gain a +1 bonus to [Armour Class](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md). [Duelling](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. [Great Weapon Fighting](../features/passive/great-weapon-fighting.md)When you roll a 1 or 2 on a damage die for an attack with a [Two-Handed](https://bg3.wiki/wiki/Two-Handed) melee weapon, that die is rerolled once. [Protection](https://bg3.wiki/wiki/Protection)When you have a [shield](https://bg3.wiki/wiki/Shields), impose [Disadvantage](../core-rules/advantage.md) on an enemy who attacks one of your allies when you are within 1.5 m (5 ft). You must be able to see the enemy.
 
 - **Level 1 Spell Slots Unlocked: 2**: You gain two Level 1 Spell Slots.
 - **Prepared Spells**: Choose a number of Spells = 2 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
@@ -165,7 +165,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 3
 
-- **[Divine Health](https://bg3.wiki/wiki/Divine_Health)**: The divine magic flowing within you prevents [disease](https://bg3.wiki/wiki/Disease) from affecting you.
+- **[Divine Health](https://bg3.wiki/wiki/Divine_Health)**: The divine magic flowing within you prevents [disease](../unsorted/diseased-status-group.md) from affecting you.
 
 - **Level 1 Spell Slots Unlocked: 3**: You gain an additional Level 1 Spell Slot.
 - **Prepared Spells**: Choose a number of Spells = 3 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
@@ -180,7 +180,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) | [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) | [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) | [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) | [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) |
 |---|---|---|---|---|
-| • [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)<br>• [Sanctuary](https://bg3.wiki/wiki/Sanctuary)* | • [Speak with Animals](../spells/level-1/speak-with-animals.md) *<br>• [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) * | • [Command](https://bg3.wiki/wiki/Command)<br>• [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) | • [Bane](https://bg3.wiki/wiki/Bane_(spell)) *<br>• [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) * | • [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)*<br>• [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds)* |
+| • [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)<br>• [Sanctuary](https://bg3.wiki/wiki/Sanctuary)* | • [Speak with Animals](../spells/level-1/speak-with-animals.md) *<br>• [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) * | • [Command](https://bg3.wiki/wiki/Command)<br>• [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) | • [Bane](../spells/level-1/bane-spell.md) *<br>• [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) * | • [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)*<br>• [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds)* |
 
 *Denotes a spell not otherwise part of the Paladin spell list.
 
@@ -190,7 +190,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **Prepared Spells**: Choose a number of Spells = 4 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ### Level 5
 
@@ -235,7 +235,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Prepared Spells**: Choose a number of Spells = 8 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
 
@@ -266,7 +266,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Lay on Hands Charges](https://bg3.wiki/wiki/Lay_on_Hands_Charge): 5**: You gain +1 Lay on Hands Charge.
 
-- **[Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage)**: You and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)). The aura disappears if you fall unconscious.
+- **[Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage)**: You and any nearby allies can't be [Frightened](../unsorted/frightened-status-group.md). The aura disappears if you fall unconscious.
 
 - **Prepared Spells**: Choose a number of Spells = 10 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
 
@@ -279,14 +279,14 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Prepared Spells**: Choose a number of Spells = 12 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
 
 ## Notable paladins
 
 - [Anders](https://bg3.wiki/wiki/Anders)
-- [Aylin](https://bg3.wiki/wiki/Aylin)
+- [Aylin](../creatures/aylin.md)
 - [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har'rak)
 - [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead)
 - [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)

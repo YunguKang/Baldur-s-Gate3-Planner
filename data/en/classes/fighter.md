@@ -34,7 +34,7 @@ The Fighter subclasses are:
 
 | Level | Proficiency Bonus | Features |
 |---|---|---|
-| 1st | +2 | [Second Wind](https://bg3.wiki/wiki/Second_Wind), [Fighting Style](https://bg3.wiki/wiki/Fighting_Style) |
+| 1st | +2 | [Second Wind](https://bg3.wiki/wiki/Second_Wind), [Fighting Style](../features/other/fighting-style.md) |
 | 2nd | +2 | [Action Surge](https://bg3.wiki/wiki/Action_Surge) |
 | 3rd | +2 | Choose a subclass |
 | 4th | +2 | [Feat](../feats/feats.md) |
@@ -72,7 +72,7 @@ The Fighter subclasses are:
   - [Shields](https://bg3.wiki/wiki/Shields)
 - **Skills proficiencies (Choose 2)**
   - [Acrobatics](../core-rules/skills/acrobatics.md), [Animal Handling](../core-rules/skills/animal-handling.md), [Athletics](../core-rules/skills/athletics.md), [History](../core-rules/skills/history.md), [Insight](../core-rules/skills/insight.md), [Intimidation](../core-rules/skills/intimidation.md), [Perception](../core-rules/skills/perception.md), [Survival](../core-rules/skills/survival.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
 - **Starting Equipment**: [Longsword](https://bg3.wiki/wiki/Longsword), [Scale Mail](https://bg3.wiki/wiki/Scale_Mail), [Leather Boots](https://bg3.wiki/wiki/Leather_Boots)
 
 ### Multiclass Proficiencies
@@ -90,9 +90,9 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)**: Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/healing.md). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
 
-- **[Fighting Style](https://bg3.wiki/wiki/Fighting_Style)**
+- **[Fighting Style](../features/other/fighting-style.md)**
   - Choose a fighting style:
-  - [Archery](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md). [Defence](../features/passive/defence.md)You gain a +1 bonus to [Armour Class](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md). [Duelling](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. [Great Weapon Fighting](../features/passive/great-weapon-fighting.md)When you roll a 1 or 2 on a damage die for an attack with a [Two-Handed](https://bg3.wiki/wiki/Two-Handed) melee weapon, that die is rerolled once. [Protection](https://bg3.wiki/wiki/Protection)When you have a [shield](https://bg3.wiki/wiki/Shields), impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an enemy who attacks one of your allies when you are within 1.5 m (5 ft). You must be able to see the enemy. [Two-Weapon Fighting](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
+  - [Archery](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md). [Defence](../features/passive/defence.md)You gain a +1 bonus to [Armour Class](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md). [Duelling](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon. [Great Weapon Fighting](../features/passive/great-weapon-fighting.md)When you roll a 1 or 2 on a damage die for an attack with a [Two-Handed](https://bg3.wiki/wiki/Two-Handed) melee weapon, that die is rerolled once. [Protection](https://bg3.wiki/wiki/Protection)When you have a [shield](https://bg3.wiki/wiki/Shields), impose [Disadvantage](../core-rules/advantage.md) on an enemy who attacks one of your allies when you are within 1.5 m (5 ft). You must be able to see the enemy. [Two-Weapon Fighting](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ### Level 2
 
@@ -104,17 +104,17 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer) | [Battle Master](subclasses/battle-master.md) | [Champion](https://bg3.wiki/wiki/Champion) | [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) |
 |---|---|---|---|
-| • Gain [Arcana](../core-rules/skills/arcana.md) proficiency.<br>• Gain [Nature](../core-rules/skills/nature.md) proficiency.<br>• Gain 4 [Arcane Arrows](https://bg3.wiki/wiki/Arcane_Arrow)<br>• Choose 3 [Arcane Shots](https://bg3.wiki/wiki/Arcane_Archer#Arcane_Shots) Gain one of the following cantrips: • [Guidance](../spells/level-0/guidance.md)<br>• [Light](https://bg3.wiki/wiki/Light)<br>• [True Strike](https://bg3.wiki/wiki/True_Strike) | • Gain 4 [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die)<br>• Choose 3 [Battle Manoeuvres](subclasses/battle-master.md) | [Improved Critical Hit](https://bg3.wiki/wiki/Improved_Critical_Hit) | • [Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond) New Spells: • Gain two Level 1 Spell Slots<br>• Choose 2 [Cantrips](https://bg3.wiki/wiki/Eldritch_Knight#Level_3)<br>• Choose 2 [Spells](https://bg3.wiki/wiki/Eldritch_Knight#Level_3) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](https://bg3.wiki/wiki/Evocation) only)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_3) (any spell school) |
+| • Gain [Arcana](../core-rules/skills/arcana.md) proficiency.<br>• Gain [Nature](../core-rules/skills/nature.md) proficiency.<br>• Gain 4 [Arcane Arrows](https://bg3.wiki/wiki/Arcane_Arrow)<br>• Choose 3 [Arcane Shots](https://bg3.wiki/wiki/Arcane_Archer#Arcane_Shots) Gain one of the following cantrips: • [Guidance](../spells/level-0/guidance.md)<br>• [Light](https://bg3.wiki/wiki/Light)<br>• [True Strike](https://bg3.wiki/wiki/True_Strike) | • Gain 4 [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die)<br>• Choose 3 [Battle Manoeuvres](subclasses/battle-master.md) | [Improved Critical Hit](https://bg3.wiki/wiki/Improved_Critical_Hit) | • [Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond) New Spells: • Gain two Level 1 Spell Slots<br>• Choose 2 [Cantrips](https://bg3.wiki/wiki/Eldritch_Knight#Level_3)<br>• Choose 2 [Spells](https://bg3.wiki/wiki/Eldritch_Knight#Level_3) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](../lists/evocation.md) only)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_3) (any spell school) |
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 #### Subclass features:
 
 | [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer) | [Battle Master](subclasses/battle-master.md) | [Champion](https://bg3.wiki/wiki/Champion) | [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) |
 |---|---|---|---|
-| (none) | (none) | (none) | New Spells: • Gain one Level 1 Spell Slot<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_3) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](https://bg3.wiki/wiki/Evocation) only) |
+| (none) | (none) | (none) | New Spells: • Gain one Level 1 Spell Slot<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_3) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](../lists/evocation.md) only) |
 
 ### Level 5
 
@@ -122,7 +122,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 6
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ### Level 7
 
@@ -130,11 +130,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer) | [Battle Master](subclasses/battle-master.md) | [Champion](https://bg3.wiki/wiki/Champion) | [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) |
 |---|---|---|---|
-| • [Curving Shot](https://bg3.wiki/wiki/Curving_Shot)<br>• [Magic Arrow](https://bg3.wiki/wiki/Magic_Arrow) • Choose 1 additional [Arcane Shot](https://bg3.wiki/wiki/Arcane_Archer#Arcane_Shots)<br>• Gain 3 [Arcane Arrows](https://bg3.wiki/wiki/Arcane_Arrow) | • Choose 2 additional [Manoeuvres](subclasses/battle-master.md)<br>• Gain 1 [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) | • [Remarkable Athlete: Jump](https://bg3.wiki/wiki/Remarkable_Athlete:_Jump)<br>• [Remarkable Athlete: Proficiency](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | • [War Magic](https://bg3.wiki/wiki/War_Magic) New Spells: • Gain one Level 1 Spell Slot<br>• Gain two Level 2 Spell Slots<br>• Choose 2 [Spells](https://bg3.wiki/wiki/Eldritch_Knight#Level_7) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](https://bg3.wiki/wiki/Evocation) only) |
+| • [Curving Shot](https://bg3.wiki/wiki/Curving_Shot)<br>• [Magic Arrow](https://bg3.wiki/wiki/Magic_Arrow) • Choose 1 additional [Arcane Shot](https://bg3.wiki/wiki/Arcane_Archer#Arcane_Shots)<br>• Gain 3 [Arcane Arrows](https://bg3.wiki/wiki/Arcane_Arrow) | • Choose 2 additional [Manoeuvres](subclasses/battle-master.md)<br>• Gain 1 [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) | • [Remarkable Athlete: Jump](https://bg3.wiki/wiki/Remarkable_Athlete:_Jump)<br>• [Remarkable Athlete: Proficiency](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | • [War Magic](https://bg3.wiki/wiki/War_Magic) New Spells: • Gain one Level 1 Spell Slot<br>• Gain two Level 2 Spell Slots<br>• Choose 2 [Spells](https://bg3.wiki/wiki/Eldritch_Knight#Level_7) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](../lists/evocation.md) only) |
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 #### Subclass features:
 
@@ -152,7 +152,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer) | [Battle Master](subclasses/battle-master.md) | [Champion](https://bg3.wiki/wiki/Champion) | [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) |
 |---|---|---|---|
-| • Choose 1 additional [Arcane Shot](https://bg3.wiki/wiki/Arcane_Archer#Arcane_Shots)<br>• Gain 3 [Arcane Arrows](https://bg3.wiki/wiki/Arcane_Arrow) | [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) • Choose 2 additional [Manoeuvres](subclasses/battle-master.md) | • Choose a [Fighting Style](https://bg3.wiki/wiki/Fighting_Style) | • [Eldritch Strike](https://bg3.wiki/wiki/Eldritch_Strike) New Spells: • Gain one Level 2 Spell Slot<br>• Choose 1 [Cantrip](https://bg3.wiki/wiki/Eldritch_Knight#Level_3)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_7) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](https://bg3.wiki/wiki/Evocation) only) |
+| • Choose 1 additional [Arcane Shot](https://bg3.wiki/wiki/Arcane_Archer#Arcane_Shots)<br>• Gain 3 [Arcane Arrows](https://bg3.wiki/wiki/Arcane_Arrow) | [Improved Combat Superiority](https://bg3.wiki/wiki/Improved_Combat_Superiority) • Choose 2 additional [Manoeuvres](subclasses/battle-master.md) | • Choose a [Fighting Style](../features/other/fighting-style.md) | • [Eldritch Strike](https://bg3.wiki/wiki/Eldritch_Strike) New Spells: • Gain one Level 2 Spell Slot<br>• Choose 1 [Cantrip](https://bg3.wiki/wiki/Eldritch_Knight#Level_3)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_7) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](../lists/evocation.md) only) |
 
 ### Level 11
 
@@ -162,11 +162,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer) | [Battle Master](subclasses/battle-master.md) | [Champion](https://bg3.wiki/wiki/Champion) | [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) |
 |---|---|---|---|
-| (none) | (none) | (none) | • Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_7) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](https://bg3.wiki/wiki/Evocation) only) |
+| (none) | (none) | (none) | • Choose 1 [Spell](https://bg3.wiki/wiki/Eldritch_Knight#Level_7) (schools of [Abjuration](../lists/abjuration.md) or [Evocation](../lists/evocation.md) only) |
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ## Notable fighters
 

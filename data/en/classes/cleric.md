@@ -100,10 +100,10 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **Select [Deity](../lore/deities.md)**
 
-- [Bahamut](https://bg3.wiki/wiki/Bahamut)
+- [Bahamut](../lore/deities.md)
 - [Corellon Larethian](../unsorted/corellon-larethian.md)
 - [Eilistraee](../unsorted/eilistraee.md)
-- [Garl Glittergold](https://bg3.wiki/wiki/Garl_Glittergold)
+- [Garl Glittergold](../lore/deities.md)
 - [Gruumsh](https://bg3.wiki/wiki/Gruumsh)
 - [Helm](../unsorted/helm-deity.md)
 - [Ilmater](../unsorted/ilmater.md)
@@ -126,7 +126,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 A Cleric's choice of deity provides access to some unique conversation options throughout the game, but have few gameplay implications otherwise. The deities that trigger the most unique options are Selûne and Mystra, mostly due to interactions with [Shadowheart](https://bg3.wiki/wiki/Shadowheart) and [Gale](https://bg3.wiki/wiki/Gale) respectively. Some Cleric spells have visual effects that incorporate the chosen deity's symbol.
 
-Note that choice of deity is restricted by the race and subrace of the cleric. Only [Githyanki](../races/githyanki.md) have the option to choose Vlaakith as a deity, only [Duergar](https://bg3.wiki/wiki/Duergar) have the option to choose Laduguer as a deity, [Lolth-Sworn](https://bg3.wiki/wiki/Lolth-sworn_drow) [Drow](../races/drow.md) may only choose Lolth as a deity, and [Seldarine](https://bg3.wiki/wiki/Seldarine_Drow) Drow cannot choose Lolth as a deity. The deity choice for [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is fixed, and the deity choice screen will not show when selecting the Cleric class. She will have [Shar](../unsorted/shar.md) as picked deity.
+Note that choice of deity is restricted by the race and subrace of the cleric. Only [Githyanki](../races/githyanki.md) have the option to choose Vlaakith as a deity, only [Duergar](../races/dwarf.md) have the option to choose Laduguer as a deity, [Lolth-Sworn](https://bg3.wiki/wiki/Lolth-sworn_drow) [Drow](../races/drow.md) may only choose Lolth as a deity, and [Seldarine](https://bg3.wiki/wiki/Seldarine_Drow) Drow cannot choose Lolth as a deity. The deity choice for [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is fixed, and the deity choice screen will not show when selecting the Cleric class. She will have [Shar](../unsorted/shar.md) as picked deity.
 
 - **Spellcasting**: Level 1 spell slots unlocked: 2 You gain two level 1 spell slots. Cantrips known: 3 Choose 3 cantrips from the [Cleric Spell List](https://bg3.wiki/wiki/List_of_Cleric_spells).
 
@@ -146,7 +146,7 @@ Note that choice of deity is restricted by the race and subrace of the cleric. O
 
 - **New 1st level spells**
 
-- [Bane](https://bg3.wiki/wiki/Bane_(spell))
+- [Bane](../spells/level-1/bane-spell.md)
 - [Bless](https://bg3.wiki/wiki/Bless)
 - [Command](https://bg3.wiki/wiki/Command)
 - [Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water)
@@ -223,7 +223,7 @@ Note that choice of deity is restricted by the race and subrace of the cleric. O
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**: Level 2 spell slots unlocked: 3 You gain an additional level 2 spell slot. Cantrips known: 4 Choose 1 cantrip from the [Cleric Spell List](https://bg3.wiki/wiki/List_of_Cleric_spells).
 
@@ -301,7 +301,7 @@ Note that choice of deity is restricted by the race and subrace of the cleric. O
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**: Level 4 spell slot unlocked: 2 You gain an additional level 4 spell slot.
 
@@ -326,7 +326,7 @@ Note that choice of deity is restricted by the race and subrace of the cleric. O
 - **New 5th level spells**
 
 - [Contagion](https://bg3.wiki/wiki/Contagion)
-- [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good)
+- [Dispel Evil And Good](../spells/level-5/dispel-evil-and-good.md)
 - [Flame Strike](https://bg3.wiki/wiki/Flame_Strike)
 - [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
 - [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
@@ -370,7 +370,7 @@ Note that choice of deity is restricted by the race and subrace of the cleric. O
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**
 - **Prepared spells**: Choose a number of spells = 12 (Cleric Level) + [Wisdom](../core-rules/abilities/wisdom.md) Modifier *(Minimum of 1 spell)*

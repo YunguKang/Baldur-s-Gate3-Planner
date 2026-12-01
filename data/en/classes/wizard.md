@@ -26,12 +26,12 @@ Wizards channel magic through their extensive knowledge of the arcane to fight e
 The Wizard subclasses, also known as **Schools**, are:
 
 - [Abjuration](subclasses/abjuration-school.md)
-- [Bladesinging](https://bg3.wiki/wiki/Bladesinging)
-- [Conjuration](https://bg3.wiki/wiki/Conjuration_School)
-- [Divination](https://bg3.wiki/wiki/Divination_School)
+- [Bladesinging](subclasses/bladesinging.md)
+- [Conjuration](subclasses/conjuration-school.md)
+- [Divination](subclasses/divination-school.md)
 
-- [Enchantment](https://bg3.wiki/wiki/Enchantment_School)
-- [Evocation](https://bg3.wiki/wiki/Evocation_School)
+- [Enchantment](subclasses/enchantment-school.md)
+- [Evocation](subclasses/evocation-school.md)
 - [Illusion](https://bg3.wiki/wiki/Illusion_School)
 - [Necromancy](https://bg3.wiki/wiki/Necromancy_School)
 - [Transmutation](https://bg3.wiki/wiki/Transmutation_School)
@@ -76,8 +76,8 @@ The Wizard subclasses, also known as **Schools**, are:
 - **Equipment proficiencies**: [Daggers](https://bg3.wiki/wiki/Daggers), [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves), [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
 - **Skills with proficiency (Choose 2)**
   - [Arcana](../core-rules/skills/arcana.md), [History](../core-rules/skills/history.md), [Investigation](../core-rules/skills/investigation.md), [Insight](../core-rules/skills/insight.md), [Medicine](../core-rules/skills/medicine.md), [Religion](../core-rules/skills/religion.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
-- **Starting Equipment**: [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff), [Simple Robe](https://bg3.wiki/wiki/Simple_Robe) (green variant), [Simple Boots](https://bg3.wiki/wiki/Simple_Boots)
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+- **Starting Equipment**: [Quarterstaff](../equipment/weapons/quarterstaff.md), [Simple Robe](https://bg3.wiki/wiki/Simple_Robe) (green variant), [Simple Boots](https://bg3.wiki/wiki/Simple_Boots)
 
 ### Multiclass Proficiencies
 
@@ -129,7 +129,7 @@ Through experience, you acquire new power. You gain the following traits.
 - [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat)
 - [False Life](https://bg3.wiki/wiki/False_Life)
 - [Feather Fall](https://bg3.wiki/wiki/Feather_Fall)
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+- [Find Familiar](../spells/level-1/find-familiar.md)
 - [Fog Cloud](../spells/level-1/fog-cloud.md)
 - [Grease](https://bg3.wiki/wiki/Grease)
 - [Ice Knife](../spells/level-1/ice-knife.md)
@@ -153,13 +153,13 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Select a Subclass (School)
 
-| [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](https://bg3.wiki/wiki/Bladesinging) | [Conjuration School](https://bg3.wiki/wiki/Conjuration_School) |
+| [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](subclasses/bladesinging.md) | [Conjuration School](subclasses/conjuration-school.md) |
 |---|---|---|
-| [Abjuration Savant](subclasses/abjuration-school.md) Halves the cost to learn [Abjuration spells](../lists/abjuration.md) from [scrolls](../items/consumables/scrolls.md). [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) | • [Bladesong](https://bg3.wiki/wiki/Bladesong)<br>• [Training in War and Song](https://bg3.wiki/wiki/Training_in_War_and_Song) | [Conjuration Savant](https://bg3.wiki/wiki/Conjuration_Savant) Halves the cost to learn [Conjuration spells](https://bg3.wiki/wiki/Conjuration_spells) from [scrolls](../items/consumables/scrolls.md). • [Minor Conjuration: Create Water](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water) |
+| [Abjuration Savant](subclasses/abjuration-school.md) Halves the cost to learn [Abjuration spells](../lists/abjuration.md) from [scrolls](../items/consumables/scrolls.md). [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) | • [Bladesong](https://bg3.wiki/wiki/Bladesong)<br>• [Training in War and Song](https://bg3.wiki/wiki/Training_in_War_and_Song) | [Conjuration Savant](subclasses/conjuration-school.md) Halves the cost to learn [Conjuration spells](../lists/conjuration.md) from [scrolls](../items/consumables/scrolls.md). • [Minor Conjuration: Create Water](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water) |
 
-| [Divination School](https://bg3.wiki/wiki/Divination_School) | [Enchantment School](https://bg3.wiki/wiki/Enchantment_School) | [Evocation School](https://bg3.wiki/wiki/Evocation_School) |
+| [Divination School](subclasses/divination-school.md) | [Enchantment School](subclasses/enchantment-school.md) | [Evocation School](subclasses/evocation-school.md) |
 |---|---|---|
-| [Divination Savant](https://bg3.wiki/wiki/Divination_Savant) Halves the cost to learn [Divination spells](https://bg3.wiki/wiki/Divination_spells) from [scrolls](../items/consumables/scrolls.md). • [Portent](https://bg3.wiki/wiki/Portent) | [Enchantment Savant](https://bg3.wiki/wiki/Enchantment_Savant) Halves the cost to learn [Enchantment spells](https://bg3.wiki/wiki/Enchantment_spells) from [scrolls](../items/consumables/scrolls.md). • [Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze) | [Evocation Savant](https://bg3.wiki/wiki/Evocation_Savant) Halves the cost to learn [Evocation spells](https://bg3.wiki/wiki/Evocation_spells) from [scrolls](../items/consumables/scrolls.md). • [Sculpt Spells](https://bg3.wiki/wiki/Sculpt_Spells) |
+| [Divination Savant](subclasses/divination-school.md) Halves the cost to learn [Divination spells](../lists/divination.md) from [scrolls](../items/consumables/scrolls.md). • [Portent](https://bg3.wiki/wiki/Portent) | [Enchantment Savant](subclasses/enchantment-school.md) Halves the cost to learn [Enchantment spells](../lists/enchantment-school.md) from [scrolls](../items/consumables/scrolls.md). • [Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze) | [Evocation Savant](subclasses/evocation-school.md) Halves the cost to learn [Evocation spells](../lists/evocation.md) from [scrolls](../items/consumables/scrolls.md). • [Sculpt Spells](https://bg3.wiki/wiki/Sculpt_Spells) |
 
 | [Illusion School](https://bg3.wiki/wiki/Illusion_School) | [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) | [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) |
 |---|---|---|
@@ -204,7 +204,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 4 Choose 1 additional Cantrip from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells).
 
@@ -244,7 +244,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Subclass Features
 
-- [Bladesinging](https://bg3.wiki/wiki/Bladesinging)
+- [Bladesinging](subclasses/bladesinging.md)
 - • [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 3
 
 ### Level 6
@@ -256,11 +256,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Subclass features
 
-| [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](https://bg3.wiki/wiki/Bladesinging) | [Conjuration School](https://bg3.wiki/wiki/Conjuration_School) |
+| [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](subclasses/bladesinging.md) | [Conjuration School](subclasses/conjuration-school.md) |
 |---|---|---|
-| [Projected Ward](https://bg3.wiki/wiki/Projected_Ward) | [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) | [Benign Transposition](https://bg3.wiki/wiki/Benign_Transposition) |
+| [Projected Ward](https://bg3.wiki/wiki/Projected_Ward) | [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) | [Benign Transposition](../features/actions/benign-transposition-teleport.md) |
 
-| [Divination School](https://bg3.wiki/wiki/Divination_School) | [Enchantment School](https://bg3.wiki/wiki/Enchantment_School) | [Evocation School](https://bg3.wiki/wiki/Evocation_School) |
+| [Divination School](subclasses/divination-school.md) | [Enchantment School](subclasses/enchantment-school.md) | [Evocation School](subclasses/evocation-school.md) |
 |---|---|---|
 | [Expert Divination](https://bg3.wiki/wiki/Expert_Divination) | [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) | [Potent Cantrip](https://bg3.wiki/wiki/Potent_Cantrip) |
 
@@ -296,7 +296,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**: Level 4 Spell Slots Unlocked: 2 You gain one Level 4 Spell Slot.
 
@@ -326,7 +326,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Subclass Features
 
-- [Bladesinging](https://bg3.wiki/wiki/Bladesinging)
+- [Bladesinging](subclasses/bladesinging.md)
 - [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 4
 
 ### Level 10
@@ -338,11 +338,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 #### Subclass features
 
-| [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](https://bg3.wiki/wiki/Bladesinging) | [Conjuration School](https://bg3.wiki/wiki/Conjuration_School) |
+| [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](subclasses/bladesinging.md) | [Conjuration School](subclasses/conjuration-school.md) |
 |---|---|---|
 | [Improved Abjuration](https://bg3.wiki/wiki/Improved_Abjuration) | [Song of Defence](https://bg3.wiki/wiki/Song_of_Defence) | [Focused Conjuration](https://bg3.wiki/wiki/Focused_Conjuration) |
 
-| [Divination School](https://bg3.wiki/wiki/Divination_School) | [Enchantment School](https://bg3.wiki/wiki/Enchantment_School) | [Evocation School](https://bg3.wiki/wiki/Evocation_School) |
+| [Divination School](subclasses/divination-school.md) | [Enchantment School](subclasses/enchantment-school.md) | [Evocation School](subclasses/evocation-school.md) |
 |---|---|---|
 | • [Third Eye: Darkvision](https://bg3.wiki/wiki/Third_Eye:_Darkvision)<br>• [Third Eye: See Invisibility](https://bg3.wiki/wiki/Third_Eye:_See_Invisibility) | [Split Enchantment](https://bg3.wiki/wiki/Split_Enchantment) | [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation) |
 
@@ -376,7 +376,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spells Learned: 28**: Learn 2 additional Spells up to **6th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
 - **Prepared Spells**: Choose a number of Spells to prepare = 12 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
@@ -384,8 +384,8 @@ Through experience, you acquire new power. You gain the following traits.
 ## Notable wizards
 
 - [Balthazar](https://bg3.wiki/wiki/Balthazar)
-- [Elminster](https://bg3.wiki/wiki/Elminster)
-- [Florrick](https://bg3.wiki/wiki/Florrick)
+- [Elminster](../creatures/elminster.md)
+- [Florrick](../creatures/florrick.md)
 - [Gale](https://bg3.wiki/wiki/Gale)
 - [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
 - [Rolan](https://bg3.wiki/wiki/Rolan)

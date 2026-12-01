@@ -71,7 +71,7 @@ The Rogue Subclasses are:
   - [Light Armour](https://bg3.wiki/wiki/Light_Armour)
 - **Skills with proficiency (Choose 4)**
   - [Acrobatics](../core-rules/skills/acrobatics.md), [Athletics](../core-rules/skills/athletics.md), [Deception](../core-rules/skills/deception.md), [Insight](../core-rules/skills/insight.md), [Intimidation](../core-rules/skills/intimidation.md), [Investigation](../core-rules/skills/investigation.md), [Perception](../core-rules/skills/perception.md), [Performance](../core-rules/skills/performance.md), [Persuasion](../core-rules/skills/persuasion.md), [Sleight of Hand](../core-rules/skills/sleight-of-hand.md), [Stealth](../core-rules/skills/stealth.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
 - **Class Starting Equipment**: [Shortsword](https://bg3.wiki/wiki/Shortsword), [Leather Armour](../equipment/armour/leather-armour.md) (purple variant), [Leather Boots](https://bg3.wiki/wiki/Leather_Boots), [Thieves' Tools](../items/consumables/thieves-tools.md), [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle) x2
 
 ### Multiclass Proficiencies
@@ -111,17 +111,17 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) | [Assassin](https://bg3.wiki/wiki/Assassin) | [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) | [Thief](https://bg3.wiki/wiki/Thief) |
 |---|---|---|---|
-| [Mage Hand Legerdemain](https://bg3.wiki/wiki/Mage_Hand_Legerdemain) • Gain two Level 1 Spell Slots<br>• Gain [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)<br>• Choose 2 [Cantrips](https://bg3.wiki/wiki/Arcane_Trickster#Level_3)<br>• Choose 2 [Spells](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) or [Illusion](https://bg3.wiki/wiki/Illusion) only)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (any spell school) | • [Assassin's Alacrity](https://bg3.wiki/wiki/Assassin's_Alacrity)<br>• [Assassinate: Ambush](https://bg3.wiki/wiki/Assassinate:_Ambush)<br>• [Assassinate: Initiative](https://bg3.wiki/wiki/Assassinate:_Initiative) | • [Fancy Footwork](https://bg3.wiki/wiki/Fancy_Footwork)<br>• [Rakish Audacity](https://bg3.wiki/wiki/Rakish_Audacity)<br>• [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee))<br>• [Rakish Sneak Attack (Ranged)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Ranged)) | • [Fast Hands](https://bg3.wiki/wiki/Fast_Hands)<br>• [Second-Story Work: Falling](https://bg3.wiki/wiki/Second-Story_Work:_Falling) |
+| [Mage Hand Legerdemain](https://bg3.wiki/wiki/Mage_Hand_Legerdemain) • Gain two Level 1 Spell Slots<br>• Gain [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)<br>• Choose 2 [Cantrips](https://bg3.wiki/wiki/Arcane_Trickster#Level_3)<br>• Choose 2 [Spells](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](../lists/enchantment-school.md) or [Illusion](https://bg3.wiki/wiki/Illusion) only)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (any spell school) | • [Assassin's Alacrity](https://bg3.wiki/wiki/Assassin's_Alacrity)<br>• [Assassinate: Ambush](https://bg3.wiki/wiki/Assassinate:_Ambush)<br>• [Assassinate: Initiative](https://bg3.wiki/wiki/Assassinate:_Initiative) | • [Fancy Footwork](https://bg3.wiki/wiki/Fancy_Footwork)<br>• [Rakish Audacity](https://bg3.wiki/wiki/Rakish_Audacity)<br>• [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee))<br>• [Rakish Sneak Attack (Ranged)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Ranged)) | • [Fast Hands](https://bg3.wiki/wiki/Fast_Hands)<br>• [Second-Story Work: Falling](https://bg3.wiki/wiki/Second-Story_Work:_Falling) |
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 #### Subclass features
 
 | [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) | [Assassin](https://bg3.wiki/wiki/Assassin) | [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) | [Thief](https://bg3.wiki/wiki/Thief) |
 |---|---|---|---|
-| Gain one Level 1 Spell Slot • Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | • [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o'_the_Wrist)<br>• [Dirty Trick: Sand Toss](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)<br>• [Dirty Trick: Vicious Mockery](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery) | (none) |
+| Gain one Level 1 Spell Slot • Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](../lists/enchantment-school.md) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | • [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o'_the_Wrist)<br>• [Dirty Trick: Sand Toss](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)<br>• [Dirty Trick: Vicious Mockery](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery) | (none) |
 
 ### Level 5
 
@@ -143,11 +143,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) | [Assassin](https://bg3.wiki/wiki/Assassin) | [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) | [Thief](https://bg3.wiki/wiki/Thief) |
 |---|---|---|---|
-| • Gain one Level 1 Spell Slot<br>• Gain two Level 2 Spell Slots • Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_7) (schools of [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | (none) | (none) |
+| • Gain one Level 1 Spell Slot<br>• Gain two Level 2 Spell Slots • Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_7) (schools of [Enchantment](../lists/enchantment-school.md) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | (none) | (none) |
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 #### Subclass features
 
@@ -167,13 +167,13 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 10
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 #### Subclass features
 
 | [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) | [Assassin](https://bg3.wiki/wiki/Assassin) | [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) | [Thief](https://bg3.wiki/wiki/Thief) |
 |---|---|---|---|
-| 6 Gain two Level 1 Spell Slots • Choose 1 [Cantrip](https://bg3.wiki/wiki/Arcane_Trickster#Level_3)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | (none) | (none) |
+| 6 Gain two Level 1 Spell Slots • Choose 1 [Cantrip](https://bg3.wiki/wiki/Arcane_Trickster#Level_3)<br>• Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](../lists/enchantment-school.md) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | (none) | (none) |
 
 ### Level 11
 
@@ -185,11 +185,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) | [Assassin](https://bg3.wiki/wiki/Assassin) | [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) | [Thief](https://bg3.wiki/wiki/Thief) |
 |---|---|---|---|
-| • Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | (none) | (none) |
+| • Choose 1 [Spell](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) (schools of [Enchantment](../lists/enchantment-school.md) or [Illusion](https://bg3.wiki/wiki/Illusion) only) | (none) | (none) | (none) |
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ## Notable rogues
 

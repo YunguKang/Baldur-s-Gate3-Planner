@@ -26,8 +26,8 @@ Barbarians use their martial prowess and primal rage to strengthen themselves an
 The Barbarian Subclasses are:
 
 - [Berserker](https://bg3.wiki/wiki/Berserker)
-- [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
-- [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- [Giant](subclasses/giant-barbarian-subclass.md)
+- [Wild Magic](subclasses/wild-magic-barbarian-subclass.md)
 - [Wildheart](subclasses/wildheart.md)
 
 ## Class Progression
@@ -88,7 +88,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Rage](https://bg3.wiki/wiki/Rage) (Bonus Action + Rage Charge)**
   - Deal **2** extra damage with melee and improvised weapons, and throwing.
-  - Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+  - Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
 
 - **[Unarmoured Defence](../features/passive/unarmoured-defence-barbarian.md)**: Your body is as resilient as any armour. While not wearing [armour](../equipment/armour/armour.md), you add your [Constitution Modifier](../core-rules/abilities/constitution.md) to your [Armour Class](../core-rules/armour-class.md).
 
@@ -96,7 +96,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)**: Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
-- **[Danger Sense](https://bg3.wiki/wiki/Danger_Sense)**: You sense when things aren't as they should be. You have [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), such as against traps, [spells](../spells/spells.md), and [surfaces](https://bg3.wiki/wiki/Surface). To gain this benefit, you can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)) or [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- **[Danger Sense](https://bg3.wiki/wiki/Danger_Sense)**: You sense when things aren't as they should be. You have [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), such as against traps, [spells](../spells/spells.md), and [surfaces](https://bg3.wiki/wiki/Surface). To gain this benefit, you can't be [Blinded](../conditions/blinded.md) or [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
 
 ### Level 3
 
@@ -106,13 +106,13 @@ Through experience, you acquire new power. You gain the following traits.
 
 All subclasses receive a special version of Rage that replaces the standard Barbarian class action.
 
-| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) | [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) | [Wildheart](subclasses/wildheart.md) |
+| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](subclasses/giant-barbarian-subclass.md) | [Wild Magic](subclasses/wild-magic-barbarian-subclass.md) | [Wildheart](subclasses/wildheart.md) |
 |---|---|---|---|
-| [Frenzy](https://bg3.wiki/wiki/Frenzy) • [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike)<br>• [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw) | • [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage)<br>• [Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed) Gain a free cantrip: • [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy) | • [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic)<br>• [Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness) | • Choose a [Bestial Heart](https://bg3.wiki/wiki/Bestial_Heart) Gain a free spell: • [Speak with Animals](../spells/level-1/speak-with-animals.md) |
+| [Frenzy](https://bg3.wiki/wiki/Frenzy) • [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike)<br>• [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw) | • [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage)<br>• [Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed) Gain a free cantrip: • [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy) | • [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic)<br>• [Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness) | • Choose a [Bestial Heart](subclasses/wildheart.md) Gain a free spell: • [Speak with Animals](../spells/level-1/speak-with-animals.md) |
 
 ### Level 4
 
-- Choose a [feat](https://bg3.wiki/wiki/Feat).
+- Choose a [feat](../feats/feats.md).
 
 ### Level 5
 
@@ -122,7 +122,7 @@ All subclasses receive a special version of Rage that replaces the standard Barb
 
 #### Subclass features
 
-| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) | [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) | [Wildheart](subclasses/wildheart.md) |
+| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](subclasses/giant-barbarian-subclass.md) | [Wild Magic](subclasses/wild-magic-barbarian-subclass.md) | [Wildheart](subclasses/wildheart.md) |
 |---|---|---|---|
 | (none) | [Boot of the Giants](https://bg3.wiki/wiki/Boot_of_the_Giants) | (none) | (none) |
 
@@ -132,7 +132,7 @@ All subclasses receive a special version of Rage that replaces the standard Barb
 
 #### Subclass features
 
-| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) | [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) | [Wildheart](subclasses/wildheart.md) |
+| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](subclasses/giant-barbarian-subclass.md) | [Wild Magic](subclasses/wild-magic-barbarian-subclass.md) | [Wildheart](subclasses/wildheart.md) |
 |---|---|---|---|
 | [Mindless Rage](https://bg3.wiki/wiki/Mindless_Rage) | [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver) | • [Bolstering Magic: Boon](https://bg3.wiki/wiki/Bolstering_Magic:_Boon)<br>• [Bolstering Magic: Level 1 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_1_Spell_Slot)<br>• [Bolstering Magic: Level 2 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_2_Spell_Slot) | Choose an [Animal Aspect](subclasses/wildheart.md) |
 
@@ -142,21 +142,21 @@ All subclasses receive a special version of Rage that replaces the standard Barb
 
 ### Level 8
 
-- Choose a [feat](https://bg3.wiki/wiki/Feat).
+- Choose a [feat](../feats/feats.md).
 
 #### Subclass features
 
-| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) | [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) | [Wildheart](subclasses/wildheart.md) |
+| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](subclasses/giant-barbarian-subclass.md) | [Wild Magic](subclasses/wild-magic-barbarian-subclass.md) | [Wildheart](subclasses/wildheart.md) |
 |---|---|---|---|
 | (none) | (none) | (none) | [Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land's_Stride:_Difficult_Terrain) |
 
 ### Level 9
 
-- **[Brutal Critical](https://bg3.wiki/wiki/Brutal_Critical)**: You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
+- **[Brutal Critical](https://bg3.wiki/wiki/Brutal_Critical)**: You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 
 #### Subclass features
 
-| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) | [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) | [Wildheart](subclasses/wildheart.md) |
+| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](subclasses/giant-barbarian-subclass.md) | [Wild Magic](subclasses/wild-magic-barbarian-subclass.md) | [Wildheart](subclasses/wildheart.md) |
 |---|---|---|---|
 | (none) | (none) | [Bolstering Magic: Level 3 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_3_Spell_Slot) | (none) |
 
@@ -164,19 +164,19 @@ All subclasses receive a special version of Rage that replaces the standard Barb
 
 #### Subclass features
 
-| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) | [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) | [Wildheart](subclasses/wildheart.md) |
+| [Berserker](https://bg3.wiki/wiki/Berserker) | [Giant](subclasses/giant-barbarian-subclass.md) | [Wild Magic](subclasses/wild-magic-barbarian-subclass.md) | [Wildheart](subclasses/wildheart.md) |
 |---|---|---|---|
 | [Intimidating Presence](https://bg3.wiki/wiki/Intimidating_Presence) | [Mighty Impel](https://bg3.wiki/wiki/Mighty_Impel) | [Unstable Backlash](https://bg3.wiki/wiki/Unstable_Backlash) | Choose an additional [Animal Aspect](subclasses/wildheart.md) |
 
 ### Level 11
 
-- **[Relentless Rage](https://bg3.wiki/wiki/Relentless_Rage)**: Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](https://bg3.wiki/wiki/Downed_(condition)).
+- **[Relentless Rage](https://bg3.wiki/wiki/Relentless_Rage)**: Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](../conditions/downed.md).
 
 ### Level 12
 
 - **[Rage Charges](https://bg3.wiki/wiki/Rage_Charge): 5**: Gain an additional Rage Charge. You can now Rage more times per long rest.
 
-- Choose a [feat](https://bg3.wiki/wiki/Feat).
+- Choose a [feat](../feats/feats.md).
 
 ## Notable barbarians
 

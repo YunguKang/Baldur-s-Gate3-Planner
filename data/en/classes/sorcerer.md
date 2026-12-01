@@ -37,15 +37,15 @@ The Sorcerer subclasses available in the game are:
 | 1st | +2 | Spellcasting, Choose a subclass | - | 4 | 2 | 2 | - | - | - | - | - |
 | 2nd | +2 | Metamagic, [Create Spell Slot](https://bg3.wiki/wiki/Create_Spell_Slot), [Create Sorcery Points](https://bg3.wiki/wiki/Create_Sorcery_Points) | 2 | 4 | 3 | 3 | - | - | - | - | - |
 | 3rd | +2 | Metamagic | 3 | 4 | 4 | 4 | 2 | - | - | - | - |
-| 4th | +2 | [Feat](https://bg3.wiki/wiki/Feat) | 4 | 5 | 5 | 4 | 3 | - | - | - | - |
+| 4th | +2 | [Feat](../feats/feats.md) | 4 | 5 | 5 | 4 | 3 | - | - | - | - |
 | 5th | +3 | - | 5 | 5 | 6 | 4 | 3 | 2 | - | - | - |
 | 6th | +3 | Subclass feature | 6 | 5 | 7 | 4 | 3 | 3 | - | - | - |
 | 7th | +3 | - | 7 | 5 | 8 | 4 | 3 | 3 | 1 | - | - |
-| 8th | +3 | [Feat](https://bg3.wiki/wiki/Feat) | 8 | 5 | 9 | 4 | 3 | 3 | 2 | - | - |
+| 8th | +3 | [Feat](../feats/feats.md) | 8 | 5 | 9 | 4 | 3 | 3 | 2 | - | - |
 | 9th | +4 | - | 9 | 5 | 10 | 4 | 3 | 3 | 3 | 1 | - |
 | 10th | +4 | Metamagic | 10 | 6 | 11 | 4 | 3 | 3 | 3 | 2 | - |
 | 11th | +4 | Subclass feature | 11 | 6 | 12 | 4 | 3 | 3 | 3 | 2 | 1 |
-| 12th | +4 | [Feat](https://bg3.wiki/wiki/Feat) | 12 | 6 | 13 | 4 | 3 | 3 | 3 | 2 | 1 |
+| 12th | +4 | [Feat](../feats/feats.md) | 12 | 6 | 13 | 4 | 3 | 3 | 3 | 2 | 1 |
 
 **Note:** [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is based on [character level](../core-rules/character-level.md), not class level. It is included in the table for convenience.
 
@@ -73,8 +73,8 @@ The Sorcerer subclasses available in the game are:
 - **Equipment proficiencies**: [Daggers](https://bg3.wiki/wiki/Daggers), [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves), [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
 - **Skills with proficiency (Choose 2)**
   - [Arcana](../core-rules/skills/arcana.md), [Deception](../core-rules/skills/deception.md), [Insight](../core-rules/skills/insight.md), [Intimidation](../core-rules/skills/intimidation.md), [Persuasion](../core-rules/skills/persuasion.md), [Religion](../core-rules/skills/religion.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
-- **Starting Equipment**: [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff), [Sorcerer Robe](https://bg3.wiki/wiki/Sorcerer_Robe) (variant depends on subclass), [Simple Boots](https://bg3.wiki/wiki/Simple_Boots)
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+- **Starting Equipment**: [Quarterstaff](../equipment/weapons/quarterstaff.md), [Sorcerer Robe](https://bg3.wiki/wiki/Sorcerer_Robe) (variant depends on subclass), [Simple Boots](https://bg3.wiki/wiki/Simple_Boots)
 
 ### Multiclass Proficiencies
 
@@ -158,7 +158,7 @@ The powers below are for those gained at level 1. See Level 6 below for subclass
 |---|---|---|
 | [Careful Spell](https://bg3.wiki/wiki/Metamagic:_Careful_Spell) | 1 | Allies automatically succeed [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against spells that require them. |
 | [Distant Spell](https://bg3.wiki/wiki/Metamagic:_Distant_Spell) | 1 | Extends the range of a spell by 50%. Melee spells are increased to Range: 9 m (30 ft). |
-| [Extended Spell](https://bg3.wiki/wiki/Metamagic:_Extended_Spell) | 1 | Double the duration of [Conditions](https://bg3.wiki/wiki/Condition), summons, and surfaces caused by spells. |
+| [Extended Spell](https://bg3.wiki/wiki/Metamagic:_Extended_Spell) | 1 | Double the duration of [Conditions](../core-rules/conditions.md), summons, and surfaces caused by spells. |
 | [Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell) | 1 per Spell Slot level (Cantrips are 1) | Spells that only target 1 creature can target an additional creature. |
 
 ### Level 3
@@ -174,7 +174,7 @@ The powers below are for those gained at level 1. See Level 6 below for subclass
 
 | New Metamagic | [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) | Grants |
 |---|---|---|
-| [Heightened Spell](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell) | 3 | Targets of spells that require [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their first Saving Throw. |
+| [Heightened Spell](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell) | 3 | Targets of spells that require [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) have [Disadvantage](../core-rules/advantage.md) on their first Saving Throw. |
 | [Quickened Spell](https://bg3.wiki/wiki/Metamagic:_Quickened_Spell) | 3 | Spells that take an [Action](../core-rules/resources.md) take a [Bonus Action](../core-rules/resources.md) instead. |
 | [Subtle Spell](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell) | 1 | You can cast spells while [Silenced](../conditions/silenced.md). |
 
@@ -217,7 +217,7 @@ The powers below are for those gained at level 1. See Level 6 below for subclass
 - **Spells Known: 5**: Choose 1 additional Spell from the [Sorcerer Spell List](https://bg3.wiki/wiki/List_of_Sorcerer_spells).
 - **Replacement Spell *(Optional)***: Choose 1 known [Spell](https://bg3.wiki/wiki/Spell) and replace it with another Spell in the [Sorcerer Spell List](https://bg3.wiki/wiki/List_of_Sorcerer_spells).
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ### Level 5
 
@@ -291,7 +291,7 @@ The powers below are for those gained at level 1. See Level 6 below for subclass
 - **Spells Known: 9**: Choose 1 additional Spell from the [Sorcerer Spell List](https://bg3.wiki/wiki/List_of_Sorcerer_spells)
 - **Replacement Spell *(Optional)***: Choose 1 known [Spell](https://bg3.wiki/wiki/Spell) and replace it with another Spell in the [Sorcerer Spell List](https://bg3.wiki/wiki/List_of_Sorcerer_spells).
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ### Level 9
 
@@ -353,7 +353,7 @@ The powers below are for those gained at level 1. See Level 6 below for subclass
 
 - **[Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point): 12**: You gain +1 Sorcery Point.
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spells Known: 13**: Choose 1 additional Spell from the [Sorcerer Spell List](https://bg3.wiki/wiki/List_of_Sorcerer_spells).
 - **Replacement Spell *(Optional)***: Choose 1 known [Spell](https://bg3.wiki/wiki/Spell) and replace it with another Spell in the [Sorcerer Spell List](https://bg3.wiki/wiki/List_of_Sorcerer_spells).

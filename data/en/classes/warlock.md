@@ -32,20 +32,20 @@ The Warlock Subclasses are:
 
 ## Class Progression
 
-| Level | Proficiency Bonus | Features | [Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) Known | Cantrips Known | Spells Known | 1st | 2nd | 3rd | 4th | 5th |
+| Level | Proficiency Bonus | Features | [Invocations](../features/other/eldritch-invocation.md) Known | Cantrips Known | Spells Known | 1st | 2nd | 3rd | 4th | 5th |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1st | +2 | [Pact Magic](https://bg3.wiki/wiki/Pact_Magic), Choose a Subclass | - | 2 | 2 | 1 | - | - | - | - |
-| 2nd | +2 | [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (+2) | 2 | 2 | 3 | 2 | - | - | - | - |
+| 2nd | +2 | [Eldritch Invocations](../features/other/eldritch-invocation.md) (+2) | 2 | 2 | 3 | 2 | - | - | - | - |
 | 3rd | +2 | [Pact Boon](https://bg3.wiki/wiki/Pact_Boon) | 2 | 2 | 4 | - | 2 | - | - | - |
 | 4th | +2 | [Feat](../feats/feats.md) | 2 | 3 | 5 | - | 2 | - | - | - |
-| 5th | +3 | [Deepened Pact](https://bg3.wiki/wiki/Deepened_Pact), [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (+1) | 3 | 3 | 6 | - | - | 2 | - | - |
+| 5th | +3 | [Deepened Pact](https://bg3.wiki/wiki/Deepened_Pact), [Eldritch Invocations](../features/other/eldritch-invocation.md) (+1) | 3 | 3 | 6 | - | - | 2 | - | - |
 | 6th | +3 | Subclass feature | 3 | 3 | 7 | - | - | 2 | - | - |
-| 7th | +3 | [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (+1) | 4 | 3 | 8 | - | - | - | 2 | - |
+| 7th | +3 | [Eldritch Invocations](../features/other/eldritch-invocation.md) (+1) | 4 | 3 | 8 | - | - | - | 2 | - |
 | 8th | +3 | [Feat](../feats/feats.md) | 4 | 3 | 9 | - | - | - | 2 | - |
-| 9th | +4 | [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (+1) | 5 | 3 | 10 | - | - | - | - | 2 |
+| 9th | +4 | [Eldritch Invocations](../features/other/eldritch-invocation.md) (+1) | 5 | 3 | 10 | - | - | - | - | 2 |
 | 10th | +4 | Subclass feature | 5 | 4 | 11 | - | - | - | - | 2 |
 | 11th | +4 | [Mystic Arcanum](https://bg3.wiki/wiki/Mystic_Arcanum) (6th level spell) | 5 | 4 | 12 | - | - | - | - | 3 |
-| 12th | +4 | [Feat](../feats/feats.md), [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (+1) | 6 | 4 | 13 | - | - | - | - | 3 |
+| 12th | +4 | [Feat](../feats/feats.md), [Eldritch Invocations](../features/other/eldritch-invocation.md) (+1) | 6 | 4 | 13 | - | - | - | - | 3 |
 
 **Note:** [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is based on [character level](../core-rules/character-level.md), not class level. It is included in the table for convenience.
 
@@ -83,7 +83,7 @@ The Warlock Subclasses are:
   - [Light Armour](https://bg3.wiki/wiki/Light_Armour)
 - **Skills with proficiency (Choose 2)**
   - [Arcana](../core-rules/skills/arcana.md), [Deception](../core-rules/skills/deception.md), [History](../core-rules/skills/history.md), [Intimidation](../core-rules/skills/intimidation.md), [Investigation](../core-rules/skills/investigation.md), [Nature](../core-rules/skills/nature.md), [Religion](../core-rules/skills/religion.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1, the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1, the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
 - **Starting Equipment**: [Padded Armour](../equipment/armour/padded-armour.md), [Dagger](https://bg3.wiki/wiki/Dagger), [Simple Boots](https://bg3.wiki/wiki/Simple_Boots)
 
 ### Multiclass Proficiencies
@@ -140,7 +140,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 2
 
-- **[Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations): 2**: Choose 2 Eldritch Invocations:
+- **[Eldritch Invocations](../features/other/eldritch-invocation.md): 2**: Choose 2 Eldritch Invocations:
 - **New Eldritch Invocations available**
 - **[Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast)**: When you cast [Eldritch Blast](../spells/level-0/eldritch-blast.md), add your [Charisma](../core-rules/abilities/charisma.md) Modifier to the damage it deals, unless it is negative.
 - **[Armour of Shadows](https://bg3.wiki/wiki/Armour_of_Shadows)**: You can cast [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) on yourself at will, without expending a [Spell Slot](../spells/spells.md). Mage Armour increases your [Armour Class](../core-rules/armour-class.md) when you are not wearing armour.
@@ -151,7 +151,7 @@ Through experience, you acquire new power. You gain the following traits.
 - **[Mask of Many Faces](https://bg3.wiki/wiki/Mask_of_Many_Faces)**: You can cast [Disguise Self](../spells/level-1/disguise-self.md) on yourself at will, without expending a [Spell Slot](../spells/spells.md).
 - **[One with Shadows](https://bg3.wiki/wiki/One_with_Shadows)**: You learn how to cast [One with Shadows](https://bg3.wiki/wiki/One_with_Shadows_(class_action)).
 - **[Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast)**: When you hit a creature with [Eldritch Blast](../spells/level-0/eldritch-blast.md), you can push the creature up to 4.5 m (15 ft) away from you.
-- **[Thief of Five Fates](https://bg3.wiki/wiki/Thief_of_Five_Fates)**: Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can cast [Bane](https://bg3.wiki/wiki/Bane_(spell)) using a Warlock [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
+- **[Thief of Five Fates](https://bg3.wiki/wiki/Thief_of_Five_Fates)**: Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can cast [Bane](../spells/level-1/bane-spell.md) using a Warlock [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
 
 - **Spellcasting**: Warlock Spell Slots: 2 You gain an additional Warlock Spell Slot.
 
@@ -165,7 +165,7 @@ Through experience, you acquire new power. You gain the following traits.
 | Pacts | Description | Grants |
 |---|---|---|
 | [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade_(passive_feature)) | You can Summon a pact weapon, or Bind the one you are wielding, making it magical. Pact weapons use the wielder's Spellcasting Ability Modifier instead of Strength or Dexterity. | • [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade)<br>• [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon) |
-| [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain) | Gain the service of a familiar, a fey spirit that takes a form you choose. This can be an animal, imp, or quasit. | [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) • [Find Familiar: Imp](https://bg3.wiki/wiki/Find_Familiar:_Imp)<br>• [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) |
+| [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain) | Gain the service of a familiar, a fey spirit that takes a form you choose. This can be an animal, imp, or quasit. | [Find Familiar](../spells/level-1/find-familiar.md) • [Find Familiar: Imp](https://bg3.wiki/wiki/Find_Familiar:_Imp)<br>• [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) |
 | [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome) | Your patron grants you a grimoire called 'The Book of Shadows', which allows you to cast [Guidance](../spells/level-0/guidance.md), [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery), and [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip). | • [Guidance](../spells/level-0/guidance.md)<br>• [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery)<br>• [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) |
 
 - **Spellcasting**: Improved Warlock Spell Slots Most of your Warlock spells have become stronger. You always cast [Warlock Spells](https://bg3.wiki/wiki/List_of_Warlock_spells) at **2nd Level**.
@@ -195,7 +195,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**: Cantrips Known: 3 Choose 1 additional Cantrip from the [Warlock Spell List](https://bg3.wiki/wiki/List_of_Warlock_spells).
 
@@ -204,7 +204,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 5
 
-- **[Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation): 3**: Choose 1 additional Eldritch Invocation
+- **[Eldritch Invocation](../features/other/eldritch-invocation.md): 3**: Choose 1 additional Eldritch Invocation
 - **New Eldritch Invocations available**
 - **[Sign of Ill Omen](https://bg3.wiki/wiki/Sign_of_Ill_Omen)**: You can cast [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) with a Warlock [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
 - **[Mire the Mind](https://bg3.wiki/wiki/Mire_the_Mind)**: You can cast [Slow](https://bg3.wiki/wiki/Slow) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
@@ -252,7 +252,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 7
 
-- **[Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation)**: Choose 1 additional Eldritch Invocation:
+- **[Eldritch Invocation](../features/other/eldritch-invocation.md)**: Choose 1 additional Eldritch Invocation:
 - **New Eldritch Invocations available**
 - **[Book of Ancient Secrets](https://bg3.wiki/wiki/Book_of_Ancient_Secrets)**: You can inscribe magical rituals in your Book of Shadows. Gain [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness), [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb), and [Silence](https://bg3.wiki/wiki/Silence) spells.
 
@@ -280,14 +280,14 @@ You can cast them once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and they
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spells Known: 9**: Choose 1 additional Spell **up to 4th Level** from the [Warlock Spell List](https://bg3.wiki/wiki/List_of_Warlock_spells).
 - **Replacement Spell *(Optional)***: Choose 1 known [Spell](https://bg3.wiki/wiki/Spell) and replace it with another Spell in the [Warlock Spell List](https://bg3.wiki/wiki/List_of_Warlock_spells).
 
 ### Level 9
 
-- **[Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation)**: Choose 1 additional Eldritch Invocation:
+- **[Eldritch Invocation](../features/other/eldritch-invocation.md)**: Choose 1 additional Eldritch Invocation:
 - **New Eldritch Invocations available**
 - **[Minions of Chaos](https://bg3.wiki/wiki/Minions_of_Chaos)**: You can cast [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
 - **[Otherworldly Leap](https://bg3.wiki/wiki/Otherworldly_Leap)**: You can cast the [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) spell without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
@@ -319,7 +319,7 @@ You can cast them once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and they
 
 | [The Archfey](subclasses/the-archfey.md) | [The Fiend](https://bg3.wiki/wiki/The_Fiend) | [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One) | [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) |
 |---|---|---|---|
-| [Beguiling Defences](https://bg3.wiki/wiki/Beguiling_Defences) | [Fiendish Resilience](https://bg3.wiki/wiki/Fiendish_Resilience) | • [Thought Shield: Psychic Resistance](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Resistance)<br>• [Thought Shield: Psychic Reflection](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Reflection) | [Armour of Hexes](https://bg3.wiki/wiki/Armour_of_Hexes) |
+| [Beguiling Defences](../features/passive/beguiling-defences.md) | [Fiendish Resilience](https://bg3.wiki/wiki/Fiendish_Resilience) | • [Thought Shield: Psychic Resistance](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Resistance)<br>• [Thought Shield: Psychic Reflection](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Reflection) | [Armour of Hexes](https://bg3.wiki/wiki/Armour_of_Hexes) |
 
 ### Level 11
 
@@ -338,9 +338,9 @@ You can cast them once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and they
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
-- **[Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation)**: Choose 1 additional Eldritch Invocation
+- **[Eldritch Invocation](../features/other/eldritch-invocation.md)**: Choose 1 additional Eldritch Invocation
 - **New Eldritch Invocation available**
 - **[Lifedrinker](https://bg3.wiki/wiki/Lifedrinker)**: Attacks made with your melee weapon deal additional necrotic damage equal to your [Charisma](../core-rules/abilities/charisma.md) modifier.
 

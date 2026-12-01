@@ -23,7 +23,7 @@ wiki_categories:
 
 ### Level 1
 
-- **[Fey Presence](https://bg3.wiki/wiki/Fey_Presence) (Action)**: [Charm](https://bg3.wiki/wiki/Charmed_(Condition)) or [Frighten](https://bg3.wiki/wiki/Frightened_(Condition)) nearby foes with the feywild's beguiling, disturbing magics. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Fey Presence](https://bg3.wiki/wiki/Fey_Presence) (Action)**: [Charm](../../conditions/charmed.md) or [Frighten](../../conditions/frightened.md) nearby foes with the feywild's beguiling, disturbing magics. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
 
 - **Expanded Spell List**: 1st Level Spells • [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)<br>• [Sleep](https://bg3.wiki/wiki/Sleep)
 
@@ -49,4 +49,4 @@ wiki_categories:
 
 ### Level 10
 
-- **[Beguiling Defences](https://bg3.wiki/wiki/Beguiling_Defences)**: You have built stoic barriers in your heart and mind, and cannot be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)).
+- **[Beguiling Defences](../../features/passive/beguiling-defences.md)**: You have built stoic barriers in your heart and mind, and cannot be [Charmed](../../conditions/charmed.md).

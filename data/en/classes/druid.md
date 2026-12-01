@@ -78,8 +78,8 @@ The druid subclasses are:
   - [Shields](https://bg3.wiki/wiki/Shields)
 - **Skills with proficiency (choose 2)**
   - [Arcana](../core-rules/skills/arcana.md), [Animal Handling](../core-rules/skills/animal-handling.md), [Insight](../core-rules/skills/insight.md), [Medicine](../core-rules/skills/medicine.md), [Nature](../core-rules/skills/nature.md), [Perception](../core-rules/skills/perception.md), [Religion](../core-rules/skills/religion.md), [Survival](../core-rules/skills/survival.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
-- **Starting Equipment**: [Druid Quarterstaff](https://bg3.wiki/wiki/Druid_Quarterstaff), [Druid Leather Armour](https://bg3.wiki/wiki/Druid_Leather_Armour), [Grovetender Boots](https://bg3.wiki/wiki/Grovetender_Boots)
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+- **Starting Equipment**: [Druid Quarterstaff](../equipment/weapons/quarterstaff.md), [Druid Leather Armour](https://bg3.wiki/wiki/Druid_Leather_Armour), [Grovetender Boots](https://bg3.wiki/wiki/Grovetender_Boots)
 
 ### Multiclass Proficiencies
 
@@ -173,7 +173,7 @@ Through experience, you acquire new powers. You gain the following traits:
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **[Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement)**: Wild Shape attack damage increased.
 
@@ -260,7 +260,7 @@ Through experience, you acquire new powers. You gain the following traits:
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **[Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement)**: Wild Shape attack damage increased.
 
@@ -330,7 +330,7 @@ Through experience, you acquire new powers. You gain the following traits:
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **[Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement)**: Wild Shape attack damage increased.
 

@@ -58,9 +58,9 @@ The Monk Subclasses are:
   - On level up: 5 + [Constitution](../core-rules/abilities/constitution.md) modifier
 - **Key abilities**
 
-- [Dexterity](../core-rules/abilities/dexterity.md) for bonuses to attack and damage rolls of unarmed strikes and monk [weapons](../equipment/weapons/weapons.md) as well as Ki saving throw [DCs](https://bg3.wiki/wiki/Difficulty_Class).
+- [Dexterity](../core-rules/abilities/dexterity.md) for bonuses to attack and damage rolls of unarmed strikes and monk [weapons](../equipment/weapons/weapons.md) as well as Ki saving throw [DCs](../core-rules/dice-rolls.md).
 - [Constitution](../core-rules/abilities/constitution.md) for more Hit Points.
-- [Wisdom](../core-rules/abilities/wisdom.md) for improved [Armour Class](../core-rules/armour-class.md). For [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) abilities, also improves Ki attack rolls and saving throw [DCs](https://bg3.wiki/wiki/Difficulty_Class).
+- [Wisdom](../core-rules/abilities/wisdom.md) for improved [Armour Class](../core-rules/armour-class.md). For [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) abilities, also improves Ki attack rolls and saving throw [DCs](../core-rules/dice-rolls.md).
 
 - **Monk weapons**: Monk weapons are weapons the Monk has [Proficiency](../core-rules/proficiency.md) with (from any source, including race and multiclassing), and do not have the [Two-Handed](https://bg3.wiki/wiki/Two-Handed) property. [Versatile](https://bg3.wiki/wiki/Versatile) weapons count as Monk weapons even if they are wielded with both hands. Monks can use Dexterity for those weapons, even if they do not have the [Finesse](../unsorted/finesse.md) property. Some Monk abilities, such as [Martial Arts: Bonus Unarmed Strike](../features/passive/martial-arts-bonus-unarmed-strike.md), are limited to Monk weapons.
 - **Spellcasting ability**
@@ -73,8 +73,8 @@ The Monk Subclasses are:
 - **Equipment proficiencies**: [Simple weapons](https://bg3.wiki/wiki/Simple_weapons), [Shortswords](https://bg3.wiki/wiki/Shortswords)
 - **Skills with proficiency (Choose 2)**
   - [History](../core-rules/skills/history.md), [Insight](../core-rules/skills/insight.md), [Religion](../core-rules/skills/religion.md), [Acrobatics](../core-rules/skills/acrobatics.md), [Stealth](../core-rules/skills/stealth.md), [Athletics](../core-rules/skills/athletics.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
-- **Starting Equipment**: [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff), [Monastic Robes](https://bg3.wiki/wiki/Monastic_Robes), [Monastic Boots](https://bg3.wiki/wiki/Monastic_Boots)
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+- **Starting Equipment**: [Quarterstaff](../equipment/weapons/quarterstaff.md), [Monastic Robes](https://bg3.wiki/wiki/Monastic_Robes), [Monastic Boots](https://bg3.wiki/wiki/Monastic_Boots)
 
 ### Multiclass Proficiencies
 
@@ -106,7 +106,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Unarmoured Movement](https://bg3.wiki/wiki/Unarmoured_Movement)**: Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
-- **[Patient Defence](../features/actions/patient-defence.md) (Bonus Action + Ki Point)**: [Attack Rolls](../core-rules/attacks.md) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage), and you have [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Patient Defence](../features/actions/patient-defence.md) (Bonus Action + Ki Point)**: [Attack Rolls](../core-rules/attacks.md) against you have [Disadvantage](../core-rules/advantage.md), and you have [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
 
 #### Step of the Wind
 
@@ -135,7 +135,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Ki Points](https://bg3.wiki/wiki/Ki_Point): 5**: You gain an additional Ki Point to fuel your monk techniques.
 
-- Choose a **[Feat](https://bg3.wiki/wiki/Feat)**.
+- Choose a **[Feat](../feats/feats.md)**.
 
 #### Subclass features:
 
@@ -182,13 +182,13 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Evasion](https://bg3.wiki/wiki/Evasion)**: Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it deals no damage if you succeed, and only half damage if you fail.
 
-- **[Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))**: If you are [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), you automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove the condition.
+- **[Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))**: If you are [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), you automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove the condition.
 
 ### Level 8
 
 - **[Ki Points](https://bg3.wiki/wiki/Ki_Point): 9**: You gain an additional Ki Point to fuel your monk techniques.
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ### Level 9
 
@@ -202,7 +202,7 @@ Through experience, you acquire new power. You gain the following traits.
 |---|---|---|---|
 | • [Sobering Realisation](https://bg3.wiki/wiki/Sobering_Realisation) | • [Improved Elemental Casting](https://bg3.wiki/wiki/Improved_Elemental_Casting) New Spells: • Select 1 subclass spell from the Monk spell list | • [Ki Resonation: Punch](https://bg3.wiki/wiki/Ki_Resonation:_Punch)<br>• [Ki Resonation: Punch (bonus action)](https://bg3.wiki/wiki/Ki_Resonation:_Punch_(bonus_action))<br>• [Ki Resonation: Blast](https://bg3.wiki/wiki/Ki_Resonation:_Blast) | (none) |
 
-- **[Advanced Unarmoured Movement](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)**: [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down and you can [Jump](../features/actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../equipment/armour/armour.md) or using a [shield](https://bg3.wiki/wiki/Shields).
+- **[Advanced Unarmoured Movement](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)**: [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down and you can [Jump](../features/actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../equipment/armour/armour.md) or using a [shield](https://bg3.wiki/wiki/Shields).
 
 ### Level 10
 
@@ -226,7 +226,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Ki Points](https://bg3.wiki/wiki/Ki_Point): 13**: You gain an additional Ki Point to fuel your monk techniques.
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 ## Notable monks
 

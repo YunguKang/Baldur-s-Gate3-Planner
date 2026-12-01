@@ -57,7 +57,7 @@ The Bard Subclasses are:
   - At level 1: 8 + [Constitution](../core-rules/abilities/constitution.md) modifier
   - On level up: 5 + [Constitution](../core-rules/abilities/constitution.md) modifier
 - **Key Ability Scores**
-  - [Charisma](../core-rules/abilities/charisma.md) for improved spell's [DC](https://bg3.wiki/wiki/Difficulty_Class) and [Attack Rolls](../core-rules/attacks.md) with spells.
+  - [Charisma](../core-rules/abilities/charisma.md) for improved spell's [DC](../core-rules/dice-rolls.md) and [Attack Rolls](../core-rules/attacks.md) with spells.
   - [Constitution](../core-rules/abilities/constitution.md) for more Hit Points and better [Concentration](../core-rules/concentration.md) checks.
   - [Dexterity](../core-rules/abilities/dexterity.md) for higher [Initiative](../core-rules/initiative.md) and [Armour Class](../core-rules/armour-class.md).
 - **[Spellcasting](../spells/spells.md) Ability**: [Charisma](../core-rules/abilities/charisma.md)
@@ -75,7 +75,7 @@ The Bard Subclasses are:
   - [Light Armour](https://bg3.wiki/wiki/Light_Armour)
 - **Skills with proficiency (Choose 3)**
   - [History](../core-rules/skills/history.md), [Insight](../core-rules/skills/insight.md), [Medicine](../core-rules/skills/medicine.md), [Persuasion](../core-rules/skills/persuasion.md), [Religion](../core-rules/skills/religion.md), [Deception](../core-rules/skills/deception.md), [Intimidation](../core-rules/skills/intimidation.md), [Performance](../core-rules/skills/performance.md), [Acrobatics](../core-rules/skills/acrobatics.md), [Sleight of Hand](../core-rules/skills/sleight-of-hand.md), [Stealth](../core-rules/skills/stealth.md), [Animal Handling](../core-rules/skills/animal-handling.md), [Arcana](../core-rules/skills/arcana.md), [Investigation](../core-rules/skills/investigation.md), [Athletics](../core-rules/skills/athletics.md), [Nature](../core-rules/skills/nature.md), [Perception](../core-rules/skills/perception.md), [Survival](../core-rules/skills/survival.md)
-  - You receive a bonus to every [Skill](https://bg3.wiki/wiki/Character_Creation#Skills) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
 - **Starting Equipment**: [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow), [Simple Jerkin](https://bg3.wiki/wiki/Simple_Jerkin), [Leather Boots](https://bg3.wiki/wiki/Leather_Boots), an [Instrument](https://bg3.wiki/wiki/Instrument) chosen during character creation
 
 ### Multiclass Proficiencies
@@ -113,7 +113,7 @@ Through experience, you acquire new power. You gain the following traits.
 - **New 1st Level Spells Available**
 
 - [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship)
-- [Bane](https://bg3.wiki/wiki/Bane_(spell))
+- [Bane](../spells/level-1/bane-spell.md)
 - [Charm Person](https://bg3.wiki/wiki/Charm_Person)
 - [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds)
 - [Disguise Self](../spells/level-1/disguise-self.md)
@@ -171,11 +171,11 @@ Through experience, you acquire new power. You gain the following traits.
 
 | [College of Glamour](https://bg3.wiki/wiki/College_of_Glamour) | [College of Lore](https://bg3.wiki/wiki/College_of_Lore) | [College of Swords](https://bg3.wiki/wiki/College_of_Swords) | [College of Valour](https://bg3.wiki/wiki/College_of_Valour) |
 |---|---|---|---|
-| [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration) | • [Cutting Words](https://bg3.wiki/wiki/Cutting_Words)<br>• Gain [Proficiency](../core-rules/proficiency.md) in 3 [Skills](https://bg3.wiki/wiki/Skills) | **[Blade Flourish](https://bg3.wiki/wiki/Blade_Flourish)** • [Defensive Flourish (Melee)](https://bg3.wiki/wiki/Defensive_Flourish_(Melee))<br>• [Defensive Flourish (Ranged)](https://bg3.wiki/wiki/Defensive_Flourish_(Ranged))<br>• [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee))<br>• [Slashing Flourish (Ranged)](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged))<br>• [Mobile Flourish (Melee)](https://bg3.wiki/wiki/Mobile_Flourish_(Melee))<br>• [Mobile Flourish (Ranged)](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged)) **[Fighting Style](https://bg3.wiki/wiki/Fighting_Style)** (Choose 1): • [Duelling](https://bg3.wiki/wiki/Duelling)<br>• [Two-Weapon Fighting](../features/passive/two-weapon-fighting.md) Gain [Proficiency](../core-rules/proficiency.md) in: • [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars) | • [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration) Gain [Proficiency](../core-rules/proficiency.md) in: • [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)<br>• [Shields](https://bg3.wiki/wiki/Shields)<br>• [Martial weapons](https://bg3.wiki/wiki/Martial_weapons) |
+| [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration) | • [Cutting Words](https://bg3.wiki/wiki/Cutting_Words)<br>• Gain [Proficiency](../core-rules/proficiency.md) in 3 [Skills](https://bg3.wiki/wiki/Skills) | **[Blade Flourish](https://bg3.wiki/wiki/Blade_Flourish)** • [Defensive Flourish (Melee)](https://bg3.wiki/wiki/Defensive_Flourish_(Melee))<br>• [Defensive Flourish (Ranged)](https://bg3.wiki/wiki/Defensive_Flourish_(Ranged))<br>• [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee))<br>• [Slashing Flourish (Ranged)](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged))<br>• [Mobile Flourish (Melee)](https://bg3.wiki/wiki/Mobile_Flourish_(Melee))<br>• [Mobile Flourish (Ranged)](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged)) **[Fighting Style](../features/other/fighting-style.md)** (Choose 1): • [Duelling](https://bg3.wiki/wiki/Duelling)<br>• [Two-Weapon Fighting](../features/passive/two-weapon-fighting.md) Gain [Proficiency](../core-rules/proficiency.md) in: • [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars) | • [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration) Gain [Proficiency](../core-rules/proficiency.md) in: • [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)<br>• [Shields](https://bg3.wiki/wiki/Shields)<br>• [Martial weapons](https://bg3.wiki/wiki/Martial_weapons) |
 
 ### Level 4
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 3 Choose 1 additional cantrip from the [Bard Spell List](https://bg3.wiki/wiki/List_of_Bard_spells).
 
@@ -208,7 +208,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 6
 
-- **[Countercharm](https://bg3.wiki/wiki/Countercharm) (Action)**: You and any allies within 9 m (30 ft) have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(Condition)).
+- **[Countercharm](https://bg3.wiki/wiki/Countercharm) (Action)**: You and any allies within 9 m (30 ft) have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
 
 - **Spellcasting**: Level 3 Spell Slots Unlocked: 3 You gain an additional Level 3 Spell Slot.
 
@@ -238,7 +238,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 8
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **[Bardic Inspirations](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)): 5**: You gain one charge Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
 
@@ -290,7 +290,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 12
 
-- Choose a [Feat](https://bg3.wiki/wiki/Feat).
+- Choose a [Feat](../feats/feats.md).
 
 - **Spells Known: 15**: Choose 1 additional Spell from the [Bard Spell List](https://bg3.wiki/wiki/List_of_Bard_spells).
 - **Replacement Spell *(Optional)***: Choose 1 known [Spell](https://bg3.wiki/wiki/Spell) and replace it with another Spell in the [Bard Spell List](https://bg3.wiki/wiki/List_of_Bard_spells).

@@ -20,7 +20,7 @@ The maximum character level in Baldur's Gate 3 is level 12.
 
 Each class grants characters special dialogue choices only available to that class. Each class also has unique spellcasting animations (while attack animations are based on race).
 
-> See also: [Character Creation](https://bg3.wiki/wiki/Character_Creation)
+> See also: [Character Creation](../character-creation/character-creation.md)
 
 ## Game mechanics
 
@@ -46,7 +46,7 @@ A character's choice of class is not permanent. When gaining a new level, a char
 
 - A multiclassed character's spell slots are dependent on the [Effective Spellcaster Level](../spells/spells.md) of the character.
 - A multiclassed character will use the spellcasting modifier from the [most recent new class](../spells/spells.md) taken for item spellcasting.
-- A multiclassed character does not receive all of the [proficiencies](../core-rules/proficiency.md) of their new *class*. Multiclassing never grants saving throw proficiencies. A multiclassed character's [proficiency bonus](https://bg3.wiki/wiki/Die_Rolls#Proficiency_Bonus) increases as normal, according to their total character level.
+- A multiclassed character does not receive all of the [proficiencies](../core-rules/proficiency.md) of their new *class*. Multiclassing never grants saving throw proficiencies. A multiclassed character's [proficiency bonus](../core-rules/dice-rolls.md) increases as normal, according to their total character level.
 - A multiclassed character receives all proficiencies from a chosen *subclass* - for instance, while multiclassing into Fighter does not grant Heavy Armour proficiency, multiclassing into War Cleric does, since the proficiency belongs to the subclass rather than the main class.
 - A multiclassed character adds their total level in all classes together to determine their overall character level.
 - Players cannot multiclass when playing on "Explorer" [difficulty](../core-rules/difficulty.md).

@@ -1,0 +1,57 @@
+---
+id: wild-magic-barbarian-subclass
+title_en: Wild Magic (barbarian subclass)
+section: classes/subclasses
+source_url: https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)
+source_revision: 439498
+source_lastmod: '2026-11-16T22:05:05Z'
+retrieved: '2026-12-01'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Subclasses
+---
+
+# Wild Magic (barbarian subclass)
+
+> For the sorcerer subclass of the same name, see [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)).
+
+**Wild Magic** is one of the [subclasses](../barbarian.md) of [barbarian](../barbarian.md). These barbarians manifest otherworldy magic to bolster their martial abilities.
+
+> “ The wild influence of magic has transformed you, suffusing you with an arcane power that churns within you, waiting to be released. „
+
+## Subclass features
+
+*This subclass obtains all the features from its base class, [Barbarian](../barbarian.md), in addition to its unique features outlined below.*
+
+### Level 3
+
+- **[Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) (Bonus Action + Rage Charge)**: Enter a [Rage](https://bg3.wiki/wiki/Rage_(condition)) that releases all the magic roiling inside you, causing a random magical effect.
+
+#### Wild Magic Effects
+
+| Effect | Description |
+|---|---|
+| [Bolt of Light](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to shoot a Bolt of Light from your chest at a target within 10 m (33 ft) of you. Wild Magic: Bolt of Light deals 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage and [Blinds](../../conditions/blinded.md) the target on a failed [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) for 1 turn. |
+| [Dark Tendrils](https://bg3.wiki/wiki/Wild_Magic:_Dark_Tendrils) | Shadowy tendrils lash outwards from you. Each creature within 9 m (30 ft) of you must succeed a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Additionally, you gain 1d12 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). |
+| [Intangible Spirit](https://bg3.wiki/wiki/Wild_Magic:_Intangible_Spirit) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to summon a spectral flumph within 10 m (33 ft) of you. The flumph explodes at the end of your turn, dealing 1d6 [Force](https://bg3.wiki/wiki/Force) damage to anyone within 4.5 m (15 ft) on a failed [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). The DC is based on the summoner's Constitution modifier. |
+| [Magic Retribution](https://bg3.wiki/wiki/Wild_Magic:_Magic_Retribution) | You are protected by wild, vengeful magic. Enemies that hit you take 1d6 [Force](https://bg3.wiki/wiki/Force) damage in retaliation. |
+| [Protective Lights](https://bg3.wiki/wiki/Wild_Magic:_Protective_Lights) | You, and any allies within 3 m (10 ft) of you, have a +1 bonus to [Armour Class](../../core-rules/armour-class.md). |
+| [Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(barbarian)) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to Teleport to an unoccupied space you can see within 18 m (60 ft) |
+| [Vine Growth](https://bg3.wiki/wiki/Wild_Magic:_Vine_Growth) | Flowers and vines spread outward from you in a radius of 4.5 m (15 ft) creating [Difficult Terrain](../../conditions/difficult-terrain.md) for everyone other than you. |
+| [Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) | Magic infuses your weapon. It deals an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage and gains the [Light](https://bg3.wiki/wiki/Light_(weapon_property)) and [Thrown](../../unsorted/thrown.md) properties. If thrown, it immediately reappears in your hand. |
+
+- **[Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness) (Bonus Action)**: Anyone within range adds a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+
+### Level 6
+
+- **[Bolstering Magic: Boon](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) (Action)**: You or an ally receive **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md) for 10 turns. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Bolstering Magic: Level 1 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_1_Spell_Slot) (Action)**: You or an ally recover a [Level 1 Spell Slot](../../spells/spells.md). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Bolstering Magic: Level 2 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_2_Spell_Slot) (Action)**: You or an ally recover a [Level 2 Spell Slot](../../spells/spells.md). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+
+### Level 9
+
+- **[Bolstering Magic: Level 3 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_3_Spell_Slot) (Action)**: You or an ally recover a [Level 3 Spell Slot](../../spells/spells.md). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+
+### Level 10
+
+- **[Unstable Backlash](https://bg3.wiki/wiki/Unstable_Backlash) (Reaction)**: While [Raging](https://bg3.wiki/wiki/Rage_(condition)), when you take damage or fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you trigger another [Wild Magic effect](https://bg3.wiki/wiki/Wild_Magic_table_(barbarian)). This replaces your current Wild Magic effect.
