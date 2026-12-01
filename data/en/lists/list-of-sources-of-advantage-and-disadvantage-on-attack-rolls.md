@@ -17,7 +17,7 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 
 ## General Information
 
-- This is a list of sources of [Advantage](../core-rules/advantage.md) and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls only. Other things that affect attack rolls and saving throws can be found in the links below.
+- This is a list of sources of [Advantage](../core-rules/advantage.md) and [Disadvantage](../core-rules/advantage.md) on attack rolls only. Other things that affect attack rolls and saving throws can be found in the links below.
   - [Features and items that affect attack rolls](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_attack_rolls)
   - [Features and items that affect saving throws](list-of-features-and-items-that-affect-saving-throws.md)
   - [Sources of advantage on saving throws](list-of-features-and-items-that-affect-saving-throws.md)
@@ -95,10 +95,10 @@ This is a list of sources of advantage and disadvantage on attack rolls.
 - [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King) - Advantage on attack rolls against lightly or heavily [obscured](https://bg3.wiki/wiki/Obscured) targets
 - [Moonlight Glaive](https://bg3.wiki/wiki/Moonlight_Glaive) - All attacks against creatures inside the area have Advantage
 - [Pelorsun Blade](https://bg3.wiki/wiki/Pelorsun_Blade) - Advantage on attack rolls against Undead
-- [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard) - Advantage on all weapon attack rolls while [Drunk](https://bg3.wiki/wiki/Drunk)
+- [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard) - Advantage on all weapon attack rolls while [Drunk](../conditions/drunk.md)
 - [Rat Bat](https://bg3.wiki/wiki/Rat_Bat) - Advantage on attack rolls against Beasts
 - [Risky Ring](https://bg3.wiki/wiki/Risky_Ring) - You gain advantage on attack rolls and disadvantage on saving throws
-- [Sickle of BOOOAL](https://bg3.wiki/wiki/Sickle_of_BOOOAL) - Advantage on attack rolls against [Bleeding](https://bg3.wiki/wiki/Bleeding) creatures
+- [Sickle of BOOOAL](https://bg3.wiki/wiki/Sickle_of_BOOOAL) - Advantage on attack rolls against [Bleeding](../conditions/bleeding.md) creatures
 - [Spellseeking Gloves](https://bg3.wiki/wiki/Spellseeking_Gloves) - Spend a sorcery point to gain advantage on a spell attack roll
 - [The Sparkle Hands](https://bg3.wiki/wiki/The_Sparkle_Hands) - Advantage on attack rolls against metal Constructs and enemies wearing metal armour while imbued with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
 - [The Watcher's Guide](https://bg3.wiki/wiki/The_Watcher's_Guide) - Gain [True Strike](https://bg3.wiki/wiki/True_Strike) when you miss an attack with this weapon

@@ -19,9 +19,9 @@ wiki_categories:
 
 - [Spells](../spells/spells.md)
 - Lists of spells by level
-- • [All spells](../spells/list-of-all-spells.md)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../spells/list-of-all-spells.md)<br>• [Cantrips](../spells/lists/list-of-cantrips.md)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
 - Lists of spells by school
-- • Abjuration<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • Abjuration<br>• [Conjuration](conjuration.md)<br>• [Divination](divination.md)<br>• [Enchantment](enchantment-school.md)<br>• [Evocation](evocation.md)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
 - Lists of spells by class
 - • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
 - Other lists
@@ -75,7 +75,7 @@ The [Abjuration School](../classes/subclasses/abjuration-school.md) is a [Wizard
 | [Stoneskin](https://bg3.wiki/wiki/Stoneskin) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) | 5 |  | Action + Bonus Action + Level 5 Spell Slot | 2 turns | Weapon Range | - | Normal weapon damage<br>5d10 [Force](https://bg3.wiki/wiki/Force) |
 | [Banishing Smite (Ranged)](https://bg3.wiki/wiki/Banishing_Smite_(Ranged)) | 5 |  | Action + Bonus Action + Level 5 Spell Slot | 2 turns | Weapon Range | - | Normal weapon damage<br>5d10 [Force](https://bg3.wiki/wiki/Force) |
-| [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good) | 5 |  | Action + Level 5 Spell Slot | 10 turns | Self | - | - |
+| [Dispel Evil And Good](../spells/level-5/dispel-evil-and-good.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | Self | - | - |
 | [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) | 5 |  | Action + Level 5 Spell Slot | - | 1.5 m (5 ft) | - | - |
 | [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
 | [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 3 m (10 ft)<br> 3 m (10 ft) Radius | - | - |

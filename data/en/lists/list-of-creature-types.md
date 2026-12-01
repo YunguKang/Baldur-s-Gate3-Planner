@@ -27,7 +27,7 @@ Aberrations are strange, unnatural creatures that aren't easily categorised into
 
 ## Beast
 
-> Main article: [Beast](https://bg3.wiki/wiki/Beast)
+> Main article: [Beast](../creatures/beast.md)
 
 > “ All varieties of animals, both ordinary and magical. Most have limited intelligence and lack a society and language. „
 
@@ -37,7 +37,7 @@ Beasts are the non-humanoid, but natural, inhabitants of the world. The Beast ty
 
 ## Celestial
 
-> Main article: [Celestial](https://bg3.wiki/wiki/Celestial)
+> Main article: [Celestial](../races/celestial.md)
 
 > “ Good-aligned creatures native to the Upper Planes. Many of them are servants of deities, employed in the mortal realm. „
 
@@ -89,7 +89,7 @@ Fey creatures are creatures connected to the magic of nature.
 
 ## Fiend
 
-> Main article: [Fiend](https://bg3.wiki/wiki/Fiend)
+> Main article: [Fiend](../races/fiend.md)
 
 > “ Evil, wicked creatures from the Lower Planes that labour under the leadership of lawful archdevils or chaotic demon princes. „
 

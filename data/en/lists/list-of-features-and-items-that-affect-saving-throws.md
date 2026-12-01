@@ -22,7 +22,7 @@ This is meant to be a comprehensive list of all sources of effects that directly
 - Items listed in this article do not include mundane gear pieces of common quality and basic enchanted versions thereof.
 - If a condition is incurred by a singular source (e.g., a class feature), this article lists that singular source. Otherwise, only the condition is documented.
 - For effects caused by equipment-exclusive passives and actions, the item is included in the list rather than the passive or action.
-- [Proficiency](../core-rules/proficiency.md), [Advantage](../core-rules/advantage.md), and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) do not add to the saving throw rolls directly, but modify them in a special way. See the corresponding mechanics pages for full information.
+- [Proficiency](../core-rules/proficiency.md), [Advantage](../core-rules/advantage.md), and [Disadvantage](../core-rules/advantage.md) do not add to the saving throw rolls directly, but modify them in a special way. See the corresponding mechanics pages for full information.
 
 ## Bonus to saving throws
 
@@ -32,7 +32,7 @@ This is meant to be a comprehensive list of all sources of effects that directly
 - [Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection) - All allies in a 3 m / 10 ft radius around the [Paladin](../classes/paladin.md) with this aura gain a bonus to saves equal to the paladin's Charisma [modifier](../core-rules/abilities.md)
 - [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) - Target of [Bardic Defence](https://bg3.wiki/wiki/Bardic_Defence) gains a 1d6 bonus to the next save
 - [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration) - [Valiant Defence](https://bg3.wiki/wiki/Valiant_Defence) grants the caster a 1d6 bonus to the next save
-- [Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness) - All allies in a 3 m / 10 ft radius around the [Wild Magic Barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) gain a bonus equal to their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to saves against spells, for 1 turn
+- [Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness) - All allies in a 3 m / 10 ft radius around the [Wild Magic Barbarian](../classes/subclasses/wild-magic-barbarian-subclass.md) gain a bonus equal to their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to saves against spells, for 1 turn
 
 ### Spells
 
@@ -44,10 +44,10 @@ This is meant to be a comprehensive list of all sources of effects that directly
 
 #### All saves
 
-- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) - Saves +1 if the wielder has the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute)
+- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) - Saves +1 if the wielder has the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md)
 - [Armour of Agility](https://bg3.wiki/wiki/Armour_of_Agility) - Saves +2
 - [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots) - Saves +1 when not wearing [armour](../equipment/armour/armour.md) or holding a [shield](https://bg3.wiki/wiki/Shields)
-- [Cerebral Citadel Gloves](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves) - [Charm](https://bg3.wiki/wiki/Charmed) or [Frighten](../conditions/frightened.md) a target to gain a 1d4 bonus to saves for 3 turns. Strength saves +1
+- [Cerebral Citadel Gloves](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves) - [Charm](../conditions/charmed.md) or [Frighten](../conditions/frightened.md) a target to gain a 1d4 bonus to saves for 3 turns. Strength saves +1
 - [Cloak of Protection](https://bg3.wiki/wiki/Cloak_of_Protection) - Saves +1
 - [Corellon's Grace](https://bg3.wiki/wiki/Corellon's_Grace) - Saves +2 when not wearing [armour](../equipment/armour/armour.md)
 - [Dark Justiciar Helm](https://bg3.wiki/wiki/Dark_Justiciar_Helm) - Saves against melee attacks +1 while being [obscured](https://bg3.wiki/wiki/Obscured). Constitution saves +1
@@ -149,7 +149,7 @@ This is meant to be a comprehensive list of all sources of effects that directly
 
 ### Conditions
 
-- [Bane](https://bg3.wiki/wiki/Bane_(condition)) - Target suffers a 1d4 penalty to saves
+- [Bane](../conditions/bane-condition.md) - Target suffers a 1d4 penalty to saves
 - [Bloodless](https://bg3.wiki/wiki/Bloodless) - Saves -1
 - [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue) - Target suffers a -1 penalty to Wisdom, Intelligence, and Charisma saves per remaining turn of the condition
 - [Reverberation](https://bg3.wiki/wiki/Reverberation) - Target suffers a -1 penalty to Strength, Dexterity, and Constitution saves per remaining turn of the condition
@@ -172,18 +172,18 @@ This is meant to be a comprehensive list of all sources of effects that directly
 
 ### Races
 
-- [Elf](../races/elf.md) - Advantage on saves against being [Charmed](https://bg3.wiki/wiki/Charmed)
-- [Drow](../races/drow.md) - Advantage on saves against being [Charmed](https://bg3.wiki/wiki/Charmed)
+- [Elf](../races/elf.md) - Advantage on saves against being [Charmed](../conditions/charmed.md)
+- [Drow](../races/drow.md) - Advantage on saves against being [Charmed](../conditions/charmed.md)
 - [Dwarf](../races/dwarf.md) - Advantage on saves against being [Poisoned](https://bg3.wiki/wiki/Poisoned)
-  - [Duergar](https://bg3.wiki/wiki/Duergar) - Advantage on saves against illusions and against being [Charmed](https://bg3.wiki/wiki/Charmed) and [Paralysed](../conditions/paralysed.md)
+  - [Duergar](../races/dwarf.md) - Advantage on saves against illusions and against being [Charmed](../conditions/charmed.md) and [Paralysed](../conditions/paralysed.md)
 - [Gnome](../races/gnome.md) - Advantage on Intelligence, Wisdom, and Charisma saves
-- [Half-Elf](https://bg3.wiki/wiki/Half-Elf) - Advantage on saves against being [Charmed](https://bg3.wiki/wiki/Charmed)
+- [Half-Elf](https://bg3.wiki/wiki/Half-Elf) - Advantage on saves against being [Charmed](../conditions/charmed.md)
 - [Halfling](../races/halfling.md) - Advantage on saves against being [Frightened](../conditions/frightened.md)
   - [Strongheart Halfling](https://bg3.wiki/wiki/Strongheart_Halfling) - Advantage on saves against being [Poisoned](https://bg3.wiki/wiki/Poisoned)
 
 ### Class features
 
-- [Countercharm](https://bg3.wiki/wiki/Countercharm) - All allies in a 9 m / 30 ft radius around the [Bard](../classes/bard.md) gain advantage on saves against being [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](../conditions/frightened.md), for 3 turns
+- [Countercharm](https://bg3.wiki/wiki/Countercharm) - All allies in a 9 m / 30 ft radius around the [Bard](../classes/bard.md) gain advantage on saves against being [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), for 3 turns
 - [Danger Sense](https://bg3.wiki/wiki/Danger_Sense) - Advantage on Dexterity saves against traps, spells and surfaces as long as Barbarian is not Blinded or Incapacitated
 - [Frenzy](https://bg3.wiki/wiki/Frenzy) - Advantage on Strength saves
 - [Lucky: Reroll with Advantage](https://bg3.wiki/wiki/Lucky:_Reroll_with_Advantage) - Advantage on any save, at the cost of a [Luck Point](https://bg3.wiki/wiki/Luck_Point)
@@ -216,7 +216,7 @@ This is meant to be a comprehensive list of all sources of effects that directly
 - [Barkskin Armour](https://bg3.wiki/wiki/Barkskin_Armour) - Advantage on Constitution saves
 - [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)) - Advantage on Constitution saves
 - [Dark Justiciar Half-Plate (Very Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)) - Advantage on Constitution saves
-- [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth) - Advantage on Constitution saves while being [Drunk](https://bg3.wiki/wiki/Drunk)
+- [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth) - Advantage on Constitution saves while being [Drunk](../conditions/drunk.md)
 - [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe) - Advantage on Constitution saves
 - [Spidersilk Armour](https://bg3.wiki/wiki/Spidersilk_Armour) - Advantage on Constitution saves
 - [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet) - Advantage on Constitution saves
@@ -235,9 +235,9 @@ This is meant to be a comprehensive list of all sources of effects that directly
 - [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran's_Giantslayer) - [Giant Form](https://bg3.wiki/wiki/Giant_Form): Advantage on Strength saves for 10 turns (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
 - [Blackguard's Plate](https://bg3.wiki/wiki/Blackguard's_Plate) - Advantage on Wisdom saves
 - [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus) - Advantage on Strength saves, upon consumption
-- [Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus) - Advantage on [Concentration](../core-rules/concentration.md) saves and on saves against being [Charmed](https://bg3.wiki/wiki/Charmed), upon consumption
+- [Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus) - Advantage on [Concentration](../core-rules/concentration.md) saves and on saves against being [Charmed](../conditions/charmed.md), upon consumption
 - [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet) - Advantage on Intelligence, Wisdom, and Charisma saves
-- [Ring of Mind-Shielding](https://bg3.wiki/wiki/Ring_of_Mind-Shielding) - Advantage on saves against being [Charmed](https://bg3.wiki/wiki/Charmed)
+- [Ring of Mind-Shielding](https://bg3.wiki/wiki/Ring_of_Mind-Shielding) - Advantage on saves against being [Charmed](../conditions/charmed.md)
 - [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne's_Spear_of_Night) - Advantage on Wisdom saves
 - [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) - Advantage on Intelligence, Wisdom, and Charisma saves if [githyanki](../races/githyanki.md) (or disguised as one)
 - [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth) - Advantage on saves against being [Restrained](https://bg3.wiki/wiki/Restrained)
@@ -292,8 +292,8 @@ This is meant to be a comprehensive list of all sources of effects that directly
 - [Faltering Will](https://bg3.wiki/wiki/Faltering_Will) - Disadvantage on Wisdom saves until [long rest](https://bg3.wiki/wiki/Long_rest), upon consumption
 - [Gauntlets of the Warmaster](https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster) - Targets have disadvantage on saves against wearer's [manoeuvres](https://bg3.wiki/wiki/Manoeuvres) and [weapon actions](../features/actions/weapon-actions.md)
 - [Hollow's Staff](https://bg3.wiki/wiki/Hollow's_Staff) - Targets have disadvantage on saves against wielder's [necromancy](https://bg3.wiki/wiki/Necromancy) spells
-- [Jagged Spear](https://bg3.wiki/wiki/Jagged_Spear) - On a hit with this spear, targets suffer disadvantage on Constitution saves for 2 turns if they fail the [DC](https://bg3.wiki/wiki/DC) 10 Charisma save
-- [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution) - Target suffers disadvantage on Strength saves for 2 turns if they fail the [DC](https://bg3.wiki/wiki/DC) 11 Constitution save
+- [Jagged Spear](https://bg3.wiki/wiki/Jagged_Spear) - On a hit with this spear, targets suffer disadvantage on Constitution saves for 2 turns if they fail the [DC](../core-rules/dice-rolls.md) 10 Charisma save
+- [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution) - Target suffers disadvantage on Strength saves for 2 turns if they fail the [DC](../core-rules/dice-rolls.md) 11 Constitution save
 - [Reaper's Embrace](https://bg3.wiki/wiki/Reaper's_Embrace) - Disadvantage on Dexterity saves for the wearer while [Reaper's Rigidity](https://bg3.wiki/wiki/Reaper's_Rigidity) is toggled on
 - [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) - All creatures in a 9 m / 30 ft radius suffer disadvantage on Wisdom, Intelligence, and Charisma saves
 - [Rhapsody](https://bg3.wiki/wiki/Rhapsody) - While at +3 bonus from [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance), consume it to inflict disadvantage on saves upon hostile creatures against wielder's spells (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
@@ -309,12 +309,12 @@ This is meant to be a comprehensive list of all sources of effects that directly
   - [Greater Arcane Hunger](https://bg3.wiki/wiki/Greater_Arcane_Hunger) - [Gale](https://bg3.wiki/wiki/Gale) suffers disadvantage on saves
   - [Severe Arcane Hunger](https://bg3.wiki/wiki/Severe_Arcane_Hunger) - [Gale](https://bg3.wiki/wiki/Gale) suffers disadvantage on saves
 
-- [Bleeding](https://bg3.wiki/wiki/Bleeding) - Target suffers disadvantage on Constitution saves
-- [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura) - [Beasts](https://bg3.wiki/wiki/Beast) and non-[Elf](../races/elf.md) [Humanoids](https://bg3.wiki/wiki/Humanoid) in a 3 m / 10 ft radius around [He Who Was](https://bg3.wiki/wiki/He_Who_Was) suffer disadvantage on saves
+- [Bleeding](../conditions/bleeding.md) - Target suffers disadvantage on Constitution saves
+- [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura) - [Beasts](../creatures/beast.md) and non-[Elf](../races/elf.md) [Humanoids](https://bg3.wiki/wiki/Humanoid) in a 3 m / 10 ft radius around [He Who Was](https://bg3.wiki/wiki/He_Who_Was) suffer disadvantage on saves
 - [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel_(condition)) - Target suffers disadvantage on Strength and Dexterity saves
 - [Constricted](https://bg3.wiki/wiki/Constricted) - Target suffers disadvantage on Dexterity saves
-- [Dazed](https://bg3.wiki/wiki/Dazed) - Target suffers disadvantage on Wisdom saves
-- [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost) - Target suffers disadvantage on Dexterity saves
+- [Dazed](../conditions/dazed.md) - Target suffers disadvantage on Wisdom saves
+- [Encrusted with Frost](../conditions/encrusted-with-frost.md) - Target suffers disadvantage on Dexterity saves
 - [Ensnared](https://bg3.wiki/wiki/Ensnared) - Target suffers disadvantage on Dexterity saves
   - [Ensnared](https://bg3.wiki/wiki/Ensnared_(Net)) - Target suffers disadvantage on Dexterity saves
   - [Ensnared](../conditions/ensnared-ensnaring-strike.md) - Target suffers disadvantage on Dexterity saves
@@ -353,7 +353,7 @@ This is meant to be a comprehensive list of all sources of effects that directly
 
 ### Conditions
 
-- [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) - Target automatically fails all Strength and Dexterity saves
+- [Befuddled](../conditions/befuddled-timmask-spores.md) - Target automatically fails all Strength and Dexterity saves
 - [Confused Stupor](https://bg3.wiki/wiki/Confused_Stupor) - Target automatically fails all Strength and Dexterity saves
 - [Downed](../conditions/downed.md) - Target automatically fails all Strength and Dexterity saves
 - [Knocked Out](../conditions/knocked-out.md) - Target automatically fails all Strength and Dexterity saves
@@ -375,18 +375,18 @@ This is meant to be a comprehensive list of all sources of effects that directly
 
 ### Spells
 
-- [Beacon of Hope](https://bg3.wiki/wiki/Beacon_of_Hope) - Targets have advantage on Wisdom and [death](https://bg3.wiki/wiki/Death_Saving_Throw) saves
+- [Beacon of Hope](https://bg3.wiki/wiki/Beacon_of_Hope) - Targets have advantage on Wisdom and [death](../core-rules/death-saving-throw.md) saves
 
 ### Items
 
-- [Absolute's Talisman](https://bg3.wiki/wiki/Absolute's_Talisman) - Advantage on [death saves](https://bg3.wiki/wiki/Death_Saving_Throw) if the wearer has the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute)
+- [Absolute's Talisman](https://bg3.wiki/wiki/Absolute's_Talisman) - Advantage on [death saves](../core-rules/death-saving-throw.md) if the wearer has the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md)
 - [Essence of Ether](https://bg3.wiki/wiki/Essence_of_Ether) - Suffer the effects of sophorific drug and automatically fail all Strength and Dexterity saves, upon consumption
-- [Family Ring](https://bg3.wiki/wiki/Family_Ring) - [Death saves](https://bg3.wiki/wiki/Death_Saving_Throw) +2
+- [Family Ring](https://bg3.wiki/wiki/Family_Ring) - [Death saves](../core-rules/death-saving-throw.md) +2
 - [Gibus of the Worshipful Servant](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant) - Advantage on [Concentration](../core-rules/concentration.md) saves
 - [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots) - When the wearer fails a save, they can use their [Reaction](../core-rules/resources.md) to succeed it instead
 - [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan's_Gift) - Target suffers the effects of paralytic poison and automatically fails all Strength and Dexterity saves
 - [Ring of Evasion](https://bg3.wiki/wiki/Ring_of_Evasion) - When the wearer fails a Dexterity save, they can use their [Reaction](../core-rules/resources.md) to succeed it instead
-- [Tarnished Charm](https://bg3.wiki/wiki/Tarnished_Charm) - Reduce the [DC](https://bg3.wiki/wiki/DC) of wearer's [death saves](https://bg3.wiki/wiki/Death_Saving_Throw) from 10 down to 5
+- [Tarnished Charm](https://bg3.wiki/wiki/Tarnished_Charm) - Reduce the [DC](../core-rules/dice-rolls.md) of wearer's [death saves](../core-rules/death-saving-throw.md) from 10 down to 5
 - [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil) - Target suffers disadvantage on [Concentration](../core-rules/concentration.md) saves
 
 ### Conditions
