@@ -113,7 +113,7 @@ Any / [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) (default)
 | The Dark Urge (Origin) | [Fallen Bhaalspawn](https://bg3.wiki/wiki/Fallen_Bhaalspawn) |
 |---|---|
 
-**The Dark Urge** is a special [origin](https://bg3.wiki/wiki/Origin) in *Baldur's Gate 3*. It can be customised to any [race](https://bg3.wiki/wiki/Race), [class](https://bg3.wiki/wiki/Class), and gender, and will not be part of player's party if they use any other origin character.
+**The Dark Urge** is a special [origin](https://bg3.wiki/wiki/Origin) in *Baldur's Gate 3*. It can be customised to any [race](https://bg3.wiki/wiki/Race), [class](../classes/classes.md), and gender, and will not be part of player's party if they use any other origin character.
 
 | “ | My rancid blood whispers to me: kill, kill, and kill again. My ruined body yearns to reap death in this world, and when this foul Urge calls, it possesses my whole being. Injured beyond repair, I know nothing besides this: I must resist the Dark Urge, lest it consume my mind. I must discover who I was, and what happened to me. Before my twitching knife-hand writes a tragedy in blood. | „ |
 |---|---|---|
@@ -144,7 +144,7 @@ The Dark Urge grew up outside the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_
 
 Eventually, the Dark Urge became the leader of the Cult of Bhaal, and pledged to end all life in existence for their father Bhaal.[4] At some point, Orin the Red joined and became their second-in-command.[13]
 
-[Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) contacted the Dark Urge after reestablishing worship of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and the two formed an alliance upon discovering common goals. They were visited in their dreams by Bhaal and Bane, who named them their Chosen and commanded them to ally with [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), the Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul). Gortash and the Dark Urge hatched a plan to steal the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) in a heist at Mephistopheles' Vault by having [Helsik](https://bg3.wiki/wiki/Helsik) open a gate to Mephistar for them.[13][14]
+[Enver Gortash](../creatures/enver-gortash.md) contacted the Dark Urge after reestablishing worship of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and the two formed an alliance upon discovering common goals. They were visited in their dreams by Bhaal and Bane, who named them their Chosen and commanded them to ally with [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), the Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul). Gortash and the Dark Urge hatched a plan to steal the [Crown of Karsus](../items/other/crown-of-karsus.md) in a heist at Mephistopheles' Vault by having [Helsik](https://bg3.wiki/wiki/Helsik) open a gate to Mephistar for them.[13][14]
 
 After the heist was successful, Gortash suggested that they use the Crown on the elder brain located in the illithid colony below [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). The Dark Urge agreed to the plan so that they could fulfil their pledge to their Lord: They would create an army of soulless mind flayers, and with the help of this army they would exterminate all life — including, as the last being alive, their own. Fully intent on eventually betraying the other Chosen, the Dark Urge joined Enver Gortash and Ketheric Thorm at Moonrise Towers.[4][13][15]
 
@@ -162,7 +162,7 @@ Noticing his wife's obsession and hoping to snap her out of it, Kressa's husband
 
 ### The Absolute
 
-The Absolute, an [Illithid](https://bg3.wiki/wiki/Mind_Flayer_(creature)) [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) evolved into a [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) from the power of the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus), actually had a positive relationship with the Dark Urge before they were betrayed. The Dark Urge was the one who placed the Crown on the brain's head, and as such it revered them for giving it so much power.[28][29] The brain especially respected the Dark Urge for the calculated cruelty of their plan to kill all living beings. It intended to follow the plan and let the Dark Urge control the army it would amass.[30] When the Dark Urge disappeared, the brain felt like it was abandoned as a slave to the other Chosen.[31] The Chosen fought like children without the Dark Urge's presence, so the brain changed its plan which would eventually lead to its freedom.[32]
+The Absolute, an [Illithid](https://bg3.wiki/wiki/Mind_Flayer_(creature)) [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) evolved into a [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) from the power of the [Crown of Karsus](../items/other/crown-of-karsus.md), actually had a positive relationship with the Dark Urge before they were betrayed. The Dark Urge was the one who placed the Crown on the brain's head, and as such it revered them for giving it so much power.[28][29] The brain especially respected the Dark Urge for the calculated cruelty of their plan to kill all living beings. It intended to follow the plan and let the Dark Urge control the army it would amass.[30] When the Dark Urge disappeared, the brain felt like it was abandoned as a slave to the other Chosen.[31] The Chosen fought like children without the Dark Urge's presence, so the brain changed its plan which would eventually lead to its freedom.[32]
 
 ### Bhaal and his Temple
 
@@ -172,7 +172,7 @@ The Dark Urge commanded great respect, admiration, and devotion from the devotee
 
 ### Enver Gortash
 
-[Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) and the Dark Urge had a close relationship, and Gortash considered the two of them to be friends.[38][39] Gortash thought of the Dark Urge as his favourite Bhaalspawn and assassin,[40][41] regarding them as one of his "nearest and dearest".[42] He respected the Dark Urge's cold-bloodedness and the slaughter they brought,[43][1] as well as the mastery and control they had over their urges.[44] Gortash actually liked the Dark Urge while he only tolerated Orin.[45] The Dark Urge for their part always liked Gortash as well,[46] admiring his genius and the brilliance of his plans. Nonetheless, they did intend to betray him in the end when they would kill the world for Bhaal.[4]
+[Enver Gortash](../creatures/enver-gortash.md) and the Dark Urge had a close relationship, and Gortash considered the two of them to be friends.[38][39] Gortash thought of the Dark Urge as his favourite Bhaalspawn and assassin,[40][41] regarding them as one of his "nearest and dearest".[42] He respected the Dark Urge's cold-bloodedness and the slaughter they brought,[43][1] as well as the mastery and control they had over their urges.[44] Gortash actually liked the Dark Urge while he only tolerated Orin.[45] The Dark Urge for their part always liked Gortash as well,[46] admiring his genius and the brilliance of his plans. Nonetheless, they did intend to betray him in the end when they would kill the world for Bhaal.[4]
 
 The two met when Gortash contacted the Dark Urge following his establishment of the cult of Bane. Gortash informed the Dark Urge that some of their ancestral torture racks and the bones of one of their relatives were displayed in the [Hall of Wonders](https://forgottenrealms.fandom.com/wiki/Hall_of_Wonders). The Dark Urge and Gortash teamed up to recover these artefacts, which eventually led to them forming an alliance when they discovered they had common goals.[13][47] They shared coded correspondence with each other as they discussed the failures of previous Banites and Bhaalists and how they might avoid them.[14][48] Gortash and the Dark Urge came up with the Absolute plot and worked together to steal the Crown of Karsus from Mephistopheles.[49][13]
 
@@ -223,7 +223,7 @@ During the Prologue and the Act One, the Dark Urge has several unique interactio
 - Waking up on the Nautiloid, the Dark Urge, unlike all other Origins, instantly enters a unique dialogue, which gives some hints on their memory's miserable condition. The choices offered do not bear any consequences, but vaguely outline the character concept.
 - Long resting early in the Act can give hints at the character's true nature. The hints given are dependent on the character's race and class, providing a lore-friendly explanation of each.
 - Tearing off [Gale's](https://bg3.wiki/wiki/Gale) hand through the portal when first meeting him. This prevents recruiting him.
-- Upon meeting [Timber](https://bg3.wiki/wiki/Timber) the Squirrel at the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove), a Dark Urge player character punts the squirrel with no input. The player character can only control this choice if they have [Speak with Animals](../spells/level-1/speak-with-animals.md) active.
+- Upon meeting [Timber](https://bg3.wiki/wiki/Timber) the Squirrel at the [Druid Grove](../locations/emerald-grove.md), a Dark Urge player character punts the squirrel with no input. The player character can only control this choice if they have [Speak with Animals](../spells/level-1/speak-with-animals.md) active.
 - Breaking [Pandirna's](https://bg3.wiki/wiki/Pandirna) legs in the storage room in the Druid Grove.
 - Tearing off the Wings from the Wounded Bird that is being treated by [Nettie](https://bg3.wiki/wiki/Nettie) (must be done before prodding it)
 - Encouraging [Arabella](https://bg3.wiki/wiki/Arabella) to leave by flicking their eyes towards the exit, leading to her death.
@@ -262,7 +262,7 @@ Although not all-inclusive, known options which are helpful in passing this chec
   - [Safeguard Shield](https://bg3.wiki/wiki/Safeguard_Shield)
 
 - Items which assist with Saving Throws,[75] *if the bearer meets certain additional conditions*:
-  - [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) (if the bearer is [branded](https://bg3.wiki/wiki/Brand_of_the_Absolute))
+  - [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) (if the bearer is [branded](../features/passive/brand-of-the-absolute.md))
   - [Circlet of Psionic Revenge](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge) (if the wearer is Githyanki)
   - [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism), which can be consumed through the *add bonus* menu. The elixir must be in the Dark Urge's inventory before going to sleep to be available
   - [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) (any health potion must be drunk *just before* going to sleep to retain its activated [Bless](https://bg3.wiki/wiki/Bless) effect)
@@ -278,7 +278,7 @@ Although not all-inclusive, known options which are helpful in passing this chec
 
 [Inspirations](../core-rules/inspiration.md) can be used to reroll a failed saving throw as usual. The [Lucky](https://bg3.wiki/wiki/Lucky_(Feat)) feat can be only be used to deceive the rest of the party after the save to resist killing a close companion has failed (see below).
 
-Some items such as [Risky Ring](https://bg3.wiki/wiki/Risky_Ring) or [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) provide [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Saving Throws (including Wisdom), and may decrease the odds of success.
+Some items such as [Risky Ring](https://bg3.wiki/wiki/Risky_Ring) or [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) provide [Disadvantage](../core-rules/advantage.md) on Saving Throws (including Wisdom), and may decrease the odds of success.
 
 If the player character succeeds,
 
@@ -288,7 +288,7 @@ Act One
 
 (if Quil was killed instead, the dialogue lines do not change).
 
-In the process, the Dark Urge character can pass two additional [DC](../core-rules/dice-rolls.md) 18 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw): one to remain in control and express understanding of their companion's supportive statements and another (same DC, but with [Disadvantage](https://bg3.wiki/wiki/Disadvantage)) to express gratitude. Afterwards, a short discussion of the event between the two follows. Some of the other companions may have any unique dialogue lines concerning it in the morning as well.
+In the process, the Dark Urge character can pass two additional [DC](../core-rules/dice-rolls.md) 18 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw): one to remain in control and express understanding of their companion's supportive statements and another (same DC, but with [Disadvantage](../core-rules/advantage.md)) to express gratitude. Afterwards, a short discussion of the event between the two follows. Some of the other companions may have any unique dialogue lines concerning it in the morning as well.
 
 #### Failing to resist
 
@@ -308,7 +308,7 @@ The Dark Urge has unique dialogue and interactions with multiple characters in v
 - Some [guards](https://bg3.wiki/wiki/Malik) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) remark that the Dark Urge seems familiar, and [The Warden](https://bg3.wiki/wiki/The_Warden) of the prison despises them.
 - The scene of [Ketheric's](https://bg3.wiki/wiki/Ketheric_Thorm) trial alters for the Dark Urge, showing that the general undoubtedly recognized them, but takes some pleasure in keeping the secret.
 - After the trial, a Dark Urge player character can torture a group of goblins in a variety of ways.
-- At Moonrise Towers' kitchen, the [gnolls](https://bg3.wiki/wiki/Barnabus) recognise the Dark Urge, and no check is needed for them to become friendly. They will not show up during the Assault on Moonrise, however.
+- At Moonrise Towers' kitchen, the [gnolls](../creatures/barnabus.md) recognise the Dark Urge, and no check is needed for them to become friendly. They will not show up during the Assault on Moonrise, however.
 - The Dark Urge can kill the cat [Steelclaw](https://bg3.wiki/wiki/Steelclaw) when trying to remember what was forgotten.
 
 ### Act Three
@@ -319,7 +319,7 @@ The Dark Urge has unique dialogue and interactions with multiple characters in v
 
 During a long rest in [Rivington](https://bg3.wiki/wiki/Rivington), a dream sequence reveals that the Dark Urge is a [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn), and was once the leader of the Cult of [Bhaal](https://bg3.wiki/wiki/Bhaal), before being betrayed by [Orin](https://bg3.wiki/wiki/Orin). This dream can be queued by other pending nighttime cutscenes. If this happens, the Dark Urge character faints and sees the scene right after crossing the bridge into the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress). If Jaheira is in the party and the dream occurs in camp, a cutscene plays with her and the Dark Urge. If it happens after crossing [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress), the scene instead plays during the next Long Rest, with Minsc accompanying her if he was recruited beforehand.
 
-Further conversation with [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) during his coronation reveals they were one of the original members of the Chosen of the Dead Three, and alongside Gortash, had originally schemed to use the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) on the Elder Brain to falsify the religion of the [Absolute](https://bg3.wiki/wiki/Absolute). In this sense, the Dark Urge is the catalyst for the main story's events.
+Further conversation with [Enver Gortash](../creatures/enver-gortash.md) during his coronation reveals they were one of the original members of the Chosen of the Dead Three, and alongside Gortash, had originally schemed to use the [Crown of Karsus](../items/other/crown-of-karsus.md) on the Elder Brain to falsify the religion of the [Absolute](../unsorted/absolute.md). In this sense, the Dark Urge is the catalyst for the main story's events.
 
 The only reason the Dark Urge is not still in this position is because Orin the Red, envious of the Dark Urge's power and control over the cult, betrayed them, inflicted brain damage and amnesia while tadpoling them, and took control of the cult herself.
 
@@ -397,7 +397,7 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
   - Breaking [Pandirna's](https://bg3.wiki/wiki/Pandirna) legs
   - Tearing off the wings of the [Exhausted Bird](https://bg3.wiki/wiki/Wounded_Bird)
   - Kicking the [Githyanki egg](https://bg3.wiki/wiki/Githyanki_egg) off the cliffside in front [Lady Esther](https://bg3.wiki/wiki/Esther)
-  - Throwing [Baelen's](https://bg3.wiki/wiki/Baelen_Bonecloak) bag in the midst of spores at the bibberbang field
+  - Throwing [Baelen's](../creatures/baelen-bonecloak.md) bag in the midst of spores at the bibberbang field
   - Admiring [Alfira's](../creatures/alfira.md) / [Quil's](https://bg3.wiki/wiki/Quil_Grootslang) unwitting murder at their hand
   - Crushing [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Dolly_Dolly) after being released
   - Revealing their depravity to the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
@@ -480,7 +480,7 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
 71. ↑ Dialogue with Sceleritas Fel, after killing Alfira or Quil. <br>*"My lordly reprobate! I missed you ever-so. [...] I was so worried for your health during our long separation."*
 72. ↑ Dialogue with Sceleritas Fel, when he tells the Dark Urge to kill Isobel. <br>*"You will receive a royal prize for killing this pretty girl."*
 73. ↑ Dialogue with Sceleritas Fel, outside of the door to the Bhaal Temple. <br>*"Lady Orin told me not to let you in, but I'd never listen to the pretender to your fetid throne. [...] We are unfortunate bunkmates, as she refuses to leave your estate!"*
-74. ↑ Most often this happens after resolving the events in Shadowfell. However, if Isobel dies due to [Aylin's](https://bg3.wiki/wiki/Aylin) death, it is considered a consequence of the player character's choices and thus is counted by the Urge as well, the same as killing her in a fight.
+74. ↑ Most often this happens after resolving the events in Shadowfell. However, if Isobel dies due to [Aylin's](../creatures/aylin.md) death, it is considered a consequence of the player character's choices and thus is counted by the Urge as well, the same as killing her in a fight.
 75. ↑ Counter-intuitive to the examples provided for savings throws, if [Resistance](https://bg3.wiki/wiki/Resistance) is cast on The Urge before long resting, its benefits will not be applied to the save required to wake their companion.
 76. ↑ While [Heroes' Feast](https://bg3.wiki/wiki/Heroes'_Feast) and [Heal](https://bg3.wiki/wiki/Heal) can be cast in Act Two, they are only available to the party at level 11 and above. Reaching level 11 in Act Two is difficult, and typically only achieved after journeying to Act Three.
 77. ↑ While standard [bardic inspirations](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) cannot be used for this roll, [Improved Bardic Inspiration (class action)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) will appear as an available bonus if it is present on the Dark Urge character. However, its appearance is bugged, as this buff disappears when the saving throw is rolled and is not actually applied to the total.

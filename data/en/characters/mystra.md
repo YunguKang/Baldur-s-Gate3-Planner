@@ -41,7 +41,7 @@ The Lady of Mysteries<br>The Mother of Magic
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 **Mystra** is the [goddess](../lore/deities.md) of magic. She is associated with the domains of Arcana and [Knowledge](../classes/subclasses/knowledge-domain.md). Player character [clerics](../classes/cleric.md) have the option to select Mystra as their patron deity.
 
@@ -53,9 +53,9 @@ The Lady of Mysteries<br>The Mother of Magic
 
 Mystra oversees the Weave and spreads arcane knowledge to mortal spellcasters. Her clerics preserve ancient lore and protect bastions of magical energy.
 
-Mystra plays a predominantly indirect, but major, role in [Gale's](https://bg3.wiki/wiki/Gale) story, whether he is chosen as an [origin](https://bg3.wiki/wiki/Origin) or a [companion](https://bg3.wiki/wiki/Companion). It is possible for Gale to be granted an audience with Mystra during Act 3. If this audience requested and attended, a non-origin Gale is allowed to view the event; only an origin Gale may control some of the dialogue.
+Mystra plays a predominantly indirect, but major, role in [Gale's](https://bg3.wiki/wiki/Gale) story, whether he is chosen as an [origin](https://bg3.wiki/wiki/Origin) or a [companion](companions.md). It is possible for Gale to be granted an audience with Mystra during Act 3. If this audience requested and attended, a non-origin Gale is allowed to view the event; only an origin Gale may control some of the dialogue.
 
-[Elminster Aumar](https://bg3.wiki/wiki/Elminster) is Mystra's current champion during the events of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*.
+[Elminster Aumar](../creatures/elminster.md) is Mystra's current champion during the events of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*.
 
 A character named [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) is referred to as a 'cleric of Mystra' by multiple item descriptions.
 
@@ -65,7 +65,7 @@ A character named [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) is re
 
 ## Related characters
 
-- [Elminster](https://bg3.wiki/wiki/Elminster)
+- [Elminster](../creatures/elminster.md)
 - [Gale](https://bg3.wiki/wiki/Gale)
 - [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst)
 
