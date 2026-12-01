@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Wrap up a finished translation batch.
+
+  python3 tools/finish_batch.py <batch.txt> [newterms.tsv]
+
+1. merge the batch's new terms into the glossary (add-only)
+2. enforce glossary link texts on the batch's Korean pages (particles fixed)
+3. promote pages from .cache/ko-staging into data/ko (only if verify passes)
+4. print verify results for the batch's pages in data/ko
+"""
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STAGING = ROOT / ".cache" / "ko-staging"
+KO = ROOT / "data" / "ko"
+
+
+def run(*args: str) -> str:
+    r = subprocess.run([sys.executable, *args], cwd=ROOT, capture_output=True, text=True)
+    return (r.stdout + r.stderr).strip()
+
+
+def main(argv: list[str]) -> int:
+    batch = Path(argv[0])
+    rels = [l.strip()[len("data/en/"):] for l in batch.read_text().splitlines() if l.strip()]
+    if len(argv) > 1 and Path(argv[1]).exists():
+        print(run("tools/terms.py", "merge", argv[1]).splitlines()[-1])
+    staged = [str(STAGING / r) for r in rels if (STAGING / r).exists()]
+    in_ko = [str(KO / r) for r in rels if (KO / r).exists() and not (STAGING / r).exists()]
+    targets = staged + in_ko
+    if not targets:
+        print("no Korean pages found for this batch")
+        return 1
+    print(run("tools/termfix.py", "links", "--apply", *targets).splitlines()[-1])
+    if staged:
+        print(run("tools/promote.py", *staged).splitlines()[-1])
+    final = [str(KO / r) for r in rels if (KO / r).exists()]
+    missing = [r for r in rels if not (KO / r).exists()]
+    print(run("tools/verify.py", *final).splitlines()[-1] if final else "nothing in data/ko")
+    if missing:
+        print("missing or not promoted:", ", ".join(missing))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
