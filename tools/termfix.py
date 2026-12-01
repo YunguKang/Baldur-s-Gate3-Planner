@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Enforce glossary terms in Korean pages, fixing the particle that follows.
+
+  python3 tools/termfix.py links [--apply] [paths...]
+      For every link, compare the Korean link text with the glossary entry for
+      the English link text of the same link (paired by target, in order).
+      Report mismatches; with --apply, replace the link text.
+
+  python3 tools/termfix.py replace OLD NEW [--apply] [paths...]
+      Replace a Korean term everywhere in data/ko bodies (e.g. after the user
+      corrects a glossary entry). Without --apply, only report.
+
+  python3 tools/termfix.py titles [--apply]
+      Make title_ko match the glossary entry for title_en.
+
+Particles directly after a replaced term (을/를, 이/가, 은/는, 과/와, 으로/로,
+이나/나, 이라/라) are adjusted to the new term's final syllable.
+"""
+from __future__ import annotations
+
+import csv
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EN = ROOT / "data" / "en"
+KO = ROOT / "data" / "ko"
+GLOSSARY = ROOT / "data" / "glossary" / "terms.tsv"
+LINK_RE = re.compile(r"\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)")
+
+# (with final consonant, without final consonant)
+PARTICLES = [("으로", "로"), ("이나", "나"), ("이라", "라"), ("을", "를"), ("은", "는"),
+             ("과", "와"), ("이", "가")]
+
+
+def has_batchim(word: str) -> bool | None:
+    for ch in reversed(word):
+        if "가" <= ch <= "힣":
+            return (ord(ch) - 0xAC00) % 28 != 0
+        if ch.isdigit():
+            return ch in "013678"  # 영, 일, 삼, 육, 칠, 팔
+        if ch.isalpha():
+            return None
+    return None
+
+
+def rieul_final(word: str) -> bool:
+    for ch in reversed(word):
+        if "가" <= ch <= "힣":
+            return (ord(ch) - 0xAC00) % 28 == 8
+    return False
+
+
+def fix_particle(new_word: str, rest: str) -> str:
+    """rest = text right after the replaced term (after ')' for links)."""
+    b = has_batchim(new_word)
+    if b is None:
+        return rest
+    for with_b, without_b in PARTICLES:
+        for cur in (with_b, without_b):
+            if rest.startswith(cur):
+                after = rest[len(cur):]
+                # avoid touching words such as 이다/이것/가장 — require a boundary
+                if after and not re.match(r"[\s.,;:!?)\]*_<|]", after[0]):
+                    if cur in ("이", "가"):
+                        return rest
+                want = with_b if b else without_b
+                if with_b == "으로" and b and rieul_final(new_word):
+                    want = "로"
+                return want + after
+    return rest
+
+
+def load_glossary() -> dict[str, str]:
+    g = {}
+    with GLOSSARY.open(encoding="utf-8") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            if row["ko"] and "|" not in row["ko"]:
+                g[row["en"].lower()] = row["ko"]
+    return g
+
+
+def body_split(text: str) -> tuple[str, str]:
+    if text.startswith("---\n"):
+        end = text.index("\n---\n", 4) + 5
+        return text[:end], text[end:]
+    return "", text
+
+
+def clean(s: str) -> str:
+    return re.sub(r"[*_`]", "", s).strip()
+
+
+def files(args: list[str]) -> list[Path]:
+    paths = [Path(a).resolve() for a in args] or [KO]
+    out = []
+    for p in paths:
+        out += sorted(p.rglob("*.md")) if p.is_dir() else [p]
+    return out
+
+
+def cmd_links(args, apply):
+    g = load_glossary()
+    total = 0
+    for ko in files(args):
+        en = EN / ko.relative_to(KO)
+        if not en.exists():
+            continue
+        _, en_body = body_split(en.read_text(encoding="utf-8"))
+        head, ko_body = body_split(ko.read_text(encoding="utf-8"))
+        # expected Korean text per (url, occurrence index); compare by target title
+        expected = defaultdict(list)
+        for text, url in LINK_RE.findall(en_body):
+            expected[url.split("#")[0].rsplit("/", 1)[-1]].append(clean(text))
+        seen = defaultdict(int)
+        out, pos, changed = [], 0, 0
+        for m in LINK_RE.finditer(ko_body):
+            key = m.group(2).split("#")[0].rsplit("/", 1)[-1]
+            i = seen[key]
+            seen[key] += 1
+            en_texts = expected.get(key, [])
+            want = g.get(en_texts[i].lower()) if i < len(en_texts) else None
+            cur = m.group(1)
+            if not want or clean(cur) == want or want in cur:
+                continue
+            total += 1
+            print(f"{ko.relative_to(ROOT)}: [{cur}] -> [{want}]  (en: {en_texts[i]})")
+            if apply:
+                out.append(ko_body[pos:m.start()])
+                out.append(f"[{want}]({m.group(2)})")
+                pos = m.end()
+                rest = ko_body[pos:pos + 8]
+                fixed = fix_particle(want, rest)
+                out.append(fixed)
+                pos += len(rest)
+                changed += 1
+        if apply and changed:
+            out.append(ko_body[pos:])
+            ko.write_text(head + "".join(out), encoding="utf-8")
+    print(f"{total} link texts differ from the glossary" + (" (fixed)" if apply else ""))
+
+
+def cmd_replace(old, new, args, apply):
+    total = 0
+    pat = re.compile(re.escape(old))
+    for ko in files(args):
+        head, body = body_split(ko.read_text(encoding="utf-8"))
+        n = len(pat.findall(body))
+        if not n:
+            continue
+        total += n
+        print(f"{ko.relative_to(ROOT)}: {n}")
+        if apply:
+            parts = pat.split(body)
+            res = parts[0]
+            for seg in parts[1:]:
+                # particle may follow directly or after a link's ](...)
+                m = re.match(r"(\]\((?:[^()\s]|\([^()\s]*\))+\))?", seg)
+                lead = m.group(0) if m else ""
+                res += new + lead + fix_particle(new, seg[len(lead):])
+            ko.write_text(head + res, encoding="utf-8")
+    print(f"{total} occurrences of '{old}'" + (f" replaced with '{new}'" if apply else ""))
+
+
+def cmd_titles(apply):
+    g = load_glossary()
+    n = 0
+    for ko in files([]):
+        text = ko.read_text(encoding="utf-8")
+        m_en = re.search(r"^title_en: (.+)$", text, re.M)
+        m_ko = re.search(r"^title_ko: (.+)$", text, re.M)
+        if not (m_en and m_ko):
+            continue
+        en_t = m_en.group(1).strip().strip("'\"")
+        want = g.get(en_t.lower())
+        if want and m_ko.group(1).strip().strip("'\"") != want:
+            n += 1
+            print(f"{ko.relative_to(ROOT)}: {m_ko.group(1)} -> {want}")
+            if apply:
+                text = text.replace(m_ko.group(0), f"title_ko: {want}", 1)
+                old = m_ko.group(1).strip().strip("'\"")
+                text = re.sub(rf"^# {re.escape(old)} \(", f"# {want} (", text, count=1, flags=re.M)
+                ko.write_text(text, encoding="utf-8")
+    print(f"{n} titles differ from the glossary")
+
+
+if __name__ == "__main__":
+    argv = sys.argv[1:]
+    apply = "--apply" in argv
+    argv = [a for a in argv if a != "--apply"]
+    if not argv:
+        print(__doc__)
+        sys.exit(2)
+    if argv[0] == "links":
+        cmd_links(argv[1:], apply)
+    elif argv[0] == "replace" and len(argv) >= 3:
+        cmd_replace(argv[1], argv[2], argv[3:], apply)
+    elif argv[0] == "titles":
+        cmd_titles(apply)
+    else:
+        print(__doc__)
+        sys.exit(2)
