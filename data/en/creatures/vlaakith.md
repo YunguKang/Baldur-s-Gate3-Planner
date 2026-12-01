@@ -101,7 +101,7 @@ If the party enter the Astral Prism with W'wargaz still alive, upon their return
 
 ### Act 3
 
-If Lae'zel is chosen as [origin](https://bg3.wiki/wiki/Origin) or kept as a [companion](https://bg3.wiki/wiki/Companion), Vlaakith will project herself to the party once more during a [Long Rest](https://bg3.wiki/wiki/Long_Rest) after they discover the truth about Orpheus. She reiterates her demand that Lae'zel kill Orpheus, this time promising to anoint Lae'zel as *Baht t'Vlaakith*, Vlaakith's Chosen. The decision Lae'zel makes at this point will, with finality, result in her embracing or rebuking Vlaakith.
+If Lae'zel is chosen as [origin](https://bg3.wiki/wiki/Origin) or kept as a [companion](../characters/companions.md), Vlaakith will project herself to the party once more during a [Long Rest](https://bg3.wiki/wiki/Long_Rest) after they discover the truth about Orpheus. She reiterates her demand that Lae'zel kill Orpheus, this time promising to anoint Lae'zel as *Baht t'Vlaakith*, Vlaakith's Chosen. The decision Lae'zel makes at this point will, with finality, result in her embracing or rebuking Vlaakith.
 
 ### Endings
 

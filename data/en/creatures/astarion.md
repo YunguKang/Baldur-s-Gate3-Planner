@@ -56,7 +56,7 @@ Male
 
 ### Role
 
-[Origin character](https://bg3.wiki/wiki/Origin_character)<br>[Companion](https://bg3.wiki/wiki/Companion)
+[Origin character](https://bg3.wiki/wiki/Origin_character)<br>[Companion](../characters/companions.md)
 
 ### Hometown
 
@@ -135,7 +135,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](../conditions/charmed.md); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
 
 ## Technical
 
@@ -173,9 +173,9 @@ Male
 
 `EQ_Astarion`
 
-**Astarion Ancunín** is an [Origin character](https://bg3.wiki/wiki/Origin_character) and recruitable [companion](https://bg3.wiki/wiki/Companion) who can be [romanced](../world/romance.md) by characters of any gender. He is a [high elven](https://bg3.wiki/wiki/High_elf) [rogue](../classes/rogue.md) with the [Charlatan](../backgrounds/charlatan.md) background.[1] Astarion can be first found west of the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) during [Act One](../unsorted/act-one.md).
+**Astarion Ancunín** is an [Origin character](https://bg3.wiki/wiki/Origin_character) and recruitable [companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. He is a [high elven](https://bg3.wiki/wiki/High_elf) [rogue](../classes/rogue.md) with the [Charlatan](../backgrounds/charlatan.md) background.[1] Astarion can be first found west of the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) during [Act One](../unsorted/act-one.md).
 
-A vampire spawn previously under the control of [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) until being abducted by the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), Astarion is set on exacting revenge upon Cazador and becoming free, no matter the consequences.
+A vampire spawn previously under the control of [Cazador Szarr](cazador-szarr.md) until being abducted by the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), Astarion is set on exacting revenge upon Cazador and becoming free, no matter the consequences.
 
 > “ Keep your distance, darling. „
 
@@ -189,7 +189,7 @@ Astarion prowled the night as a [vampire spawn](https://bg3.wiki/wiki/Vampire_sp
 
 ### Starting class
 
-Before he is recruited, Astarion is a level 1 rogue with the following [Ability Scores](../core-rules/abilities.md): 8 STR, 17 DEX, 14 CON, 12 INT, 13 WIS, 10 CHA. If recruited, Astarion reverts to a level 1 rogue with the standard ability scores for that [class](https://bg3.wiki/wiki/Class). Upon reaching level three, he defaults to the [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) subclass.
+Before he is recruited, Astarion is a level 1 rogue with the following [Ability Scores](../core-rules/abilities.md): 8 STR, 17 DEX, 14 CON, 12 INT, 13 WIS, 10 CHA. If recruited, Astarion reverts to a level 1 rogue with the standard ability scores for that [class](../classes/classes.md). Upon reaching level three, he defaults to the [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) subclass.
 
 ### Special features
 
@@ -230,7 +230,7 @@ Astarion can be romanced by characters of any gender. His romance deals heavily 
 
 Astarion is a high elven vampire spawn who appears to be in his late 30s despite being centuries old.[3]
 
-He is approximately 5'11" tall,[4] with a medium build and sharp facial features. He has pale skin and red eyes, as well as smile lines and a faint mark on his left cheek. Jaw-length silver hair curls around his long, pointed ears. He has a bite-mark scar on the right side of his neck from when his old master, [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr), turned him into a vampire, as well as a myriad of scars carved by Cazador covering most of his back. Astarion is very interested in his overall appearance. Favouring extravagant attire, he wears an elaborate doublet, leather chaps and embroidered leather shoes when recruited. He takes meticulous care to maintain and repair the clothing that he owns. He is very mindful of his hygiene, especially his hair, nails, skin, and clothing. Default animations in camp regularly show Astarion tending to his appearance.
+He is approximately 5'11" tall,[4] with a medium build and sharp facial features. He has pale skin and red eyes, as well as smile lines and a faint mark on his left cheek. Jaw-length silver hair curls around his long, pointed ears. He has a bite-mark scar on the right side of his neck from when his old master, [Cazador Szarr](cazador-szarr.md), turned him into a vampire, as well as a myriad of scars carved by Cazador covering most of his back. Astarion is very interested in his overall appearance. Favouring extravagant attire, he wears an elaborate doublet, leather chaps and embroidered leather shoes when recruited. He takes meticulous care to maintain and repair the clothing that he owns. He is very mindful of his hygiene, especially his hair, nails, skin, and clothing. Default animations in camp regularly show Astarion tending to his appearance.
 
 ### Personality
 
@@ -289,11 +289,11 @@ The following bonuses and actions can be unlocked through certain decisions in A
 
 ### Pre-Vampirism
 
-Astarion was a young nobleman[9] magistrate in [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate), until one day he was assaulted and almost killed by a gang of [Gur](https://bg3.wiki/wiki/Gur) because of a ruling he had handed down. The vampire lord, [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr), approached Astarion while he was dying and turned him into one of his slaves – a vampire spawn.
+Astarion was a young nobleman[9] magistrate in [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate), until one day he was assaulted and almost killed by a gang of [Gur](https://bg3.wiki/wiki/Gur) because of a ruling he had handed down. The vampire lord, [Cazador Szarr](cazador-szarr.md), approached Astarion while he was dying and turned him into one of his slaves – a vampire spawn.
 
 ### Life as Cazador's Spawn
 
-After being turned, Astarion and his vampire spawn "siblings" lived at the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) in the Upper City. Being vampire spawn, Astarion and his "siblings" were completely subservient to Cazador, shackled to him through the bond of creator and creation. Cazador used this power to completely control Astarion and the others, and he imposed three main commands onto his spawn:
+After being turned, Astarion and his vampire spawn "siblings" lived at the [Szarr Palace](../locations/szarr-palace.md) in the Upper City. Being vampire spawn, Astarion and his "siblings" were completely subservient to Cazador, shackled to him through the bond of creator and creation. Cazador used this power to completely control Astarion and the others, and he imposed three main commands onto his spawn:
 
 1. *"Thou must not drink from thinking creatures,"*
 2. *"Thou must never leave my side, unless commanded,"*
@@ -320,7 +320,7 @@ Astarion begins the story in Act One on the ravaged beach by the crashed Nautilo
 
 A few nights into adventuring, the player character wakes from a long rest to Astarion, hunched over them and preparing to bite their neck. Caught in the act, Astarion stops and tries to explain himself, but the player character successfully deduces he is a vampire. If allowing Astarion to live after this reveal, he asks the player character if they are willing to let him drink some blood to gain his strength. If they refuse, he stalks off into the night to hunt for animals. If they acquiesce, Astarion lays the player character down and begins to drink blood from their neck.[10] Immersed in his hunger, Astarion must then be persuaded or shoved off to end his feeding. If unsuccessful, the player character dies and must be [revived](../spells/level-3/revivify.md). If successful, Astarion stops feeding and thanks the player profusely for helping him.
 
-The morning following either the attempted or successful feeding, the player character can talk to Astarion about a variety of topics. He divulges his past, revealing that he is a [vampire spawn](https://bg3.wiki/wiki/Vampire_spawn) sired by the vampire lord [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) over 200 years prior in [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate). It was then that he handed down a ruling as a magistrate that a group of local [Gur](https://bg3.wiki/wiki/Gur) people took issue with. They attacked and beat him until he was near death in the street. Cazador Szarr then approached, offering him a second chance at life, which Astarion took in a moment of desperation. Cazador then turned Astarion into his vampire spawn and slave. Astarion also explains how vampire spawn are subservient to the vampires who created them, having all of the weaknesses of a full vampire but few of their powers. Amongst them is hypersensitivity to the sun, which Astarion has not experienced since the Nautiloid crash. He speculates that the tadpole has given him immunity to the sunlight and Cazador's compulsion. During this conversation, the player character can also discuss how Astarion may feed in the future. They can either agree to let him feed on the player character, let him feed on humanoid enemies, or relegate him to feeding on animals.
+The morning following either the attempted or successful feeding, the player character can talk to Astarion about a variety of topics. He divulges his past, revealing that he is a [vampire spawn](https://bg3.wiki/wiki/Vampire_spawn) sired by the vampire lord [Cazador Szarr](cazador-szarr.md) over 200 years prior in [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate). It was then that he handed down a ruling as a magistrate that a group of local [Gur](https://bg3.wiki/wiki/Gur) people took issue with. They attacked and beat him until he was near death in the street. Cazador Szarr then approached, offering him a second chance at life, which Astarion took in a moment of desperation. Cazador then turned Astarion into his vampire spawn and slave. Astarion also explains how vampire spawn are subservient to the vampires who created them, having all of the weaknesses of a full vampire but few of their powers. Amongst them is hypersensitivity to the sun, which Astarion has not experienced since the Nautiloid crash. He speculates that the tadpole has given him immunity to the sunlight and Cazador's compulsion. During this conversation, the player character can also discuss how Astarion may feed in the future. They can either agree to let him feed on the player character, let him feed on humanoid enemies, or relegate him to feeding on animals.
 
 In the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) (or [Putrid Bog](https://bg3.wiki/wiki/Putrid_Bog)), the party can encounter a Gur monster hunter, [Gandrel](https://bg3.wiki/wiki/Gandrel). If previously revealed as a vampire, Gandrel explains he is looking for a vampire spawn named Astarion on behalf of his tribe, and Astarion becomes visibly agitated. He argues with and insults Gandrel, ready to kill him in an act of self-preservation. The player character can let Astarion reveal himself and attack Gandrel or encourage Astarion to let it go, sparing his life. If Astarion's vampiric nature has not been discovered, Gandrel does not mention Astarion by name and instead says that he is looking for a vampire spawn. Astarion may kill Gandrel unprompted in this scenario if he is not talked down while agitated. The player character can also turn Astarion in to Gandrel, thus making him leave the party permanently.
 
@@ -374,7 +374,7 @@ Astarion can also become a vampire spawn leader alone and without the player cha
 
 #### Life as a vampire lord
 
-If allowed to complete the ritual, Astarion takes over [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) as his own and becomes an ascended vampire lord, rising in status and power in Baldur's Gate. When spoken to at the Reunion Party, Astarion brags about his rising status as the city's "puppet-master" and generally looks down upon the player character. He can be challenged on his new behaviour and compared to Cazador, but Astarion brushes off these comments.
+If allowed to complete the ritual, Astarion takes over [Szarr Palace](../locations/szarr-palace.md) as his own and becomes an ascended vampire lord, rising in status and power in Baldur's Gate. When spoken to at the Reunion Party, Astarion brags about his rising status as the city's "puppet-master" and generally looks down upon the player character. He can be challenged on his new behaviour and compared to Cazador, but Astarion brushes off these comments.
 
 If romanced and turned into a vampire spawn, Astarion asks the player character to talk with the other companions at the Reunion Party, gather information, and share it with him later while he stays behind and drinks wine. Then, turning into a bat, he laments that he has not heard any interesting gossip. He is surprised to hear the others are somehow succeeding in life without his supervision, but is uninterested in engaging in conversation with them himself. If romanced as a [mind flayer](https://bg3.wiki/wiki/Full-illithid), the player character is simply an ally to Astarion, as they cannot be turned into a spawn (though his Reunion Party dialogue remains the same as if they were one). If origin Karlach romanced Astarion, she cannot be turned into a vampire spawn because of her engine running hot, and he breaks up with her during their next long rest after the ritual.
 
@@ -397,11 +397,11 @@ However, if Astarion reconciled with the Gur they join forces against Cazador an
 
 *If Cazador is defeated and Astarion does not complete the Rite of Profane Ascension:*
 
-- Aid of [Ulma](https://bg3.wiki/wiki/Ulma) and the [Gur](https://bg3.wiki/wiki/Gur) for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- Aid of [Ulma](https://bg3.wiki/wiki/Ulma) and the [Gur](https://bg3.wiki/wiki/Gur) for [Gather Your Allies](../quests/gather-your-allies-quest.md)
 
 *If Cazador is defeated and Astarion completes the Rite of Profane Ascension:*
 
-- Aid of Astarion's servants of the night for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- Aid of Astarion's servants of the night for [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - Astarion gains the passive feature [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant), which grants the actions [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) and [Misty Escape (Vampire Ascendant)](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant)) and an additional 1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to weapon and unarmed attacks.
 
 ## Interactions & scenes
@@ -512,7 +512,7 @@ As a companion, Astarion has unique dialogue interactions and cutscenes availabl
 
 ### Unique interactions
 
-Either as an [origin](https://bg3.wiki/wiki/Origin), or in the party as a [companion](https://bg3.wiki/wiki/Companion), Astarion has unique interactions and special dialogue with the following characters, listed by the act in which they are first encountered:
+Either as an [origin](https://bg3.wiki/wiki/Origin), or in the party as a [companion](../characters/companions.md), Astarion has unique interactions and special dialogue with the following characters, listed by the act in which they are first encountered:
 
 #### Act One
 
@@ -530,7 +530,7 @@ Either as an [origin](https://bg3.wiki/wiki/Origin), or in the party as a [compa
 #### Act Three
 
 - [Aurelia](https://bg3.wiki/wiki/Aurelia)
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Cazador Szarr](cazador-szarr.md)
 - [Chessa](https://bg3.wiki/wiki/Chessa)
 - [Dalyria](https://bg3.wiki/wiki/Dalyria)
 - [Leon](https://bg3.wiki/wiki/Leon)
@@ -631,7 +631,7 @@ If Astarion is killed, then he has the same loot as his starting equipment excep
 10. ↑ If [Gale](https://bg3.wiki/wiki/Gale) is chosen as [origin](https://bg3.wiki/wiki/Origin), Astarion describes Gale's blood as tasting like bile, and the option for Astarion to drink the player character's blood does not appear. However, Astarion can still bite an [Origin](https://bg3.wiki/wiki/Origin) Gale during his first romance scene.
 11. ↑ If Astarion is [disguised](../spells/level-1/disguise-self.md) when the conversation with [Raphael](https://bg3.wiki/wiki/Raphael) begins at the Last Light Inn, Raphael does not speak with him.
 12. ↑ If Astarion is [disguised](../spells/level-1/disguise-self.md) when the conversation with [Raphael](https://bg3.wiki/wiki/Raphael) begins at the Grand Mausoleum, Raphael does not speak with him or extend the offer to interpret his scars *unless* Astarion is the only one speaking with him *and* all other active party members are far enough away to not be brought into the conversation cutscene when it begins.
-13. ↑ If a party member is wielding [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander) when the encounter with spawn Dalyria and spawn Petras begins, it causes them to vanish, cancelling the cutscene.
+13. ↑ If a party member is wielding [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) when the encounter with spawn Dalyria and spawn Petras begins, it causes them to vanish, cancelling the cutscene.
 14. ↑ Carrying Zombie Astarion back to camp and casting [Revivify](../spells/level-3/revivify.md) on him turns him into a camp follower with the same tent and idle animations as his living self; however, he can no longer be spoken with or re-recruited, and does not appear in the Epilogue.
 15. ↑ Dialogue file: [Companions/Astarion_Dead](https://dialog.moxifer.com/dialog/Companions/Astarion_Dead.html)
 16. ↑ Astarion is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards

@@ -118,7 +118,7 @@ Aberration
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Tentacles** are [aberration](https://bg3.wiki/wiki/Aberration) [creatures](../core-rules/creatures.md) encountered in [Act Three](https://bg3.wiki/wiki/Act_Three). They are found [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), lurking in the grey matter to ambush characters who dare to reach the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus_(Entity)).
+**Tentacles** are [aberration](https://bg3.wiki/wiki/Aberration) [creatures](../core-rules/creatures.md) encountered in [Act Three](https://bg3.wiki/wiki/Act_Three). They are found [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), lurking in the grey matter to ambush characters who dare to reach the [Crown of Karsus](../items/other/crown-of-karsus.md).
 
 ## Involvement
 

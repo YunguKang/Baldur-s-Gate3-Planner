@@ -291,7 +291,7 @@ Female
 
 `DEN_Refugee`
 
-**Alfira** is a tiefling [bard](../classes/bard.md) and a [Temporary Companion](https://bg3.wiki/wiki/Temporary_Companion) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*.[1] She is at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) on a cliff overlooking the ritual, trying to compose a song.
+**Alfira** is a tiefling [bard](../classes/bard.md) and a [Temporary Companion](https://bg3.wiki/wiki/Temporary_Companion) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*.[1] She is at the [Emerald Grove](../locations/emerald-grove.md) on a cliff overlooking the ritual, trying to compose a song.
 
 > “ Dance upon the stars tonight... Smile and pain will fade away... Words of mine will turn to ash... When you call the last light down... „
 
@@ -307,7 +307,7 @@ Alfira is part of the group of [tiefling refugees](https://bg3.wiki/wiki/Tieflin
 
 ### Act One
 
-Alfira is on the hill overlooking the druidic shrine circle at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). She is frustrated over a lack of progress in composing a song for her recently deceased teacher, Lihala. A party member can choose to help by inspiring her.
+Alfira is on the hill overlooking the druidic shrine circle at the [Emerald Grove](../locations/emerald-grove.md). She is frustrated over a lack of progress in composing a song for her recently deceased teacher, Lihala. A party member can choose to help by inspiring her.
 
 #### Performing together
 
@@ -364,7 +364,7 @@ In this case, when the long rest is completed and Alfira survives the night, she
 
 ### Act Two
 
-In [Act Two](https://bg3.wiki/wiki/Act_Two), Alfira is inside the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) sitting by the fire at X: -66 Y: 142. If spoken to, she recounts being ambushed by cultists of the [Absolute](https://bg3.wiki/wiki/Absolute) and that some of the tieflings were taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). This starts the [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings) quest. Giving a hopeful response awards the [A Smile Better Suits...](../backgrounds/folk-hero.md) inspiration ([Folk Hero](../backgrounds/folk-hero.md) background). If Lakrissa is saved along with the other tieflings, Alfira rewards the [Potent Robe](https://bg3.wiki/wiki/Potent_Robe) and other loot to the party.
+In [Act Two](https://bg3.wiki/wiki/Act_Two), Alfira is inside the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) sitting by the fire at X: -66 Y: 142. If spoken to, she recounts being ambushed by cultists of the [Absolute](../unsorted/absolute.md) and that some of the tieflings were taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). This starts the [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings) quest. Giving a hopeful response awards the [A Smile Better Suits...](../backgrounds/folk-hero.md) inspiration ([Folk Hero](../backgrounds/folk-hero.md) background). If Lakrissa is saved along with the other tieflings, Alfira rewards the [Potent Robe](https://bg3.wiki/wiki/Potent_Robe) and other loot to the party.
 
 If she survives to the end of Act Two, Alfira moves to Moonrise Towers. A conversation reveals that she wants to use her music to help calm the tiefling children in the room with her. If the active character is a Bard, they can speak with her again to gain the [Improved Bardic Inspiration (class action)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) class action; it is not necessary to perform the song.
 
@@ -413,7 +413,7 @@ Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](.
 ## Related items
 
 - [Alfira's Lute](https://bg3.wiki/wiki/Alfira's_Lute) looted from Alfira or gifted by [Ripper](https://bg3.wiki/wiki/Ripper) during the [goblin celebration](https://bg3.wiki/wiki/Goblin_Celebration)
-- [Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute) looted / given while playing music with Alfira in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- [Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute) looted / given while playing music with Alfira in the [Druid Grove](../locations/emerald-grove.md)
 - [Potent Robe](https://bg3.wiki/wiki/Potent_Robe) reward for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
 
 ## Related literature
@@ -468,7 +468,7 @@ Alfira can be met on the roof of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfs
 
 ## Notes and references
 
-1. ↑ Alfira can be recruited as a temporary companion. However, she is only recruitable if the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) is chosen as [origin](https://bg3.wiki/wiki/Origin) and there is room for her in the active party – see [Notes for Patch 7](https://baldursgate3.game/news/patch-7-now-live_121/). Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character. Known limitations include: • Not having the [Dip](../features/actions/dip.md), [Help](../features/actions/help.md), or [Hide](../features/actions/hide.md) [actions](../core-rules/actions.md) (cannot use [Stealth](../core-rules/skills/stealth.md) or [Pickpocket](https://bg3.wiki/wiki/Pickpocket))<br>• Reduced hit point increases<br>• Lacking Bard spells<br>• Having a much higher Intelligence than Charisma<br>• When Alfira joins the party, she has the Tiefling race applied to her a second time, granting her an 18 m (60 ft) [movement speed](https://bg3.wiki/wiki/Movement_speed).<br>• Alfira has also some dialogue lines related to being added or dismissed from the active party.<br>• Alfira's *CharacterVisualResource* is named `S_DEN_Bard_4a405fba-3000-4c63-97e5-a8001ebb883c` with a UUID of `1ab11041-a5b8-7f62-ced5-a6bc1179c0e3`
+1. ↑ Alfira can be recruited as a temporary companion. However, she is only recruitable if the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [origin](https://bg3.wiki/wiki/Origin) and there is room for her in the active party – see [Notes for Patch 7](https://baldursgate3.game/news/patch-7-now-live_121/). Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character. Known limitations include: • Not having the [Dip](../features/actions/dip.md), [Help](../features/actions/help.md), or [Hide](../features/actions/hide.md) [actions](../core-rules/actions.md) (cannot use [Stealth](../core-rules/skills/stealth.md) or [Pickpocket](https://bg3.wiki/wiki/Pickpocket))<br>• Reduced hit point increases<br>• Lacking Bard spells<br>• Having a much higher Intelligence than Charisma<br>• When Alfira joins the party, she has the Tiefling race applied to her a second time, granting her an 18 m (60 ft) [movement speed](https://bg3.wiki/wiki/Movement_speed).<br>• Alfira has also some dialogue lines related to being added or dismissed from the active party.<br>• Alfira's *CharacterVisualResource* is named `S_DEN_Bard_4a405fba-3000-4c63-97e5-a8001ebb883c` with a UUID of `1ab11041-a5b8-7f62-ced5-a6bc1179c0e3`
 2. ↑ 2.0 2.1 Dialogue file: [Act1/DEN/DEN_TieflingBard_Bard](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_TieflingBard_Bard.html)
 3. ↑ Dialogue file: [Act1/DEN/DEN_SpeakWithDead/DEN_TieflingBard_Dead](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_SpeakWithDead/DEN_TieflingBard_Dead.html)
 4. ↑ 4.0 4.1 4.2 Dialogue file: [Act3/LowerCity/LOW_Elfsong_AD_Lakrissa_Alfira](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Elfsong_AD_Lakrissa_Alfira.html)

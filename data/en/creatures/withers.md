@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Role
 
-[Camp follower](https://bg3.wiki/wiki/Camp_follower)
+[Camp follower](../characters/camp-followers.md)
 
 ### Faction
 
@@ -109,7 +109,7 @@ wiki_categories:
 
 `GLO_Jergal`
 
-**Withers** is a mysterious [Undead](https://bg3.wiki/wiki/Undead) entity who joins the party on their adventures as a [Camp Follower](https://bg3.wiki/wiki/Camp_Follower). He calls himself *"a scribe, a seneschal - a keeper of records"*.[1] He offers [resurrection](../spells/level-3/revivify.md) and [Hireling](https://bg3.wiki/wiki/Hireling) services to the party, and also allows respeccing[2] of characters.
+**Withers** is a mysterious [Undead](https://bg3.wiki/wiki/Undead) entity who joins the party on their adventures as a [Camp Follower](../characters/camp-followers.md). He calls himself *"a scribe, a seneschal - a keeper of records"*.[1] He offers [resurrection](../spells/level-3/revivify.md) and [Hireling](https://bg3.wiki/wiki/Hireling) services to the party, and also allows respeccing[2] of characters.
 
 > “ What is the worth of a single mortal's life? „
 
@@ -119,13 +119,13 @@ wiki_categories:
 
 ### Background
 
-Withers[3][4] is a camp companion who offers his various services to the party. Secretive, but wise and ever helpful, he can be found in the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) in [Act 1](../unsorted/act-one.md) and remains with the party throughout the game. If asked to leave or who he is, he declines to do so.
+Withers[3][4] is a camp companion who offers his various services to the party. Secretive, but wise and ever helpful, he can be found in the [Dank Crypt](../locations/overgrown-ruins.md) in [Act 1](../unsorted/act-one.md) and remains with the party throughout the game. If asked to leave or who he is, he declines to do so.
 
 ### Gameplay
 
 - Withers is an [Undead](https://bg3.wiki/wiki/Undead) creature encountered in Act 1 who remains with the party throughout the game.
 - He cannot be damaged or killed; he can be [stolen](https://bg3.wiki/wiki/Sleight_of_hand) from and does not react in any way if caught doing so.
-- He is the only means of changing [class](https://bg3.wiki/wiki/Class) and rearranging [ability scores](../core-rules/abilities.md) in the game.
+- He is the only means of changing [class](../classes/classes.md) and rearranging [ability scores](../core-rules/abilities.md) in the game.
 
 ### Appearance
 
@@ -133,7 +133,7 @@ Withers has pale-brown, desiccated skin splotched with red spots. Strikingly, he
 
 ### Personality
 
-Although he may seem cryptic at times, Withers appears genuinely invested in the party's success against the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute). He offers his services to aid them, as well as information and guidance, though often vague. He is not intentionally rude, but usually very forthright when spoken to, especially when it comes to gods and divinity, yet he remains mysterious about his past. He respects those with the courage to stand up to fate and take destiny into their own hands, such as the [Dark Urge](../characters/the-dark-urge-origin.md) if they reject [Bhaal](https://bg3.wiki/wiki/Bhaal) for good.
+Although he may seem cryptic at times, Withers appears genuinely invested in the party's success against the [Cult of the Absolute](../unsorted/absolute.md). He offers his services to aid them, as well as information and guidance, though often vague. He is not intentionally rude, but usually very forthright when spoken to, especially when it comes to gods and divinity, yet he remains mysterious about his past. He respects those with the courage to stand up to fate and take destiny into their own hands, such as the [Dark Urge](../characters/the-dark-urge-origin.md) if they reject [Bhaal](https://bg3.wiki/wiki/Bhaal) for good.
 
 At times, he also shows a rare kindness, as with [Arabella](https://bg3.wiki/wiki/Arabella), should she join the party as a camp follower. Withers comforts her after she finds out her parents are dead and guides her on her journey of understanding the Weave. He also organises the gathering during the epilogue of the game simply for the enjoyment of the companions, and even rescues [Milil](https://bg3.wiki/wiki/Milil) from the Fugue Plane, where he was trapped, seemingly just to provide music and entertainment. Furthermore, he seems to enjoy more mundane activities, as evidenced by his multiple luncheons with [Tara](https://bg3.wiki/wiki/Tara) and [Gale's](https://bg3.wiki/wiki/Gale) mother after the events of the game.
 
@@ -164,9 +164,9 @@ Though never explicitly stated in-game, it is *heavily* implied that Withers is 
 
 ### Act One
 
-Withers is first encountered in the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) – an ancient temple of Jergal. He is resting inside a sarcophagus within a hidden room. If released from it by the party, he asks the one who does so a cryptic question and then leaves. The [Dark Urge](../characters/the-dark-urge-origin.md) is granted the [Unfamiliar Familiarity](../backgrounds/haunted-one.md) inspiration.
+Withers is first encountered in the [Dank Crypt](../locations/overgrown-ruins.md) – an ancient temple of Jergal. He is resting inside a sarcophagus within a hidden room. If released from it by the party, he asks the one who does so a cryptic question and then leaves. The [Dark Urge](../characters/the-dark-urge-origin.md) is granted the [Unfamiliar Familiarity](../backgrounds/haunted-one.md) inspiration.
 
-Later, Withers appears at the [campsite](../locations/campsite.md) and joins as a [camp follower](https://bg3.wiki/wiki/Camp_Follower). If the courtyard of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) is reached, or the story has progressed to a certain point[*verify*] without meeting Withers in the crypt, he nevertheless still appears at camp. If Withers arrives at camp in this way, the party can still visit the crypt and complete [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins), but his sarcophagus is then empty. This is the case even if the party have not been to camp since meeting the criteria for Withers to move there.
+Later, Withers appears at the [campsite](../locations/campsite.md) and joins as a [camp follower](../characters/camp-followers.md). If the courtyard of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) is reached, or the story has progressed to a certain point[*verify*] without meeting Withers in the crypt, he nevertheless still appears at camp. If Withers arrives at camp in this way, the party can still visit the crypt and complete [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins), but his sarcophagus is then empty. This is the case even if the party have not been to camp since meeting the criteria for Withers to move there.
 
 ### Act Two
 
@@ -176,7 +176,7 @@ Withers moves to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) after 
 
 If the [Dark Urge](../characters/the-dark-urge-origin.md) refuses to become the Chosen of [Bhaal](https://bg3.wiki/wiki/Bhaal) after killing [Orin](https://bg3.wiki/wiki/Orin), Bhaal kills the Dark Urge.[10][11] However, almost immediately after their final moment, Withers appears and invests a portion of his divine essence into the player character, returning them to life. He explains that Bhaal could only destroy the part of them he knew, the violence and brutality that he himself had imparted on them; he could not destroy the new self the player character had become by resisting their Dark Urge. He then pronounces them redeemed and free of Bhaal's influence.
 
-Withers moves to join allies and companions gathered in [High Hall](https://bg3.wiki/wiki/High_Hall) for the final battle against the [Netherbrain](https://bg3.wiki/wiki/Netherbrain). He offers his services as always,[12] and has some words of encouragement for the fight ahead. He also reassures the gathered allies that the Mind Flayer (either the player character, [Karlach](karlach.md), [Orpheus](https://bg3.wiki/wiki/Orpheus) or [The Emperor](https://bg3.wiki/wiki/The_Emperor)) accompanying the party is on their side.
+Withers moves to join allies and companions gathered in [High Hall](https://bg3.wiki/wiki/High_Hall) for the final battle against the [Netherbrain](https://bg3.wiki/wiki/Netherbrain). He offers his services as always,[12] and has some words of encouragement for the fight ahead. He also reassures the gathered allies that the Mind Flayer (either the player character, [Karlach](karlach.md), [Orpheus](https://bg3.wiki/wiki/Orpheus) or [The Emperor](the-emperor.md)) accompanying the party is on their side.
 
 ### Epilogue
 
@@ -238,6 +238,6 @@ Withers cannot be killed or looted.*[See: Bugs]*
 
 - Respeccing a character back to their same class(es) and level restores most depleted [resources](../core-rules/resources.md), such as [spell slots](../spells/spells.md), [Luck Points](https://bg3.wiki/wiki/Luck_Point), and [War Priest Charges](https://bg3.wiki/wiki/War_Priest_Charge). This can be done as often as desired, as long as one has the gold to pay for it.
   - Restoring [Bardic Inspirations](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) or [War Priest Charges](https://bg3.wiki/wiki/War_Priest_Charge) requires the character to start as a class other than bard or cleric before returning to that class to restore them.
-- As of Hotfix 21, there is a bug where Withers can be killed in camp during Act Three by a [partial-illithid](https://bg3.wiki/wiki/Partial-illithid) character, via repeatedly using an [Intelligence](../core-rules/abilities/intelligence.md)-based [spell](https://bg3.wiki/wiki/Spell) to trigger [Ability Drain](https://bg3.wiki/wiki/Ability_Drain), bringing Withers' Intelligence to 1, and then using [Absorb Intellect](https://bg3.wiki/wiki/Absorb_Intellect). If killed via this exploit, Withers only drops a regular [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff).
+- As of Hotfix 21, there is a bug where Withers can be killed in camp during Act Three by a [partial-illithid](https://bg3.wiki/wiki/Partial-illithid) character, via repeatedly using an [Intelligence](../core-rules/abilities/intelligence.md)-based [spell](https://bg3.wiki/wiki/Spell) to trigger [Ability Drain](https://bg3.wiki/wiki/Ability_Drain), bringing Withers' Intelligence to 1, and then using [Absorb Intellect](https://bg3.wiki/wiki/Absorb_Intellect). If killed via this exploit, Withers only drops a regular [Quarterstaff](../equipment/weapons/quarterstaff.md).
 - If Withers is moved from Moonrise Towers to another waypoint[*verify*] using [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon) (see notes on that page), he permanently disappears from camp. If [The Dark Urge](../characters/the-dark-urge-origin.md) is in the party and rejects Bhaal, Withers will still appear in the Temple of Bhaal to resurrect them. This clears the bug, and Withers returns to camp. If the Dark Urge resurrection scene is not triggered, effects on Withers' appearance at [High Hall](https://bg3.wiki/wiki/High_Hall) and the [epilogue](https://bg3.wiki/wiki/Epilogue) are unknown.
 - Certain hostile actions against Withers, if witnessed, can turn the camp hostile. [Us](https://bg3.wiki/wiki/Us) using Devour Intellect on Withers is one such example.
