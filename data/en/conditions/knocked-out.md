@@ -27,7 +27,7 @@ uids:
 
 **Knocked Out**
 
-- The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](../core-rules/resources.md), [bonus actions](https://bg3.wiki/wiki/Bonus_Action) or [reactions](https://bg3.wiki/wiki/Reaction).
+- The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](https://bg3.wiki/wiki/Reaction).
 
 ## Technical details
 
@@ -55,5 +55,5 @@ KNOCKED_OUT_PLAYERINFO
 
 | Condition | Effects |
 |---|---|
-| Knocked Out | • The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](../core-rules/resources.md), [bonus actions](https://bg3.wiki/wiki/Bonus_Action) or [reactions](https://bg3.wiki/wiki/Reaction). |
-| [Knocked Out](https://bg3.wiki/wiki/Knocked_Out_(Temporary)) | • The affected entity which was [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](../core-rules/resources.md), [bonus actions](https://bg3.wiki/wiki/Bonus_Action) or [reactions](https://bg3.wiki/wiki/Reaction).<br>• The affected entity regains consciousness after a [Long Rest](../core-rules/resting.md). |
+| Knocked Out | • The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](https://bg3.wiki/wiki/Reaction). |
+| [Knocked Out](https://bg3.wiki/wiki/Knocked_Out_(Temporary)) | • The affected entity which was [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) before cannot [move](https://bg3.wiki/wiki/Movement_Speed) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](https://bg3.wiki/wiki/Reaction).<br>• The affected entity regains consciousness after a [Long Rest](../core-rules/resting.md). |

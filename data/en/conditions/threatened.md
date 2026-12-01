@@ -27,7 +27,7 @@ uids:
 
 **Threatened**
 
-- An enemy is close. Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on ranged [Attack Rolls](../core-rules/attacks.md).
+- An enemy is close. Has [Disadvantage](../core-rules/advantage.md) on ranged [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -47,7 +47,7 @@ UID
 
 ## Notes
 
-- A creature's melee range can be affected by the [reach](https://bg3.wiki/wiki/Extra_reach) of its melee weapon.
+- A creature's melee range can be affected by the [reach](../unsorted/extra-reach.md) of its melee weapon.
 - The condition itself has no effect on attacks against the threatening enemy; the disadvantage only applies to ranged attacks against other creatures. If multiple enemies are in threatening range, then the Threatened creature will have disadvantage on ranged attacks against all creatures.
 - However, there is also a separate source of disadvantage ("Target is too close") when making a ranged attack from within 3 m (10 ft) of a target, meaning most creatures will have disadvantage on ranged attacks against a threatening creature.
   - This can be removed by [Crossbow Expert: Point-Blank](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank), making it possible to make crossbow attacks without disadvantage against an enemy at close range. This does not work, however, if one is Threatened by multiple creatures.

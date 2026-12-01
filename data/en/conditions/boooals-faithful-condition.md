@@ -25,7 +25,7 @@ uids:
 
 **BOOOAL's Faithful**
 
-- Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- Chance to apply [Bleeding](bleeding.md) to targets.
 
 ## Technical details
 
@@ -47,4 +47,4 @@ Chance to apply Bleeding to targets.
 
 ## Brief preview
 
-Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+Chance to apply [Bleeding](bleeding.md) to targets.

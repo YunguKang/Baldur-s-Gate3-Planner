@@ -26,7 +26,7 @@ uids:
 **Heavily Encumbered**
 
 - Carrying far too much weight.
-- [Movement Speed](../core-rules/resources.md) heavily reduced, and you can no longer climb or [Jump](../features/actions/jump.md). You also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Movement Speed](../core-rules/resources.md) heavily reduced, and you can no longer climb or [Jump](../features/actions/jump.md). You also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
 
 ## Technical details
 
@@ -64,4 +64,4 @@ ENCUMBERED
 | Condition | Effects |
 |---|---|
 | [Encumbered](encumbered.md) | • Carrying too much weight.<br>• [Movement Speed](../core-rules/resources.md) is reduced, and [Jump](../features/actions/jump.md) distance is halved. |
-| Heavily Encumbered | • Carrying far too much weight.<br>• [Movement Speed](../core-rules/resources.md) heavily reduced, and you can no longer climb or [Jump](../features/actions/jump.md). You also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| Heavily Encumbered | • Carrying far too much weight.<br>• [Movement Speed](../core-rules/resources.md) heavily reduced, and you can no longer climb or [Jump](../features/actions/jump.md). You also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |

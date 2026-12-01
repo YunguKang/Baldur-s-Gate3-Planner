@@ -74,6 +74,6 @@ DIFFICULT_TERRAIN
 | [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
 | [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
 | [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
+| [Difficult Terrain: Vines](difficult-terrain-vines.md) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
 | [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
 | [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered. |

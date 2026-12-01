@@ -23,7 +23,7 @@ uids:
 
 # Burning
 
-> Not to be confused with [Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning) and [Burning (Orthonic)](https://bg3.wiki/wiki/Burning_(Orthonic))
+> Not to be confused with [Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning) and [Burning (Orthonic)](burning-orthonic.md)
 
 **Burning**
 
@@ -96,7 +96,7 @@ BURNING
 | Condition | Effects |
 |---|---|
 | Burning | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
-| [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
+| [Burning](burning-orthonic.md) | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
 | [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely) | • Takes 1d10 [Fire](../unsorted/fire.md) damage per turn. |
 | [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. |
 | [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../unsorted/fire.md) damage per turn. |

@@ -73,7 +73,7 @@ This can make it challenging and counter-intuitive to successfully surprise a gr
   6. For [Ambushing](https://bg3.wiki/wiki/Ambushing) enemies, every type of attack, even grenades, work, as long as enemies have not spotted the party. This is true even if having failed the [Perception](../core-rules/skills/perception.md) check and attack the currently empty location where the enemy will turn out to be.
 6. Once the enemy is surprised, the rest of the party can be moved into position to join the fight. They are drawn into the fight once they either enter an enemy's vision cone or attack them.
 
-If a character's Stealth is high enough then enemies sometimes fail to notice them even as their allies are being attacked and killed from a distance. This can even work with Area of Effect spells such as [Fireball](../spells/level-3/fireball.md) as long as the party member casting it remains hidden. The enemies run around in a desperate search for the party member but cannot find them. This can be accomplished with a high [Dexterity](../core-rules/abilities/dexterity.md) score, [Proficiency](../core-rules/proficiency.md) and [Expertise](https://bg3.wiki/wiki/Expertise) in stealth, [Advantage](../core-rules/advantage.md) in dexterity or stealth checks, and certain spells and abilities such as [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace).
+If a character's Stealth is high enough then enemies sometimes fail to notice them even as their allies are being attacked and killed from a distance. This can even work with Area of Effect spells such as [Fireball](../spells/level-3/fireball.md) as long as the party member casting it remains hidden. The enemies run around in a desperate search for the party member but cannot find them. This can be accomplished with a high [Dexterity](../core-rules/abilities/dexterity.md) score, [Proficiency](../core-rules/proficiency.md) and [Expertise](../core-rules/proficiency.md) in stealth, [Advantage](../core-rules/advantage.md) in dexterity or stealth checks, and certain spells and abilities such as [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace).
 
 ### Triggering Surprised from Invisibility
 
@@ -83,7 +83,7 @@ The most reliable way to surprise an enemy is to become Invisible and attack the
 
 ### Act 1
 
-- Sneaking into the [Overgrown Ruins Refectory](https://bg3.wiki/wiki/Overgrown_Ruins#Refectory) leaves [Andorn](https://bg3.wiki/wiki/Andorn) surprised.
+- Sneaking into the [Overgrown Ruins Refectory](../locations/overgrown-ruins.md) leaves [Andorn](https://bg3.wiki/wiki/Andorn) surprised.
 - Approaching [Nadira](https://bg3.wiki/wiki/Nadira) surprises the [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin) trying to ambush her.
 - Interacting with certain caskets in the cave inside the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary's_Cellar) causes an [Agile Guardian](https://bg3.wiki/wiki/Agile_Guardian) to burst out and surprise the party.
 - Attacking the bloated [hyenas](https://bg3.wiki/wiki/Hyena) along the [Risen Road](https://bg3.wiki/wiki/Risen_Road) leaves them surprised.

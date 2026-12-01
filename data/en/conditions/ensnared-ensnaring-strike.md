@@ -27,7 +27,7 @@ uids:
 **Ensnared**
 
 - Cannot move and takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn.
-- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](../core-rules/advantage.md).
 - Remove when [Helped](../features/actions/help.md).
 
 ## Technical details

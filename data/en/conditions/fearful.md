@@ -23,15 +23,15 @@ uids:
 
 # Fearful
 
-> Not to be confused with [Frightened (condition)](https://bg3.wiki/wiki/Frightened_(condition))
+> Not to be confused with [Frightened (condition)](frightened.md)
 
 **Fearful**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
+- Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 - It must run from the source of its fear and cannot take any additional actions.
 - Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+[Frightened](../unsorted/frightened-status-group.md)
 
 ## Technical details
 
@@ -75,12 +75,12 @@ FEARED
 
 | Condition | Effects |
 |---|---|
-| [Command: Flee](https://bg3.wiki/wiki/Command:_Flee_(condition)) | • Has to move as far away from the spellcaster by the fastest available means.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction). |
-| Fearful | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Fearful](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• Must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Fearful](https://bg3.wiki/wiki/Fearful_(Eyebite)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition)) | • Cannot move.<br>• Affected entities have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Command: Flee](https://bg3.wiki/wiki/Command:_Flee_(condition)) | • Has to move as far away from the spellcaster by the fastest available means.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](https://bg3.wiki/wiki/Reaction). |
+| Fearful | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Fearful](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence)) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• Must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Fearful](https://bg3.wiki/wiki/Fearful_(Eyebite)) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition)) | • Cannot move.<br>• Affected entities have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
 
 ## Brief preview
 
-[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect at the end of their turn.
+[Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect at the end of their turn.

@@ -41,7 +41,7 @@ uids:
 
 ## Notes
 
-- If a already [Chilled](https://bg3.wiki/wiki/Chilled) creature is made Wet, both conditions are replaced with [Frozen](https://bg3.wiki/wiki/Frozen).
+- If a already [Chilled](chilled.md) creature is made Wet, both conditions are replaced with [Frozen](https://bg3.wiki/wiki/Frozen).
 - Wet entities who are resistant to [Lightning](../unsorted/lightning.md) or [Cold](../unsorted/cold.md) damage have their resistances negated instead of becoming vulnerable.
 - Becoming wet breaks normal [invisibility](https://bg3.wiki/wiki/Invisible) immediately.
 - Wet washes off any blood and dirt that has accumulated on characters and their armour.

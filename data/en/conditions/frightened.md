@@ -23,13 +23,13 @@ uids:
 
 # Frightened
 
-> Not to be confused with [Fearful (condition)](https://bg3.wiki/wiki/Fearful_(condition))
+> Not to be confused with [Fearful (condition)](fearful.md)
 
 **Frightened**
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
+- Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+[Frightened](../unsorted/frightened-status-group.md)
 
 ## Technical details
 
@@ -47,7 +47,7 @@ UID
 
 ## Notes
 
-- [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) applies a [variant](https://bg3.wiki/wiki/Frightened_(Mortal_Reminder)_(condition)) of this condition, which loses duration on the Frightened creature's turn rather than the source of the effect's turn.
+- [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) applies a [variant](frightened-mortal-reminder.md) of this condition, which loses duration on the Frightened creature's turn rather than the source of the effect's turn.
 
 ## Sources of Frightened
 
@@ -100,6 +100,6 @@ FRIGHTENED
 
 | Condition | Effects |
 |---|---|
-| [Abjure Enemy: Frightened](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
-| [Frightened](https://bg3.wiki/wiki/Frightened_(Mortal_Reminder)) | • Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
-| Frightened | • Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Abjure Enemy: Frightened](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Frightened](frightened-mortal-reminder.md) | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| Frightened | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |

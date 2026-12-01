@@ -25,7 +25,7 @@ uids:
 **Enwebbed**
 
 - Cannot move.
-- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are rolled with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are rolled with [Disadvantage](../core-rules/advantage.md).
 
 ## Technical details
 

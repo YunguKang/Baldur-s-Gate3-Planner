@@ -75,6 +75,6 @@ SILENCED
 
 | Condition | Effects |
 |---|---|
-| [Garrotted](https://bg3.wiki/wiki/Garrotted) | • Affected entity is being strangled by a garrotte. It is [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
+| [Garrotted](garrotted.md) | • Affected entity is being strangled by a garrotte. It is [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
 | Silenced | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
 | [Singing](https://bg3.wiki/wiki/Singing) | • The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |
