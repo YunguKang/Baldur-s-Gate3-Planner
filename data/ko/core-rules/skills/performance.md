@@ -41,7 +41,7 @@ wiki_categories:
 - [취중 공연](https://bg3.wiki/wiki/Drunken_Performance)
 - [전쟁과 노래의 훈련](https://bg3.wiki/wiki/Training_in_War_and_Song)
 
-**배우** [재주](https://bg3.wiki/wiki/Feat)를 선택한 캐릭터는 **공연**과 [기만](deception.md)에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)을 얻는다.
+**배우** [재주](https://bg3.wiki/wiki/Feat)를 선택한 캐릭터는 **공연**과 [기만](deception.md)에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 
@@ -51,7 +51,7 @@ wiki_categories:
   - 관객 2-3명: 난이도 12,
   - 관객 4-5명: 난이도 15,
   - 관객 6-7명: 난이도 18,
-  - 관객 8+명: 난이도 20
+  - 관객 8명 이상: 난이도 20
 
 ## 보너스와 페널티를 주는 방법
 
@@ -68,7 +68,7 @@ wiki_categories:
 
 | 이름 | 보너스 또는<br> 페널티 | 비고 |
 |---|---|---|
-| [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) | Advantage | All Charisma ability checks in dialogue ([beast](https://bg3.wiki/wiki/Beast) only) |
+| [동물 친화](https://bg3.wiki/wiki/Animal_Friendship) | 이점 | 대화 중 모든 매력 능력 판정 ([야수](https://bg3.wiki/wiki/Beast) 한정) |
 | [비전 사격: 현혹의 화살](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 매력](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma) | 숙련 |  |
@@ -81,7 +81,7 @@ wiki_categories:
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
 | [야수 지배](https://bg3.wiki/wiki/Dominate_Beast) | 이점 | 대화 중 모든 매력 능력 판정 (야수 한정) |
-| [Dominate Person](https://bg3.wiki/wiki/Dominate_Person) | Advantage | All Charisma ability checks in dialogue ([humanoid](https://bg3.wiki/wiki/Humanoid) only) |
+| [인간형 지배](https://bg3.wiki/wiki/Dominate_Person) | 이점 | 대화 중 모든 매력 능력 판정 ([인간형](https://bg3.wiki/wiki/Humanoid) 한정) |
 | [독수리의 위엄](https://bg3.wiki/wiki/Eagle's_Splendour) | 이점 | 모든 매력 능력 판정 |
 | [요정의 존재감: 현혹](https://bg3.wiki/wiki/Fey_Presence:_Beguiling) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [친구](https://bg3.wiki/wiki/Friends) | 이점 | 대화 중 모든 매력 능력 판정 |

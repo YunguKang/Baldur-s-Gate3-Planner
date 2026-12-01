@@ -46,7 +46,7 @@ wiki_categories:
 
 - [하프오크](../../races/half-orc.md)
 
-[일리시드 능력](../../features/illithid-powers/illithid-powers.md) [일리시드 전문화](../../features/illithid-powers/illithid-expertise.md)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](../abilities.md) 중 하나에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)을 얻는다.
+[일리시드 능력](../../features/illithid-powers/illithid-powers.md) [일리시드 전문화](../../features/illithid-powers/illithid-expertise.md)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](../abilities.md) 중 하나에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 
@@ -60,7 +60,7 @@ wiki_categories:
 |---|---|---|
 | [절대적 확신의 목걸이](https://bg3.wiki/wiki/Absolute_Confidence_Amulet) | -1 |  |
 | [뼈가시 투구](https://bg3.wiki/wiki/Bonespike_Helmet) | +2 |  |
-| [Champion's Chain](https://bg3.wiki/wiki/Champion's_Chain) | +2 | To an ally for 10 turns (via [Tyrant Tongue](https://bg3.wiki/wiki/Tyrant_Tongue)) |
+| [용사의 사슬](https://bg3.wiki/wiki/Champion's_Chain) | +2 | 아군 하나에게 10턴 동안 ([폭군의 혀](https://bg3.wiki/wiki/Tyrant_Tongue) 사용) |
 | [암흑 심판관 가면](https://bg3.wiki/wiki/Dark_Justiciar_Mask) | +1 |  |
 | [드래곤본의 기량 영약: 산성](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)<br> [드래곤본의 기량 영약: 화염](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)<br> [드래곤본의 기량 영약: 냉기](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)<br> [드래곤본의 기량 영약: 번개](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)<br> [드래곤본의 기량 영약: 독](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison) | 이점 | 협박/설득 기술 판정 |
 | [하플링의 행운 영약](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | 이점 | 모든 능력 판정 |
@@ -70,7 +70,7 @@ wiki_categories:
 
 | 이름 | 보너스 또는<br> 페널티 | 비고 |
 |---|---|---|
-| [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) | Advantage | All Charisma ability checks in dialogue ([beast](https://bg3.wiki/wiki/Beast) only) |
+| [동물 친화](https://bg3.wiki/wiki/Animal_Friendship) | 이점 | 대화 중 모든 매력 능력 판정 ([야수](https://bg3.wiki/wiki/Beast) 한정) |
 | [비전 사격: 현혹의 화살](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 매력](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma) | 숙련 |  |
@@ -83,7 +83,7 @@ wiki_categories:
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
 | [야수 지배](https://bg3.wiki/wiki/Dominate_Beast) | 이점 | 대화 중 모든 매력 능력 판정 (야수 한정) |
-| [Dominate Person](https://bg3.wiki/wiki/Dominate_Person) | Advantage | All Charisma ability checks in dialogue ([humanoid](https://bg3.wiki/wiki/Humanoid) only) |
+| [인간형 지배](https://bg3.wiki/wiki/Dominate_Person) | 이점 | 대화 중 모든 매력 능력 판정 ([인간형](https://bg3.wiki/wiki/Humanoid) 한정) |
 | [독수리의 위엄](https://bg3.wiki/wiki/Eagle's_Splendour) | 이점 | 모든 매력 능력 판정 |
 | [요정의 존재감: 현혹](https://bg3.wiki/wiki/Fey_Presence:_Beguiling) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [친구](https://bg3.wiki/wiki/Friends) | 이점 | 대화 중 모든 매력 능력 판정 |
