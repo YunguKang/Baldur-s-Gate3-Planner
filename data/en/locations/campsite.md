@@ -86,8 +86,8 @@ The daytime version of camp is accessed whenever a party member chooses to go th
 - **Wilderness Campsite:** `WLDMAIN` – The primary campsite for the [Wilderness](https://bg3.wiki/wiki/Wilderness) region and its outdoor locations
 - **Basement Campsite:** `WLDBAS` – The campsite for basements in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) and the [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road_Toll_House)
 - **Granite Cave Campsite:** `WLDCAVGRN` – The campsite for the [Ancient Abode](overgrown-tunnel.md), [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths), [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary's_Cellar) Antechamber, and [Risen Road Cave](https://bg3.wiki/wiki/The_Risen_Road#Cave)
-- **Sandstone Cave Campsite:** `WLDCAVSND` – The campsite for the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement), [Owlbear Cave](https://bg3.wiki/wiki/Owlbear_Cave), and interior areas of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-- **Overgrown Chapel Campsite:** `WLDDUNABB` – The campsite for the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and interior areas of the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins)
+- **Sandstone Cave Campsite:** `WLDCAVSND` – The campsite for the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement), [Owlbear Cave](https://bg3.wiki/wiki/Owlbear_Cave), and interior areas of the [Emerald Grove](emerald-grove.md)
+- **Overgrown Chapel Campsite:** `WLDDUNABB` – The campsite for the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and interior areas of the [Overgrown Ruins](overgrown-ruins.md)
 
 #### Underdark
 
@@ -143,11 +143,11 @@ The presence of any of the following characters is dependent upon story choices 
 
 ### Other characters
 
-> Main article: [Camp followers](https://bg3.wiki/wiki/Camp_followers)
+> Main article: [Camp followers](../characters/camp-followers.md)
 
 - [Arabella](https://bg3.wiki/wiki/Arabella)
 - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
-- [Dame Aylin](https://bg3.wiki/wiki/Aylin)
+- [Dame Aylin](../creatures/aylin.md)
 - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
 - [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
 - [Grub](https://bg3.wiki/wiki/Grub)

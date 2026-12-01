@@ -168,7 +168,7 @@ There are several NPC vignettes placed around the armour shop and the smithy.
 
 1. ↑ This can be determined by right-clicking on the character and choosing to 'Examine' them. If Orin is disguised as Gyldro, the character is level 12 and her passive features replace those displayed in the infobox on his page.
 2. ↑ Answering Orin's question about killing someone close to them, the interacting party member must choose the line *"Perhaps. If there was no other option"*. Other possible answers to this question do not have the *"WYR_OrinsImpersonation_DescribedPerfectWeapon"* tag (dialogue file `Wyrm/WYR_OrinsImpersonation_SmithOrin`). Of all Origins, only Gale and Shadowheart have their unique formulations of this line, which give this inspiration as well. All others, including the Dark Urge, must use the said generic line.
-3. ↑ A character belonging to an Underdark race, i.e. a [Drow](../races/drow.md), [Duergar](https://bg3.wiki/wiki/Duergar) or a [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome) unmistakably recognizes them as footprints of a deep gnome.
+3. ↑ A character belonging to an Underdark race, i.e. a [Drow](../races/drow.md), [Duergar](../races/dwarf.md) or a [Deep Gnome](../races/gnome.md) unmistakably recognizes them as footprints of a deep gnome.
 4. ↑ Both these inspirations can be earned only if taking the yes/no decision in the initial dialogue with Wulbren. If the party changes their mind afterwards, they cannot earn them anymore.[*verify*]
 5. ↑ 5.0 5.1 Can only be encountered if only two of the Ironhand Gnomes in [Act One](../unsorted/act-one.md) and [Act Two](https://bg3.wiki/wiki/Act_Two) have survived.
 6. ↑ Given by Wulbren, or stolen from his desk
