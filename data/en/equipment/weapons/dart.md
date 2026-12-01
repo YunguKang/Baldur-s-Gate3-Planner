@@ -47,7 +47,7 @@ A well-used dart, its stained feathers slightly bent.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](https://bg3.wiki/wiki/Piercing)
 - **Details**
   - [Darts](https://bg3.wiki/wiki/Darts)
   - Rarity: Common

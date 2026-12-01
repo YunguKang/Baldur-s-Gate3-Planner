@@ -56,7 +56,7 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 ## Where to find
 
 - [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Rangers](../../classes/ranger.md)
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron)
 - [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto): Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
 - Worn by several enemies throughout the game
 

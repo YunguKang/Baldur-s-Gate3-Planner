@@ -59,7 +59,7 @@ Weapons can have various special properties.[2]
 | [Enchantment](https://bg3.wiki/wiki/Enchantment) (+1, +2, +3) | This weapon is magically enchanted. You also add the corresponding bonuses (+1, +2, etc.) to any attack and damage rolls made with this weapon. |
 | [Finesse](../../unsorted/finesse.md) | You use the higher of your Strength and Dexterity for attack and damage rolls. |
 | [Light](https://bg3.wiki/wiki/Light_(weapon_property)) | Can be wielded in your off-hand as a secondary weapon, if your main-hand weapon is also light. |
-| Range | Every ranged weapon has a normal range and a long range. Creatures beyond normal range but within long range can be attacked, albeit with [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Creatures outside of long range cannot be attacked. |
+| Range | Every ranged weapon has a normal range and a long range. Creatures beyond normal range but within long range can be attacked, albeit with [Disadvantage](../../core-rules/advantage.md). Creatures outside of long range cannot be attacked. |
 | [Extra Reach](../../unsorted/extra-reach.md) | A melee weapon with this property can be used to attack enemies up to 2.5 m (8 ft) away, instead of the regular 1.5 m (5 ft). |
 | Silvered | (Not implemented.) Some monsters are immune or resistant to nonmagical weapons, but susceptible to silver weapons. |
 | Special | Various special rules apply to the weapon, explained in its description. |
@@ -73,10 +73,10 @@ Weapons can have various special properties.[2]
 
 > See also: [List of simple weapons](../../lists/list-of-simple-weapons.md)
 
-Simple weapons are easy to learn and use. Every [Class](https://bg3.wiki/wiki/Class) except Druid, Wizard, and Sorcerer is proficient with all simple weapons at Level 1. Otherwise, one can obtain simple weapon proficiency by taking the appropriate [Feat](https://bg3.wiki/wiki/Feat) at Level 4. A creature's [Race](https://bg3.wiki/wiki/Race) and Class may also grant it proficiency with specific types of simple weapons; see Proficiencies granted by Race and Class below.
+Simple weapons are easy to learn and use. Every [Class](../../classes/classes.md) except Druid, Wizard, and Sorcerer is proficient with all simple weapons at Level 1. Otherwise, one can obtain simple weapon proficiency by taking the appropriate [Feat](../../feats/feats.md) at Level 4. A creature's [Race](https://bg3.wiki/wiki/Race) and Class may also grant it proficiency with specific types of simple weapons; see Proficiencies granted by Race and Class below.
 
-- **Druid:** [Club](https://bg3.wiki/wiki/Club), [Dagger](https://bg3.wiki/wiki/Dagger), [Javelin](https://bg3.wiki/wiki/Javelin), [Mace](https://bg3.wiki/wiki/Mace), [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff), [Sickle](https://bg3.wiki/wiki/Sickle), [Spear](https://bg3.wiki/wiki/Spear)
-- **Wizard, Sorcerer:** [Dagger](https://bg3.wiki/wiki/Dagger), [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff), [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- **Druid:** [Club](https://bg3.wiki/wiki/Club), [Dagger](https://bg3.wiki/wiki/Dagger), [Javelin](https://bg3.wiki/wiki/Javelin), [Mace](https://bg3.wiki/wiki/Mace), [Quarterstaff](quarterstaff.md), [Sickle](https://bg3.wiki/wiki/Sickle), [Spear](https://bg3.wiki/wiki/Spear)
+- **Wizard, Sorcerer:** [Dagger](https://bg3.wiki/wiki/Dagger), [Quarterstaff](quarterstaff.md), [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
 
 | Light | One-Handed | Versatile | Two-Handed |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Simple weapons are easy to learn and use. Every [Class](https://bg3.wiki/wiki/Cl
 
 > See also: [List of martial weapons](../../lists/list-of-martial-weapons.md)
 
-Martial weapons require extensive training to effectively use in combat. Martial [Classes](https://bg3.wiki/wiki/Class) (Barbarian, Fighter, Paladin, and Ranger) have [Proficiency](../../core-rules/proficiency.md) with all martial weapons at Level 1. Otherwise, one can obtain martial proficiency by taking the appropriate [Feat](https://bg3.wiki/wiki/Feat) at Level 4. A creature's [Race](https://bg3.wiki/wiki/Race) and Class may also grant it proficiency with specific types of martial weapons; see Proficiencies granted by Race and Class below.
+Martial weapons require extensive training to effectively use in combat. Martial [Classes](../../classes/classes.md) (Barbarian, Fighter, Paladin, and Ranger) have [Proficiency](../../core-rules/proficiency.md) with all martial weapons at Level 1. Otherwise, one can obtain martial proficiency by taking the appropriate [Feat](../../feats/feats.md) at Level 4. A creature's [Race](https://bg3.wiki/wiki/Race) and Class may also grant it proficiency with specific types of martial weapons; see Proficiencies granted by Race and Class below.
 
 | Light | One-Handed | Versatile | Two-Handed |
 |---|---|---|---|
@@ -124,7 +124,7 @@ Objects that are not actually weapons can nevertheless be used as [Improvised We
 
 ## Weapon properties table
 
-The following table summarizes all weapon types in the game and provides a quick overview of their properties. The ranges listed for ranged weapons is their normal range; they also have an extended range which exceeds this [6], but confers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to the attacker.
+The following table summarizes all weapon types in the game and provides a quick overview of their properties. The ranges listed for ranged weapons is their normal range; they also have an extended range which exceeds this [6], but confers [Disadvantage](../../core-rules/advantage.md) to the attacker.
 
 | Simple melee weapons | Simple melee weapons | Simple melee weapons | Simple melee weapons | Simple melee weapons |  |
 |---|---|---|---|---|---|
@@ -144,8 +144,8 @@ The following table summarizes all weapon types in the game and provides a quick
 | [Rapiers](https://bg3.wiki/wiki/Rapiers) | 1d8 Piercing | 1d8 Piercing | 1.5 m (5 ft) | Finesse | [Flourish](https://bg3.wiki/wiki/Flourish), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike), [Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) |
 | [Scimitars](https://bg3.wiki/wiki/Scimitars) | 1d6 Slashing | 1d6 Slashing | 1.5 m (5 ft) | Finesse, Light | [Flourish](https://bg3.wiki/wiki/Flourish), [Lacerate](https://bg3.wiki/wiki/Lacerate) |
 | [Shortswords](https://bg3.wiki/wiki/Shortswords) | 1d6 Piercing | 1d6 Piercing | 1.5 m (5 ft) | Finesse, Light | [Flourish](https://bg3.wiki/wiki/Flourish), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) |
-| [War Picks](https://bg3.wiki/wiki/War_Picks) | 1d8 Piercing | 1d8 Piercing | 1.5 m (5 ft) |  | [Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike), [Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) |
-| [Battleaxes](https://bg3.wiki/wiki/Battleaxes) | 1d8 Slashing | 1d10 Slashing | 1.5 m (5 ft) | Versatile | [Cleave](https://bg3.wiki/wiki/Cleave), [Lacerate](https://bg3.wiki/wiki/Lacerate), [Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) |
+| [War Picks](https://bg3.wiki/wiki/War_Picks) | 1d8 Piercing | 1d8 Piercing | 1.5 m (5 ft) |  | [Maiming Strike](../../features/actions/maiming-strike.md), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike), [Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) |
+| [Battleaxes](https://bg3.wiki/wiki/Battleaxes) | 1d8 Slashing | 1d10 Slashing | 1.5 m (5 ft) | Versatile | [Cleave](https://bg3.wiki/wiki/Cleave), [Lacerate](https://bg3.wiki/wiki/Lacerate), [Maiming Strike](../../features/actions/maiming-strike.md) |
 | [Longswords](https://bg3.wiki/wiki/Longswords) | 1d8 Slashing | 1d10 Slashing | 1.5 m (5 ft) | Versatile | [Lacerate](https://bg3.wiki/wiki/Lacerate), [Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike), [Rush Attack](https://bg3.wiki/wiki/Rush_Attack) |
 | [Tridents](https://bg3.wiki/wiki/Tridents) | 1d6 Piercing | 1d8 Piercing | 1.5 m (5 ft) | Versatile, Thrown | [Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike), [Rush Attack](https://bg3.wiki/wiki/Rush_Attack) |
 | [Warhammers](https://bg3.wiki/wiki/Warhammers) | 1d8 Bludgeoning | 1d10 Bludgeoning | 1.5 m (5 ft) | Versatile | [Backbreaker](https://bg3.wiki/wiki/Backbreaker), [Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash), [Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) |
@@ -287,7 +287,7 @@ List of all weapons categorized by rarity:
 
 ## Notes and references
 
-1. ↑ The Dual Wielder [feat](https://bg3.wiki/wiki/Feat) removes this limitation and also allows dual-wielding of versatile weapons, which are never light.
+1. ↑ The Dual Wielder [feat](../../feats/feats.md) removes this limitation and also allows dual-wielding of versatile weapons, which are never light.
 2. ↑ In [Early Access](https://bg3.wiki/wiki/Early_Access) there were two properties called [Heavy](../../unsorted/heavy-weapon-property.md) and Loading. These are properties in the tabletop game, but their effects were never implemented and did not make it into the final game.
 3. ↑ In most circumstances, throwing a weapon with the [Thrown](../../unsorted/thrown.md) tag only adds that weapon's [base damage](../../unsorted/thrown.md) along with the wielder's [Ability Score Modifier](../../core-rules/abilities.md) (Strength) and [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) as usual. Additional damage properties, such as [radiant](https://bg3.wiki/wiki/Radiant) damage from the [Shining Staver-of-Skulls](https://bg3.wiki/wiki/Shining_Staver-of-Skulls), are not applied.
 4. ↑ In most circumstances, throwing a weapon with the [Thrown](../../unsorted/thrown.md) tag does not add additional effects from [weapon actions](../../features/actions/weapon-actions.md).

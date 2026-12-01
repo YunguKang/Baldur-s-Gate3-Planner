@@ -45,7 +45,7 @@ Big, neat stitches line the supple leather pouch of this sling
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Dexterity modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
 - **Details**
   - [Slings](https://bg3.wiki/wiki/Slings)
   - Rarity: Common
@@ -61,7 +61,7 @@ Big, neat stitches line the supple leather pouch of this sling
 
 This weapon also grants the following:
 
-- **[Headcrack](https://bg3.wiki/wiki/Headcrack) (Action)**: Lob a small payload at the target, wounding them and possibly inflicting [Dazed](https://bg3.wiki/wiki/Dazed_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Headcrack](https://bg3.wiki/wiki/Headcrack) (Action)**: Lob a small payload at the target, wounding them and possibly inflicting [Dazed](../../conditions/dazed.md). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
 
 ## Notes
 

@@ -39,7 +39,7 @@ The tight weave of chains in this armour chimes like wind through leaves.
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](../../core-rules/skills/stealth.md) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

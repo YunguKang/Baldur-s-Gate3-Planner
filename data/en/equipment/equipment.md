@@ -76,7 +76,7 @@ Armour Class
 
 to decrease the chance of being hit by enemies. A character need not to be actively holding the equipped shield to get the AC bonus; it is enough that the shield is equipped in its melee off-hand slot; a character with a sword and shield in its melee weapon slots and a longbow in its ranged weapon slots benefits from the shield's AC bonus even while using the bow.
 
-Choosing the [Feat](https://bg3.wiki/wiki/Feat) *"Moderately Armoured"* grants Proficiency with Shields in addition to Medium Armour. However, the character must already have Light Armour Proficiency to choose this Feat.
+Choosing the [Feat](../feats/feats.md) *"Moderately Armoured"* grants Proficiency with Shields in addition to Medium Armour. However, the character must already have Light Armour Proficiency to choose this Feat.
 
 ## Other gear
 
@@ -84,7 +84,7 @@ Choosing the [Feat](https://bg3.wiki/wiki/Feat) *"Moderately Armoured"* grants P
 
 > Main article: [Headwear](other/headwear.md)
 
-Headwear includes helmets, circlets, hoods, and other equipment worn on the head. They can provide bonuses to [Skills](https://bg3.wiki/wiki/Skill) or [Ability Scores](../core-rules/abilities.md), protect against [Critical Hits](https://bg3.wiki/wiki/Critical_Hit), or grant item-specific actions such as the ability to cast a certain spell.
+Headwear includes helmets, circlets, hoods, and other equipment worn on the head. They can provide bonuses to [Skills](https://bg3.wiki/wiki/Skill) or [Ability Scores](../core-rules/abilities.md), protect against [Critical Hits](../core-rules/critical-hit.md), or grant item-specific actions such as the ability to cast a certain spell.
 
 ### Cloaks
 

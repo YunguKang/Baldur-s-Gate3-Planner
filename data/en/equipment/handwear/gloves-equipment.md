@@ -28,7 +28,7 @@ These padded vambraces balances light protection with a dextrous expression impo
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -46,7 +46,7 @@ Treated animal hide is hammered taught into these gloves, offering protection ag
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -55,4 +55,4 @@ Treated animal hide is hammered taught into these gloves, offering protection ag
 ## Where to find
 
 - In the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) area of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in a pile of discarded armour and clothing
-- In a crate at [Dammon's](https://bg3.wiki/wiki/Dammon) forge in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+- In a crate at [Dammon's](https://bg3.wiki/wiki/Dammon) forge in the [Emerald Grove](../../locations/emerald-grove.md).
