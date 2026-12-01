@@ -33,7 +33,7 @@ uids:
 
 [Action](../../core-rules/resources.md)
 
-- Revives a [Companion](https://bg3.wiki/wiki/Companion) with 1 hit point.
+- Revives a [Companion](../../characters/companions.md) with 1 hit point.
   - Range: 9 m (30 ft)
 
 ## Where to find

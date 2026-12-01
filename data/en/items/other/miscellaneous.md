@@ -110,7 +110,7 @@ Items which are not tagged as story items, but have an external effect, such as 
 
 ### Consumables
 
-Items which can be consumed, but are not considered [camp supplies](https://bg3.wiki/wiki/Camp_supplies), and unlike conventional [consumables](../consumables/consumables.md) have no clearly beneficial use.
+Items which can be consumed, but are not considered [camp supplies](../consumables/camp-supplies.md), and unlike conventional [consumables](../consumables/consumables.md) have no clearly beneficial use.
 
 - [Cup of Oil](https://bg3.wiki/wiki/Cup_of_Oil)
 - [Juicy Apple](https://bg3.wiki/wiki/Juicy_Apple)

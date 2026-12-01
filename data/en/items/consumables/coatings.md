@@ -17,7 +17,7 @@ wiki_categories:
 
 > This page is about consumable items listed as Coatings on the Alchemy tab. For a list of Potions, see [Potions](potions.md). For a list of Elixirs, see [Elixirs](elixirs.md). For a full list of liquid consumables, see [Alchemy](../../core-rules/alchemy.md).
 
-**Coatings** are [Consumables](consumables.md) that can apply a variety of effects to equipped weapons that aid in combat for a short period of time. Some coatings apply poisons to deal extra damage, while others improve hit chance, apply [Conditions](../../core-rules/conditions.md), or impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the target.
+**Coatings** are [Consumables](consumables.md) that can apply a variety of effects to equipped weapons that aid in combat for a short period of time. Some coatings apply poisons to deal extra damage, while others improve hit chance, apply [Conditions](../../core-rules/conditions.md), or impose [Disadvantage](../../core-rules/advantage.md) on the target.
 
 Coatings can be looted, bought from vendors, or crafted with the [Alchemy](../../core-rules/alchemy.md) system.
 
@@ -30,7 +30,7 @@ Coatings can be looted, bought from vendors, or crafted with the [Alchemy](../..
 - While all coatings can be thrown using the [Throw](../../features/actions/throw.md) action, only some are able to inflict the coatings effect on multiple creatures, other coatings simply have no effect if used in such a manner. Using coatings as grenades reduces the effectiveness of the coating, with the effects sometimes having lower resistance checks and both the area created and the effect itself lasting for a far shorter time, usually only 1 turn.
 - [Dipping](../../features/actions/dip.md), which also uses a Bonus Action, applies an effect which is for all intents and purposes a coating, and is mutually exclusive with other coatings. Dipping can be considered a "free" coating, as it does not require a consumable.
 - Coatings do not add flat damage increases to weapon damage. They instead inflict status effects, which deal damage at the end of the afflicted characters turn. Thus multiple applications of the same coating have no additional effect.
-  - However, the coating applied by [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother's_Revenge) (and the [Dipped in Poison](https://bg3.wiki/wiki/Dipped_in_Poison_(condition)) condition applied by dipping your weapon) results in a flat Poison damage increase; this increase takes effect on hit, and not at the end of the turn as the below poisons do.
+  - However, the coating applied by [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother's_Revenge) (and the [Dipped in Poison](../../conditions/dipped-in-poison.md) condition applied by dipping your weapon) results in a flat Poison damage increase; this increase takes effect on hit, and not at the end of the turn as the below poisons do.
 - Poison damage from toxins can be applied multiple times to same creature within the same turn, while the poison damage from Thisobald's Brewed-Up Bellyglummer cannot.
 - Most creatures immune to [Poison](https://bg3.wiki/wiki/Poison) are also immune to following coatings which do not do Poison damage: Basic Poison, Drow Poison, Crawler Mucus, Karabasan's Poison, and Malice. However, there are exceptions (bugs?). For example, Ketheric Thorm is not immune to Crawler Mucus, despite his Poison immunity.
 
@@ -46,10 +46,10 @@ Coatings can be looted, bought from vendors, or crafted with the [Alchemy](../..
 | [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan's_Poison) | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until save | 13 (CON) | 50 | 1[2] | Yes | (Not craftable) |
 | [Malice](https://bg3.wiki/wiki/Malice) | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | Until save | 15 (CON) | 90 | 9 | Yes | [Lolth's Candle](https://bg3.wiki/wiki/Lolth's_Candle) |
 | [Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy) | - | - | - | 20 | 1 | No | [Daggerroot](https://bg3.wiki/wiki/Daggerroot) |
-| [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane) | [Bane](https://bg3.wiki/wiki/Bane_(condition)) | 2 | 11 (CHA) | 40 | 6 | No | [Putrefied Tumour](https://bg3.wiki/wiki/Putrefied_Tumour) |
+| [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane) | [Bane](../../conditions/bane-condition.md) | 2 | 11 (CHA) | 40 | 6 | No | [Putrefied Tumour](https://bg3.wiki/wiki/Putrefied_Tumour) |
 | [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion) | [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion_(condition)) | 2 | - | 30 | 6 | No | [Heart-Shaped Rock](https://bg3.wiki/wiki/Heart-Shaped_Rock) |
 | [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution) | [Reduced](https://bg3.wiki/wiki/Reduced) | 2 | 11 (CON) | 30 | 1 | No | [Sylvan Stone](https://bg3.wiki/wiki/Sylvan_Stone) |
-| [Oil of Freezing](https://bg3.wiki/wiki/Oil_of_Freezing) | [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost) | 2 | - | 50 | –[3] | No | [Frost Salamander Tongue](https://bg3.wiki/wiki/Frost_Salamander_Tongue) |
+| [Oil of Freezing](https://bg3.wiki/wiki/Oil_of_Freezing) | [Encrusted with Frost](../../conditions/encrusted-with-frost.md) | 2 | - | 50 | –[3] | No | [Frost Salamander Tongue](https://bg3.wiki/wiki/Frost_Salamander_Tongue) |
 | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin) | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | 19 (CON) | 160 | 6 | Yes | [Purple Worm Gullet](https://bg3.wiki/wiki/Purple_Worm_Gullet) |
 | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin) | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | 13 (CON) | 40 | 6 | Yes | [Venomous Fang](https://bg3.wiki/wiki/Venomous_Fang) |
 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin) | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | 11 (CON) | 25 | 1 | Yes | [Bullywug Trumpet](https://bg3.wiki/wiki/Bullywug_Trumpet) |

@@ -50,10 +50,10 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 ### Act One
 
-- 1x - in a sarcophagus in the trapped room of the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) at X: -304 Y: -323
+- 1x - in a sarcophagus in the trapped room of the [Dank Crypt](../../locations/overgrown-ruins.md) at X: -304 Y: -323
 - 1x - in a sarcophagus next to the [Book of Dead Gods](https://bg3.wiki/wiki/Book_of_Dead_Gods) within the Dank Crypt at X: -324 Y: -274
 - 1x - in the sarcophagus that [Withers](../../creatures/withers.md) emerges from in the Dank Crypt at X: -290 Y: -235
-- 1x - carried by [Nadira](https://bg3.wiki/wiki/Nadira) at the top of a hill in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- 1x - carried by [Nadira](https://bg3.wiki/wiki/Nadira) at the top of a hill in the [Emerald Grove](../../locations/emerald-grove.md)
 - 1x - on the balcony of the Toll House at [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) at X: 109 Y: 550
 
 ### Act Two

@@ -18,9 +18,9 @@ wiki_categories:
 
 - [Spells](../../spells/spells.md)
 - Lists of spells by level
-- • [All spells](../../spells/list-of-all-spells.md)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../../spells/list-of-all-spells.md)<br>• [Cantrips](../../spells/lists/list-of-cantrips.md)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
 - Lists of spells by school
-- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../../lists/abjuration.md)<br>• [Conjuration](../../lists/conjuration.md)<br>• [Divination](../../lists/divination.md)<br>• [Enchantment](../../lists/enchantment-school.md)<br>• [Evocation](../../lists/evocation.md)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
 - Lists of spells by class
 - • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
 - Other lists
@@ -42,7 +42,7 @@ Scrolls in Baldur's Gate 3 follow different rules from the 5th Edition Dungeons 
     - Say a character has taken 5 levels in cleric, then multiclasses and takes 1 level in rogue. In this case, the spellcasting ability of scrolls remains Wisdom, because rogue does not initially grant a spellcasting ability. If, upon reaching level 3 in rogue, the Arcane Trickster subclass is taken, then the spellcasting ability for scrolls changes to Intelligence, as Arcane Trickster grants the rogue a spellcasting ability.
       - Note that the most recent class is still determined by which class reached level 1 most recently. So if a level 5 cleric takes a level in rogue and then a level in sorcerer, their scroll spellcasting ability is Charisma. Even if they then take two more levels in rogue and become an Arcane Trickster, their spellcasting ability remains Charisma, since they reached level 1 in sorcerer more recently than in rogue.
 - **Transcribing scrolls:** A wizard who finds a scroll with a [wizard spell](https://bg3.wiki/wiki/List_of_Wizard_spells) they do not know may permanently copy (transcribe) that spell to their spellbook at a cost of 50 gp per level of the spell; this also consumes the scroll.
-  - Cost is reduced to 25 gp per spell level for spells belonging to the same school as the wizard's subclass *(see [wizard](../../classes/wizard.md) for subclass options)*. [Bladesingers](https://bg3.wiki/wiki/Bladesinging) do not get any discount.
+  - Cost is reduced to 25 gp per spell level for spells belonging to the same school as the wizard's subclass *(see [wizard](../../classes/wizard.md) for subclass options)*. [Bladesingers](../../classes/subclasses/bladesinging.md) do not get any discount.
   - In the event of a class change where a character is no longer a wizard but becomes one again later, spells previously learned from scrolls will still be memorised. As long as a character has at least one level in wizard, they can access all of their learned spells.
   - Unlike in D&D, scrolls cannot be created.
   - If a party member tries to transcribe a wizard spell scroll whose level is too high, it says their wizard level is not high enough. This is misleading, as in order to transcribe a scroll, the only requirement is that the **combined caster level** of a character's spellcasting classes is high enough to cast that spell (i.e. they must have at least one spell slot of the spell's level). A character only needs one level of wizard to transcribe any wizard spell contained on a scroll. For example, a character with *wizard 1/bard 2* has 2nd-level spell slots, and thus can transcribe the 2nd-level wizard spell [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) (although in this case they would not have been able to learn any 2nd-level spells from either class when levelling up).
@@ -264,7 +264,7 @@ Scrolls in Baldur's Gate 3 follow different rules from the 5th Edition Dungeons 
 
 - [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys)
 - [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar)
-- [Bane](https://bg3.wiki/wiki/Bane_(Spell))
+- [Bane](../../spells/level-1/bane-spell.md)
 - [Bless](https://bg3.wiki/wiki/Bless)
 - [Command](https://bg3.wiki/wiki/Command)
 - [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel)
@@ -276,7 +276,7 @@ Scrolls in Baldur's Gate 3 follow different rules from the 5th Edition Dungeons 
 - [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike)
 - [Entangle](https://bg3.wiki/wiki/Entangle)
 - [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+- [Find Familiar](../../spells/level-1/find-familiar.md)
 - [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt)
 - [Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns)
 - [Healing Word](https://bg3.wiki/wiki/Healing_Word)
@@ -344,7 +344,7 @@ Scrolls in Baldur's Gate 3 follow different rules from the 5th Edition Dungeons 
 ### Level 5
 
 - [Contagion](https://bg3.wiki/wiki/Contagion)
-- [Dispel Evil and Good](https://bg3.wiki/wiki/Dispel_Evil_and_Good)
+- [Dispel Evil and Good](../../spells/level-5/dispel-evil-and-good.md)
 - [Flame Strike](https://bg3.wiki/wiki/Flame_Strike)
 - [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
 - [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)

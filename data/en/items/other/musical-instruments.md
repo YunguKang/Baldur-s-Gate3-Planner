@@ -21,7 +21,7 @@ wiki_categories:
 
 Instruments can be played with the [Perform](https://bg3.wiki/wiki/Perform) action, utilising a [Performance](../../core-rules/skills/performance.md) check to distract and gather NPCs. A successful check can result in being tipped with gold.
 
-In order to play an instrument properly, a character must have the [musical instrument proficiency](https://bg3.wiki/wiki/Musical_instrument_proficiency), granted by taking a level in [bard](../../classes/bard.md), taking the [Performer](https://bg3.wiki/wiki/Performer_(feat)) feat, or successfully performing with [Alfira](../../creatures/alfira.md) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+In order to play an instrument properly, a character must have the [musical instrument proficiency](https://bg3.wiki/wiki/Musical_instrument_proficiency), granted by taking a level in [bard](../../classes/bard.md), taking the [Performer](https://bg3.wiki/wiki/Performer_(feat)) feat, or successfully performing with [Alfira](../../creatures/alfira.md) in the [Emerald Grove](../../locations/emerald-grove.md).
 
 If a character is proficient with musical instruments, but does not have one equipped, they can still use the Perform action by [Whistling](https://bg3.wiki/wiki/Whistle).
 

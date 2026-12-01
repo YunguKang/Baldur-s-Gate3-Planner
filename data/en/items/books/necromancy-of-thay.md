@@ -47,13 +47,13 @@ It. Is. Not. Too. Late.
 ## Usage
 
 - *Giving the book to Astarion:* +5 -5
-  - Once he has obtained the book, it cannot be transferred to another [companion](https://bg3.wiki/wiki/Companion) or the player character.
+  - Once he has obtained the book, it cannot be transferred to another [companion](../../characters/companions.md) or the player character.
 - *Destroying the book:* +1 +1 +1 -5 -5
   - The book can only be destroyed by [Radiant](https://bg3.wiki/wiki/Radiant) damage, which spawns three hostile [Shadows](https://bg3.wiki/wiki/Shadow_(creature)).
 - *Using Knock:* Using the [Knock](https://bg3.wiki/wiki/Knock) spell on the book summons one [Shadow](https://bg3.wiki/wiki/Shadow_(creature)).
 - *Reading the book for its dark secrets:* -5 -1 -1
-  - The book must be unlocked by placing the [Dark Amethyst](https://bg3.wiki/wiki/Dark_Amethyst) in its cover, after which up to three pages of the book can be turned, prompting progressively harder [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) ([DCs](https://bg3.wiki/wiki/Difficulty_Class) 10, 15, and 20).
-  - Failing one saving throw curses the reader with [Whispers of Madness](https://bg3.wiki/wiki/Whispers_of_Madness), failing a second curses the reader with [Baleful Knowledge](https://bg3.wiki/wiki/Baleful_Knowledge). Both apply [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to Wisdom checks, but while the former can be cleared by [long resting](https://bg3.wiki/wiki/Long_rest), the latter can only be cleansed by [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
+  - The book must be unlocked by placing the [Dark Amethyst](https://bg3.wiki/wiki/Dark_Amethyst) in its cover, after which up to three pages of the book can be turned, prompting progressively harder [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) ([DCs](../../core-rules/dice-rolls.md) 10, 15, and 20).
+  - Failing one saving throw curses the reader with [Whispers of Madness](https://bg3.wiki/wiki/Whispers_of_Madness), failing a second curses the reader with [Baleful Knowledge](https://bg3.wiki/wiki/Baleful_Knowledge). Both apply [Disadvantage](../../core-rules/advantage.md) to Wisdom checks, but while the former can be cleared by [long resting](https://bg3.wiki/wiki/Long_rest), the latter can only be cleansed by [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
   - Some classes and some party members have special options to modify or lower these DCs; using any of these options results in the same outcome.
     - [Bards](../../classes/bard.md) can make DC 5,10, and 15 [Performance](../../core-rules/skills/performance.md) [Checks](../../core-rules/abilities.md).
     - [Sorcerers](../../classes/sorcerer.md) can make DC 5,10, and 15 [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md).

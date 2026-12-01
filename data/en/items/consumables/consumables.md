@@ -45,19 +45,19 @@ wiki_categories:
 
 > Main article: [Elixirs](elixirs.md)
 
-**Elixirs** are consumables that grant [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) or other beneficial effects when consumed. Unlike potions, Elixirs last until a long rest.
+**Elixirs** are consumables that grant [Resistance](../../core-rules/damage.md) or other beneficial effects when consumed. Unlike potions, Elixirs last until a long rest.
 
 ## Grenades
 
 > Main article: [Grenades](grenades.md)
 
-[Grenades](https://bg3.wiki/wiki/Grenade) are consumables that can be used with the [Throw](../../features/actions/throw.md) action to create [Surfaces](https://bg3.wiki/wiki/Surface), inflict [Conditions](../../core-rules/conditions.md), or deal damage.
+[Grenades](grenades.md) are consumables that can be used with the [Throw](../../features/actions/throw.md) action to create [Surfaces](https://bg3.wiki/wiki/Surface), inflict [Conditions](../../core-rules/conditions.md), or deal damage.
 
 ## Potions
 
 > Main article: [Potions](potions.md)
 
-**Potions** are consumables that can be used to restore [Hit Points](https://bg3.wiki/wiki/Hit_Points) or grant other [Effects](https://bg3.wiki/wiki/Condition) when consumed. Some of them can also be thrown for an area effect.
+**Potions** are consumables that can be used to restore [Hit Points](https://bg3.wiki/wiki/Hit_Points) or grant other [Effects](../../core-rules/conditions.md) when consumed. Some of them can also be thrown for an area effect.
 
 ## Scrolls
 
