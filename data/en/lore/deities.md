@@ -95,7 +95,7 @@ The [Watchful Protector](https://forgottenrealms.fandom.com/wiki/Garl_Glittergol
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Gond](https://bg3.wiki/wiki/Gond)
+> Main article: [Gond](../unsorted/gond.md)
 
 The god of craft, smithing, and inventiveness. Neutral (as Gond), chaotic good (as Nebelun). Associated domain(s): Forge (as Gond), [Knowledge](../classes/subclasses/knowledge-domain.md), [Trickery](https://bg3.wiki/wiki/Trickery_Domain) (as Nebelun)
 
@@ -153,7 +153,7 @@ The dragon goddess of magic and magical creativity, chaotic neutral. Associated 
 
 ## Laduguer
 
-Available only to [Duergar](https://bg3.wiki/wiki/Duergar) [Clerics](../classes/cleric.md).
+Available only to [Duergar](../races/dwarf.md) [Clerics](../classes/cleric.md).
 
 [Laduguer](https://forgottenrealms.fandom.com/wiki/Laduguer) 'The Exile' is the tyrannical patron of the Duergar, lawful evil. Associated domain(s): Arcana, [Death](https://bg3.wiki/wiki/Death_Domain).
 
