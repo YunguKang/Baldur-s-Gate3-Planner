@@ -39,7 +39,7 @@ INDEX = CACHE / "index.jsonl"
 QUEUE_STATE = CACHE / "queue.json"
 SITEMAP_TSV = ROOT / "data" / "manifest" / "sitemap.tsv"
 REDIRECT_QUEUE = CACHE / "redirect_queue.txt"   # titles to resolve, one per line
-REDIRECTS_TSV = ROOT / "data" / "manifest" / "redirects.tsv"
+REDIRECTS_TSV = CACHE / "redirects.tsv"   # copied to data/manifest by build.py
 
 # Hub pages for the first scope (core rules + build-planner data).
 SEEDS = [

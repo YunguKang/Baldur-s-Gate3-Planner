@@ -84,6 +84,10 @@ def main() -> int:
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
+    red_cache = CACHE / "redirects.tsv"
+    if red_cache.exists():
+        (DATA / "manifest" / "redirects.tsv").write_text(
+            red_cache.read_text(encoding="utf-8"), encoding="utf-8")
     idx = load_index()
     reg = load_registry()
     used = {(r["section"], r["slug"]) for r in reg.values()}
