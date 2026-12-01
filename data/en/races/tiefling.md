@@ -31,7 +31,7 @@ Tieflings are mortals marked by infernal blood tracing back to the [Nine Hells](
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Hellish Resistance](https://bg3.wiki/wiki/Hellish_Resistance)**: Your blood protects you from flame, abyssal or otherwise. Gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](../unsorted/fire.md) damage, taking only half damage from it.
+- **[Hellish Resistance](https://bg3.wiki/wiki/Hellish_Resistance)**: Your blood protects you from flame, abyssal or otherwise. Gain [Resistance](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage, taking only half damage from it.
 
 ## Subraces
 

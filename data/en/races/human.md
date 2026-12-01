@@ -42,11 +42,11 @@ Humans are the most widespread and adaptable people of [Faerûn](https://bg3.wik
 - [Belynne Stelmane](https://bg3.wiki/wiki/Belynne_Stelmane)
 - [Beorn Wunterbrood](https://bg3.wiki/wiki/Beorn_Wunterbrood)
 - [Duke Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
-- [Elminster](https://bg3.wiki/wiki/Elminster)
+- [Elminster](../creatures/elminster.md)
 - [Gale](https://bg3.wiki/wiki/Gale)
 - [Gandrel](https://bg3.wiki/wiki/Gandrel)
 - [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
-- [Lord Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Lord Enver Gortash](../creatures/enver-gortash.md)
 - [Minsc](https://bg3.wiki/wiki/Minsc)
 - [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene)
 - [Ulma](https://bg3.wiki/wiki/Ulma)
@@ -62,7 +62,7 @@ Humans are the most widespread and adaptable people of [Faerûn](https://bg3.wik
 
 - Sound effects are completely missing from nine melee attack animation types used by Human **Body Type 4**. These animations affect usage with the following weapons:
   - Attacks with a [Javelin](https://bg3.wiki/wiki/Javelin) with and without an equipped [Shield (item)](https://bg3.wiki/wiki/Shield_(item))
-  - Attacks with a [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+  - Attacks with a [Quarterstaff](../equipment/weapons/quarterstaff.md)
   - Attacks with a [Spear](https://bg3.wiki/wiki/Spear) with and without an equipped [Shield (item)](https://bg3.wiki/wiki/Shield_(item))
   - Attacks with a [Glaive](https://bg3.wiki/wiki/Glaive), [Halberd](https://bg3.wiki/wiki/Halberd), [Pike](https://bg3.wiki/wiki/Pike), or [Trident](https://bg3.wiki/wiki/Trident)
   - All main-hand attacks with a [Slashing](https://bg3.wiki/wiki/Slashing) weapon while dual-wielding another weapon in the off-hand

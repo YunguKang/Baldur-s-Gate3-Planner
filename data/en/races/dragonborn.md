@@ -43,7 +43,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Acid Breath](https://bg3.wiki/wiki/Acid_Breath)**: Spew forth a column of acid, dealing 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Acid](https://bg3.wiki/wiki/Acid) damage.
 
 ### Blue dragonborn
 
@@ -55,7 +55,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Lightning](../unsorted/lightning.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
 
 ### Brass dragonborn
 
@@ -67,7 +67,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Fire Breath (Line)](https://bg3.wiki/wiki/Fire_Breath_(Line))**: Spew forth a column of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
 
 ### Bronze dragonborn
 
@@ -79,7 +79,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Lightning](../unsorted/lightning.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
 
 ### Copper dragonborn
 
@@ -91,7 +91,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Acid Breath](https://bg3.wiki/wiki/Acid_Breath)**: Spew forth a column of acid, dealing 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Acid](https://bg3.wiki/wiki/Acid) damage.
 
 ### Gold dragonborn
 
@@ -103,7 +103,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Fire Breath (Cone)](https://bg3.wiki/wiki/Fire_Breath_(Cone))**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
 
 ### Green dragonborn
 
@@ -115,7 +115,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Poison Breath](https://bg3.wiki/wiki/Poison_Breath)**: Spew forth a cone of poison, dealing 2d6 [Poison](https://bg3.wiki/wiki/Poison) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Poison))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Poison))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Poison](https://bg3.wiki/wiki/Poison) damage.
 
 ### Red dragonborn
 
@@ -127,7 +127,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Fire Breath (Cone)](https://bg3.wiki/wiki/Fire_Breath_(Cone))**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
 
 ### Silver dragonborn
 
@@ -139,7 +139,7 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Frost Breath](https://bg3.wiki/wiki/Frost_Breath)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Cold](../unsorted/cold.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
 
 ### White dragonborn
 
@@ -151,13 +151,13 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 - **[Frost Breath](https://bg3.wiki/wiki/Frost_Breath)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))**: The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Cold](../unsorted/cold.md) damage.
+- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
 
 ## Equipment
 
 Certain items have unique bonuses when wielded or worn by a Dragonborn.
 
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) ([Vicious Dragon Breath](https://bg3.wiki/wiki/Vicious_Dragon_Breath)): Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your dragonborn [breath weapon](https://bg3.wiki/wiki/Breath_weapon).
+- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) ([Vicious Dragon Breath](https://bg3.wiki/wiki/Vicious_Dragon_Breath)): Enemies have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your dragonborn [breath weapon](https://bg3.wiki/wiki/Breath_weapon).
 
 ## Notable dragonborn
 

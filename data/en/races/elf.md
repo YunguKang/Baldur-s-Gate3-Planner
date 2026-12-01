@@ -37,7 +37,7 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(condition)), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
+- **[Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](../conditions/charmed.md), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
 
 ## Subraces
 
@@ -86,7 +86,7 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
 - [Astarion](../creatures/astarion.md)
-- [Counsellor Florrick](https://bg3.wiki/wiki/Florrick)
+- [Counsellor Florrick](../creatures/florrick.md)
 - [Lucretious](https://bg3.wiki/wiki/Lucretious)
 - [Quelenna](https://bg3.wiki/wiki/Quelenna)
 - [Gyordi](https://bg3.wiki/wiki/Gyordi)

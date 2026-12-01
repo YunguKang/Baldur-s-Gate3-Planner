@@ -34,7 +34,7 @@ Drow are shaped by life in the subterranean [Underdark](https://bg3.wiki/wiki/Un
 
 - **[Superior Darkvision](../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
-- **[Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(condition)), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
+- **[Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](../conditions/charmed.md), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
 
 - **[Keen Senses](https://bg3.wiki/wiki/Keen_Senses)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Perception](../core-rules/skills/perception.md) skill.
 - **[Drow Magic](https://bg3.wiki/wiki/Drow_Magic)**: You gain access to the following [Spells](../spells/spells.md): • Cantrip: [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) (at character Level 1)<br>• 1st Level Spell: [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire) (at character level 3) Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)<br>• 2nd Level Spell: [Darkness](../spells/level-2/darkness.md) (at character level 5) Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
@@ -43,7 +43,7 @@ Drow are shaped by life in the subterranean [Underdark](https://bg3.wiki/wiki/Un
 
 While player-characters do not, certain NPC drow characters have the following passive feature in addition to the above:
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 ## Subraces
 
@@ -57,7 +57,7 @@ While player-characters do not, certain NPC drow characters have the following p
 
 - Lolth-sworn Drow do not gain any additional racial features but do gain access to certain locked dialogue choices.
 - By default, Lolth-sworn Drow have red eyes.
-- The dialogue options for Lolth-sworn drow are considerably *evil*, for example, threatening the pickpocket kids at the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) of enslavement in the Underdark, or encouraging [Kagha](https://bg3.wiki/wiki/Kagha) to kill the Tiefling child.
+- The dialogue options for Lolth-sworn drow are considerably *evil*, for example, threatening the pickpocket kids at the [Druid Grove](../locations/emerald-grove.md) of enslavement in the Underdark, or encouraging [Kagha](https://bg3.wiki/wiki/Kagha) to kill the Tiefling child.
 
 ### Seldarine drow
 
@@ -82,7 +82,7 @@ The much-reviled matriarch of the drow pantheon, [Lolth](../unsorted/lolth.md) h
 
 ### The cult of the Absolute
 
-Various Lolth-sworn drow and at least one Seldarine drow can be found among the members of the [Cult of the Absolute](https://bg3.wiki/wiki/Absolute) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+Various Lolth-sworn drow and at least one Seldarine drow can be found among the members of the [Cult of the Absolute](../unsorted/absolute.md) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
 
 ### Cleric deities
 

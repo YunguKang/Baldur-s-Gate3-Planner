@@ -31,7 +31,7 @@ Halflings are small in stature but famously resilient, possessing quick reflexes
 
 - **[Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck)**: When you roll a 1 for an [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can reroll the dice and must use the new roll.
 
-- **[Brave](https://bg3.wiki/wiki/Brave)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+- **[Brave](https://bg3.wiki/wiki/Brave)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Frightened](../conditions/frightened.md).
 
 ## Subraces
 
@@ -53,7 +53,7 @@ Halflings are small in stature but famously resilient, possessing quick reflexes
 
 #### Subrace features
 
-- **[Strongheart Resilience](https://bg3.wiki/wiki/Strongheart_Resilience)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Strongheart Resilience](https://bg3.wiki/wiki/Strongheart_Resilience)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Resistance](../core-rules/damage.md) to [Poison](https://bg3.wiki/wiki/Poison) damage.
 
 ## Equipment
 

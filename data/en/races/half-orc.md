@@ -32,9 +32,9 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Relentless Endurance](https://bg3.wiki/wiki/Relentless_Endurance)**: If you reach 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of becoming [Downed](https://bg3.wiki/wiki/Downed_(condition)).
+- **[Relentless Endurance](https://bg3.wiki/wiki/Relentless_Endurance)**: If you reach 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of becoming [Downed](../conditions/downed.md).
 
-- **[Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks)**: When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) with a melee weapon attack, you deal an extra dice of weapon damage.
+- **[Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks)**: When you land a [Critical Hit](../core-rules/critical-hit.md) with a melee weapon attack, you deal an extra dice of weapon damage.
 
 ## Notable half-orcs
 

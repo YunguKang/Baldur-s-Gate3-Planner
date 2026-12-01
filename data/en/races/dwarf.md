@@ -24,7 +24,7 @@ wiki_categories:
 
 Dwarves are a stalwart and ancient people, shaped by stone, steel, and unyielding tradition. Dwelling in mountain halls and subterranean strongholds, they hold craftsmanship, clan loyalty, and ancestral honor as central pillars of their culture.[1] Their lives are long, their memories longer still, and every triumph or grievance is etched into song and stone.[2] Patience and discipline guide them, whether at the forge, the council table, or the battlefield.
 
-Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), where various subraces exist.[3] Shield dwarves[4] and gold dwarves[5] fiercely uphold the legacies of their clans and mountain kingdoms, while [duergar](https://bg3.wiki/wiki/Duergar) – the gray dwarves of the [Underdark](https://bg3.wiki/wiki/Underdark) – embody a harsher existence forged through ancient enslavement by illithids, relying on cunning, secrecy, and iron will.[6] Across Faerûn, dwarves are respected for their skill, resilience, and loyalty – remaining steadfast allies and formidable foes.
+Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), where various subraces exist.[3] Shield dwarves[4] and gold dwarves[5] fiercely uphold the legacies of their clans and mountain kingdoms, while [duergar](dwarf.md) – the gray dwarves of the [Underdark](https://bg3.wiki/wiki/Underdark) – embody a harsher existence forged through ancient enslavement by illithids, relying on cunning, secrecy, and iron will.[6] Across Faerûn, dwarves are respected for their skill, resilience, and loyalty – remaining steadfast allies and formidable foes.
 
 ## Racial features
 
@@ -69,15 +69,15 @@ Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), 
 
 - **[Superior Darkvision](../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
-- **[Duergar Resilience](https://bg3.wiki/wiki/Duergar_Resilience)**: An affected creature has [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Illusions](https://bg3.wiki/wiki/Illusion) and against being [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
+- **[Duergar Resilience](https://bg3.wiki/wiki/Duergar_Resilience)**: An affected creature has [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Illusions](https://bg3.wiki/wiki/Illusion) and against being [Charmed](../unsorted/charmed-status-group.md) or [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
 
-- **Duergar Magic**: You gain the access to the following [Cantrips](https://bg3.wiki/wiki/Cantrips): • Level 3: [Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest), does not require [Concentration](../core-rules/concentration.md) and does not use Spell Slots).<br>• Level 5: [Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Recharge: Per combat, does not use Spell Slots).
+- **Duergar Magic**: You gain the access to the following [Cantrips](../spells/lists/list-of-cantrips.md): • Level 3: [Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest), does not require [Concentration](../core-rules/concentration.md) and does not use Spell Slots).<br>• Level 5: [Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Recharge: Per combat, does not use Spell Slots).
 
 #### NPC characters
 
 Additionally, non-player duergar characters also have:
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
+- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 ## Religions
 
@@ -104,7 +104,7 @@ Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses
 
 ### Gold dwarves
 
-- [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak)
+- [Baelen Bonecloak](../creatures/baelen-bonecloak.md)
 - [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
 - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
 - [Dolor](https://bg3.wiki/wiki/Dolor)
