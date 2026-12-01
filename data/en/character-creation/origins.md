@@ -18,9 +18,9 @@ Chosen during [character creation](character-creation.md), each of the seven ori
 
 ## Overview
 
-Every origin, except the Dark Urge, has a set name, [background](https://bg3.wiki/wiki/Background), [race](https://bg3.wiki/wiki/Race), gender, and appearance that *cannot* be changed. The name, gender, and appearance of custom and Dark Urge characters can be changed during character creation and in-game with the [Magic Mirror](../world/magic-mirror.md), but once character creation is completed and the game begins, the body type of custom and Dark Urge characters can no longer be changed. The [background](https://bg3.wiki/wiki/Background) of Dark Urge characters is *always* [Haunted One](../backgrounds/haunted-one.md), while the background of a custom character can be chosen during character creation.
+Every origin, except the Dark Urge, has a set name, [background](../backgrounds/backgrounds.md), [race](https://bg3.wiki/wiki/Race), gender, and appearance that *cannot* be changed. The name, gender, and appearance of custom and Dark Urge characters can be changed during character creation and in-game with the [Magic Mirror](../world/magic-mirror.md), but once character creation is completed and the game begins, the body type of custom and Dark Urge characters can no longer be changed. The [background](../backgrounds/backgrounds.md) of Dark Urge characters is *always* [Haunted One](../backgrounds/haunted-one.md), while the background of a custom character can be chosen during character creation.
 
-The appearance of the other six origins cannot be altered in character creation or with the Magic Mirror, although certain items and spells may do so temporarily. While the default [classes](https://bg3.wiki/wiki/Class) and [ability scores](../core-rules/abilities.md) of the origins can be changed through [Withers](../creatures/withers.md), once he arrives at the [campsite](../locations/campsite.md), the game proceeds with their storylines and quests as if they are their default assignments.
+The appearance of the other six origins cannot be altered in character creation or with the Magic Mirror, although certain items and spells may do so temporarily. While the default [classes](../classes/classes.md) and [ability scores](../core-rules/abilities.md) of the origins can be changed through [Withers](../creatures/withers.md), once he arrives at the [campsite](../locations/campsite.md), the game proceeds with their storylines and quests as if they are their default assignments.
 
 ## Descriptions of the individual origin characters
 
@@ -28,7 +28,7 @@ The appearance of the other six origins cannot be altered in character creation 
 
 > Main article: [Astarion](../creatures/astarion.md)
 
-> “ Astarion prowled the night as a vampire spawn for centuries, forced to follow the orders of his sadistic master, [Cazador](https://bg3.wiki/wiki/Cazador): seduce every fool with a pulse, and lure them back to Cazador's lair. Free for now, Astarion will do anything to keep his life in the light. He can see but one way to ensure his liberty for good: become many times more powerful than his old abuser could ever dream of being. His body is forever tainted by the intricate, patterned scarring Cazador carved upon his back, and the elder vampire seems set on sending out waves of hunters seeking to capture his lost spawn. „
+> “ Astarion prowled the night as a vampire spawn for centuries, forced to follow the orders of his sadistic master, [Cazador](../creatures/cazador-szarr.md): seduce every fool with a pulse, and lure them back to Cazador's lair. Free for now, Astarion will do anything to keep his life in the light. He can see but one way to ensure his liberty for good: become many times more powerful than his old abuser could ever dream of being. His body is forever tainted by the intricate, patterned scarring Cazador carved upon his back, and the elder vampire seems set on sending out waves of hunters seeking to capture his lost spawn. „
 
 — official description from [baldursgate3.game](https://baldursgate3.game/)
 

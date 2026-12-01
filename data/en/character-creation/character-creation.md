@@ -77,7 +77,7 @@ Race sometimes gives proficiency in certain skills, and background always gives 
 
 Characters also choose 2 to 4 skills to be proficient in. The amount and selection of skills available to choose from is determined by their starting class.
 
-Proficiencies do not stack – there is no benefit to having proficiency in the same skill from two different sources. To increase a character's proficiency bonus, they need [Expertise](https://bg3.wiki/wiki/Expertise).
+Proficiencies do not stack – there is no benefit to having proficiency in the same skill from two different sources. To increase a character's proficiency bonus, they need [Expertise](../core-rules/proficiency.md).
 
 - **Skills and their corresponding abilities**
 
