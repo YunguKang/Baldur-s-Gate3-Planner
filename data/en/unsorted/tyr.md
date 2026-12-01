@@ -35,7 +35,7 @@ The Blind God<br>The Maimed God
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 **Tyr**, also known as the *Blind God* and *Maimed God*, is the [god](../lore/deities.md) of law and justice.
 

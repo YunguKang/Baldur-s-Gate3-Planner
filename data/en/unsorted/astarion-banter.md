@@ -16,7 +16,7 @@ wiki_categories:
 
 - Party interactions
 - • [Overview](../creatures/astarion.md)<br>• [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance)
-- **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae'zel)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae'zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae'zel)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae'zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
 | [Overview](../creatures/astarion.md) | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
@@ -1373,7 +1373,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../locations/the-blushing-mermaid.md))
 
 - **Astarion**: Ah. This place never changes.
 - **Lae'zel**: Perhaps it should. All I see are carousing fools.
@@ -1676,7 +1676,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../locations/the-counting-house.md))
 
 - **Shadowheart**: I don't suppose you really have much use for gold, do you, Astarion?
 - **Astarion**: It's not required, but it is nice to have. It buys any number of ways to keep life interesting.
@@ -1685,7 +1685,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../locations/szarr-palace.md))
 
 - **Shadowheart**: So, Astarion. Vampire dens - what should I expect?
 - **Astarion**: Vampires would be a safe bet.
@@ -1910,7 +1910,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../locations/the-blushing-mermaid.md))
 
 - **Wyll**: Ah - the memories. The Blushing Mermaid's where fifteen-year-old Wyll snuck his first kiss.
 - **Astarion**: You didn't kiss anyone until you were fifteen? Gods, what a tragic, sheltered life...
@@ -2055,7 +2055,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../locations/szarr-palace.md))
 
 - **Minthara**: Ominous, yet austere. This place has its charms.
 - **Astarion**: We're both learning a lot. Cazador kept this place all to himself.

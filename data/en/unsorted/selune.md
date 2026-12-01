@@ -33,13 +33,13 @@ The Moonmaiden<br>Our Lady of Silver
 
 ### Family
 
-[Shar](shar.md) (sister)<br>[Aylin](https://bg3.wiki/wiki/Aylin) (daughter)
+[Shar](shar.md) (sister)<br>[Aylin](../creatures/aylin.md) (daughter)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 **Selûne**, also known as *The Lady of Silver* and the *Moonmaiden*, is the [Goddess](../lore/deities.md) of the moon. She is associated with the domains of [Knowledge](../classes/subclasses/knowledge-domain.md) and [Life](../classes/subclasses/life-domain.md).
 
@@ -71,7 +71,7 @@ The Lady of Silver presides over the moon, stars, and navigation. Her power over
 ## Related characters
 
 - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
-- [Dame Aylin](https://bg3.wiki/wiki/Aylin)
+- [Dame Aylin](../creatures/aylin.md)
 - [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
 - [Isobel](https://bg3.wiki/wiki/Isobel_Thorm)
 - [Morfred](https://bg3.wiki/wiki/Infernal_Mason)

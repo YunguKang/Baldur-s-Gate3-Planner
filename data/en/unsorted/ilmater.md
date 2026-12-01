@@ -35,9 +35,9 @@ The Crying God<br>The One Who Endures<br>The Broken God
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-Ilmater is the [god](https://bg3.wiki/wiki/God) of endurance and suffering. He is associated with the domains [Life](../classes/subclasses/life-domain.md) and Twilight.
+Ilmater is the [god](../lore/deities.md) of endurance and suffering. He is associated with the domains [Life](../classes/subclasses/life-domain.md) and Twilight.
 
 > “ Above all else - the weary soul knows itself better than you can. Do not condescend, do not assume, do not impose. Simply avail yourself as a tool to the weary - let them know you can be used however they might need. „
 
@@ -88,8 +88,8 @@ In [Act Three](https://bg3.wiki/wiki/Act_Three), the party can visit a temple of
 
 ## Related Characters
 
-- [Brother Bill](https://bg3.wiki/wiki/Bill)
-- [Brother Clements](https://bg3.wiki/wiki/Clements)
+- [Brother Bill](../creatures/bill.md)
+- [Brother Clements](../creatures/clements.md)
 - [Brother Donnick](https://bg3.wiki/wiki/Donnick)
 - [Novice Bramble](https://bg3.wiki/wiki/Bramble)
 - [Father Lorgan](https://bg3.wiki/wiki/Lorgan)

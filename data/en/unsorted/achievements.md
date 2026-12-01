@@ -29,7 +29,7 @@ There are 54 achievements in Baldur’s Gate 3.
 |  | Crash Landing | In the [Wyrmway](https://bg3.wiki/wiki/Wyrmway), wait until the dragon is mid-flight, then knock it out of the sky - KAPOW. |  |
 |  | Critical Hit | Complete the game in [Tactician](https://bg3.wiki/wiki/Tactician) mode. |  |
 |  | Descent From Avernus | Take control of the nautiloid and escape the Hells. |  |
-|  | Devil's in the Details | Defeat Commander [Zhalk](https://bg3.wiki/wiki/Zhalk) on the nautiloid. |  |
+|  | Devil's in the Details | Defeat Commander [Zhalk](../creatures/zhalk.md) on the nautiloid. |  |
 |  | Dig for Victory | Dig up five buried chests in a single playthrough - treasure! |  |
 |  | Embrace Your Urge | Become Bhaal's ultimate weapon - become his Slayer. | Yes |
 |  | Escapologist | Break out of prison after being arrested - aren't you daring? |  |
@@ -49,7 +49,7 @@ There are 54 achievements in Baldur’s Gate 3.
 |  | Kill Two Birds With One Gnome | Use one enemy as an improvised weapon against another.[3] |  |
 |  | [Leave No One Behind](https://bg3.wiki/wiki/Leave_No_One_Behind) | Save every tiefling refugee you can throughout the game in a single playthrough. | Yes |
 |  | Loophole | Break [Wyll's](https://bg3.wiki/wiki/Wyll) pact with [Mizora](https://bg3.wiki/wiki/Mizora). | Yes |
-|  | Mind Blown | Romance the [Emperor](https://bg3.wiki/wiki/Emperor). | Yes |
+|  | Mind Blown | Romance the [Emperor](../creatures/the-emperor.md). | Yes |
 |  | Murder in Baldur's Gate | Coat the streets of Baldur's Gate in blood - become an Unholy Assassin of Bhaal. | Yes |
 |  | [No Free Lunches](https://bg3.wiki/wiki/Guide:No_Free_Lunches) | Defeat the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) before it consumes any necromites. | Yes |
 |  | No Penny Required | Successfully use [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) to pry into someone's thoughts. |  |
@@ -64,7 +64,7 @@ There are 54 achievements in Baldur’s Gate 3.
 |  | [She Cannot Be Caged!](https://bg3.wiki/wiki/Guide:She_Cannot_Be_Caged!) | Rescue Sazza from the Emerald Grove, Goblin Camp and Moonrise Towers in one playthrough. | Yes |
 |  | Shove Off | Kill a creature with falling damage. |  |
 |  | Sins of the Father | Claim your Throne of Blood: take control of the Netherbrain for Bhaal and break the world. | Yes |
-|  | Taking Blood | Steal the [Blood of Lathander](https://bg3.wiki/wiki/Blood_of_Lathander) from underneath Rosymorn Monastery. | Yes |
+|  | Taking Blood | Steal the [Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) from underneath Rosymorn Monastery. | Yes |
 |  | The City Awaits | Leave Act II - Baldur's Gate is just over the horizon. | Yes |
 |  | The Lich-Queen's Wrath | Ally with [Voss](https://bg3.wiki/wiki/Voss) against the githyanki God-Queen. Good luck. | Yes |
 |  | The Plot Thickens | Leave Act I - for somewhere altogether darker. | Yes |

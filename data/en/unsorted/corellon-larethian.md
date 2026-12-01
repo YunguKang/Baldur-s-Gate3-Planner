@@ -35,9 +35,9 @@ Creator of the Elves<br>First of the Seldarine
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Corellon Larethian** is the elven [God](https://bg3.wiki/wiki/God) of art and magic, chaotic good. He is associated with the domains Arcana, [Life](../classes/subclasses/life-domain.md), [Light](https://bg3.wiki/wiki/Light_Domain), [War](https://bg3.wiki/wiki/War_Domain).
+**Corellon Larethian** is the elven [God](../lore/deities.md) of art and magic, chaotic good. He is associated with the domains Arcana, [Life](../classes/subclasses/life-domain.md), [Light](https://bg3.wiki/wiki/Light_Domain), [War](https://bg3.wiki/wiki/War_Domain).
 
 > “ The Seldarine faithful will be welcome in Corellon's halls again. „
 

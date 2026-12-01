@@ -39,7 +39,7 @@ The weapons listed below possess the Thrown attribute, while other weapons of th
 
 ## Weapons that interact with throwing
 
-- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) - When thrown, returns to the owner due to its permanent [Bound Weapon](https://bg3.wiki/wiki/Bound_Weapon_(condition)) condition.
+- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) - When thrown, returns to the owner due to its permanent [Bound Weapon](../conditions/bound-weapon.md) condition.
 - [Comeback Handaxe](https://bg3.wiki/wiki/Comeback_Handaxe) - When thrown, returns to the thrower and damages them.
 - [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower) - When thrown, returns to the owner. If thrown by a [Dwarf](../races/dwarf.md) (or a character [disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)) as one) it deals an extra 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage - or 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) if the target is [Large](../core-rules/creature-size.md), Huge or Gargantuan.
 - [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber) - When thrown, deals an additional 1d4 [Lightning](lightning.md) damage.
@@ -56,7 +56,7 @@ The weapons listed below possess the Thrown attribute, while other weapons of th
 Any weapon can be given the Thrown property in two ways:
 
 - By the [Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) magical effect, which is a possible outcome of the Wild Magic barbarian Wild Magic table.
-- By using [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver) as a [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarian.
+- By using [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver) as a [Giant (barbarian subclass)](../classes/subclasses/giant-barbarian-subclass.md) barbarian.
 
 ## Related items
 

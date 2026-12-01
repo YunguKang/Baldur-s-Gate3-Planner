@@ -35,13 +35,13 @@ Nightsinger<br>Dark Lady<br>Lady of Sorrows<br>Lady of Loss[1]<br>Mistress of th
 
 ### Family
 
-[Selûne](selune.md) (sister)<br>[Dame Aylin](https://bg3.wiki/wiki/Dame_Aylin) (niece)
+[Selûne](selune.md) (sister)<br>[Dame Aylin](../creatures/aylin.md) (niece)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 > “ I am nothing. I am the empty room. The dreamless sleep. The shadow's shadow. There was no pain before [my sister](selune.md) set the sun aflame. Now you exist to suffer until you find your way back to my embrace. „
 
@@ -76,9 +76,9 @@ Devotees of Shar are also enemies of [Lathander](lathander.md) and his followers
 
 **Dark Justiciars** are an honorary order within the priesthood of Shar, who are granted supernatural abilities and carry out her will throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). They are considered Shar's most elite warriors, known to be formidable in battle - though [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) mentions that they are *better deployed as daggers in the shadows, not massed upon a battlefield*.
 
-In order to ascend to the rank of a Dark Justiciar, initiates must pass the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar); a series of trials that prove a variety of skills valued by the Dark Lady. If the trials are survived, the initiate must kill a cleric of Selûne (for a hundred years, this was the ever-regenerating [Dame Aylin](https://bg3.wiki/wiki/Aylin).)
+In order to ascend to the rank of a Dark Justiciar, initiates must pass the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar); a series of trials that prove a variety of skills valued by the Dark Lady. If the trials are survived, the initiate must kill a cleric of Selûne (for a hundred years, this was the ever-regenerating [Dame Aylin](../creatures/aylin.md).)
 
-Dark Justiciar equipment is quality gear. A Sharran crossbow is described as powerful, nicer than [duergar](https://bg3.wiki/wiki/Duergar) craft, graceful but hardy, and “exquisitely designed”. Their uniforms are clad with the symbol of Shar. They incorporate various fabrics, including velvet tunics and dark cloaks. Sharran armours are described as fine, “unusually robust”, and handsome.[10]
+Dark Justiciar equipment is quality gear. A Sharran crossbow is described as powerful, nicer than [duergar](../races/dwarf.md) craft, graceful but hardy, and “exquisitely designed”. Their uniforms are clad with the symbol of Shar. They incorporate various fabrics, including velvet tunics and dark cloaks. Sharran armours are described as fine, “unusually robust”, and handsome.[10]
 
 All Dark Justiciars encountered in *Baldur's Gate 3* are dead or [undead](https://bg3.wiki/wiki/Undead), with the exception of [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor) in [Grymforge](https://bg3.wiki/wiki/Grymforge) and possibly [Shadowheart](https://bg3.wiki/wiki/Shadowheart) herself, who is anointed as one if she makes a certain choice in her personal quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
 
@@ -100,7 +100,7 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 
 ## Related locations
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+- [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md)
 - [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
 - [Grymforge](https://bg3.wiki/wiki/Grymforge)
 - [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss)
@@ -150,7 +150,7 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 ## Related items
 
 - [Dagger of Shar](https://bg3.wiki/wiki/Dagger_of_Shar)
-- [Dark Justiciar Set](https://bg3.wiki/wiki/Dark_Justiciar_Set)
+- [Dark Justiciar Set](../equipment/sets/dark-justiciar-set.md)
 - [Disintegrating Night Walkers](https://bg3.wiki/wiki/Disintegrating_Night_Walkers)
 - [Idol of Shar](https://bg3.wiki/wiki/Idol_of_Shar)
 - [Ritual Dagger of Shar](https://bg3.wiki/wiki/Ritual_Dagger_of_Shar)

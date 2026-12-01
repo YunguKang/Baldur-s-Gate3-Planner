@@ -15,7 +15,7 @@ wiki_categories:
 
 > This article is about the damage type. For other uses, see [Fire (disambiguation)](https://bg3.wiki/wiki/Fire_(disambiguation)).
 
-**Fire** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Fire** is one of the [damage types](../core-rules/damage.md) in the game.
 
 - For all sources of Fire, see Category:Sources of Fire damage.
 - For creatures weak to Fire, see Category:Vulnerable to Fire.
@@ -119,24 +119,24 @@ The following weapons deal Fire damage as part of their regular attacks.
 The following equipment adds Fire damage to the wearer's attacks or deals Fire damage through other means.
 
 - [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator's_Axe): Deals an additional 1d6 Fire damage to [Plants](https://bg3.wiki/wiki/Plant), [Myconids](https://bg3.wiki/wiki/Myconid)*[[See: Bugs](https://bg3.wiki/wiki/Scourge_of_Pests#Bugs)]*, and [Small](https://bg3.wiki/wiki/Small) creatures.
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves): Your weapon attacks deal an additional 1d4 Fire damage. Your unarmed attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)).
+- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves): Your weapon attacks deal an additional 1d4 Fire damage. Your unarmed attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](../conditions/bleeding.md).
 - [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle): Your unarmed attacks deal an additional 1d4 Fire.
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves): Your weapon attacks deal an additional 1d6 Fire damage. Your unarmed attacks deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)).
+- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves): Your weapon attacks deal an additional 1d6 Fire damage. Your unarmed attacks deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](../conditions/bleeding.md).
 
 ### Consumables
 
 The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Fire damage. In the case of [arrows](../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire): Deal +2d4 Fire in an area. [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([DC](https://bg3.wiki/wiki/DC) 12) to negate.
+- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire): Deal +2d4 Fire in an area. [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 12) to negate.
 - [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist's_Fire): Deal 1d4 Fire in an area.
 
 ## Interactions
 
 - [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves): Whenever you deal Fire damage, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
 - [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity): Whenever you deal Fire damage, you gain [Arcane Acuity](../conditions/arcane-acuity.md) for 2 turns.
-- [Pyroquickness Hat](https://bg3.wiki/wiki/Pyroquickness_Hat): When you deal Fire damage with a levelled spell, you [Burn](https://bg3.wiki/wiki/Burning_(condition)) yourself and gain an additional [Bonus Action](../core-rules/resources.md) this round.
+- [Pyroquickness Hat](https://bg3.wiki/wiki/Pyroquickness_Hat): When you deal Fire damage with a levelled spell, you [Burn](../conditions/burning.md) yourself and gain an additional [Bonus Action](../core-rules/resources.md) this round.
 - [Grymskull Helm](https://bg3.wiki/wiki/Grymskull_Helm): Gain [resistance](https://bg3.wiki/wiki/Resistance) to fire.
-- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When one of your [cantrips](https://bg3.wiki/wiki/List_of_cantrips) deals [Acid](https://bg3.wiki/wiki/Acid), [Cold](cold.md), Fire, [Lightning](lightning.md), or [Thunder](https://bg3.wiki/wiki/Thunder) damage, add your [Spellcasting Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) to the damage dealt.
+- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When one of your [cantrips](../spells/lists/list-of-cantrips.md) deals [Acid](https://bg3.wiki/wiki/Acid), [Cold](cold.md), Fire, [Lightning](lightning.md), or [Thunder](https://bg3.wiki/wiki/Thunder) damage, add your [Spellcasting Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) to the damage dealt.
 - [Ice](https://bg3.wiki/wiki/Ice) surfaces turn into [Water](https://bg3.wiki/wiki/Water_(surface)) upon receiving fire damage.
 - Torches and similar interactive environment items that can [Burn](../conditions/burning.md) will light up upon receiving fire damage.
 - Explosive items such as the [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel) and [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel) explode upon receiving fire damage.

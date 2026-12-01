@@ -15,7 +15,7 @@ wiki_categories:
 
 > This article is about the damage type. For other uses, see [Lightning (disambiguation)](https://bg3.wiki/wiki/Lightning_(disambiguation)).
 
-**Lightning** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Lightning** is one of the [damage types](../core-rules/damage.md) in the game.
 
 - For all sources of Lightning, see Category:Sources of Lightning damage.
 - For creatures weak to Lightning, see Category:Vulnerable to Lightning.
@@ -82,7 +82,7 @@ The following equipment adds Lightning damage to the wearer's attacks or deals L
 
 The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Lightning damage. In the case of [arrows](../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning): Deal +2d4 Lightning in an area. [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([DC](https://bg3.wiki/wiki/DC) 12) to negate.
+- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning): Deal +2d4 Lightning in an area. [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 12) to negate.
 
 ## Interactions
 
@@ -90,5 +90,5 @@ The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used t
 - [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton): Gain [resistance](https://bg3.wiki/wiki/Resistance) to lightning.
 - [The Sparkswall](https://bg3.wiki/wiki/The_Sparkswall): Gain [resistance](https://bg3.wiki/wiki/Resistance) to lightning.
 - [The Watersparkers](https://bg3.wiki/wiki/The_Watersparkers): Standing on [Water](https://bg3.wiki/wiki/Water_(surface)) turns it into [Electrified Water](https://bg3.wiki/wiki/Electrified_Water).
-- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When dealing lightning damage with a [cantrip](https://bg3.wiki/wiki/Cantrip), adds the [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to the damage.
+- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When dealing lightning damage with a [cantrip](../spells/lists/list-of-cantrips.md), adds the [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to the damage.
 - [Water](https://bg3.wiki/wiki/Water_(surface)): Turns into [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) upon receiving lightning damage.

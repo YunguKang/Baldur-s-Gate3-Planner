@@ -36,7 +36,7 @@ The Spider Queen<br>Mother of Lusts
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 **Lolth**, also known as *the Queen of Spiders*, is the most influential [goddess](../lore/deities.md) of the [Drow](../races/drow.md), being the leader of the [Dark Seldarine](https://forgottenrealms.fandom.com/wiki/Dark_Seldarine) pantheon.
 

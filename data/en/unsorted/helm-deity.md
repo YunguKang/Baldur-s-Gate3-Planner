@@ -34,9 +34,9 @@ The Watcher<br>God of Guardians
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Helm** is the [god](https://bg3.wiki/wiki/God) of protection and guardians, lawful neutral. He is associated with the domains [Life](../classes/subclasses/life-domain.md), [Light](https://bg3.wiki/wiki/Light_Domain), Twilight.
+**Helm** is the [god](../lore/deities.md) of protection and guardians, lawful neutral. He is associated with the domains [Life](../classes/subclasses/life-domain.md), [Light](https://bg3.wiki/wiki/Light_Domain), Twilight.
 
 > “ Honour. Duty. She brought me back to Helm - she saved my life. „
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 > This article is about the damage type. For other uses, see [Cold (disambiguation)](https://bg3.wiki/wiki/Cold_(disambiguation)).
 
-**Cold** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Cold** is one of the [damage types](../core-rules/damage.md) in the game.
 
 - For all sources of Cold, see Category:Sources of Cold damage.
 - For creatures weak to Cold, see Category:Vulnerable to Cold.
@@ -77,13 +77,13 @@ The following weapons deal Cold damage as part of their regular attacks.
 
 The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Cold damage. In the case of [arrows](../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
-- [Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice): Deal +2d4 Cold in an area. [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([DC](https://bg3.wiki/wiki/DC) 12) to negate.
+- [Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice): Deal +2d4 Cold in an area. [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 12) to negate.
 
 ## Interactions
 
 - [Snowburst Ring](https://bg3.wiki/wiki/Snowburst_Ring): Upon dealing cold damage, create [Ice](https://bg3.wiki/wiki/Ice) around the target.
-- [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches): Upon dealing cold damage, inflict [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost).
+- [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches): Upon dealing cold damage, inflict [Encrusted with Frost](../conditions/encrusted-with-frost.md).
 - [Robe of Summer](https://bg3.wiki/wiki/Robe_of_Summer), [Icebite Robe](https://bg3.wiki/wiki/Icebite_Robe), and [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother's_Robe): Gain [resistance](https://bg3.wiki/wiki/Resistance) to cold.
-- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When dealing cold damage with a [cantrip](https://bg3.wiki/wiki/Cantrip), adds the [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to the damage.
+- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When dealing cold damage with a [cantrip](../spells/lists/list-of-cantrips.md), adds the [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to the damage.
 - [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost): When dealing Cold damage, the wielder deals an additional 1 Cold.
 - Wet surfaces such as [Water](https://bg3.wiki/wiki/Water_(surface)), [Oil](https://bg3.wiki/wiki/Oil), [Acid](https://bg3.wiki/wiki/Acid_(surface)), etc. temporarily become [Ice](https://bg3.wiki/wiki/Ice) upon receiving cold damage, but it always melts back into [Water](https://bg3.wiki/wiki/Water_(surface)).

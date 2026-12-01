@@ -24,7 +24,7 @@ wiki_categories:
 
 **Act One** of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)* begins immediately after the events of the [Prologue](https://bg3.wiki/wiki/Prologue), following the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) crash and the [player character](../character-creation/character-creation.md) waking up on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach).
 
-While the player character gathers allies and searches for a cure from their [Illithid](https://bg3.wiki/wiki/Illithid) tadpole, a conflict is building between the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and a [goblin](https://bg3.wiki/wiki/Goblin) army that is gathering under the banner of the [Absolute](https://bg3.wiki/wiki/Absolute). Within the Grove, tensions are high between the [tieflings](https://bg3.wiki/wiki/Tiefling_refugees) who have sought refuge and the Grove's [druidic](../classes/druid.md) protectors, who believe the refugees' presence is attracting external threats.
+While the player character gathers allies and searches for a cure from their [Illithid](https://bg3.wiki/wiki/Illithid) tadpole, a conflict is building between the [Emerald Grove](../locations/emerald-grove.md) and a [goblin](../races/goblin.md) army that is gathering under the banner of the [Absolute](absolute.md). Within the Grove, tensions are high between the [tieflings](https://bg3.wiki/wiki/Tiefling_refugees) who have sought refuge and the Grove's [druidic](../classes/druid.md) protectors, who believe the refugees' presence is attracting external threats.
 
 It is up to the party who to side with and against, or whether to ignore the local conflicts and head directly for [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate).
 
@@ -78,7 +78,7 @@ The following companions can be recruited in Act One, with each of them also hav
   - [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
   - [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin)
 - [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - [Travel to Moonrise Towers](https://bg3.wiki/wiki/Travel_to_Moonrise_Towers)
   - [Travel through the Mountain Pass](https://bg3.wiki/wiki/Travel_through_the_Mountain_Pass)
   - [Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark)
@@ -147,7 +147,7 @@ The following companions can be recruited in Act One, with each of them also hav
 
 ## Locations
 
-Act One consists of the [Wilderness](https://bg3.wiki/wiki/Wilderness), [Underdark](https://bg3.wiki/wiki/Underdark), [Grymforge](https://bg3.wiki/wiki/Grymforge), and [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery). Entering Rosymorn Monastery concludes the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), meaning if [Kagha](https://bg3.wiki/wiki/Kagha) is not dealt with, then the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_Refugees) are expelled and the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) becomes inaccessible to the party. Entering the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) advances time to [Act Two](https://bg3.wiki/wiki/Act_Two), causing the resolution of several events based on the party's progress.
+Act One consists of the [Wilderness](https://bg3.wiki/wiki/Wilderness), [Underdark](https://bg3.wiki/wiki/Underdark), [Grymforge](https://bg3.wiki/wiki/Grymforge), and [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery). Entering Rosymorn Monastery concludes the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), meaning if [Kagha](https://bg3.wiki/wiki/Kagha) is not dealt with, then the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_Refugees) are expelled and the [Emerald Grove](../locations/emerald-grove.md) becomes inaccessible to the party. Entering the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) advances time to [Act Two](https://bg3.wiki/wiki/Act_Two), causing the resolution of several events based on the party's progress.
 
 ### Wilderness
 
@@ -155,7 +155,7 @@ Act One consists of the [Wilderness](https://bg3.wiki/wiki/Wilderness), [Underda
 
 The Wilderness is a [region](https://bg3.wiki/wiki/Region) comprising multiple locations in Act One of *Baldur's Gate 3*. In-game, it is also the name of one of the largest locations on the Act One main map, connecting most of the other locations in this region.
 
-[Risen Road](https://bg3.wiki/wiki/Risen_Road) is a long track connecting Baldur's Gate and Elturel, running parallel to the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar) through the Wilderness. Notable settlements in the region include the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), the former village of [Moonhaven](https://bg3.wiki/wiki/Blighted_Village), and [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest).
+[Risen Road](https://bg3.wiki/wiki/Risen_Road) is a long track connecting Baldur's Gate and Elturel, running parallel to the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar) through the Wilderness. Notable settlements in the region include the [Emerald Grove](../locations/emerald-grove.md), the former village of [Moonhaven](https://bg3.wiki/wiki/Blighted_Village), and [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest).
 
 The Wilderness also contains several entrances to the [Underdark](https://bg3.wiki/wiki/Underdark).
 
@@ -163,7 +163,7 @@ The Wilderness also contains several entrances to the [Underdark](https://bg3.wi
 
 > Main article: [Underdark](https://bg3.wiki/wiki/Underdark)
 
-The **Underdark** is a [Region](https://bg3.wiki/wiki/Region) in Act One. It is a vast series of caverns and tunnels devoid of sunlight but full of dangerous creatures and even more dangerous mushrooms. This area contains a multitude of [alchemical](../core-rules/alchemy.md) ingredients that are hard to find elsewhere. The [drow](../races/drow.md), [duergar](https://bg3.wiki/wiki/Duergar) and [deep gnomes](../races/gnome.md) are native to the Underdark.
+The **Underdark** is a [Region](https://bg3.wiki/wiki/Region) in Act One. It is a vast series of caverns and tunnels devoid of sunlight but full of dangerous creatures and even more dangerous mushrooms. This area contains a multitude of [alchemical](../core-rules/alchemy.md) ingredients that are hard to find elsewhere. The [drow](../races/drow.md), [duergar](../races/dwarf.md) and [deep gnomes](../races/gnome.md) are native to the Underdark.
 
 The Underdark also contains four transition points to the [Wilderness](https://bg3.wiki/wiki/Wilderness).
 
@@ -173,7 +173,7 @@ The Underdark also contains four transition points to the [Wilderness](https://b
 
 The remains of an ancient underground fortress built around the legendary [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It can be accessed by traversing the Ebonlake using a skiff at the [Underdark](https://bg3.wiki/wiki/Underdark) beach.
 
-Built by worshippers of the goddess [Shar](shar.md) in time immemorial, this long-abandoned crumbling fortress has been recently given a resemblance of new life once more. The duergar of [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade) have been hired by the forces of the [Absolute](https://bg3.wiki/wiki/Absolute) to seek an incursion point to the [ancient temple](https://bg3.wiki/wiki/Gauntlet_of_Shar) deeper below the fortress. The duergar are commanding a group of enslaved [Ironhand](https://bg3.wiki/wiki/Ironhand) gnomes, captured from the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) on the opposite shore of the Ebonlake.
+Built by worshippers of the goddess [Shar](shar.md) in time immemorial, this long-abandoned crumbling fortress has been recently given a resemblance of new life once more. The duergar of [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade) have been hired by the forces of the [Absolute](absolute.md) to seek an incursion point to the [ancient temple](https://bg3.wiki/wiki/Gauntlet_of_Shar) deeper below the fortress. The duergar are commanding a group of enslaved [Ironhand](https://bg3.wiki/wiki/Ironhand) gnomes, captured from the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) on the opposite shore of the Ebonlake.
 
 ### Rosymorn Monastery
 

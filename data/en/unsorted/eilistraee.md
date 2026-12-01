@@ -35,7 +35,7 @@ The Dark Maiden<br>Lady Silverhair
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 **Eilistraee** is the drow [goddess](../lore/deities.md) of beauty and freedom, chaotic good. She is associated with the domains [Life](../classes/subclasses/life-domain.md), [Light](https://bg3.wiki/wiki/Light_Domain), and [Nature](https://bg3.wiki/wiki/Nature_Domain).
 

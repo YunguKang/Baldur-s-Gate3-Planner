@@ -15,7 +15,7 @@ wiki_categories:
 
 > For an explanation of all weapon properties, see [Weapons](../equipment/weapons/weapons.md).
 
-**Finesse** is a weapon attribute that allows characters to use either their [Strength](../core-rules/abilities/strength.md) or [Dexterity](../core-rules/abilities/dexterity.md) (whichever is higher) with the weapon, adding that [ability](../core-rules/abilities.md) modifier to [attack rolls](../core-rules/attacks.md) and [damage rolls](https://bg3.wiki/wiki/Damage_rolls). Only weapons with this attribute can be used by a [rogue](../classes/rogue.md) to make a [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)). However, contrary to implications from in-game descriptions of these weapons, only the Strength modifier is used for attack rolls of [Thrown](thrown.md) weapons with the Finesse property, even if the wielder's Dexterity score is higher.
+**Finesse** is a weapon attribute that allows characters to use either their [Strength](../core-rules/abilities/strength.md) or [Dexterity](../core-rules/abilities/dexterity.md) (whichever is higher) with the weapon, adding that [ability](../core-rules/abilities.md) modifier to [attack rolls](../core-rules/attacks.md) and [damage rolls](../core-rules/damage.md). Only weapons with this attribute can be used by a [rogue](../classes/rogue.md) to make a [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)). However, contrary to implications from in-game descriptions of these weapons, only the Strength modifier is used for attack rolls of [Thrown](thrown.md) weapons with the Finesse property, even if the wielder's Dexterity score is higher.
 
 ## Lists of Finesse Weapons
 

@@ -35,9 +35,9 @@ Morninglord<br>Bringer of the Dawn
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Lathander**, also known as the *Morninglord*, is the [God](https://bg3.wiki/wiki/God) of birth, dawn and renewal, neutral good. He is associated with the domains of [Life](../classes/subclasses/life-domain.md) and [Light](https://bg3.wiki/wiki/Light_Domain).
+**Lathander**, also known as the *Morninglord*, is the [God](../lore/deities.md) of birth, dawn and renewal, neutral good. He is associated with the domains of [Life](../classes/subclasses/life-domain.md) and [Light](https://bg3.wiki/wiki/Light_Domain).
 
 > “ 'Twas only a moment, but my shining adherents, what a moment it was. The entire riverbank aflame with a soothing radiance - the same rosy light of a summer dawn. I could practically hear his morning song bouncing between the valley walls. „
 
@@ -61,7 +61,7 @@ The Morninglord is the god of the dawn and spring, of birth and beginnings. He i
 - [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest)
 - [Holy Lance Helm](https://bg3.wiki/wiki/Holy_Lance_Helm)
 - [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet)
-- [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander)
+- [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md)
 
 ## Related literature
 
@@ -92,4 +92,4 @@ The Morninglord is the god of the dawn and spring, of birth and beginnings. He i
 
 ## Notes
 
-- Lathander is allied with [Gond](https://bg3.wiki/wiki/Gond), [Tymora](https://bg3.wiki/wiki/Tymora), [Tyr](tyr.md), [Torm](https://forgottenrealms.fandom.com/wiki/Torm), [Ilmater](ilmater.md), [Sune](https://forgottenrealms.fandom.com/wiki/Sune), [Selûne](selune.md), [Oghma](https://bg3.wiki/wiki/Oghma), [Kelemvor](https://bg3.wiki/wiki/Kelemvor), and [Mielikki](https://bg3.wiki/wiki/Mielikki), and an enemy of [Talos](https://bg3.wiki/wiki/Talos), [Shar](shar.md), and [Helm](helm-deity.md).
+- Lathander is allied with [Gond](gond.md), [Tymora](https://bg3.wiki/wiki/Tymora), [Tyr](tyr.md), [Torm](https://forgottenrealms.fandom.com/wiki/Torm), [Ilmater](ilmater.md), [Sune](https://forgottenrealms.fandom.com/wiki/Sune), [Selûne](selune.md), [Oghma](https://bg3.wiki/wiki/Oghma), [Kelemvor](https://bg3.wiki/wiki/Kelemvor), and [Mielikki](https://bg3.wiki/wiki/Mielikki), and an enemy of [Talos](https://bg3.wiki/wiki/Talos), [Shar](shar.md), and [Helm](helm-deity.md).

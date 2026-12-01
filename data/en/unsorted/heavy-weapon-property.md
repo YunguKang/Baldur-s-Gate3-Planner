@@ -18,7 +18,7 @@ wiki_categories:
 
 *For an explanation of all weapon properties, see [Weapons](../equipment/weapons/weapons.md).*
 
-**Heavy** is a weapon attribute that denotes a particularly large weapon. Small creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls with Heavy weapons. A Heavy weapon’s size and bulk make it too large for a Small creature to use effectively. (This penalty is not yet implemented as of EA Patch 9.)
+**Heavy** is a weapon attribute that denotes a particularly large weapon. Small creatures have [Disadvantage](../core-rules/advantage.md) on attack rolls with Heavy weapons. A Heavy weapon’s size and bulk make it too large for a Small creature to use effectively. (This penalty is not yet implemented as of EA Patch 9.)
 
 Heavy weapons have special interactions with certain [Feats](../feats/feats.md), such as **Great Weapon Master**.
 
