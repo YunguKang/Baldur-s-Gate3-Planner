@@ -5,7 +5,7 @@ Ability Checks	능력 판정	draft	high	rule
 Ability Drain: Charisma	능력치 흡수: 매력	draft	low	condition
 Ability Drain: Dexterity	능력치 흡수: 민첩	draft	low	condition
 Ability Drain: Intelligence	능력치 흡수: 지능	draft	low	condition
-Ability Drain: Strength	능력치 흡수: 힘	draft	low	condition
+Ability Drain: Strength	능력치 흡수: 근력	draft	high	align with Strength (근력)
 Ability Drain: Wisdom	능력치 흡수: 지혜	draft	low	condition
 Ability Improvement	능력치 향상	draft	medium	feature
 ability modifier	능력치 수정치	draft	medium	rule
@@ -48,7 +48,7 @@ Astarion	아스타리온	draft	high	character
 Astral Knowledge: Charisma	아스트랄 지식: 매력	draft	medium	feature
 Astral Knowledge: Dexterity	아스트랄 지식: 민첩	draft	medium	feature
 Astral Knowledge: Intelligence	아스트랄 지식: 지능	draft	medium	feature
-Astral Knowledge: Strength	아스트랄 지식: 힘	draft	medium	feature
+Astral Knowledge: Strength	아스트랄 지식: 근력	draft	high	align with Strength (근력)
 Astral Knowledge: Wisdom	아스트랄 지식: 지혜	draft	medium	feature
 At Death's Door	죽음의 문턱	draft	low	condition
 Athlete	운동선수	draft	medium	feature; 재주
@@ -56,10 +56,10 @@ Athletics	운동	draft	high	skill
 attack roll	명중 굴림	draft	high	rule
 attack roll modifier	명중 굴림 수정치	draft	medium	rule
 attack rolls	명중 굴림	draft	high	rule
-Attitude	호감도	draft	medium	rule; NPC attitude
+Attitude	태도	draft	medium	NPC attitude is distinct from Approval (호감도)
 Auntie Ethel's Hair	에델 아주머니의 머리카락	draft	low	item
 Aura of Possibility	가능성의 오라	draft	low	feature
-background	출신 배경	draft	medium	rule; 단순히 '배경'일 수 있음
+background	출신	draft	medium	align with backgrounds (출신)
 backgrounds	출신	draft	high	background
 Balance	균형	draft	low	feature; item passive
 Balanced	균형	draft	medium	other; 난이도
@@ -67,7 +67,7 @@ Baldur's Gate 3	발더스 게이트 3	draft	high	title
 Balduran's Giantslayer	발두란의 거인 학살자	draft	medium	item
 Barbarian	바바리안	draft	high	class
 Bard	바드	draft	high	class
-Bardic Inspiration	바드의 영감	draft	medium	feature
+Bardic Inspiration	바드의 고양감	draft	medium	Inspiration family unified on 고양감
 Bards	바드	draft	high	class
 Barkskin Armour	나무껍질 갑옷	draft	low	item
 beast	야수	draft	high	other; creature type
@@ -78,7 +78,7 @@ Bend Luck: Ability Check Penalty	행운 왜곡: 능력 판정 페널티	draft	lo
 Bestow Curse: Charisma Disadvantage	저주 부여: 매력 불리점	draft	medium	spell
 Bestow Curse: Dexterity Disadvantage	저주 부여: 민첩 불리점	draft	medium	spell
 Bestow Curse: Intelligence Disadvantage	저주 부여: 지능 불리점	draft	medium	spell
-Bestow Curse: Strength Disadvantage	저주 부여: 힘 불리점	draft	medium	spell
+Bestow Curse: Strength Disadvantage	저주 부여: 근력 불리점	draft	high	align with Strength (근력)
 Bestow Curse: Wisdom Disadvantage	저주 부여: 지혜 불리점	draft	medium	spell
 Birthright	타고난 권리	draft	low	item
 Blackguard's Gauntlets	암흑기사의 건틀릿	draft	low	item
@@ -102,7 +102,7 @@ Bonus	보너스	draft	high	rule
 bonus action	추가 행동	draft	high	rule
 Boots of Elemental Momentum	원소 추진력의 장화	draft	low	item
 Boots of Persistence	끈기의 장화	draft	low	item
-Boots of Psionic Movement	사이오닉 이동의 장화	draft	low	item
+Boots of Psionic Movement	초능력 이동의 장화	draft	low	align Psionic with majority of rows (초능력)
 Boots of Striding	활보의 장화	draft	low	item
 Boots of Uninhibited Kushigo	거침없는 쿠시고의 장화	draft	low	item
 Born into Darkness	어둠 속에서 태어남	draft	low	feature
@@ -131,10 +131,10 @@ Chest Trauma	흉부 외상	draft	low	condition
 Circlet of Psionic Revenge	초능력 복수의 머리띠	draft	low	item
 class	클래스	draft	high	rule
 class feature	클래스 특성	draft	medium	rule
-Clear Area	구역 정리	draft	low	feature
+Clear Area	가려지지 않은 구역	draft	medium	obscurity level, opposite of Lightly/Heavily Obscured (가려짐); not tidying
 Cleric	클레릭	draft	high	class
 Clerics	클레릭	draft	high	class
-Cloth of Authority	권위의 천	draft	low	item
+Cloth of Authority	권위의 옷	draft	low	Cloth = clothing; align with The Graceful Cloth / Drunken Cloth (옷)
 Club of Hill Giant Strength	언덕 거인의 힘 곤봉	draft	low	item
 Cocooned	고치에 갇힘	draft	low	condition
 Cold	냉기	draft	high	damage-type
@@ -166,13 +166,13 @@ Custom	사용자 지정	draft	medium	other; 난이도
 Cutting Words	신랄한 말	draft	medium	feature
 damage roll	피해 굴림	draft	high	rule
 Dark Displacement Gloves	어둠 전위의 장갑	draft	low	item
-Dark Justiciar Gauntlets (Rare)	암흑 심판관 건틀릿 (희귀)	draft	low	item; rarity Rare=희귀
-Dark Justiciar Gauntlets (Uncommon)	암흑 심판관 건틀릿 (고급)	draft	low	item; rarity Uncommon=고급
+Dark Justiciar Gauntlets (Rare)	어둠의 심판관 건틀릿 (희귀)	draft	medium	align Dark Justiciar with Half-Plate/Helm rows (어둠의 심판관)
+Dark Justiciar Gauntlets (Uncommon)	어둠의 심판관 건틀릿 (고급)	draft	medium	align Dark Justiciar with Half-Plate/Helm rows (어둠의 심판관)
 Dark Justiciar Half-Plate (Rare)	어둠의 심판관 반판금 갑옷 (희귀)	draft	low	item
 Dark Justiciar Half-Plate (Very Rare)	어둠의 심판관 반판금 갑옷 (매우 희귀)	draft	low	item
 Dark Justiciar Helm	어둠의 심판관 투구	draft	low	item; Helm/Helmet 구분 불명
 Dark Justiciar Helmet	어둠의 심판관 투구	draft	low	item; Helm/Helmet 구분 불명
-Dark Justiciar Mask	암흑 심판관 가면	draft	low	item
+Dark Justiciar Mask	어둠의 심판관 가면	draft	medium	align Dark Justiciar with Half-Plate/Helm rows (어둠의 심판관)
 Dark Lady's Awareness	어둠의 여인의 자각	draft	low	condition
 Dark Lady's Erudition	어둠의 여인의 박식	draft	low	condition
 Dark Lady's Fool	어둠의 여인의 바보	draft	low	condition
@@ -180,7 +180,7 @@ Dark Lady's Grace	어둠의 여인의 은총	draft	low	feature
 Dark Lady's Ire	어둠의 여인의 분노	draft	low	feature
 Dark Lady's Reckoning	어둠의 여인의 심판	draft	low	condition
 Dark One's Own Luck	어둠의 존재의 행운	draft	medium	feature
-Dark Urge	어두운 충동	draft	high	character
+Dark Urge	어둠의 충동	draft	medium	official name of the origin character
 Darkness	어둠	draft	high	spell
 Darkvision	암시야	draft	high	feature
 Dash	질주	draft	high	rule
@@ -272,7 +272,7 @@ Fire	화염	draft	high	damage-type
 Firzu's Ring of Trading	피르주의 거래 반지	draft	low	item
 Flaming Fist Helmet	불주먹 용병단 투구	draft	low	item
 Flawed Helldusk Gloves	결함 있는 지옥황혼 장갑	draft	low	item
-Flawed Helldusk Helmet	결함 있는 헬더스크 투구	draft	low	item
+Flawed Helldusk Helmet	결함 있는 지옥황혼 투구	draft	medium	align Helldusk with other rows (지옥황혼)
 Flesh Rot	살점 부패	draft	low	condition
 Fog Cloud	안개구름	draft	medium	spell
 Folk Hero	민중 영웅	draft	medium	background
@@ -323,7 +323,7 @@ Harmonic Dueller	조화로운 결투가	draft	low	feature
 Harmonium Halberd	하모니움 미늘창	draft	low	item
 Hasted	가속	draft	medium	condition
 Haunted One	귀신 들린 자	draft	low	background
-Heavily Armoured	중갑 무장	draft	medium	feature; feat
+Heavily Armoured	중갑 숙련	draft	medium	feat family: align with Lightly/Moderately Armoured (경갑/평갑 숙련)
 Heavily Encumbered	심한 과적	draft	low	condition
 Heavily Obscured	심하게 가려짐	draft	low	rule
 Heavy	무거움	draft	low	other; 무기 속성
@@ -348,7 +348,7 @@ Her Voice: Transforming	그녀의 목소리: 변신	draft	low	feature
 Hex (Charisma)	주술 (매력)	draft	medium	spell
 Hex (Dexterity)	주술 (민첩)	draft	medium	spell
 Hex (Intelligence)	주술 (지능)	draft	medium	spell
-Hex (Strength)	주술 (힘)	draft	medium	spell
+Hex (Strength)	주술 (근력)	draft	high	align with Strength (근력)
 Hex (Wisdom)	주술 (지혜)	draft	medium	spell
 hidden	숨음	draft	low	condition; hidden
 Hide	숨기	draft	medium	rule
@@ -407,7 +407,7 @@ Knowledge Domain	지식 권역	draft	medium	subclass
 Knowledge of the Ages: Charisma	시대의 지식: 매력	draft	low	feature
 Knowledge of the Ages: Dexterity	시대의 지식: 민첩	draft	low	feature
 Knowledge of the Ages: Intelligence	시대의 지식: 지능	draft	low	feature
-Knowledge of the Ages: Strength	시대의 지식: 힘	draft	low	feature
+Knowledge of the Ages: Strength	시대의 지식: 근력	draft	high	align with Strength (근력)
 Knowledge of the Ages: Wisdom	시대의 지식: 지혜	draft	low	feature
 Lae'zel	레이젤	draft	high	character
 Lay on Hands	치유의 손길	draft	medium	feature
@@ -434,7 +434,7 @@ Mage Breaker	마법사 파괴자	draft	medium	feature; ranger favoured enemy
 Mage's Friend	마법사의 친구	draft	low	feature; item passive
 Magic Mirror	마법 거울	draft	medium	other
 main hand	주 무기 손	draft	medium	other
-Mantle of Inspiration	고양의 망토	draft	low	feature
+Mantle of Inspiration	고양감의 망토	draft	medium	Inspiration family unified on 고양감
 Martial Weapons	군용 무기	draft	high	item
 Mask of Soul Perception	영혼 인지의 가면	draft	low	item
 Medicine	의학	draft	medium	skill
@@ -490,7 +490,7 @@ party member	파티원	draft	medium	rule
 Pass Without Trace	흔적 없는 이동	draft	medium	spell
 passive	지속 효과	draft	medium	rule
 Passive checks	수동 판정	draft	medium	rule
-passive feature	패시브 특성	draft	low	rule
+passive feature	지속 효과 특성	draft	medium	align with passive (지속 효과)
 Passive Perception	수동 포착	draft	medium	rule
 passive Perception check	수동 포착 판정	draft	medium	rule
 Penalty	페널티	draft	medium	rule
@@ -520,7 +520,7 @@ proficiency bonus	숙련 보너스	draft	high	rule
 Prone	넘어짐	draft	medium	condition
 Protective Plate	보호의 판금 갑옷	draft	low	item
 Psionic Drain	초능력 흡수	draft	low	feature
-Psionic Weakening	사이오닉 약화	draft	low	condition
+Psionic Weakening	초능력 약화	draft	low	align Psionic with majority of rows (초능력)
 Psychic	정신	draft	high	damage-type
 Psychic Rend	정신 분열	draft	low	feature
 Ptarian Pacifism	프타리스의 평화주의	draft	low	feature
@@ -554,7 +554,7 @@ resistance	저항	draft	high	rule
 Resonance Stone	공명석	draft	low	item
 Restrained	포박	draft	low	condition; 속박 표기 가능성
 Reverberation	반향	draft	low	condition
-Ring Mail Armour	링 메일 갑옷	draft	low	item
+Ring Mail Armour	고리 갑옷	draft	medium	align with Ring Mail Armour +1/+2 and native armour names (미늘 갑옷, 판금띠 갑옷)
 Ring Mail Armour +1	고리 갑옷 +1	draft	low	item
 Ring Mail Armour +2	고리 갑옷 +2	draft	low	item
 Ring of Geniality	상냥함의 반지	draft	low	item
@@ -637,7 +637,7 @@ Steelwatcher Helmet	강철 감시자 투구	draft	low	item
 Stirring Execution	고무적인 처형	draft	low	feature
 Stolen Vigour	훔친 활력	draft	low	condition
 Strength	근력	draft	high	ability
-Strength Drain	힘 흡수	draft	low	condition
+Strength Drain	근력 흡수	draft	high	align with Strength (근력)
 Stricken With Slimy Doom	끈적이는 파멸에 걸림	draft	low	condition; disease
 Stunned	기절	draft	medium	condition
 subclass	하위 클래스	draft	high	rule
@@ -658,7 +658,7 @@ temporary hit points	임시 생명력	draft	medium	rule
 Tharchiate Withering	타르키에이트의 쇠약	draft	low	condition
 Thaumaturgy	단순 마술	draft	medium	spell
 The Graceful Cloth	우아한 옷	draft	low	item
-The Mighty Cloth	강력한 천	draft	low	item
+The Mighty Cloth	강력한 옷	draft	low	Cloth = clothing; align with The Graceful Cloth / Drunken Cloth (옷)
 The Pointy Hat	뾰족 모자	draft	low	item
 The Reviving Hands	소생의 손	draft	low	item
 The Speedy Lightfeet	날랜 가벼운 발	draft	low	item
@@ -672,7 +672,7 @@ Titanstring Bow	타이탄 시위 활	draft	low	item
 Tongue of Madness	광기의 혀	draft	low	condition
 Tortured	고문당함	draft	low	condition
 traders	상인	draft	medium	other
-Trading and item pricing	거래와 물품 가격	draft	low	other; wiki page title
+Trading and item pricing	거래와 아이템 가격	draft	medium	align with item (아이템)
 Training in War and Song	전쟁과 노래의 훈련	draft	low	feature
 Transmutation	변환술	draft	medium	other; 마법 학파
 Transmutation School	변환술 학파	draft	medium	subclass
