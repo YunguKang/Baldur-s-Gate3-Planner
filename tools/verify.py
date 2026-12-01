@@ -21,6 +21,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 EN = ROOT / "data" / "en"
 KO = ROOT / "data" / "ko"
+STAGING = ROOT / ".cache" / "ko-staging"   # agents write here; promote.py moves verified pages
 
 LINK_RE = re.compile(r"\]\(((?:[^()\s]|\([^()\s]*\))+)\)")
 DICE_RE = re.compile(r"(?<![A-Za-z0-9])\d*d\d+(?!\d)")
@@ -72,7 +73,8 @@ def structure(body: str):
 
 def check(ko_path: Path) -> tuple[list[str], list[str]]:
     errors, warns = [], []
-    rel = ko_path.relative_to(KO)
+    tree = STAGING if ko_path.is_relative_to(STAGING) else KO
+    rel = ko_path.relative_to(tree)
     en_path = EN / rel
     if not en_path.exists():
         return [f"no English source {en_path.relative_to(ROOT)}"], []
@@ -144,7 +146,7 @@ def main(argv: list[str]) -> int:
     bad = 0
     for f in files:
         errors, warns = check(f)
-        rel = f.relative_to(ROOT)
+        rel = f.relative_to(ROOT) if f.is_relative_to(ROOT) else f
         if errors:
             bad += 1
             print(f"FAIL {rel}")

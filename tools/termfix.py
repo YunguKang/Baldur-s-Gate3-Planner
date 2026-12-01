@@ -27,6 +27,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EN = ROOT / "data" / "en"
 KO = ROOT / "data" / "ko"
+STAGING = ROOT / ".cache" / "ko-staging"
+
+
+def rel_of(ko: Path) -> Path:
+    return ko.relative_to(STAGING if ko.is_relative_to(STAGING) else KO)
 GLOSSARY = ROOT / "data" / "glossary" / "terms.tsv"
 LINK_RE = re.compile(r"\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)")
 
@@ -105,7 +110,7 @@ def cmd_links(args, apply):
     g = load_glossary()
     total = 0
     for ko in files(args):
-        en = EN / ko.relative_to(KO)
+        en = EN / rel_of(ko)
         if not en.exists():
             continue
         _, en_body = body_split(en.read_text(encoding="utf-8"))
