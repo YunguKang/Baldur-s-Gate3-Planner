@@ -67,7 +67,7 @@ wiki_categories:
 | [고리 갑옷 +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1) | +1 | 모든 근력 능력 판정 |
 | [고리 갑옷 +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2) | +1 | 모든 근력 능력 판정 |
 | [판금띠 갑옷 +2](https://bg3.wiki/wiki/Splint_Armour_%2B2) | +1 | 모든 근력 능력 판정 |
-| [강력한 천](https://bg3.wiki/wiki/The_Mighty_Cloth) | 이점 | 모든 근력 능력 판정 |
+| [강력한 옷](https://bg3.wiki/wiki/The_Mighty_Cloth) | 이점 | 모든 근력 능력 판정 |
 | [날랜 가벼운 발](https://bg3.wiki/wiki/The_Speedy_Lightfeet) | +1 |  |
 | [원치 않는 걸작 각반](https://bg3.wiki/wiki/Unwanted_Masterwork_Greaves) | +1 |  |
 | [생명 도관 장화](https://bg3.wiki/wiki/Vital_Conduit_Boots) | +1 |  |
@@ -75,10 +75,10 @@ wiki_categories:
 | 이름 | 보너스 또는<br> 페널티 | 비고 |
 |---|---|---|
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
-| [아스트랄 지식: 힘](https://bg3.wiki/wiki/Astral_Knowledge:_Strength) | 숙련 |  |
-| [바드의 영감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
+| [아스트랄 지식: 근력](https://bg3.wiki/wiki/Astral_Knowledge:_Strength) | 숙련 |  |
+| [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
-| [저주 부여: 힘 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Strength_Disadvantage) | 불리점 | 모든 근력 능력 판정 |
+| [저주 부여: 근력 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Strength_Disadvantage) | 불리점 | 모든 근력 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
 | [황소의 힘](https://bg3.wiki/wiki/Bull's_Strength) | 이점 | 모든 근력 능력 판정 |
 | [전염: 오물열](https://bg3.wiki/wiki/Contagion:_Filth_Fever) | 불리점 | 모든 근력 능력 판정 |
@@ -88,8 +88,8 @@ wiki_categories:
 | [광분](https://bg3.wiki/wiki/Frenzy) | 이점 | 모든 근력 능력 판정 |
 | [거인의 격노](https://bg3.wiki/wiki/Giant's_Rage) | 이점 | 모든 근력 능력 판정 |
 | [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
-| [주술 (힘)](https://bg3.wiki/wiki/Hex_(Strength)) | 불리점 | 모든 근력 능력 판정 |
-| [시대의 지식: 힘](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Strength) | 숙련 |  |
+| [주술 (근력)](https://bg3.wiki/wiki/Hex_(Strength)) | 불리점 | 모든 근력 능력 판정 |
+| [시대의 지식: 근력](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Strength) | 숙련 |  |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [격노](https://bg3.wiki/wiki/Rage) | 이점 | 모든 근력 능력 판정 |
 | [격노: 곰의 심장](https://bg3.wiki/wiki/Rage:_Bear_Heart) | 이점 | 모든 근력 능력 판정 |

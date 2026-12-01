@@ -73,7 +73,7 @@ wiki_categories:
 
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2 또는 선택한 능력치 둘에 +1, 최대 20까지
 - [운동선수](https://bg3.wiki/wiki/Feats): 근력 또는 민첩에 +1
-- [중갑 무장](https://bg3.wiki/wiki/Heavily_Armoured_(feat)): 근력에 +1
+- [중갑 숙련](https://bg3.wiki/wiki/Heavily_Armoured_(feat)): 근력에 +1
 - [중갑의 달인](https://bg3.wiki/wiki/Heavy_Armour_Master_(feat)): 근력에 +1
 - [경갑 숙련](https://bg3.wiki/wiki/Lightly_Armoured_(feat)): 근력 또는 민첩에 +1
 - [평갑 숙련](https://bg3.wiki/wiki/Moderately_Armoured_(feat)): 근력 또는 민첩에 +1
@@ -98,7 +98,7 @@ wiki_categories:
 - [깨진 약속](https://bg3.wiki/wiki/Broken_Promises): 긴 휴식 전까지 근력을 +2 올리고, 그 뒤 영구적으로 -1 내린다
 - [악마 저지 가면](https://bg3.wiki/wiki/Devilfoil_Mask): 마찬가지로 가면을 쓴 주변 크리처 하나당 근력을 +1 올린다
 - [하모니움 미늘창](https://bg3.wiki/wiki/Harmonium_Halberd): 근력을 +2 올린다 *(최대 23)*
-- [강력한 천](https://bg3.wiki/wiki/The_Mighty_Cloth): 근력을 +2 올린다 *(최대 20)*
+- [강력한 옷](https://bg3.wiki/wiki/The_Mighty_Cloth): 근력을 +2 올린다 *(최대 20)*
 
 ### 내성 굴림에 영향을 주는 아이템
 
@@ -107,8 +107,8 @@ wiki_categories:
 - [암흑기사의 건틀릿](https://bg3.wiki/wiki/Blackguard's_Gauntlets)
 - [대뇌 성채 장갑](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves)
 - [분화구 살점 장갑](https://bg3.wiki/wiki/Craterflesh_Gloves)
-- [암흑 심판관 건틀릿 (고급)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))
-- [암흑 심판관 건틀릿 (희귀)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
+- [어둠의 심판관 건틀릿 (고급)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))
+- [어둠의 심판관 건틀릿 (희귀)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
 - [드워프 판금띠 갑옷](https://bg3.wiki/wiki/Dwarven_Splintmail)
 - [결함 있는 지옥황혼 장갑](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
 - [언덕 거인의 힘 건틀릿](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
@@ -122,7 +122,7 @@ wiki_categories:
 - [달인들의 유산](https://bg3.wiki/wiki/Legacy_of_the_Masters)
 - [빛나는 장갑](https://bg3.wiki/wiki/Luminous_Gloves)
 - [금속성 장갑](https://bg3.wiki/wiki/Metallic_Gloves)
-- [링 메일 갑옷](https://bg3.wiki/wiki/Ring_Mail_Armour)
+- [고리 갑옷](https://bg3.wiki/wiki/Ring_Mail_Armour)
 - [고리 갑옷 +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1)
 - [고리 갑옷 +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2)
 - [판금띠 갑옷 +2](https://bg3.wiki/wiki/Splint_Armour_%2B2)
@@ -131,7 +131,7 @@ wiki_categories:
 
 ### 능력 판정에 영향을 주는 아이템
 
-다음 아이템은 패시브 특성 [신체 보조](https://bg3.wiki/wiki/Body_Aid)를 부여하며, 이 특성은 근력 능력 판정과 내성 굴림에 +1 보너스를 부여한다:
+다음 아이템은 지속 효과 특성 [신체 보조](https://bg3.wiki/wiki/Body_Aid)를 부여하며, 이 특성은 근력 능력 판정과 내성 굴림에 +1 보너스를 부여한다:
 
 - [드워프 판금띠 갑옷](https://bg3.wiki/wiki/Dwarven_Splintmail)
 - [고리 갑옷 +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1)
@@ -151,7 +151,7 @@ wiki_categories:
 
 다음 상태는 캐릭터의 근력 수치에 영향을 준다:
 
-- [능력치 흡수: 힘](https://bg3.wiki/wiki/Ability_Drain:_Strength) 중첩당 -1, 최소 1까지
+- [능력치 흡수: 근력](https://bg3.wiki/wiki/Ability_Drain:_Strength) 중첩당 -1, 최소 1까지
 - [절대자의 잠식](https://bg3.wiki/wiki/Absolute_Consumption_(stage_1)) (1단계) -5
 - [절대자의 잠식](https://bg3.wiki/wiki/Absolute_Consumption_(stage_2)) (2단계) -6
 - [절대자의 잠식](https://bg3.wiki/wiki/Absolute_Consumption_(stage_3)) (3단계) -7
@@ -164,5 +164,5 @@ wiki_categories:
 - [아울베어의 격노](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape)) +2
 - [프타리스의 평화주의](https://bg3.wiki/wiki/Ptarian_Pacifism) -4
 - [대지의 정령](https://bg3.wiki/wiki/Spirit_of_the_Land) +1
-- [힘 흡수](https://bg3.wiki/wiki/Strength_Drain_(condition)) -4
+- [근력 흡수](https://bg3.wiki/wiki/Strength_Drain_(condition)) -4
 - [훔친 활력](https://bg3.wiki/wiki/Stolen_Vigour_(Strength)) -2

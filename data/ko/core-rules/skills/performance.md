@@ -36,7 +36,7 @@ wiki_categories:
 - [바드](https://bg3.wiki/wiki/Bard)
 - [로그](https://bg3.wiki/wiki/Rogue)
 
-다음 클래스 패시브 특성은 **공연** 숙련을 부여한다:
+다음 클래스 지속 효과 특성은 **공연** 숙련을 부여한다:
 
 - [취중 공연](https://bg3.wiki/wiki/Drunken_Performance)
 - [전쟁과 노래의 훈련](https://bg3.wiki/wiki/Training_in_War_and_Song)
@@ -72,7 +72,7 @@ wiki_categories:
 | [비전 사격: 현혹의 화살](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 매력](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma) | 숙련 |  |
-| [바드의 영감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
+| [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 매력 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Charisma_Disadvantage) | 불리점 | 모든 매력 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
@@ -91,7 +91,7 @@ wiki_categories:
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [본능적 매혹](https://bg3.wiki/wiki/Instinctive_Charm) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [시대의 지식: 매력](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Charisma) | 숙련 |  |
-| [고양의 망토](https://bg3.wiki/wiki/Mantle_of_Inspiration) | 이점 | 대화 중 모든 매력 능력 판정 |
+| [고양감의 망토](https://bg3.wiki/wiki/Mantle_of_Inspiration) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [위풍당당](https://bg3.wiki/wiki/Panache) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [올챙이 매혹](https://bg3.wiki/wiki/Tadpole_Charm) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [단순 마술](https://bg3.wiki/wiki/Thaumaturgy) | 이점 | 협박/공연 기술 판정 |

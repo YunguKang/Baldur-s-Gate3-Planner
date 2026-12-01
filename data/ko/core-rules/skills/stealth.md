@@ -55,14 +55,14 @@ wiki_categories:
 
 은신은 아군이 아닌 크리처의 시야 안에서 [숨기](https://bg3.wiki/wiki/Hide)를 사용하는 동안 발각되지 않기 위해 쓰인다. 숨은 캐릭터가 아군이 아닌 크리처의 시야에 들어갔을 때, 그 캐릭터가:
 
-- [구역 정리](https://bg3.wiki/wiki/Clear_Area) 상태이거나 근접 범위 안에 있으면 은신 판정 없이 즉시 발각된다.
+- [가려지지 않은 구역](https://bg3.wiki/wiki/Clear_Area) 상태이거나 근접 범위 안에 있으면 은신 판정 없이 즉시 발각된다.
 - [약간 가려짐](https://bg3.wiki/wiki/Lightly_Obscured) 상태이면 매 턴, 턴제 모드가 아닐 때는 6초마다 은신 판정을 한다. [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)는 상대 크리처의 [수동 포착](https://bg3.wiki/wiki/Passive_Perception)이다.
 - [심하게 가려짐](https://bg3.wiki/wiki/Heavily_Obscured) 상태이면 은신 판정을 하지 않는다.
 - 참고: 많은 크리처가 표시되지 않는 2 m (7 ft) [암시야](https://bg3.wiki/wiki/Darkvision) 지속 효과를 지니고 있으며, 이 범위 안에서는 아래와 같이 취급된다.
 
 크리처의 [암시야](https://bg3.wiki/wiki/Darkvision) 또는 [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision) 범위 안에서 숨을 때:
 
-- [약간 가려짐](https://bg3.wiki/wiki/Lightly_Obscured) 상태의 크리처는 대신 [구역 정리](https://bg3.wiki/wiki/Clear_Area) 상태로 간주된다.
+- [약간 가려짐](https://bg3.wiki/wiki/Lightly_Obscured) 상태의 크리처는 대신 [가려지지 않은 구역](https://bg3.wiki/wiki/Clear_Area) 상태로 간주된다.
 - [심하게 가려짐](https://bg3.wiki/wiki/Heavily_Obscured) 상태의 크리처는 대신 [약간 가려짐](https://bg3.wiki/wiki/Lightly_Obscured) 상태로 간주된다.
 - [안개구름](https://bg3.wiki/wiki/Fog_Cloud)이나 [어둠](https://bg3.wiki/wiki/Darkness) 안의 크리처는 계속 [심하게 가려짐](https://bg3.wiki/wiki/Heavily_Obscured) 상태로 간주된다.
 
@@ -131,7 +131,7 @@ wiki_categories:
 | [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth) | 이점 | 모든 민첩 능력 판정, 민첩 +2 |
 | [비코니아의 여사제 로브](https://bg3.wiki/wiki/Viconia's_Priestess_Robe) | 이점 | (가려진 상태에서)[1] |
 
-1. ↑ 1.0 1.1 1.2 이 아이템들은 게임 내에서 착용자가 [가려짐](https://bg3.wiki/wiki/Obscured) 상태일 때 은신 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 준다고 설명되어 있지만 현재 버그가 있다. 가려짐 수준을 확인하지 않고 항상 보너스가 적용되며, [구역 정리](https://bg3.wiki/wiki/Clear_Area) 상태에서도 마찬가지다
+1. ↑ 1.0 1.1 1.2 이 아이템들은 게임 내에서 착용자가 [가려짐](https://bg3.wiki/wiki/Obscured) 상태일 때 은신 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 준다고 설명되어 있지만 현재 버그가 있다. 가려짐 수준을 확인하지 않고 항상 보너스가 적용되며, [가려지지 않은 구역](https://bg3.wiki/wiki/Clear_Area) 상태에서도 마찬가지다
 
 #### 기술 판정 불리점
 
@@ -149,7 +149,7 @@ wiki_categories:
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [늑대의 면모](https://bg3.wiki/wiki/Aspect_of_the_Wolf) | +민첩 수정치 | 사용자의 민첩 수정치 |
 | [아스트랄 지식: 민첩](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity) | 숙련 | 모든 민첩 기술 |
-| [바드의 영감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
+| [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [행운 왜곡: 능력 판정 페널티](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty) | -1d4 | 모든 능력 판정 |
 | [저주 부여: 민첩 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Dexterity_Disadvantage) | 불리점 | 모든 민첩 능력 판정 |

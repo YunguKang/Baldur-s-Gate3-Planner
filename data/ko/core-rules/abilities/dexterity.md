@@ -73,7 +73,7 @@ wiki_categories:
 다음 아이템은 민첩 내성 굴림에 +1을 더한다:
 
 - [끈기의 장화](https://bg3.wiki/wiki/Boots_of_Persistence)
-- [사이오닉 이동의 장화](https://bg3.wiki/wiki/Boots_of_Psionic_Movement)
+- [초능력 이동의 장화](https://bg3.wiki/wiki/Boots_of_Psionic_Movement)
 - [흉갑 +2](https://bg3.wiki/wiki/Breastplate_%2B2)
 - [사슬 셔츠 +2](https://bg3.wiki/wiki/Chain_Shirt_%2B2)
 - [은밀한 두건](https://bg3.wiki/wiki/Covert_Cowl)
@@ -97,11 +97,11 @@ wiki_categories:
 
 다음 아이템은 민첩 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 부여한다:
 
-- [사신의 포옹](https://bg3.wiki/wiki/Reaper's_Embrace): [사신의 경직](https://bg3.wiki/wiki/Reaper's_Rigidity) 패시브 특성이 활성화된 경우
+- [사신의 포옹](https://bg3.wiki/wiki/Reaper's_Embrace): [사신의 경직](https://bg3.wiki/wiki/Reaper's_Rigidity) 지속 효과 특성이 활성화된 경우
 
 ### 민첩 판정에 영향을 주는 아이템
 
-다음 아이템은 패시브 특성 [균형](https://bg3.wiki/wiki/Balance)을 부여하며, 이 특성은 민첩 능력 판정에 +1 보너스를 부여한다:
+다음 아이템은 지속 효과 특성 [균형](https://bg3.wiki/wiki/Balance)을 부여하며, 이 특성은 민첩 능력 판정에 +1 보너스를 부여한다:
 
 - [흉갑 +2](https://bg3.wiki/wiki/Breastplate_%2B2)
 - [사슬 셔츠 +2](https://bg3.wiki/wiki/Chain_Shirt_%2B2)

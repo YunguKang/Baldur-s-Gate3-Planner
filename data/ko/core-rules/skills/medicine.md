@@ -29,7 +29,7 @@ wiki_categories:
 
 다음 출신은 **의학** 숙련을 부여한다:
 
-- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One) ([어두운 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) 한정)
+- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One) ([어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) 한정)
 
 다음 클래스는 레벨 1에 **의학**을 숙련 기술로 선택할 수 있다:
 
@@ -60,7 +60,7 @@ wiki_categories:
 |---|---|---|
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 지혜](https://bg3.wiki/wiki/Astral_Knowledge:_Wisdom) | 숙련 |  |
-| [바드의 영감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
+| [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 지혜 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Wisdom_Disadvantage) | 불리점 | 모든 지혜 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |

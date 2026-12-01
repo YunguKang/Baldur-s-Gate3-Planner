@@ -15,7 +15,7 @@ wiki_categories:
 
 # 설득 (Persuasion)
 
-**설득**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skill)로, 거의 대화의 [능력 판정](https://bg3.wiki/wiki/Abilities)에만 쓰인다. 설득은 [상인](https://bg3.wiki/wiki/Traders)이 제시하는 가격에도 영향을 주며, 상인과 대화하는 파티원에 대한 상인의 [호감도](https://bg3.wiki/wiki/Attitude) 수치도 함께 영향을 준다.
+**설득**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skill)로, 거의 대화의 [능력 판정](https://bg3.wiki/wiki/Abilities)에만 쓰인다. 설득은 [상인](https://bg3.wiki/wiki/Traders)이 제시하는 가격에도 영향을 주며, 상인과 대화하는 파티원에 대한 상인의 [태도](https://bg3.wiki/wiki/Attitude) 수치도 함께 영향을 준다.
 
 > “ 매력을 발휘합니다. 구슬리고 꾑니다. „
 
@@ -45,7 +45,7 @@ wiki_categories:
 ## 용도
 
 - 대화에서 쓰인다.
-- 상인에게 팔거나 상인에게서 사는 물건의 가격을 정하는 데 영향을 준다. 자세한 내용은 [거래와 물품 가격](https://bg3.wiki/wiki/Trading_and_item_pricing) 참조.
+- 상인에게 팔거나 상인에게서 사는 물건의 가격을 정하는 데 영향을 준다. 자세한 내용은 [거래와 아이템 가격](https://bg3.wiki/wiki/Trading_and_item_pricing) 참조.
 
 ## 보너스 및 페널티 수단
 
@@ -70,7 +70,7 @@ wiki_categories:
 | [비전 사격: 현혹의 화살](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 매력](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma) | 숙련 | 모든 매력 기술 |
-| [바드의 영감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
+| [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 매력 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Charisma_Disadvantage) | 불리점 | 모든 매력 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
@@ -89,7 +89,7 @@ wiki_categories:
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [본능적 매혹](https://bg3.wiki/wiki/Instinctive_Charm) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [시대의 지식: 매력](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Charisma) | 숙련 | 모든 매력 기술 |
-| [고양의 망토](https://bg3.wiki/wiki/Mantle_of_Inspiration) | 이점 | 대화 중 모든 매력 능력 판정 |
+| [고양감의 망토](https://bg3.wiki/wiki/Mantle_of_Inspiration) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [위풍당당](https://bg3.wiki/wiki/Panache) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [올챙이 매혹](https://bg3.wiki/wiki/Tadpole_Charm) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [흡혈귀의 물기](https://bg3.wiki/wiki/Vampire_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |

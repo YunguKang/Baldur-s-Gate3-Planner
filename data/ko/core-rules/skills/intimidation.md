@@ -61,7 +61,7 @@ wiki_categories:
 | [절대적 확신의 목걸이](https://bg3.wiki/wiki/Absolute_Confidence_Amulet) | -1 |  |
 | [뼈가시 투구](https://bg3.wiki/wiki/Bonespike_Helmet) | +2 |  |
 | [용사의 사슬](https://bg3.wiki/wiki/Champion's_Chain) | +2 | 아군 하나에게 10턴 동안 ([폭군의 혀](https://bg3.wiki/wiki/Tyrant_Tongue) 사용) |
-| [암흑 심판관 가면](https://bg3.wiki/wiki/Dark_Justiciar_Mask) | +1 |  |
+| [어둠의 심판관 가면](https://bg3.wiki/wiki/Dark_Justiciar_Mask) | +1 |  |
 | [드래곤본의 기량 영약: 산성](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)<br> [드래곤본의 기량 영약: 화염](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)<br> [드래곤본의 기량 영약: 냉기](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)<br> [드래곤본의 기량 영약: 번개](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)<br> [드래곤본의 기량 영약: 독](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison) | 이점 | 협박/설득 기술 판정 |
 | [하플링의 행운 영약](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | 이점 | 모든 능력 판정 |
 | [인간의 다재다능 영약](https://bg3.wiki/wiki/Elixir_of_Human_Versatility) | 숙련 | 모든 기술 |
@@ -74,7 +74,7 @@ wiki_categories:
 | [비전 사격: 현혹의 화살](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
 | [아스트랄 지식: 매력](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma) | 숙련 |  |
-| [바드의 영감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
+| [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 왜곡: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 매력 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Charisma_Disadvantage) | 불리점 | 모든 매력 능력 판정 |
 | [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
@@ -93,7 +93,7 @@ wiki_categories:
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [본능적 매혹](https://bg3.wiki/wiki/Instinctive_Charm) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [시대의 지식: 매력](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Charisma) | 숙련 |  |
-| [고양의 망토](https://bg3.wiki/wiki/Mantle_of_Inspiration) | 이점 | 대화 중 모든 매력 능력 판정 |
+| [고양감의 망토](https://bg3.wiki/wiki/Mantle_of_Inspiration) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [위풍당당](https://bg3.wiki/wiki/Panache) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [올챙이 매혹](https://bg3.wiki/wiki/Tadpole_Charm) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [단순 마술](https://bg3.wiki/wiki/Thaumaturgy) | 이점 | 협박 및 공연 기술 판정 |
