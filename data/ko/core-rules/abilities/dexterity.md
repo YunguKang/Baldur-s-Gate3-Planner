@@ -16,9 +16,9 @@ wiki_categories:
 
 # 민첩 (Dexterity)
 
-**민첩**은 [능력치](../abilities.md)의 하나로, [로그](../../classes/rogue.md), [레인저](../../classes/ranger.md), [몽크](../../classes/monk.md) 및 그 밖에 [교묘함](../../unsorted/finesse.md) 무기를 쓰는 이들의 핵심 능력치다.
+**민첩**은 [능력치](https://bg3.wiki/wiki/Abilities)의 하나로, [로그](https://bg3.wiki/wiki/Rogue), [레인저](https://bg3.wiki/wiki/Ranger), [몽크](https://bg3.wiki/wiki/Monk) 및 그 밖에 [교묘함](https://bg3.wiki/wiki/Finesse) 무기를 쓰는 이들의 핵심 능력치다.
 
-민첩은 [곡예](../skills/acrobatics.md), [손재주](../skills/sleight-of-hand.md), [은신](../skills/stealth.md) 기술과 원거리 무기 및 교묘함 무기의 [명중 굴림](../attacks.md)에 영향을 준다. 또한 [우선권](../initiative.md)과 [방어력](../armour-class.md)에도 영향을 준다.
+민첩은 [곡예](../skills/acrobatics.md), [손재주](../skills/sleight-of-hand.md), [은신](../skills/stealth.md) 기술과 원거리 무기 및 교묘함 무기의 [명중 굴림](https://bg3.wiki/wiki/Attacks)에 영향을 준다. 또한 [우선권](https://bg3.wiki/wiki/Initiative)과 [방어력](https://bg3.wiki/wiki/Armour_Class)에도 영향을 준다.
 
 > “ 날렵함, 반사 신경, 균형입니다. 원거리 무기와 교묘함 무기의 효율에 영향을 줍니다. 우선권과 방어력에도 영향을 줍니다. „
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 민첩 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
 
 | 능력치 | 수정치 값 |  | 능력치 | 수정치 값 |
 |---|---|---|---|---|
@@ -46,10 +46,10 @@ wiki_categories:
 - [에델 아주머니의 머리카락](https://bg3.wiki/wiki/Auntie_Ethel's_Hair): 선택한 능력치 하나에 +1
 - [상실의 거울](https://bg3.wiki/wiki/Mirror_of_Loss): 선택한 능력치 하나에 +2, 최대 24까지
 
-다음 [재주](../../feats/feats.md)는 민첩을 *기본* 수치 20까지 올릴 수 있다:
+다음 [재주](https://bg3.wiki/wiki/Feats)는 민첩을 *기본* 수치 20까지 올릴 수 있다:
 
-- [능력치 향상](../../feats/feats.md): 선택한 능력치 하나에 +2 또는 선택한 능력치 둘에 +1, 최대 20까지
-- [운동선수](../../feats/feats.md): 근력 또는 민첩에 +1
+- [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2 또는 선택한 능력치 둘에 +1, 최대 20까지
+- [운동선수](https://bg3.wiki/wiki/Feats): 근력 또는 민첩에 +1
 - [경갑 숙련](https://bg3.wiki/wiki/Lightly_Armoured_(feat)) 근력 또는 민첩에 +1
 - [평갑 숙련](https://bg3.wiki/wiki/Moderately_Armoured_(feat)) 근력 또는 민첩에 +1
 - [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치 하나에 +1
@@ -65,7 +65,7 @@ wiki_categories:
 
 다음 아이템은 장착하고 있는 동안 민첩을 올린다:
 
-- [날랜 손가락 장갑](https://bg3.wiki/wiki/Nimblefinger_Gloves): 민첩을 [노움](../../races/gnome.md)은 +2, [하플링](../../races/halfling.md)과 [드워프](../../races/dwarf.md)는 +1 올린다.
+- [날랜 손가락 장갑](https://bg3.wiki/wiki/Nimblefinger_Gloves): 민첩을 [노움](https://bg3.wiki/wiki/Gnome)은 +2, [하플링](https://bg3.wiki/wiki/Halfling)과 [드워프](https://bg3.wiki/wiki/Dwarf)는 +1 올린다.
 - [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth): 민첩을 +2 올리고 *(최대 20)* 민첩 판정에 이점을 부여한다.
 
 ### 내성 굴림에 영향을 주는 아이템
@@ -88,7 +88,7 @@ wiki_categories:
 - [투척의 신발](https://bg3.wiki/wiki/Slinging_Shoes)
 - [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth)
 
-다음 아이템은 민첩 내성 굴림에 [이점](../advantage.md)을 부여한다:
+다음 아이템은 민첩 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
 
 - [곡예사의 신발](https://bg3.wiki/wiki/Acrobat_Shoes)
 - [엘프의 사슬 갑옷](https://bg3.wiki/wiki/Elven_Chain)
@@ -110,7 +110,7 @@ wiki_categories:
 - [생가죽 갑옷 +2](https://bg3.wiki/wiki/Hide_Armour_%2B2)
 - [가죽 갑옷 +2](https://bg3.wiki/wiki/Leather_Armour_%2B2)
 
-다음 아이템은 민첩 능력 판정에 [이점](../advantage.md)을 부여한다:
+다음 아이템은 민첩 능력 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
 
 - [공명석](https://bg3.wiki/wiki/Resonance_Stone)
 - [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth)
@@ -119,7 +119,7 @@ wiki_categories:
 
 ### 민첩의 혜택을 받는 아이템
 
-다음 [평갑](../../equipment/armour/armour.md)에는 [특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 특성이 있어, 착용하는 동안 민첩 수정치를 평갑의 일반적인 한도인 +2로 제한받지 않고 전부 방어력에 더할 수 있다:
+다음 [평갑](https://bg3.wiki/wiki/Armour)에는 [특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 특성이 있어, 착용하는 동안 민첩 수정치를 평갑의 일반적인 한도인 +2로 제한받지 않고 전부 방어력에 더할 수 있다:
 
 - [민첩의 갑옷](https://bg3.wiki/wiki/Armour_of_Agility)
 - [날 선 올가미 흉갑](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass)

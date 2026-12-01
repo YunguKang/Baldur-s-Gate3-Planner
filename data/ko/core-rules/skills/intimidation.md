@@ -17,7 +17,7 @@ wiki_categories:
 
 **협박**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-크리처의 매력 수치가 높을수록 상대를 겁주어 굴복시키는 협박 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+크리처의 매력 수치가 높을수록 상대를 겁주어 굴복시키는 협박 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 약자를 괴롭힙니다. 위협하고 공포를 불러일으킵니다. „
 
@@ -25,28 +25,28 @@ wiki_categories:
 
 ## 숙련
 
-협박에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+협박에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 **협박** 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **협박** 숙련을 부여한다:
 
-- [귀신 들린 자](../../backgrounds/haunted-one.md)
-- [군인](../../backgrounds/soldier.md)
+- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One)
+- [군인](https://bg3.wiki/wiki/Soldier)
 
 다음 클래스는 레벨 1에 **협박**을 숙련 기술로 선택할 수 있다:
 
-- [바바리안](../../classes/barbarian.md)
-- [바드](../../classes/bard.md)
-- [파이터](../../classes/fighter.md)
-- [팔라딘](../../classes/paladin.md)
-- [로그](../../classes/rogue.md)
-- [소서러](../../classes/sorcerer.md)
-- [워락](../../classes/warlock.md)
+- [바바리안](https://bg3.wiki/wiki/Barbarian)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [파이터](https://bg3.wiki/wiki/Fighter)
+- [팔라딘](https://bg3.wiki/wiki/Paladin)
+- [로그](https://bg3.wiki/wiki/Rogue)
+- [소서러](https://bg3.wiki/wiki/Sorcerer)
+- [워락](https://bg3.wiki/wiki/Warlock)
 
-다음 [종족](../../races/races.md)은 **협박**에 숙련되어 있다:
+다음 [종족](https://bg3.wiki/wiki/Races)은 **협박**에 숙련되어 있다:
 
-- [하프오크](../../races/half-orc.md)
+- [하프오크](https://bg3.wiki/wiki/Half-Orc)
 
-[일리시드 능력](../../features/illithid-powers/illithid-powers.md) [일리시드 전문화](../../features/illithid-powers/illithid-expertise.md)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](../abilities.md) 중 하나에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
+[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](https://bg3.wiki/wiki/Abilities) 중 하나에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 
@@ -87,7 +87,7 @@ wiki_categories:
 | [독수리의 위엄](https://bg3.wiki/wiki/Eagle's_Splendour) | 이점 | 모든 매력 능력 판정 |
 | [요정의 존재감: 현혹](https://bg3.wiki/wiki/Fey_Presence:_Beguiling) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [친구](https://bg3.wiki/wiki/Friends) | 이점 | 대화 중 모든 매력 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (매력)](https://bg3.wiki/wiki/Hex_(Charisma)) | 불리점 | 모든 매력 능력 판정 |
 | [최면 응시](https://bg3.wiki/wiki/Hypnotic_Gaze) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
@@ -109,7 +109,7 @@ wiki_categories:
 | [페처의 호의](https://bg3.wiki/wiki/Fetcher's_Favour) | 1d4 | 모든 매력 능력 판정 |
 | [살점 부패](https://bg3.wiki/wiki/Flesh_Rot) | 불리점 | 모든 매력 능력 판정 |
 | [후츠의 밀주: 야수의 언어](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | 불리점 | 모든 매력 능력 판정 (야수 한정) |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
 | [대가를 치름](https://bg3.wiki/wiki/Paid_the_Price) | +1 |  |
 | [부패](https://bg3.wiki/wiki/Rotting) | 불리점 | 모든 매력 능력 판정 |
 | [광기의 혀](https://bg3.wiki/wiki/Tongue_of_Madness_(condition)) | 불리점 | 모든 매력 능력 판정 |

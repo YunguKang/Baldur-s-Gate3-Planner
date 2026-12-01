@@ -17,7 +17,7 @@ wiki_categories:
 
 **포착**은 [지혜](../abilities/wisdom.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-생물의 지혜 수치가 높을수록 숨겨진 물체나 생물을 찾아내는 포착 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+생물의 지혜 수치가 높을수록 숨겨진 물체나 생물을 찾아내는 포착 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 주변 환경을 관찰합니다. 숨겨진 세부 사항을 찾아냅니다. „
 
@@ -25,21 +25,21 @@ wiki_categories:
 
 ## 숙련
 
-포착에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+포착에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
 다음 클래스는 1레벨에 **포착**을 숙련 기술로 선택할 수 있다:
 
-- [바바리안](../../classes/barbarian.md)
-- [바드](../../classes/bard.md)
-- [드루이드](../../classes/druid.md)
-- [파이터](../../classes/fighter.md)
-- [레인저](../../classes/ranger.md)
-- [로그](../../classes/rogue.md)
+- [바바리안](https://bg3.wiki/wiki/Barbarian)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [드루이드](https://bg3.wiki/wiki/Druid)
+- [파이터](https://bg3.wiki/wiki/Fighter)
+- [레인저](https://bg3.wiki/wiki/Ranger)
+- [로그](https://bg3.wiki/wiki/Rogue)
 
-다음 [종족](../../races/races.md)은 **포착**에 숙련되어 있다:
+다음 [종족](https://bg3.wiki/wiki/Races)은 **포착**에 숙련되어 있다:
 
-- [엘프](../../races/elf.md)
-- [드로우](../../races/drow.md)
+- [엘프](https://bg3.wiki/wiki/Elf)
+- [드로우](https://bg3.wiki/wiki/Drow)
 
 ## 용도
 
@@ -47,7 +47,7 @@ wiki_categories:
 
 세계 또는 환경 포착 판정은 플레이어 캐릭터가 [함정](https://bg3.wiki/wiki/Traps), 숨겨진 용기나 장치, 매복, 그 밖의 주변 세부 사항을 감지하는 데 성공하는지 결정하는 데 쓰인다. 이는 일반 [기술 판정](https://bg3.wiki/wiki/Skill_check)이며, 플레이어 캐릭터가 감지할 수 있는 대상에 충분히 가까이 있으면 자동으로 이루어진다.
 
-[던전 탐구자](https://bg3.wiki/wiki/Dungeon_Delver) 재주의 [던전 탐구자: 포착](https://bg3.wiki/wiki/Dungeon_Delver:_Perception)이 있는 캐릭터는 이 판정에 [이점](../advantage.md)을 얻는다.
+[던전 탐구자](https://bg3.wiki/wiki/Dungeon_Delver) 재주의 [던전 탐구자: 포착](https://bg3.wiki/wiki/Dungeon_Delver:_Perception)이 있는 캐릭터는 이 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 얻는다.
 
 *참고:* 이 판정은 수동 포착 판정이라고 잘못 불리기도 한다. D&D 테이블탑에서는 보통 수동 판정이지만, 발더스 게이트 3에서는 자동 굴림으로 구현되어 있다. 게임 엔진에서는 `KnowledgeCheck`라고 부른다.
 
@@ -55,11 +55,11 @@ wiki_categories:
 
 ### 수동 포착
 
-[수동 판정](../passive-checks.md)은 d20을 실제로 굴리지 않는 능력 판정 또는 기술 판정이다. 대신 결과가 공식에 따라 바로 정해진다. 수동 포착 판정의 경우:
+[수동 판정](https://bg3.wiki/wiki/Passive_checks)은 d20을 실제로 굴리지 않는 능력 판정 또는 기술 판정이다. 대신 결과가 공식에 따라 바로 정해진다. 수동 포착 판정의 경우:
 
 10 + [지혜](../abilities/wisdom.md) 수정치 + [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus) (숙련된 경우) + 이점 수정치 + (그 밖의 모든 수정치)
 
-발더스 게이트 3에서 수동 포착은 주로 플레이어가 아닌 생물이 사용하며, 플레이어 캐릭터가 [숨음](../../features/actions/hide.md) 상태를 유지하기 위해 해야 하는 [은신](stealth.md) 판정의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)를 정한다. 플레이어 캐릭터가 하는 굴림은 전투 기록에 *숨기 판정*으로 표시된다.
+발더스 게이트 3에서 수동 포착은 주로 플레이어가 아닌 생물이 사용하며, 플레이어 캐릭터가 [숨음](https://bg3.wiki/wiki/Hide) 상태를 유지하기 위해 해야 하는 [은신](stealth.md) 판정의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)를 정한다. 플레이어 캐릭터가 하는 굴림은 전투 기록에 *숨기 판정*으로 표시된다.
 
 많은 생물은 표시되지 않는 고정 포착 보너스도 가지고 있다. 예를 들어 [아울베어](https://bg3.wiki/wiki/Owlbear)는 +5 보너스, [워그](https://bg3.wiki/wiki/Worg)는 +4 보너스가 있다. 다만 적을 살펴볼 때 기술은 표시되지 않으므로, 이 정보는 게임 안에서 쉽게 확인할 수 없다.
 
@@ -99,7 +99,7 @@ wiki_categories:
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
 | [에델의 곤충 떼](https://bg3.wiki/wiki/Ethel's_Insect_Plague) | 불리점 |  |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (지혜)](https://bg3.wiki/wiki/Hex_(Wisdom)) | 불리점 | 모든 지혜 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [곤충 떼](https://bg3.wiki/wiki/Insect_Plague) | 불리점 |  |
@@ -118,7 +118,7 @@ wiki_categories:
 | [던전 탐구자: 포착](https://bg3.wiki/wiki/Dungeon_Delver:_Perception) | 이점 |  |
 | [금지된 지식](https://bg3.wiki/wiki/Forbidden_Knowledge) | +1 | 모든 지혜 능력 판정 |
 | [손 떼, 꽃잎아](https://bg3.wiki/wiki/Hands_Off,_Petal) | 불리점 | 모든 지혜 능력 판정 |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
 | [빛 민감성](https://bg3.wiki/wiki/Light_Sensitivity) | 불리점 |  |
 | [대가를 치름](https://bg3.wiki/wiki/Paid_the_Price) | 불리점 |  |
 | [햇빛 민감성](https://bg3.wiki/wiki/Sunlight_Sensitivity) | 불리점 |  |

@@ -17,7 +17,7 @@ wiki_categories:
 
 **조사**는 [지능](../abilities/intelligence.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-크리처의 지능 수치가 높을수록 숨겨진 단서나 물체를 찾아내는 조사 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+크리처의 지능 수치가 높을수록 숨겨진 단서나 물체를 찾아내는 조사 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 단서를 분석합니다. 수수께끼를 풉니다. „
 
@@ -25,17 +25,17 @@ wiki_categories:
 
 ## 숙련
 
-조사에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+조사에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
 다음 클래스는 레벨 1에 **조사**를 숙련 기술로 선택할 수 있다:
 
-- [바드](../../classes/bard.md)
-- [레인저](../../classes/ranger.md)
-- [로그](../../classes/rogue.md)
-- [워락](../../classes/warlock.md)
-- [위저드](../../classes/wizard.md)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [레인저](https://bg3.wiki/wiki/Ranger)
+- [로그](https://bg3.wiki/wiki/Rogue)
+- [워락](https://bg3.wiki/wiki/Warlock)
+- [위저드](https://bg3.wiki/wiki/Wizard)
 
-**선호하는 적**으로 [현상금 사냥꾼](https://bg3.wiki/wiki/Bounty_Hunter)을 선택한 [레인저](../../classes/ranger.md)는 조사 숙련을 얻는다.
+**선호하는 적**으로 [현상금 사냥꾼](https://bg3.wiki/wiki/Bounty_Hunter)을 선택한 [레인저](https://bg3.wiki/wiki/Ranger)는 조사 숙련을 얻는다.
 
 ## 용도
 
@@ -64,7 +64,7 @@ wiki_categories:
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
 | [여우의 교활함](https://bg3.wiki/wiki/Fox's_Cunning) | 이점 | 모든 지능 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (지능)](https://bg3.wiki/wiki/Hex_(Intelligence)) | 불리점 | 모든 지능 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [시대의 지식: 지능](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Intelligence) | 숙련 |  |
@@ -77,13 +77,13 @@ wiki_categories:
 | [환희의 포자](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | 모든 능력 판정 |
 | [흡혈 질환](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | 모든 능력 판정 |
 | [어둠의 존재의 행운](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | 짧은 휴식당 한 번, 모든 능력 판정 |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
 
 ## 음성 대사
 
 숨겨진 물체, 문 등을 찾아내는 데 성공했을 때 캐릭터의 반응[1]:
 
-[일반](https://bg3.wiki/wiki/Custom)
+[일반](https://bg3.wiki/wiki/Origins#Custom)
 
 -
   - "뭔가 찾은 것 같아."
@@ -92,7 +92,7 @@ wiki_categories:
   - "뻔히 보이는 곳에 숨어 있었네."
   - "더 자세히 봐야겠어."
 
-[아스타리온](../../creatures/astarion.md)
+[아스타리온](https://bg3.wiki/wiki/Astarion)
 
 -
   - "자, 이게 뭘까?"
@@ -110,7 +110,7 @@ wiki_categories:
   - "저기 있는 건 뭐지?"
   - "흥미롭군."
 
-[카를라크](../../creatures/karlach.md)
+[카를라크](https://bg3.wiki/wiki/Karlach)
 
 -
   - "이건 뭐지?"

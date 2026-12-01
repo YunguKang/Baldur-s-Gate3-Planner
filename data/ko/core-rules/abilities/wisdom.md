@@ -17,9 +17,9 @@ wiki_categories:
 
 # 지혜 (Wisdom)
 
-**지혜**는 [능력치](../abilities.md)이며, [클레릭](../../classes/cleric.md)과 [드루이드](../../classes/druid.md)의 주 능력치다.
+**지혜**는 [능력치](https://bg3.wiki/wiki/Abilities)이며, [클레릭](https://bg3.wiki/wiki/Cleric)과 [드루이드](https://bg3.wiki/wiki/Druid)의 주 능력치다.
 
-지혜는 [동물 조련](../skills/animal-handling.md), [통찰](../skills/insight.md), [의학](../skills/medicine.md), [포착](../skills/perception.md), [생존](../skills/survival.md) 기술에 영향을 주고, [클레릭](../../classes/cleric.md), [드루이드](../../classes/druid.md), [몽크](../../classes/monk.md), [레인저](../../classes/ranger.md)의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 오르고, [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)가 오른다).
+지혜는 [동물 조련](../skills/animal-handling.md), [통찰](../skills/insight.md), [의학](../skills/medicine.md), [포착](../skills/perception.md), [생존](../skills/survival.md) 기술에 영향을 주고, [클레릭](https://bg3.wiki/wiki/Cleric), [드루이드](https://bg3.wiki/wiki/Druid), [몽크](https://bg3.wiki/wiki/Monk), [레인저](https://bg3.wiki/wiki/Ranger)의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 오르고, [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)가 오른다).
 
 > “ 감각과 직관. 클레릭, 드루이드, 레인저의 주문 시전을 향상시킵니다. „
 
@@ -27,7 +27,7 @@ wiki_categories:
 
 ## 지혜 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
 
 | 능력치 | 수정치 값 |  | 능력치 | 수정치 값 |
 |---|---|---|---|---|
@@ -44,12 +44,12 @@ wiki_categories:
 
 다음 수단으로 캐릭터의 지혜 능력치를 영구적으로 올릴 수 있다:
 
-- [능력치 향상](../../feats/feats.md): 선택한 능력치 하나에 +2, 또는 선택한 능력치 둘에 +1, 최대 20까지
+- [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2, 또는 선택한 능력치 둘에 +1, 최대 20까지
 - [에델 아주머니의 머리카락](https://bg3.wiki/wiki/Auntie_Ethel's_Hair): 선택한 능력치에 +1
 - [상실의 거울](https://bg3.wiki/wiki/Mirror_of_Loss): 선택한 능력치에 +2, 최대 24까지
 - [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치에 +1, 최대 20까지
 
-[세이의 사령술](../../items/books/necromancy-of-thay.md)은 캐릭터의 지혜 [내성 굴림](../saving-throws.md)에 영구적으로 +1을 줄 수 있지만, 지혜 능력치 자체에는 영향을 주지 않는다.
+[세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)은 캐릭터의 지혜 [내성 굴림](https://bg3.wiki/wiki/Saving_throws)에 영구적으로 +1을 줄 수 있지만, 지혜 능력치 자체에는 영향을 주지 않는다.
 
 ## 관련 아이템
 
@@ -73,15 +73,15 @@ wiki_categories:
 다음 아이템은 지혜 내성 굴림에 +1 보너스를 부여한다:
 
 - [대뇌 성채 갑옷](https://bg3.wiki/wiki/Cerebral_Citadel_Armour) *(올챙이에 감염된 경우. 즉 플레이어 캐릭터와 대부분의 동료)*
-- [초능력 복수의 머리띠](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge) *([기스양키](../../races/githyanki.md)이거나 기스양키로 [변장](../../spells/level-1/disguise-self.md)한 경우)*
+- [초능력 복수의 머리띠](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge) *([기스양키](https://bg3.wiki/wiki/Githyanki)이거나 기스양키로 [변장](https://bg3.wiki/wiki/Disguise_Self)한 경우)*
 
-다음 아이템은 지혜 내성 굴림에 [이점](../advantage.md)을 부여한다:
+다음 아이템은 지혜 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
 
 - [하퍼의 목걸이](https://bg3.wiki/wiki/Amulet_of_the_Harpers)
 - [암흑기사의 판금 갑옷](https://bg3.wiki/wiki/Blackguard's_Plate)
 - [요정의 모습 목걸이](https://bg3.wiki/wiki/Fey_Semblance_Amulet)
 - [셀루네의 밤의 창](https://bg3.wiki/wiki/Selune's_Spear_of_Night)
-- [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) *([기스양키](../../races/githyanki.md)이거나 기스양키로 [변장](../../spells/level-1/disguise-self.md)한 경우)*
+- [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) *([기스양키](https://bg3.wiki/wiki/Githyanki)이거나 기스양키로 [변장](https://bg3.wiki/wiki/Disguise_Self)한 경우)*
 
 다음 아이템은 지혜 내성 굴림에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 준다:
 
@@ -89,7 +89,7 @@ wiki_categories:
 
 기타 효과:
 
-- [자율의 투구](https://bg3.wiki/wiki/Helmet_of_Autonomy): 지혜 내성 굴림에 [숙련](../proficiency.md)을 부여한다
+- [자율의 투구](https://bg3.wiki/wiki/Helmet_of_Autonomy): 지혜 내성 굴림에 [숙련](https://bg3.wiki/wiki/Proficiency)을 부여한다
 - [정신 보호의 반지](https://bg3.wiki/wiki/Ring_of_Mind-Shielding): 매혹에 대한 내성 굴림에 이점을 부여한다
 - [반짝이는 듯한 반지](https://bg3.wiki/wiki/Seemingly_Gleaming_Ring): 지혜 내성 굴림에 -1 페널티를 준다
 
@@ -97,8 +97,8 @@ wiki_categories:
 
 - **[정신적 피로](https://bg3.wiki/wiki/Mental_Fatigue)**
 
-- 영향을 받는 개체는 남은 턴마다 지혜, [지능](intelligence.md), [매력](charisma.md) [내성 굴림](../saving-throws.md)에 -1 페널티를 받는다.
-- 이 상태가 5턴 이상 남아 있을 때 지혜, 지능 또는 매력 내성 굴림에 실패하면, 그 개체는 1d4 [정신](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) 피해를 받고 정신적 피로 상태가 풀린다.
+- 영향을 받는 개체는 남은 턴마다 지혜, [지능](intelligence.md), [매력](charisma.md) [내성 굴림](https://bg3.wiki/wiki/Saving_throws)에 -1 페널티를 받는다.
+- 이 상태가 5턴 이상 남아 있을 때 지혜, 지능 또는 매력 내성 굴림에 실패하면, 그 개체는 1d4 [정신](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_mechanics#damage-rider-as-source) 피해를 받고 정신적 피로 상태가 풀린다.
 - 정신적 피로의 최대 지속 시간: 7턴.
 
 ### 지혜의 영향을 받는 것

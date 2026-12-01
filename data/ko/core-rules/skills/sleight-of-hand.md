@@ -17,7 +17,7 @@ wiki_categories:
 
 **손재주**는 [민첩](../abilities/dexterity.md) 기반 [기술](https://bg3.wiki/wiki/Skill)이다.
 
-생물의 민첩 수치가 높을수록 자물쇠 따기, 소매치기, [함정](https://bg3.wiki/wiki/Traps) 해체를 위한 손재주 [능력 판정](../abilities.md)에 성공할 가능성이 높다.
+생물의 민첩 수치가 높을수록 자물쇠 따기, 소매치기, [함정](https://bg3.wiki/wiki/Traps) 해체를 위한 손재주 [능력 판정](https://bg3.wiki/wiki/Abilities)에 성공할 가능성이 높다.
 
 > “ 날랜 손가락을 놀립니다. 물건을 훔칩니다. „
 
@@ -27,21 +27,21 @@ wiki_categories:
 
 손재주에 숙련된 캐릭터는 능력 판정을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 손재주 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 손재주 숙련을 부여한다:
 
-- [사기꾼](../../backgrounds/charlatan.md)
-- [부랑아](../../backgrounds/urchin.md)
+- [사기꾼](https://bg3.wiki/wiki/Charlatan)
+- [부랑아](https://bg3.wiki/wiki/Urchin)
 
 다음 클래스는 1레벨에 손재주를 숙련 기술로 선택할 수 있다:
 
-- [바드](../../classes/bard.md)
-- [로그](../../classes/rogue.md)
-- [레인저](../../classes/ranger.md) - 타고난 탐험가 선택지 [도시 추적자](https://bg3.wiki/wiki/Urban_Tracker)를 통해
+- [바드](https://bg3.wiki/wiki/Bard)
+- [로그](https://bg3.wiki/wiki/Rogue)
+- [레인저](https://bg3.wiki/wiki/Ranger) - 타고난 탐험가 선택지 [도시 추적자](https://bg3.wiki/wiki/Urban_Tracker)를 통해
 
 ## 용도
 
-- 자물쇠 따기 ([도둑 도구](../../items/consumables/thieves-tools.md) 필요)
-- [함정](https://bg3.wiki/wiki/Traps) 해체 ([함정 해체 도구](../../items/consumables/trap-disarm-toolkit.md) 필요)
+- 자물쇠 따기 ([도둑 도구](https://bg3.wiki/wiki/Thieves'_Tools) 필요)
+- [함정](https://bg3.wiki/wiki/Traps) 해체 ([함정 해체 도구](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) 필요)
 - NPC [소매치기](https://bg3.wiki/wiki/Pickpocketing)
 - 들키지 않고 아이템 [절도](https://bg3.wiki/wiki/Stealing)
 
@@ -80,7 +80,7 @@ wiki_categories:
 | [전염: 발작](https://bg3.wiki/wiki/Contagion:_Seizure) | 불리점 | 모든 민첩 능력 판정 |
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (민첩)](https://bg3.wiki/wiki/Hex_(Dexterity)) | 불리점 | 모든 민첩 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [시대의 지식: 민첩](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Dexterity) | 숙련 | 모든 민첩 기술 |
@@ -93,7 +93,7 @@ wiki_categories:
 | [흡혈 질환](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | 모든 능력 판정 |
 | [어둠의 존재의 행운](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | 짧은 휴식마다 한 번, 모든 능력 판정 |
 | [취함](https://bg3.wiki/wiki/Drunk) | 불리점 | 모든 민첩 능력 판정 |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
 | [균형 상실](https://bg3.wiki/wiki/Off_Balance) | 불리점 | 모든 민첩 능력 판정 |
 | [비범한 운동선수: 숙련](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | 숙련 보너스/2 | 숙련이 없는 모든 근력/민첩/건강 기술 |
 | [감전](https://bg3.wiki/wiki/Shocked) | 불리점 | 모든 민첩 능력 판정 |

@@ -17,7 +17,7 @@ wiki_categories:
 
 **동물 조련**은 [지혜](../abilities/wisdom.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-크리처의 지혜 능력치가 높을수록 동물을 다루기 위한 동물 조련 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+크리처의 지혜 능력치가 높을수록 동물을 다루기 위한 동물 조련 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 동물에게 영향을 미치십시오. 모든 개를 쓰다듬으십시오. „
 
@@ -25,25 +25,25 @@ wiki_categories:
 
 ## 숙련
 
-동물 조련에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+동물 조련에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 **동물 조련** 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **동물 조련** 숙련을 부여한다:
 
-- [민중 영웅](../../backgrounds/folk-hero.md)
+- [민중 영웅](https://bg3.wiki/wiki/Folk_Hero)
 
 다음 클래스는 레벨 1에서 **동물 조련**을 숙련 기술로 선택할 수 있다:
 
-- [바바리안](../../classes/barbarian.md)
-- [바드](../../classes/bard.md)
-- [드루이드](../../classes/druid.md)
-- [파이터](../../classes/fighter.md)
-- [레인저](../../classes/ranger.md)
+- [바바리안](https://bg3.wiki/wiki/Barbarian)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [드루이드](https://bg3.wiki/wiki/Druid)
+- [파이터](https://bg3.wiki/wiki/Fighter)
+- [레인저](https://bg3.wiki/wiki/Ranger)
 
-[자연](https://bg3.wiki/wiki/Nature_Domain) 권역 [클레릭](../../classes/cleric.md)은 **동물 조련** 숙련을 부여하는 [자연의 복사](https://bg3.wiki/wiki/Acolyte_of_Nature)를 얻는다.
+[자연](https://bg3.wiki/wiki/Nature_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 **동물 조련** 숙련을 부여하는 [자연의 복사](https://bg3.wiki/wiki/Acolyte_of_Nature)를 얻는다.
 
 ## 용도
 
-- [동물과 대화](../../spells/level-1/speak-with-animals.md)가 활성화되어 있지 않을 때 동물과의 대화에서 사용된다.
+- [동물과 대화](https://bg3.wiki/wiki/Speak_with_Animals)가 활성화되어 있지 않을 때 동물과의 대화에서 사용된다.
 
 ## 보너스와 페널티를 주는 요소
 
@@ -68,7 +68,7 @@ wiki_categories:
 | [전염: 실명병](https://bg3.wiki/wiki/Contagion:_Blinding_Sickness) | 불리점 | 모든 지혜 능력 판정 |
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (지혜)](https://bg3.wiki/wiki/Hex_(Wisdom)) | 불리점 | 모든 지혜 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [시대의 지식: 지혜](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Wisdom) | 숙련 |  |
@@ -82,5 +82,5 @@ wiki_categories:
 | [흡혈 질환](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | 모든 능력 판정 |
 | [어둠의 존재의 행운](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | 짧은 휴식당 한 번, 모든 능력 판정 |
 | [금지된 지식](https://bg3.wiki/wiki/Forbidden_Knowledge) | +1 | 모든 지혜 능력 판정 |
-| [후츠의 밀주: 야수의 언어](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | 불리점 | [야수](https://bg3.wiki/wiki/Beasts) 상대 한정 |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
+| [후츠의 밀주: 야수의 언어](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | 불리점 | [야수](https://bg3.wiki/wiki/Beast) 상대 한정 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |

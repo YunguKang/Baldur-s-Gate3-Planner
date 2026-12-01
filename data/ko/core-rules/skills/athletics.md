@@ -17,7 +17,7 @@ wiki_categories:
 
 **운동**은 [근력](../abilities/strength.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-생물의 근력 수치가 높을수록 밀쳐지는 것에 저항하는 것을 포함한 운동 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+생물의 근력 수치가 높을수록 밀쳐지는 것에 저항하는 것을 포함한 운동 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 몸을 단련합니다. 신체 묘기를 부립니다. „
 
@@ -25,27 +25,27 @@ wiki_categories:
 
 ## 숙련
 
-운동에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+운동에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 **운동** 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **운동** 숙련을 부여한다:
 
-- [이방인](../../backgrounds/outlander.md)
-- [군인](../../backgrounds/soldier.md)
+- [이방인](https://bg3.wiki/wiki/Outlander)
+- [군인](https://bg3.wiki/wiki/Soldier)
 
 다음 클래스는 1레벨에 **운동**을 숙련 기술로 선택할 수 있다:
 
-- [바바리안](../../classes/barbarian.md)
-- [바드](../../classes/bard.md)
-- [파이터](../../classes/fighter.md)
-- [몽크](../../classes/monk.md)
-- [팔라딘](../../classes/paladin.md)
-- [레인저](../../classes/ranger.md)
-- [로그](../../classes/rogue.md)
+- [바바리안](https://bg3.wiki/wiki/Barbarian)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [파이터](https://bg3.wiki/wiki/Fighter)
+- [몽크](https://bg3.wiki/wiki/Monk)
+- [팔라딘](https://bg3.wiki/wiki/Paladin)
+- [레인저](https://bg3.wiki/wiki/Ranger)
+- [로그](https://bg3.wiki/wiki/Rogue)
 
 ## 용도
 
-- 다른 생물에게 [밀치기](../../features/actions/shove.md)를 하는 데 쓰인다
-- [밀쳐짐](../../features/actions/shove.md)에 저항하는 데 쓰인다 (**운동**과 [곡예](acrobatics.md) 중 더 높은 쪽)
+- 다른 생물에게 [밀치기](https://bg3.wiki/wiki/Shove)를 하는 데 쓰인다
+- [밀쳐짐](https://bg3.wiki/wiki/Shove)에 저항하는 데 쓰인다 (**운동**과 [곡예](acrobatics.md) 중 더 높은 쪽)
 
 ## 보너스 및 페널티 수단
 
@@ -87,7 +87,7 @@ wiki_categories:
 | [확대](https://bg3.wiki/wiki/Enlarge) | 이점 | 모든 근력 능력 판정 |
 | [광분](https://bg3.wiki/wiki/Frenzy) | 이점 | 모든 근력 능력 판정 |
 | [거인의 격노](https://bg3.wiki/wiki/Giant's_Rage) | 이점 | 모든 근력 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (힘)](https://bg3.wiki/wiki/Hex_(Strength)) | 불리점 | 모든 근력 능력 판정 |
 | [시대의 지식: 힘](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Strength) | 숙련 |  |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
@@ -109,7 +109,7 @@ wiki_categories:
 | [흡혈 질환](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | 모든 능력 판정 |
 | [고치에 갇힘](https://bg3.wiki/wiki/Cocooned) | 불리점 | 모든 근력 능력 판정 |
 | [어둠의 존재의 행운](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | 짧은 휴식마다 한 번, 모든 능력 판정 |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
 | [균형 상실](https://bg3.wiki/wiki/Off_Balance) | 불리점 | 모든 근력 능력 판정 |
 | [비범한 운동선수: 숙련](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | 숙련 보너스/2 | 숙련이 없는 모든 근력/민첩/건강 기술 |
 | [약한 악력](https://bg3.wiki/wiki/Weak_Grip) | 불리점 | 모든 근력 능력 판정 |

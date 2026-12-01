@@ -17,7 +17,7 @@ wiki_categories:
 
 **종교**는 [지능](../abilities/intelligence.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-크리처의 지능 능력치가 높을수록 종교적 세부 사항을 알아보기 위한 종교 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+크리처의 지능 능력치가 높을수록 종교적 세부 사항을 알아보기 위한 종교 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 신들을 알아보십시오. 성스러운 의례를 이해하십시오. „
 
@@ -25,25 +25,25 @@ wiki_categories:
 
 ## 숙련
 
-종교에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+종교에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 **종교** 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **종교** 숙련을 부여한다:
 
-- [복사](../../backgrounds/acolyte.md)
+- [복사](https://bg3.wiki/wiki/Acolyte)
 
 다음 클래스는 레벨 1에서 **종교**를 숙련 기술로 선택할 수 있다:
 
-- [바드](../../classes/bard.md)
-- [클레릭](../../classes/cleric.md)
-- [드루이드](../../classes/druid.md)
-- [몽크](../../classes/monk.md)
-- [팔라딘](../../classes/paladin.md)
-- [레인저](../../classes/ranger.md) - 선호하는 적 선택지 [신성한 추적자](https://bg3.wiki/wiki/Sanctified_Stalker)를 통해
-- [소서러](../../classes/sorcerer.md)
-- [워락](../../classes/warlock.md)
-- [위저드](../../classes/wizard.md)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [클레릭](https://bg3.wiki/wiki/Cleric)
+- [드루이드](https://bg3.wiki/wiki/Druid)
+- [몽크](https://bg3.wiki/wiki/Monk)
+- [팔라딘](https://bg3.wiki/wiki/Paladin)
+- [레인저](https://bg3.wiki/wiki/Ranger) - 선호하는 적 선택지 [신성한 추적자](https://bg3.wiki/wiki/Sanctified_Stalker)를 통해
+- [소서러](https://bg3.wiki/wiki/Sorcerer)
+- [워락](https://bg3.wiki/wiki/Warlock)
+- [위저드](https://bg3.wiki/wiki/Wizard)
 
-[지식](../../classes/subclasses/knowledge-domain.md) 권역 [클레릭](https://bg3.wiki/wiki/Clerics)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 종교 숙련을 얻도록 선택할 수 있다. 종교를 선택하면 이 기술에 [전문화](https://bg3.wiki/wiki/Expertise)를 얻어, 종교 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 종교 숙련을 얻도록 선택할 수 있다. 종교를 선택하면 이 기술에 [전문화](https://bg3.wiki/wiki/Expertise)를 얻어, 종교 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 ## 용도
 
@@ -73,7 +73,7 @@ wiki_categories:
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |
 | [여우의 교활함](https://bg3.wiki/wiki/Fox's_Cunning) | 이점 | 모든 지능 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (지능)](https://bg3.wiki/wiki/Hex_(Intelligence)) | 불리점 | 모든 지능 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
 | [시대의 지식: 지능](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Intelligence) | 숙련 |  |
@@ -86,4 +86,4 @@ wiki_categories:
 | [환희의 포자](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | 모든 능력 판정 |
 | [흡혈 질환](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | 모든 능력 판정 |
 | [어둠의 존재의 행운](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | 짧은 휴식당 한 번, 모든 능력 판정 |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |

@@ -15,7 +15,7 @@ wiki_categories:
 
 # 설득 (Persuasion)
 
-**설득**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skill)로, 거의 대화의 [능력 판정](../abilities.md)에만 쓰인다. 설득은 [상인](../traders.md)이 제시하는 가격에도 영향을 주며, 상인과 대화하는 파티원에 대한 상인의 [호감도](../attitude.md) 수치도 함께 영향을 준다.
+**설득**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skill)로, 거의 대화의 [능력 판정](https://bg3.wiki/wiki/Abilities)에만 쓰인다. 설득은 [상인](https://bg3.wiki/wiki/Traders)이 제시하는 가격에도 영향을 주며, 상인과 대화하는 파티원에 대한 상인의 [호감도](https://bg3.wiki/wiki/Attitude) 수치도 함께 영향을 준다.
 
 > “ 매력을 발휘합니다. 구슬리고 꾑니다. „
 
@@ -23,29 +23,29 @@ wiki_categories:
 
 ## 숙련
 
-설득에 숙련된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)를 더할 수 있다.
+설득에 숙련된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 설득 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 설득 숙련을 부여한다:
 
-- [길드 장인](../../backgrounds/guild-artisan.md)
-- [귀족](../../backgrounds/noble.md)
+- [길드 장인](https://bg3.wiki/wiki/Guild_Artisan)
+- [귀족](https://bg3.wiki/wiki/Noble)
 
 다음 클래스는 1레벨에 설득을 숙련 기술로 선택할 수 있다:
 
-- [바드](../../classes/bard.md)
-- [클레릭](../../classes/cleric.md)
-- [팔라딘](../../classes/paladin.md)
-- [로그](../../classes/rogue.md)
-- [소서러](../../classes/sorcerer.md)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [클레릭](https://bg3.wiki/wiki/Cleric)
+- [팔라딘](https://bg3.wiki/wiki/Paladin)
+- [로그](https://bg3.wiki/wiki/Rogue)
+- [소서러](https://bg3.wiki/wiki/Sorcerer)
 
-[섬뜩한 영창](https://bg3.wiki/wiki/Eldritch_Invocation)으로 [현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence)을 선택한 [워락](../../classes/warlock.md)은 설득과 [기만](deception.md) 숙련을 얻는다.
+[섬뜩한 영창](https://bg3.wiki/wiki/Eldritch_Invocation)으로 [현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence)을 선택한 [워락](https://bg3.wiki/wiki/Warlock)은 설득과 [기만](deception.md) 숙련을 얻는다.
 
-[일리시드 전문화](../../features/illithid-powers/illithid-expertise.md)를 해금한 [반 일리시드](https://bg3.wiki/wiki/Partial-illithid) 캐릭터는 설득, 기만, [협박](intimidation.md) [판정](../abilities.md)에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
+[일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 해금한 [반 일리시드](https://bg3.wiki/wiki/Partial-illithid) 캐릭터는 설득, 기만, [협박](intimidation.md) [판정](https://bg3.wiki/wiki/Abilities)에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 
 - 대화에서 쓰인다.
-- 상인에게 팔거나 상인에게서 사는 물건의 가격을 정하는 데 영향을 준다. 자세한 내용은 [거래와 물품 가격](../trading-and-item-pricing.md) 참조.
+- 상인에게 팔거나 상인에게서 사는 물건의 가격을 정하는 데 영향을 준다. 자세한 내용은 [거래와 물품 가격](https://bg3.wiki/wiki/Trading_and_item_pricing) 참조.
 
 ## 보너스 및 페널티 수단
 
@@ -83,7 +83,7 @@ wiki_categories:
 | [독수리의 위엄](https://bg3.wiki/wiki/Eagle's_Splendour) | 이점 | 모든 매력 능력 판정 |
 | [요정의 존재감: 현혹](https://bg3.wiki/wiki/Fey_Presence:_Beguiling) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [친구](https://bg3.wiki/wiki/Friends) | 이점 | 대화 중 모든 매력 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (매력)](https://bg3.wiki/wiki/Hex_(Charisma)) | 불리점 | 모든 매력 능력 판정 |
 | [최면 응시](https://bg3.wiki/wiki/Hypnotic_Gaze) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
@@ -105,6 +105,6 @@ wiki_categories:
 | [페처의 호의](https://bg3.wiki/wiki/Fetcher's_Favour) | 1d4 | 모든 매력 능력 판정 |
 | [살점 부패](https://bg3.wiki/wiki/Flesh_Rot) | 불리점 | 모든 매력 능력 판정 |
 | [후츠의 밀주: 야수의 언어](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | 불리점 | 모든 매력 능력 판정 (야수 한정) |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련이 없는 모든 능력 판정 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련이 없는 모든 능력 판정 |
 | [부패](https://bg3.wiki/wiki/Rotting) | 불리점 | 모든 매력 능력 판정 |
 | [광기의 혀](https://bg3.wiki/wiki/Tongue_of_Madness_(condition)) | 불리점 | 모든 매력 능력 판정 |

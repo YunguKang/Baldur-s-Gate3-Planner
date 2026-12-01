@@ -17,7 +17,7 @@ wiki_categories:
 
 **공연**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
 
-크리처의 매력 수치가 높을수록 다른 이들을 즐겁게 하거나 인물을 흉내 내는 공연 [판정](https://bg3.wiki/wiki/Checks)에 성공할 가능성이 높다.
+크리처의 매력 수치가 높을수록 다른 이들을 즐겁게 하거나 인물을 흉내 내는 공연 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
 
 > “ 관객을 즐겁게 합니다. 무대를 장악합니다. „
 
@@ -25,16 +25,16 @@ wiki_categories:
 
 ## 숙련
 
-공연에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+공연에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
 
-다음 [출신](../../backgrounds/backgrounds.md)은 **공연** 숙련을 부여한다:
+다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **공연** 숙련을 부여한다:
 
-- [예능인](../../backgrounds/entertainer.md)
+- [예능인](https://bg3.wiki/wiki/Entertainer)
 
 다음 클래스는 레벨 1에 **공연**을 숙련 기술로 선택할 수 있다:
 
-- [바드](../../classes/bard.md)
-- [로그](../../classes/rogue.md)
+- [바드](https://bg3.wiki/wiki/Bard)
+- [로그](https://bg3.wiki/wiki/Rogue)
 
 다음 클래스 패시브 특성은 **공연** 숙련을 부여한다:
 
@@ -85,7 +85,7 @@ wiki_categories:
 | [독수리의 위엄](https://bg3.wiki/wiki/Eagle's_Splendour) | 이점 | 모든 매력 능력 판정 |
 | [요정의 존재감: 현혹](https://bg3.wiki/wiki/Fey_Presence:_Beguiling) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [친구](https://bg3.wiki/wiki/Friends) | 이점 | 대화 중 모든 매력 능력 판정 |
-| [인도](../../spells/level-0/guidance.md) | +1d4 | 모든 능력 판정 |
+| [인도](https://bg3.wiki/wiki/Guidance) | +1d4 | 모든 능력 판정 |
 | [주술 (매력)](https://bg3.wiki/wiki/Hex_(Charisma)) | 불리점 | 모든 매력 능력 판정 |
 | [최면 응시](https://bg3.wiki/wiki/Hypnotic_Gaze) | 이점 | 대화 중 모든 매력 능력 판정 |
 | [향상된 바드의 고양감](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | 다음 능력 판정 |
@@ -107,6 +107,6 @@ wiki_categories:
 | [페처의 호의](https://bg3.wiki/wiki/Fetcher's_Favour) | 1d4 | 모든 매력 능력 판정 |
 | [살점 부패](https://bg3.wiki/wiki/Flesh_Rot) | 불리점 | 모든 매력 능력 판정 |
 | [후츠의 밀주: 야수의 언어](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) | 불리점 | 모든 매력 능력 판정 (야수 한정) |
-| [다재다능](../../features/passive/jack-of-all-trades.md) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
+| [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
 | [부패](https://bg3.wiki/wiki/Rotting) | 불리점 | 모든 매력 능력 판정 |
 | [광기의 혀](https://bg3.wiki/wiki/Tongue_of_Madness_(condition)) | 불리점 | 모든 매력 능력 판정 |
