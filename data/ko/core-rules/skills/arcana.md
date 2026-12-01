@@ -40,7 +40,7 @@ wiki_categories:
 - [워락](https://bg3.wiki/wiki/Warlock)
 - [위저드](https://bg3.wiki/wiki/Wizard)
 
-[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 비전 숙련을 얻도록 선택할 수 있다. 비전을 선택하면 이 기술에 [전문화](https://bg3.wiki/wiki/Expertise)를 얻어, 비전 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 비전 숙련을 얻도록 선택할 수 있다. 비전을 선택하면 이 기술에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)를 얻어, 비전 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 ## 용도
 

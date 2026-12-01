@@ -95,7 +95,7 @@ wiki_categories:
 - [케더릭의 방패](https://bg3.wiki/wiki/Ketheric's_Shield)
 - [샤의 저녁의 창](https://bg3.wiki/wiki/Shar's_Spear_of_Evening): 사용자가 [가려짐](https://bg3.wiki/wiki/Obscured) 상태인 경우
 
-다음 아이템은 민첩 내성 굴림에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 부여한다:
+다음 아이템은 민첩 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 부여한다:
 
 - [사신의 포옹](https://bg3.wiki/wiki/Reaper's_Embrace): [사신의 경직](https://bg3.wiki/wiki/Reaper's_Rigidity) 패시브 특성이 활성화된 경우
 

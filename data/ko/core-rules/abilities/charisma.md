@@ -16,7 +16,7 @@ wiki_categories:
 
 # 매력 (Charisma)
 
-**매력**은 [능력치](https://bg3.wiki/wiki/Abilities)이며 [바드](https://bg3.wiki/wiki/Bard), [워락](https://bg3.wiki/wiki/Warlock), [소서러](https://bg3.wiki/wiki/Sorcerer)의 주 능력치이다. 매력은 관련 기술([기만](../skills/deception.md), [협박](../skills/intimidation.md), [공연](../skills/performance.md), [설득](../skills/persuasion.md))에 영향을 주고, 바드, [팔라딘](https://bg3.wiki/wiki/Paladin), 워락, 소서러의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 높아지고, [내성 굴림](https://bg3.wiki/wiki/Saving_throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)가 오른다).
+**매력**은 [능력치](https://bg3.wiki/wiki/Abilities)이며 [바드](https://bg3.wiki/wiki/Bard), [워락](https://bg3.wiki/wiki/Warlock), [소서러](https://bg3.wiki/wiki/Sorcerer)의 주 능력치이다. 매력은 관련 기술([기만](../skills/deception.md), [협박](../skills/intimidation.md), [공연](../skills/performance.md), [설득](../skills/persuasion.md))에 영향을 주고, 바드, [팔라딘](https://bg3.wiki/wiki/Paladin), 워락, 소서러의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 높아지고, [내성 굴림](https://bg3.wiki/wiki/Saving_throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)가 오른다).
 
 매력 *수정치*를 올리면 (설득 기술 보너스가 올라) 상인이 제시하는 가격도 좋아진다.
 
@@ -87,7 +87,7 @@ wiki_categories:
 - [요정의 모습 목걸이](https://bg3.wiki/wiki/Fey_Semblance_Amulet), [요정의 모습](https://bg3.wiki/wiki/Semblance_of_Fey)을 통해
 - [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane), [기스 태생의 초능력 저항](https://bg3.wiki/wiki/Githborn_Psionic_Resistance)을 통해 *(기스양키인 경우에만)*
 
-다음 아이템은 매력 내성 굴림에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 부여한다:
+다음 아이템은 매력 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 부여한다:
 
 - [공명석](https://bg3.wiki/wiki/Resonance_Stone)
 

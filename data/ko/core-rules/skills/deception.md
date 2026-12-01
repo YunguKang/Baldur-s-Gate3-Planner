@@ -41,7 +41,7 @@ wiki_categories:
 
 [현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence) 섬뜩한 영창을 선택한 [워락](https://bg3.wiki/wiki/Warlock)은 **기만**과 [설득](persuasion.md)에 숙련을 얻는다.
 
-**배우** [재주](https://bg3.wiki/wiki/Feat)를 선택한 캐릭터는 **기만**과 [공연](performance.md)에 [전문화](https://bg3.wiki/wiki/Expertise)(와 숙련)를 얻는다.
+**배우** [재주](https://bg3.wiki/wiki/Feats)를 선택한 캐릭터는 **기만**과 [공연](performance.md)에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(와 숙련)를 얻는다.
 
 [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), 기만 또는 [협박](intimidation.md) [판정](https://bg3.wiki/wiki/Abilities)에 전문화(와 숙련)를 얻는다.
 

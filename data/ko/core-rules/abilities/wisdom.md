@@ -19,7 +19,7 @@ wiki_categories:
 
 **지혜**는 [능력치](https://bg3.wiki/wiki/Abilities)이며, [클레릭](https://bg3.wiki/wiki/Cleric)과 [드루이드](https://bg3.wiki/wiki/Druid)의 주 능력치다.
 
-지혜는 [동물 조련](../skills/animal-handling.md), [통찰](../skills/insight.md), [의학](../skills/medicine.md), [포착](../skills/perception.md), [생존](../skills/survival.md) 기술에 영향을 주고, [클레릭](https://bg3.wiki/wiki/Cleric), [드루이드](https://bg3.wiki/wiki/Druid), [몽크](https://bg3.wiki/wiki/Monk), [레인저](https://bg3.wiki/wiki/Ranger)의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 오르고, [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)가 오른다).
+지혜는 [동물 조련](../skills/animal-handling.md), [통찰](../skills/insight.md), [의학](../skills/medicine.md), [포착](../skills/perception.md), [생존](../skills/survival.md) 기술에 영향을 주고, [클레릭](https://bg3.wiki/wiki/Cleric), [드루이드](https://bg3.wiki/wiki/Druid), [몽크](https://bg3.wiki/wiki/Monk), [레인저](https://bg3.wiki/wiki/Ranger)의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 오르고, [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)가 오른다).
 
 > “ 감각과 직관. 클레릭, 드루이드, 레인저의 주문 시전을 향상시킵니다. „
 
@@ -83,7 +83,7 @@ wiki_categories:
 - [셀루네의 밤의 창](https://bg3.wiki/wiki/Selune's_Spear_of_Night)
 - [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) *([기스양키](https://bg3.wiki/wiki/Githyanki)이거나 기스양키로 [변장](https://bg3.wiki/wiki/Disguise_Self)한 경우)*
 
-다음 아이템은 지혜 내성 굴림에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 준다:
+다음 아이템은 지혜 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 준다:
 
 - [공명석](https://bg3.wiki/wiki/Resonance_Stone)
 

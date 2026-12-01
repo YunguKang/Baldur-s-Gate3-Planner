@@ -35,7 +35,7 @@ wiki_categories:
 - [레인저](https://bg3.wiki/wiki/Ranger)
 - [워락](https://bg3.wiki/wiki/Warlock)
 
-[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 1레벨에 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 자연 숙련을 얻도록 선택할 수 있다. 자연을 선택하면 해당 기술에 [전문화](https://bg3.wiki/wiki/Expertise)를 얻어, 자연 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 1레벨에 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 자연 숙련을 얻도록 선택할 수 있다. 자연을 선택하면 해당 기술에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)를 얻어, 자연 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 [자연](https://bg3.wiki/wiki/Nature_Domain) 권역 클레릭은 **자연** 숙련을 부여하는 [자연의 복사](https://bg3.wiki/wiki/Acolyte_of_Nature)를 얻는다.
 

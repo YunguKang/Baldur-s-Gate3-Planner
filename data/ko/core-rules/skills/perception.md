@@ -47,7 +47,7 @@ wiki_categories:
 
 세계 또는 환경 포착 판정은 플레이어 캐릭터가 [함정](https://bg3.wiki/wiki/Traps), 숨겨진 용기나 장치, 매복, 그 밖의 주변 세부 사항을 감지하는 데 성공하는지 결정하는 데 쓰인다. 이는 일반 [기술 판정](https://bg3.wiki/wiki/Skill_check)이며, 플레이어 캐릭터가 감지할 수 있는 대상에 충분히 가까이 있으면 자동으로 이루어진다.
 
-[던전 탐구자](https://bg3.wiki/wiki/Dungeon_Delver) 재주의 [던전 탐구자: 포착](https://bg3.wiki/wiki/Dungeon_Delver:_Perception)이 있는 캐릭터는 이 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 얻는다.
+[던전 탐구자](https://bg3.wiki/wiki/Feats#Dungeon_Delver) 재주의 [던전 탐구자: 포착](https://bg3.wiki/wiki/Dungeon_Delver:_Perception)이 있는 캐릭터는 이 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 얻는다.
 
 *참고:* 이 판정은 수동 포착 판정이라고 잘못 불리기도 한다. D&D 테이블탑에서는 보통 수동 판정이지만, 발더스 게이트 3에서는 자동 굴림으로 구현되어 있다. 게임 엔진에서는 `KnowledgeCheck`라고 부른다.
 
@@ -59,13 +59,13 @@ wiki_categories:
 
 10 + [지혜](../abilities/wisdom.md) 수정치 + [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus) (숙련된 경우) + 이점 수정치 + (그 밖의 모든 수정치)
 
-발더스 게이트 3에서 수동 포착은 주로 플레이어가 아닌 생물이 사용하며, 플레이어 캐릭터가 [숨음](https://bg3.wiki/wiki/Hide) 상태를 유지하기 위해 해야 하는 [은신](stealth.md) 판정의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)를 정한다. 플레이어 캐릭터가 하는 굴림은 전투 기록에 *숨기 판정*으로 표시된다.
+발더스 게이트 3에서 수동 포착은 주로 플레이어가 아닌 생물이 사용하며, 플레이어 캐릭터가 [숨음](https://bg3.wiki/wiki/Hide) 상태를 유지하기 위해 해야 하는 [은신](stealth.md) 판정의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)를 정한다. 플레이어 캐릭터가 하는 굴림은 전투 기록에 *숨기 판정*으로 표시된다.
 
 많은 생물은 표시되지 않는 고정 포착 보너스도 가지고 있다. 예를 들어 [아울베어](https://bg3.wiki/wiki/Owlbear)는 +5 보너스, [워그](https://bg3.wiki/wiki/Worg)는 +4 보너스가 있다. 다만 적을 살펴볼 때 기술은 표시되지 않으므로, 이 정보는 게임 안에서 쉽게 확인할 수 없다.
 
 ### 은신 포착
 
-플레이어 캐릭터가 [은신 공격](https://bg3.wiki/wiki/Stealth_attack)을 하면, 들키지 않은 상태를 유지하기 위해 은신 판정을 굴린다. 명시적으로 표시되지는 않지만, 전투 기록에 표시되는 *은신 판정*의 [난이도](https://bg3.wiki/wiki/Difficulty_Class)는 대상이나 목격자가 하는 능동 포착 판정으로 정해진다. 앞 절에서 언급한 생물별 고정 보너스가 적용된다.
+플레이어 캐릭터가 [은신 공격](https://bg3.wiki/wiki/Stealth_attack)을 하면, 들키지 않은 상태를 유지하기 위해 은신 판정을 굴린다. 명시적으로 표시되지는 않지만, 전투 기록에 표시되는 *은신 판정*의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)는 대상이나 목격자가 하는 능동 포착 판정으로 정해진다. 앞 절에서 언급한 생물별 고정 보너스가 적용된다.
 
 ## 보너스 및 페널티 수단
 

@@ -46,7 +46,7 @@ wiki_categories:
 
 - [하프오크](https://bg3.wiki/wiki/Half-Orc)
 
-[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](https://bg3.wiki/wiki/Abilities) 중 하나에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
+[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](https://bg3.wiki/wiki/Abilities) 중 하나에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 

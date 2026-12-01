@@ -49,7 +49,7 @@ wiki_categories:
 다음 [재주](https://bg3.wiki/wiki/Feats)는 건강을 *기본* 값 20까지 올릴 수 있다:
 
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2, 또는 선택한 능력치 둘에 +1, 최대 20까지
-- [튼튼함](https://bg3.wiki/wiki/Durable_(feat)): 건강에 +1
+- [튼튼함](https://bg3.wiki/wiki/Feats#Durable): 건강에 +1
 - [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치에 +1
 - [술집 싸움꾼](https://bg3.wiki/wiki/Tavern_Brawler_(feat)) 근력 또는 건강에 +1
 
@@ -151,7 +151,7 @@ wiki_categories:
 - [무혈](https://bg3.wiki/wiki/Bloodless)
 - [반향](https://bg3.wiki/wiki/Reverberation)
 
-다음 상태는 건강 내성 굴림에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 준다:
+다음 상태는 건강 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 준다:
 
 - [비전의 굶주림](https://bg3.wiki/wiki/Arcane_Hunger)
 - [출혈](https://bg3.wiki/wiki/Bleeding)

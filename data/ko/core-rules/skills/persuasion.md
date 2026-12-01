@@ -40,7 +40,7 @@ wiki_categories:
 
 [섬뜩한 영창](https://bg3.wiki/wiki/Eldritch_Invocation)으로 [현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence)을 선택한 [워락](https://bg3.wiki/wiki/Warlock)은 설득과 [기만](deception.md) 숙련을 얻는다.
 
-[일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 해금한 [반 일리시드](https://bg3.wiki/wiki/Partial-illithid) 캐릭터는 설득, 기만, [협박](intimidation.md) [판정](https://bg3.wiki/wiki/Abilities)에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
+[일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 해금한 [반 일리시드](https://bg3.wiki/wiki/Partial-illithid) 캐릭터는 설득, 기만, [협박](intimidation.md) [판정](https://bg3.wiki/wiki/Abilities)에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 

@@ -18,7 +18,7 @@ wiki_categories:
 
 **지능**은 [능력치](https://bg3.wiki/wiki/Abilities)이며 [위저드](https://bg3.wiki/wiki/Wizard)의 주 능력치다.
 
-지능은 [비전](../skills/arcana.md), [역사](../skills/history.md), [조사](../skills/investigation.md), [자연](../skills/nature.md), [종교](../skills/religion.md) 기술에 영향을 준다. 또한 위저드, [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight), [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)의 주문 공격 [명중 굴림 수정치](https://bg3.wiki/wiki/Attacks)를 올리고 이들의 주문에 대한 내성 굴림 [난이도](https://bg3.wiki/wiki/Difficulty_Class)를 올려 주문 시전을 향상시킨다. 아울러 위저드가 준비할 수 있는 주문의 최대 개수를 늘린다.
+지능은 [비전](../skills/arcana.md), [역사](../skills/history.md), [조사](../skills/investigation.md), [자연](../skills/nature.md), [종교](../skills/religion.md) 기술에 영향을 준다. 또한 위저드, [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight), [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)의 주문 공격 [명중 굴림 수정치](https://bg3.wiki/wiki/Attacks)를 올리고 이들의 주문에 대한 내성 굴림 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)를 올려 주문 시전을 향상시킨다. 아울러 위저드가 준비할 수 있는 주문의 최대 개수를 늘린다.
 
 > “ 기억력과 정신력. 위저드의 주문 시전을 향상시킵니다. „
 
@@ -61,7 +61,7 @@ wiki_categories:
 - [대뇌 성채 갑옷](https://bg3.wiki/wiki/Cerebral_Citadel_Armour): 지능 내성 굴림에 +1 (기생충이 있어야 함)
 - [요정의 모습 목걸이](https://bg3.wiki/wiki/Fey_Semblance_Amulet): 지능 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)
 - [기스제라이 정신 방벽](https://bg3.wiki/wiki/Githzerai_Mind_Barrier): 지능 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)
-- [공명석](https://bg3.wiki/wiki/Resonance_Stone): 지능 내성 굴림에 [불리점](https://bg3.wiki/wiki/Disadvantage)
+- [공명석](https://bg3.wiki/wiki/Resonance_Stone): 지능 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)
 
 [기스양키](https://bg3.wiki/wiki/Githyanki) 캐릭터 전용:
 

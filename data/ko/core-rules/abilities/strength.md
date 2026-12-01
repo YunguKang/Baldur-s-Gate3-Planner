@@ -59,7 +59,7 @@ wiki_categories:
 **[심한 과적](https://bg3.wiki/wiki/Heavily_Encumbered)**
 
 - 지나치게 무거운 짐을 운반하고 있습니다.
-- [이동 속도](https://bg3.wiki/wiki/Resources)가 크게 감소하고, 더는 기어오르거나 [도약](https://bg3.wiki/wiki/Jump)할 수 없습니다. 또한 [능력 판정](https://bg3.wiki/wiki/Abilities)과 [명중 굴림](https://bg3.wiki/wiki/Attacks), 그리고 근력, 민첩, 건강 [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 받습니다.
+- [이동 속도](https://bg3.wiki/wiki/Resources)가 크게 감소하고, 더는 기어오르거나 [도약](https://bg3.wiki/wiki/Jump)할 수 없습니다. 또한 [능력 판정](https://bg3.wiki/wiki/Abilities)과 [명중 굴림](https://bg3.wiki/wiki/Attacks), 그리고 근력, 민첩, 건강 [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 받습니다.
 
 ## 올리는 방법
 

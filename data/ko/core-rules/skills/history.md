@@ -41,11 +41,11 @@ wiki_categories:
 - [워락](https://bg3.wiki/wiki/Warlock)
 - [위저드](https://bg3.wiki/wiki/Wizard)
 
-[록 노움](https://bg3.wiki/wiki/Rock_Gnome)은 역사에 [전문화](https://bg3.wiki/wiki/Expertise)가 있어 **역사** 판정에 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)의 두 배를 더한다.
+[록 노움](https://bg3.wiki/wiki/Rock_Gnome)은 역사에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)가 있어 **역사** 판정에 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)의 두 배를 더한다.
 
 **선호하는 적**으로 [레인저 기사](https://bg3.wiki/wiki/Ranger_Knight)를 선택한 [레인저](https://bg3.wiki/wiki/Ranger)는 역사 숙련을 얻는다.
 
-[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 역사 숙련을 얻도록 선택할 수 있다. 역사를 선택하면 해당 기술에 [전문화](https://bg3.wiki/wiki/Expertise)를 얻어 역사 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 역사 숙련을 얻도록 선택할 수 있다. 역사를 선택하면 해당 기술에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)를 얻어 역사 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 ## 용도
 

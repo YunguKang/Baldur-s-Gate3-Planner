@@ -41,7 +41,7 @@ wiki_categories:
 - [취중 공연](https://bg3.wiki/wiki/Drunken_Performance)
 - [전쟁과 노래의 훈련](https://bg3.wiki/wiki/Training_in_War_and_Song)
 
-**배우** [재주](https://bg3.wiki/wiki/Feat)를 선택한 캐릭터는 **공연**과 [기만](deception.md)에 [전문화](https://bg3.wiki/wiki/Expertise)(및 숙련)를 얻는다.
+**배우** [재주](https://bg3.wiki/wiki/Feats)를 선택한 캐릭터는 **공연**과 [기만](deception.md)에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(및 숙련)를 얻는다.
 
 ## 용도
 

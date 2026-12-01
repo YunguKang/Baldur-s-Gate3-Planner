@@ -29,7 +29,7 @@ wiki_categories:
 
 다음 출신은 **의학** 숙련을 부여한다:
 
-- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One) ([어두운 충동](https://bg3.wiki/wiki/Dark_Urge) 한정)
+- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One) ([어두운 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) 한정)
 
 다음 클래스는 레벨 1에 **의학**을 숙련 기술로 선택할 수 있다:
 
