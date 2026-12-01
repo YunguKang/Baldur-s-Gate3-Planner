@@ -50,6 +50,13 @@ def tidy(text: str) -> str:
     return text
 
 
+def bold(t: str) -> str:
+    t = t.strip()
+    if t.startswith("**") and t.endswith("**") and len(t) > 4:
+        return t
+    return f"**{t}**"
+
+
 def wiki_href(href: str) -> str | None:
     """Return an absolute bg3.wiki URL for internal article links, else None."""
     if href.startswith("/wiki/"):
@@ -97,6 +104,8 @@ class MD:
         if name in ("i", "em"):
             s = inner.strip()
             return f"*{s}*" if s else ""
+        if name == "abbr" and not inner.strip():
+            return node.get("title", "")
         if name == "code":
             if node.find("a"):
                 return inner
@@ -169,6 +178,14 @@ class MD:
         if name == "pre":
             self.out.append("```\n" + node.get_text() + "\n```")
             return
+        if name == "dt":  # stray <dt> outside a <dl> (malformed wiki markup)
+            text = tidy(self.inline(node))
+            if text:
+                self.out.append(bold(text))
+            return
+        if name == "dd":
+            self.para(self.inline(node))
+            return
         if name == "hr":
             self.out.append("---")
             return
@@ -220,9 +237,9 @@ class MD:
             if pending_dt is None and not dds:
                 return
             if pending_dt is not None and len(dds) == 1:
-                lines.append(f"- **{pending_dt}**: {dds[0]}")
+                lines.append(f"- {bold(pending_dt)}: {dds[0]}")
             elif pending_dt is not None:
-                lines.append(f"- **{pending_dt}**")
+                lines.append(f"- {bold(pending_dt)}")
                 lines.extend(f"  - {d}" for d in dds)
             else:
                 lines.extend(f"- {d}" for d in dds)
@@ -233,7 +250,7 @@ class MD:
                 continue
             if c.name == "dt":
                 flush()
-                pending_dt = self.inline(c).strip()
+                pending_dt = tidy(self.inline(c)) or None
             elif c.name == "dd":
                 t = tidy(re.sub(r"\s+", " ", self.inline(c)))
                 if t:
