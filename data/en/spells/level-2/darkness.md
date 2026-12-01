@@ -57,7 +57,7 @@ Spell flags
 
 ## Area: Darkness
 
-**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
+**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
@@ -72,7 +72,7 @@ Classes:
 
 Races:
 
-- Character level 5: [Drow](../../races/drow.md), [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf), and [Asmodeus Tiefling](../../races/tiefling.md)
+- Character level 5: [Drow](../../races/drow.md), [Drow Half-Elf](../../races/half-elf.md), and [Asmodeus Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
@@ -82,7 +82,7 @@ Other ways to learn:
 
 ## Notes
 
-- The racial version of this spell granted to [drow](../../races/drow.md), [drow half-elves](https://bg3.wiki/wiki/Drow_half-elf), and [Asmodeus tieflings](../../races/tiefling.md) can only be cast once per [long rest](https://bg3.wiki/wiki/Long_rest).
-- Effects that grant sight in magical darkness, such as the warlock's [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight), the [Eversight Ring](https://bg3.wiki/wiki/Eversight_Ring) from [Act Two](https://bg3.wiki/wiki/Act_Two), [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar's_Spear_of_Evening) from Act Two, the [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet) from Act Three, [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)), and [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness), allow ranged attacks into and out of this spell's area.
+- The racial version of this spell granted to [drow](../../races/drow.md), [drow half-elves](../../races/half-elf.md), and [Asmodeus tieflings](../../races/tiefling.md) can only be cast once per [long rest](https://bg3.wiki/wiki/Long_rest).
+- Effects that grant sight in magical darkness, such as the warlock's [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight), the [Eversight Ring](https://bg3.wiki/wiki/Eversight_Ring) from [Act Two](https://bg3.wiki/wiki/Act_Two), [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar's_Spear_of_Evening) from Act Two, the [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet) from Act Three, [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)), and [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness), allow ranged attacks into and out of this spell's area.
 - Ranged attacks made from the spell's area have [Advantage](../../core-rules/advantage.md) with the tag "Attacking from shadows", provided that the target does not have [Darkvision](../../features/passive/darkvision.md) or the attacker is outside its range. This effect is in spite of Darkvision not allowing attacks into or seeing in [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)).
 - The incantation for Darkness is *"Umbra"*, Latin for "Shadow" or "Shade".

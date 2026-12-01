@@ -53,7 +53,7 @@ Unlike other cantrips whose damage increases at certain character levels, Eldrit
 - **2** beams at [character level](../../core-rules/character-level.md) 5
 - **3** beams at character level 10
 
-You can either target a single creature or multiple creatures with the beams. Each beam rolls a separate [Attack Roll](../../core-rules/attacks.md) and is affected by the selected [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (see notes for further details).
+You can either target a single creature or multiple creatures with the beams. Each beam rolls a separate [Attack Roll](../../core-rules/attacks.md) and is affected by the selected [Eldritch Invocations](../../features/other/eldritch-invocation.md) (see notes for further details).
 
 ## Technical details
 
@@ -83,11 +83,11 @@ Other ways to learn:
 
 ## Notes
 
-- The benefits of [Potent Robe](https://bg3.wiki/wiki/Potent_Robe), as well as various effects like [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) and [Eldritch Invocations](https://bg3.wiki/wiki/Eldritch_Invocations) (such as [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) or [Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast)), are applied to each beam.
+- The benefits of [Potent Robe](https://bg3.wiki/wiki/Potent_Robe), as well as various effects like [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) and [Eldritch Invocations](../../features/other/eldritch-invocation.md) (such as [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) or [Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast)), are applied to each beam.
   - While [Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast) applies to each beam, it can only knock back a creature once per cast.
 - A target afflicted by [Hex](https://bg3.wiki/wiki/Hex) takes additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage from *each* beam.
 - Can be subject to [Counterspell](https://bg3.wiki/wiki/Counterspell).
 - When interacting with effects like [Death Ward](https://bg3.wiki/wiki/Death_Ward) and dealing multiple beam attacks to the same creature, assuming the 1st attack is sufficient to [down](../../conditions/downed.md) the creature with Death Ward active, the 2nd attack appears to apply before Death Ward activates. This means that after 2 beam attacks the creature loses Death Ward but remains with 1HP:
   - If the initial attack has 3 beams the creature is downed on the 2nd attack and again for an actual kill on the 3rd attack.
-  - In the case of party members with Death Ward applied, they would need to receive 6 (beam) attacks to actually die: 2 to break down the ward, 1 to get downed and 3 more to fail 3 [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw). This effect appears to apply to all multi-application attacks such [Magic Missile](../level-1/magic-missile.md) and [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (as of [4.1.1.3669438](https://bg3.wiki/wiki/Patch_notes)).
+  - In the case of party members with Death Ward applied, they would need to receive 6 (beam) attacks to actually die: 2 to break down the ward, 1 to get downed and 3 more to fail 3 [Death Saving Throws](../../core-rules/death-saving-throw.md). This effect appears to apply to all multi-application attacks such [Magic Missile](../level-1/magic-missile.md) and [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (as of [4.1.1.3669438](https://bg3.wiki/wiki/Patch_notes)).
 - The incantation for Eldritch Blast is **Dolor**, Latin for *"pain/anguish"*.

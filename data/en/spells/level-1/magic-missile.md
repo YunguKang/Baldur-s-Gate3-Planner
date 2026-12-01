@@ -79,14 +79,14 @@ Other ways to learn:
 
 - Each dart can be targeted individually, but all targets must be chosen before the spell is cast.
 - [Shield](https://bg3.wiki/wiki/Shield_(spell)) renders its recipient immune to Magic Missile.
-- The level 10 [Evocation School](https://bg3.wiki/wiki/Evocation_School) [Wizard](../../classes/wizard.md) feature [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation) add the wizard's [Intelligence](../../core-rules/abilities/intelligence.md) modifier to each missile.
+- The level 10 [Evocation School](../../classes/subclasses/evocation-school.md) [Wizard](../../classes/wizard.md) feature [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation) add the wizard's [Intelligence](../../core-rules/abilities/intelligence.md) modifier to each missile.
 - [Psychic Spark](https://bg3.wiki/wiki/Psychic_Spark) adds an extra dart to each casting of Magic Missile (e.g., four total at spell level 1).
 - [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring) adds 2 points of [Radiant](https://bg3.wiki/wiki/Radiant) damage to each missile if the target is [illuminated](https://bg3.wiki/wiki/Light_(condition)).
 - [Coruscation Ring](https://bg3.wiki/wiki/Coruscation_Ring) provided that the caster is illuminated, inflicts 2 rounds of [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) on the target for each missile.
 - [The Spellsparkler](https://bg3.wiki/wiki/The_Spellsparkler) adds 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) to the caster for each missile.
 - When interacting with effects like [Death Ward](https://bg3.wiki/wiki/Death_Ward) and dealing multiple missile attacks to the same creature, assuming the 1st attack was sufficient to [down](../../conditions/downed.md) the creature with Death Ward active, the 2nd attack appears to apply before Death Ward activates. This means that after 2 missile attacks the creature loses Death Ward but remains with 1HP:
   - If the initial attack has 3 missiles the creature is downed on the 2nd attack and again for an actual kill on the 3rd attack.
-  - In the case of party members with Death Ward applied, they need to receive 6 missile attacks to actually die: 2 to break down the ward, 1 to get downed and 3 more to fail 3 [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw). This effect appears to apply to all multi-application attacks such [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) and [Eldritch Blast](../level-0/eldritch-blast.md) (as of [4.1.1.3669438](https://bg3.wiki/wiki/Patch_notes)).
+  - In the case of party members with Death Ward applied, they need to receive 6 missile attacks to actually die: 2 to break down the ward, 1 to get downed and 3 more to fail 3 [Death Saving Throws](../../core-rules/death-saving-throw.md). This effect appears to apply to all multi-application attacks such [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) and [Eldritch Blast](../level-0/eldritch-blast.md) (as of [4.1.1.3669438](https://bg3.wiki/wiki/Patch_notes)).
 - The incantation for Magic Missile is *Tormentum*, Latin for "Catapult", "Missile", and "Torment".
 
 ## Bugs

@@ -46,7 +46,7 @@ UID
 
 Other ways to learn:
 
-- This spell can only be learned as the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) after slaying [Orin](https://bg3.wiki/wiki/Orin) and accepting [Bhaal's](https://bg3.wiki/wiki/Bhaal) gift.
+- This spell can only be learned as the [Dark Urge](../../characters/the-dark-urge-origin.md) after slaying [Orin](https://bg3.wiki/wiki/Orin) and accepting [Bhaal's](https://bg3.wiki/wiki/Bhaal) gift.
 
 ## Notes
 

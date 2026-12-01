@@ -27,7 +27,7 @@ properties:
 
 > This article is about the spell. For the condition, see [Speak with Animals (condition)](https://bg3.wiki/wiki/Speak_with_Animals_(condition)). For Wild Magic feature, see [Wild Magic: Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
 
-**Speak with Animals** is a [level 1 divination spell](../spells.md). It allows spellcasters to understand and talk to [beasts](https://bg3.wiki/wiki/Beast) until they [long rest](https://bg3.wiki/wiki/Long_rest).
+**Speak with Animals** is a [level 1 divination spell](../spells.md). It allows spellcasters to understand and talk to [beasts](../../creatures/beast.md) until they [long rest](https://bg3.wiki/wiki/Long_rest).
 
 ## Description
 
@@ -60,7 +60,7 @@ Spell flags
 
 Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
-- Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts).
+- Can comprehend and communicate with [beasts](../../creatures/beast.md).
 
 ## How to learn
 
@@ -73,7 +73,7 @@ Classes:
 
 Races:
 
-- Character level 1: [Forest Gnome](https://bg3.wiki/wiki/Forest_Gnome)
+- Character level 1: [Forest Gnome](../../races/gnome.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
@@ -85,12 +85,12 @@ Granted by items:
 
 Other ways to learn:
 
-- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [Beast Speech](https://bg3.wiki/wiki/Beast_Speech) at level 2+. This version of the spell does not expend [Spell Slots](../spells.md).
+- Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Beast Speech](https://bg3.wiki/wiki/Beast_Speech) at level 2+. This version of the spell does not expend [Spell Slots](../spells.md).
 
 ## Notes
 
 - [Wildheart](../../classes/subclasses/wildheart.md) Barbarians can cast this spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
-- [Forest Gnomes](https://bg3.wiki/wiki/Forest_Gnome) can cast this spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- [Forest Gnomes](../../races/gnome.md) can cast this spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
 - [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics cast this spell using a [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) instead of a spell slot.
 - [Druids](../../classes/druid.md) must keep this spell [prepared](../spells.md), or the effect will be lost.
 - The incantations for Speak with Animals are **Amicus Animales** (*"Friend of animals"*) and **Loque Sentibi Plus** (*"Speak! I will feel more."*) 'Sentibi' does not represent a Latin grammatical form.

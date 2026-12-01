@@ -16,16 +16,16 @@ wiki_categories:
 
 - [Spells](spells.md)
 - Lists of spells by level
-- • All spells<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • All spells<br>• [Cantrips](lists/list-of-cantrips.md)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
 - Lists of spells by school
-- • [Abjuration](../lists/abjuration.md)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../lists/abjuration.md)<br>• [Conjuration](../lists/conjuration.md)<br>• [Divination](../lists/divination.md)<br>• [Enchantment](../lists/enchantment-school.md)<br>• [Evocation](../lists/evocation.md)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
 - Lists of spells by class
 - • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
 - Other lists
 - • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-| [Overview](spells.md) | All spells | [Cantrips](https://bg3.wiki/wiki/List_of_cantrips) | [Level 1](https://bg3.wiki/wiki/List_of_1st_level_spells) | [Level 2](https://bg3.wiki/wiki/List_of_2nd_level_spells) | [Level 3](https://bg3.wiki/wiki/List_of_3rd_level_spells) | [Level 4](https://bg3.wiki/wiki/List_of_4th_level_spells) | [Level 5](https://bg3.wiki/wiki/List_of_5th_level_spells) | [Level 6](https://bg3.wiki/wiki/List_of_6th_level_spells) |
+| [Overview](spells.md) | All spells | [Cantrips](lists/list-of-cantrips.md) | [Level 1](https://bg3.wiki/wiki/List_of_1st_level_spells) | [Level 2](https://bg3.wiki/wiki/List_of_2nd_level_spells) | [Level 3](https://bg3.wiki/wiki/List_of_3rd_level_spells) | [Level 4](https://bg3.wiki/wiki/List_of_4th_level_spells) | [Level 5](https://bg3.wiki/wiki/List_of_5th_level_spells) | [Level 6](https://bg3.wiki/wiki/List_of_6th_level_spells) |
 |---|---|---|---|---|---|---|---|---|
 
 This is a list of all [spells](spells.md) in *Baldur's Gate 3*.
@@ -67,7 +67,7 @@ Cantrips are level 0 spells which do not cost [Spell Slots](spells.md) to cast. 
 - [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship)
 - [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys)
 - [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar)
-- [Bane](https://bg3.wiki/wiki/Bane_(spell))
+- [Bane](level-1/bane-spell.md)
 - [Bless](https://bg3.wiki/wiki/Bless)
 - [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)
 - [Charm Person](https://bg3.wiki/wiki/Charm_Person)
@@ -87,7 +87,7 @@ Cantrips are level 0 spells which do not cost [Spell Slots](spells.md) to cast. 
 - [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)
 - [False Life](https://bg3.wiki/wiki/False_Life)
 - [Feather Fall](https://bg3.wiki/wiki/Feather_Fall)
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+- [Find Familiar](level-1/find-familiar.md)
 - [Fog Cloud](level-1/fog-cloud.md)
 - [Goodberry](https://bg3.wiki/wiki/Goodberry)
 - [Grease](https://bg3.wiki/wiki/Grease)
@@ -241,7 +241,7 @@ Cantrips are level 0 spells which do not cost [Spell Slots](spells.md) to cast. 
 - [Curriculum of Strategy: Artistry of War](https://bg3.wiki/wiki/Curriculum_of_Strategy:_Artistry_of_War)
 - [Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave)
 - [Dethrone](https://bg3.wiki/wiki/Dethrone)
-- [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good)
+- [Dispel Evil And Good](level-5/dispel-evil-and-good.md)
 - [Dominate Person](https://bg3.wiki/wiki/Dominate_Person)
 - [Flame Strike](https://bg3.wiki/wiki/Flame_Strike)
 - [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)

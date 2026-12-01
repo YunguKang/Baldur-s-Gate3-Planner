@@ -13,21 +13,21 @@ wiki_categories:
 
 # Spells
 
-| Overview | [All spells](list-of-all-spells.md) | [Cantrips](https://bg3.wiki/wiki/List_of_cantrips) | [Level 1](https://bg3.wiki/wiki/List_of_1st_level_spells) | [Level 2](https://bg3.wiki/wiki/List_of_2nd_level_spells) | [Level 3](https://bg3.wiki/wiki/List_of_3rd_level_spells) | [Level 4](https://bg3.wiki/wiki/List_of_4th_level_spells) | [Level 5](https://bg3.wiki/wiki/List_of_5th_level_spells) | [Level 6](https://bg3.wiki/wiki/List_of_6th_level_spells) |
+| Overview | [All spells](list-of-all-spells.md) | [Cantrips](lists/list-of-cantrips.md) | [Level 1](https://bg3.wiki/wiki/List_of_1st_level_spells) | [Level 2](https://bg3.wiki/wiki/List_of_2nd_level_spells) | [Level 3](https://bg3.wiki/wiki/List_of_3rd_level_spells) | [Level 4](https://bg3.wiki/wiki/List_of_4th_level_spells) | [Level 5](https://bg3.wiki/wiki/List_of_5th_level_spells) | [Level 6](https://bg3.wiki/wiki/List_of_6th_level_spells) |
 |---|---|---|---|---|---|---|---|---|
 
 - Spells
 - Lists of spells by level
-- • [All spells](list-of-all-spells.md)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](list-of-all-spells.md)<br>• [Cantrips](lists/list-of-cantrips.md)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
 - Lists of spells by school
-- • [Abjuration](../lists/abjuration.md)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](../lists/abjuration.md)<br>• [Conjuration](../lists/conjuration.md)<br>• [Divination](../lists/divination.md)<br>• [Enchantment](../lists/enchantment-school.md)<br>• [Evocation](../lists/evocation.md)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
 - Lists of spells by class
 - • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
 - Other lists
 - • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-**Spells** are magical effects that are created by creatures via **spellcasting**.[1] Spells are frequently cast to deal [damage](../core-rules/damage-mechanics.md) and provide [healing](../core-rules/healing.md), or to inflict [conditions](https://bg3.wiki/wiki/Condition) on their targets.
+**Spells** are magical effects that are created by creatures via **spellcasting**.[1] Spells are frequently cast to deal [damage](../core-rules/damage-mechanics.md) and provide [healing](../core-rules/healing.md), or to inflict [conditions](../core-rules/conditions.md) on their targets.
 
 All [classes](../classes/classes.md) are capable of casting spells with the help of [scrolls](../items/consumables/scrolls.md) and [magic items](../equipment/equipment.md), and classes with the Spellcasting or Pact Magic features – called *spellcasters* – have spell slots they can expend to cast spells they know, without the need for scrolls.
 
@@ -79,7 +79,7 @@ Most spells can be interrupted by [Counterspell](https://bg3.wiki/wiki/Countersp
 
 > Not to be confused with [the wizard School subclasses](../classes/wizard.md)
 
-Every spell belongs to one of eight schools of magic: [abjuration](../lists/abjuration.md), [conjuration](https://bg3.wiki/wiki/Conjuration), [divination](https://bg3.wiki/wiki/Divination), [enchantment](https://bg3.wiki/wiki/Enchantment_(school)), [evocation](https://bg3.wiki/wiki/Evocation), [illusion](https://bg3.wiki/wiki/Illusion), [necromancy](https://bg3.wiki/wiki/Necromancy), or [transmutation](https://bg3.wiki/wiki/Transmutation). Some class features only benefit spells of a specific school.
+Every spell belongs to one of eight schools of magic: [abjuration](../lists/abjuration.md), [conjuration](../lists/conjuration.md), [divination](../lists/divination.md), [enchantment](../lists/enchantment-school.md), [evocation](../lists/evocation.md), [illusion](https://bg3.wiki/wiki/Illusion), [necromancy](https://bg3.wiki/wiki/Necromancy), or [transmutation](https://bg3.wiki/wiki/Transmutation). Some class features only benefit spells of a specific school.
 
 ### Casting time
 
@@ -89,7 +89,7 @@ All spells have a casting time that determines whether it requires the caster to
 
 Harmful spells which *do not* require an attack roll and target an area or a specific point in space – or affect a target directly – allow targeted creatures to attempt a [saving throw](https://bg3.wiki/wiki/Saving_throw) (save) against the spell, potentially reducing or ignoring the spell's effects.
 
-The [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) (DC) of these saves – called the *[spell save DC](https://bg3.wiki/wiki/Spell_save_DC)* – is generally based on the caster's spellcasting DC:
+The [Difficulty Class](../core-rules/dice-rolls.md) (DC) of these saves – called the *[spell save DC](https://bg3.wiki/wiki/Spell_save_DC)* – is generally based on the caster's spellcasting DC:
 
 8 + proficiency bonus + spellcasting ability modifier
 
@@ -236,7 +236,7 @@ When a ritual spell is cast outside of combat or turn-based mode, it does not co
 - [Disguise Self](level-1/disguise-self.md)
 - [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
 - [Feather Fall](https://bg3.wiki/wiki/Feather_Fall)
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+- [Find Familiar](level-1/find-familiar.md)
 - [Longstrider](https://bg3.wiki/wiki/Longstrider)
 - [Silence](https://bg3.wiki/wiki/Silence)
 - [Speak with Animals](level-1/speak-with-animals.md)
@@ -249,7 +249,7 @@ Spells can be cast from scrolls that are bought, found or looted. Spells cast fr
 ## See also
 
 - [List of all spells](list-of-all-spells.md)
-- [D&D 5e Spell Changes](https://bg3.wiki/wiki/D&D_5e_Spell_Changes)
+- [D&D 5e Spell Changes](../core-rules/d-and-d-5e-spell-changes.md)
 - [Unimplemented spells](https://bg3.wiki/wiki/Unimplemented_spells)
 
 ## Notes

@@ -26,7 +26,7 @@ properties:
 
 > This article is about the spell. For for the scroll, see [Scroll of Revivify](../../items/consumables/scroll-of-revivify.md).
 
-**Revivify** is a [level 3 necromancy spell](../spells.md). It allows the spellcaster to bring a [Companion](https://bg3.wiki/wiki/Companion) with 0 hit points back to life.
+**Revivify** is a [level 3 necromancy spell](../spells.md). It allows the spellcaster to bring a [Companion](../../characters/companions.md) with 0 hit points back to life.
 
 ## Description
 
@@ -73,7 +73,7 @@ Other ways to learn:
 
 ## Notes
 
-- This spell can only target a [Dead](https://bg3.wiki/wiki/Dead) or [Downed](../../conditions/downed.md) companion character who does not have the `BLOCK_RESURRECTION` tag.
+- This spell can only target a [Dead](../../conditions/dead.md) or [Downed](../../conditions/downed.md) companion character who does not have the `BLOCK_RESURRECTION` tag.
 - The target of Revivify can be relocated within the spell's area of effect.
 
 ## Bugs
