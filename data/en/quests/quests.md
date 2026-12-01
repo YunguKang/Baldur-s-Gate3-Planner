@@ -33,7 +33,7 @@ Baldur's Gate 3
 
 [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong),,<br>A wizard will pay anyone to track down an ancient relic, the Nightsong and bring it to him. The Nightsong is in some kind of temple.
 
-[Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies),,<br>Recruit allies in the fight against the cult.
+[Gather Your Allies](gather-your-allies-quest.md),,<br>Recruit allies in the fight against the cult.
 
 [Travel to Moonrise Towers](https://bg3.wiki/wiki/Travel_to_Moonrise_Towers),<br>Main quest. It is divided into two subquests, reflective of the two paths to the Shadow-Cursed Lands:<br>[Travel through the Mountain Pass](https://bg3.wiki/wiki/Travel_through_the_Mountain_Pass)<br>[Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark)
 
