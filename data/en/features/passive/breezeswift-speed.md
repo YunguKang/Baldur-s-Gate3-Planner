@@ -1,0 +1,58 @@
+---
+id: breezeswift-speed
+title_en: Breezeswift Speed
+section: features/passive
+source_url: https://bg3.wiki/wiki/Breezeswift_Speed
+source_revision: 432142
+source_lastmod: '2026-11-28T13:24:24Z'
+retrieved: '2026-12-01'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Passive item features
+- Bugs
+- Passive features
+uids:
+- MAG_Monk_Armor_WindStance_Passive
+---
+
+# Breezeswift Speed
+
+**Breezeswift Speed** is a passive feature that increases a monk's attacks.
+
+## Description
+
+While using [Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind), your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) has [Advantage](https://bg3.wiki/wiki/Advantage) and deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force) damage.
+
+## Technical details
+
+UID
+
+`MAG_Monk_Armor_WindStance_Passive`
+
+Stats functor context: `OnCast`
+
+## Condition: Swift as Wind
+
+**[Swift as Wind](https://bg3.wiki/wiki/Swift_as_Wind)**
+
+Duration: 1 turn
+
+- Your next weapon attack has [Advantage](https://bg3.wiki/wiki/Advantage). That attack deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force).
+
+## How to learn
+
+Granted by the equipment:
+
+- [Garb of the Land and Sky](https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky)
+
+## Notes
+
+- The effect of Breezeswift Speed is dispelled when landing a successful weapon attack, but can boost attacks other than with proper weapons.
+  - The [Advantage](https://bg3.wiki/wiki/Advantage) component of the effect applies to *all* attack rolls including unarmed attacks, throwing items, and spells. When making one of these (non-weapon) attacks, the effect remains.
+  - The damage component applies to [thrown](https://bg3.wiki/wiki/Throwing) weapons as well. Again, the effect is not lost when making a throwing attack, so Breezeswift Speed can be used buff the damage of all throwing attacks in a turn.
+
+## Bugs
+
+- **Breezeswift Speed** provides [Swift as Wind](https://bg3.wiki/wiki/Swift_as_Wind), which is only removed when making a weapon attack, as opposed to the next attack roll.
+  - Breezeswift Speed states it affects the next "Attack Roll", while Swift As Wind states it affects the next "weapon attack".
+- While active, Swift As Wind affects all attack rolls but only increases weapon damage.

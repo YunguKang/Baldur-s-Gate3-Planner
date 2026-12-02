@@ -1,0 +1,59 @@
+---
+id: blood-money
+title_en: Blood Money
+section: features/actions
+source_url: https://bg3.wiki/wiki/Blood_Money
+source_revision: 373586
+source_lastmod: '2026-11-28T13:24:24Z'
+retrieved: '2026-12-01'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Weapon actions
+- Melee weapon attacks
+- Actions
+uids:
+- Target_MAG_WeaponAction_Taxblade
+properties:
+  Cost: Action
+  Damage: Normal weapon damage
+  Details:
+  - Melee Weapon Attack Roll
+  - 'Recharge: Short rest'
+---
+
+# Blood Money
+
+**Blood Money** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune).
+
+## Description
+
+Strike out greedily, dealing an additional proficiency bonus [Piercing](https://bg3.wiki/wiki/Piercing) damage per 300 [gold](https://bg3.wiki/wiki/Gold) that the target possesses. The gold will be consumed.
+
+## Properties
+
+- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Damage**: Normal weapon damage
+- **Details**
+  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+
+## Technical details
+
+UID
+
+`Target_MAG_WeaponAction_Taxblade`
+
+Spell flags
+
+IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag))
+
+## How to learn
+
+Granted by items:
+
+- [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune)
+
+## Notes
+
+- As of Patch 5, this ability consumes gold the target carries in increments of 300 as it is converted to proficiency bonus [Piercing](https://bg3.wiki/wiki/Piercing) damage, so a target with 99,999 gold hit by a level 9 character will have around 99 gold left in their inventory after being dealt approximately [99,900/4]=1330 damage from a hit (before any applicable reductions).
+- Many bosses and tough enemies in the game can be assassinated with this action by "reverse-pickpocketing" large sums of gold into their inventory.
