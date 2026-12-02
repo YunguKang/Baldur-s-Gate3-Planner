@@ -15,7 +15,7 @@ wiki_categories:
 
 # 영구 보너스 (Permanent bonuses)
 
-**영구 보너스**는 특수한 [상태](conditions.md), 캐릭터 강화 효과, 또는 그 밖의 능력이다. 극히 드문 예외를 빼면 이 보너스는 [긴 휴식](https://bg3.wiki/wiki/Long_rest) 후에도 캐릭터에게 남는다. 전부는 아니지만 일부는 [사망](../conditions/dead.md) 후에도 남는다.
+**영구 보너스**는 특수한 [상태](conditions.md), 캐릭터 강화 효과, 또는 그 밖의 능력이다. 극히 드문 예외를 빼면 이 보너스는 [긴 휴식](resting.md) 후에도 캐릭터에게 남는다. 전부는 아니지만 일부는 [사망](https://bg3.wiki/wiki/Dead) 후에도 남는다.
 
 *[발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*에는 게임 전반에 걸쳐 얻을 수 있는 다양한 영구 캐릭터 강화 효과와 보너스가 있다. 각 보너스의 세부 내용과 획득 방법은 아래를 참고한다.
 
@@ -43,23 +43,23 @@ wiki_categories:
 
 ### 부우알의 은총
 
-[부우알의 은총](https://bg3.wiki/wiki/BOOOAL's_Benediction) - [출혈](../conditions/bleeding.md) 상태인 대상에 대한 [명중 굴림](attacks.md)에 이점을 얻는다.
+[부우알의 은총](https://bg3.wiki/wiki/BOOOAL's_Benediction) - [출혈](https://bg3.wiki/wiki/Bleeding) 상태인 대상에 대한 [명중 굴림](attacks.md)에 이점을 얻는다.
 
 #### 획득 방법
 
-[곪아가는 만](../locations/the-festering-cove.md)에서 동료 한 명을 [부우알](https://bg3.wiki/wiki/BOOOAL)에게 제물로 바친다([용병](https://bg3.wiki/wiki/Hirelings)은 제물로 바칠 수 없다). 효과는 그 자리에 있는 모든 파티원에게 주어지지만, 만에 있는 [쿠오토아](https://bg3.wiki/wiki/Kuo-toa)를 모두 죽이면 사라진다.
+[곪아가는 만](https://bg3.wiki/wiki/The_Festering_Cove)에서 동료 한 명을 [부우알](https://bg3.wiki/wiki/BOOOAL)에게 제물로 바친다([용병](hirelings.md)은 제물로 바칠 수 없다). 효과는 그 자리에 있는 모든 파티원에게 주어지지만, 만에 있는 [쿠오토아](https://bg3.wiki/wiki/Kuo-toa)를 모두 죽이면 사라진다.
 
 또는 한 파티원이 대화하는 동안 다른 파티원이 [풀드립](https://bg3.wiki/wiki/Pooldripp)에게서 [부우알의 낫](https://bg3.wiki/wiki/Sickle_of_BOOOAL)을 소매치기할 수 있다. 그런 다음 대화 중인 파티원이 제물이 되라는 요구를 받았을 때 더 나은 제안이 있다고 말하고 설득 판정을 통과하거나, *또는* 쿠오토아들의 부우알에 대한 믿음을 흔든 뒤 부우알의 선택받은 자가 되라는 제안에 동의하면 된다.
 
 ### 절대자의 낙인
 
-[절대자의 낙인](../features/passive/brand-of-the-absolute.md) - 절대자 장비의 혜택을 받을 수 있게 되고, 절대자의 추종자와 이야기할 때 고유한 대화 선택지가 열린다.
+[절대자의 낙인](https://bg3.wiki/wiki/Brand_of_the_Absolute) - 절대자 장비의 혜택을 받을 수 있게 되고, 절대자의 추종자와 이야기할 때 고유한 대화 선택지가 열린다.
 
 #### 획득 방법
 
 [고블린 야영지](https://bg3.wiki/wiki/Goblin_Camp)에서 [거트](https://bg3.wiki/wiki/Gut)가 캐릭터에게 낙인을 찍도록 허락한다.
 
-첫 캐릭터가 거트에게 낙인을 받은 뒤 [워락 그리즈](https://bg3.wiki/wiki/Warlock_Greez)와 이야기하면 여러 캐릭터가 낙인을 받을 수 있다.
+첫 캐릭터가 거트에게 낙인을 받은 뒤 [워락 그리즈](https://bg3.wiki/wiki/Greez)와 이야기하면 여러 캐릭터가 낙인을 받을 수 있다.
 
 ### 패밀리어 찾기: 스크래치
 
@@ -79,13 +79,13 @@ wiki_categories:
 
 ### 악기 숙련
 
-[악기 숙련](https://bg3.wiki/wiki/Instrument_proficiency) - 여러 가지 악기를 연주할 줄 알게 되어 악기로 군중을 즐겁게 할 수 있고, 약간의 금화를 받을 수도 있다.
+[악기 숙련](proficiency.md) - 여러 가지 악기를 연주할 줄 알게 되어 악기로 군중을 즐겁게 할 수 있고, 약간의 금화를 받을 수도 있다.
 
 #### 획득 방법
 
-[에메랄드 숲](../locations/emerald-grove.md)에서 [알피라](../creatures/alfira.md)의 노래를 돕는 동안 두 번의 매력(공연) 판정 중 하나를 통과한다.
+[에메랄드 숲](https://bg3.wiki/wiki/Emerald_Grove)에서 [알피라](https://bg3.wiki/wiki/Alfira)의 노래를 돕는 동안 두 번의 매력(공연) 판정 중 하나를 통과한다.
 
-[바드](../classes/bard.md)는 이미 이 숙련이 있으므로 알피라와의 만남에서 추가 혜택을 얻지 못한다.
+[바드](https://bg3.wiki/wiki/Bard)는 이미 이 숙련이 있으므로 알피라와의 만남에서 추가 혜택을 얻지 못한다.
 
 ### 로비아타의 사랑
 
@@ -99,39 +99,39 @@ wiki_categories:
 
 ### 세이의 사령술
 
-[세이의 사령술](../items/books/necromancy-of-thay.md) - 지속 효과 특성 [금지된 지식](https://bg3.wiki/wiki/Forbidden_Knowledge)을 얻어 지혜 내성 굴림과 능력 판정에 +1을 받는다. 이 보너스가 있는 캐릭터는 긴 휴식마다 한 번 [망자와 대화](https://bg3.wiki/wiki/Speak_with_Dead)를 시전할 수도 있다.
+[세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay) - 지속 효과 특성 [금지된 지식](https://bg3.wiki/wiki/Forbidden_Knowledge)을 얻어 지혜 내성 굴림과 능력 판정에 +1을 받는다. 이 보너스가 있는 캐릭터는 긴 휴식마다 한 번 [망자와 대화](https://bg3.wiki/wiki/Speak_with_Dead)를 시전할 수도 있다.
 
 #### 획득 방법
 
-[황폐한 마을](https://bg3.wiki/wiki/Blighted_Village) 아래 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar)의 숨겨진 구역에서 찾을 수 있는 책 *[세이의 사령술](../items/books/necromancy-of-thay.md)*을 읽으면서 세 페이지를 모두 넘긴다.
+[황폐한 마을](https://bg3.wiki/wiki/Blighted_Village) 아래 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar)의 숨겨진 구역에서 찾을 수 있는 책 *[세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)*을 읽으면서 세 페이지를 모두 넘긴다.
 
 첫 페이지만 넘겨도 망자와 대화를 얻는다. 읽는 캐릭터가 페이지를 넘길 때 따르는 내성 굴림에 성공할 필요는 없다.
 
 ### 대가를 치름
 
-[대가를 치름](https://bg3.wiki/wiki/Paid_the_Price) - [협박](skills/intimidation.md) 판정에 +1 보너스를 얻지만 [포착](skills/perception.md) 판정에 불리점도 얻는다. 추가로 해그를 공격할 때 불리점을 얻는다. 선택된 캐릭터의 오른쪽 또는 왼쪽 눈의 외형이 영구적으로 바뀐다. [마법 거울](../world/magic-mirror.md)로 되돌릴 수 없으며, 볼로의 인조 눈과 함께 가질 수 없다.
+[대가를 치름](https://bg3.wiki/wiki/Paid_the_Price) - [협박](skills/intimidation.md) 판정에 +1 보너스를 얻지만 [포착](skills/perception.md) 판정에 불리점도 얻는다. 추가로 해그를 공격할 때 불리점을 얻는다. 선택된 캐릭터의 오른쪽 또는 왼쪽 눈의 외형이 영구적으로 바뀐다. [마법 거울](https://bg3.wiki/wiki/Magic_Mirror)로 되돌릴 수 없으며, 볼로의 인조 눈과 함께 가질 수 없다.
 
 #### 획득 방법
 
-[강변 찻집](https://bg3.wiki/wiki/Riverside_Teahouse)에서 기생충을 제거해 주겠다는 [에델 아주머니](https://bg3.wiki/wiki/Auntie_Ethel)의 거래를 받아들인다.
+[강변 찻집](https://bg3.wiki/wiki/Sunlit_Wetlands#Riverside_Teahouse)에서 기생충을 제거해 주겠다는 [에델 아주머니](https://bg3.wiki/wiki/Auntie_Ethel)의 거래를 받아들인다.
 
 ### 생존 본능
 
-[생존 본능](https://bg3.wiki/wiki/Survival_Instinct) - 추가 [일리시드 능력](https://bg3.wiki/wiki/Illithid_power)인 [생존 본능](https://bg3.wiki/wiki/Survival_Instinct)을 얻는다. 이 능력으로 크리처에게 사이오닉 힘을 불어넣어, 그 크리처의 생명력이 0이 되면 치유한다.
+[생존 본능](https://bg3.wiki/wiki/Survival_Instinct) - 추가 [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers)인 [생존 본능](https://bg3.wiki/wiki/Survival_Instinct)을 얻는다. 이 능력으로 크리처에게 사이오닉 힘을 불어넣어, 그 크리처의 생명력이 0이 되면 치유한다.
 
 #### 획득 방법
 
-[언더다크](https://bg3.wiki/wiki/Underdark)에서 [오멜룸](https://bg3.wiki/wiki/Omeluum)과 함께 퀘스트 [오멜룸의 기생충 조사 돕기](https://bg3.wiki/wiki/Help_Omeluum_investigate_the_parasite)를 완료한다.
+[언더다크](https://bg3.wiki/wiki/Underdark)에서 [오멜룸](https://bg3.wiki/wiki/Omeluum)과 함께 퀘스트 [오멜룸의 기생충 조사 돕기](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)를 완료한다.
 
 이는 고유한 일리시드 능력이며 일반적인 일리시드 능력 성장으로는 얻을 수 없다.
 
 ### 볼로의 인조 눈
 
-[볼로의 인조 눈](https://bg3.wiki/wiki/Volo's_Ersatz_Eye) - 영구적인 [투명체 감지](https://bg3.wiki/wiki/See_Invisibility_(condition)) 효과를 얻는다. 선택된 캐릭터의 오른쪽 눈의 외형이 "Blue 3"에 가장 가까운 색으로 영구적으로 바뀐다. [마법 거울](../world/magic-mirror.md)로 되돌릴 수 없으며, 대가를 치름과 함께 가질 수 없다.
+[볼로의 인조 눈](https://bg3.wiki/wiki/Volo's_Ersatz_Eye) - 영구적인 [투명체 감지](https://bg3.wiki/wiki/See_Invisibility_(condition)) 효과를 얻는다. 선택된 캐릭터의 오른쪽 눈의 외형이 "Blue 3"에 가장 가까운 색으로 영구적으로 바뀐다. [마법 거울](https://bg3.wiki/wiki/Magic_Mirror)로 되돌릴 수 없으며, 대가를 치름과 함께 가질 수 없다.
 
 #### 획득 방법
 
-[고블린 야영지](https://bg3.wiki/wiki/Goblin_Camp)에서 [볼로](https://bg3.wiki/wiki/Volo)를 구출한다. 그 뒤 [야영지](../locations/campsite.md)에서 캐릭터가 그와 이야기할 때 올챙이 감염 사실을 말하고 그의 실험적인 '수술'을 끝까지 받아야 한다.
+[고블린 야영지](https://bg3.wiki/wiki/Goblin_Camp)에서 [볼로](https://bg3.wiki/wiki/Volo)를 구출한다. 그 뒤 [야영지](https://bg3.wiki/wiki/Campsite)에서 캐릭터가 그와 이야기할 때 올챙이 감염 사실을 말하고 그의 실험적인 '수술'을 끝까지 받아야 한다.
 
 ## 2막
 
@@ -153,11 +153,11 @@ wiki_categories:
 
 #### 획득 방법
 
-2막이 끝날 무렵 [알피라](../creatures/alfira.md)가 아직 살아 있다면 [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)으로 옮겨 온다. 그녀와 이야기하면 같은 방에 있는 티플링 아이들의 기운을 음악으로 북돋우고 싶어 한다는 것을 알 수 있다. 활성 캐릭터가 [바드](../classes/bard.md)라면 그녀와 다시 이야기해 이 보너스를 얻을 수 있다(노래를 연주할 필요는 없다).
+2막이 끝날 무렵 [알피라](https://bg3.wiki/wiki/Alfira)가 아직 살아 있다면 [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)으로 옮겨 온다. 그녀와 이야기하면 같은 방에 있는 티플링 아이들의 기운을 음악으로 북돋우고 싶어 한다는 것을 알 수 있다. 활성 캐릭터가 [바드](https://bg3.wiki/wiki/Bard)라면 그녀와 다시 이야기해 이 보너스를 얻을 수 있다(노래를 연주할 필요는 없다).
 
 ### 기스제라이 정신 방벽
 
-[기스제라이 정신 방벽](https://bg3.wiki/wiki/Githzerai_Mind_Barrier) - [지능](abilities/intelligence.md) [내성 굴림](https://bg3.wiki/wiki/Saving_throw)에 이점을 얻는다.
+[기스제라이 정신 방벽](https://bg3.wiki/wiki/Githzerai_Mind_Barrier) - [지능](abilities/intelligence.md) [내성 굴림](saving-throws.md)에 이점을 얻는다.
 
 #### 획득 방법
 
@@ -171,9 +171,9 @@ wiki_categories:
 
 #### 획득 방법
 
-게일을 동료가 *아닌* [오리진](../character-creation/origins.md)으로 플레이할 때만 게일이 얻을 수 있다.
+게일을 동료가 *아닌* [오리진](https://bg3.wiki/wiki/Origins)으로 플레이할 때만 게일이 얻을 수 있다.
 
-[게링고스 쏜](https://bg3.wiki/wiki/Gerringothe_Thorm), [말루스 쏜](https://bg3.wiki/wiki/Malus_Thorm), [티소볼드 쏜](https://bg3.wiki/wiki/Thisobald_Thorm) 중 하나를 전투에서 죽인 뒤 시체에서 그림자 위브를 흡수한다. 그림자 위브를 정화하면 대신 긴 휴식 때까지 [미스트라의 축복](https://bg3.wiki/wiki/Mystra's_Blessing_(condition))을 얻는다.
+[게링고스 쏜](https://bg3.wiki/wiki/Gerringothe_Thorm), [말루스 쏜](https://bg3.wiki/wiki/Malus_Thorm), [티소볼드 쏜](https://bg3.wiki/wiki/Thisobald_Thorm) 중 하나를 전투에서 죽인 뒤 시체에서 그림자 위브를 흡수한다. 그림자 위브를 정화하면 대신 긴 휴식 때까지 [미스트라의 축복](https://bg3.wiki/wiki/Mystra's_Blessing_(Gale))을 얻는다.
 
 핫픽스 #16 이후에는 대화로 티소볼드를 쓰러뜨리면 그림자 위브를 흡수하거나 시체를 정화할 수 없었다. 현재 게임 버전에서는 티소볼드를 쓰러뜨린 방식과 관계없이 두 선택지를 모두 사용할 수 있다.
 
@@ -183,7 +183,7 @@ wiki_categories:
 
 #### 획득 방법
 
-문라이즈 탑에서 [아스타리온](../creatures/astarion.md)이 [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)를 물도록 설득한다.
+문라이즈 탑에서 [아스타리온](https://bg3.wiki/wiki/Astarion)이 [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)를 물도록 설득한다.
 
 ### 학살자 형상
 
@@ -193,7 +193,7 @@ wiki_categories:
 
 [어둠의 충동](../characters/the-dark-urge-origin.md) 오리진으로 플레이할 때만 얻을 수 있다.
 
-퀘스트 [충동](https://bg3.wiki/wiki/The_Urge)의 일부로 [이소벨](https://bg3.wiki/wiki/Isobel_Thorm), 자신의 연인, 또는 자신에 대한 호감도가 가장 높은 동료 중 하나를 죽인다. 또는 3막에서 [오린](https://bg3.wiki/wiki/Orin)을 쓰러뜨린 뒤 [바알](https://bg3.wiki/wiki/Bhaal)의 선택받은 자가 되는 데 동의하면 일회용 주문 [권능어: 죽음](../spells/level-9/power-word-kill.md)과 함께 얻을 수 있다.
+퀘스트 [충동](https://bg3.wiki/wiki/The_Urge)의 일부로 [이소벨](https://bg3.wiki/wiki/Isobel), 자신의 연인, 또는 자신에 대한 호감도가 가장 높은 동료 중 하나를 죽인다. 또는 3막에서 [오린](https://bg3.wiki/wiki/Orin)을 쓰러뜨린 뒤 [바알](https://bg3.wiki/wiki/Bhaal)의 선택받은 자가 되는 데 동의하면 일회용 주문 [권능어: 죽음](https://bg3.wiki/wiki/Power_Word_Kill)과 함께 얻을 수 있다.
 
 바알의 선택받은 자가 되기를 거부하면 학살자 형상을 영구적으로 잃는다.
 
@@ -203,7 +203,7 @@ wiki_categories:
 
 #### 획득 방법
 
-[프롤로그](https://bg3.wiki/wiki/Prologue) 동안 노틸로이드에서 어스를 풀어 주고 죽지 않게 한 다음, 2막이 끝나 갈 무렵 [마인드 플레이어 군락지](https://bg3.wiki/wiki/Mind_Flayer_Colony)의 우리에서 풀어 준다.
+[프롤로그](https://bg3.wiki/wiki/Escape_the_Nautiloid) 동안 노틸로이드에서 어스를 풀어 주고 죽지 않게 한 다음, 2막이 끝나 갈 무렵 [마인드 플레이어 군락지](https://bg3.wiki/wiki/Mind_Flayer_Colony)의 우리에서 풀어 준다.
 
 노틸로이드에서 기술 판정으로 어스를 제압하면 그로 인한 약화 효과가 게임이 끝날 때까지 어스에게 남는다.
 
@@ -213,21 +213,21 @@ wiki_categories:
 
 ### 찬란한 축성
 
-[찬란한 축성](https://bg3.wiki/wiki/Anointed_in_Splendour) - 모든 [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)에 +2 보너스를 얻는다.
+[찬란한 축성](https://bg3.wiki/wiki/Anointed_in_Splendour) - 모든 [내성 굴림](saving-throws.md)에 +2 보너스를 얻는다.
 
 #### 획득 방법
 
-[스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle)에서 [신](../lore/deities.md) 중 하나에게 금화를 충분히 바쳐 축복을 청한다. 필요한 금화의 정확한 양은 [캐릭터의 레벨](character-level.md)과 [난이도](difficulty.md) 설정에 따라 다르다. 모든 캐릭터가 할 수 있지만 캐릭터마다 따로 봉헌해야 한다.
+[스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle)에서 [신](https://bg3.wiki/wiki/Deities) 중 하나에게 금화를 충분히 바쳐 축복을 청한다. 필요한 금화의 정확한 양은 [캐릭터의 레벨](character-level.md)과 [난이도](difficulty.md) 설정에 따라 다르다. 모든 캐릭터가 할 수 있지만 캐릭터마다 따로 봉헌해야 한다.
 
 또는 [게일](https://bg3.wiki/wiki/Gale)은 대화를 통해 이 영구 보너스를 얻을 수 있다. [하부 도시](https://bg3.wiki/wiki/Lower_City)의 [스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle)에서 만났을 때 게일이 [미스트라](../characters/mystra.md)에게 용서를 구하기로 하면, 미스트라가 그에게 [찬란한 축성](https://bg3.wiki/wiki/Anointed_in_Splendour)을 내린다.
 
 ### 부분 세레모포시스
 
-[아스트랄에 닿은 올챙이](https://bg3.wiki/wiki/Astral-Touched_Tadpole) - [3단계 일리시드 능력](../features/illithid-powers/illithid-powers.md)을 사용할 수 있게 되고, 모든 1단계 일리시드 능력과 3단계 일리시드 능력 비행이 자동으로 해금된다. 캐릭터의 외형이 되돌릴 수 없게 바뀐다. 이 보너스를 얻으면 그전에 1단계 일리시드 능력을 얻는 데 쓴 올챙이는 모두 돌려받는다.
+[아스트랄에 닿은 올챙이](https://bg3.wiki/wiki/Astral-Touched_Tadpole) - [3단계 일리시드 능력](https://bg3.wiki/wiki/Illithid_powers)을 사용할 수 있게 되고, 모든 1단계 일리시드 능력과 3단계 일리시드 능력 비행이 자동으로 해금된다. 캐릭터의 외형이 되돌릴 수 없게 바뀐다. 이 보너스를 얻으면 그전에 1단계 일리시드 능력을 얻는 데 쓴 올챙이는 모두 돌려받는다.
 
 #### 획득 방법
 
-[황제](../creatures/the-emperor.md)가 건네는 [아스트랄에 닿은 올챙이](https://bg3.wiki/wiki/Astral-Touched_Tadpole)를 섭취한다.
+[황제](https://bg3.wiki/wiki/The_Emperor)가 건네는 [아스트랄에 닿은 올챙이](https://bg3.wiki/wiki/Astral-Touched_Tadpole)를 섭취한다.
 
 ### 죽음의 무도
 
@@ -235,7 +235,7 @@ wiki_categories:
 
 #### 획득 방법
 
-*타르키아트 고문서*(라마지스의 탑의 금고 퍼즐 끝에서 발견)를 읽은 다음, (1막에서 얻은) *[세이의 사령술](../items/books/necromancy-of-thay.md)*의 마지막 페이지를 읽고 난이도 20 지혜 내성 굴림을 통과한다.
+*타르키아트 고문서*(라마지스의 탑의 금고 퍼즐 끝에서 발견)를 읽은 다음, (1막에서 얻은) *[세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)*의 마지막 페이지를 읽고 난이도 20 지혜 내성 굴림을 통과한다.
 
 ### 타샤의 끔찍한 웃음/몽크의 끔찍한 웃음
 
@@ -243,7 +243,7 @@ wiki_categories:
 
 #### 획득 방법
 
-[그림포지](https://bg3.wiki/wiki/Grymforge)에서 얻은 [지각 있는 부적](https://bg3.wiki/wiki/Sentient_Amulet)을 [웜 교차로](https://bg3.wiki/wiki/Wyrm's_Crossing)의 [열린 손 사원](https://bg3.wiki/wiki/Open_Hand_Temple) 지하에 있는 관까지 가져가 [저주받은 몽크 돕기](https://bg3.wiki/wiki/Help_the_Cursed_Monk)를 완료한다. 파티원이 직접 저주를 받아들이는 쪽을 골라야 한다.
+[그림포지](https://bg3.wiki/wiki/Grymforge)에서 얻은 [지각 있는 부적](https://bg3.wiki/wiki/Sentient_Amulet)을 [웜 교차로](https://bg3.wiki/wiki/Wyrm's_Crossing)의 [열린 손 사원](https://bg3.wiki/wiki/Open_Hand_Temple) 지하에 있는 관까지 가져가 [저주받은 몽크 돕기](https://bg3.wiki/wiki/Help_the_Spirit_of_the_Amulet)를 완료한다. 파티원이 직접 저주를 받아들이는 쪽을 골라야 한다.
 
 캐릭터가 건강/지혜 내성 굴림에 실패하면 지혜를 잃을 수 있다. 저주를 받아들이기로 하면 [지각 있는 부적 (희귀)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare))은 모든 능력을 잃는다.
 
@@ -253,7 +253,7 @@ wiki_categories:
 
 #### 획득 방법
 
-상호작용하는 캐릭터가 [비탄의 집](https://bg3.wiki/wiki/House_of_Grief)에 있는 상실의 거울에 기도를 올리는 데 성공한 다음(난이도 25 [종교](skills/religion.md) [판정](abilities.md)), 자신의 능력치 하나 이상을 제물로 바쳐야 한다. 원하는 능력치에 영구 +2 보너스, 매력에 +1 보너스, 또는 둘 다를 고르는 선택지를 받을 수 있다. 상호작용하는 파티원이 난이도 25 [종교](skills/religion.md) [판정](abilities.md)에 실패하면 +2 강화 효과를 얻을 선택지를 잃는다. 또는 [세이의 사령술](../items/books/necromancy-of-thay.md)의 지식을 제물로 바치면 기도를 올리지 않고도 +2 강화 효과를 확정적으로 받을 수 있다.
+상호작용하는 캐릭터가 [비탄의 집](https://bg3.wiki/wiki/House_of_Grief)에 있는 상실의 거울에 기도를 올리는 데 성공한 다음(난이도 25 [종교](skills/religion.md) [판정](abilities.md)), 자신의 능력치 하나 이상을 제물로 바쳐야 한다. 원하는 능력치에 영구 +2 보너스, 매력에 +1 보너스, 또는 둘 다를 고르는 선택지를 받을 수 있다. 상호작용하는 파티원이 난이도 25 [종교](skills/religion.md) [판정](abilities.md)에 실패하면 +2 강화 효과를 얻을 선택지를 잃는다. 또는 [세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)의 지식을 제물로 바치면 기도를 올리지 않고도 +2 강화 효과를 확정적으로 받을 수 있다.
 
 제물로 바친 능력치마다 해당 캐릭터는 *훔친 활력* 저주를 받아 그 능력치에 -2를 받는다. 이 저주는 [저주 해제](https://bg3.wiki/wiki/Remove_Curse)나 긴 휴식으로 풀 수 있다. 어느 방법으로든 저주는 사라지고 캐릭터는 그전에 받은 능력치 강화 효과를 유지한다.
 
@@ -285,7 +285,7 @@ wiki_categories:
 
 #### 아스타리온: 특수 상호작용
 
-석상의 모델이 아스타리온이라면, 달콤한 석상의 용모 상태가 그가 [자르 궁전](../locations/szarr-palace.md)에서 얻게 되는 [권속의 저주](https://bg3.wiki/wiki/Curse_of_the_Sired) 상태보다 우선한다. 권속의 저주 상태는 아스타리온이 트라우마의 장소에 있는 동안 모든 내성 굴림에 불리점을 준다. 야영지에 자신의 석상이 있으면 아스타리온은 그 페널티를 받지 않고, 궁전 안에서도 달콤한 석상의 용모 상태의 효과를 유지한다.
+석상의 모델이 아스타리온이라면, 달콤한 석상의 용모 상태가 그가 [자르 궁전](https://bg3.wiki/wiki/Szarr_Palace)에서 얻게 되는 [권속의 저주](https://bg3.wiki/wiki/Curse_of_the_Sired) 상태보다 우선한다. 권속의 저주 상태는 아스타리온이 트라우마의 장소에 있는 동안 모든 내성 굴림에 불리점을 준다. 야영지에 자신의 석상이 있으면 아스타리온은 그 페널티를 받지 않고, 궁전 안에서도 달콤한 석상의 용모 상태의 효과를 유지한다.
 
 ### 타르키아트 고문서: 축복
 
@@ -301,11 +301,11 @@ wiki_categories:
 
 #### 획득 방법
 
-2막에 [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)에서 상호작용하는 파티원의 피를 [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)에게 준 다음, 3막에 [수줍은 인어](../locations/the-blushing-mermaid.md) 동쪽에서 그녀를 다시 만나 한 번 더 돕는다. 그러면 그녀가 물약을 주는데, 이를 마시면 이 특성을 얻는다.
+2막에 [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)에서 상호작용하는 파티원의 피를 [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)에게 준 다음, 3막에 [수줍은 인어](https://bg3.wiki/wiki/The_Blushing_Mermaid) 동쪽에서 그녀를 다시 만나 한 번 더 돕는다. 그러면 그녀가 물약을 주는데, 이를 마시면 이 특성을 얻는다.
 
 ### 뱀파이어
 
-연애 관계인 승천한 뱀파이어 [아스타리온](../creatures/astarion.md)을 받아들이면 클래스 행동 [물기 (뱀파이어 스폰)](https://bg3.wiki/wiki/Bite_(Vampire_Spawn))을 얻고 [뼈의 원](https://bg3.wiki/wiki/Circle_of_Bones)의 강화 효과도 이용할 수 있게 된다.
+연애 관계인 승천한 뱀파이어 [아스타리온](https://bg3.wiki/wiki/Astarion)을 받아들이면 클래스 행동 [물기 (뱀파이어 스폰)](https://bg3.wiki/wiki/Bite_(Vampire_Spawn))을 얻고 [뼈의 원](https://bg3.wiki/wiki/Circle_of_Bones)의 강화 효과도 이용할 수 있게 된다.
 
 #### 획득 방법
 
@@ -315,14 +315,14 @@ wiki_categories:
 
 ### 승천한 뱀파이어
 
-[승천한 뱀파이어](https://bg3.wiki/wiki/Vampire_Ascendant) - [아스타리온](../creatures/astarion.md)이 클래스 행동 [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite)와 [안개 탈출](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant))을 얻고, 무기 공격과 비무장 공격에 사령 피해 [1d10](https://bg3.wiki/wiki/Necrotic)을 추가로 얻는다.
+[승천한 뱀파이어](https://bg3.wiki/wiki/Vampire_Ascendant) - [아스타리온](https://bg3.wiki/wiki/Astarion)이 클래스 행동 [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite)와 [안개 탈출](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant))을 얻고, 무기 공격과 비무장 공격에 사령 피해 [1d10](damage-types/necrotic.md)을 추가로 얻는다.
 
 #### 획득 방법
 
 아스타리온(동료 또는 오리진)만 얻을 수 있다.
 
-[아스타리온](../creatures/astarion.md)을 파티에 둔 채 [카사도르](../creatures/cazador-szarr.md)의 [스폰](https://bg3.wiki/wiki/Vampire_spawn)을 하나도 죽이지 않고(또는 최대 하나만 죽이고, 이 경우 카사도르가 그 자리를 대신할 수 있다) 카사도르를 쓰러뜨린다. 그 뒤 아스타리온이 승천 의식을 완료하도록 허락한다.
+[아스타리온](https://bg3.wiki/wiki/Astarion)을 파티에 둔 채 [카사도르](https://bg3.wiki/wiki/Cazador_Szarr)의 [스폰](https://bg3.wiki/wiki/Vampire_spawn)을 하나도 죽이지 않고(또는 최대 하나만 죽이고, 이 경우 카사도르가 그 자리를 대신할 수 있다) 카사도르를 쓰러뜨린다. 그 뒤 아스타리온이 승천 의식을 완료하도록 허락한다.
 
 ## 같이 보기
 
-- [임시 보너스](https://bg3.wiki/wiki/Temporary_bonuses)
+- [임시 보너스](temporary-bonuses.md)

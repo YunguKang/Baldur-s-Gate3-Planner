@@ -17,7 +17,7 @@ wiki_categories:
 
 **턴제 모드**는 *발더스 게이트 3*의 두 가지 게임플레이 모드 중 하나로, 시간이 **턴**과 **라운드** 단위로 흐른다. 사건이 실시간으로 일어나는 **실시간 모드**와 대비된다. 스토리 이벤트와 컷신은 턴제 행동도 실시간 행동도 할 수 없는 세 번째 게임플레이 모드로 볼 수도 있고, 모드가 아니라 일반 게임플레이 밖의 것으로 볼 수도 있다.
 
-매 라운드마다 게임은 참여한 크리처의 턴을 차례로 진행하며, 각 크리처는 자기 턴에 [이동](https://bg3.wiki/wiki/Movement_speed)하거나 [행동](actions.md)을 할 수 있다. 모든 크리처가 턴을 마치면 한 라운드가 지난다.
+매 라운드마다 게임은 참여한 크리처의 턴을 차례로 진행하며, 각 크리처는 자기 턴에 [이동](resources.md)하거나 [행동](actions.md)을 할 수 있다. 모든 크리처가 턴을 마치면 한 라운드가 지난다.
 
 ## 개요
 
@@ -43,9 +43,9 @@ wiki_categories:
 
 ### 기습 라운드
 
-전투가 시작될 때 공격받은 크리처가 공격자를 알아차리지 못했다면 – 예를 들어 공격자가 [숨음](../features/actions/hide.md) 상태라면 – 전투의 첫 라운드는 *기습 라운드*가 되고 공격받은 크리처는 [기습당함](../conditions/surprised.md) 상태가 된다. 일부 (대개 줄거리와 관련된) 경우에는 이 규칙이 적용되지 않고, 항상 적이 기습하거나 거의 항상 파티원이 기습한다.[2] 이런 경우에는 화면에 "스토리 이벤트"라는 문구가 자주 표시된다.[3]
+전투가 시작될 때 공격받은 크리처가 공격자를 알아차리지 못했다면 – 예를 들어 공격자가 [숨음](https://bg3.wiki/wiki/Hide) 상태라면 – 전투의 첫 라운드는 *기습 라운드*가 되고 공격받은 크리처는 [기습당함](https://bg3.wiki/wiki/Surprised) 상태가 된다. 일부 (대개 줄거리와 관련된) 경우에는 이 규칙이 적용되지 않고, 항상 적이 기습하거나 거의 항상 파티원이 기습한다.[2] 이런 경우에는 화면에 "스토리 이벤트"라는 문구가 자주 표시된다.[3]
 
-기습당한 크리처는 첫 라운드 내내 [기습당함](../conditions/surprised.md) 상태를 유지하며, 두 번째 라운드가 시작될 때까지 행동이나 [반응](reactions.md)을 할 수 없다.[4]
+기습당한 크리처는 첫 라운드 내내 [기습당함](https://bg3.wiki/wiki/Surprised) 상태를 유지하며, 두 번째 라운드가 시작될 때까지 행동이나 [반응](reactions.md)을 할 수 없다.[4]
 
 [경계](https://bg3.wiki/wiki/Alert) 특성이나 [야성의 본능](https://bg3.wiki/wiki/Feral_Instinct) 특성이 있는 크리처는 기습당하지 않는다. [경계의 영약](https://bg3.wiki/wiki/Elixir_of_Vigilance)도 기습에 대한 일시적인 면역을 준다.
 
@@ -72,7 +72,7 @@ wiki_categories:
 ## 비고 및 참고 자료
 
 1. ↑ 악용으로 볼 수도 있는 방법으로, 전투를 시작하면 이 제한을 우회할 수 있다. 알려진 예는 [사레복 안체프](https://bg3.wiki/wiki/Sarevok_Anchev)와의 재판소 대화다. [살인 재판소에 깊은 인상 남기기](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal) 중 사레복이 살인 피해자의 유령을 소환할 때, 플레이어는 다른 파티원으로 전환해 유령에게서 훔치거나 유령을 공격하려 해서 턴제 모드를 강제로 켤 수 있다.
-2. ↑ 일부 [재주](../feats/feats.md), 지속 효과, 아이템은 기습을 막는다.
-3. ↑ [일부 전투](https://bg3.wiki/wiki/Surprise_(game_mechanic)#List_of_encounters_with_surprised_participants)는 조건이 맞으면 항상 플레이어의 파티나 적 파티 중 한쪽이 기습당하도록 짜여 있다.
+2. ↑ 일부 [재주](https://bg3.wiki/wiki/Feats), 지속 효과, 아이템은 기습을 막는다.
+3. ↑ [일부 전투](surprise-game-mechanic.md)는 조건이 맞으면 항상 플레이어의 파티나 적 파티 중 한쪽이 기습당하도록 짜여 있다.
 4. ↑ 기습당한 크리처는 행동을 할 수 없지만, 일부는 근처 아군에게 경고해 아군까지 기습당하는 것을 막을 수 있다.
-5. ↑ [이동 속도](resources.md)는 [지역](areas.md), [클래스](../classes/classes.md) 특성, [재주](../feats/feats.md), [아이템](https://bg3.wiki/wiki/List_of_magic_items), [종족](https://bg3.wiki/wiki/Race), [주문](../spells/spells.md) 등 매우 다양한 상황에 따라 달라질 수 있다.
+5. ↑ [이동 속도](resources.md)는 [지역](areas.md), [클래스](https://bg3.wiki/wiki/Classes) 특성, [재주](https://bg3.wiki/wiki/Feats), [아이템](https://bg3.wiki/wiki/List_of_magic_items), [종족](https://bg3.wiki/wiki/Races), [주문](https://bg3.wiki/wiki/Spells) 등 매우 다양한 상황에 따라 달라질 수 있다.

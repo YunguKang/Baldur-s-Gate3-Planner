@@ -19,18 +19,18 @@ wiki_categories:
 
 ## 개요
 
-특성은 [크리처](creatures.md)가 지속 효과나 행동을 쓸 수 있게 한다. [클래스](../classes/classes.md)에서 얻는 특성은 **클래스 특성**, [종족](https://bg3.wiki/wiki/Race)에서 얻는 특성은 **종족 특성**이라고 한다.
+특성은 [크리처](creatures.md)가 지속 효과나 행동을 쓸 수 있게 한다. [클래스](https://bg3.wiki/wiki/Classes)에서 얻는 특성은 **클래스 특성**, [종족](https://bg3.wiki/wiki/Races)에서 얻는 특성은 **종족 특성**이라고 한다.
 
 클래스에서 얻는 것이 아닌데도 클래스 특성이라고 불리는 특성이 많다. [클래스 행동](actions.md)이 그 흔한 예다.[1]
 
 ## 같이 보기
 
 - [상태](conditions.md)
-- [재주](../feats/feats.md)
-- [일리시드 능력](../features/illithid-powers/illithid-powers.md)
-- [지속 효과](https://bg3.wiki/wiki/Passives)
+- [재주](https://bg3.wiki/wiki/Feats)
+- [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers)
+- [지속 효과](passive-feature.md)
 - [영구 보너스](permanent-bonuses.md)
-- [주문](../spells/spells.md)
+- [주문](https://bg3.wiki/wiki/Spells)
 
 ## 비고 및 참고 자료
 

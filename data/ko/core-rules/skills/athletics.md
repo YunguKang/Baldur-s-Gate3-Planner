@@ -15,9 +15,9 @@ wiki_categories:
 
 # 운동 (Athletics)
 
-**운동**은 [근력](../abilities/strength.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**운동**은 [근력](../abilities/strength.md) 기반 [기술](../abilities.md)이다.
 
-생물의 근력 수치가 높을수록 밀쳐지는 것에 저항하는 것을 포함한 운동 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+생물의 근력 수치가 높을수록 밀쳐지는 것에 저항하는 것을 포함한 운동 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 몸을 단련합니다. 신체 묘기를 부립니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-운동에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+운동에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **운동** 숙련을 부여한다:
 

@@ -15,13 +15,13 @@ wiki_categories:
 
 # 조합 (Combining)
 
-> 함께 보기: [연금술](https://bg3.wiki/wiki/Alchemy)
+> 함께 보기: [연금술](alchemy.md)
 
 **조합**은 다른 아이템들을 합쳐 특정 [아이템](https://bg3.wiki/wiki/Items)을 만들 수 있게 해 주고, 일부 환경 상호작용도 가능하게 하는 제작 메커니즘이다.[1]
 
 ## 염료
 
-> 본문: [염료](https://bg3.wiki/wiki/Dyes)
+> 본문: [염료](dyes.md)
 
 많은 [장비](https://bg3.wiki/wiki/Equipment)의 색은 소모품인 염료를 써서 바꿀 수 있다. 소지품에서 염료와 상호작용하면 *아이템 조합* 인터페이스가 열리고, 여기에 거의 모든 장비를 넣을 수 있다.[2]
 
@@ -78,7 +78,7 @@ wiki_categories:
 
 #### 그림자 등불
 
-[그림자 등불](https://bg3.wiki/wiki/Shadow_Lantern)은 [게일](https://bg3.wiki/wiki/Gale)이 [발타자르의 방](https://bg3.wiki/wiki/Balthazar%27s_chambers)에서 다음으로 제작할 수 있다:
+[그림자 등불](https://bg3.wiki/wiki/Shadow_Lantern)은 [게일](https://bg3.wiki/wiki/Gale)이 [발타자르의 방](https://bg3.wiki/wiki/Balthazar's_chambers)에서 다음으로 제작할 수 있다:
 
 - [부서진 달 등불](https://bg3.wiki/wiki/Broken_Moonlantern)
 - [죽은 픽시](https://bg3.wiki/wiki/Dead_Pixie)
@@ -96,24 +96,24 @@ wiki_categories:
 진행하려면 아이템(하나 또는 여러 개)을 넣어야 하는 지역이 있다:[4]
 
 - [비전 탑](https://bg3.wiki/wiki/Arcane_Tower) – 승강기를 작동하려면 [서서 꽃](https://bg3.wiki/wiki/Sussur_Bloom)이 필요하다.
-- [크레쉬 일렉](https://bg3.wiki/wiki/Creche_Y%27llek) – [기스양키 방벽 교란기](https://bg3.wiki/wiki/Githyanki_Barrier_Disruptor)는 [기스 파편](https://bg3.wiki/wiki/Gith_Shard)으로 잠금이 풀리며, [심문관의 방](https://bg3.wiki/wiki/Inquisitor%27s_Chamber)으로 가는 길을 연다.
-- [악마의 수수료](https://bg3.wiki/wiki/Devil%27s_Fee) – [목마른 결계](https://bg3.wiki/wiki/Thirsty_ward)에 물이나 다른 액체를 주면 위층을 지키는 함정이 해제되어 헬식을 거치지 않아도 된다.
+- [크레쉬 일렉](https://bg3.wiki/wiki/Creche_Y'llek) – [기스양키 방벽 교란기](https://bg3.wiki/wiki/Githyanki_Barrier_Disruptor)는 [기스 파편](https://bg3.wiki/wiki/Gith_Shard)으로 잠금이 풀리며, [심문관의 방](https://bg3.wiki/wiki/Inquisitor's_Chamber)으로 가는 길을 연다.
+- [악마의 수수료](https://bg3.wiki/wiki/Devil's_Fee) – [목마른 결계](https://bg3.wiki/wiki/Thirsty_ward)에 물이나 다른 액체를 주면 위층을 지키는 함정이 해제되어 헬식을 거치지 않아도 된다.
 - [샤의 시련장](https://bg3.wiki/wiki/Gauntlet_of_Shar)
   - 아래층으로 가는 부유 발판을 작동하고 [그림자의 경계](https://bg3.wiki/wiki/The_Verge_of_Shadows)로 가는 문을 열려면 [암영 보석](https://bg3.wiki/wiki/Umbral_Gem)이 필요하다.[5]
   - 고장 난 승강기를 고치려면 [레버 손잡이](https://bg3.wiki/wiki/Lever_Handle)가 필요하다.[6]
   - [침묵의 도서관](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) 안의 숨겨진 방은 *밤의 수수께끼*라는 받침대에 [상실의 가르침: 밤의 가수](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)를 사용하면 열린다.
-- [길드홀](https://bg3.wiki/wiki/Guildhall) – [길드홀 입구](https://bg3.wiki/wiki/Guildhall#Guildhall_entrance) 근처의 벽 홈에 [길드 반지](https://bg3.wiki/wiki/Guild_Ring)를 넣는다* [엘레라신의 집](https://bg3.wiki/wiki/Elerrathin%27s_Home) 서재의 책상에 [하프 모양 핀](https://bg3.wiki/wiki/Harp-Shaped_Pin)을 넣으면 지하실로 가는 통로가 열린다.
+- [길드홀](https://bg3.wiki/wiki/Guildhall) – [길드홀 입구](https://bg3.wiki/wiki/Guildhall#Guildhall_entrance) 근처의 벽 홈에 [길드 반지](https://bg3.wiki/wiki/Guild_Ring)를 넣는다* [엘레라신의 집](https://bg3.wiki/wiki/Elerrathin's_Home) 서재의 책상에 [하프 모양 핀](https://bg3.wiki/wiki/Harp-Shaped_Pin)을 넣으면 지하실로 가는 통로가 열린다.
 - [내부 성소](https://bg3.wiki/wiki/Inner_Sanctum) – [숨겨진 금고](https://bg3.wiki/wiki/Hidden_Vault)는 [늑대의 룬](https://bg3.wiki/wiki/Rune_of_the_Wolf)으로 열린다.
-- [재나스 부인의 저택](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) – [오스카의 화실](https://bg3.wiki/wiki/Oskar%27s_Atelier)에 있는 비밀 방은 [오스카 페브라스 (그림)](https://bg3.wiki/wiki/Oskar_Fevras_(Painting))으로 열린다.
+- [재나스 부인의 저택](https://bg3.wiki/wiki/Lady_Jannath's_Estate) – [오스카의 화실](https://bg3.wiki/wiki/Oskar's_Atelier)에 있는 비밀 방은 [오스카 페브라스 (그림)](https://bg3.wiki/wiki/Oskar_Fevras_(Painting))으로 열린다.
 - [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers) - [발타자르의 방](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_chambers)에서 [고대 제단](https://bg3.wiki/wiki/Ancient_Altar_(Balthazar))에 심장이나 머리를 넣으면 비밀 방을 열 수 있다.
 
 ## 기타 상호작용
 
 - [고블린 야영지](https://bg3.wiki/wiki/Goblin_Camp)의 [술통](https://bg3.wiki/wiki/Booze_tub) – 독을 탈 수 있다
-- [발더스 마우스](https://bg3.wiki/wiki/Baldur%27s_Mouth)의 요정 크리처 [젤리위그](https://bg3.wiki/wiki/Jelliwig) – 젤리위그에 기사 판을 넣어 인쇄될 기사를 바꿀 수 있다
+- [발더스 마우스](https://bg3.wiki/wiki/Baldur's_Mouth)의 요정 크리처 [젤리위그](https://bg3.wiki/wiki/Jelliwig) – 젤리위그에 기사 판을 넣어 인쇄될 기사를 바꿀 수 있다
 - [마인드 플레이어 군락지](https://bg3.wiki/wiki/Mind_Flayer_Colony)의 [피부가 늘어진 머리](https://bg3.wiki/wiki/Slack-Skinned_Head) – 보존된 여러 정신과 소통하는 데 쓸 수 있다
 - [그림포지](https://bg3.wiki/wiki/Grymforge)의 [얼룩진 술통](https://bg3.wiki/wiki/Stained_Cask) – 독을 탈 수 있다
-- [라센더의 피](https://bg3.wiki/wiki/The_Blood_of_Lathander)를 지키는 [함정](https://bg3.wiki/wiki/Trap) – [여명의 주인의 문장](https://bg3.wiki/wiki/Dawnmaster%27s_Crest)을 사용해 해제할 수 있다
+- [라센더의 피](https://bg3.wiki/wiki/The_Blood_of_Lathander)를 지키는 [함정](trap.md) – [여명의 주인의 문장](https://bg3.wiki/wiki/Dawnmaster's_Crest)을 사용해 해제할 수 있다
 
 ## 함께 보기
 
@@ -124,6 +124,6 @@ wiki_categories:
 1. ↑ *조합*의 바탕이 된, 삭제된 [제작 메커니즘](https://bg3.wiki/wiki/Cut_and_unimplemented_content#Crafting)이 있었음을 시사하는 증거가 있다.
 2. ↑ 일부 장비는 염료의 영향을 받지 않는다.
 3. ↑ 이 반지는 고유한 것으로, 다른 [변색된 반지](https://bg3.wiki/wiki/Tarnished_Ring)와는 구별된다.
-4. ↑ [자르 궁전](https://bg3.wiki/wiki/Szarr_Palace)과 [바알 신전](https://bg3.wiki/wiki/Temple_of_Bhaal)도 각각 [자르 가문의 반지](https://bg3.wiki/wiki/Szarr_Family_Ring)와 [바알의 목걸이](https://bg3.wiki/wiki/Amulet_of_Bhaal)가 필요하지만, 이는 대화를 통해 이루어진다.
+4. ↑ [자르 궁전](https://bg3.wiki/wiki/Szarr_Palace)과 [바알 신전](https://bg3.wiki/wiki/Bhaal_Temple)도 각각 [자르 가문의 반지](https://bg3.wiki/wiki/Szarr_Family_Ring)와 [바알의 목걸이](https://bg3.wiki/wiki/Amulet_of_Bhaal)가 필요하지만, 이는 대화를 통해 이루어진다.
 5. ↑ 발판은 특정 위치에서 [비행](https://bg3.wiki/wiki/Fly)하거나 [도약](https://bg3.wiki/wiki/Jump)해 건너뛸 수 있다. 그림자의 경계로 가는 문은 [문 열기](https://bg3.wiki/wiki/Knock)로 열 수 있다.
 6. ↑ 이 승강기는 중앙 발판과는 별개이며, 연결하는 층들이 계단으로도 이어져 있으므로 전적으로 선택 사항이다.

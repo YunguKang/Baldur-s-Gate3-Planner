@@ -15,9 +15,9 @@ wiki_categories:
 
 # 역사 (History)
 
-**역사**는 [지능](../abilities/intelligence.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**역사**는 [지능](../abilities/intelligence.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 지능 수치가 높을수록 특정 주제에 관한 역사를 떠올리는 역사 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 지능 수치가 높을수록 특정 주제에 관한 역사를 떠올리는 역사 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 세상과 그 사람들의 과거를 기억합니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-역사에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+역사에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **역사** 숙련을 부여한다:
 
@@ -35,17 +35,17 @@ wiki_categories:
 다음 클래스는 레벨 1에 **역사**를 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
-- [클레릭](https://bg3.wiki/wiki/Cleric)
+- [클레릭](../../classes/cleric.md)
 - [파이터](https://bg3.wiki/wiki/Fighter)
 - [몽크](https://bg3.wiki/wiki/Monk)
-- [워락](https://bg3.wiki/wiki/Warlock)
-- [위저드](https://bg3.wiki/wiki/Wizard)
+- [워락](../../classes/warlock.md)
+- [위저드](../../classes/wizard.md)
 
-[바위 노움](https://bg3.wiki/wiki/Rock_Gnome)은 역사에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)가 있어 **역사** 판정에 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)의 두 배를 더한다.
+[바위 노움](https://bg3.wiki/wiki/Gnome#Rock_gnome)은 역사에 [전문화](../proficiency.md)가 있어 **역사** 판정에 [숙련 보너스](../proficiency.md)의 두 배를 더한다.
 
 **선호하는 적**으로 [레인저 기사](https://bg3.wiki/wiki/Ranger_Knight)를 선택한 [레인저](https://bg3.wiki/wiki/Ranger)는 역사 숙련을 얻는다.
 
-[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 역사 숙련을 얻도록 선택할 수 있다. 역사를 선택하면 해당 기술에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)를 얻어 역사 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](../../classes/cleric.md)은 레벨 1에 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 역사 숙련을 얻도록 선택할 수 있다. 역사를 선택하면 해당 기술에 [전문화](../proficiency.md)를 얻어 역사 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 ## 용도
 

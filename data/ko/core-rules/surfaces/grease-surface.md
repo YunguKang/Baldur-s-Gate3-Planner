@@ -18,11 +18,11 @@ wiki_categories:
 
 > 함께 보기: [기름칠 병](https://bg3.wiki/wiki/Grease_Bottle) 및 [기름칠](https://bg3.wiki/wiki/Grease)
 
-**기름칠**은 [지면 효과](https://bg3.wiki/wiki/Surface)다. 이 가연성 [지면 효과](https://bg3.wiki/wiki/Surface)는 위를 지나가는 캐릭터를 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수 있다.
+**기름칠**은 [지면 효과](surfaces.md)다. 이 가연성 [지면 효과](surfaces.md)는 위를 지나가는 캐릭터를 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수 있다.
 
 ## 설명
 
-험지 - [이동 속도](https://bg3.wiki/wiki/Movement_speed)가 절반이 되고 크리처가 넘어질 수 있다. 가연성.
+험지 - [이동 속도](../resources.md)가 절반이 되고 크리처가 넘어질 수 있다. 가연성.
 
 ## 상태: 넘어짐
 
@@ -30,12 +30,12 @@ wiki_categories:
 
 지속 시간: 1턴
 
-[민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 12)
+[민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 12)
 
-- 이동할 수 없고 [행동](https://bg3.wiki/wiki/Resources#Action), [추가 행동](https://bg3.wiki/wiki/Resources#Bonus_Action), [반응](https://bg3.wiki/wiki/Resources#Reaction)을 취할 수 없으며, [근력](https://bg3.wiki/wiki/Strength) 및 [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)에 [불리점](https://bg3.wiki/wiki/Disadvantage)이 적용된다.
-- 넘어진 크리처에 대한 공격은 그 크리처로부터 3 m (10 ft) 이내에서 이루어지면 [이점](https://bg3.wiki/wiki/Advantage)을 얻는다.
-- 넘어진 크리처는 일어서는 데 [이동 속도](https://bg3.wiki/wiki/Resources#Movement_speed)의 절반을 써야 한다.
-- 넘어지면 [집중](https://bg3.wiki/wiki/Concentration)이 즉시 끝난다.
+- 이동할 수 없고 [행동](../resources.md), [추가 행동](../resources.md), [반응](../resources.md)을 취할 수 없으며, [근력](../abilities/strength.md) 및 [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md)에 [불리점](../advantage.md)이 적용된다.
+- 넘어진 크리처에 대한 공격은 그 크리처로부터 3 m (10 ft) 이내에서 이루어지면 [이점](../advantage.md)을 얻는다.
+- 넘어진 크리처는 일어서는 데 [이동 속도](../resources.md)의 절반을 써야 한다.
+- 넘어지면 [집중](../concentration.md)이 즉시 끝난다.
 - 크리처가 자기 턴에 넘어지면 그 턴은 즉시 끝난다.
 
 ## 상태: 험지
@@ -44,7 +44,7 @@ wiki_categories:
 
 지속 시간: 지면 효과 위에 있는 동안
 
-- [이동 속도](https://bg3.wiki/wiki/Movement_Speed) 절반
+- [이동 속도](../resources.md) 절반
 
 ## 생성
 
@@ -65,7 +65,7 @@ wiki_categories:
 
 ## 상호작용
 
-- 화염원에 노출되면 작은 폭발과 함께 불이 붙어 [화염](https://bg3.wiki/wiki/Fire_(surface)) 지면 효과를 남긴다.
+- 화염원에 노출되면 작은 폭발과 함께 불이 붙어 [화염](fire-surface.md) 지면 효과를 남긴다.
 
 ## 비고
 

@@ -16,9 +16,9 @@ wiki_categories:
 
 # 민첩 (Dexterity)
 
-**민첩**은 [능력치](https://bg3.wiki/wiki/Abilities)의 하나로, [로그](https://bg3.wiki/wiki/Rogue), [레인저](https://bg3.wiki/wiki/Ranger), [몽크](https://bg3.wiki/wiki/Monk) 및 그 밖에 [교묘함](https://bg3.wiki/wiki/Finesse) 무기를 쓰는 이들의 핵심 능력치다.
+**민첩**은 [능력치](../abilities.md)의 하나로, [로그](https://bg3.wiki/wiki/Rogue), [레인저](https://bg3.wiki/wiki/Ranger), [몽크](https://bg3.wiki/wiki/Monk) 및 그 밖에 [교묘함](https://bg3.wiki/wiki/Finesse) 무기를 쓰는 이들의 핵심 능력치다.
 
-민첩은 [곡예](../skills/acrobatics.md), [손재주](../skills/sleight-of-hand.md), [은신](../skills/stealth.md) 기술과 원거리 무기 및 교묘함 무기의 [명중 굴림](https://bg3.wiki/wiki/Attacks)에 영향을 준다. 또한 [우선권](https://bg3.wiki/wiki/Initiative)과 [방어력](https://bg3.wiki/wiki/Armour_Class)에도 영향을 준다.
+민첩은 [곡예](../skills/acrobatics.md), [손재주](../skills/sleight-of-hand.md), [은신](../skills/stealth.md) 기술과 원거리 무기 및 교묘함 무기의 [명중 굴림](../attacks.md)에 영향을 준다. 또한 [우선권](../initiative.md)과 [방어력](../armour-class.md)에도 영향을 준다.
 
 > “ 날렵함, 반사 신경, 균형입니다. 원거리 무기와 교묘함 무기의 효율에 영향을 줍니다. 우선권과 방어력에도 영향을 줍니다. „
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 민첩 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
 
 | 능력치 | 수정치 값 |  | 능력치 | 수정치 값 |
 |---|---|---|---|---|
@@ -50,10 +50,10 @@ wiki_categories:
 
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2 또는 선택한 능력치 둘에 +1, 최대 20까지
 - [운동선수](https://bg3.wiki/wiki/Feats): 근력 또는 민첩에 +1
-- [경갑 숙련](https://bg3.wiki/wiki/Lightly_Armoured_(feat)) 근력 또는 민첩에 +1
-- [평갑 숙련](https://bg3.wiki/wiki/Moderately_Armoured_(feat)) 근력 또는 민첩에 +1
-- [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치 하나에 +1
-- [무기의 달인](https://bg3.wiki/wiki/Weapon_Master_(feat)) 근력 또는 민첩에 +1
+- [경갑 숙련](https://bg3.wiki/wiki/Feats#Lightly_Armoured) 근력 또는 민첩에 +1
+- [평갑 숙련](https://bg3.wiki/wiki/Feats#Moderately_Armoured) 근력 또는 민첩에 +1
+- [회복력](https://bg3.wiki/wiki/Feats#Resilient): 선택한 능력치 하나에 +1
+- [무기의 달인](https://bg3.wiki/wiki/Feats#Weapon_Master) 근력 또는 민첩에 +1
 
 ## 관련 아이템
 
@@ -88,14 +88,14 @@ wiki_categories:
 - [투척의 신발](https://bg3.wiki/wiki/Slinging_Shoes)
 - [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth)
 
-다음 아이템은 민첩 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 아이템은 민첩 내성 굴림에 [이점](../advantage.md)을 부여한다:
 
 - [곡예사의 신발](https://bg3.wiki/wiki/Acrobat_Shoes)
 - [엘프의 사슬 갑옷](https://bg3.wiki/wiki/Elven_Chain)
 - [케더릭의 방패](https://bg3.wiki/wiki/Ketheric's_Shield)
-- [샤의 저녁의 창](https://bg3.wiki/wiki/Shar's_Spear_of_Evening): 사용자가 [가려짐](https://bg3.wiki/wiki/Obscured) 상태인 경우
+- [샤의 저녁의 창](https://bg3.wiki/wiki/Shar's_Spear_of_Evening): 사용자가 [가려짐](../obscurity.md) 상태인 경우
 
-다음 아이템은 민첩 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 부여한다:
+다음 아이템은 민첩 내성 굴림에 [불리점](../advantage.md)을 부여한다:
 
 - [사신의 포옹](https://bg3.wiki/wiki/Reaper's_Embrace): [사신의 경직](https://bg3.wiki/wiki/Reaper's_Rigidity) 지속 효과 특성이 활성화된 경우
 
@@ -110,7 +110,7 @@ wiki_categories:
 - [생가죽 갑옷 +2](https://bg3.wiki/wiki/Hide_Armour_%2B2)
 - [가죽 갑옷 +2](https://bg3.wiki/wiki/Leather_Armour_%2B2)
 
-다음 아이템은 민첩 능력 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 아이템은 민첩 능력 판정에 [이점](../advantage.md)을 부여한다:
 
 - [공명석](https://bg3.wiki/wiki/Resonance_Stone)
 - [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth)

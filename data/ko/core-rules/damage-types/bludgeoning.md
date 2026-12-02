@@ -15,7 +15,7 @@ wiki_categories:
 
 # 타격 (Bludgeoning)
 
-**타격**는 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**타격**는 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 타격 피해의 모든 출처는 분류:타격 피해의 출처 참고.
 - 타격에 취약한 크리처는 분류:타격에 취약 참고.
@@ -30,9 +30,9 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 ### 주문
 
-- [에바드의 검은 촉수](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles)
+- [에바드의 검은 촉수](https://bg3.wiki/wiki/Evard's_Black_Tentacles)
 - [얼음 폭풍](https://bg3.wiki/wiki/Ice_Storm)
-- [워드의 올가미 타격](https://bg3.wiki/wiki/Woad%27s_Ensnaring_Strike)
+- [워드의 올가미 타격](https://bg3.wiki/wiki/Woad's_Ensnaring_Strike)
 
 ### 무기 종류
 

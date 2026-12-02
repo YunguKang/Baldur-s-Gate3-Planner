@@ -15,9 +15,9 @@ wiki_categories:
 
 # 생존 (Survival)
 
-**생존**은 [지혜](../abilities/wisdom.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**생존**은 [지혜](../abilities/wisdom.md) 기반 [기술](../abilities.md)이다.
 
-생물의 지혜 수치가 높을수록 사냥 및 야생과 관련된 생존 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+생물의 지혜 수치가 높을수록 사냥 및 야생과 관련된 생존 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 야생에서 살아남습니다. 사냥감을 추적합니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-생존에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+생존에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **생존** 숙련을 부여한다:
 
@@ -36,7 +36,7 @@ wiki_categories:
 
 - [바바리안](https://bg3.wiki/wiki/Barbarian)
 - [바드](https://bg3.wiki/wiki/Bard)
-- [드루이드](https://bg3.wiki/wiki/Druid)
+- [드루이드](../../classes/druid.md)
 - [파이터](https://bg3.wiki/wiki/Fighter)
 - [레인저](https://bg3.wiki/wiki/Ranger)
 

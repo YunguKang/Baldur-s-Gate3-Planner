@@ -17,7 +17,7 @@ wiki_categories:
 
 > 이 문서는 피해 유형에 관한 것이다. 다른 뜻은 [화염 (동음이의)](https://bg3.wiki/wiki/Fire_(disambiguation))를 참고한다.
 
-**화염**은 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**화염**은 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 화염의 모든 출처는 분류:화염 피해 출처를 참고한다.
 - 화염에 약한 크리처는 분류:화염에 취약을 참고한다.
@@ -53,7 +53,7 @@ NPC만 사용할 수 있는 행동, 주문, 기타 특성은 나열하지 않는
 - [불꽃 생성: 투척](https://bg3.wiki/wiki/Produce_Flame:_Hurl)
 - [화염 광선 (소마법)](https://bg3.wiki/wiki/Rays_of_Fire_(Cantrip))
 - [화염 광선 (몰)](https://bg3.wiki/wiki/Rays_of_Fire_(Mol))
-- [롤런의 화염구](https://bg3.wiki/wiki/Rolan%27s_Fireball)
+- [롤런의 화염구](https://bg3.wiki/wiki/Rolan's_Fireball)
 - [작열 광선](https://bg3.wiki/wiki/Scorching_Ray)
 - [타오르는 강타](https://bg3.wiki/wiki/Searing_Smite)
 - [화염 벽](https://bg3.wiki/wiki/Wall_of_Fire)
@@ -82,17 +82,17 @@ NPC만 사용할 수 있는 행동, 주문, 기타 특성은 나열하지 않는
 - [화염 숨결 (직선)](https://bg3.wiki/wiki/Fire_Breath_(Line))
 - [불타는 칼날](https://bg3.wiki/wiki/Flaming_Blade)
 - [가연성 점액 폭탄 (행동)](https://bg3.wiki/wiki/Flammable_Slime_Bomb_(action))
-- [지옥의 용광로](https://bg3.wiki/wiki/Hell%27s_Furnace)
+- [지옥의 용광로](https://bg3.wiki/wiki/Hell's_Furnace)
 - [헬크롤러](https://bg3.wiki/wiki/Hellcrawler)
 - [불사르는 시선](https://bg3.wiki/wiki/Immolating_Gaze)
-- [키스라키 지옥불](https://bg3.wiki/wiki/Kith%27raki_Inferno)
-- [로로아칸의 화염 폭풍](https://bg3.wiki/wiki/Lorroakan%27s_Firestorm)
+- [키스라키 지옥불](https://bg3.wiki/wiki/Kith'raki_Inferno)
+- [로로아칸의 화염 폭풍](https://bg3.wiki/wiki/Lorroakan's_Firestorm)
 - [다중 공격 (화염 원소)](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental))
 - [노틸로이드 공습](https://bg3.wiki/wiki/Nautiloid_Airstrike)
 - [과열](https://bg3.wiki/wiki/Overheat)
 - [들이받기](https://bg3.wiki/wiki/Ram)
 - [정말 따뜻한 포옹](https://bg3.wiki/wiki/Really_Warm_Hug)
-- [롤런의 화염 폭풍](https://bg3.wiki/wiki/Rolan%27s_Firestorm)
+- [롤런의 화염 폭풍](https://bg3.wiki/wiki/Rolan's_Firestorm)
 - [작열 일격](https://bg3.wiki/wiki/Scorching_Strike)
 - [타오르는 피](https://bg3.wiki/wiki/Searing_Blood)
 - [분신](https://bg3.wiki/wiki/Self_Immolation)
@@ -109,7 +109,7 @@ NPC만 사용할 수 있는 행동, 주문, 기타 특성은 나열하지 않는
 - [화염 검 (무기)](https://bg3.wiki/wiki/Flame_Blade_(weapon))
 - [골드 웜링 지팡이](https://bg3.wiki/wiki/Gold_Wyrmling_Staff)
 - [지옥불 대도끼](https://bg3.wiki/wiki/Hellfire_Greataxe)
-- [커윈의 소작기](https://bg3.wiki/wiki/Kurwin%27s_Cauteriser)
+- [커윈의 소작기](https://bg3.wiki/wiki/Kurwin's_Cauteriser)
 - [등불](https://bg3.wiki/wiki/Lantern)
 - [역병빛 녹색 횃불](https://bg3.wiki/wiki/Plague-Green_Torch)
 - [불씨의 시미터](https://bg3.wiki/wiki/Scimitar_of_Cinder) - *획득 불가*
@@ -120,27 +120,27 @@ NPC만 사용할 수 있는 행동, 주문, 기타 특성은 나열하지 않는
 
 다음 장비는 착용자의 공격에 화염 피해를 더하거나 다른 방식으로 화염 피해를 준다.
 
-- [박멸자의 도끼](https://bg3.wiki/wiki/Exterminator%27s_Axe): [식물](https://bg3.wiki/wiki/Plant), [마이코니드](https://bg3.wiki/wiki/Myconid)*[[참고: 버그](https://bg3.wiki/wiki/Scourge_of_Pests#Bugs)]*, [소형](https://bg3.wiki/wiki/Small) 크리처에게 1d6 화염 피해를 추가로 준다.
-- [결함 있는 지옥황혼 장갑](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves): 무기 공격이 1d4 화염 피해를 추가로 준다. 비무장 공격은 1d4 [사령](https://bg3.wiki/wiki/Necrotic) 피해를 추가로 주며, [출혈](https://bg3.wiki/wiki/Bleeding_(condition))을 일으킬 수도 있다.
+- [박멸자의 도끼](https://bg3.wiki/wiki/Exterminator's_Axe): [식물](https://bg3.wiki/wiki/Plant), [마이코니드](https://bg3.wiki/wiki/Myconid)*[[참고: 버그](https://bg3.wiki/wiki/Scourge_of_Pests#Bugs)]*, [소형](../creature-size.md) 크리처에게 1d6 화염 피해를 추가로 준다.
+- [결함 있는 지옥황혼 장갑](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves): 무기 공격이 1d4 화염 피해를 추가로 준다. 비무장 공격은 1d4 [사령](necrotic.md) 피해를 추가로 주며, [출혈](https://bg3.wiki/wiki/Bleeding)을 일으킬 수도 있다.
 - [불씨와 지글거림의 장갑](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle): 비무장 공격이 1d4 화염을 추가로 준다.
-- [지옥황혼 장갑](https://bg3.wiki/wiki/Helldusk_Gloves): 무기 공격이 1d6 화염 피해를 추가로 준다. 비무장 공격은 1d6 [사령](https://bg3.wiki/wiki/Necrotic) 피해를 추가로 주며, [출혈](https://bg3.wiki/wiki/Bleeding_(condition))을 일으킬 수도 있다.
+- [지옥황혼 장갑](https://bg3.wiki/wiki/Helldusk_Gloves): 무기 공격이 1d6 화염 피해를 추가로 준다. 비무장 공격은 1d6 [사령](necrotic.md) 피해를 추가로 주며, [출혈](https://bg3.wiki/wiki/Bleeding)을 일으킬 수도 있다.
 
 ### 소모품
 
 다음 [소모품](https://bg3.wiki/wiki/Consumable) 아이템은 화염 피해를 주는 데 쓸 수 있다. [화살](https://bg3.wiki/wiki/Arrows)의 경우 이 피해는 공격자의 일반 원거리 무기 피해에 더해진다.
 
-- [화염 화살](https://bg3.wiki/wiki/Arrow_of_Fire): 범위에 +2d4 화염을 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws)([난이도](https://bg3.wiki/wiki/DC) 12)에 성공하면 무효화한다.
-- [연금술사의 불](https://bg3.wiki/wiki/Alchemist%27s_Fire): 범위에 1d4 화염을 준다.
+- [화염 화살](https://bg3.wiki/wiki/Arrow_of_Fire): 범위에 +2d4 화염을 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md)([난이도](../dice-rolls.md) 12)에 성공하면 무효화한다.
+- [연금술사의 불](https://bg3.wiki/wiki/Alchemist's_Fire): 범위에 1d4 화염을 준다.
 
 ## 상호작용
 
-- [열비전 장갑](https://bg3.wiki/wiki/Thermoarcanic_Gloves): 화염 피해를 줄 때마다 [열기](https://bg3.wiki/wiki/Heat_(condition))를 2턴 얻는다.
-- [화염 예리함의 모자](https://bg3.wiki/wiki/Hat_of_Fire_Acuity): 화염 피해를 줄 때마다 2턴 동안 [비전 예리함](https://bg3.wiki/wiki/Arcane_Acuity_(condition))을 얻는다.
-- [화염신속 모자](https://bg3.wiki/wiki/Pyroquickness_Hat): 레벨이 있는 주문으로 화염 피해를 주면 자신이 [연소](https://bg3.wiki/wiki/Burning_(condition)) 상태가 되고 이번 라운드에 [추가 행동](https://bg3.wiki/wiki/Resources#Bonus_Action)을 하나 더 얻는다.
-- [그림스컬 투구](https://bg3.wiki/wiki/Grymskull_Helm): 화염에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다.
-- [원소 증강의 목걸이](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): 자신의 [소마법](https://bg3.wiki/wiki/List_of_cantrips)이 [산성](https://bg3.wiki/wiki/Acid), [냉기](https://bg3.wiki/wiki/Cold), 화염, [번개](https://bg3.wiki/wiki/Lightning), [천둥](https://bg3.wiki/wiki/Thunder) 피해를 주면, 준 피해에 [주문 시전 수정치](https://bg3.wiki/wiki/Spellcasting_Modifier)를 더한다.
-- [얼음](https://bg3.wiki/wiki/Ice) 지면 효과는 화염 피해를 받으면 [물](https://bg3.wiki/wiki/Water_(surface))로 변한다.
+- [열비전 장갑](https://bg3.wiki/wiki/Thermoarcanic_Gloves): 화염 피해를 줄 때마다 [열기](https://bg3.wiki/wiki/Heat)를 2턴 얻는다.
+- [화염 예리함의 모자](https://bg3.wiki/wiki/Hat_of_Fire_Acuity): 화염 피해를 줄 때마다 2턴 동안 [비전 예리함](https://bg3.wiki/wiki/Arcane_Acuity)을 얻는다.
+- [화염신속 모자](https://bg3.wiki/wiki/Pyroquickness_Hat): 레벨이 있는 주문으로 화염 피해를 주면 자신이 [연소](https://bg3.wiki/wiki/Burning) 상태가 되고 이번 라운드에 [추가 행동](../resources.md)을 하나 더 얻는다.
+- [그림스컬 투구](https://bg3.wiki/wiki/Grymskull_Helm): 화염에 [저항](../resistances.md)을 얻는다.
+- [원소 증강의 목걸이](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): 자신의 [소마법](https://bg3.wiki/wiki/List_of_cantrips)이 [산성](acid.md), [냉기](cold.md), 화염, [번개](lightning.md), [천둥](thunder.md) 피해를 주면, 준 피해에 [주문 시전 수정치](https://bg3.wiki/wiki/Spells#Spellcasting_ability)를 더한다.
+- [얼음](../surfaces/ice.md) 지면 효과는 화염 피해를 받으면 [물](../surfaces/water-surface.md)로 변한다.
 - 횃불과 그와 비슷하게 [연소](https://bg3.wiki/wiki/Burning)할 수 있는 상호작용 가능한 환경 아이템은 화염 피해를 받으면 불이 붙는다.
 - [화염주 통](https://bg3.wiki/wiki/Firewine_Barrel)과 [기름 통](https://bg3.wiki/wiki/Oil_Barrel) 같은 폭발성 아이템은 화염 피해를 받으면 폭발한다.
-- [기름](https://bg3.wiki/wiki/Oil)과 [알코올](https://bg3.wiki/wiki/Alcohol_(surface)) 같은 가연성 지면 효과는 화염 피해를 받으면 [화염](https://bg3.wiki/wiki/Fire_(surface))으로 변한다.
+- [기름](https://bg3.wiki/wiki/Oil)과 [알코올](https://bg3.wiki/wiki/Alcohol_(surface)) 같은 가연성 지면 효과는 화염 피해를 받으면 [화염](../surfaces/fire-surface.md)으로 변한다.
 지면 효과

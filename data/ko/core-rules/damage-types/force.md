@@ -17,7 +17,7 @@ wiki_categories:
 
 > 이 문서는 피해 유형에 관한 것이다. 다른 용법은 [역장 (동음이의)](https://bg3.wiki/wiki/Force_(disambiguation)) 참고.
 
-**역장**는 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**역장**는 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 역장 피해의 모든 출처는 분류:역장 피해의 출처 참고.
 - 역장에 취약한 크리처는 분류:역장에 취약 참고.
@@ -67,11 +67,11 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [폭발 (연막가루 가방)](https://bg3.wiki/wiki/Explosion_(Smokepowder_Satchel))
 - [악마의 화염 폭발](https://bg3.wiki/wiki/Fiendish_Flameblast)
 - [들이받기 (딥 로데)](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9))
-- [로로아칸의 화염 폭풍](https://bg3.wiki/wiki/Lorroakan%27s_Firestorm)
+- [로로아칸의 화염 폭풍](https://bg3.wiki/wiki/Lorroakan's_Firestorm)
 - [노틸로이드 공습](https://bg3.wiki/wiki/Nautiloid_Airstrike)
 - [성운 블랙홀](https://bg3.wiki/wiki/Nebulous_Black_Hole)
 - [반발파 (일리시드 능력)](https://bg3.wiki/wiki/Repulsor_(Illithid_Power))
-- [롤런의 화염 폭풍](https://bg3.wiki/wiki/Rolan%27s_Firestorm)
+- [롤런의 화염 폭풍](https://bg3.wiki/wiki/Rolan's_Firestorm)
 - [룬가루 통 폭발](https://bg3.wiki/wiki/Runepowder_Barrel_Explosion)
 - [룬가루 유리병 폭발](https://bg3.wiki/wiki/Runepowder_Vial_Explosion)
 - [강화된 역장 터널](https://bg3.wiki/wiki/Strengthened_Force_Tunnel)
@@ -84,15 +84,15 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [비전 흡수 단검](https://bg3.wiki/wiki/Arcane_Absorption_Dagger) - *획득 불가*
 - [돌파의 장창](https://bg3.wiki/wiki/Breaching_Pikestaff)
 - [경계의 미늘창](https://bg3.wiki/wiki/Halberd_of_Vigilance)
-- [네어 미서](https://bg3.wiki/wiki/Ne%27er_Misser)
+- [네어 미서](https://bg3.wiki/wiki/Ne'er_Misser)
 
 ### 장비
 
 다음 장비는 착용자의 공격에 역장 피해를 더하거나 다른 방식으로 역장 피해를 준다.
 
 - [신앙파괴자](https://bg3.wiki/wiki/Faithbreaker): [절대적인 힘](https://bg3.wiki/wiki/Absolute_Power)을 통해 1d6 역장 피해를 준다.
-- [비코니아의 걸어다니는 요새](https://bg3.wiki/wiki/Viconia%27s_Walking_Fortress): [방벽의 질책](https://bg3.wiki/wiki/Bulwark_Rebuke)을 통해 2d4 역장 피해를 준다.
-- [분화구 살점 장갑](https://bg3.wiki/wiki/Craterflesh_Gloves): [치명타](https://bg3.wiki/wiki/Critical_hit)에 +1d6 역장 피해를 더한다.
+- [비코니아의 걸어다니는 요새](https://bg3.wiki/wiki/Viconia's_Walking_Fortress): [방벽의 질책](https://bg3.wiki/wiki/Bulwark_Rebuke)을 통해 2d4 역장 피해를 준다.
+- [분화구 살점 장갑](https://bg3.wiki/wiki/Craterflesh_Gloves): [치명타](../critical-hit.md)에 +1d6 역장 피해를 더한다.
 - [추적자 장갑](https://bg3.wiki/wiki/Stalker_Gloves): [암습](https://bg3.wiki/wiki/Sneak_attack)에 +1d4 역장 피해를 더한다.
 - [검은 손의 하수인 장갑](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves): 비무장 공격에 +1d4 역장 피해를 더한다.
 - [폭군의 건틀릿](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant): 비무장 공격에 +1d4 역장 피해를 더한다.
@@ -104,10 +104,10 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 다음 [소모품](https://bg3.wiki/wiki/Consumable) 아이템은 역장 피해를 주는 데 쓸 수 있다. [화살](https://bg3.wiki/wiki/Arrows)의 경우 이 피해는 공격자의 일반 원거리 무기 피해에 더해진다.
 
 - [공허 구근](https://bg3.wiki/wiki/Void_Bulb): 범위에 1 역장 피해를 준다.
-- [연막가루 폭탄](https://bg3.wiki/wiki/Smokepowder_Bomb): 범위에 3d4+9 역장 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 12) 성공 시 피해 절반.
-- [연막가루 가방](https://bg3.wiki/wiki/Smokepowder_Satchel): 범위에 3d4+9 역장 + 2d6 역장 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 12) 성공 시 피해 절반.
-- [핏빛 폭발물](https://bg3.wiki/wiki/Sanguine_Explosive): 범위에 4d8 역장 + 4d8 [화염](https://bg3.wiki/wiki/Fire) 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 17) 성공 시 피해 절반.
-- [룬가루 유리병](https://bg3.wiki/wiki/Runepowder_Vial): 범위에 5d4+18 역장 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 12) 성공 시 피해 절반.
-- [번뜩이는 레토르트](https://bg3.wiki/wiki/Brilliant_Retort): 범위에 3d4+9 역장 피해를 준다. (버그로 인해 두 배가 된다.) [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 12) 성공 시 피해 절반.
-- [오르손 수류탄](https://bg3.wiki/wiki/Orthonic_Handbomb): 범위에 4d8 역장 + 4d8 [화염](https://bg3.wiki/wiki/Fire) 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 17) 성공 시 피해 절반.
-- [연막가루 화살](https://bg3.wiki/wiki/Smokepowder_Arrow): 범위에 4d6 역장 + 4d6 [화염](https://bg3.wiki/wiki/Fire) 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 15) 성공 시 피해 절반.
+- [연막가루 폭탄](https://bg3.wiki/wiki/Smokepowder_Bomb): 범위에 3d4+9 역장 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 12) 성공 시 피해 절반.
+- [연막가루 가방](https://bg3.wiki/wiki/Smokepowder_Satchel): 범위에 3d4+9 역장 + 2d6 역장 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 12) 성공 시 피해 절반.
+- [핏빛 폭발물](https://bg3.wiki/wiki/Sanguine_Explosive): 범위에 4d8 역장 + 4d8 [화염](fire.md) 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 17) 성공 시 피해 절반.
+- [룬가루 유리병](https://bg3.wiki/wiki/Runepowder_Vial): 범위에 5d4+18 역장 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 12) 성공 시 피해 절반.
+- [번뜩이는 레토르트](https://bg3.wiki/wiki/Brilliant_Retort): 범위에 3d4+9 역장 피해를 준다. (버그로 인해 두 배가 된다.) [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 12) 성공 시 피해 절반.
+- [오르손 수류탄](https://bg3.wiki/wiki/Orthonic_Handbomb): 범위에 4d8 역장 + 4d8 [화염](fire.md) 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 17) 성공 시 피해 절반.
+- [연막가루 화살](https://bg3.wiki/wiki/Smokepowder_Arrow): 범위에 4d6 역장 + 4d6 [화염](fire.md) 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 15) 성공 시 피해 절반.

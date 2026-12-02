@@ -15,7 +15,7 @@ wiki_categories:
 
 # D&D 5e 종족 변경점 (D&D 5e race changes)
 
-| [규칙 변경점](d-and-d-5e-rule-changes.md) | 종족 변경점 | [클래스 변경점](../features/other/d-and-d-5e-class-changes.md) | [주문 변경점](d-and-d-5e-spell-changes.md) | [재주 변경점](d-and-d-5e-feat-changes.md) |
+| [규칙 변경점](d-and-d-5e-rule-changes.md) | 종족 변경점 | [클래스 변경점](https://bg3.wiki/wiki/D&D_5e_class_changes) | [주문 변경점](d-and-d-5e-spell-changes.md) | [재주 변경점](d-and-d-5e-feat-changes.md) |
 |---|---|---|---|---|
 
 이 문서는
@@ -40,24 +40,24 @@ wiki_categories:
 
 ## 드래곤본
 
-> 참고: [드래곤본](../races/dragonborn.md)
+> 참고: [드래곤본](https://bg3.wiki/wiki/Dragonborn)
 
 - *피즈밴의 드래곤 보고*에 실린 개정된 크로매틱, 젬, 메탈릭 드래곤본 하위 종족은 쓸 수 없다.
 - 직선형과 원뿔형 브레스 무기의 사거리는 모두 5m (17ft)이다. 직선형 30 ft, 원뿔형 15 ft가 아니다.
 
 ## 드로우
 
-> 참고: [드로우](../races/drow.md)
+> 참고: [드로우](https://bg3.wiki/wiki/Drow)
 
 - 드로우 플레이어 캐릭터에게는 [햇빛 민감성](https://bg3.wiki/wiki/Sunlight_Sensitivity)이 없다. 다만 일부 드로우 NPC에게는 있다.
-- [상급 암시야](../features/passive/superior-darkvision.md)의 범위는 120 ft가 아니라 24m (80ft)이다.
+- [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision)의 범위는 120 ft가 아니라 24m (80ft)이다.
 - 무아지경 특성은 야영지에서 휴식할 때의 다른 자세로만 구현되어 있으며, 실질적인 이득은 없다.
 
 ## 드워프
 
-> 참고: [드워프](../races/dwarf.md)
+> 참고: [드워프](https://bg3.wiki/wiki/Dwarf)
 
-- 게임에는 [중갑](https://bg3.wiki/wiki/Heavy_armour) 착용에 따른 이동 속도 페널티가 없으므로, 이를 무효화하는 종족 특성도 게임에 없다.
+- 게임에는 [중갑](https://bg3.wiki/wiki/Armour#List_of_heavy_armour) 착용에 따른 이동 속도 페널티가 없으므로, 이를 무효화하는 종족 특성도 게임에 없다.
 - 드워프는 석조물 관련 역사 판정에 숙련 보너스를 두 배로 받는 돌의 지혜 대신 고유한 대화 선택지를 얻는다.
 - 도구 숙련 전반이 게임에 없으므로 도구 숙련 특성도 없다.
 
@@ -81,7 +81,7 @@ wiki_categories:
 
 ## 엘프
 
-> 참고: [엘프](../races/elf.md)
+> 참고: [엘프](https://bg3.wiki/wiki/Elf)
 
 - 무아지경 특성은 야영지에서 휴식할 때의 다른 자세로만 구현되어 있으며, 실질적인 이득은 없다.
 
@@ -95,9 +95,9 @@ wiki_categories:
 
 ## 하프엘프
 
-> 참고: [하프엘프](../races/half-elf.md)
+> 참고: [하프엘프](https://bg3.wiki/wiki/Half-elf)
 
-- 경갑, 방패, 창, 파이크, 미늘창, 글레이브 숙련을 주는 [시민 민병대](../features/passive/civil-militia.md)는 인간과 하프엘프에게 주어지는 새 특성이다.
+- 경갑, 방패, 창, 파이크, 미늘창, 글레이브 숙련을 주는 [시민 민병대](https://bg3.wiki/wiki/Civil_Militia)는 인간과 하프엘프에게 주어지는 새 특성이다.
 - 기술 다재다능은 게임에 없다.
 
 ### 드로우 하프엘프
@@ -106,7 +106,7 @@ wiki_categories:
 
 ### 하이 하프엘프
 
-- 변형 특성은 [하이 엘프 소마법](https://bg3.wiki/wiki/Half-Elf#High_half-elf) 하나만 쓸 수 있다.
+- 변형 특성은 [하이 엘프 소마법](https://bg3.wiki/wiki/Half-elf#High_half-elf) 하나만 쓸 수 있다.
 
 ### 우드 하프엘프
 
@@ -114,13 +114,13 @@ wiki_categories:
 
 ## 하프오크
 
-> 참고: [하프오크](https://bg3.wiki/wiki/Half-orc)
+> 참고: [하프오크](https://bg3.wiki/wiki/Half-Orc)
 
 - 위협적은 특성으로 표시되지 않지만, 하프오크는 여전히 [협박](skills/intimidation.md) 숙련을 얻는다.
 
 ## 하플링
 
-> 참고: [하플링](../races/halfling.md)
+> 참고: [하플링](https://bg3.wiki/wiki/Halfling)
 
 - 하플링의 날렵함(자신보다 큰 크리처가 차지한 공간을 지나갈 수 있는 능력)은 게임에 없다.
 
@@ -134,28 +134,28 @@ wiki_categories:
 
 ## 인간
 
-> 참고: [인간](https://bg3.wiki/wiki/Humans)
+> 참고: [인간](https://bg3.wiki/wiki/Human)
 
 - 표준 및 "변형 인간" 하위 종족은 없다. 다음 특성을 가진 인간 한 종류만 있다.
-  - 경갑, 방패, 창, 파이크, 미늘창, 글레이브 숙련을 주는 [시민 민병대](../features/passive/civil-militia.md)는 인간과 하프엘프에게 주어지는 새 특성이다.
+  - 경갑, 방패, 창, 파이크, 미늘창, 글레이브 숙련을 주는 [시민 민병대](https://bg3.wiki/wiki/Civil_Militia)는 인간과 하프엘프에게 주어지는 새 특성이다.
   - [인간의 다재다능](https://bg3.wiki/wiki/Human_Versatility)은 기술 숙련 하나를 추가로 주고 운반 한도를 25% 늘린다.
 
 ## 기스양키
 
-> 참고: [기스양키](../races/githyanki.md)
+> 참고: [기스양키](https://bg3.wiki/wiki/Githyanki)
 
 - 기스양키는 *모덴카이넨의 적들의 서*의 특성을 가지되, 퇴폐의 숙달 대신 *괴물들의 다중우주*의 [아스트랄 지식](https://bg3.wiki/wiki/Astral_Knowledge)을 가진다. 아스트랄 지식은 기술 하나가 아니라 선택한 능력치의 모든 기술에 숙련을 주도록 강화되었다.
 
 ## 노움
 
-> 참고: [노움](../races/gnome.md)
+> 참고: [노움](https://bg3.wiki/wiki/Gnome)
 
 - [노움의 교활함](https://bg3.wiki/wiki/Gnome_Cunning)은 (마법에 대한 것만이 아니라) 모든 지능, 지혜, 매력 내성 굴림에 적용된다.
 
 ### 포레스트 노움
 
 - 타고난 환영술사는 게임에 없다.
-- 작은 야수와 대화는 일반적인 단순 의사소통 대신 긴 휴식마다 한 번 [동물과 대화](../spells/level-1/speak-with-animals.md)를 준다.
+- 작은 야수와 대화는 일반적인 단순 의사소통 대신 긴 휴식마다 한 번 [동물과 대화](https://bg3.wiki/wiki/Speak_with_Animals)를 준다.
   - *발더스 게이트 3*에서 이 주문은 시전자의 다음 긴 휴식까지 지속되므로, 긴 휴식마다 한 번만 시전할 수 있다는 점은 5e에서보다 제약이 덜하다.
 
 ### 록 노움
@@ -170,7 +170,7 @@ wiki_categories:
 
 ## 티플링
 
-> 참고: [티플링](../races/tiefling.md)
+> 참고: [티플링](https://bg3.wiki/wiki/Tiefling)
 
 *변경 없음. 지옥의 유산은 아스모데우스 티플링 전용이다.*
 

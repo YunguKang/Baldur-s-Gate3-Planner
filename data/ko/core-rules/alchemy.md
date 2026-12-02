@@ -15,15 +15,15 @@ wiki_categories:
 
 # 연금술 (Alchemy)
 
-> 함께 보기: [조합](https://bg3.wiki/wiki/Combining)
+> 함께 보기: [조합](combining.md)
 
-**연금술**은 모아 둔 약초, 야생 버섯, 수정, 괴물 부위를 [물약](../items/consumables/potions.md), [영약](../items/consumables/elixirs.md), [수류탄](../items/consumables/grenades.md), [도포제](../items/consumables/coatings.md)로 바꿀 수 있는 제작 메커니즘이다. 모든 연금술 재료와 그 추출물은 [연금술 주머니](https://bg3.wiki/wiki/Alchemy_Pouch)에 보관된다.
+**연금술**은 모아 둔 약초, 야생 버섯, 수정, 괴물 부위를 [물약](https://bg3.wiki/wiki/Potions), [영약](https://bg3.wiki/wiki/Elixirs), [수류탄](https://bg3.wiki/wiki/Grenades), [도포제](https://bg3.wiki/wiki/Coatings)로 바꿀 수 있는 제작 메커니즘이다. 모든 연금술 재료와 그 추출물은 [연금술 주머니](https://bg3.wiki/wiki/Alchemy_Pouch)에 보관된다.
 
 ## 기본 과정
 
 연금술 인터페이스는 전투 중이 아닐 때 H 키를 눌러 열 수 있다.
 
-연금술은 두 가지 제작 과정으로 나눌 수 있다. [소모품](../items/consumables/consumables.md)(물약, 영약, 수류탄, 도포제)을 만드는 과정과 연금술 추출물(승화물, 소금, 정수, 재, 황산염, 현탁액)을 만드는 과정이다 [1]
+연금술은 두 가지 제작 과정으로 나눌 수 있다. [소모품](https://bg3.wiki/wiki/Consumables)(물약, 영약, 수류탄, 도포제)을 만드는 과정과 연금술 추출물(승화물, 소금, 정수, 재, 황산염, 현탁액)을 만드는 과정이다 [1]
 
 ### 제작
 
@@ -41,7 +41,7 @@ wiki_categories:
 
 | 1막 | 2막 | 3막 |
 |---|---|---|
-| • [에델 아주머니](https://bg3.wiki/wiki/Auntie_Ethel)<br>• [블러그](https://bg3.wiki/wiki/Blurg)<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)<br>• [발타자르](https://bg3.wiki/wiki/Balthazar)<br>• [과거의 그](https://bg3.wiki/wiki/He_Who_Was)<br>• [리드윈 수녀](https://bg3.wiki/wiki/Anna_Lidwin) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)[3]<br>• [블러그](https://bg3.wiki/wiki/Blurg)[4]<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) 또는 [베일런 본클로크](../creatures/baelen-bonecloak.md)[5]<br>• [신비술사 캐리온](https://bg3.wiki/wiki/Mystic_Carrion)<br>• [올리버 테포코](https://bg3.wiki/wiki/Oliver_Tefoco)<br>• [멋쟁이 호르스트](https://bg3.wiki/wiki/Horst)<br>• [여행자 그리스카](https://bg3.wiki/wiki/Griska) |
+| • [에델 아주머니](https://bg3.wiki/wiki/Auntie_Ethel)<br>• [블러그](https://bg3.wiki/wiki/Blurg)<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)<br>• [발타자르](https://bg3.wiki/wiki/Balthazar)<br>• [과거의 그](https://bg3.wiki/wiki/He_Who_Was)<br>• [리드윈 수녀](https://bg3.wiki/wiki/Anna_Lidwin) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)[3]<br>• [블러그](https://bg3.wiki/wiki/Blurg)[4]<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) 또는 [베일런 본클로크](https://bg3.wiki/wiki/Baelen_Bonecloak)[5]<br>• [신비술사 캐리온](https://bg3.wiki/wiki/Mystic_Carrion)<br>• [올리버 테포코](https://bg3.wiki/wiki/Oliver_Tefoco)<br>• [멋쟁이 호르스트](https://bg3.wiki/wiki/Horst)<br>• [여행자 그리스카](https://bg3.wiki/wiki/Griska) |
 
 ## 소모품 제조법
 
@@ -171,4 +171,4 @@ wiki_categories:
 9. ↑ 9.0 9.1 9.2 9.3 9.4 9.5 9.6 이 아이템은 특정 상인에게서만 살 수 있다. 해당 상인은 각 소모품 문서에 적혀 있다.
 10. ↑ 10.0 10.1 10.2 원재료를 살 수 없으므로 이 값은 생략했다.
 11. ↑ 11.0 11.1 명예 모드에서는 이 레벨 요구 조건이 6으로 올라간다.
-12. ↑ [험블토즈 사제](https://bg3.wiki/wiki/Vicar_Humbletoes)에게서는 레벨 1부터 살 수 있다.
+12. ↑ [험블토즈 사제](https://bg3.wiki/wiki/Humbletoes)에게서는 레벨 1부터 살 수 있다.

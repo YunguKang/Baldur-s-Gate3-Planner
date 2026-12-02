@@ -15,9 +15,9 @@ wiki_categories:
 
 # 의학 (Medicine)
 
-**의학**은 [지혜](../abilities/wisdom.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**의학**은 [지혜](../abilities/wisdom.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 지혜 수치가 높을수록 질병을 진단하거나 병을 알아보는 의학 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 지혜 수치가 높을수록 질병을 진단하거나 병을 알아보는 의학 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 증상을 알아봅니다. 질병을 진단합니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-의학에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+의학에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 출신은 **의학** 숙련을 부여한다:
 
@@ -34,10 +34,10 @@ wiki_categories:
 다음 클래스는 레벨 1에 **의학**을 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
-- [클레릭](https://bg3.wiki/wiki/Cleric)
-- [드루이드](https://bg3.wiki/wiki/Druid)
+- [클레릭](../../classes/cleric.md)
+- [드루이드](../../classes/druid.md)
 - [팔라딘](https://bg3.wiki/wiki/Paladin)
-- [위저드](https://bg3.wiki/wiki/Wizard)
+- [위저드](../../classes/wizard.md)
 
 ## 용도
 

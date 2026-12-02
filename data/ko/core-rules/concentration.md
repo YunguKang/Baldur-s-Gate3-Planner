@@ -15,7 +15,7 @@ wiki_categories:
 
 # 집중 (Concentration)
 
-**집중**은 [주문 시전](../spells/spells.md)에 쓰이는 게임 메커니즘이다. 집중 태그가 있는 주문은 효과를 유지하려면 시전자가 계속 그 주문에 집중해야 한다.
+**집중**은 [주문 시전](https://bg3.wiki/wiki/Spells)에 쓰이는 게임 메커니즘이다. 집중 태그가 있는 주문은 효과를 유지하려면 시전자가 계속 그 주문에 집중해야 한다.
 
 > *시전자는 이 주문을 유지하는 데 집중해야 합니다.* 집중 주문은 한 번에 하나만 시전할 수 있으며, 피해를 받으면 집중이 깨질 수 있습니다.
 
@@ -35,11 +35,11 @@ wiki_categories:
 
 - **다른 집중 주문 시전**
 
-시전자가 이미 한 주문에 집중하는 중에 집중이 필요한 주문을 시전하려 하면, 첫 주문에 대한 집중이 깨지고 그 효과가 즉시 끝난다. 새 주문은 이전 주문의 집중이 깨진 *뒤에야* 시전된다. 이는 게임에서 실질적인 결과를 낳을 수 있다. 예를 들어 첫 주문이 [가속](../spells/level-3/haste.md)이고 시전자 자신이 대상이었다면, 다른 집중 주문을 시전하려는 시도는 먼저 가속의 집중을 깨뜨려 시전자에게 [무기력](https://bg3.wiki/wiki/Lethargic)을 주고, 그 때문에 두 번째 주문을 시전하지 못하게 된다.
+시전자가 이미 한 주문에 집중하는 중에 집중이 필요한 주문을 시전하려 하면, 첫 주문에 대한 집중이 깨지고 그 효과가 즉시 끝난다. 새 주문은 이전 주문의 집중이 깨진 *뒤에야* 시전된다. 이는 게임에서 실질적인 결과를 낳을 수 있다. 예를 들어 첫 주문이 [가속](https://bg3.wiki/wiki/Haste)이고 시전자 자신이 대상이었다면, 다른 집중 주문을 시전하려는 시도는 먼저 가속의 집중을 깨뜨려 시전자에게 [무기력](https://bg3.wiki/wiki/Lethargic)을 주고, 그 때문에 두 번째 주문을 시전하지 못하게 된다.
 
 - **피해를 받음**
 
-주문에 집중하고 있는 시전자가 피해를 받으면, 받은 피해의 절반과 10 중 더 높은 값을 [난이도](dice-rolls.md)로 하는 건강 [내성 굴림](saving-throws.md)을 시도한다. 내성 굴림에 실패하면 집중이 끝난다.[2] 받는 피해가 0으로 줄면(예를 들어 특정 [장비](../equipment/equipment.md)나 [재주](../feats/feats.md) 때문에) 집중 내성 굴림은 발생하지 않는다. 또한 집중 내성 굴림에서 1이 나오면 치명적 실패이며, 보너스를 더하면 [난이도](dice-rolls.md)를 넘었을지와 관계없이[4] 거의 항상 집중이 깨진다.[3] 반대로 집중 내성 굴림에서 20이 나오면 치명적 성공이다.[5]
+주문에 집중하고 있는 시전자가 피해를 받으면, 받은 피해의 절반과 10 중 더 높은 값을 [난이도](dice-rolls.md)로 하는 건강 [내성 굴림](saving-throws.md)을 시도한다. 내성 굴림에 실패하면 집중이 끝난다.[2] 받는 피해가 0으로 줄면(예를 들어 특정 [장비](https://bg3.wiki/wiki/Equipment)나 [재주](https://bg3.wiki/wiki/Feats) 때문에) 집중 내성 굴림은 발생하지 않는다. 또한 집중 내성 굴림에서 1이 나오면 치명적 실패이며, 보너스를 더하면 [난이도](dice-rolls.md)를 넘었을지와 관계없이[4] 거의 항상 집중이 깨진다.[3] 반대로 집중 내성 굴림에서 20이 나오면 치명적 성공이다.[5]
 
 - **파티를 떠남**
 
@@ -53,12 +53,12 @@ wiki_categories:
 
 일부 상태도 내성 굴림 없이 집중을 깨뜨린다.
 
-- [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated)에 속하는 모든 상태
-- [쓰러짐](../conditions/downed.md)
-- [추방](../conditions/banished.md)
-- [수면](https://bg3.wiki/wiki/Sleeping_(condition))
+- [SG_Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))에 속하는 모든 상태
+- [쓰러짐](https://bg3.wiki/wiki/Downed)
+- [추방](https://bg3.wiki/wiki/Banished)
+- [수면](https://bg3.wiki/wiki/Sleeping)
 - [행동 불능](https://bg3.wiki/wiki/Incapacitated_(condition))
-- [넘어짐](https://bg3.wiki/wiki/Prone_(condition))
+- [넘어짐](https://bg3.wiki/wiki/Prone)
 - [격노](https://bg3.wiki/wiki/Rage)
 
 ## 집중 주문 목록
@@ -67,13 +67,13 @@ wiki_categories:
 
 - [춤추는 빛](https://bg3.wiki/wiki/Dancing_Lights)
 - [친구](https://bg3.wiki/wiki/Friends)
-- [인도](../spells/level-0/guidance.md)
+- [인도](https://bg3.wiki/wiki/Guidance)
 - [저항 (소마법)](https://bg3.wiki/wiki/Resistance_(cantrip))
 - [정밀 타격](https://bg3.wiki/wiki/True_Strike)
 
 ### 1레벨 주문
 
-- [억압](../spells/level-1/bane-spell.md)
+- [억압](https://bg3.wiki/wiki/Bane_(spell))
 - [축복](https://bg3.wiki/wiki/Bless)
 - [인간형 매혹](https://bg3.wiki/wiki/Charm_Person)
 - [결투 강요](https://bg3.wiki/wiki/Compelled_Duel)
@@ -82,7 +82,7 @@ wiki_categories:
 - [올가미 타격](https://bg3.wiki/wiki/Ensnaring_Strike)
 - [신속한 후퇴](https://bg3.wiki/wiki/Expeditious_Retreat)
 - [요정불](https://bg3.wiki/wiki/Faerie_Fire)
-- [안개구름](../spells/level-1/fog-cloud.md)
+- [안개구름](https://bg3.wiki/wiki/Fog_Cloud)
 - [영웅심](https://bg3.wiki/wiki/Heroism)
 - [주술](https://bg3.wiki/wiki/Hex)
 - [사냥꾼의 표식](https://bg3.wiki/wiki/Hunter's_Mark)
@@ -101,7 +101,7 @@ wiki_categories:
 - [감정 진정](https://bg3.wiki/wiki/Calm_Emotions)
 - [단검 구름](https://bg3.wiki/wiki/Cloud_of_Daggers)
 - [광기의 왕관](https://bg3.wiki/wiki/Crown_of_Madness)
-- [어둠](../spells/level-2/darkness.md)
+- [어둠](https://bg3.wiki/wiki/Darkness)
 - [생각 탐지](https://bg3.wiki/wiki/Detect_Thoughts)
 - [능력 강화](https://bg3.wiki/wiki/Enhance_Ability)
 - [확대/축소](https://bg3.wiki/wiki/Enlarge/Reduce)
@@ -128,7 +128,7 @@ wiki_categories:
 - [공포](https://bg3.wiki/wiki/Fear)
 - [기체 형상](https://bg3.wiki/wiki/Gaseous_Form)
 - [비행 부여](https://bg3.wiki/wiki/Grant_Flight)
-- [가속](../spells/level-3/haste.md)
+- [가속](https://bg3.wiki/wiki/Haste)
 - [하다르의 굶주림](https://bg3.wiki/wiki/Hunger_of_Hadar)
 - [최면 문양](https://bg3.wiki/wiki/Hypnotic_Pattern)
 - [에너지로부터의 보호](https://bg3.wiki/wiki/Protection_from_Energy)

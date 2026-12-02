@@ -16,15 +16,15 @@ wiki_categories:
 
 # 화염 (지면 효과) (Fire (surface))
 
-**화염**은 [지면 효과](https://bg3.wiki/wiki/Surface)의 한 종류다. 이 위를 밟은 캐릭터는 불이 붙어 라운드마다 화염 피해를 받는다. [무기](https://bg3.wiki/wiki/Weapons)를 이 지면 효과에 담그면 추가로 1d4 화염 피해를 주게 된다.
+**화염**은 [지면 효과](surfaces.md)의 한 종류다. 이 위를 밟은 캐릭터는 불이 붙어 라운드마다 화염 피해를 받는다. [무기](https://bg3.wiki/wiki/Weapons)를 이 지면 효과에 담그면 추가로 1d4 화염 피해를 주게 된다.
 
 ## 설명
 
-턴마다 1d4 [화염](https://bg3.wiki/wiki/Fire) 피해를 준다.
+턴마다 1d4 [화염](../damage-types/fire.md) 피해를 준다.
 
 ## 속성
 
-- 유형: [지면 효과](https://bg3.wiki/wiki/Area#Surface)
+- 유형: [지면 효과](../areas.md)
 - [담글 수 있음](https://bg3.wiki/wiki/Dip)
 
 ## 상태: 연소
@@ -33,7 +33,7 @@ wiki_categories:
 
 지속 시간: 1턴
 
-- 턴마다 1d4 [화염](https://bg3.wiki/wiki/Fire) 피해를 받는다.
+- 턴마다 1d4 [화염](../damage-types/fire.md) 피해를 받는다.
 
 ## 생성
 
@@ -41,7 +41,7 @@ wiki_categories:
 
 ### 아이템
 
-- [연금술사의 불](https://bg3.wiki/wiki/Alchemist%27s_Fire)
+- [연금술사의 불](https://bg3.wiki/wiki/Alchemist's_Fire)
 - [화염 화살](https://bg3.wiki/wiki/Arrow_of_Fire)
 - [충격 수류탄](https://bg3.wiki/wiki/Concussion_Grenade)
 - [가연성 점액 폭탄](https://bg3.wiki/wiki/Flammable_Slime_Bomb)
@@ -67,7 +67,7 @@ wiki_categories:
 화염 지면 효과는 다음으로도 생성할 수 있다:
 
 - [기름](https://bg3.wiki/wiki/Oil_Barrel), [연막가루](https://bg3.wiki/wiki/Smokepowder_Barrel) 및/또는 [화염주 통](https://bg3.wiki/wiki/Firewine_Barrel)을 폭발시킨다.
-- [기름](https://bg3.wiki/wiki/Oil), [연막가루](https://bg3.wiki/wiki/Smokepowder_(surface)), [기름칠](https://bg3.wiki/wiki/Grease_(surface)), [불안정한 피](https://bg3.wiki/wiki/Unstable_Blood_(surface)) 및/또는 [알코올](https://bg3.wiki/wiki/Alcohol_(surface))에 불을 붙인다.
+- [기름](https://bg3.wiki/wiki/Oil), [연막가루](https://bg3.wiki/wiki/Smokepowder_(surface)), [기름칠](grease-surface.md), [불안정한 피](https://bg3.wiki/wiki/Unstable_Blood_(surface)) 및/또는 [알코올](https://bg3.wiki/wiki/Alcohol_(surface))에 불을 붙인다.
 
 불이 다 타면 [재](https://bg3.wiki/wiki/Ash) 지면 효과를 남긴다.
 

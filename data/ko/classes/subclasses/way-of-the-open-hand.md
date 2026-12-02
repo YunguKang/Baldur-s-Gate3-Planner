@@ -27,9 +27,9 @@ wiki_categories:
 
 [연타](https://bg3.wiki/wiki/Flurry_of_Blows)의 고유한 강화판을 얻는다.
 
-- **[연타: 넘어뜨리기](https://bg3.wiki/wiki/Flurry_of_Blows:_Topple) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [넘어짐](https://bg3.wiki/wiki/Prone_(condition)) 상태로 만들 수 있다.
+- **[연타: 넘어뜨리기](https://bg3.wiki/wiki/Flurry_of_Blows:_Topple) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수 있다.
 
-- **[연타: 비틀거리게 하기](https://bg3.wiki/wiki/Flurry_of_Blows:_Stagger) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [비틀거리게](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered_(Condition)) 하여 [반응](https://bg3.wiki/wiki/Resources#Reaction)을 사용할 수 없게 만든다.
+- **[연타: 비틀거리게 하기](https://bg3.wiki/wiki/Flurry_of_Blows:_Stagger) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [비틀거리게](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered_(Condition)) 하여 [반응](../../core-rules/resources.md)을 사용할 수 없게 만든다.
 
 - **[연타: 밀어내기](https://bg3.wiki/wiki/Flurry_of_Blows:_Push) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 5 m (17 ft) 밀어낼 수 있다.
 
@@ -37,13 +37,13 @@ wiki_categories:
 
 비무장 피해를 높여 주는, 켜고 끌 수 있는 지속 효과 세 가지를 얻는다. 이 지속 효과는 한 번에 하나만 켤 수 있다.
 
-- **[육체의 현현](https://bg3.wiki/wiki/Manifestation_of_Body)**: 손으로 적의 몸에서 기를 빼앗는다. 비무장 공격이 추가로 1d4 + 지혜 수정치의 [사령](https://bg3.wiki/wiki/Necrotic) 피해를 준다.
+- **[육체의 현현](https://bg3.wiki/wiki/Manifestation_of_Body)**: 손으로 적의 몸에서 기를 빼앗는다. 비무장 공격이 추가로 1d4 + 지혜 수정치의 [사령](../../core-rules/damage-types/necrotic.md) 피해를 준다.
 
-- **[정신의 현현](https://bg3.wiki/wiki/Manifestation_of_Mind)**: 손으로 적의 몸에서 기를 빼앗는다. 비무장 공격이 추가로 1d4 + 지혜 수정치의 [정신](https://bg3.wiki/wiki/Psychic) 피해를 준다.
+- **[정신의 현현](https://bg3.wiki/wiki/Manifestation_of_Mind)**: 손으로 적의 몸에서 기를 빼앗는다. 비무장 공격이 추가로 1d4 + 지혜 수정치의 [정신](../../core-rules/damage-types/psychic.md) 피해를 준다.
 
-- **[영혼의 현현](https://bg3.wiki/wiki/Manifestation_of_Soul)**: 손으로 적의 몸에서 기를 빼앗는다. 비무장 공격이 추가로 1d4 + 지혜 수정치의 [광휘](https://bg3.wiki/wiki/Radiant) 피해를 준다.
+- **[영혼의 현현](https://bg3.wiki/wiki/Manifestation_of_Soul)**: 손으로 적의 몸에서 기를 빼앗는다. 비무장 공격이 추가로 1d4 + 지혜 수정치의 [광휘](../../core-rules/damage-types/radiant.md) 피해를 준다.
 
-- **[온전한 신체](https://bg3.wiki/wiki/Wholeness_of_Body) (행동)**: [기 점수](https://bg3.wiki/wiki/Ki_Point)의 절반을 회복하고, 일시적으로 [온전함](https://bg3.wiki/wiki/Wholeness_of_Body_(Condition)) 상태가 되어 기 점수를 회복하며 [추가 행동](https://bg3.wiki/wiki/Resources#Bonus_Action)을 하나 더 얻는다. (재충전: [긴 휴식](https://bg3.wiki/wiki/Long_rest).)
+- **[온전한 신체](https://bg3.wiki/wiki/Wholeness_of_Body) (행동)**: [기 점수](https://bg3.wiki/wiki/Ki_Point)의 절반을 회복하고, 일시적으로 [온전함](https://bg3.wiki/wiki/Wholeness_of_Body_(Condition)) 상태가 되어 기 점수를 회복하며 [추가 행동](../../core-rules/resources.md)을 하나 더 얻는다. (재충전: [긴 휴식](../../core-rules/resting.md).)
 
 ### 9레벨
 
@@ -55,4 +55,4 @@ wiki_categories:
 
 ### 11레벨
 
-- **[평온](https://bg3.wiki/wiki/Tranquillity)**: [긴 휴식](https://bg3.wiki/wiki/Long_Rest)을 하면 평화의 오라가 자신을 감싸, 공격하기 전까지 [성역](https://bg3.wiki/wiki/Sanctuary_(condition))이 영구히 유지된다.
+- **[평온](https://bg3.wiki/wiki/Tranquillity)**: [긴 휴식](../../core-rules/resting.md)을 하면 평화의 오라가 자신을 감싸, 공격하기 전까지 [성역](https://bg3.wiki/wiki/Sanctuary_(condition))이 영구히 유지된다.

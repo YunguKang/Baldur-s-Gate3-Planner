@@ -16,17 +16,17 @@ wiki_categories:
 
 # 지옥불 (Hellfire)
 
-> 이 문서는 특수한 지옥불 지면 효과에 관한 것이다. 일반 화염 지면 효과는 [화염 (지면 효과)](https://bg3.wiki/wiki/Fire_(surface)) 문서를 참고. 다른 용도는 [지옥불 (동음이의)](https://bg3.wiki/wiki/Hellfire_(disambiguation)) 문서를 참고.
+> 이 문서는 특수한 지옥불 지면 효과에 관한 것이다. 일반 화염 지면 효과는 [화염 (지면 효과)](fire-surface.md) 문서를 참고. 다른 용도는 [지옥불 (동음이의)](https://bg3.wiki/wiki/Hellfire_(disambiguation)) 문서를 참고.
 
-**지옥불**은 [지면 효과](https://bg3.wiki/wiki/Surface)의 한 종류다. 밟은 캐릭터는 몸에 불이 붙어 매 라운드 화염 피해를 받으며, 이 피해는 모든 화염 [저항](https://bg3.wiki/wiki/Resistances)을 무시한다. 일반 화염 지면 효과와 달리 지옥불 지면 효과는 얼음으로 끌 수 없다.
+**지옥불**은 [지면 효과](surfaces.md)의 한 종류다. 밟은 캐릭터는 몸에 불이 붙어 매 라운드 화염 피해를 받으며, 이 피해는 모든 화염 [저항](../resistances.md)을 무시한다. 일반 화염 지면 효과와 달리 지옥불 지면 효과는 얼음으로 끌 수 없다.
 
 ## 설명
 
-턴마다 6d6 화염 피해를 주며, 이 피해는 [저항](https://bg3.wiki/wiki/Resistant)과 [면역](https://bg3.wiki/wiki/Immune)을 무시합니다.
+턴마다 6d6 화염 피해를 주며, 이 피해는 [저항](../resistances.md)과 [면역](../resistances.md)을 무시합니다.
 
 ## 속성
 
-- 유형: [지면 효과](https://bg3.wiki/wiki/Area#Surface)
+- 유형: [지면 효과](../areas.md)
 - [담글 수 있음](https://bg3.wiki/wiki/Dip)
 
 ## 상태: 들끓는 지옥불
@@ -35,7 +35,7 @@ wiki_categories:
 
 지속 시간: 지면 효과 위에 있는 동안
 
-- 아베르누스의 심장에서 나온 불길이 이 대상을 휘감아 턴마다 6d6 [화염](https://bg3.wiki/wiki/Fire) 피해를 줍니다.
+- 아베르누스의 심장에서 나온 불길이 이 대상을 휘감아 턴마다 6d6 [화염](../damage-types/fire.md) 피해를 줍니다.
 
 ## 생성
 

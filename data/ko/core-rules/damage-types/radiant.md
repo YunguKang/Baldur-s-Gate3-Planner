@@ -17,7 +17,7 @@ wiki_categories:
 
 > 이 문서는 피해 유형에 관한 것이다. 다른 용법은 [광휘 (동음이의)](https://bg3.wiki/wiki/Radiant_(disambiguation)) 참고.
 
-**광휘**는 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**광휘**는 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 광휘 피해의 모든 출처는 분류:광휘 피해의 출처 참고.
 - 광휘에 취약한 크리처는 분류:광휘에 취약 참고.
@@ -36,7 +36,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [낙인의 강타](https://bg3.wiki/wiki/Branding_Smite)
 - [낙인의 강타 (근접)](https://bg3.wiki/wiki/Branding_Smite_(Melee))
 - [낙인의 강타 (원거리)](https://bg3.wiki/wiki/Branding_Smite_(Ranged))
-- [성전사의 망토](https://bg3.wiki/wiki/Crusader%27s_Mantle)
+- [성전사의 망토](https://bg3.wiki/wiki/Crusader's_Mantle)
 - [파괴의 파도](https://bg3.wiki/wiki/Destructive_Wave)
 - [파괴의 파도: 광휘](https://bg3.wiki/wiki/Destructive_Wave:_Radiant)
 - [화염 강타](https://bg3.wiki/wiki/Flame_Strike)
@@ -84,7 +84,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 다음 무기는 일반 공격의 일부로 광휘 피해를 준다.
 
 - [데바 철퇴](https://bg3.wiki/wiki/Deva_Mace) - *접근 불가*
-- [신봉자의 철퇴](https://bg3.wiki/wiki/Devotee%27s_Mace)
+- [신봉자의 철퇴](https://bg3.wiki/wiki/Devotee's_Mace)
 - [정의로운 자의 망치](https://bg3.wiki/wiki/Hammer_of_the_Just)
 - [달빛 글레이브](https://bg3.wiki/wiki/Moonlight_Glaive)
 - [펠로선 검](https://bg3.wiki/wiki/Pelorsun_Blade)
@@ -95,21 +95,21 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 다음 장비는 착용자의 공격에 광휘 피해를 더하거나 다른 방식으로 광휘 피해를 준다.
 
-- [냉담한 빛의 반지](https://bg3.wiki/wiki/Callous_Glow_Ring): 빛을 받는([가려짐](https://bg3.wiki/wiki/Obscured) 상태가 아닌) 크리처에게 +2 광휘 피해를 준다.
-- [성스러운 창의 투구](https://bg3.wiki/wiki/Holy_Lance_Helm): 공격이 빗나간 공격자에게 1d4 광휘 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 14) 성공 시 무효.
-- [달의 헌신 로브](https://bg3.wiki/wiki/Moon_Devotion_Robe): [마법사의 갑옷](https://bg3.wiki/wiki/Mage_Armour_(condition))의 영향을 받는 동안 [내성 굴림](https://bg3.wiki/wiki/Saving_throw)에 성공하면 공격자에게 1d4 광휘 피해를 준다.
+- [냉담한 빛의 반지](https://bg3.wiki/wiki/Callous_Glow_Ring): 빛을 받는([가려짐](../obscurity.md) 상태가 아닌) 크리처에게 +2 광휘 피해를 준다.
+- [성스러운 창의 투구](https://bg3.wiki/wiki/Holy_Lance_Helm): 공격이 빗나간 공격자에게 1d4 광휘 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 14) 성공 시 무효.
+- [달의 헌신 로브](https://bg3.wiki/wiki/Moon_Devotion_Robe): [마법사의 갑옷](https://bg3.wiki/wiki/Mage_Armour_(condition))의 영향을 받는 동안 [내성 굴림](../saving-throws.md)에 성공하면 공격자에게 1d4 광휘 피해를 준다.
 - [세라핌 권투사 장갑](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves): 비무장 공격이 +1d4 광휘 피해를 준다.
-- [참나무 아버지의 포옹](https://bg3.wiki/wiki/The_Oak_Father%27s_Embrace): [언데드](https://bg3.wiki/wiki/Undead)에게 +1d6 광휘 피해를 준다.
+- [참나무 아버지의 포옹](https://bg3.wiki/wiki/The_Oak_Father's_Embrace): [언데드](https://bg3.wiki/wiki/Undead)에게 +1d6 광휘 피해를 준다.
 
 ### 소모품
 
 다음 [소모품](https://bg3.wiki/wiki/Consumable) 아이템은 광휘 피해를 주는 데 쓸 수 있다. [화살](https://bg3.wiki/wiki/Arrows)의 경우 이 피해는 공격자의 일반 원거리 무기 피해에 더해진다.
 
-- [성수](https://bg3.wiki/wiki/Holy_Water): 범위 내 [악마](https://bg3.wiki/wiki/Fiend)와 [언데드](https://bg3.wiki/wiki/Undead)에게 3d6 광휘 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 13) 성공 시 피해 절반.
+- [성수](https://bg3.wiki/wiki/Holy_Water): 범위 내 [악마](https://bg3.wiki/wiki/Fiend)와 [언데드](https://bg3.wiki/wiki/Undead)에게 3d6 광휘 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 13) 성공 시 피해 절반.
 
 ## 상호작용
 
-- [호전적인 하늘의 장갑](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): [천둥](https://bg3.wiki/wiki/Thunder), [번개](https://bg3.wiki/wiki/Lightning) 또는 광휘 피해를 줄 때 [반향](https://bg3.wiki/wiki/Reverberation)을 부여한다.
+- [호전적인 하늘의 장갑](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): [천둥](thunder.md), [번개](lightning.md) 또는 광휘 피해를 줄 때 [반향](https://bg3.wiki/wiki/Reverberation)을 부여한다.
 - [빛나는 갑옷](https://bg3.wiki/wiki/Luminous_Armour): 광휘 피해를 주면 [광휘 충격파](https://bg3.wiki/wiki/Radiant_Shockwave)를 일으킨다.
 - [빛나는 장갑](https://bg3.wiki/wiki/Luminous_Gloves): 광휘 피해를 줄 때 [광휘 구체](https://bg3.wiki/wiki/Radiating_Orb)를 부여한다.
-- [참나무 아버지의 포옹](https://bg3.wiki/wiki/The_Oak_Father%27s_Embrace): 착용자를 공격하는 모든 [야수](https://bg3.wiki/wiki/Beast)는 +1d6 광휘 피해를 준다.
+- [참나무 아버지의 포옹](https://bg3.wiki/wiki/The_Oak_Father's_Embrace): 착용자를 공격하는 모든 [야수](https://bg3.wiki/wiki/Beast)는 +1d6 광휘 피해를 준다.

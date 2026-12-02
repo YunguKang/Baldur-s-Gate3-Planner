@@ -32,13 +32,13 @@ wiki_categories:
 - [2막](https://bg3.wiki/wiki/Act_Two)에서 - 선택 가능한 능력 판정 중 하나로 [란 타브](https://bg3.wiki/wiki/Lann_Tarv)에게 파티원의 자격을 납득시킨다
 - [3막](https://bg3.wiki/wiki/Act_Three)에서 - [피가로 페니굿](https://bg3.wiki/wiki/Figaro_Pennygood)을 연쇄살인범에게서 구한다
 
-플레이어 캐릭터에 대한 태도가 높음 수준인 상대와 한 플레이스루에서 처음으로 거래하면, [소중한 고객](../backgrounds/guild-artisan.md) 출신 캐릭터에게 [길드 장인](../backgrounds/guild-artisan.md)이 주어진다.[1]
+플레이어 캐릭터에 대한 태도가 높음 수준인 상대와 한 플레이스루에서 처음으로 거래하면, [소중한 고객](https://bg3.wiki/wiki/Guild_Artisan) 출신 캐릭터에게 [길드 장인](https://bg3.wiki/wiki/Guild_Artisan)이 주어진다.[1]
 
 ## 비고
 
 - 태도는 거래에만 관련된 것으로, 충분히 부정적인 경우가 아니라면 일반적으로 NPC가 조작 중인 캐릭터를 어떻게 생각하는지(즉 [호감도](approval.md))를 반영하지 않는다. 태도가 충분히 부정적이면 해당 NPC는 그 캐릭터와 대화하지 않으며, 태도를 다시 충분히 긍정적으로 되돌릴 만큼 값나가는 선물을 해야 해결된다.
-- [마법사의 손](https://bg3.wiki/wiki/Mage_Hand)이나 [패밀리어](../spells/level-1/find-familiar.md)가 위반 행위를 저지르면, 태도 하락은 그 마법사의 손이나 패밀리어가 대신 받는다.
-- 태도가 변할 때 거래하는 파티원이 [변장](../spells/level-1/disguise-self.md) 상태라면, 그 변화는 캐릭터 전체가 아니라 해당 변장에만 적용된다.
+- [마법사의 손](https://bg3.wiki/wiki/Mage_Hand)이나 [패밀리어](https://bg3.wiki/wiki/Find_Familiar)가 위반 행위를 저지르면, 태도 하락은 그 마법사의 손이나 패밀리어가 대신 받는다.
+- 태도가 변할 때 거래하는 파티원이 [변장](https://bg3.wiki/wiki/Disguise_Self) 상태라면, 그 변화는 캐릭터 전체가 아니라 해당 변장에만 적용된다.
 
 ## 각주
 

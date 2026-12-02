@@ -45,11 +45,11 @@ wiki_categories:
 
 크리처가 턴을 가지는 순서(*턴 순서*)는 [우선권](initiative.md) 굴림으로 정해지며, 이는 1d4 + 민첩 수정치 굴림이다.
 
-턴 순서에서 인접한 크리처들은 턴 순서 위치를 공유하며 서로 번갈아 행동할 수 있다. 이와 관련하여, [세이의 사령술](../items/books/necromancy-of-thay.md)의 구울처럼 플레이어가 소환했지만 플레이어가 조종하지 않는 크리처는 플레이어 편으로 간주되지 않는다.
+턴 순서에서 인접한 크리처들은 턴 순서 위치를 공유하며 서로 번갈아 행동할 수 있다. 이와 관련하여, [세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)의 구울처럼 플레이어가 소환했지만 플레이어가 조종하지 않는 크리처는 플레이어 편으로 간주되지 않는다.
 
 - 공유하는 턴 순서 위치의 최대 집단 크기는 크리처 10마리다.
 
-공격받는 크리처가 전투 시작 시 공격자를 인지하지 못했다면 그 크리처는 [기습당함](../conditions/surprised.md) 상태가 되고, 전투의 첫 라운드는 *기습 라운드*가 되어 그동안에는 공격자만 행동할 수 있다.
+공격받는 크리처가 전투 시작 시 공격자를 인지하지 못했다면 그 크리처는 [기습당함](https://bg3.wiki/wiki/Surprised) 상태가 되고, 전투의 첫 라운드는 *기습 라운드*가 되어 그동안에는 공격자만 행동할 수 있다.
 
 #### 행동 경제
 
@@ -90,13 +90,13 @@ wiki_categories:
 
 > 주 문서: [이점](advantage.md)
 
-[이점](advantage.md)과 [불리점](advantage.md)은 [명중 굴림](attacks.md), [내성 굴림](https://bg3.wiki/wiki/Saving_Throw), [능력 판정](abilities.md)의 d20 굴림에만 적용된다. 주사위를 두 번 굴려 각각 높은 쪽이나 낮은 쪽 숫자를 적용한다. 이 메커니즘은 [피해 굴림](damage.md)에는 적용되지 않는다.
+[이점](advantage.md)과 [불리점](advantage.md)은 [명중 굴림](attacks.md), [내성 굴림](saving-throws.md), [능력 판정](abilities.md)의 d20 굴림에만 적용된다. 주사위를 두 번 굴려 각각 높은 쪽이나 낮은 쪽 숫자를 적용한다. 이 메커니즘은 [피해 굴림](damage.md)에는 적용되지 않는다.
 
 ### 공격
 
 > 주 문서: [공격](attacks.md)
 
-공격은 [크리처](creatures.md)가 보통 [무기](https://bg3.wiki/wiki/Weapon)나 [주문](../spells/spells.md)으로 대상을 맞히려는 시도다. 시도한 공격의 결과는 대상의 [방어도](armour-class.md)를 상대로 *명중 굴림*을 하여 정한다. 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 부여할 수 있으며, 둘 다일 수도 있다.
+공격은 [크리처](creatures.md)가 보통 [무기](https://bg3.wiki/wiki/Weapons)나 [주문](https://bg3.wiki/wiki/Spells)으로 대상을 맞히려는 시도다. 시도한 공격의 결과는 대상의 [방어도](armour-class.md)를 상대로 *명중 굴림*을 하여 정한다. 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 부여할 수 있으며, 둘 다일 수도 있다.
 
 **결과 = d20 + 능력치 수정치 + 숙련 보너스**
 
@@ -114,33 +114,33 @@ NPC는 플레이어가 조종하지 않는 캐릭터다. 미리 정해진 행동
 
 ## 플레이어 캐릭터
 
-> 주 문서: [캐릭터 생성](../character-creation/character-creation.md)
+> 주 문서: [캐릭터 생성](https://bg3.wiki/wiki/Character_creation)
 
-게임을 시작하면 플레이어는 자신의 캐릭터를 만들게 된다. 캐릭터는 전부 직접 설정할 수도 있고 [오리진](https://bg3.wiki/wiki/Origin) 캐릭터 중에서 고를 수도 있다.
+게임을 시작하면 플레이어는 자신의 캐릭터를 만들게 된다. 캐릭터는 전부 직접 설정할 수도 있고 [오리진](https://bg3.wiki/wiki/Origins) 캐릭터 중에서 고를 수도 있다.
 
 ### 클래스
 
-> 주 문서: [클래스](../classes/classes.md)
+> 주 문서: [클래스](https://bg3.wiki/wiki/Classes)
 
 발더스 게이트 3에서 캐릭터의 클래스는 그 캐릭터를 규정하는 주요 특징 중 하나다. 각 클래스는 서로 다른 소명을 나타내며, 캐릭터가 세계와 상호작용하는 방식에 영향을 주는 고유한 능력, 힘, 기술을 여럿 제공한다.
 
-플레이어 캐릭터와 모든 동료는 [출신](../backgrounds/backgrounds.md)과 [종족](https://bg3.wiki/wiki/Race)도 가지며 [장비](../equipment/equipment.md)를 사용할 수 있다. 클래스의 레벨이 있으면 *클래스 특성*을 쓸 수 있으며, 이는 클래스를 서로 구별하는 특성이다.
+플레이어 캐릭터와 모든 동료는 [출신](https://bg3.wiki/wiki/Backgrounds)과 [종족](https://bg3.wiki/wiki/Races)도 가지며 [장비](https://bg3.wiki/wiki/Equipment)를 사용할 수 있다. 클래스의 레벨이 있으면 *클래스 특성*을 쓸 수 있으며, 이는 클래스를 서로 구별하는 특성이다.
 
 [캐릭터 레벨](character-level.md)은 [경험치](experience.md)를 얻어 올릴 수 있다. 캐릭터는 경험치 0에서 시작하여 최대 100,000의 경험치를 얻을 수 있으며, 이는 레벨 12에 도달하는 데 필요한 경험치다.
 
-클래스는 [주문](../spells/spells.md)과 [재주](../feats/feats.md)를 쓸 수 있게 해 주기도 한다.
+클래스는 [주문](https://bg3.wiki/wiki/Spells)과 [재주](https://bg3.wiki/wiki/Feats)를 쓸 수 있게 해 주기도 한다.
 
 ### 주문 시전
 
-> 주 문서: [주문 시전](https://bg3.wiki/wiki/Spellcasting)
+> 주 문서: [주문 시전](https://bg3.wiki/wiki/Spells)
 
 모든 클래스가 주문을 시전할 수 있지만, 일부 클래스는 주문 시전에 숙련되어 있어 자동으로 주문을 배운다. 이 클래스들은 배운 주문을 *주문 슬롯*을 써서 시전할 수 있다.
 
 주문 시전 특성이 없는 클래스를 포함하여, 모든 클래스에는 *주문 시전 능력치*라 불리는 지정된 [능력치](abilities.md)가 있다
 
-- **[지능](abilities/intelligence.md): [파이터](../classes/fighter.md), [로그](../classes/rogue.md), [위저드](../classes/wizard.md).**
-- **[지혜](abilities/wisdom.md): [클레릭](../classes/cleric.md), [드루이드](../classes/druid.md), [몽크](../classes/monk.md), [레인저](../classes/ranger.md).**
-- **[매력](abilities/charisma.md): [바바리안](../classes/barbarian.md), [바드](../classes/bard.md), [팔라딘](../classes/paladin.md), [소서러](../classes/sorcerer.md), [워락](../classes/warlock.md).**
+- **[지능](abilities/intelligence.md): [파이터](https://bg3.wiki/wiki/Fighter), [로그](https://bg3.wiki/wiki/Rogue), [위저드](../classes/wizard.md).**
+- **[지혜](abilities/wisdom.md): [클레릭](../classes/cleric.md), [드루이드](../classes/druid.md), [몽크](https://bg3.wiki/wiki/Monk), [레인저](https://bg3.wiki/wiki/Ranger).**
+- **[매력](abilities/charisma.md): [바바리안](https://bg3.wiki/wiki/Barbarian), [바드](https://bg3.wiki/wiki/Bard), [팔라딘](https://bg3.wiki/wiki/Paladin), [소서러](../classes/sorcerer.md), [워락](../classes/warlock.md).**
 
 주문은 다중우주의 마법 에너지인 위브에서 만들어진다. 주문은 경험이나 지식, 타고난 능력으로, 또는 두루마리와 마법 아이템을 사용하여 불러낸다.
 
@@ -152,25 +152,25 @@ NPC는 플레이어가 조종하지 않는 캐릭터다. 미리 정해진 행동
 
 > 주 문서: [생명력](hit-points.md)
 
-숫자로 나타내는 생명력(HP)은 크리처의 생명력이나 물체의 구조적 온전함을 나타낸다. 생명력은 플레이어나 파티원이 [쓰러짐](../conditions/downed.md) 상태가 되기 전까지 받을 수 있는 피해량과, 크리처와 아이템이 죽거나 파괴되기 전까지 받을 수 있는 피해량을 가리킨다.
+숫자로 나타내는 생명력(HP)은 크리처의 생명력이나 물체의 구조적 온전함을 나타낸다. 생명력은 플레이어나 파티원이 [쓰러짐](https://bg3.wiki/wiki/Downed) 상태가 되기 전까지 받을 수 있는 피해량과, 크리처와 아이템이 죽거나 파괴되기 전까지 받을 수 있는 피해량을 가리킨다.
 
 #### 방어력
 
 > 주 문서: [방어력](armour-class.md)
 
-방어력(AC)은 크리처를 공격으로 맞히기가 얼마나 어려운지를 나타내는 수치다. 방어력은 [갑옷](../equipment/armour/armour.md)과 [방패](https://bg3.wiki/wiki/Shields)를 장착하거나, 레벨 업 때 특정 [재주](../feats/feats.md)를 고르거나, 특정 [주문](../spells/spells.md)을 사용하여 올릴 수 있다.
+방어력(AC)은 크리처를 공격으로 맞히기가 얼마나 어려운지를 나타내는 수치다. 방어력은 [갑옷](https://bg3.wiki/wiki/Armour)과 [방패](https://bg3.wiki/wiki/Shields_(equipment))를 장착하거나, 레벨 업 때 특정 [재주](https://bg3.wiki/wiki/Feats)를 고르거나, 특정 [주문](https://bg3.wiki/wiki/Spells)을 사용하여 올릴 수 있다.
 
 #### 크기
 
 > 주 문서: [크리처 크기](creature-size.md)
 
-[크리처의](creatures.md) 크기는 그 크리처가 얼마나 큰지를 가리키며, 모델의 치수나 물리적으로 차지하는 공간 같은 다른 매개변수를 대략적으로 알려 준다. 크리처의 무게는 무엇이 그 크리처를 [던지기](../features/actions/throw.md)나 [밀치기](../features/actions/shove.md)할 수 있는지에 영향을 준다.
+[크리처의](creatures.md) 크기는 그 크리처가 얼마나 큰지를 가리키며, 모델의 치수나 물리적으로 차지하는 공간 같은 다른 매개변수를 대략적으로 알려 준다. 크리처의 무게는 무엇이 그 크리처를 [던지기](https://bg3.wiki/wiki/Throw)나 [밀치기](https://bg3.wiki/wiki/Shove)할 수 있는지에 영향을 준다.
 
 #### 속도
 
-> 주 문서: [이동 속도](https://bg3.wiki/wiki/Movement_Speed)
+> 주 문서: [이동 속도](resources.md)
 
-이동 속도는 크리처가 자기 턴에 얼마나 멀리 이동할 수 있는지를 1:1 비율로 정한다. 크리처의 [종족](https://bg3.wiki/wiki/Race)은 기본 이동 속도가 *느림*, *보통*, *빠름* 중 어느 것인지 정한다:
+이동 속도는 크리처가 자기 턴에 얼마나 멀리 이동할 수 있는지를 1:1 비율로 정한다. 크리처의 [종족](https://bg3.wiki/wiki/Races)은 기본 이동 속도가 *느림*, *보통*, *빠름* 중 어느 것인지 정한다:
 
 - 느림: 7.5 m (25 ft)
 - 보통: 9 m (30 ft)
@@ -188,11 +188,11 @@ NPC는 플레이어가 조종하지 않는 캐릭터다. 미리 정해진 행동
 
 > 주 문서: [상태](conditions.md)
 
-상태는 캐릭터의 상황에 생기는 변화로, 이로운 것도 있고 해로운 것도 있다. 상태는 특정 [주문](../spells/spells.md), 클래스 특성, [지면 효과](https://bg3.wiki/wiki/Surface) 및 기타 환경 위험 요소로 부여될 수 있다. 많은 상태는 일시적이며, 일부는 알맞은 주문이나 물약으로 제거할 수도 있다.
+상태는 캐릭터의 상황에 생기는 변화로, 이로운 것도 있고 해로운 것도 있다. 상태는 특정 [주문](https://bg3.wiki/wiki/Spells), 클래스 특성, [지면 효과](surfaces/surfaces.md) 및 기타 환경 위험 요소로 부여될 수 있다. 많은 상태는 일시적이며, 일부는 알맞은 주문이나 물약으로 제거할 수도 있다.
 
 ## 장비
 
-> 주 문서: [장비](../equipment/equipment.md)
+> 주 문서: [장비](https://bg3.wiki/wiki/Equipment)
 
 장비는 플레이어의 모험에 중요한 아이템이다. 적에게 피해를 주는 무기일 수도 있고, 적으로부터 보호해 주는 갑옷일 수도 있다. 추가 주문이나 특수한 마법 부여 등 플레이어의 캐릭터에게 흥미로운 보너스를 주기도 한다.
 

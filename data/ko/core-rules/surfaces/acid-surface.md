@@ -16,15 +16,15 @@ wiki_categories:
 
 # 산성 (지면 효과) (Acid (surface))
 
-**산성**은 밟으면 방어력을 2 낮추는 [지면 효과](https://bg3.wiki/wiki/Surface)다.
+**산성**은 밟으면 방어력을 2 낮추는 [지면 효과](surfaces.md)다.
 
 ## 설명
 
-[방어력](https://bg3.wiki/wiki/Armour_Class)이 2 감소합니다.
+[방어력](../armour-class.md)이 2 감소합니다.
 
 ## 속성
 
-- 유형: [지면 효과](https://bg3.wiki/wiki/Area#Surface)
+- 유형: [지면 효과](../areas.md)
 
 ## 상태: 산성
 
@@ -32,7 +32,7 @@ wiki_categories:
 
 지속 시간: 지면 효과 위에 있는 동안
 
-- [방어력](https://bg3.wiki/wiki/Armour_Class)이 2 감소한다.
+- [방어력](../armour-class.md)이 2 감소한다.
 
 ## 생성
 
@@ -50,7 +50,7 @@ wiki_categories:
 - [색채 보주: 산성](https://bg3.wiki/wiki/Chromatic_Orb:_Acid)
 - [부식성 가래](https://bg3.wiki/wiki/Corrosive_Phlegm)
 - [부식성 타격](https://bg3.wiki/wiki/Corrosive_Strike)
-- [멜프의 산성 화살](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
+- [멜프의 산성 화살](https://bg3.wiki/wiki/Melf's_Acid_Arrow)
 - [황토색 가래 (산성)](https://bg3.wiki/wiki/Ochre_Sputum_(acid))
 - [원소 균형의 구체: 산성](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Acid)
 

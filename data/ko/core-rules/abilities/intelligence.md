@@ -16,9 +16,9 @@ wiki_categories:
 
 # 지능 (Intelligence)
 
-**지능**은 [능력치](https://bg3.wiki/wiki/Abilities)이며 [위저드](https://bg3.wiki/wiki/Wizard)의 주 능력치다.
+**지능**은 [능력치](../abilities.md)이며 [위저드](../../classes/wizard.md)의 주 능력치다.
 
-지능은 [비전](../skills/arcana.md), [역사](../skills/history.md), [조사](../skills/investigation.md), [자연](../skills/nature.md), [종교](../skills/religion.md) 기술에 영향을 준다. 또한 위저드, [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight), [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)의 주문 공격 [명중 굴림 수정치](https://bg3.wiki/wiki/Attacks)를 올리고 이들의 주문에 대한 내성 굴림 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)를 올려 주문 시전을 향상시킨다. 아울러 위저드가 준비할 수 있는 주문의 최대 개수를 늘린다.
+지능은 [비전](../skills/arcana.md), [역사](../skills/history.md), [조사](../skills/investigation.md), [자연](../skills/nature.md), [종교](../skills/religion.md) 기술에 영향을 준다. 또한 위저드, [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight), [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)의 주문 공격 [명중 굴림 수정치](../attacks.md)를 올리고 이들의 주문에 대한 내성 굴림 [난이도](../dice-rolls.md)를 올려 주문 시전을 향상시킨다. 아울러 위저드가 준비할 수 있는 주문의 최대 개수를 늘린다.
 
 > “ 기억력과 정신력. 위저드의 주문 시전을 향상시킵니다. „
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 지능 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
 
 | 능력치 | 수정치 값 |  | 능력치 | 수정치 값 |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ wiki_categories:
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2, 또는 선택한 능력치 둘에 +1, 최대 20까지
 - [에델 아주머니의 머리카락](https://bg3.wiki/wiki/Auntie_Ethel's_Hair): 선택한 능력치에 +1
 - [상실의 거울](https://bg3.wiki/wiki/Mirror_of_Loss): 선택한 능력치에 +2, 최대 24까지
-- [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치에 +1, 최대 20까지
+- [회복력](https://bg3.wiki/wiki/Feats#Resilient): 선택한 능력치에 +1, 최대 20까지
 
 ## 관련 아이템
 
@@ -59,15 +59,15 @@ wiki_categories:
 ### 내성 굴림에 영향을 주는 것
 
 - [대뇌 성채 갑옷](https://bg3.wiki/wiki/Cerebral_Citadel_Armour): 지능 내성 굴림에 +1 (기생충이 있어야 함)
-- [요정의 모습 목걸이](https://bg3.wiki/wiki/Fey_Semblance_Amulet): 지능 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)
-- [기스제라이 정신 방벽](https://bg3.wiki/wiki/Githzerai_Mind_Barrier): 지능 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)
-- [공명석](https://bg3.wiki/wiki/Resonance_Stone): 지능 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)
+- [요정의 모습 목걸이](https://bg3.wiki/wiki/Fey_Semblance_Amulet): 지능 내성 굴림에 [이점](../advantage.md)
+- [기스제라이 정신 방벽](https://bg3.wiki/wiki/Githzerai_Mind_Barrier): 지능 내성 굴림에 [이점](../advantage.md)
+- [공명석](https://bg3.wiki/wiki/Resonance_Stone): 지능 내성 굴림에 [불리점](../advantage.md)
 
 [기스양키](https://bg3.wiki/wiki/Githyanki) 캐릭터 전용:
 
-- [기형체 사냥꾼의 목걸이](https://bg3.wiki/wiki/Aberration_Hunters'_Amulet): 지능 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)
+- [기형체 사냥꾼의 목걸이](https://bg3.wiki/wiki/Aberration_Hunters'_Amulet): 지능 내성 굴림에 [이점](../advantage.md)
 - [초능력 복수의 머리띠](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge): 지능 내성 굴림에 +1
-- [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane): 지능 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)
+- [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane): 지능 내성 굴림에 [이점](../advantage.md)
 
 ### 지능의 영향을 받는 것
 

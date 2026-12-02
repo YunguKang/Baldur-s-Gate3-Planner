@@ -15,9 +15,9 @@ wiki_categories:
 
 # 종교 (Religion)
 
-**종교**는 [지능](../abilities/intelligence.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**종교**는 [지능](../abilities/intelligence.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 지능 능력치가 높을수록 종교적 세부 사항을 알아보기 위한 종교 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 지능 능력치가 높을수록 종교적 세부 사항을 알아보기 위한 종교 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 신들을 알아보십시오. 성스러운 의례를 이해하십시오. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-종교에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+종교에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **종교** 숙련을 부여한다:
 
@@ -34,16 +34,16 @@ wiki_categories:
 다음 클래스는 레벨 1에서 **종교**를 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
-- [클레릭](https://bg3.wiki/wiki/Cleric)
-- [드루이드](https://bg3.wiki/wiki/Druid)
+- [클레릭](../../classes/cleric.md)
+- [드루이드](../../classes/druid.md)
 - [몽크](https://bg3.wiki/wiki/Monk)
 - [팔라딘](https://bg3.wiki/wiki/Paladin)
 - [레인저](https://bg3.wiki/wiki/Ranger) - 선호하는 적 선택지 [신성한 추적자](https://bg3.wiki/wiki/Sanctified_Stalker)를 통해
-- [소서러](https://bg3.wiki/wiki/Sorcerer)
-- [워락](https://bg3.wiki/wiki/Warlock)
-- [위저드](https://bg3.wiki/wiki/Wizard)
+- [소서러](../../classes/sorcerer.md)
+- [워락](../../classes/warlock.md)
+- [위저드](../../classes/wizard.md)
 
-[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 종교 숙련을 얻도록 선택할 수 있다. 종교를 선택하면 이 기술에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)를 얻어, 종교 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](../../classes/cleric.md)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 종교 숙련을 얻도록 선택할 수 있다. 종교를 선택하면 이 기술에 [전문화](../proficiency.md)를 얻어, 종교 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 ## 용도
 

@@ -16,9 +16,9 @@ wiki_categories:
 
 # 근력 (Strength)
 
-**근력**은 [능력치](https://bg3.wiki/wiki/Abilities)의 하나로, [바바리안](https://bg3.wiki/wiki/Barbarian), [파이터](https://bg3.wiki/wiki/Fighter), [팔라딘](https://bg3.wiki/wiki/Paladin)의 주 능력치다.
+**근력**은 [능력치](../abilities.md)의 하나로, [바바리안](https://bg3.wiki/wiki/Barbarian), [파이터](https://bg3.wiki/wiki/Fighter), [팔라딘](https://bg3.wiki/wiki/Paladin)의 주 능력치다.
 
-근력은 [운동](../skills/athletics.md) 기술과 [명중 굴림](https://bg3.wiki/wiki/Attacks)에 영향을 주어 근접 전투에 더 능해지게 한다. 또한 도약할 수 있는 거리, 운반할 수 있는 무게, 밀치기로 밀어낼 수 있는 거리(운동에 따라 정해지는 것일 수 있음)를 결정한다.
+근력은 [운동](../skills/athletics.md) 기술과 [명중 굴림](../attacks.md)에 영향을 주어 근접 전투에 더 능해지게 한다. 또한 도약할 수 있는 거리, 운반할 수 있는 무게, 밀치기로 밀어낼 수 있는 거리(운동에 따라 정해지는 것일 수 있음)를 결정한다.
 
 > “ 근육과 신체적 힘입니다. 근접 무기의 효율에 영향을 줍니다. 도약할 수 있는 거리와 운반할 수 있는 무게도 결정합니다. „
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 근력 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
 
 | 수치 | 수정치 | 도약 거리 | 운반 한도 | 던질 수 있는 무게 | 집어 들 수 있는 무게 |
 |---|---|---|---|---|---|
@@ -47,19 +47,19 @@ wiki_categories:
 | 28 - 29 | + 9 | 13.5 m / 45 ft | 280-290 kg / 560-580 lbs | 156.8-168.2 kg / 345.6-370.8 lbs | 139.9-144.9 kg / 308.4-319.4 lbs |
 | 30 | + 10 | 14.5 m / 48.3 ft | 300 kg / 600 lbs | 180 kg / 396.8 lbs | 149.9 kg / 330.5 lbs |
 
-캐릭터 [운반 한도](https://bg3.wiki/wiki/Carrying_capacity)의 **80%**를 넘기면 **가벼운 과적** [상태](https://bg3.wiki/wiki/Conditions)가 된다:
+캐릭터 [운반 한도](../carrying-capacity.md)의 **80%**를 넘기면 **가벼운 과적** [상태](../conditions.md)가 된다:
 
 **[과적](https://bg3.wiki/wiki/Encumbered)**
 
 - 너무 무거운 짐을 운반하고 있습니다.
-- [이동 속도](https://bg3.wiki/wiki/Resources)가 감소하고 [도약](https://bg3.wiki/wiki/Jump) 거리가 절반이 됩니다.
+- [이동 속도](../resources.md)가 감소하고 [도약](https://bg3.wiki/wiki/Jump) 거리가 절반이 됩니다.
 
 ...그리고 **93.33%**를 넘기면 **심한 과적** 상태가 된다:
 
 **[심한 과적](https://bg3.wiki/wiki/Heavily_Encumbered)**
 
 - 지나치게 무거운 짐을 운반하고 있습니다.
-- [이동 속도](https://bg3.wiki/wiki/Resources)가 크게 감소하고, 더는 기어오르거나 [도약](https://bg3.wiki/wiki/Jump)할 수 없습니다. 또한 [능력 판정](https://bg3.wiki/wiki/Abilities)과 [명중 굴림](https://bg3.wiki/wiki/Attacks), 그리고 근력, 민첩, 건강 [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 받습니다.
+- [이동 속도](../resources.md)가 크게 감소하고, 더는 기어오르거나 [도약](https://bg3.wiki/wiki/Jump)할 수 없습니다. 또한 [능력 판정](../abilities.md)과 [명중 굴림](../attacks.md), 그리고 근력, 민첩, 건강 [내성 굴림](../saving-throws.md)에 [불리점](../advantage.md)을 받습니다.
 
 ## 올리는 방법
 
@@ -73,13 +73,13 @@ wiki_categories:
 
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2 또는 선택한 능력치 둘에 +1, 최대 20까지
 - [운동선수](https://bg3.wiki/wiki/Feats): 근력 또는 민첩에 +1
-- [중갑 숙련](https://bg3.wiki/wiki/Heavily_Armoured_(feat)): 근력에 +1
-- [중갑의 달인](https://bg3.wiki/wiki/Heavy_Armour_Master_(feat)): 근력에 +1
-- [경갑 숙련](https://bg3.wiki/wiki/Lightly_Armoured_(feat)): 근력 또는 민첩에 +1
-- [평갑 숙련](https://bg3.wiki/wiki/Moderately_Armoured_(feat)): 근력 또는 민첩에 +1
-- [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치 하나에 +1
-- [술집 싸움꾼](https://bg3.wiki/wiki/Tavern_Brawler_(feat)): 근력 또는 건강에 +1
-- [무기의 달인](https://bg3.wiki/wiki/Weapon_Master_(feat)): 근력 또는 민첩에 +1
+- [중갑 숙련](https://bg3.wiki/wiki/Feats#Heavily_Armoured): 근력에 +1
+- [중갑의 달인](https://bg3.wiki/wiki/Feats#Heavy_Armour_Master): 근력에 +1
+- [경갑 숙련](https://bg3.wiki/wiki/Feats#Lightly_Armoured): 근력 또는 민첩에 +1
+- [평갑 숙련](https://bg3.wiki/wiki/Feats#Moderately_Armoured): 근력 또는 민첩에 +1
+- [회복력](https://bg3.wiki/wiki/Feats#Resilient): 선택한 능력치 하나에 +1
+- [술집 싸움꾼](https://bg3.wiki/wiki/Feats#Tavern_Brawler): 근력 또는 건강에 +1
+- [무기의 달인](https://bg3.wiki/wiki/Feats#Weapon_Master): 근력 또는 민첩에 +1
 
 ## 관련 아이템
 
@@ -138,7 +138,7 @@ wiki_categories:
 - [고리 갑옷 +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2)
 - [판금띠 갑옷 +2](https://bg3.wiki/wiki/Splint_Armour_%2B2)
 
-다음 아이템은 근력 능력 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 아이템은 근력 능력 판정에 [이점](../advantage.md)을 부여한다:
 
 - [공명석](https://bg3.wiki/wiki/Resonance_Stone)
 

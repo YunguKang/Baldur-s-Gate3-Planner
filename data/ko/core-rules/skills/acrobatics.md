@@ -15,9 +15,9 @@ wiki_categories:
 
 # 곡예 (Acrobatics)
 
-**곡예**는 [민첩](../abilities/dexterity.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**곡예**는 [민첩](../abilities/dexterity.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 민첩 수치가 높을수록 밀쳐짐에 저항하는 것을 포함한 곡예 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 민첩 수치가 높을수록 밀쳐짐에 저항하는 것을 포함한 곡예 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 균형을 유지합니다. 두 발로 착지합니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-곡예에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+곡예에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **곡예** 숙련을 부여한다:
 

@@ -59,9 +59,9 @@ wiki_categories:
 
 물체의 **강인함** 문턱값을 넘는 방법은 여러 가지다. 흔한 방법은 다음과 같다.
 
-- 재질이 지닌 특정 피해 **취약**을 이용한다(보통 나무는 [화염](../unsorted/fire.md), 돌은 [역장](https://bg3.wiki/wiki/Force), 금속은 [산성](https://bg3.wiki/wiki/Acid))
-- [대형 망치](https://bg3.wiki/wiki/Maul)로 [대형 무기의 달인: 전력](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)을 사용해 공격하여 높은 [타격](https://bg3.wiki/wiki/Bludgeoning) 피해를 준다.
-- [분쇄](https://bg3.wiki/wiki/Shatter) 주문이나 높은 [천둥](https://bg3.wiki/wiki/Thunder) 피해를 주는 다른 수단을 사용한다.
+- 재질이 지닌 특정 피해 **취약**을 이용한다(보통 나무는 [화염](../unsorted/fire.md), 돌은 [역장](damage-types/force.md), 금속은 [산성](damage-types/acid.md))
+- [대형 망치](https://bg3.wiki/wiki/Maul)로 [대형 무기의 달인: 전력](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)을 사용해 공격하여 높은 [타격](damage-types/bludgeoning.md) 피해를 준다.
+- [분쇄](https://bg3.wiki/wiki/Shatter) 주문이나 높은 [천둥](damage-types/thunder.md) 피해를 주는 다른 수단을 사용한다.
 - [연기화약 통](https://bg3.wiki/wiki/Smokepowder_Barrel)이나 다른 폭발물에 불을 붙인다.
 
 ## 함께 보기

@@ -15,9 +15,9 @@ wiki_categories:
 
 # 조사 (Investigation)
 
-**조사**는 [지능](../abilities/intelligence.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**조사**는 [지능](../abilities/intelligence.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 지능 수치가 높을수록 숨겨진 단서나 물체를 찾아내는 조사 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 지능 수치가 높을수록 숨겨진 단서나 물체를 찾아내는 조사 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 단서를 분석합니다. 수수께끼를 풉니다. „
 
@@ -25,15 +25,15 @@ wiki_categories:
 
 ## 숙련
 
-조사에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+조사에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 클래스는 레벨 1에 **조사**를 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
 - [레인저](https://bg3.wiki/wiki/Ranger)
 - [로그](https://bg3.wiki/wiki/Rogue)
-- [워락](https://bg3.wiki/wiki/Warlock)
-- [위저드](https://bg3.wiki/wiki/Wizard)
+- [워락](../../classes/warlock.md)
+- [위저드](../../classes/wizard.md)
 
 **선호하는 적**으로 [현상금 사냥꾼](https://bg3.wiki/wiki/Bounty_Hunter)을 선택한 [레인저](https://bg3.wiki/wiki/Ranger)는 조사 숙련을 얻는다.
 

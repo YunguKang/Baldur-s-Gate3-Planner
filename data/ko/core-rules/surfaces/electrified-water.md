@@ -16,15 +16,15 @@ wiki_categories:
 
 # 전기가 흐르는 물 (Electrified Water)
 
-**전기가 흐르는 물**은 [물](https://bg3.wiki/wiki/Water_(surface))이 [번개](https://bg3.wiki/wiki/Lightning) 피해로 대전되면 생성되는 [지역](https://bg3.wiki/wiki/Area)이다.
+**전기가 흐르는 물**은 [물](water-surface.md)이 [번개](../damage-types/lightning.md) 피해로 대전되면 생성되는 [지역](../areas.md)이다.
 
 ## 설명
 
-턴마다 1d4 [번개](https://bg3.wiki/wiki/Lightning) 피해를 줍니다.
+턴마다 1d4 [번개](../damage-types/lightning.md) 피해를 줍니다.
 
 ## 속성
 
-- 유형: [지면 효과](https://bg3.wiki/wiki/Area#Surface)
+- 유형: [지면 효과](../areas.md)
 
 ## 상태: 감전
 
@@ -32,7 +32,7 @@ wiki_categories:
 
 지속 시간: 지면 효과 위에 있는 동안
 
-- 각 턴 시작 시 1d4 [번개](https://bg3.wiki/wiki/Lightning) 피해를 받는다.
+- 각 턴 시작 시 1d4 [번개](../damage-types/lightning.md) 피해를 받는다.
 
 ## 생성
 
@@ -50,4 +50,4 @@ wiki_categories:
 
 ## 상호작용
 
-- [물](https://bg3.wiki/wiki/Water_(surface))이 [번개](https://bg3.wiki/wiki/Lightning) 피해에 노출되면 생성된다. 2턴 후 일반 물로 되돌아간다.
+- [물](water-surface.md)이 [번개](../damage-types/lightning.md) 피해에 노출되면 생성된다. 2턴 후 일반 물로 되돌아간다.

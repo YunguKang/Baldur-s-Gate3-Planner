@@ -15,9 +15,9 @@ wiki_categories:
 
 # 은신 (Stealth)
 
-**은신**은 [민첩](../abilities/dexterity.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**은신**은 [민첩](../abilities/dexterity.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 민첩 능력치가 높을수록 적이나 다른 NPC에게서 숨음 상태를 유지하기 위한 은신 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 민첩 능력치가 높을수록 적이나 다른 NPC에게서 숨음 상태를 유지하기 위한 은신 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 시야에서 벗어나십시오. 그림자 속으로 스며드십시오. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-은신에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+은신에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **은신** 숙련을 부여한다:
 
@@ -34,12 +34,12 @@ wiki_categories:
 
 다음 [종족](https://bg3.wiki/wiki/Races)은 **은신**에 숙련되어 있다:
 
-- [우드 엘프](https://bg3.wiki/wiki/Wood_Elf)
-- [우드 하프엘프](https://bg3.wiki/wiki/Wood_Half-Elf)
+- [우드 엘프](https://bg3.wiki/wiki/Elf#Wood_elf)
+- [우드 하프엘프](https://bg3.wiki/wiki/Half-elf#Wood_half-elf)
 
-다음 [종족](https://bg3.wiki/wiki/Races)은 **은신**에 [이점](https://bg3.wiki/wiki/Advantage)을 받는다:
+다음 [종족](https://bg3.wiki/wiki/Races)은 **은신**에 [이점](../advantage.md)을 받는다:
 
-- [라이트풋 하플링](https://bg3.wiki/wiki/Lightfoot_Halfling)
+- [라이트풋 하플링](https://bg3.wiki/wiki/Halfling#Lightfoot_halfling)
 - [딥 노움](https://bg3.wiki/wiki/Gnome#Deep_Gnomes)
 
 다음 클래스는 레벨 1에서 **은신**을 숙련 기술로 선택할 수 있다:
@@ -56,7 +56,7 @@ wiki_categories:
 은신은 아군이 아닌 크리처의 시야 안에서 [숨기](https://bg3.wiki/wiki/Hide)를 사용하는 동안 발각되지 않기 위해 쓰인다. 숨은 캐릭터가 아군이 아닌 크리처의 시야에 들어갔을 때, 그 캐릭터가:
 
 - [가려지지 않은 구역](https://bg3.wiki/wiki/Clear_Area) 상태이거나 근접 범위 안에 있으면 은신 판정 없이 즉시 발각된다.
-- [약간 가려짐](https://bg3.wiki/wiki/Lightly_Obscured) 상태이면 매 턴, 턴제 모드가 아닐 때는 6초마다 은신 판정을 한다. [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)는 상대 크리처의 [수동 포착](https://bg3.wiki/wiki/Passive_Perception)이다.
+- [약간 가려짐](https://bg3.wiki/wiki/Lightly_Obscured) 상태이면 매 턴, 턴제 모드가 아닐 때는 6초마다 은신 판정을 한다. [난이도](../dice-rolls.md)는 상대 크리처의 [수동 포착](perception.md)이다.
 - [심하게 가려짐](https://bg3.wiki/wiki/Heavily_Obscured) 상태이면 은신 판정을 하지 않는다.
 - 참고: 많은 크리처가 표시되지 않는 2 m (7 ft) [암시야](https://bg3.wiki/wiki/Darkvision) 지속 효과를 지니고 있으며, 이 범위 안에서는 아래와 같이 취급된다.
 
@@ -74,21 +74,21 @@ wiki_categories:
 
 ### 은신 공격
 
-> [암습](https://bg3.wiki/wiki/Sneak_Attack)과 혼동하지 말 것
+> [암습](https://bg3.wiki/wiki/Sneak_Attack_(disambiguation))과 혼동하지 말 것
 
-은신 판정에 성공하면 적의 시야 밖에서 원거리 공격을 한 뒤에도 캐릭터가 발각되지 않은 상태를 유지할 수 있다. 이때 [숨기](https://bg3.wiki/wiki/Hide)가 필요한 것은 *아니지만*, 숨으면 [명중 굴림](https://bg3.wiki/wiki/Attacks)에 [이점](https://bg3.wiki/wiki/Advantage)을 받으므로 어차피 숨는 편이 좋다. 공격하면 숨기가 즉시 끝나므로, 시야 안에서 숨은 상태로는 발각되지 않는 은신 공격을 할 수 없다는 점에 유의한다.
+은신 판정에 성공하면 적의 시야 밖에서 원거리 공격을 한 뒤에도 캐릭터가 발각되지 않은 상태를 유지할 수 있다. 이때 [숨기](https://bg3.wiki/wiki/Hide)가 필요한 것은 *아니지만*, 숨으면 [명중 굴림](../attacks.md)에 [이점](../advantage.md)을 받으므로 어차피 숨는 편이 좋다. 공격하면 숨기가 즉시 끝나므로, 시야 안에서 숨은 상태로는 발각되지 않는 은신 공격을 할 수 없다는 점에 유의한다.
 
-플레이어 캐릭터가 공격을 했을 때, 대상이나 그 공격을 목격할 수 있는 아군이 아닌 크리처의 시야(일명 '시야 원뿔') 안에 있지 않으면, 전투 기록에 표시되는 대로 캐릭터가 *은신 판정*을 한다. 이는 공격의 명중 여부와 관계없이 일어난다. 이 은신 판정에는 기본적으로 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)이 적용되며, 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 주는 요소가 하나라도 있으면 상쇄할 수 있다.
+플레이어 캐릭터가 공격을 했을 때, 대상이나 그 공격을 목격할 수 있는 아군이 아닌 크리처의 시야(일명 '시야 원뿔') 안에 있지 않으면, 전투 기록에 표시되는 대로 캐릭터가 *은신 판정*을 한다. 이는 공격의 명중 여부와 관계없이 일어난다. 이 은신 판정에는 기본적으로 [불리점](../advantage.md)이 적용되며, 판정에 [이점](../advantage.md)을 주는 요소가 하나라도 있으면 상쇄할 수 있다.
 
-[난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)(DC)는 대상 및/또는 목격자가 하는 [포착](perception.md) 판정으로 정해지지만, 이 굴림은 전투 기록에 표시되지 않으며, 그 결과가 뒤이은 공격자의 은신 판정 난이도로 표시될 뿐이다. 다시 말해 공격자의 은신과 대상 및/또는 목격자의 포착이 [대결 판정](https://bg3.wiki/wiki/Dice_rolls#Contests)을 벌인다. 버그로 인해, 공격자가 은신 판정에서 [하플링의 행운](https://bg3.wiki/wiki/Halfling_Luck)이나 [믿음직한 재능](https://bg3.wiki/wiki/Reliable_Talent)의 효과를 받는 것과 함께 공격 대상도 포착 판정에서 그 효과를 받는다. 그래도 이 효과들은 치명적 실패를 피할 수 있고 대상의 포착 보너스보다 은신 보너스를 더 많이 쌓을 수 있어, 버그와 관계없이 공격자에게 이득이다.
+[난이도](../dice-rolls.md)(DC)는 대상 및/또는 목격자가 하는 [포착](perception.md) 판정으로 정해지지만, 이 굴림은 전투 기록에 표시되지 않으며, 그 결과가 뒤이은 공격자의 은신 판정 난이도로 표시될 뿐이다. 다시 말해 공격자의 은신과 대상 및/또는 목격자의 포착이 [대결 판정](../dice-rolls.md)을 벌인다. 버그로 인해, 공격자가 은신 판정에서 [하플링의 행운](https://bg3.wiki/wiki/Halfling_Luck)이나 [믿음직한 재능](https://bg3.wiki/wiki/Reliable_Talent)의 효과를 받는 것과 함께 공격 대상도 포착 판정에서 그 효과를 받는다. 그래도 이 효과들은 치명적 실패를 피할 수 있고 대상의 포착 보너스보다 은신 보너스를 더 많이 쌓을 수 있어, 버그와 관계없이 공격자에게 이득이다.
 
-판정에 성공하면 공격자는 발각되지 않은 상태를 유지하고 대상은 공격의 출처를 찾기 시작한다. 판정 성공 후 5턴 동안, 턴제 모드가 아니면 30초 동안, 대상은 이후의 모든 [포착](perception.md) 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 받는다.
+판정에 성공하면 공격자는 발각되지 않은 상태를 유지하고 대상은 공격의 출처를 찾기 시작한다. 판정 성공 후 5턴 동안, 턴제 모드가 아니면 30초 동안, 대상은 이후의 모든 [포착](perception.md) 판정에 [이점](../advantage.md)을 받는다.
 
 버그일 수도 있는 현상으로, 판정에 실패하면 즉시 전투가 시작되는데, 원래대로라면 대상을 공격했을 때 "범죄를 저질렀다"는 대화로 이어졌을 경우에도 그렇다.
 
 버그일 가능성이 매우 높은 현상으로, 대상이나 목격자가 한 포착 굴림의 원래 결과(보너스 적용 전)가 뒤이은 공격자의 은신 판정의 원래 결과와 같아 보이는 경우가 많다. 항상 그런 것은 아니지만, 우연만으로 예상되는 것보다 훨씬 자주 일어난다.
 
-- 무작위성에 어긋나는 이 동작은 게임 내 실험으로 따로 떼어 확인하기 어렵다. 포착 굴림이 보이지 않고, 그 결과가 수정치가 이미 적용된 상태로만, 즉 공격자가 하는 *은신 판정*의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)로만 표시되기 때문이다.
+- 무작위성에 어긋나는 이 동작은 게임 내 실험으로 따로 떼어 확인하기 어렵다. 포착 굴림이 보이지 않고, 그 결과가 수정치가 이미 적용된 상태로만, 즉 공격자가 하는 *은신 판정*의 [난이도](../dice-rolls.md)로만 표시되기 때문이다.
 - 예를 들어 [헬식](https://bg3.wiki/wiki/Helsik)을 시야 밖에서 공격하면, 전투 기록의 *은신 판정*에는 난이도와 d20의 원래 결과(보너스 적용 전)가 14 대 11, 15 대 12, 21 대 18 등으로 표시되는 경우가 많다. 헬식은 지혜로 포착 굴림에 +3 보너스를 받으므로, 이 예시들에서 헬식의 포착 굴림과 플레이어의 은신 굴림의 d20 원래 결과는 *실제로 같다*.
 - 현재로서는 두 d20 굴림의 결과가 자주 같아지는 간헐적 버그, 즉 게임의 무작위화 로직의 결함으로 추정된다.
 
@@ -96,9 +96,9 @@ wiki_categories:
 
 ### 투명
 
-은신 판정은 [상급 투명](https://bg3.wiki/wiki/Greater_Invisibility_(condition)) 효과를 받는 동안 행동을 할 때 그 효과를 유지하는 데 쓰인다. 이 판정의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)(DC)는 15에서 시작해 17이 되고, 이후 판정마다 1씩 오른다.
+은신 판정은 [상급 투명](https://bg3.wiki/wiki/Greater_Invisibility_(condition)) 효과를 받는 동안 행동을 할 때 그 효과를 유지하는 데 쓰인다. 이 판정의 [난이도](../dice-rolls.md)(DC)는 15에서 시작해 17이 되고, 이후 판정마다 1씩 오른다.
 
-- [명예](https://bg3.wiki/wiki/Honour) 모드가 아니면 난이도가 *선형*으로 증가한다: 난이도=15+(이전에 성공한 은신 판정 횟수)
+- [명예](../difficulty.md) 모드가 아니면 난이도가 *선형*으로 증가한다: 난이도=15+(이전에 성공한 은신 판정 횟수)
 - 명예 모드에서는 난이도가 *제곱*으로 증가한다: 난이도=15+(이전에 성공한 은신 판정 횟수)2
 
 [투명](https://bg3.wiki/wiki/Invisible_(spell_flag)) 플래그가 있는 행동은 이 은신 판정 없이 할 수 있다. 또한 이후 행동의 은신 판정 난이도를 올리지도 않는다.
@@ -131,11 +131,11 @@ wiki_categories:
 | [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth) | 이점 | 모든 민첩 능력 판정, 민첩 +2 |
 | [비코니아의 여사제 로브](https://bg3.wiki/wiki/Viconia's_Priestess_Robe) | 이점 | (가려진 상태에서)[1] |
 
-1. ↑ 1.0 1.1 1.2 이 아이템들은 게임 내에서 착용자가 [가려짐](https://bg3.wiki/wiki/Obscured) 상태일 때 은신 판정에 [이점](https://bg3.wiki/wiki/Advantage)을 준다고 설명되어 있지만 현재 버그가 있다. 가려짐 수준을 확인하지 않고 항상 보너스가 적용되며, [가려지지 않은 구역](https://bg3.wiki/wiki/Clear_Area) 상태에서도 마찬가지다
+1. ↑ 1.0 1.1 1.2 이 아이템들은 게임 내에서 착용자가 [가려짐](../obscurity.md) 상태일 때 은신 판정에 [이점](../advantage.md)을 준다고 설명되어 있지만 현재 버그가 있다. 가려짐 수준을 확인하지 않고 항상 보너스가 적용되며, [가려지지 않은 구역](https://bg3.wiki/wiki/Clear_Area) 상태에서도 마찬가지다
 
 #### 기술 판정 불리점
 
-다음 아이템을 제외한 모든 [중갑](https://bg3.wiki/wiki/Heavy_Armour)과 모든 종류의 [미늘 갑옷](https://bg3.wiki/wiki/Scale_Mail) 및 [반판금 갑옷](https://bg3.wiki/wiki/Half_Plate_Armour)은 은신 판정에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 준다.
+다음 아이템을 제외한 모든 [중갑](https://bg3.wiki/wiki/Armour#List_of_heavy_armour)과 모든 종류의 [미늘 갑옷](https://bg3.wiki/wiki/Scale_Mail) 및 [반판금 갑옷](https://bg3.wiki/wiki/Half_Plate_Armour)은 은신 판정에 [불리점](../advantage.md)을 준다.
 
 - [민첩의 갑옷](https://bg3.wiki/wiki/Armour_of_Agility)
 - [지옥황혼 갑옷](https://bg3.wiki/wiki/Helldusk_Armour)

@@ -17,7 +17,7 @@ wiki_categories:
 
 > 이 문서는 피해 유형에 관한 것이다. 다른 용법은 [천둥 (동음이의)](https://bg3.wiki/wiki/Thunder_(disambiguation)) 참고.
 
-**천둥**는 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**천둥**는 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 천둥 피해의 모든 출처는 분류:천둥 피해의 출처 참고.
 - 천둥에 취약한 크리처는 분류:천둥에 취약 참고.
@@ -83,13 +83,13 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 다음 [소모품](https://bg3.wiki/wiki/Consumable) 아이템은 천둥 피해를 주는 데 쓸 수 있다. [화살](https://bg3.wiki/wiki/Arrows)의 경우 이 피해는 공격자의 일반 원거리 무기 피해에 더해진다.
 
-- [충격 수류탄](https://bg3.wiki/wiki/Concussion_Grenade): 범위에 5d10+18 천둥 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 18) 성공 시 피해 절반.
+- [충격 수류탄](https://bg3.wiki/wiki/Concussion_Grenade): 범위에 5d10+18 천둥 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 18) 성공 시 피해 절반.
 
 ## 상호작용
 
-- [호전적인 하늘의 장갑](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): 사용자가 [광휘](https://bg3.wiki/wiki/Radiant), [번개](https://bg3.wiki/wiki/Lightning) 또는 천둥 피해를 주면 대상에게 2턴 동안 [반향](https://bg3.wiki/wiki/Reverberation)을 부여한다.
-- [폭풍 후예의 힘의 모자](https://bg3.wiki/wiki/Hat_of_Storm_Scion%27s_Power): 천둥 피해를 주면 [비전 예리함](https://bg3.wiki/wiki/Arcane_Acuity)을 얻는다.
-- [악의적인 천둥의 반지](https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder): [반향](https://bg3.wiki/wiki/Reverberation) 상태인 대상에게 천둥 피해를 주면, 그 크리처가 [건강](https://bg3.wiki/wiki/Constitution) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 13)에 실패할 경우 [멍해짐](https://bg3.wiki/wiki/Dazed) 상태를 부여한다.
+- [호전적인 하늘의 장갑](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): 사용자가 [광휘](radiant.md), [번개](lightning.md) 또는 천둥 피해를 주면 대상에게 2턴 동안 [반향](https://bg3.wiki/wiki/Reverberation)을 부여한다.
+- [폭풍 후예의 힘의 모자](https://bg3.wiki/wiki/Hat_of_Storm_Scion's_Power): 천둥 피해를 주면 [비전 예리함](https://bg3.wiki/wiki/Arcane_Acuity)을 얻는다.
+- [악의적인 천둥의 반지](https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder): [반향](https://bg3.wiki/wiki/Reverberation) 상태인 대상에게 천둥 피해를 주면, 그 크리처가 [건강](../abilities/constitution.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 13)에 실패할 경우 [멍해짐](https://bg3.wiki/wiki/Dazed) 상태를 부여한다.
 
 ## 비고
 

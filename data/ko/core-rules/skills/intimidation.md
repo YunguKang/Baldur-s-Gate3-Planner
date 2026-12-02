@@ -15,9 +15,9 @@ wiki_categories:
 
 # 협박 (Intimidation)
 
-**협박**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**협박**은 [매력](../abilities/charisma.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 매력 수치가 높을수록 상대를 겁주어 굴복시키는 협박 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 매력 수치가 높을수록 상대를 겁주어 굴복시키는 협박 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 약자를 괴롭힙니다. 위협하고 공포를 불러일으킵니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-협박에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+협박에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **협박** 숙련을 부여한다:
 
@@ -39,14 +39,14 @@ wiki_categories:
 - [파이터](https://bg3.wiki/wiki/Fighter)
 - [팔라딘](https://bg3.wiki/wiki/Paladin)
 - [로그](https://bg3.wiki/wiki/Rogue)
-- [소서러](https://bg3.wiki/wiki/Sorcerer)
-- [워락](https://bg3.wiki/wiki/Warlock)
+- [소서러](../../classes/sorcerer.md)
+- [워락](../../classes/warlock.md)
 
 다음 [종족](https://bg3.wiki/wiki/Races)은 **협박**에 숙련되어 있다:
 
 - [하프오크](https://bg3.wiki/wiki/Half-Orc)
 
-[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](https://bg3.wiki/wiki/Abilities) 중 하나에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(및 숙련)를 얻는다.
+[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), [기만](deception.md), 협박 [판정](../abilities.md) 중 하나에 [전문화](../proficiency.md)(및 숙련)를 얻는다.
 
 ## 용도
 

@@ -17,7 +17,7 @@ wiki_categories:
 
 > 같이 보기: [시야 메커니즘](sight-mechanics.md)
 
-[암시야](../features/passive/darkvision.md)는 자연적인 어둠이 크리처에게 미치는 영향을 바꾸는 지속 효과 특성이다. 관련된 지속 효과 특성인 [상급 암시야](../features/passive/superior-darkvision.md)는 유효 사거리가 더 길 뿐 같은 효과다. 비슷하거나 같은 효과를 가진 다른 지속 효과 특성도 몇 가지 있다. 이 문서는 이런 특성과 관련 게임플레이 메커니즘의 세부 사항을 설명한다.
+[암시야](https://bg3.wiki/wiki/Darkvision)는 자연적인 어둠이 크리처에게 미치는 영향을 바꾸는 지속 효과 특성이다. 관련된 지속 효과 특성인 [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision)는 유효 사거리가 더 길 뿐 같은 효과다. 비슷하거나 같은 효과를 가진 다른 지속 효과 특성도 몇 가지 있다. 이 문서는 이런 특성과 관련 게임플레이 메커니즘의 세부 사항을 설명한다.
 
 ## 겉보기 시야와 전투 메커니즘
 
@@ -28,7 +28,7 @@ wiki_categories:
 
 ## 사거리
 
-암시야는 크리처마다, 더 정확히는 암시야의 출처마다 사거리가 따로 정해질 수 있다. 그러나 게임 코드가 덮어쓰지 않을 때의 표준 사거리는 [암시야](../features/passive/darkvision.md)가 12 m (40 ft), [상급 암시야](../features/passive/superior-darkvision.md)가 24 m (80 ft)다. 보통 이 값이 `ActiveCharacterLight`와 `DarkvisionRangeMin` 모두에 적용되지만, 일부 비전형적인 암시야 출처는 대상 크리처에게 두 변수 중 하나만 설정하기도 한다.
+암시야는 크리처마다, 더 정확히는 암시야의 출처마다 사거리가 따로 정해질 수 있다. 그러나 게임 코드가 덮어쓰지 않을 때의 표준 사거리는 [암시야](https://bg3.wiki/wiki/Darkvision)가 12 m (40 ft), [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision)가 24 m (80 ft)다. 보통 이 값이 `ActiveCharacterLight`와 `DarkvisionRangeMin` 모두에 적용되지만, 일부 비전형적인 암시야 출처는 대상 크리처에게 두 변수 중 하나만 설정하기도 한다.
 
 암시야 출처가 없는 크리처도 2 m (7 ft)의 "최소 탐지 사거리"가 있으며, 이 안에서는 암시야가 있든 없든 전투에 영향이 없다. 이 사거리는 지속 효과 [죽음의 인도자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)와 [살의의 시선](https://bg3.wiki/wiki/Murderous_Sight)으로 5 m (17 ft)까지 늘릴 수 있으며, 이 경우 공격 사거리가 2 m (7 ft)보다 길면 크리처와의 전투에서 암시야 출처로 작용한다.
 
@@ -45,9 +45,9 @@ wiki_categories:
 
 | 종족 | 사거리 | 비고 |
 |---|---|---|
-| [드래곤본](../races/dragonborn.md), [기스양키](../races/githyanki.md), [하플링](../races/halfling.md), [인간](../races/human.md) | 사실상 2 m (7 ft) | 이 종족들은 암시야가 없지만 근접 범위는 항상 보이는 것으로 계산된다. |
-| [드워프](../races/dwarf.md), [엘프](../races/elf.md), [노움](../races/gnome.md), [하프엘프](https://bg3.wiki/wiki/Half-Elf), [하프오크](../races/half-orc.md), [티플링](../races/tiefling.md) | [암시야](../features/passive/darkvision.md) – 12 m (40 ft) |  |
-| [딥 노움](../races/gnome.md), [드로우](../races/drow.md) (순혈 엘프만), [두에르가](../races/dwarf.md) | [상급 암시야](../features/passive/superior-darkvision.md) – 24 m (80 ft) |  |
+| [드래곤본](https://bg3.wiki/wiki/Dragonborn), [기스양키](https://bg3.wiki/wiki/Githyanki), [하플링](https://bg3.wiki/wiki/Halfling), [인간](https://bg3.wiki/wiki/Human) | 사실상 2 m (7 ft) | 이 종족들은 암시야가 없지만 근접 범위는 항상 보이는 것으로 계산된다. |
+| [드워프](https://bg3.wiki/wiki/Dwarf), [엘프](https://bg3.wiki/wiki/Elf), [노움](https://bg3.wiki/wiki/Gnome), [하프엘프](https://bg3.wiki/wiki/Half-elf), [하프오크](https://bg3.wiki/wiki/Half-Orc), [티플링](https://bg3.wiki/wiki/Tiefling) | [암시야](https://bg3.wiki/wiki/Darkvision) – 12 m (40 ft) |  |
+| [딥 노움](https://bg3.wiki/wiki/Gnome), [드로우](https://bg3.wiki/wiki/Drow) (순혈 엘프만), [두에르가](https://bg3.wiki/wiki/Dwarf) | [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision) – 24 m (80 ft) |  |
 
 ## 그 밖의 암시야 출처
 
@@ -61,5 +61,5 @@ wiki_categories:
 
 ## 버그
 
-- [두에르가](../races/dwarf.md) 하위 종족은 기본 종족인 [드워프](../races/dwarf.md)에서 [암시야](../features/passive/darkvision.md)를 얻으면서 하위 종족 보너스로 [상급 암시야](../features/passive/superior-darkvision.md)도 가진다. 이 때문에 전투 메커니즘상의 유효 암시야 사거리는 `DarkvisionRangeMin`에 따라 24 m (80 ft)인데도 `ActiveCharacterLight` (위 참고)는 12 m (40 ft)에 그친다.
+- [두에르가](https://bg3.wiki/wiki/Dwarf) 하위 종족은 기본 종족인 [드워프](https://bg3.wiki/wiki/Dwarf)에서 [암시야](https://bg3.wiki/wiki/Darkvision)를 얻으면서 하위 종족 보너스로 [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision)도 가진다. 이 때문에 전투 메커니즘상의 유효 암시야 사거리는 `DarkvisionRangeMin`에 따라 24 m (80 ft)인데도 `ActiveCharacterLight` (위 참고)는 12 m (40 ft)에 그친다.
 - [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet)의 게임 내 설명은 기존 암시야 출처의 사거리를 12 m (40 ft)에서 15 m (50 ft)로 늘릴 수 있다고 하지만, 실제로는 작동하지 않는다.

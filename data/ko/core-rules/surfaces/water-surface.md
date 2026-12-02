@@ -18,7 +18,7 @@ wiki_categories:
 
 > 함께 보기: [물](https://bg3.wiki/wiki/Water)
 
-**물**은 여러 방법으로 생성할 수 있고 다른 원소로 조작할 수 있는 [지면 효과](https://bg3.wiki/wiki/Surface)의 한 종류다.
+**물**은 여러 방법으로 생성할 수 있고 다른 원소로 조작할 수 있는 [지면 효과](surfaces.md)의 한 종류다.
 
 ## 설명
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 속성
 
-- 유형: [지면 효과](https://bg3.wiki/wiki/Area#Surface)
+- 유형: [지면 효과](../areas.md)
 - [담글 수 있음](https://bg3.wiki/wiki/Dip)
 
 ## 생성
@@ -52,8 +52,8 @@ wiki_categories:
 
 ## 상호작용
 
-- 번개 피해에 노출되면 지속 시간: 2턴 동안 [전기가 흐르는 물](https://bg3.wiki/wiki/Electrified_Water)로 변한다. 이후 다시 물로 돌아간다.
-- 얼음 피해에 노출되면 지속 시간: 2턴 동안 [얼음](https://bg3.wiki/wiki/Ice)으로 변한다. 이후 다시 물로 돌아간다.
+- 번개 피해에 노출되면 지속 시간: 2턴 동안 [전기가 흐르는 물](electrified-water.md)로 변한다. 이후 다시 물로 돌아간다.
+- 얼음 피해에 노출되면 지속 시간: 2턴 동안 [얼음](ice.md)으로 변한다. 이후 다시 물로 돌아간다.
 - 화염 지면 효과에 노출되면 지속 시간: 2턴 동안 [증기 구름](https://bg3.wiki/wiki/Steam_Cloud)으로 변한다.
 
 ## 비고

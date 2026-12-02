@@ -17,24 +17,24 @@ wiki_categories:
 
 > 참고: [치유](healing.md)
 
-**생명력**(또는 **HP**)은 숫자로 표시되며, 크리처의 생명력이나 물체의 구조적 내구도를 나타낸다. 크리처의 경우 [쓰러짐](../conditions/downed.md) 상태가 되기 전까지 받을 수 있는 피해량을 뜻한다. 아이템의 경우 파괴되기 전까지 받을 수 있는 피해량을 뜻한다.
+**생명력**(또는 **HP**)은 숫자로 표시되며, 크리처의 생명력이나 물체의 구조적 내구도를 나타낸다. 크리처의 경우 [쓰러짐](https://bg3.wiki/wiki/Downed) 상태가 되기 전까지 받을 수 있는 피해량을 뜻한다. 아이템의 경우 파괴되기 전까지 받을 수 있는 피해량을 뜻한다.
 
 [피해](damage.md)를 받으면 현재 생명력이 줄어들고 캐릭터의 부상 정도가 겉모습에 반영되어, HP 비율이 떨어질수록 멍이 더 많이 나타난다. 잃은 생명력은 [치유](healing.md)나 [휴식](resting.md)으로 회복한다.
 
 ## 캐릭터의 생명력 결정
 
-캐릭터의 최대 생명력은 주로 [클래스](../classes/classes.md)에 따라 결정된다. 무예 클래스는 더 많고, 주문 시전자는 더 적다.
+캐릭터의 최대 생명력은 주로 [클래스](https://bg3.wiki/wiki/Classes)에 따라 결정된다. 무예 클래스는 더 많고, 주문 시전자는 더 적다.
 
-- [바바리안](../classes/barbarian.md)은 12 HP로 시작하며 레벨이 오를 때마다 7을 얻는다.
-- [파이터](../classes/fighter.md), [팔라딘](../classes/paladin.md), [레인저](../classes/ranger.md)는 10 HP로 시작하며 레벨이 오를 때마다 6을 얻는다.
-- [바드](../classes/bard.md), [클레릭](../classes/cleric.md), [드루이드](../classes/druid.md), [몽크](../classes/monk.md), [로그](../classes/rogue.md), [워락](../classes/warlock.md)은 8 HP로 시작하며 레벨이 오를 때마다 5를 얻는다.
+- [바바리안](https://bg3.wiki/wiki/Barbarian)은 12 HP로 시작하며 레벨이 오를 때마다 7을 얻는다.
+- [파이터](https://bg3.wiki/wiki/Fighter), [팔라딘](https://bg3.wiki/wiki/Paladin), [레인저](https://bg3.wiki/wiki/Ranger)는 10 HP로 시작하며 레벨이 오를 때마다 6을 얻는다.
+- [바드](https://bg3.wiki/wiki/Bard), [클레릭](../classes/cleric.md), [드루이드](../classes/druid.md), [몽크](https://bg3.wiki/wiki/Monk), [로그](https://bg3.wiki/wiki/Rogue), [워락](../classes/warlock.md)은 8 HP로 시작하며 레벨이 오를 때마다 5를 얻는다.
 - [소서러](../classes/sorcerer.md)와 [위저드](../classes/wizard.md)는 6 HP로 시작하며 레벨이 오를 때마다 4를 얻는다.
 
 캐릭터의 [건강](abilities/constitution.md) [수정치](abilities.md)도 최대 생명력에 영향을 준다. 첫 레벨과 그 이후의 모든 레벨에서 최대 생명력이 이 값만큼 증가한다(건강이 10 미만이면 감소한다).
 
 예시:
 
-- 건강이 15인 레벨 1 [파이터](../classes/fighter.md)는 건강 수정치가 +2이므로 최대 생명력은 10 + 2 = 12 HP이다. 레벨 2에서는 8이 증가한다. 파이터 증가분 6과 건강 보너스 2를 더한 값이며, 합계는 (10 + 2)와 (6 + 2) = 20 HP이다. 레벨 3에서는 다시 8이 증가해 28 HP가 된다.
+- 건강이 15인 레벨 1 [파이터](https://bg3.wiki/wiki/Fighter)는 건강 수정치가 +2이므로 최대 생명력은 10 + 2 = 12 HP이다. 레벨 2에서는 8이 증가한다. 파이터 증가분 6과 건강 보너스 2를 더한 값이며, 합계는 (10 + 2)와 (6 + 2) = 20 HP이다. 레벨 3에서는 다시 8이 증가해 28 HP가 된다.
 - 건강이 8인 레벨 1 [위저드](../classes/wizard.md)는 건강 수정치가 -1이므로 시작 최대 생명력은 6 - 1 = 5 HP에 불과하다. 레벨 2에서는 4 - 1 = 3이 증가해 합계 8 HP가 된다. 레벨 3에서는 다시 3이 증가해 합계 11 HP가 된다.
 
 ## 최대치 변경
@@ -45,20 +45,20 @@ wiki_categories:
 
 캐릭터의 [건강](abilities/constitution.md) 수정치가 바뀌면, 레벨 1부터 처음부터 그 수정치를 가지고 있었던 것처럼 최대 생명력이 소급해서 바뀐다.
 
-- 예를 들어 위에 나온 최대 생명력 28 HP의 레벨 3 [파이터](../classes/fighter.md)를 보자. 레벨 4에 도달하면 보통 8 HP가 더해져 최대 36 HP가 된다. 재주로 [능력치 향상](../feats/feats.md)을 선택하면 건강이 2 올라 17이 된다. 이제 건강 수정치는 +3이고, 새 최대 생명력은 (10 + 3) + (6 + 3) + (6 + 3) + (6 + 3) = 40 HP이다.
-- 같은 시점에 [위저드](../classes/wizard.md)는 [원소 숙련자](../feats/feats.md) 재주를 선택한다. 평소대로 +3 HP를 얻어 최대치는 14 HP에 그치며, 같은 레벨인 파이터의 삼분의 일을 겨우 넘는다.
+- 예를 들어 위에 나온 최대 생명력 28 HP의 레벨 3 [파이터](https://bg3.wiki/wiki/Fighter)를 보자. 레벨 4에 도달하면 보통 8 HP가 더해져 최대 36 HP가 된다. 재주로 [능력치 향상](https://bg3.wiki/wiki/Feats)을 선택하면 건강이 2 올라 17이 된다. 이제 건강 수정치는 +3이고, 새 최대 생명력은 (10 + 3) + (6 + 3) + (6 + 3) + (6 + 3) = 40 HP이다.
+- 같은 시점에 [위저드](../classes/wizard.md)는 [원소 숙련자](https://bg3.wiki/wiki/Feats) 재주를 선택한다. 평소대로 +3 HP를 얻어 최대치는 14 HP에 그치며, 같은 레벨인 파이터의 삼분의 일을 겨우 넘는다.
 
 이는 주문이나 아이템이 부여하는 것과 같은 [영구적인](abilities/constitution.md) 또는 [일시적인](abilities/constitution.md) 건강 조정에도 적용된다.
 
 ### 주문 및 상태
 
-- [원조](https://bg3.wiki/wiki/Aid_(condition)): 최대 생명력이 5만큼 증가하며, 사용한 [주문 슬롯 레벨](../spells/spells.md)이 2를 넘는 레벨마다 5씩 더 증가한다.
+- [원조](https://bg3.wiki/wiki/Aid_(condition)): 최대 생명력이 5만큼 증가하며, 사용한 [주문 슬롯 레벨](https://bg3.wiki/wiki/Spells)이 2를 넘는 레벨마다 5씩 더 증가한다.
 - [완전히 배부름](https://bg3.wiki/wiki/Thoroughly_Stuffed): 영향을 받는 파티원의 최대 생명력이 12 증가한다.
-- [위해](https://bg3.wiki/wiki/Harm_(condition)): 영향을 받는 대상의 최대 생명력이 [위해](https://bg3.wiki/wiki/Harm) 주문이 입힌 피해(14d6 [사령](https://bg3.wiki/wiki/Necrotic))만큼 감소한다.
+- [위해](https://bg3.wiki/wiki/Harm_(condition)): 영향을 받는 대상의 최대 생명력이 [위해](https://bg3.wiki/wiki/Harm) 주문이 입힌 피해(14d6 [사령](damage-types/necrotic.md))만큼 감소한다.
 
 ### 지속 효과 특성
 
-- [드워프의 강인함](https://bg3.wiki/wiki/Dwarven_Toughness): [골드 드워프](../races/dwarf.md)의 지속 효과 특성으로, 최대 생명력을 레벨당 1씩 올린다.
+- [드워프의 강인함](https://bg3.wiki/wiki/Dwarven_Toughness): [골드 드워프](https://bg3.wiki/wiki/Dwarf)의 지속 효과 특성으로, 최대 생명력을 레벨당 1씩 올린다.
 - [용의 탄력](https://bg3.wiki/wiki/Draconic_Resilience): [용의 혈통](https://bg3.wiki/wiki/Draconic_Bloodline) 하위 클래스의 지속 효과 특성으로, 생명력을 [소서러](../classes/sorcerer.md) 레벨당 1씩 올린다.
 - [언데드에 단련됨](https://bg3.wiki/wiki/Inured_to_Undeath): 레벨 10 [사령술 학파](https://bg3.wiki/wiki/Necromancy_School) 위저드의 지속 효과 특성으로, 최대 생명력이 감소하지 않게 한다.
 
@@ -86,7 +86,7 @@ wiki_categories:
 
 집중 중일 때 크리처의 임시 생명력에 적용된 피해는 기본 생명력으로 넘어가지 않더라도 집중 판정을 일으킨다.
 
-임시 생명력은 [쓰러짐](../conditions/downed.md)을 해제하지 않으며, 그 전에 사라지지 않았다면 [긴 휴식](https://bg3.wiki/wiki/Long_rest) 후에 사라진다.
+임시 생명력은 [쓰러짐](https://bg3.wiki/wiki/Downed)을 해제하지 않으며, 그 전에 사라지지 않았다면 [긴 휴식](resting.md) 후에 사라진다.
 
 ### 임시 생명력 중첩
 

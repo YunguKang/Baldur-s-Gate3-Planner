@@ -16,7 +16,7 @@ wiki_categories:
 
 # 바위 틈 (Rocky Crevice)
 
-> 함께 보기: [굴 구멍](https://bg3.wiki/wiki/Burrow_Hole)
+> 함께 보기: [굴 구멍](burrow-hole.md)
 
 ## 정보
 
@@ -28,7 +28,7 @@ wiki_categories:
 
 ## 역할
 
-[소형](https://bg3.wiki/wiki/Small) 또는 [초소형](https://bg3.wiki/wiki/Tiny) 크리처만 바위 틈에 들어갈 수 있다. 바위 틈은 일부 지역으로 가는 지름길이나 다른 경로 역할을 한다.
+[소형](creature-size.md) 또는 [초소형](https://bg3.wiki/wiki/Tiny) 크리처만 바위 틈에 들어갈 수 있다. 바위 틈은 일부 지역으로 가는 지름길이나 다른 경로 역할을 한다.
 
 소형 종족:
 
@@ -38,7 +38,7 @@ wiki_categories:
 소형이 되는 방법:
 
 - [변장](https://bg3.wiki/wiki/Disguise_Self)
-- [변신](https://bg3.wiki/wiki/Shapeshift)알 수 없는 행동
+- [변신](https://bg3.wiki/wiki/Disguise_Self)알 수 없는 행동
 - [축소](https://bg3.wiki/wiki/Reduce)
 
 초소형이 되는 방법:

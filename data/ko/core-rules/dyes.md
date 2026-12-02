@@ -16,7 +16,7 @@ wiki_categories:
 
 # 염료 (Dyes)
 
-**염료**는 게임 내의 여러 [장비](../equipment/equipment.md) 및 [의복](../equipment/armour/clothing.md) 아이템과 [조합](https://bg3.wiki/wiki/Combining)하여 그 기본 색상을 해당 염료의 색상으로 바꿀 수 있는 [소모품](../items/consumables/consumables.md)이다. 전체 염료 목록은 아래에 있다.
+**염료**는 게임 내의 여러 [장비](https://bg3.wiki/wiki/Equipment) 및 [의복](https://bg3.wiki/wiki/Clothing) 아이템과 [조합](combining.md)하여 그 기본 색상을 해당 염료의 색상으로 바꿀 수 있는 [소모품](https://bg3.wiki/wiki/Consumables)이다. 전체 염료 목록은 아래에 있다.
 
 ## 염색
 

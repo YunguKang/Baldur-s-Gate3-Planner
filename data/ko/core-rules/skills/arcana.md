@@ -15,9 +15,9 @@ wiki_categories:
 
 # 비전 (Arcana)
 
-**비전**은 [지능](../abilities/intelligence.md) 기반 [기술](https://bg3.wiki/wiki/Skill)이다.
+**비전**은 [지능](../abilities/intelligence.md) 기반 [기술](../abilities.md)이다.
 
-비전 마법과 위브에 대한 학문적 이해를 나타내지만, 주문을 시전하는 데 필요하지는 않다. 크리처의 지능 능력치가 높을수록 비전 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+비전 마법과 위브에 대한 학문적 이해를 나타내지만, 주문을 시전하는 데 필요하지는 않다. 크리처의 지능 능력치가 높을수록 비전 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 마법을 알아보십시오. 마법이 부여된 아이템과 상호작용하십시오. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-비전에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+비전에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 비전 숙련을 부여한다:
 
@@ -34,13 +34,13 @@ wiki_categories:
 다음 클래스는 레벨 1에서 비전을 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
-- [드루이드](https://bg3.wiki/wiki/Druid)
+- [드루이드](../../classes/druid.md)
 - [레인저](https://bg3.wiki/wiki/Ranger) - 선호하는 적 선택지 [장막의 수호자](https://bg3.wiki/wiki/Keeper_of_the_Veil) 또는 [마법사 파괴자](https://bg3.wiki/wiki/Mage_Breaker)를 통해
-- [소서러](https://bg3.wiki/wiki/Sorcerer)
-- [워락](https://bg3.wiki/wiki/Warlock)
-- [위저드](https://bg3.wiki/wiki/Wizard)
+- [소서러](../../classes/sorcerer.md)
+- [워락](../../classes/warlock.md)
+- [위저드](../../classes/wizard.md)
 
-[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 비전 숙련을 얻도록 선택할 수 있다. 비전을 선택하면 이 기술에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)를 얻어, 비전 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
+[지식](https://bg3.wiki/wiki/Knowledge_Domain) 권역 [클레릭](../../classes/cleric.md)은 레벨 1에서 [지식의 축복](https://bg3.wiki/wiki/Blessings_of_Knowledge)을 통해 비전 숙련을 얻도록 선택할 수 있다. 비전을 선택하면 이 기술에 [전문화](../proficiency.md)를 얻어, 비전 판정에 숙련 보너스의 *두 배*를 더할 수 있다.
 
 ## 용도
 

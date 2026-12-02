@@ -24,7 +24,7 @@ wiki_categories:
 
 ## 속성
 
-- 유형: [구름](https://bg3.wiki/wiki/Area#Cloud)
+- 유형: [구름](../areas.md)
 
 ## 상태: 실명
 
@@ -32,8 +32,8 @@ wiki_categories:
 
 지속 시간: 지면 효과 위에 있는 동안
 
-- [명중 굴림](https://bg3.wiki/wiki/Attack_Roll)에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 받는다. 공격과 주문의 사거리가 3 m (10 ft)로 줄어든다.
-- 실명 상태인 크리처에 대한 명중 굴림은 [이점](https://bg3.wiki/wiki/Advantage)을 받는다.
+- [명중 굴림](../attacks.md)에 [불리점](../advantage.md)을 받는다. 공격과 주문의 사거리가 3 m (10 ft)로 줄어든다.
+- 실명 상태인 크리처에 대한 명중 굴림은 [이점](../advantage.md)을 받는다.
 
 ## 생성
 
@@ -51,4 +51,4 @@ wiki_categories:
 - [비행 (다이어 레이븐 동료)](https://bg3.wiki/wiki/Fly_(Dire_Raven_Companion))
 - [먹물 얼룩](https://bg3.wiki/wiki/Inkblot)
 - [상실의 성역](https://bg3.wiki/wiki/Sanctuary_of_Loss)
-- [샤의 어둠](https://bg3.wiki/wiki/Shar%27s_Darkness)
+- [샤의 어둠](https://bg3.wiki/wiki/Shar's_Darkness)

@@ -15,9 +15,9 @@ wiki_categories:
 
 # 동물 조련 (Animal Handling)
 
-**동물 조련**은 [지혜](../abilities/wisdom.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**동물 조련**은 [지혜](../abilities/wisdom.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 지혜 능력치가 높을수록 동물을 다루기 위한 동물 조련 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 지혜 능력치가 높을수록 동물을 다루기 위한 동물 조련 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 동물에게 영향을 미치십시오. 모든 개를 쓰다듬으십시오. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-동물 조련에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+동물 조련에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **동물 조련** 숙련을 부여한다:
 
@@ -35,11 +35,11 @@ wiki_categories:
 
 - [바바리안](https://bg3.wiki/wiki/Barbarian)
 - [바드](https://bg3.wiki/wiki/Bard)
-- [드루이드](https://bg3.wiki/wiki/Druid)
+- [드루이드](../../classes/druid.md)
 - [파이터](https://bg3.wiki/wiki/Fighter)
 - [레인저](https://bg3.wiki/wiki/Ranger)
 
-[자연](https://bg3.wiki/wiki/Nature_Domain) 권역 [클레릭](https://bg3.wiki/wiki/Cleric)은 **동물 조련** 숙련을 부여하는 [자연의 복사](https://bg3.wiki/wiki/Acolyte_of_Nature)를 얻는다.
+[자연](https://bg3.wiki/wiki/Nature_Domain) 권역 [클레릭](../../classes/cleric.md)은 **동물 조련** 숙련을 부여하는 [자연의 복사](https://bg3.wiki/wiki/Acolyte_of_Nature)를 얻는다.
 
 ## 용도
 

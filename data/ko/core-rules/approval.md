@@ -18,11 +18,11 @@ wiki_categories:
 
 > [태도](attitude.md)와 혼동하지 말 것
 
-[*발더스 게이트 3*](https://bg3.wiki/wiki/Baldur's_Gate_3)에서 모든 [동료](../characters/companions.md)는 플레이어 캐릭터에 대한 호감도 수치를 가진다. 대화, 퀘스트, 전투 등에서 내린 특정 선택에 따라 **호감도**가 오르거나 **내려간다**.[1][2]
+[*발더스 게이트 3*](https://bg3.wiki/wiki/Baldur's_Gate_3)에서 모든 [동료](https://bg3.wiki/wiki/Companions)는 플레이어 캐릭터에 대한 호감도 수치를 가진다. 대화, 퀘스트, 전투 등에서 내린 특정 선택에 따라 **호감도**가 오르거나 **내려간다**.[1][2]
 
 이 시스템은 각 캐릭터의 개인 퀘스트와, 플레이어 캐릭터의 행동에 대한 반응에서 핵심적인 역할을 한다. 어떤 결과는 동료의 플레이어 캐릭터에 대한 호감도가 충분히 높아야만 일어난다.
 
-동료와의 대화는 플레이어 캐릭터에 대한 현재 호감도에 따라 달라지며, 동료를 [설득](skills/persuasion.md)하는 데 필요한 [난이도](dice-rolls.md)에도 영향을 줄 수 있다. 또한 동료마다 [로맨스](../world/romance.md)를 시작하거나 이어 가는 데 필요한 기준치가 다르다.
+동료와의 대화는 플레이어 캐릭터에 대한 현재 호감도에 따라 달라지며, 동료를 [설득](skills/persuasion.md)하는 데 필요한 [난이도](dice-rolls.md)에도 영향을 줄 수 있다. 또한 동료마다 [로맨스](https://bg3.wiki/wiki/Romance)를 시작하거나 이어 가는 데 필요한 기준치가 다르다.
 
 ## 개요
 
@@ -33,7 +33,7 @@ wiki_categories:
 호감도는 캐릭터 시트의 세 곳에서 볼 수 있다.
 
 - 요약 페이지 하단. 플레이어 캐릭터의 초상화가 올려진 색 막대로 표시된다.
-- 상세 보기 페이지 하단, [내성 굴림](https://bg3.wiki/wiki/Saving_Throw) 보너스와 [태그](tags.md) 사이. 여기에는 호감도의 실제 수치가 표시된다.
+- 상세 보기 페이지 하단, [내성 굴림](saving-throws.md) 보너스와 [태그](tags.md) 사이. 여기에는 호감도의 실제 수치가 표시된다.
 - 콘솔에서는 캐릭터 시트(R2)의 오른쪽 아래. *단, 현재 파티에 있는 캐릭터만 해당한다*. 콘솔에서는 실제 수치가 보이지 않는다.
 
 어느 곳에서든 호감도 수치 위에 커서를 올리면 아래 표와 같이 그 수치에 대한 짧은 설명이 표시된다.
@@ -96,12 +96,12 @@ wiki_categories:
 
 ## 같이 보기
 
-- [대화](../world/dialogue.md)
-- [로맨스](../world/romance.md)
+- [대화](https://bg3.wiki/wiki/Dialogue)
+- [로맨스](https://bg3.wiki/wiki/Romance)
 
 ## 비고 및 참고 자료
 
-1. ↑ 호감도는 일반적으로 해당 사건이 일어날 때 대상 동료가 플레이어 캐릭터와 얼마나 가까이 있는지에 따라 변한다. 사건이 일어날 때 동료가 플레이어 캐릭터에게서 충분히 멀리 있으면 호감도는 변하지 않는다. 동료의 [상태](conditions.md)는 상관없다. 예를 들어 [수면](../conditions/sleeping.md)이나 [사망](../conditions/dead.md) 상태는 호감도 변화에 영향을 주지 않는다. 다만 이런 변화를 일으키는 특정 대화가 일어나지 못하게는 한다.
+1. ↑ 호감도는 일반적으로 해당 사건이 일어날 때 대상 동료가 플레이어 캐릭터와 얼마나 가까이 있는지에 따라 변한다. 사건이 일어날 때 동료가 플레이어 캐릭터에게서 충분히 멀리 있으면 호감도는 변하지 않는다. 동료의 [상태](conditions.md)는 상관없다. 예를 들어 [수면](https://bg3.wiki/wiki/Sleeping)이나 [사망](https://bg3.wiki/wiki/Dead) 상태는 호감도 변화에 영향을 주지 않는다. 다만 이런 변화를 일으키는 특정 대화가 일어나지 못하게는 한다.
 2. ↑ 게임에는 호감도 변화가 *일어나야 할* 것으로 보이는데도 일어나지 않는 경우가 많다는 것이 잘 알려져 있다. 이 [Nexusmods 페이지](https://www.nexusmods.com/baldursgate3/mods/17297)가 문제를 설명하고 모드를 통한 해결책을 제공한다.
-3. ↑ 게임 후반에 파티에 합류하는 동료는 플레이어 캐릭터의 선택에 따라 호감도가 크게 변할 기회가 있기도 하다. 예를 들어 [2막](https://bg3.wiki/wiki/Act_Two)에서 땅의 [그림자 저주](https://bg3.wiki/wiki/Shadow_Curse)를 걷어낸 뒤 [타니엘](https://bg3.wiki/wiki/Thaniel)에게 친절하거나 너그럽게 대하면 그 대화 이벤트 하나만으로 [할신](https://bg3.wiki/wiki/Halsin/approval)의 호감도가 20 오른다.
+3. ↑ 게임 후반에 파티에 합류하는 동료는 플레이어 캐릭터의 선택에 따라 호감도가 크게 변할 기회가 있기도 하다. 예를 들어 [2막](https://bg3.wiki/wiki/Act_Two)에서 땅의 [그림자 저주](https://bg3.wiki/wiki/Shadow_Curse)를 걷어낸 뒤 [타니엘](https://bg3.wiki/wiki/Thaniel)에게 친절하거나 너그럽게 대하면 그 대화 이벤트 하나만으로 [할신](https://bg3.wiki/wiki/Halsin/Approval)의 호감도가 20 오른다.
 4. ↑ 동료의 호감도가 최대에 이른 뒤 호감도 상승 메시지를 계속 보는 유일한 ("바닐라") 방법은 [친구](https://bg3.wiki/wiki/Friends) 등으로 먼저 호감도를 최대치 아래로 낮추는 것이다. [모드](https://www.nexusmods.com/baldursgate3/mods/4675/)도 있다.

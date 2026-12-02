@@ -16,7 +16,7 @@ wiki_categories:
 
 # 매력 (Charisma)
 
-**매력**은 [능력치](https://bg3.wiki/wiki/Abilities)이며 [바드](https://bg3.wiki/wiki/Bard), [워락](https://bg3.wiki/wiki/Warlock), [소서러](https://bg3.wiki/wiki/Sorcerer)의 주 능력치이다. 매력은 관련 기술([기만](../skills/deception.md), [협박](../skills/intimidation.md), [공연](../skills/performance.md), [설득](../skills/persuasion.md))에 영향을 주고, 바드, [팔라딘](https://bg3.wiki/wiki/Paladin), 워락, 소서러의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 높아지고, [내성 굴림](https://bg3.wiki/wiki/Saving_throw)이 있는 주문의 [난이도](https://bg3.wiki/wiki/Dice_rolls#d20_rolls)가 오른다).
+**매력**은 [능력치](../abilities.md)이며 [바드](https://bg3.wiki/wiki/Bard), [워락](../../classes/warlock.md), [소서러](../../classes/sorcerer.md)의 주 능력치이다. 매력은 관련 기술([기만](../skills/deception.md), [협박](../skills/intimidation.md), [공연](../skills/performance.md), [설득](../skills/persuasion.md))에 영향을 주고, 바드, [팔라딘](https://bg3.wiki/wiki/Paladin), 워락, 소서러의 주문 시전을 향상시킨다(주문 명중 굴림으로 적을 맞힐 확률이 높아지고, [내성 굴림](../saving-throws.md)이 있는 주문의 [난이도](../dice-rolls.md)가 오른다).
 
 매력 *수정치*를 올리면 (설득 기술 보너스가 올라) 상인이 제시하는 가격도 좋아진다.
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 매력 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
 
 | 능력치 | 수정치 값 |  | 능력치 | 수정치 값 |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ wiki_categories:
 
 > “ 흠모하는 눈길, 아첨 섞인 웃음, 동의의 끄덕임이 늘 당신 곁을 따릅니다. 재빠른 말솜씨와 따뜻한 미소로 이루지 못할 것이 있을까요...? „
 
-— [내레이터](https://bg3.wiki/wiki/Narrator), [마법 거울](https://bg3.wiki/wiki/Magic_Mirror)에서 능력치 상승을 받은 뒤 매력의 미덕에 대하여
+— [내레이터](https://bg3.wiki/wiki/Credits/Cast), [마법 거울](https://bg3.wiki/wiki/Magic_Mirror)에서 능력치 상승을 받은 뒤 매력의 미덕에 대하여
 
 다음 아이템/사물은 소모/사용하여 매력에 영구 보너스를 얻을 수 있다:
 
@@ -54,8 +54,8 @@ wiki_categories:
 
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2, 또는 선택한 능력치 두 개에 +1, 최대 20까지
 - [배우](https://bg3.wiki/wiki/Feats): 매력 +1 (실제로는 20으로 제한되지 않는다. [버그](https://bg3.wiki/wiki/Actor#Bugs) 참조)
-- [공연가](https://bg3.wiki/wiki/Performer_(feat)): 매력 +1
-- [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치 하나에 +1
+- [공연가](https://bg3.wiki/wiki/Feats#Performer): 매력 +1
+- [회복력](https://bg3.wiki/wiki/Feats#Resilient): 선택한 능력치 하나에 +1
 
 ## 관련 아이템
 
@@ -82,12 +82,12 @@ wiki_categories:
 - [반짝이는 듯한 반지](https://bg3.wiki/wiki/Seemingly_Gleaming_Ring)
 - [폭군의 군화](https://bg3.wiki/wiki/Tyrannical_Jackboots), [번뜩임](https://bg3.wiki/wiki/Scintillating)을 통해
 
-다음 아이템은 매력 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 아이템은 매력 내성 굴림에 [이점](../advantage.md)을 부여한다:
 
 - [요정의 모습 목걸이](https://bg3.wiki/wiki/Fey_Semblance_Amulet), [요정의 모습](https://bg3.wiki/wiki/Semblance_of_Fey)을 통해
 - [아스트랄계의 은검](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane), [기스 태생의 초능력 저항](https://bg3.wiki/wiki/Githborn_Psionic_Resistance)을 통해 *(기스양키인 경우에만)*
 
-다음 아이템은 매력 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 부여한다:
+다음 아이템은 매력 내성 굴림에 [불리점](../advantage.md)을 부여한다:
 
 - [공명석](https://bg3.wiki/wiki/Resonance_Stone)
 

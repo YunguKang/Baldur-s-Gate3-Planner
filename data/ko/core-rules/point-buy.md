@@ -15,7 +15,7 @@ wiki_categories:
 
 # 포인트 구매 (Point Buy)
 
-**포인트 구매**는 발더스 게이트 3에서 [캐릭터 생성](../character-creation/character-creation.md) 중 캐릭터의 [캐릭터 생성](../character-creation/character-creation.md)을 정하는 방식이다.
+**포인트 구매**는 발더스 게이트 3에서 [캐릭터 생성](https://bg3.wiki/wiki/Character_creation) 중 캐릭터의 [캐릭터 생성](https://bg3.wiki/wiki/Character_creation)을 정하는 방식이다.
 
 능력치를 배분할 때 포인트 구매의 규칙은 다음과 같다.
 

@@ -17,7 +17,7 @@ wiki_categories:
 
 > 이 문서는 피해 유형에 관한 것이다. 다른 용법은 [사령 (동음이의)](https://bg3.wiki/wiki/Necrotic_(disambiguation)) 참고.
 
-**사령**는 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**사령**는 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 사령 피해의 모든 출처는 분류:사령 피해의 출처 참고.
 - 사령에 취약한 크리처는 분류:사령에 취약 참고.
@@ -98,18 +98,18 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 다음 무기는 일반 공격의 일부로 사령 피해를 준다.
 
-- [블랙가드의 검](https://bg3.wiki/wiki/Blackguard%27s_Sword)
+- [블랙가드의 검](https://bg3.wiki/wiki/Blackguard's_Sword)
 - [진홍빛 장난](https://bg3.wiki/wiki/Crimson_Mischief)
 - [샤의 단검](https://bg3.wiki/wiki/Dagger_of_Shar) - *접근 불가*
-- [결투가의 특권](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
-- [공허의 지팡이](https://bg3.wiki/wiki/Hollow%27s_Staff)
-- [로비아타의 채찍](https://bg3.wiki/wiki/Loviatar%27s_Scourge)
+- [결투가의 특권](https://bg3.wiki/wiki/Duellist's_Prerogative)
+- [공허의 지팡이](https://bg3.wiki/wiki/Hollow's_Staff)
+- [로비아타의 채찍](https://bg3.wiki/wiki/Loviatar's_Scourge)
 - [임시변통 활](https://bg3.wiki/wiki/Makeshift_Bow) - *접근 불가*
 - [머큘 신도의 채찍](https://bg3.wiki/wiki/Myrkulite_Scourge)
 - [맛있는 살점의 분쇄자](https://bg3.wiki/wiki/Render_of_Scrumptious_Flesh) - *획득 불가*
 - [샤의 의식 단검](https://bg3.wiki/wiki/Ritual_Dagger_of_Shar)
 - [그림자 전투 도끼](https://bg3.wiki/wiki/Shadow_Battleaxe) - *획득 불가*
-- [샤의 침](https://bg3.wiki/wiki/Shar%27s_Sting) - *획득 불가*
+- [샤의 침](https://bg3.wiki/wiki/Shar's_Sting) - *획득 불가*
 - [소중한 사령술의 지팡이](https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy)
 - [혼돈의 검](https://bg3.wiki/wiki/Sword_of_Chaos)
 - [철회의 횃불](https://bg3.wiki/wiki/Torch_of_Revocation)
@@ -119,8 +119,8 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 다음 장비는 착용자의 공격에 사령 피해를 더하거나 다른 방식으로 사령 피해를 준다.
 
 - [포자지기의 갑옷](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper): 사령 피해를 줄 때 +1 사령 피해를 준다.
-- [어둠의 심판관 사슬 갑옷](https://bg3.wiki/wiki/Dark_Justiciar_Mail): [가려짐](https://bg3.wiki/wiki/Obscured) 상태일 때, 근접 공격으로 착용자를 명중시킨 모든 크리처에게 1d4 사령 피해를 준다.
-- [어둠의 심판관 반판금 갑옷 (희귀)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)): [샤의 보호막](https://bg3.wiki/wiki/Shar%27s_Aegis)을 시전하면 공격자에게 1d4 사령 피해를 주는 [샤 신도의 응보](https://bg3.wiki/wiki/Sharran_Retribution_(condition))를 얻는다.
+- [어둠의 심판관 사슬 갑옷](https://bg3.wiki/wiki/Dark_Justiciar_Mail): [가려짐](../obscurity.md) 상태일 때, 근접 공격으로 착용자를 명중시킨 모든 크리처에게 1d4 사령 피해를 준다.
+- [어둠의 심판관 반판금 갑옷 (희귀)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)): [샤의 보호막](https://bg3.wiki/wiki/Shar's_Aegis)을 시전하면 공격자에게 1d4 사령 피해를 주는 [샤 신도의 응보](https://bg3.wiki/wiki/Sharran_Retribution_(condition))를 얻는다.
 - [어둠의 심판관 반판금 갑옷 (매우 희귀)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)): 어떤 방식으로든 [신앙의 방패](https://bg3.wiki/wiki/Shield_of_Faith_(condition))를 얻으면 공격자에게 1d4 사령 피해를 주는 [샤 신도의 응보](https://bg3.wiki/wiki/Sharran_Retribution_(condition))를 얻는다.
 - [어둠의 심판관 건틀릿 (고급)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon)): 무기 공격이 +1d4 사령 피해를 준다.
 - [어둠의 심판관 건틀릿 (희귀)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare)): 무기 공격이 +1d4 사령 피해를 준다.
@@ -136,4 +136,4 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 ## 상호작용
 
-- [보호의 판금 갑옷](https://bg3.wiki/wiki/Protective_Plate): 사령 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다.
+- [보호의 판금 갑옷](https://bg3.wiki/wiki/Protective_Plate): 사령 [저항](../resistances.md)을 얻는다.

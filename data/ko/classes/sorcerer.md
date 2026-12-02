@@ -15,7 +15,7 @@ wiki_categories:
 
 # 소서러 (Sorcerer)
 
-**소서러**는 [발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)의 캐릭터 [클래스](classes.md)이다.
+**소서러**는 [발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)의 캐릭터 [클래스](https://bg3.wiki/wiki/Classes)이다.
 
 > “ 소서러는 타고난 주문시전자로, 재능이나 혈통에서 비롯된 내재된 마법을 끌어낸다. „
 
@@ -34,22 +34,22 @@ wiki_categories:
 
 ## 클래스 성장
 
-| 레벨 | 숙련 보너스 | 특성 | [마술 점수](https://bg3.wiki/wiki/Sorcery_Point) | 습득한 소마법 | 습득한 주문 | 1레벨 | 2레벨 | 3레벨 | 4레벨 | 5레벨 | 6레벨 |
+| 레벨 | 숙련 보너스 | 특성 | [마술 점수](../core-rules/sorcery-point.md) | 습득한 소마법 | 습득한 주문 | 1레벨 | 2레벨 | 3레벨 | 4레벨 | 5레벨 | 6레벨 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1레벨 | +2 | 주문 시전, 하위 클래스 선택 | - | 4 | 2 | 2 | - | - | - | - | - |
 | 2레벨 | +2 | 변형 마법, [주문 슬롯 생성](https://bg3.wiki/wiki/Create_Spell_Slot), [마술 점수 생성](https://bg3.wiki/wiki/Create_Sorcery_Points) | 2 | 4 | 3 | 3 | - | - | - | - | - |
 | 3레벨 | +2 | 변형 마법 | 3 | 4 | 4 | 4 | 2 | - | - | - | - |
-| 4레벨 | +2 | [재주](../feats/feats.md) | 4 | 5 | 5 | 4 | 3 | - | - | - | - |
+| 4레벨 | +2 | [재주](https://bg3.wiki/wiki/Feats) | 4 | 5 | 5 | 4 | 3 | - | - | - | - |
 | 5레벨 | +3 | - | 5 | 5 | 6 | 4 | 3 | 2 | - | - | - |
 | 6레벨 | +3 | 하위 클래스 특성 | 6 | 5 | 7 | 4 | 3 | 3 | - | - | - |
 | 7레벨 | +3 | - | 7 | 5 | 8 | 4 | 3 | 3 | 1 | - | - |
-| 8레벨 | +3 | [재주](../feats/feats.md) | 8 | 5 | 9 | 4 | 3 | 3 | 2 | - | - |
+| 8레벨 | +3 | [재주](https://bg3.wiki/wiki/Feats) | 8 | 5 | 9 | 4 | 3 | 3 | 2 | - | - |
 | 9레벨 | +4 | - | 9 | 5 | 10 | 4 | 3 | 3 | 3 | 1 | - |
 | 10레벨 | +4 | 변형 마법 | 10 | 6 | 11 | 4 | 3 | 3 | 3 | 2 | - |
 | 11레벨 | +4 | 하위 클래스 특성 | 11 | 6 | 12 | 4 | 3 | 3 | 3 | 2 | 1 |
-| 12레벨 | +4 | [재주](../feats/feats.md) | 12 | 6 | 13 | 4 | 3 | 3 | 3 | 2 | 1 |
+| 12레벨 | +4 | [재주](https://bg3.wiki/wiki/Feats) | 12 | 6 | 13 | 4 | 3 | 3 | 3 | 2 | 1 |
 
-**참고:** [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)는 클래스 레벨이 아니라 [캐릭터 레벨](../core-rules/character-level.md)을 기준으로 한다. 편의상 표에 포함했다.
+**참고:** [숙련 보너스](../core-rules/proficiency.md)는 클래스 레벨이 아니라 [캐릭터 레벨](../core-rules/character-level.md)을 기준으로 한다. 편의상 표에 포함했다.
 
 ## 클래스 정보
 
@@ -63,7 +63,7 @@ wiki_categories:
   - [건강](../core-rules/abilities/constitution.md): 생명력과 [집중](../core-rules/concentration.md) 판정
   - [민첩](../core-rules/abilities/dexterity.md): [방어력](../core-rules/armour-class.md)
 - **주문 시전 능력치**: [매력](../core-rules/abilities/charisma.md)
-- **[습득한 주문](../spells/spells.md)**
+- **[습득한 주문](https://bg3.wiki/wiki/Spells)**
 
 > 소서러가 사용할 수 있는 주문 목록은 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells) 참고.
 
@@ -75,8 +75,8 @@ wiki_categories:
 - **장비 숙련**: [단검](https://bg3.wiki/wiki/Daggers), [육척봉](https://bg3.wiki/wiki/Quarterstaves), [라이트 크로스보우](https://bg3.wiki/wiki/Light_Crossbows)
 - **숙련 기술 (2개 선택)**
   - [비전](../core-rules/skills/arcana.md), [기만](../core-rules/skills/deception.md), [통찰](../core-rules/skills/insight.md), [협박](../core-rules/skills/intimidation.md), [설득](../core-rules/skills/persuasion.md), [종교](../core-rules/skills/religion.md)
-  - [숙련](../core-rules/proficiency.md)된 모든 [기술](../character-creation/character-creation.md)에 보너스를 받는다. 캐릭터 레벨 1에서 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)는 +2이다.
-- **시작 장비**: [육척봉](../equipment/weapons/quarterstaff.md), [소서러 로브](https://bg3.wiki/wiki/Sorcerer_Robe) (하위 클래스에 따라 변형이 다름), [단순한 장화](https://bg3.wiki/wiki/Simple_Boots)
+  - [숙련](../core-rules/proficiency.md)된 모든 [기술](https://bg3.wiki/wiki/Character_creation)에 보너스를 받는다. 캐릭터 레벨 1에서 [숙련 보너스](../core-rules/proficiency.md)는 +2이다.
+- **시작 장비**: [육척봉](https://bg3.wiki/wiki/Quarterstaff), [소서러 로브](https://bg3.wiki/wiki/Sorcerer_Robe) (하위 클래스에 따라 변형이 다름), [단순한 장화](https://bg3.wiki/wiki/Simple_Boots)
 
 ### 멀티클래스 숙련
 
@@ -116,19 +116,19 @@ wiki_categories:
 - [인간형 매혹](https://bg3.wiki/wiki/Charm_Person)
 - [색채 보주](https://bg3.wiki/wiki/Chromatic_Orb)
 - [색 분사](https://bg3.wiki/wiki/Colour_Spray)
-- [변장](../spells/level-1/disguise-self.md)
+- [변장](https://bg3.wiki/wiki/Disguise_Self)
 - [도약 강화](https://bg3.wiki/wiki/Enhance_Leap)
 - [신속한 후퇴](https://bg3.wiki/wiki/Expeditious_Retreat)
 - [거짓 생명](https://bg3.wiki/wiki/False_Life)
 - [깃털 낙하](https://bg3.wiki/wiki/Feather_Fall)
-- [안개구름](../spells/level-1/fog-cloud.md)
-- [얼음 칼](../spells/level-1/ice-knife.md)
+- [안개구름](https://bg3.wiki/wiki/Fog_Cloud)
+- [얼음 칼](https://bg3.wiki/wiki/Ice_Knife)
 - [마법사의 갑옷](https://bg3.wiki/wiki/Mage_Armour)
-- [마법 화살](../spells/level-1/magic-missile.md)
+- [마법 화살](https://bg3.wiki/wiki/Magic_Missile)
 - [질병 광선](https://bg3.wiki/wiki/Ray_of_Sickness)
 - [방패](https://bg3.wiki/wiki/Shield_(spell))
 - [수면](https://bg3.wiki/wiki/Sleep)
-- [천둥파](../spells/level-1/thunderwave.md)
+- [천둥파](https://bg3.wiki/wiki/Thunderwave)
 - [마녀의 화살](https://bg3.wiki/wiki/Witch_Bolt)
 
 #### 하위 클래스 선택
@@ -144,47 +144,47 @@ wiki_categories:
 - **주문 시전**: 1레벨 주문 슬롯 해금: 3 1레벨 주문 슬롯 한 개를 추가로 얻는다.
 
 - **습득한 주문: 3**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 2**
-  - 재충전: [긴 휴식](https://bg3.wiki/wiki/Long_rest)
-  - 마술 점수는 소서러의 타고난 힘이다. 이 점수를 사용해 [주문](../spells/spells.md)을 변형하거나 [주문 슬롯](../spells/spells.md)을 얻을 수 있다. 마술 점수 2점을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 2**
+  - 재충전: [긴 휴식](../core-rules/resting.md)
+  - 마술 점수는 소서러의 타고난 힘이다. 이 점수를 사용해 [주문](https://bg3.wiki/wiki/Spells)을 변형하거나 [주문 슬롯](https://bg3.wiki/wiki/Spells)을 얻을 수 있다. 마술 점수 2점을 얻는다.
 
-- **[주문 슬롯 생성](https://bg3.wiki/wiki/Create_Spell_Slot) (추가 행동 + 마술 점수 2)**: 마술 점수를 소모해 [주문 슬롯](../spells/spells.md)을 해금한다.
+- **[주문 슬롯 생성](https://bg3.wiki/wiki/Create_Spell_Slot) (추가 행동 + 마술 점수 2)**: 마술 점수를 소모해 [주문 슬롯](https://bg3.wiki/wiki/Spells)을 해금한다.
 
-- **[마술 점수 생성](https://bg3.wiki/wiki/Create_Sorcery_Points) (추가 행동 + 1레벨 주문 슬롯)**: [주문 슬롯](../spells/spells.md)을 소모해 마술 점수를 얻는다. 소모한 주문 슬롯의 레벨과 같은 수의 [마술 점수](https://bg3.wiki/wiki/Sorcery_Point)를 생성한다.
+- **[마술 점수 생성](https://bg3.wiki/wiki/Create_Sorcery_Points) (추가 행동 + 1레벨 주문 슬롯)**: [주문 슬롯](https://bg3.wiki/wiki/Spells)을 소모해 마술 점수를 얻는다. 소모한 주문 슬롯의 레벨과 같은 수의 [마술 점수](../core-rules/sorcery-point.md)를 생성한다.
 
 - **[변형 마법](https://bg3.wiki/wiki/Metamagic)**: 변형 마법 2개를 고른다:
 
-| 변형 마법 | [마술 점수](https://bg3.wiki/wiki/Sorcery_Point) | 효과 |
+| 변형 마법 | [마술 점수](../core-rules/sorcery-point.md) | 효과 |
 |---|---|---|
-| [신중한 주문](https://bg3.wiki/wiki/Metamagic:_Careful_Spell) | 1 | 아군은 [내성 굴림](https://bg3.wiki/wiki/Saving_Throws)이 필요한 주문에 대해 그 굴림에 자동으로 성공한다. |
+| [신중한 주문](https://bg3.wiki/wiki/Metamagic:_Careful_Spell) | 1 | 아군은 [내성 굴림](../core-rules/saving-throws.md)이 필요한 주문에 대해 그 굴림에 자동으로 성공한다. |
 | [원거리 주문](https://bg3.wiki/wiki/Metamagic:_Distant_Spell) | 1 | 주문의 사거리를 50% 늘린다. 근접 주문은 사거리: 9 m (30 ft)로 늘어난다. |
 | [연장 주문](https://bg3.wiki/wiki/Metamagic:_Extended_Spell) | 1 | 주문으로 생긴 [상태](../core-rules/conditions.md), 소환수, 지면 효과의 지속 시간을 두 배로 늘린다. |
 | [이중 주문](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell) | 주문 슬롯 레벨당 1 (소마법은 1) | 크리처 1체만 대상으로 하는 주문이 크리처 하나를 추가로 대상으로 삼을 수 있다. |
 
 ### 3레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 3**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 3**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 1레벨 주문 슬롯 해금: 4 1레벨 주문 슬롯 한 개를 추가로 얻는다. 2레벨 주문 슬롯 해금: 2 2레벨 주문 슬롯 두 개를 얻는다.
 
 - **습득한 주문: 4**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 - **[변형 마법](https://bg3.wiki/wiki/Metamagic)**: 변형 마법 1개를 추가로 고른다
 
-| 새 변형 마법 | [마술 점수](https://bg3.wiki/wiki/Sorcery_Point) | 효과 |
+| 새 변형 마법 | [마술 점수](../core-rules/sorcery-point.md) | 효과 |
 |---|---|---|
-| [강화 주문](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell) | 3 | [내성 굴림](https://bg3.wiki/wiki/Saving_Throws)이 필요한 주문의 대상은 첫 내성 굴림에 [불리점](../core-rules/advantage.md)을 받는다. |
+| [강화 주문](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell) | 3 | [내성 굴림](../core-rules/saving-throws.md)이 필요한 주문의 대상은 첫 내성 굴림에 [불리점](../core-rules/advantage.md)을 받는다. |
 | [신속 주문](https://bg3.wiki/wiki/Metamagic:_Quickened_Spell) | 3 | [행동](../core-rules/resources.md)이 필요한 주문을 대신 [추가 행동](../core-rules/resources.md)으로 시전한다. |
-| [은밀한 주문](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell) | 1 | [침묵](../conditions/silenced.md) 상태에서도 주문을 시전할 수 있다. |
+| [은밀한 주문](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell) | 1 | [침묵](https://bg3.wiki/wiki/Silenced) 상태에서도 주문을 시전할 수 있다. |
 
 #### 하위 클래스 특성
 
 | [용의 혈통](https://bg3.wiki/wiki/Draconic_Bloodline) | [그림자 마법](https://bg3.wiki/wiki/Shadow_Magic) | [폭풍 술법](https://bg3.wiki/wiki/Storm_Sorcery) | [야생 마법](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) |
 |---|---|---|---|
-| (없음) | 무료 주문 2개를 얻는다: • [어둠](../spells/level-2/darkness.md)<br>• [어둠의 눈: 어둠](https://bg3.wiki/wiki/Eyes_of_the_Dark:_Darkness) | (없음) | (없음) |
+| (없음) | 무료 주문 2개를 얻는다: • [어둠](https://bg3.wiki/wiki/Darkness)<br>• [어둠의 눈: 어둠](https://bg3.wiki/wiki/Eyes_of_the_Dark:_Darkness) | (없음) | (없음) |
 
 - **새로 사용 가능한 2레벨 주문**
 
@@ -192,7 +192,7 @@ wiki_categories:
 - [흐려짐](https://bg3.wiki/wiki/Blur)
 - [단검 구름](https://bg3.wiki/wiki/Cloud_of_Daggers)
 - [광기의 왕관](https://bg3.wiki/wiki/Crown_of_Madness)
-- [어둠](../spells/level-2/darkness.md)
+- [어둠](https://bg3.wiki/wiki/Darkness)
 - [암시야](https://bg3.wiki/wiki/Darkvision_(spell))
 - [생각 탐지](https://bg3.wiki/wiki/Detect_Thoughts)
 - [능력 강화](https://bg3.wiki/wiki/Enhance_Ability)
@@ -212,23 +212,23 @@ wiki_categories:
 
 ### 4레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 4**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 4**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 2레벨 주문 슬롯 해금: 3 2레벨 주문 슬롯 한 개를 추가로 얻는다. 습득한 소마법: 5 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 소마법 1개를 추가로 고른다.
 
 - **습득한 주문: 5**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
-- [재주](../feats/feats.md)를 고른다.
+- [재주](https://bg3.wiki/wiki/Feats)를 고른다.
 
 ### 5레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 5**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 5**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 3레벨 주문 슬롯 해금: 2 3레벨 주문 슬롯 두 개를 얻는다.
 
 - **습득한 주문: 6**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 - **새로 사용 가능한 3레벨 주문**
 
@@ -236,10 +236,10 @@ wiki_categories:
 - [주문 반격](https://bg3.wiki/wiki/Counterspell)
 - [태양광](https://bg3.wiki/wiki/Daylight)
 - [공포](https://bg3.wiki/wiki/Fear)
-- [화염구](../spells/level-3/fireball.md)
+- [화염구](https://bg3.wiki/wiki/Fireball)
 - [기체 형상](https://bg3.wiki/wiki/Gaseous_Form)
 - [비행 부여](https://bg3.wiki/wiki/Grant_Flight)
-- [가속](../spells/level-3/haste.md)
+- [가속](https://bg3.wiki/wiki/Haste)
 - [최면 문양](https://bg3.wiki/wiki/Hypnotic_Pattern)
 - [번개 줄기](https://bg3.wiki/wiki/Lightning_Bolt)
 - [에너지로부터의 보호](https://bg3.wiki/wiki/Protection_from_Energy)
@@ -249,27 +249,27 @@ wiki_categories:
 
 ### 6레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 6**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 6**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 3레벨 주문 슬롯 해금: 3 3레벨 주문 슬롯 한 개를 추가로 얻는다.
 
 - **습득한 주문: 7**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 #### 하위 클래스 특성
 
 | [용의 혈통](https://bg3.wiki/wiki/Draconic_Bloodline) | [그림자 마법](https://bg3.wiki/wiki/Shadow_Magic) | [폭풍 술법](https://bg3.wiki/wiki/Storm_Sorcery) | [야생 마법](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) |
 |---|---|---|---|
-| • [원소 친화: 피해](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)<br>• [원소 친화: 저항](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance) | [흉조의 사냥개](https://bg3.wiki/wiki/Hound_of_Ill_Omen) | • [폭풍의 심장: 번개](https://bg3.wiki/wiki/Heart_of_the_Storm:_Lightning)<br>• [폭풍의 심장: 천둥](https://bg3.wiki/wiki/Heart_of_the_Storm:_Thunder)<br>• [폭풍의 심장: 저항](https://bg3.wiki/wiki/Heart_of_the_Storm:_Resistance) 다음 **폭풍 주문**을 배운다 • [번개 소환](https://bg3.wiki/wiki/Call_Lightning)<br>• [진눈깨비 폭풍](https://bg3.wiki/wiki/Sleet_Storm)<br>• [천둥파](../spells/level-1/thunderwave.md)<br>• [돌풍](https://bg3.wiki/wiki/Gust_of_Wind)<br>• [물 생성 또는 파괴](https://bg3.wiki/wiki/Create_or_Destroy_Water) | [행운 비틀기](https://bg3.wiki/wiki/Bend_Luck) |
+| • [원소 친화: 피해](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)<br>• [원소 친화: 저항](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance) | [흉조의 사냥개](https://bg3.wiki/wiki/Hound_of_Ill_Omen) | • [폭풍의 심장: 번개](https://bg3.wiki/wiki/Heart_of_the_Storm:_Lightning)<br>• [폭풍의 심장: 천둥](https://bg3.wiki/wiki/Heart_of_the_Storm:_Thunder)<br>• [폭풍의 심장: 저항](https://bg3.wiki/wiki/Heart_of_the_Storm:_Resistance) 다음 **폭풍 주문**을 배운다 • [번개 소환](https://bg3.wiki/wiki/Call_Lightning)<br>• [진눈깨비 폭풍](https://bg3.wiki/wiki/Sleet_Storm)<br>• [천둥파](https://bg3.wiki/wiki/Thunderwave)<br>• [돌풍](https://bg3.wiki/wiki/Gust_of_Wind)<br>• [물 생성 또는 파괴](https://bg3.wiki/wiki/Create_or_Destroy_Water) | [행운 비틀기](https://bg3.wiki/wiki/Bend_Luck) |
 
 ### 7레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 7**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 7**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 4레벨 주문 슬롯 해금: 1 4레벨 주문 슬롯 한 개를 얻는다.
 
 - **습득한 주문: 8**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 - **새로 사용 가능한 4레벨 주문**
 
@@ -286,23 +286,23 @@ wiki_categories:
 
 ### 8레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 8**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 8**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 4레벨 주문 슬롯 해금: 2 4레벨 주문 슬롯 한 개를 얻는다.
 
 - **습득한 주문: 9**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
-- [재주](../feats/feats.md)를 고른다.
+- [재주](https://bg3.wiki/wiki/Feats)를 고른다.
 
 ### 9레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 9**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 9**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 4레벨 주문 슬롯 해금: 3 4레벨 주문 슬롯 한 개를 얻는다. 5레벨 주문 슬롯 해금: 1 5레벨 주문 슬롯 한 개를 얻는다.
 
 - **습득한 주문: 10**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 - **새로 사용 가능한 5레벨 주문**
 
@@ -317,23 +317,23 @@ wiki_categories:
 
 ### 10레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 10**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 10**: 마술 점수 +1을 얻는다.
 
 - **[변형 마법](https://bg3.wiki/wiki/Metamagic)**: 변형 마법 1개를 추가로 고른다
 
 - **주문 시전**: 5레벨 주문 슬롯 해금: 2 5레벨 주문 슬롯 한 개를 얻는다. 습득한 소마법: 6 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 소마법 1개를 추가로 고른다.
 
 - **습득한 주문: 11**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 ### 11레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 11**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 11**: 마술 점수 +1을 얻는다.
 
 - **주문 시전**: 6레벨 주문 슬롯 해금: 1 6레벨 주문 슬롯 한 개를 얻는다.
 
 - **습득한 주문: 12**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 - **새로 사용 가능한 6레벨 주문**
 
@@ -353,12 +353,12 @@ wiki_categories:
 
 ### 12레벨
 
-- **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point): 12**: 마술 점수 +1을 얻는다.
+- **[마술 점수](../core-rules/sorcery-point.md): 12**: 마술 점수 +1을 얻는다.
 
-- [재주](../feats/feats.md)를 고른다.
+- [재주](https://bg3.wiki/wiki/Feats)를 고른다.
 
 - **습득한 주문: 13**: [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)에서 주문 1개를 추가로 고른다.
-- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spell) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
+- **주문 교체 *(선택)***: 습득한 [주문](https://bg3.wiki/wiki/Spells) 1개를 골라 [소서러 주문 목록](https://bg3.wiki/wiki/List_of_Sorcerer_spells)의 다른 주문으로 교체한다.
 
 ## 주요 소서러
 

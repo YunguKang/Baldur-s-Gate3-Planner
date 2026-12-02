@@ -16,7 +16,7 @@ wiki_categories:
 
 # 굴 구멍 (Burrow Hole)
 
-> 함께 보기: [바위 틈](https://bg3.wiki/wiki/Rocky_Crevice)
+> 함께 보기: [바위 틈](rocky-crevice.md)
 
 ## 굴 구멍
 

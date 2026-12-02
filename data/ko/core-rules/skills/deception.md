@@ -15,9 +15,9 @@ wiki_categories:
 
 # 기만 (Deception)
 
-**기만**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**기만**은 [매력](../abilities/charisma.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 매력 능력치가 높을수록 대화에서 상대를 속이기 위한 기만 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 매력 능력치가 높을수록 대화에서 상대를 속이기 위한 기만 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 거짓말하고 속이십시오. 진실을 조작하십시오. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-기만에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+기만에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **기만** 숙련을 부여한다:
 
@@ -36,14 +36,14 @@ wiki_categories:
 
 - [바드](https://bg3.wiki/wiki/Bard)
 - [로그](https://bg3.wiki/wiki/Rogue)
-- [소서러](https://bg3.wiki/wiki/Sorcerer)
-- [워락](https://bg3.wiki/wiki/Warlock)
+- [소서러](../../classes/sorcerer.md)
+- [워락](../../classes/warlock.md)
 
-[현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence) 섬뜩한 영창을 선택한 [워락](https://bg3.wiki/wiki/Warlock)은 **기만**과 [설득](persuasion.md)에 숙련을 얻는다.
+[현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence) 섬뜩한 영창을 선택한 [워락](../../classes/warlock.md)은 **기만**과 [설득](persuasion.md)에 숙련을 얻는다.
 
-**배우** [재주](https://bg3.wiki/wiki/Feats)를 선택한 캐릭터는 **기만**과 [공연](performance.md)에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(와 숙련)를 얻는다.
+**배우** [재주](https://bg3.wiki/wiki/Feats)를 선택한 캐릭터는 **기만**과 [공연](performance.md)에 [전문화](../proficiency.md)(와 숙련)를 얻는다.
 
-[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), 기만 또는 [협박](intimidation.md) [판정](https://bg3.wiki/wiki/Abilities)에 전문화(와 숙련)를 얻는다.
+[일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) [일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 선택한 캐릭터는 [설득](persuasion.md), 기만 또는 [협박](intimidation.md) [판정](../abilities.md)에 전문화(와 숙련)를 얻는다.
 
 ## 용도
 

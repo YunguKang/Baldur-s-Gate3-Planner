@@ -16,7 +16,7 @@ wiki_categories:
 
 # 독 구름 (Poison Cloud)
 
-**독 구름**은 그 안을 지나가는 이들에게 디버프를 거는 [구름](https://bg3.wiki/wiki/Cloud)이다. 구름 안에 있는 캐릭터는 턴마다 [건강](https://bg3.wiki/wiki/Constitution) [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)을 해야 하며, 실패하면 [중독](https://bg3.wiki/wiki/Poisoned) 상태가 된다. 구름 자체는 피해를 주지 않는다.
+**독 구름**은 그 안을 지나가는 이들에게 디버프를 거는 [구름](https://bg3.wiki/wiki/Cloud)이다. 구름 안에 있는 캐릭터는 턴마다 [건강](../abilities/constitution.md) [내성 굴림](../saving-throws.md)을 해야 하며, 실패하면 [중독](https://bg3.wiki/wiki/Poisoned) 상태가 된다. 구름 자체는 피해를 주지 않는다.
 
 ## 설명
 
@@ -24,7 +24,7 @@ wiki_categories:
 
 ## 속성
 
-- 유형: [구름](https://bg3.wiki/wiki/Area#Cloud)
+- 유형: [구름](../areas.md)
 
 ## 상태: 중독
 
@@ -32,9 +32,9 @@ wiki_categories:
 
 지속 시간: 1턴
 
-[건강](https://bg3.wiki/wiki/Constitution) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 11)
+[건강](../abilities/constitution.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 11)
 
-- [명중 굴림](https://bg3.wiki/wiki/Attack_Roll)과 [능력 판정](https://bg3.wiki/wiki/Checks)에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 받는다.
+- [명중 굴림](../attacks.md)과 [능력 판정](../abilities.md)에 [불리점](../advantage.md)을 받는다.
 
 ## 생성
 
@@ -60,4 +60,4 @@ wiki_categories:
 - 난이도는 출처에 따라 달라진다:
   - [기본 독](https://bg3.wiki/wiki/Basic_Poison)의 경우 11이다.
   - [독성 점액 폭탄](https://bg3.wiki/wiki/Poisonous_Slime_Bomb)의 경우 플레이어 캐릭터의 난이도다.
-  - 구름을 [캐릭터](https://bg3.wiki/wiki/NPC)가 생성한 경우, [중독](https://bg3.wiki/wiki/Poisoned)에 대한 내성 굴림 [난이도](https://bg3.wiki/wiki/DC)는 8 + 생성자의 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus) + [주문 시전 수정치](https://bg3.wiki/wiki/Spellcasting_Modifier)가 된다.[*확인 필요*]
+  - 구름을 [캐릭터](../non-player-characters.md)가 생성한 경우, [중독](https://bg3.wiki/wiki/Poisoned)에 대한 내성 굴림 [난이도](../dice-rolls.md)는 8 + 생성자의 [숙련 보너스](../proficiency.md) + [주문 시전 수정치](https://bg3.wiki/wiki/Spells#Spellcasting_ability)가 된다.[*확인 필요*]

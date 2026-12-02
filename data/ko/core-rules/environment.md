@@ -27,7 +27,7 @@ wiki_categories:
 
 > 주요 문서: [구름](surfaces/clouds.md)
 
-구름은 바닥을 대체하는 것이 아니라 지형 위의 공중 공간을 차지한다. 구름은 그 부피 안을 지나는 크리처에게 영향을 주어 은폐를 제공하거나, 상태를 적용하거나, 시야를 막거나, 지속적인 범위 피해를 입힌다. 예로는 [안개구름](../spells/level-1/fog-cloud.md)과 [죽음의 구름](https://bg3.wiki/wiki/Cloudkill)이 있다.
+구름은 바닥을 대체하는 것이 아니라 지형 위의 공중 공간을 차지한다. 구름은 그 부피 안을 지나는 크리처에게 영향을 주어 은폐를 제공하거나, 상태를 적용하거나, 시야를 막거나, 지속적인 범위 피해를 입힌다. 예로는 [안개구름](https://bg3.wiki/wiki/Fog_Cloud)과 [죽음의 구름](https://bg3.wiki/wiki/Cloudkill)이 있다.
 
 ## 암시야
 
@@ -37,7 +37,7 @@ wiki_categories:
 
 ## 험지
 
-> 주요 문서: [험지](../conditions/difficult-terrain.md)
+> 주요 문서: [험지](https://bg3.wiki/wiki/Difficult_Terrain)
 
 험지는 구역을 지나는 데 필요한 이동 속도 소모를 두 배로 늘린다. 자연적인 환경 요소, 마법 효과, 또는 얼음이나 진흙 같은 특정 지면 효과에서 비롯될 수 있다.
 
@@ -45,13 +45,13 @@ wiki_categories:
 
 > 주요 문서: [고지대 규칙](high-ground-rules.md)
 
-지형의 높이는 전투 위치 선정에 영향을 준다. 고지대에서 공격하면 명중 굴림에 보너스를 받고 일부 능력의 유효 사거리가 늘어나며, 저지대에서는 페널티가 적용된다. 높은 지형에서 떨어지면 낙하 피해를 입고 [넘어짐](../conditions/prone.md) 상태가 될 수 있다.
+지형의 높이는 전투 위치 선정에 영향을 준다. 고지대에서 공격하면 명중 굴림에 보너스를 받고 일부 능력의 유효 사거리가 늘어나며, 저지대에서는 페널티가 적용된다. 높은 지형에서 떨어지면 낙하 피해를 입고 [넘어짐](https://bg3.wiki/wiki/Prone) 상태가 될 수 있다.
 
 ## 가려짐
 
 > 주요 문서: [가려짐](obscurity.md)
 
-가려짐은 어둠, 안개, 짙은 연기 같은 환경 요인이 시야를 방해할 때 발생한다. [암시야](../features/passive/darkvision.md) 같은 관찰자의 감각에 따라, 가려짐은 시야를 저해하거나, 명중 굴림에 이점 또는 불리점을 주거나, 대상 지정 자체를 막을 수 있다.
+가려짐은 어둠, 안개, 짙은 연기 같은 환경 요인이 시야를 방해할 때 발생한다. [암시야](https://bg3.wiki/wiki/Darkvision) 같은 관찰자의 감각에 따라, 가려짐은 시야를 저해하거나, 명중 굴림에 이점 또는 불리점을 주거나, 대상 지정 자체를 막을 수 있다.
 
 ## 시야
 
@@ -75,7 +75,7 @@ wiki_categories:
 
 환경 시스템은 자주 겹쳐서 전장을 바꾼다. 한 위치에 위험한 지면 효과, 시야를 가리는 구름, 험지가 동시에 있을 수 있다. 또한 지면 효과와 구름은 원소 피해 유형과 동적으로 상호작용한다.
 
-- *연쇄 반응:* [기름칠](https://bg3.wiki/wiki/Grease_(surface))이나 [기름](https://bg3.wiki/wiki/Oil) 지면 효과에 [화염](../unsorted/fire.md) 피해를 가하면 불이 붙어 [화염](https://bg3.wiki/wiki/Fire_(surface))이 되고, [물](https://bg3.wiki/wiki/Water_(surface))에 [냉기](../unsorted/cold.md) 피해를 가하면 얼어서 [얼음](https://bg3.wiki/wiki/Ice)이 된다.
+- *연쇄 반응:* [기름칠](surfaces/grease-surface.md)이나 [기름](https://bg3.wiki/wiki/Oil) 지면 효과에 [화염](../unsorted/fire.md) 피해를 가하면 불이 붙어 [화염](surfaces/fire-surface.md)이 되고, [물](surfaces/water-surface.md)에 [냉기](../unsorted/cold.md) 피해를 가하면 얼어서 [얼음](surfaces/ice.md)이 된다.
 - *전술적 통제:* 구름으로 시야를 제한하면 원거리 전투원을 근접 거리로 끌어들일 수 있고, 험지에 위험한 지면 효과를 겹치면 적이 효과적으로 거리를 좁히지 못한다.
 
 환경을 효과적으로 활용하는 것은 전투 전과 전투 중 모두 매우 중요하다. 크리처의 이동을 통제하고, 시야를 제한하고, 위험 요소를 관리하면 직접 피해를 주는 것만큼, 어쩌면 그 이상으로 가치 있는 전술적 우위를 얻을 수 있다.

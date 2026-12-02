@@ -23,9 +23,9 @@ wiki_categories:
 
 ## 메커니즘
 
-주문 공격을 포함하여 명중 굴림을 사용하는 능력은 모두 치명타를 낼 수 있다. 피해를 위해 굴리는 주사위는 [강타](https://bg3.wiki/wiki/Divine_Smite)나 [전투 기법](../classes/subclasses/battle-master.md)에서 오는 추가 주사위를 포함하여 모두 두 번 굴린다. [참격 곡예](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged))나 [작열 광선](https://bg3.wiki/wiki/Scorching_Ray)처럼 명중 굴림이 여러 번인 능력은 치명타가 여러 번 날 수 있으며, 각 공격은 서로 독립적으로 굴린다.
+주문 공격을 포함하여 명중 굴림을 사용하는 능력은 모두 치명타를 낼 수 있다. 피해를 위해 굴리는 주사위는 [강타](https://bg3.wiki/wiki/Divine_Smite)나 [전투 기법](https://bg3.wiki/wiki/Battle_Master)에서 오는 추가 주사위를 포함하여 모두 두 번 굴린다. [참격 곡예](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged))나 [작열 광선](https://bg3.wiki/wiki/Scorching_Ray)처럼 명중 굴림이 여러 번인 능력은 치명타가 여러 번 날 수 있으며, 각 공격은 서로 독립적으로 굴린다.
 
-피해에 대한 고정 수정치와 보너스는 두 배가 되지 않으며, 해당 [능력치 수정치](abilities.md)와 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)도 마찬가지다. [패밀리어](../spells/level-1/find-familiar.md)처럼 주사위 굴림이 아닌 고정된 양의 피해를 주는 공격은 치명타가 날 수는 있지만 그때 추가 피해를 주지는 않는다.
+피해에 대한 고정 수정치와 보너스는 두 배가 되지 않으며, 해당 [능력치 수정치](abilities.md)와 [숙련 보너스](proficiency.md)도 마찬가지다. [패밀리어](https://bg3.wiki/wiki/Find_Familiar)처럼 주사위 굴림이 아닌 고정된 양의 피해를 주는 공격은 치명타가 날 수는 있지만 그때 추가 피해를 주지는 않는다.
 
 ## 치명타 기준값 낮추기
 
@@ -43,17 +43,17 @@ wiki_categories:
 
 #### 망토
 
-- [그림자 학살자 망토](https://bg3.wiki/wiki/Shade-Slayer_Cloak) → [은신 치명타](https://bg3.wiki/wiki/Stealthy_Critical) *([숨기](../features/actions/hide.md) 중인 동안)*
+- [그림자 학살자 망토](https://bg3.wiki/wiki/Shade-Slayer_Cloak) → [은신 치명타](https://bg3.wiki/wiki/Stealthy_Critical) *([숨기](https://bg3.wiki/wiki/Hide) 중인 동안)*
 
 #### 갑옷과 머리 장비
 
-- [은밀한 두건](https://bg3.wiki/wiki/Covert_Cowl) → [은밀한 치명타](https://bg3.wiki/wiki/Covert_Critical) *([가려짐](https://bg3.wiki/wiki/Obscured) 상태인 동안)*
-- [어둠의 심판관 투구](https://bg3.wiki/wiki/Dark_Justiciar_Helmet) → [은밀한 치명타](https://bg3.wiki/wiki/Covert_Critical) *([가려짐](https://bg3.wiki/wiki/Obscured) 상태인 동안)*
+- [은밀한 두건](https://bg3.wiki/wiki/Covert_Cowl) → [은밀한 치명타](https://bg3.wiki/wiki/Covert_Critical) *([가려짐](obscurity.md) 상태인 동안)*
+- [어둠의 심판관 투구](https://bg3.wiki/wiki/Dark_Justiciar_Helmet) → [은밀한 치명타](https://bg3.wiki/wiki/Covert_Critical) *([가려짐](obscurity.md) 상태인 동안)*
 - [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) → [죽음의 인도자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)
 
 ### 상태
 
-- [더없이 피비린내 나는 유산](https://bg3.wiki/wiki/A_Most_Bloody_Inheritance) - 치명타 기준값이 2 낮아지며, [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge) 오리진만 얻을 수 있다.
+- [더없이 피비린내 나는 유산](https://bg3.wiki/wiki/A_Most_Bloody_Inheritance) - 치명타 기준값이 2 낮아지며, [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) 오리진만 얻을 수 있다.
 
 ### 소모품
 
@@ -61,9 +61,9 @@ wiki_categories:
 
 ### 클래스 특성
 
-- [향상된 치명타](https://bg3.wiki/wiki/Improved_Critical_Hit) - [챔피언](https://bg3.wiki/wiki/Champion) [파이터](../classes/fighter.md) 하위 클래스의 레벨 3 지속 효과.
-- [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse_(condition)) - 치명타 기준값을 1 낮춘다. [헥스블레이드](https://bg3.wiki/wiki/Hexblade)의 레벨 1 특성 두 가지로 적용할 수 있다:
-  - [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse) - [추가 행동](resources.md)으로 [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse_(condition))를 10턴 동안 직접 적용한다 (재충전: [짧은 휴식](https://bg3.wiki/wiki/Short_rest))
+- [향상된 치명타](https://bg3.wiki/wiki/Improved_Critical_Hit) - [챔피언](https://bg3.wiki/wiki/Champion) [파이터](https://bg3.wiki/wiki/Fighter) 하위 클래스의 레벨 3 지속 효과.
+- [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse_(condition)) - 치명타 기준값을 1 낮춘다. [헥스블레이드](https://bg3.wiki/wiki/The_Hexblade)의 레벨 1 특성 두 가지로 적용할 수 있다:
+  - [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse) - [추가 행동](resources.md)으로 [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse_(condition))를 10턴 동안 직접 적용한다 (재충전: [짧은 휴식](resting.md))
   - [주술 무기 결속](https://bg3.wiki/wiki/Bind_Hexed_Weapon) - [주술 무기](https://bg3.wiki/wiki/Hexed_Weapon)로 공격을 명중시키면 20% 확률로 [헥스블레이드의 저주](https://bg3.wiki/wiki/Hexblade's_Curse_(condition))를 10턴 동안 적용한다.
 
 ### 재주
@@ -96,8 +96,8 @@ wiki_categories:
 
 #### 지속 효과
 
-- [잔혹한 치명타](https://bg3.wiki/wiki/Brutal_Critical)와 [맹렬한 공격](https://bg3.wiki/wiki/Savage_Attacks)은 공격의 피해에 피해 주사위 하나를 더한다. 즉 1d10 [타격](https://bg3.wiki/wiki/Bludgeoning)을 주는 공격은 치명타 시 2d10 + 1d10 [타격](https://bg3.wiki/wiki/Bludgeoning)을 준다. 전투 기법에서 오는 것 같은 추가 피해 주사위는 이 가산 보너스의 대상이 아니며, [신성한 강타](https://bg3.wiki/wiki/Divine_Smite)만 예외다.
-- [대형 무기 전투](../features/passive/great-weapon-fighting.md)는 양손 근접 무기의 피해 주사위에서 1이나 2가 나오면 다시 굴린다.
+- [잔혹한 치명타](https://bg3.wiki/wiki/Brutal_Critical)와 [맹렬한 공격](https://bg3.wiki/wiki/Savage_Attacks)은 공격의 피해에 피해 주사위 하나를 더한다. 즉 1d10 [타격](damage-types/bludgeoning.md)을 주는 공격은 치명타 시 2d10 + 1d10 [타격](damage-types/bludgeoning.md)을 준다. 전투 기법에서 오는 것 같은 추가 피해 주사위는 이 가산 보너스의 대상이 아니며, [신성한 강타](https://bg3.wiki/wiki/Divine_Smite)만 예외다.
+- [대형 무기 전투](https://bg3.wiki/wiki/Great_Weapon_Fighting)는 양손 근접 무기의 피해 주사위에서 1이나 2가 나오면 다시 굴린다.
 - [대형 무기의 달인: 추가 공격](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)은 치명타 뒤에 추가 행동으로 공격할 수 있게 한다.
 - [필멸의 경고](https://bg3.wiki/wiki/Mortal_Reminder)는 치명타 시 적에게 공포를 줄 수 있다.
 - [맹렬한 공격자](https://bg3.wiki/wiki/Savage_Attacker)는 모든 피해 주사위를 두 번 다시 굴린다.
@@ -110,11 +110,11 @@ wiki_categories:
 
 - [역병을 부르는 자](https://bg3.wiki/wiki/Blightbringer)는 치명타 시 [감속](https://bg3.wiki/wiki/Slowed)을 부여한다.
 - [광대 망치](https://bg3.wiki/wiki/Clown_Hammer)는 치명타 시 대상과 사용자 모두에게 [끔찍한 웃음](https://bg3.wiki/wiki/Hideous_Laughter)을 부여한다.
-- [분화구 살점 장갑](https://bg3.wiki/wiki/Craterflesh_Gloves)은 치명타에 1d6 [역장](https://bg3.wiki/wiki/Force)을 더하며, 추가 피해 주사위를 더하는 것이므로 이 주사위도 두 배가 된다.
+- [분화구 살점 장갑](https://bg3.wiki/wiki/Craterflesh_Gloves)은 치명타에 1d6 [역장](damage-types/force.md)을 더하며, 추가 피해 주사위를 더하는 것이므로 이 주사위도 두 배가 된다.
 - [돌로르 아마루스](https://bg3.wiki/wiki/Dolor_Amarus)는 치명타에 고정 피해 7을 더한다.
 - [완고한 전쟁 망치](https://bg3.wiki/wiki/Intransigent_Warhammer)는 치명타 시 반경 안의 크리처를 넘어뜨린다.
 - [주문 도둑](https://bg3.wiki/wiki/Spellthief)은 치명타 시 레벨 1 주문 슬롯 하나를 회복시킨다.
-- [생명력 강탈의 검](https://bg3.wiki/wiki/Sword_of_Life_Stealing)은 치명타에 고정 피해를 더하고 [임시 생명력](https://bg3.wiki/wiki/Temporary_Hit_Points)을 준다.
+- [생명력 강탈의 검](https://bg3.wiki/wiki/Sword_of_Life_Stealing)은 치명타에 고정 피해를 더하고 [임시 생명력](hit-points.md)을 준다.
 - [흉포한 전투 도끼](https://bg3.wiki/wiki/Vicious_Battleaxe)는 치명타에 고정 피해 7을 더한다.
 - [흉포한 단궁](https://bg3.wiki/wiki/Vicious_Shortbow)은 치명타에 고정 피해 7을 더한다.
 
@@ -122,22 +122,22 @@ wiki_categories:
 
 치명타를 확정하는 방법도 몇 가지 있다.
 
-- [기습당함](../conditions/surprised.md) 상태인 크리처에 대한 [암살: 매복](https://bg3.wiki/wiki/Assassinate:_Ambush)
+- [기습당함](https://bg3.wiki/wiki/Surprised) 상태인 크리처에 대한 [암살: 매복](https://bg3.wiki/wiki/Assassinate:_Ambush)
 - [약점 노출 물기](https://bg3.wiki/wiki/Exposing_Bite_(condition)), 근접 범위 안에서 하는 다음 공격에 적용
-- [살인자의 연인](https://bg3.wiki/wiki/Killer's_Sweetheart), 크리처를 죽인 뒤 [긴 휴식](https://bg3.wiki/wiki/Long_Rest)당 한 번
-- [머나먼 영역의 행운](https://bg3.wiki/wiki/Luck_of_the_Far_Realms), [긴 휴식](https://bg3.wiki/wiki/Long_Rest)당 한 번
-- [마비](../conditions/paralysed.md) 또는 [수면](../conditions/sleeping.md) 상태인 대상에 대한 근접 범위 공격
+- [살인자의 연인](https://bg3.wiki/wiki/Killer's_Sweetheart), 크리처를 죽인 뒤 [긴 휴식](resting.md)당 한 번
+- [머나먼 영역의 행운](https://bg3.wiki/wiki/Luck_of_the_Far_Realms), [긴 휴식](resting.md)당 한 번
+- [마비](https://bg3.wiki/wiki/Paralysed) 또는 [수면](https://bg3.wiki/wiki/Sleeping) 상태인 대상에 대한 근접 범위 공격
   - [북풍의 움켜쥠](https://bg3.wiki/wiki/Clench_of_the_North_Wind)
   - [괴물 포박](https://bg3.wiki/wiki/Hold_Monster)
   - [인간형 포박](https://bg3.wiki/wiki/Hold_Person)
-- [진홍빛 포화](https://bg3.wiki/wiki/Scarlet_Saturation), [진홍빛 송금](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3))의 +3 보너스를 소모한 뒤 [긴 휴식](https://bg3.wiki/wiki/Long_Rest)당 한 번
+- [진홍빛 포화](https://bg3.wiki/wiki/Scarlet_Saturation), [진홍빛 송금](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3))의 +3 보너스를 소모한 뒤 [긴 휴식](resting.md)당 한 번
 - [야생 마법: 무기 마법 부여](https://bg3.wiki/wiki/Wild_Magic:_Enchant_Weapons)
 
 ## 치명타 무효화
 
 일부 장비는 착용하면 공격자가 치명타를 내지 못하게 한다. 이 경우 착용자를 상대로 [내추럴 20이 나와도](dice-rolls.md) 자동으로 명중하지 않고, 굴림은 그냥 20으로 취급된다. 모든 [명중 굴림](attacks.md) 수정치가 적용되고, 다른 명중 굴림과 마찬가지로 착용자의 [방어력](armour-class.md)과 비교한다. 따라서 치명타를 막는 장비를 착용한 상태에서 방어력이 충분히 높으면, 내추럴 20이 나와도 명중 굴림이 *항상 빗나가게* 할 수 있다.
 
-확정 치명타도 이 장비들의 영향을 받는다.[*확인 필요*] [수면](../conditions/sleeping.md)이나 [인간형 포박](https://bg3.wiki/wiki/Hold_Person_(condition))처럼 평소라면 모든 명중 굴림을 치명타로 만드는 상태도 더는 그렇게 하지 못한다. 다만 [머나먼 영역의 행운](https://bg3.wiki/wiki/Luck_of_the_Far_Realms)은 공격이 명중하면 여전히 치명타가 나게 한다.
+확정 치명타도 이 장비들의 영향을 받는다.[*확인 필요*] [수면](https://bg3.wiki/wiki/Sleeping)이나 [인간형 포박](https://bg3.wiki/wiki/Hold_Person_(condition))처럼 평소라면 모든 명중 굴림을 치명타로 만드는 상태도 더는 그렇게 하지 못한다. 다만 [머나먼 영역의 행운](https://bg3.wiki/wiki/Luck_of_the_Far_Realms)은 공격이 명중하면 여전히 치명타가 나게 한다.
 
 ### 장비
 

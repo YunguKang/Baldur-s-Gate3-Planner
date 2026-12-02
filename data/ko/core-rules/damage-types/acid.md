@@ -17,7 +17,7 @@ wiki_categories:
 
 > 이 문서는 피해 유형에 관한 것이다. 다른 용법은 [산성 (동음이의)](https://bg3.wiki/wiki/Acid_(disambiguation)) 참고.
 
-**산성**는 게임의 [피해 유형](https://bg3.wiki/wiki/Damage_type) 중 하나다.
+**산성**는 게임의 [피해 유형](../damage.md) 중 하나다.
 
 - 산성 피해의 모든 출처는 분류:산성 피해의 출처 참고.
 - 산성에 취약한 크리처는 분류:산성에 취약 참고.
@@ -36,7 +36,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [색채 보주: 산성](https://bg3.wiki/wiki/Chromatic_Orb:_Acid)
 - [수호의 문양: 산성](https://bg3.wiki/wiki/Glyph_of_Warding:_Acid)
 - [하다르의 굶주림](https://bg3.wiki/wiki/Hunger_of_Hadar)
-- [멜프의 산성 화살](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
+- [멜프의 산성 화살](https://bg3.wiki/wiki/Melf's_Acid_Arrow)
 
 ### 클래스 행동
 
@@ -68,17 +68,17 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 다음 [소모품](https://bg3.wiki/wiki/Consumable) 아이템은 산성 피해를 주는 데 쓸 수 있다. [화살](https://bg3.wiki/wiki/Arrows)의 경우 이 피해는 공격자의 일반 원거리 무기 피해에 더해진다.
 
-- [산성 유리병](https://bg3.wiki/wiki/Acid_Vial): 범위에 2d6 산성 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 13) 성공 시 무효.
-- [산성 화살](https://bg3.wiki/wiki/Arrow_of_Acid): 범위에 +2d4 산성 피해를 준다. [민첩](https://bg3.wiki/wiki/Dexterity) [내성 굴림](https://bg3.wiki/wiki/Saving_throws) ([난이도](https://bg3.wiki/wiki/DC) 12) 성공 시 무효.
+- [산성 유리병](https://bg3.wiki/wiki/Acid_Vial): 범위에 2d6 산성 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 13) 성공 시 무효.
+- [산성 화살](https://bg3.wiki/wiki/Arrow_of_Acid): 범위에 +2d4 산성 피해를 준다. [민첩](../abilities/dexterity.md) [내성 굴림](../saving-throws.md) ([난이도](../dice-rolls.md) 12) 성공 시 무효.
 - [소금물 통](https://bg3.wiki/wiki/Brine_Barrel): 턴마다 1d4 산성 피해를 주는 [부식성 소금물](https://bg3.wiki/wiki/Caustic_Brine) 지면 효과를 생성한다.
 - [부식성 구근](https://bg3.wiki/wiki/Caustic_Bulb): 턴마다 1d4 산성 피해를 주는 [부식성 소금물](https://bg3.wiki/wiki/Caustic_Brine) 지면 효과를 생성한다.
 
 ## 상호작용
 
 - [농혈 장갑](https://bg3.wiki/wiki/Ichorous_Gloves): 산성 피해를 주면 대상에게 [유독 연기](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition))도 부여한다.
-- [바쉬 코쿠의 장화](https://bg3.wiki/wiki/Varsh_Ko%27kuu%27s_Boots): [산성](https://bg3.wiki/wiki/Acid_(surface)) 지면 효과가 착용자에게 영향을 주지 않으며, 착용자는 산성 피해에 [저항](https://bg3.wiki/wiki/Resistant)이 있다.
-- [원소 증강의 목걸이](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): [소마법](https://bg3.wiki/wiki/Cantrip)으로 산성 피해를 줄 때 [주문 시전 수정치](https://bg3.wiki/wiki/Spellcasting_modifier)를 피해에 더한다.
+- [바쉬 코쿠의 장화](https://bg3.wiki/wiki/Varsh_Ko'kuu's_Boots): [산성](../surfaces/acid-surface.md) 지면 효과가 착용자에게 영향을 주지 않으며, 착용자는 산성 피해에 [저항](../resistances.md)이 있다.
+- [원소 증강의 목걸이](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): [소마법](https://bg3.wiki/wiki/List_of_cantrips)으로 산성 피해를 줄 때 [주문 시전 수정치](https://bg3.wiki/wiki/Spells#Spellcasting_ability)를 피해에 더한다.
 
 ## 비고
 
-- [산성 통](https://bg3.wiki/wiki/Acid_Barrel): 파괴되면 [산성](https://bg3.wiki/wiki/Acid_(surface)) 지면 효과를 생성하지만 피해는 주지 않는다.
+- [산성 통](https://bg3.wiki/wiki/Acid_Barrel): 파괴되면 [산성](../surfaces/acid-surface.md) 지면 효과를 생성하지만 피해는 주지 않는다.

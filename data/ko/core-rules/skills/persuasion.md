@@ -15,7 +15,7 @@ wiki_categories:
 
 # 설득 (Persuasion)
 
-**설득**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skill)로, 거의 대화의 [능력 판정](https://bg3.wiki/wiki/Abilities)에만 쓰인다. 설득은 [상인](https://bg3.wiki/wiki/Traders)이 제시하는 가격에도 영향을 주며, 상인과 대화하는 파티원에 대한 상인의 [태도](https://bg3.wiki/wiki/Attitude) 수치도 함께 영향을 준다.
+**설득**은 [매력](../abilities/charisma.md) 기반 [기술](../abilities.md)로, 거의 대화의 [능력 판정](../abilities.md)에만 쓰인다. 설득은 [상인](../traders.md)이 제시하는 가격에도 영향을 주며, 상인과 대화하는 파티원에 대한 상인의 [태도](../attitude.md) 수치도 함께 영향을 준다.
 
 > “ 매력을 발휘합니다. 구슬리고 꾑니다. „
 
@@ -23,7 +23,7 @@ wiki_categories:
 
 ## 숙련
 
-설득에 숙련된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)를 더할 수 있다.
+설득에 숙련된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 설득 숙련을 부여한다:
 
@@ -33,19 +33,19 @@ wiki_categories:
 다음 클래스는 1레벨에 설득을 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
-- [클레릭](https://bg3.wiki/wiki/Cleric)
+- [클레릭](../../classes/cleric.md)
 - [팔라딘](https://bg3.wiki/wiki/Paladin)
 - [로그](https://bg3.wiki/wiki/Rogue)
-- [소서러](https://bg3.wiki/wiki/Sorcerer)
+- [소서러](../../classes/sorcerer.md)
 
-[섬뜩한 영창](https://bg3.wiki/wiki/Eldritch_Invocation)으로 [현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence)을 선택한 [워락](https://bg3.wiki/wiki/Warlock)은 설득과 [기만](deception.md) 숙련을 얻는다.
+[섬뜩한 영창](https://bg3.wiki/wiki/Eldritch_Invocation)으로 [현혹의 영향력](https://bg3.wiki/wiki/Beguiling_Influence)을 선택한 [워락](../../classes/warlock.md)은 설득과 [기만](deception.md) 숙련을 얻는다.
 
-[일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 해금한 [반 일리시드](https://bg3.wiki/wiki/Partial-illithid) 캐릭터는 설득, 기만, [협박](intimidation.md) [판정](https://bg3.wiki/wiki/Abilities)에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(및 숙련)를 얻는다.
+[일리시드 전문화](https://bg3.wiki/wiki/Illithid_Expertise)를 해금한 [반 일리시드](https://bg3.wiki/wiki/Partial-illithid) 캐릭터는 설득, 기만, [협박](intimidation.md) [판정](../abilities.md)에 [전문화](../proficiency.md)(및 숙련)를 얻는다.
 
 ## 용도
 
 - 대화에서 쓰인다.
-- 상인에게 팔거나 상인에게서 사는 물건의 가격을 정하는 데 영향을 준다. 자세한 내용은 [거래와 아이템 가격](https://bg3.wiki/wiki/Trading_and_item_pricing) 참조.
+- 상인에게 팔거나 상인에게서 사는 물건의 가격을 정하는 데 영향을 준다. 자세한 내용은 [거래와 아이템 가격](../trading-and-item-pricing.md) 참조.
 
 ## 보너스 및 페널티 수단
 

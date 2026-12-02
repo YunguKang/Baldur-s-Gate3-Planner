@@ -15,9 +15,9 @@ wiki_categories:
 
 # 공연 (Performance)
 
-**공연**은 [매력](../abilities/charisma.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**공연**은 [매력](../abilities/charisma.md) 기반 [기술](../abilities.md)이다.
 
-크리처의 매력 수치가 높을수록 다른 이들을 즐겁게 하거나 인물을 흉내 내는 공연 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+크리처의 매력 수치가 높을수록 다른 이들을 즐겁게 하거나 인물을 흉내 내는 공연 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 관객을 즐겁게 합니다. 무대를 장악합니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-공연에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+공연에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **공연** 숙련을 부여한다:
 
@@ -41,12 +41,12 @@ wiki_categories:
 - [취중 공연](https://bg3.wiki/wiki/Drunken_Performance)
 - [전쟁과 노래의 훈련](https://bg3.wiki/wiki/Training_in_War_and_Song)
 
-**배우** [재주](https://bg3.wiki/wiki/Feats)를 선택한 캐릭터는 **공연**과 [기만](deception.md)에 [전문화](https://bg3.wiki/wiki/Proficiency#Expertise)(및 숙련)를 얻는다.
+**배우** [재주](https://bg3.wiki/wiki/Feats)를 선택한 캐릭터는 **공연**과 [기만](deception.md)에 [전문화](../proficiency.md)(및 숙련)를 얻는다.
 
 ## 용도
 
 - 대화에서 자주 사용된다.
-- [공연 중](https://bg3.wiki/wiki/Perform)일 때 관객에게 팁을 받는 데 사용된다. 난이도는 관객 수에 따라 달라진다.
+- [공연 중](https://bg3.wiki/wiki/Perform_(disambiguation))일 때 관객에게 팁을 받는 데 사용된다. 난이도는 관객 수에 따라 달라진다.
   - 관객 1명: 난이도 10,
   - 관객 2-3명: 난이도 12,
   - 관객 4-5명: 난이도 15,

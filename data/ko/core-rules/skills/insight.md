@@ -15,9 +15,9 @@ wiki_categories:
 
 # 통찰 (Insight)
 
-**통찰**은 [지혜](../abilities/wisdom.md) 기반 [기술](https://bg3.wiki/wiki/Skills)이다.
+**통찰**은 [지혜](../abilities/wisdom.md) 기반 [기술](../abilities.md)이다.
 
-생물의 지혜 수치가 높을수록 거짓말을 간파하고 사람의 몸짓을 읽는 통찰 [판정](https://bg3.wiki/wiki/Abilities#Ability_checks)에 성공할 가능성이 높다.
+생물의 지혜 수치가 높을수록 거짓말을 간파하고 사람의 몸짓을 읽는 통찰 [판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 사람과 상황을 읽습니다. 거짓말을 간파합니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-통찰에 **숙련**된 캐릭터는 [능력 판정](https://bg3.wiki/wiki/Abilities)을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)를 더할 수 있다.
+통찰에 **숙련**된 캐릭터는 [능력 판정](../abilities.md)을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 **통찰** 숙련을 부여한다:
 
@@ -35,15 +35,15 @@ wiki_categories:
 다음 클래스는 1레벨에 **통찰**을 숙련 기술로 선택할 수 있다:
 
 - [바드](https://bg3.wiki/wiki/Bard)
-- [클레릭](https://bg3.wiki/wiki/Cleric)
-- [드루이드](https://bg3.wiki/wiki/Druid)
+- [클레릭](../../classes/cleric.md)
+- [드루이드](../../classes/druid.md)
 - [파이터](https://bg3.wiki/wiki/Fighter)
 - [몽크](https://bg3.wiki/wiki/Monk)
 - [팔라딘](https://bg3.wiki/wiki/Paladin)
 - [레인저](https://bg3.wiki/wiki/Ranger)
 - [로그](https://bg3.wiki/wiki/Rogue)
-- [소서러](https://bg3.wiki/wiki/Sorcerer)
-- [위저드](https://bg3.wiki/wiki/Wizard)
+- [소서러](../../classes/sorcerer.md)
+- [위저드](../../classes/wizard.md)
 
 ## 용도
 

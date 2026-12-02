@@ -15,9 +15,9 @@ wiki_categories:
 
 # 손재주 (Sleight of Hand)
 
-**손재주**는 [민첩](../abilities/dexterity.md) 기반 [기술](https://bg3.wiki/wiki/Skill)이다.
+**손재주**는 [민첩](../abilities/dexterity.md) 기반 [기술](../abilities.md)이다.
 
-생물의 민첩 수치가 높을수록 자물쇠 따기, 소매치기, [함정](https://bg3.wiki/wiki/Traps) 해체를 위한 손재주 [능력 판정](https://bg3.wiki/wiki/Abilities)에 성공할 가능성이 높다.
+생물의 민첩 수치가 높을수록 자물쇠 따기, 소매치기, [함정](../trap.md) 해체를 위한 손재주 [능력 판정](../abilities.md)에 성공할 가능성이 높다.
 
 > “ 날랜 손가락을 놀립니다. 물건을 훔칩니다. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## 숙련
 
-손재주에 숙련된 캐릭터는 능력 판정을 할 때 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)를 더할 수 있다.
+손재주에 숙련된 캐릭터는 능력 판정을 할 때 [숙련 보너스](../proficiency.md)를 더할 수 있다.
 
 다음 [출신](https://bg3.wiki/wiki/Backgrounds)은 손재주 숙련을 부여한다:
 
@@ -41,9 +41,9 @@ wiki_categories:
 ## 용도
 
 - 자물쇠 따기 ([도둑 도구](https://bg3.wiki/wiki/Thieves'_Tools) 필요)
-- [함정](https://bg3.wiki/wiki/Traps) 해체 ([함정 해체 도구](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) 필요)
-- NPC [소매치기](https://bg3.wiki/wiki/Pickpocketing)
-- 들키지 않고 아이템 [절도](https://bg3.wiki/wiki/Stealing)
+- [함정](../trap.md) 해체 ([함정 해체 도구](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) 필요)
+- NPC [소매치기](../stealing.md)
+- 들키지 않고 아이템 [절도](../stealing.md)
 
 ## 보너스 및 페널티 수단
 

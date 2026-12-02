@@ -27,10 +27,10 @@ wiki_categories:
 
 이점과 불리점의 출처를 빠짐없이 정리한 목록은 다음 문서를 참고한다.
 
-- 명중 굴림: [이점](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md)과 [불리점](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md)
-- 내성 굴림: [이점](../lists/list-of-features-and-items-that-affect-saving-throws.md)과 [불리점](../lists/list-of-features-and-items-that-affect-saving-throws.md)
+- 명중 굴림: [이점](https://bg3.wiki/wiki/List_of_sources_of_advantage_and_disadvantage_on_attack_rolls)과 [불리점](https://bg3.wiki/wiki/List_of_sources_of_advantage_and_disadvantage_on_attack_rolls)
+- 내성 굴림: [이점](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_saving_throws)과 [불리점](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_saving_throws)
 
-주사위 두 개를 굴리는 것은 d20 굴림, 즉 [명중 굴림](attacks.md), [내성 굴림](https://bg3.wiki/wiki/Saving_Throw), [능력 판정](abilities.md)에만 적용된다. [피해 굴림](damage.md)에는 결코 적용되지 않지만, 다른 특성과 효과가 다른 방식으로 캐릭터에게 피해 주사위를 다시 굴리게 할 수는 있다.
+주사위 두 개를 굴리는 것은 d20 굴림, 즉 [명중 굴림](attacks.md), [내성 굴림](saving-throws.md), [능력 판정](abilities.md)에만 적용된다. [피해 굴림](damage.md)에는 결코 적용되지 않지만, 다른 특성과 효과가 다른 방식으로 캐릭터에게 피해 주사위를 다시 굴리게 할 수는 있다.
 
 ### 이점
 
@@ -42,9 +42,9 @@ wiki_categories:
 
 명중 굴림에 이점을 주는 상황의 예:
 
-- 다음 상태에 있는 적을 공격할 때: [포박](https://bg3.wiki/wiki/Restrained), [넘어짐](../conditions/prone.md), [수면](../conditions/sleeping.md), [얽힘](https://bg3.wiki/wiki/Entangled), [마비](../conditions/paralysed.md), [균형 상실](https://bg3.wiki/wiki/Off_Balance), [거미줄에 걸림](../conditions/enwebbed.md), [실명](../conditions/blinded.md).
-- [숨음](../features/actions/hide.md) 또는 [투명](https://bg3.wiki/wiki/Invisible) 상태에서 적을 공격하거나, 적에게 암시야가 없을 때 [암시야](../features/passive/darkvision.md)를 가지고 [가려짐](obscurity.md) 속에서 공격할 때 (즉 "그림자 속에서 공격").
-- 특정 [종족](../races/races.md)의 적을 공격할 때 이점을 주는 갑옷, 무기, 주문.
+- 다음 상태에 있는 적을 공격할 때: [포박](https://bg3.wiki/wiki/Restrained), [넘어짐](https://bg3.wiki/wiki/Prone), [수면](https://bg3.wiki/wiki/Sleeping), [얽힘](https://bg3.wiki/wiki/Entangled), [마비](https://bg3.wiki/wiki/Paralysed), [균형 상실](https://bg3.wiki/wiki/Off_Balance), [거미줄에 걸림](https://bg3.wiki/wiki/Enwebbed), [실명](https://bg3.wiki/wiki/Blinded).
+- [숨음](https://bg3.wiki/wiki/Hide) 또는 [투명](https://bg3.wiki/wiki/Invisible) 상태에서 적을 공격하거나, 적에게 암시야가 없을 때 [암시야](https://bg3.wiki/wiki/Darkvision)를 가지고 [가려짐](obscurity.md) 속에서 공격할 때 (즉 "그림자 속에서 공격").
+- 특정 [종족](https://bg3.wiki/wiki/Races)의 적을 공격할 때 이점을 주는 갑옷, 무기, 주문.
 
 ### 불리점
 
@@ -56,7 +56,7 @@ wiki_categories:
 
 명중 굴림에 [불리점](advantage.md)을 주는 상황의 예:
 
-- [위협받음](../conditions/threatened.md) 상태에서 적에게 [원거리 공격](../features/actions/ranged-attack.md)을 시도할 때.
+- [위협받음](https://bg3.wiki/wiki/Threatened) 상태에서 적에게 [원거리 공격](https://bg3.wiki/wiki/Ranged_Attack)을 시도할 때.
 - 3 m (10 ft) 이내에 있는 적에게 원거리 공격을 시도할 때 (즉 "대상이 너무 가까움").
 - 암시야 없이, [심하게 가려짐](https://bg3.wiki/wiki/Heavily_Obscured) 상태이며 암시야가 있는 적에게 원거리 공격을 시도할 때 (즉 "너무 어두움").
 - 불리점을 주는 여러 주문과 능력.
@@ -143,7 +143,7 @@ Padv(i)=2P(i)∑j=1iP(j)−P(i)2=21n⋅in−1n2=2i−1n2
 
 ### 비슷한 효과
 
-이점과 불리점은 d20 굴림에만 적용되지만, 일부 캐릭터 특성은 다른 굴림에 비슷한 보너스를 줄 수 있다. 가장 분명한 예는 [맹렬한 공격자](https://bg3.wiki/wiki/Savage_Attacker)로, 캐릭터가 모든 근접 피해 주사위를 두 번 굴려 가장 높은 결과를 쓰게 하는 [재주](../feats/feats.md)다. 이는 사실상 근접 [피해 굴림](damage.md)에 대한 이점이지만 이점 규칙은 하나도 적용되지 않는다. 이 효과는 피해 주사위를 두 배로 만드는 다른 효과와 중첩될 수 있고, 피해에 불리점에 해당하는 것을 주는 비슷한 부정적 효과는 없다.
+이점과 불리점은 d20 굴림에만 적용되지만, 일부 캐릭터 특성은 다른 굴림에 비슷한 보너스를 줄 수 있다. 가장 분명한 예는 [맹렬한 공격자](https://bg3.wiki/wiki/Savage_Attacker)로, 캐릭터가 모든 근접 피해 주사위를 두 번 굴려 가장 높은 결과를 쓰게 하는 [재주](https://bg3.wiki/wiki/Feats)다. 이는 사실상 근접 [피해 굴림](damage.md)에 대한 이점이지만 이점 규칙은 하나도 적용되지 않는다. 이 효과는 피해 주사위를 두 배로 만드는 다른 효과와 중첩될 수 있고, 피해에 불리점에 해당하는 것을 주는 비슷한 부정적 효과는 없다.
 
 위 계산의 결과를 써서, 무기가 쓰는 주사위에 따라 피해의 평균 보너스가 어떻게 되는지 살펴본다.
 
@@ -156,16 +156,16 @@ Padv(i)=2P(i)∑j=1iP(j)−P(i)2=21n⋅in−1n2=2i−1n2
 | 1d12 | 1.986 | +30.6% |
 | 2d6 | 1.944 | +27.8% |
 
-맹렬한 공격자는 [암습](https://bg3.wiki/wiki/Sneak_Attack), [칼날 과시](https://bg3.wiki/wiki/Blade_Flourish), [전투 기법](https://bg3.wiki/wiki/Manoeuvres)을 포함해 *어떤* 출처에서든 무기에 더해지는 *모든* 추가 피해 주사위에도 적용된다는 점에 유의한다 ([패치 7](https://bg3.wiki/wiki/Patch_7) 기준).
+맹렬한 공격자는 [암습](https://bg3.wiki/wiki/Sneak_Attack_(disambiguation)), [칼날 과시](https://bg3.wiki/wiki/Blade_Flourish), [전투 기법](https://bg3.wiki/wiki/Manoeuvres)을 포함해 *어떤* 출처에서든 무기에 더해지는 *모든* 추가 피해 주사위에도 적용된다는 점에 유의한다 ([패치 7](https://bg3.wiki/wiki/Patch_notes) 기준).
 
-예를 들어 [화염에 담근](../features/actions/dip.md) (1d4 화염 피해) [경계의 미늘창](https://bg3.wiki/wiki/Halberd_of_Vigilance) (1d10 참격 피해와 1d4 역장 피해)은 맹렬한 공격자가 있으면 평균적으로 1.65 + 0.625 + 0.625 = 2.9 (+27.6%)의 피해를 더 준다.
+예를 들어 [화염에 담근](https://bg3.wiki/wiki/Dip) (1d4 화염 피해) [경계의 미늘창](https://bg3.wiki/wiki/Halberd_of_Vigilance) (1d10 참격 피해와 1d4 역장 피해)은 맹렬한 공격자가 있으면 평균적으로 1.65 + 0.625 + 0.625 = 2.9 (+27.6%)의 피해를 더 준다.
 
 ## 능력 판정을 대항할 때
 
 대항은 한 크리처가 다른 크리처의 기술을 상대로 능력 판정을 굴리는 특수한 유형의 능력 판정이다. 상대 크리처는 굴리는 대신 10 + 기술 보너스로 주어지는 *수동 기술* 수치를 쓰며, 해당 기술 판정에 이점이 있으면 5를 더하고 [불리점](advantage.md)이 있으면 5를 뺀다. 수동 기술 수치는 기술 판정의 [난이도](dice-rolls.md)(DC)가 된다.
 
-- [밀치기](../features/actions/shove.md)가 그 예다. 밀치기를 시도하는 크리처는 대상의 수동 운동 *또는* [곡예](skills/acrobatics.md) 중 높은 쪽을 상대로 [운동](skills/athletics.md) 판정을 한다. 또 다른 예는 [숨기](../features/actions/hide.md)로, 몰래 움직이는 크리처는 적의 시야 원뿔 안에 있는 동안 들키지 않기 위해 적의 수동 [포착](skills/perception.md)을 상대로 [은신](skills/stealth.md) 판정을 한다.
+- [밀치기](https://bg3.wiki/wiki/Shove)가 그 예다. 밀치기를 시도하는 크리처는 대상의 수동 운동 *또는* [곡예](skills/acrobatics.md) 중 높은 쪽을 상대로 [운동](skills/athletics.md) 판정을 한다. 또 다른 예는 [숨기](https://bg3.wiki/wiki/Hide)로, 몰래 움직이는 크리처는 적의 시야 원뿔 안에 있는 동안 들키지 않기 위해 적의 수동 [포착](skills/perception.md)을 상대로 [은신](skills/stealth.md) 판정을 한다.
 
 ## 같이 보기
 
-- [명중 굴림의 이점과 불리점 출처 목록](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md)
+- [명중 굴림의 이점과 불리점 출처 목록](https://bg3.wiki/wiki/List_of_sources_of_advantage_and_disadvantage_on_attack_rolls)

@@ -16,7 +16,7 @@ wiki_categories:
 
 # 건강 (Constitution)
 
-**건강**은 [능력치](https://bg3.wiki/wiki/Abilities)다. 건강은 최대 [생명력](https://bg3.wiki/wiki/Hit_points)과 [집중 내성 굴림](https://bg3.wiki/wiki/Concentration)에 영향을 준다.
+**건강**은 [능력치](../abilities.md)다. 건강은 최대 [생명력](../hit-points.md)과 [집중 내성 굴림](../concentration.md)에 영향을 준다.
 
 건강 수정치는 레벨마다 얻는 생명력에 더해지며(음수 포함), 소급 적용된다.
 
@@ -26,7 +26,7 @@ wiki_categories:
 
 ## 건강 수정치 표
 
-*발더스 게이트 3*는 [포인트 구매](https://bg3.wiki/wiki/Point_Buy) 규칙을 사용한다.
+*발더스 게이트 3*는 [포인트 구매](../point-buy.md) 규칙을 사용한다.
 
 | 능력치 | 수정치 값 |  | 능력치 | 수정치 값 |
 |---|---|---|---|---|
@@ -50,8 +50,8 @@ wiki_categories:
 
 - [능력치 향상](https://bg3.wiki/wiki/Feats): 선택한 능력치 하나에 +2, 또는 선택한 능력치 둘에 +1, 최대 20까지
 - [튼튼함](https://bg3.wiki/wiki/Feats#Durable): 건강에 +1
-- [회복력](https://bg3.wiki/wiki/Resilient): 선택한 능력치에 +1
-- [술집 싸움꾼](https://bg3.wiki/wiki/Tavern_Brawler_(feat)) 근력 또는 건강에 +1
+- [회복력](https://bg3.wiki/wiki/Feats#Resilient): 선택한 능력치에 +1
+- [술집 싸움꾼](https://bg3.wiki/wiki/Feats#Tavern_Brawler) 근력 또는 건강에 +1
 
 ## 관련 아이템과 특성
 
@@ -69,11 +69,11 @@ wiki_categories:
 
 ### 건강 내성 굴림에 영향을 주는 것
 
-다음은 건강 내성 굴림에 [숙련](https://bg3.wiki/wiki/Proficiency)을 부여하며, 캐릭터의 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)가 건강 내성 굴림에 더해진다:
+다음은 건강 내성 굴림에 [숙련](../proficiency.md)을 부여하며, 캐릭터의 [숙련 보너스](../proficiency.md)가 건강 내성 굴림에 더해진다:
 
 - [바바리안](https://bg3.wiki/wiki/Barbarian) *(레벨 1에서 선택한 경우)*
 - [파이터](https://bg3.wiki/wiki/Fighter) *(레벨 1에서 선택한 경우)*
-- [소서러](https://bg3.wiki/wiki/Sorcerer) *(레벨 1에서 선택한 경우)*
+- [소서러](../../classes/sorcerer.md) *(레벨 1에서 선택한 경우)*
 - [회복력: 건강](https://bg3.wiki/wiki/Resilient:_Constitution)
 - [드워프의 회복력 영약](https://bg3.wiki/wiki/Elixir_of_Dwarven_Resilience)
 - [변환술사의 돌 (건강)](https://bg3.wiki/wiki/Transmuter's_Stone_(Constitution))
@@ -93,7 +93,7 @@ wiki_categories:
 - [성스러운 창의 투구](https://bg3.wiki/wiki/Holy_Lance_Helm)
 - [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet)
 
-다음 아이템은 건강 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 아이템은 건강 내성 굴림에 [이점](../advantage.md)을 부여한다:
 
 - [상급 건강의 목걸이](https://bg3.wiki/wiki/Amulet_of_Greater_Health)
 - [상륙의 갑옷](https://bg3.wiki/wiki/Armour_of_Landfall)
@@ -107,15 +107,15 @@ wiki_categories:
 
 ### 집중 내성 굴림에 영향을 주는 것
 
-다음 클래스 특성은 [집중](https://bg3.wiki/wiki/Concentration) 내성 굴림의 d20 굴림에서 최소 10을 보장한다:
+다음 클래스 특성은 [집중](../concentration.md) 내성 굴림의 d20 굴림에서 최소 10을 보장한다:
 
 - [별 형상: 드래곤](https://bg3.wiki/wiki/Starry_Form:_Dragon)
 
-다음 재주는 [집중](https://bg3.wiki/wiki/Concentration) 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 재주는 [집중](../concentration.md) 내성 굴림에 [이점](../advantage.md)을 부여한다:
 
 - [전쟁 시전자](https://bg3.wiki/wiki/War_Caster:_Concentration)
 
-다음 아이템은 [집중](https://bg3.wiki/wiki/Concentration) 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
+다음 아이템은 [집중](../concentration.md) 내성 굴림에 [이점](../advantage.md)을 부여한다:
 
 - [비할 데 없는 집중의 영약](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus)
 - [경건한 하인의 모자](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant)
@@ -151,7 +151,7 @@ wiki_categories:
 - [무혈](https://bg3.wiki/wiki/Bloodless)
 - [반향](https://bg3.wiki/wiki/Reverberation)
 
-다음 상태는 건강 내성 굴림에 [불리점](https://bg3.wiki/wiki/Advantage#Disadvantage)을 준다:
+다음 상태는 건강 내성 굴림에 [불리점](../advantage.md)을 준다:
 
 - [비전의 굶주림](https://bg3.wiki/wiki/Arcane_Hunger)
 - [출혈](https://bg3.wiki/wiki/Bleeding)

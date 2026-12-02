@@ -15,7 +15,7 @@ wiki_categories:
 
 # 위저드 (Wizard)
 
-**위저드**는 [발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)의 캐릭터 [클래스](classes.md)이다.
+**위저드**는 [발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)의 캐릭터 [클래스](https://bg3.wiki/wiki/Classes)이다.
 
 > “ 위저드는 개별 마법 학파를 전공하고 고대의 주문과 현대의 연구를 결합하여 비전을 통달한다. „
 
@@ -27,13 +27,13 @@ wiki_categories:
 
 **학파**라고도 하는 위저드의 하위 클래스는 다음과 같다:
 
-- [방호술](subclasses/abjuration-school.md)
-- [검의 노래꾼](subclasses/bladesinging.md)
-- [소환술](subclasses/conjuration-school.md)
-- [예지술](subclasses/divination-school.md)
+- [방호술](https://bg3.wiki/wiki/Abjuration_School)
+- [검의 노래꾼](https://bg3.wiki/wiki/Bladesinging)
+- [소환술](https://bg3.wiki/wiki/Conjuration_School)
+- [예지술](https://bg3.wiki/wiki/Divination_School)
 
-- [환혹술](subclasses/enchantment-school.md)
-- [방출술](subclasses/evocation-school.md)
+- [환혹술](https://bg3.wiki/wiki/Enchantment_School)
+- [방출술](https://bg3.wiki/wiki/Evocation_School)
 - [환영술](https://bg3.wiki/wiki/Illusion_School)
 - [사령술](https://bg3.wiki/wiki/Necromancy_School)
 - [변환술](https://bg3.wiki/wiki/Transmutation_School)
@@ -45,17 +45,17 @@ wiki_categories:
 | 1레벨 | +2 | 주문 시전, [비전 회복](https://bg3.wiki/wiki/Arcane_Recovery), [두루마리 필사](../core-rules/transcribing-scrolls.md) | 1 | 3 | 6 | 2 | - | - | - | - | - |
 | 2레벨 | +2 | 하위 클래스 선택 | 1 | 3 | 8 | 3 | - | - | - | - | - |
 | 3레벨 | +2 | - | 2 | 3 | 10 | 4 | 2 | - | - | - | - |
-| 4레벨 | +2 | [재주](../feats/feats.md) | 2 | 4 | 12 | 4 | 3 | - | - | - | - |
+| 4레벨 | +2 | [재주](https://bg3.wiki/wiki/Feats) | 2 | 4 | 12 | 4 | 3 | - | - | - | - |
 | 5레벨 | +3 | - | 3 | 4 | 14 | 4 | 3 | 2 | - | - | - |
 | 6레벨 | +3 | 하위 클래스 특성 | 3 | 4 | 16 | 4 | 3 | 3 | - | - | - |
 | 7레벨 | +3 | - | 4 | 4 | 18 | 4 | 3 | 3 | 1 | - | - |
-| 8레벨 | +3 | [재주](../feats/feats.md) | 4 | 4 | 20 | 4 | 3 | 3 | 2 | - | - |
+| 8레벨 | +3 | [재주](https://bg3.wiki/wiki/Feats) | 4 | 4 | 20 | 4 | 3 | 3 | 2 | - | - |
 | 9레벨 | +4 | - | 5 | 4 | 22 | 4 | 3 | 3 | 3 | 1 | - |
 | 10레벨 | +4 | 하위 클래스 특성 | 5 | 5 | 24 | 4 | 3 | 3 | 3 | 2 | - |
 | 11레벨 | +4 | - | 6 | 5 | 26 | 4 | 3 | 3 | 3 | 2 | 1 |
-| 12레벨 | +4 | [재주](../feats/feats.md) | 6 | 5 | 28 | 4 | 3 | 3 | 3 | 2 | 1 |
+| 12레벨 | +4 | [재주](https://bg3.wiki/wiki/Feats) | 6 | 5 | 28 | 4 | 3 | 3 | 3 | 2 | 1 |
 
-**참고:** [숙련 보너스](https://bg3.wiki/wiki/Proficiency_bonus)는 클래스 레벨이 아니라 [캐릭터 레벨](../core-rules/character-level.md)을 기준으로 한다. 편의상 표에 포함했다.
+**참고:** [숙련 보너스](../core-rules/proficiency.md)는 클래스 레벨이 아니라 [캐릭터 레벨](../core-rules/character-level.md)을 기준으로 한다. 편의상 표에 포함했다.
 
 ## 클래스 정보
 
@@ -69,8 +69,8 @@ wiki_categories:
   - [건강](../core-rules/abilities/constitution.md): 생명력과 [집중](../core-rules/concentration.md) 판정
   - [민첩](../core-rules/abilities/dexterity.md): [방어력](../core-rules/armour-class.md)
 - **주문 시전 능력치**: [지능](../core-rules/abilities/intelligence.md)
-- **[준비된 주문](https://bg3.wiki/wiki/Prepared_spells)**: 전투 중이 아니라면 언제든 준비된 주문을 바꿀 수 있지만, 한 번에 준비할 수 있는 주문의 수는 정해져 있다. 주문은 주문 슬롯을 보유한 레벨의 것이어야 한다. 위저드가 사용할 수 있는 주문 목록은 [위저드 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells) 참고.
-- **[두루마리 필사](../core-rules/transcribing-scrolls.md)**: 모르는 주문의 [두루마리](https://bg3.wiki/wiki/Scroll)를 발견한 위저드는 두루마리와 주문 레벨당 50 gp를 소모하여 그 주문을 주문책에 영구히 옮겨 적을 수 있다. 주문은 [위저드 클래스 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells)에 있어야 하며, 멀티클래스로 얻은 것이라도 위저드가 해당 주문 슬롯을 보유한 주문이어야 한다 (따라서 L4 클레릭 / L1 위저드는 3레벨 주문을 필사할 수 있다). 이 특성이 [멀티클래스](https://bg3.wiki/wiki/Multiclassing), 클래스 변경, 획득할 수 없는 두루마리와 어떻게 상호작용하는지는 [이 특성의 전용 문서](../core-rules/transcribing-scrolls.md) 참고.
+- **[준비된 주문](https://bg3.wiki/wiki/Spells#Prepared_spells)**: 전투 중이 아니라면 언제든 준비된 주문을 바꿀 수 있지만, 한 번에 준비할 수 있는 주문의 수는 정해져 있다. 주문은 주문 슬롯을 보유한 레벨의 것이어야 한다. 위저드가 사용할 수 있는 주문 목록은 [위저드 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells) 참고.
+- **[두루마리 필사](../core-rules/transcribing-scrolls.md)**: 모르는 주문의 [두루마리](https://bg3.wiki/wiki/Scroll)를 발견한 위저드는 두루마리와 주문 레벨당 50 gp를 소모하여 그 주문을 주문책에 영구히 옮겨 적을 수 있다. 주문은 [위저드 클래스 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells)에 있어야 하며, 멀티클래스로 얻은 것이라도 위저드가 해당 주문 슬롯을 보유한 주문이어야 한다 (따라서 L4 클레릭 / L1 위저드는 3레벨 주문을 필사할 수 있다). 이 특성이 [멀티클래스](https://bg3.wiki/wiki/Classes#Multiclassing), 클래스 변경, 획득할 수 없는 두루마리와 어떻게 상호작용하는지는 [이 특성의 전용 문서](../core-rules/transcribing-scrolls.md) 참고.
 
 ### 시작 숙련
 
@@ -78,8 +78,8 @@ wiki_categories:
 - **장비 숙련**: [단검](https://bg3.wiki/wiki/Daggers), [육척봉](https://bg3.wiki/wiki/Quarterstaves), [라이트 크로스보우](https://bg3.wiki/wiki/Light_Crossbows)
 - **숙련 기술 (2개 선택)**
   - [비전](../core-rules/skills/arcana.md), [역사](../core-rules/skills/history.md), [조사](../core-rules/skills/investigation.md), [통찰](../core-rules/skills/insight.md), [의학](../core-rules/skills/medicine.md), [종교](../core-rules/skills/religion.md)
-  - [숙련](../core-rules/proficiency.md)된 모든 [기술](../character-creation/character-creation.md)에 보너스를 받는다. 캐릭터 레벨 1에서 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)는 +2이다.
-- **시작 장비**: [육척봉](../equipment/weapons/quarterstaff.md), [단순한 로브](https://bg3.wiki/wiki/Simple_Robe) (녹색 변형), [단순한 장화](https://bg3.wiki/wiki/Simple_Boots)
+  - [숙련](../core-rules/proficiency.md)된 모든 [기술](https://bg3.wiki/wiki/Character_creation)에 보너스를 받는다. 캐릭터 레벨 1에서 [숙련 보너스](../core-rules/proficiency.md)는 +2이다.
+- **시작 장비**: [육척봉](https://bg3.wiki/wiki/Quarterstaff), [단순한 로브](https://bg3.wiki/wiki/Simple_Robe) (녹색 변형), [단순한 장화](https://bg3.wiki/wiki/Simple_Boots)
 
 ### 멀티클래스 숙련
 
@@ -91,10 +91,10 @@ wiki_categories:
 
 ### 1레벨
 
-[비전 회복](https://bg3.wiki/wiki/Arcane_Recovery) (행동 + 비전 회복 충전) 전투 중이 아닐 때 [주문 슬롯](../spells/spells.md)을 회복한다. 5레벨을 초과하는 주문 슬롯은 회복할 수 없다.
+[비전 회복](https://bg3.wiki/wiki/Arcane_Recovery) (행동 + 비전 회복 충전) 전투 중이 아닐 때 [주문 슬롯](https://bg3.wiki/wiki/Spells)을 회복한다. 5레벨을 초과하는 주문 슬롯은 회복할 수 없다.
 
 - 하루에 한 번, 전투 중이 아닐 때 소모한 주문 슬롯을 회복할 수 있다.
-- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 1**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spell_Slots)의 수와 레벨의 합.
+- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 1**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)의 수와 레벨의 합.
 
 - **주문 시전**: 1레벨 주문 슬롯 해금: 2 1레벨 주문 슬롯 두 개를 얻는다. 습득한 소마법: 3 [위저드 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells)에서 소마법 3개를 고른다.
 
@@ -126,24 +126,24 @@ wiki_categories:
 - [인간형 매혹](https://bg3.wiki/wiki/Charm_Person)
 - [색채 보주](https://bg3.wiki/wiki/Chromatic_Orb)
 - [색 분사](https://bg3.wiki/wiki/Colour_Spray)
-- [변장](../spells/level-1/disguise-self.md)
+- [변장](https://bg3.wiki/wiki/Disguise_Self)
 - [도약 강화](https://bg3.wiki/wiki/Enhance_Leap)
 - [신속한 후퇴](https://bg3.wiki/wiki/Expeditious_Retreat)
 - [거짓 생명](https://bg3.wiki/wiki/False_Life)
 - [깃털 낙하](https://bg3.wiki/wiki/Feather_Fall)
-- [패밀리어 찾기](../spells/level-1/find-familiar.md)
-- [안개구름](../spells/level-1/fog-cloud.md)
+- [패밀리어 찾기](https://bg3.wiki/wiki/Find_Familiar)
+- [안개구름](https://bg3.wiki/wiki/Fog_Cloud)
 - [기름칠](https://bg3.wiki/wiki/Grease)
-- [얼음 칼](../spells/level-1/ice-knife.md)
+- [얼음 칼](https://bg3.wiki/wiki/Ice_Knife)
 - [성큼걸음](https://bg3.wiki/wiki/Longstrider)
 - [마법사의 갑옷](https://bg3.wiki/wiki/Mage_Armour)
-- [마법 화살](../spells/level-1/magic-missile.md)
+- [마법 화살](https://bg3.wiki/wiki/Magic_Missile)
 - [선악으로부터의 보호](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)
 - [질병 광선](https://bg3.wiki/wiki/Ray_of_Sickness)
 - [방패](https://bg3.wiki/wiki/Shield_(spell))
 - [수면](https://bg3.wiki/wiki/Sleep)
 - [타샤의 끔찍한 웃음](https://bg3.wiki/wiki/Tasha's_Hideous_Laughter)
-- [천둥파](../spells/level-1/thunderwave.md)
+- [천둥파](https://bg3.wiki/wiki/Thunderwave)
 - [마녀의 화살](https://bg3.wiki/wiki/Witch_Bolt)
 
 ### 2레벨
@@ -155,21 +155,21 @@ wiki_categories:
 
 #### 하위 클래스(학파) 선택
 
-| [방호술 학파](subclasses/abjuration-school.md) | [검의 노래꾼](subclasses/bladesinging.md) | [소환술 학파](subclasses/conjuration-school.md) |
+| [방호술 학파](https://bg3.wiki/wiki/Abjuration_School) | [검의 노래꾼](https://bg3.wiki/wiki/Bladesinging) | [소환술 학파](https://bg3.wiki/wiki/Conjuration_School) |
 |---|---|---|
-| [방호술 전문가](subclasses/abjuration-school.md) [두루마리](../items/consumables/scrolls.md)에서 [방호술 주문](../lists/abjuration.md)을 배우는 비용이 절반이 된다. [비전 보호막](https://bg3.wiki/wiki/Arcane_Ward) | • [검의 노래](https://bg3.wiki/wiki/Bladesong)<br>• [전쟁과 노래의 훈련](https://bg3.wiki/wiki/Training_in_War_and_Song) | [소환술 전문가](subclasses/conjuration-school.md) [두루마리](../items/consumables/scrolls.md)에서 [소환술 주문](../lists/conjuration.md)을 배우는 비용이 절반이 된다. • [하급 소환술: 물 생성](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water) |
+| [방호술 전문가](https://bg3.wiki/wiki/Abjuration_School) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [방호술 주문](https://bg3.wiki/wiki/Abjuration)을 배우는 비용이 절반이 된다. [비전 보호막](https://bg3.wiki/wiki/Arcane_Ward) | • [검의 노래](https://bg3.wiki/wiki/Bladesong)<br>• [전쟁과 노래의 훈련](https://bg3.wiki/wiki/Training_in_War_and_Song) | [소환술 전문가](https://bg3.wiki/wiki/Conjuration_School) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [소환술 주문](https://bg3.wiki/wiki/Conjuration)을 배우는 비용이 절반이 된다. • [하급 소환술: 물 생성](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water) |
 
-| [예지술 학파](subclasses/divination-school.md) | [환혹술 학파](subclasses/enchantment-school.md) | [방출술 학파](subclasses/evocation-school.md) |
+| [예지술 학파](https://bg3.wiki/wiki/Divination_School) | [환혹술 학파](https://bg3.wiki/wiki/Enchantment_School) | [방출술 학파](https://bg3.wiki/wiki/Evocation_School) |
 |---|---|---|
-| [예지술 전문가](subclasses/divination-school.md) [두루마리](../items/consumables/scrolls.md)에서 [예지술 주문](../lists/divination.md)을 배우는 비용이 절반이 된다. • [예지](https://bg3.wiki/wiki/Portent) | [환혹술 전문가](subclasses/enchantment-school.md) [두루마리](../items/consumables/scrolls.md)에서 [환혹술 주문](../lists/enchantment-school.md)을 배우는 비용이 절반이 된다. • [최면 응시](https://bg3.wiki/wiki/Hypnotic_Gaze) | [방출술 전문가](subclasses/evocation-school.md) [두루마리](../items/consumables/scrolls.md)에서 [방출술 주문](../lists/evocation.md)을 배우는 비용이 절반이 된다. • [주문 조형](https://bg3.wiki/wiki/Sculpt_Spells) |
+| [예지술 전문가](https://bg3.wiki/wiki/Divination_School) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [예지술 주문](https://bg3.wiki/wiki/Divination)을 배우는 비용이 절반이 된다. • [예지](https://bg3.wiki/wiki/Portent) | [환혹술 전문가](https://bg3.wiki/wiki/Enchantment_School) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [환혹술 주문](https://bg3.wiki/wiki/Enchantment_(school))을 배우는 비용이 절반이 된다. • [최면 응시](https://bg3.wiki/wiki/Hypnotic_Gaze) | [방출술 전문가](https://bg3.wiki/wiki/Evocation_School) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [방출술 주문](https://bg3.wiki/wiki/Evocation)을 배우는 비용이 절반이 된다. • [주문 조형](https://bg3.wiki/wiki/Sculpt_Spells) |
 
 | [환영술 학파](https://bg3.wiki/wiki/Illusion_School) | [사령술 학파](https://bg3.wiki/wiki/Necromancy_School) | [변환술 학파](https://bg3.wiki/wiki/Transmutation_School) |
 |---|---|---|
-| [환영술 전문가](https://bg3.wiki/wiki/Illusion_Savant) [두루마리](../items/consumables/scrolls.md)에서 [환영술 주문](https://bg3.wiki/wiki/Illusion_spells)을 배우는 비용이 절반이 된다. • [향상된 하급 환영](https://bg3.wiki/wiki/Improved_Minor_Illusion) | [사령술 전문가](https://bg3.wiki/wiki/Necromancy_Savant) [두루마리](../items/consumables/scrolls.md)에서 [사령술 주문](https://bg3.wiki/wiki/Necromancy_spells)을 배우는 비용이 절반이 된다. • [음산한 수확](https://bg3.wiki/wiki/Grim_Harvest) | [변환술 전문가](https://bg3.wiki/wiki/Transmutation_Savant) [두루마리](../items/consumables/scrolls.md)에서 [변환술 주문](https://bg3.wiki/wiki/Transmutation_spells)을 배우는 비용이 절반이 된다. • [실험적 연금술](https://bg3.wiki/wiki/Experimental_Alchemy) |
+| [환영술 전문가](https://bg3.wiki/wiki/Illusion_School#Level_2) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [환영술 주문](https://bg3.wiki/wiki/Illusion)을 배우는 비용이 절반이 된다. • [향상된 하급 환영](https://bg3.wiki/wiki/Improved_Minor_Illusion) | [사령술 전문가](https://bg3.wiki/wiki/Necromancy_School#Level_2) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [사령술 주문](https://bg3.wiki/wiki/Necromancy#List_of_necromancy_spells_granted_by_class_or_through_scrolls)을 배우는 비용이 절반이 된다. • [음산한 수확](https://bg3.wiki/wiki/Grim_Harvest) | [변환술 전문가](https://bg3.wiki/wiki/Transmutation_School#Level_2) [두루마리](https://bg3.wiki/wiki/Scrolls)에서 [변환술 주문](https://bg3.wiki/wiki/Transmutation)을 배우는 비용이 절반이 된다. • [실험적 연금술](https://bg3.wiki/wiki/Experimental_Alchemy) |
 
 ### 3레벨
 
-- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 2**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spell_slots)의 수와 레벨의 합.
+- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 2**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)의 수와 레벨의 합.
 
 - **주문 시전**: 1레벨 주문 슬롯 해금: 4 1레벨 주문 슬롯 한 개를 추가로 얻는다. 2레벨 주문 슬롯 해금: 2 2레벨 주문 슬롯 두 개를 얻는다.
 
@@ -183,7 +183,7 @@ wiki_categories:
 - [흐려짐](https://bg3.wiki/wiki/Blur)
 - [단검 구름](https://bg3.wiki/wiki/Cloud_of_Daggers)
 - [광기의 왕관](https://bg3.wiki/wiki/Crown_of_Madness)
-- [어둠](../spells/level-2/darkness.md)
+- [어둠](https://bg3.wiki/wiki/Darkness)
 - [암시야](https://bg3.wiki/wiki/Darkvision_(spell))
 - [생각 탐지](https://bg3.wiki/wiki/Detect_Thoughts)
 - [확대/축소](https://bg3.wiki/wiki/Enlarge/Reduce)
@@ -206,7 +206,7 @@ wiki_categories:
 
 ### 4레벨
 
-- [재주](../feats/feats.md)를 고른다.
+- [재주](https://bg3.wiki/wiki/Feats)를 고른다.
 
 - **주문 시전**: 2레벨 주문 슬롯 해금: 3 2레벨 주문 슬롯 한 개를 추가로 얻는다. 습득한 소마법: 4 [위저드 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells)에서 소마법 1개를 추가로 고른다.
 
@@ -215,7 +215,7 @@ wiki_categories:
 
 ### 5레벨
 
-- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 3**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spell_slots)의 수와 레벨의 합.
+- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 3**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)의 수와 레벨의 합.
 
 - **주문 시전**: 3레벨 주문 슬롯 해금: 2 3레벨 주문 슬롯 두 개를 얻는다.
 
@@ -230,11 +230,11 @@ wiki_categories:
 - [주문 반격](https://bg3.wiki/wiki/Counterspell)
 - [공포](https://bg3.wiki/wiki/Fear)
 - [죽음 가장](https://bg3.wiki/wiki/Feign_Death)
-- [화염구](../spells/level-3/fireball.md)
+- [화염구](https://bg3.wiki/wiki/Fireball)
 - [기체 형상](https://bg3.wiki/wiki/Gaseous_Form)
 - [수호의 문양](https://bg3.wiki/wiki/Glyph_of_Warding)
 - [비행 부여](https://bg3.wiki/wiki/Grant_Flight)
-- [가속](../spells/level-3/haste.md)
+- [가속](https://bg3.wiki/wiki/Haste)
 - [최면 문양](https://bg3.wiki/wiki/Hypnotic_Pattern)
 - [번개 줄기](https://bg3.wiki/wiki/Lightning_Bolt)
 - [에너지로부터의 보호](https://bg3.wiki/wiki/Protection_from_Energy)
@@ -246,7 +246,7 @@ wiki_categories:
 
 #### 하위 클래스 특성
 
-- [검의 노래꾼](subclasses/bladesinging.md)
+- [검의 노래꾼](https://bg3.wiki/wiki/Bladesinging)
 - • [검의 노래의 힘](https://bg3.wiki/wiki/Bladesong_Power): 3
 
 ### 6레벨
@@ -258,11 +258,11 @@ wiki_categories:
 
 #### 하위 클래스 특성
 
-| [방호술 학파](subclasses/abjuration-school.md) | [검의 노래꾼](subclasses/bladesinging.md) | [소환술 학파](subclasses/conjuration-school.md) |
+| [방호술 학파](https://bg3.wiki/wiki/Abjuration_School) | [검의 노래꾼](https://bg3.wiki/wiki/Bladesinging) | [소환술 학파](https://bg3.wiki/wiki/Conjuration_School) |
 |---|---|---|
-| [투영된 보호막](https://bg3.wiki/wiki/Projected_Ward) | [추가 공격](https://bg3.wiki/wiki/Extra_Attack) | [온화한 전치](../features/actions/benign-transposition-teleport.md) |
+| [투영된 보호막](https://bg3.wiki/wiki/Projected_Ward) | [추가 공격](https://bg3.wiki/wiki/Extra_Attack) | [온화한 전치](https://bg3.wiki/wiki/Benign_Transposition:_Teleport) |
 
-| [예지술 학파](subclasses/divination-school.md) | [환혹술 학파](subclasses/enchantment-school.md) | [방출술 학파](subclasses/evocation-school.md) |
+| [예지술 학파](https://bg3.wiki/wiki/Divination_School) | [환혹술 학파](https://bg3.wiki/wiki/Enchantment_School) | [방출술 학파](https://bg3.wiki/wiki/Evocation_School) |
 |---|---|---|
 | [숙련된 예지술](https://bg3.wiki/wiki/Expert_Divination) | [본능적 매혹](https://bg3.wiki/wiki/Instinctive_Charm) | [강력한 소마법](https://bg3.wiki/wiki/Potent_Cantrip) |
 
@@ -272,7 +272,7 @@ wiki_categories:
 
 ### 7레벨
 
-- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 4**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spell_Slots)의 수와 레벨의 합.
+- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 4**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)의 수와 레벨의 합.
 
 - **주문 시전**: 4레벨 주문 슬롯 해금: 1 4레벨 주문 슬롯 한 개를 얻는다.
 
@@ -298,7 +298,7 @@ wiki_categories:
 
 ### 8레벨
 
-- [재주](../feats/feats.md)를 고른다.
+- [재주](https://bg3.wiki/wiki/Feats)를 고른다.
 
 - **주문 시전**: 4레벨 주문 슬롯 해금: 2 4레벨 주문 슬롯 한 개를 얻는다.
 
@@ -307,7 +307,7 @@ wiki_categories:
 
 ### 9레벨
 
-- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 5**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spell_Slots)의 수와 레벨의 합.
+- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 5**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)의 수와 레벨의 합.
 
 - **주문 시전**: 4레벨 주문 슬롯 해금: 3 4레벨 주문 슬롯 한 개를 얻는다. 5레벨 주문 슬롯 해금: 1 5레벨 주문 슬롯 한 개를 얻는다.
 
@@ -328,7 +328,7 @@ wiki_categories:
 
 #### 하위 클래스 특성
 
-- [검의 노래꾼](subclasses/bladesinging.md)
+- [검의 노래꾼](https://bg3.wiki/wiki/Bladesinging)
 - [검의 노래의 힘](https://bg3.wiki/wiki/Bladesong_Power): 4
 
 ### 10레벨
@@ -340,11 +340,11 @@ wiki_categories:
 
 #### 하위 클래스 특성
 
-| [방호술 학파](subclasses/abjuration-school.md) | [검의 노래꾼](subclasses/bladesinging.md) | [소환술 학파](subclasses/conjuration-school.md) |
+| [방호술 학파](https://bg3.wiki/wiki/Abjuration_School) | [검의 노래꾼](https://bg3.wiki/wiki/Bladesinging) | [소환술 학파](https://bg3.wiki/wiki/Conjuration_School) |
 |---|---|---|
 | [향상된 방호술](https://bg3.wiki/wiki/Improved_Abjuration) | [방어의 노래](https://bg3.wiki/wiki/Song_of_Defence) | [집중된 소환술](https://bg3.wiki/wiki/Focused_Conjuration) |
 
-| [예지술 학파](subclasses/divination-school.md) | [환혹술 학파](subclasses/enchantment-school.md) | [방출술 학파](subclasses/evocation-school.md) |
+| [예지술 학파](https://bg3.wiki/wiki/Divination_School) | [환혹술 학파](https://bg3.wiki/wiki/Enchantment_School) | [방출술 학파](https://bg3.wiki/wiki/Evocation_School) |
 |---|---|---|
 | • [제3의 눈: 암시야](https://bg3.wiki/wiki/Third_Eye:_Darkvision)<br>• [제3의 눈: 투명체 감지](https://bg3.wiki/wiki/Third_Eye:_See_Invisibility) | [환혹술 분할](https://bg3.wiki/wiki/Split_Enchantment) | [강화된 방출술](https://bg3.wiki/wiki/Empowered_Evocation) |
 
@@ -354,7 +354,7 @@ wiki_categories:
 
 ### 11레벨
 
-- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 6**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spell_Slots)의 수와 레벨의 합.
+- **[비전 회복 충전](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 6**: 비전 회복 행동으로 회복할 수 있는 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)의 수와 레벨의 합.
 
 - **주문 시전**: 6레벨 주문 슬롯 해금: 1 6레벨 주문 슬롯 한 개를 얻는다.
 
@@ -378,7 +378,7 @@ wiki_categories:
 
 ### 12레벨
 
-- [재주](../feats/feats.md)를 고른다.
+- [재주](https://bg3.wiki/wiki/Feats)를 고른다.
 
 - **습득한 주문: 28**: [위저드 주문 목록](https://bg3.wiki/wiki/List_of_Wizard_spells)에서 **6레벨** 이하의 주문 2개를 추가로 배운다.
 - **준비된 주문**: 준비할 주문 수 = 12 (위저드 레벨) + [지능](../core-rules/abilities/intelligence.md) 수정치 *(최소 주문 1개)*
@@ -386,8 +386,8 @@ wiki_categories:
 ## 주요 위저드
 
 - [발타자르](https://bg3.wiki/wiki/Balthazar)
-- [엘민스터](../creatures/elminster.md)
-- [플로릭](../creatures/florrick.md)
+- [엘민스터](https://bg3.wiki/wiki/Elminster)
+- [플로릭](https://bg3.wiki/wiki/Florrick)
 - [게일](https://bg3.wiki/wiki/Gale)
 - [로로아칸](https://bg3.wiki/wiki/Lorroakan)
 - [롤란](https://bg3.wiki/wiki/Rolan)

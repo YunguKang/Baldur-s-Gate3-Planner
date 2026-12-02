@@ -15,15 +15,15 @@ wiki_categories:
 
 # 공격 (Attacks)
 
-> "공격"은 이 문서로 넘어온다. 근접 공격은 [주 손 공격](https://bg3.wiki/wiki/Main_Hand_Attack)을 참고한다. 원거리 공격은 [원거리 공격](../features/actions/ranged-attack.md)을 참고한다. 근접 추가 공격은 [보조 손 공격 (근접)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))을 참고한다. 원거리 추가 공격은 [보조 손 공격 (원거리)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged))을 참고한다. 다른 뜻은 [공격 (동음이의)](https://bg3.wiki/wiki/Attack_(disambiguation))을 참고한다.
+> "공격"은 이 문서로 넘어온다. 근접 공격은 [주 손 공격](https://bg3.wiki/wiki/Main_Hand_Attack)을 참고한다. 원거리 공격은 [원거리 공격](https://bg3.wiki/wiki/Ranged_Attack)을 참고한다. 근접 추가 공격은 [보조 손 공격 (근접)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))을 참고한다. 원거리 추가 공격은 [보조 손 공격 (원거리)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged))을 참고한다. 다른 뜻은 [공격 (동음이의)](https://bg3.wiki/wiki/Attack_(disambiguation))을 참고한다.
 
-**공격**은 [크리처](creatures.md)가 대상을 맞히려는 시도이며, 보통 [무기](https://bg3.wiki/wiki/Weapon)나 [주문](../spells/spells.md)을 사용한다.
+**공격**은 [크리처](creatures.md)가 대상을 맞히려는 시도이며, 보통 [무기](https://bg3.wiki/wiki/Weapons)나 [주문](https://bg3.wiki/wiki/Spells)을 사용한다.
 
 공격 시도의 결과는 공격자가 대상의 [방어도](armour-class.md)를 상대로 **명중 굴림**을 하여 정한다. 시도가 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 가할 수 있으며, 둘 다 할 수도 있다.
 
 공격은 **공격 행동**을 하여 할 수 있고, 공격자에게 명중 굴림을 요구하는 다른 [행동](actions.md)을 하여 할 수도 있다.
 
-**주문 공격**은 [주문](../spells/spells.md) 시전의 일부로 하는 명중 굴림이다.
+**주문 공격**은 [주문](https://bg3.wiki/wiki/Spells) 시전의 일부로 하는 명중 굴림이다.
 
 **결과 = d20 + 능력치 수정치 + 숙련 보너스**
 
@@ -31,9 +31,9 @@ wiki_categories:
 
 > 이 문단은 [주사위 굴림 § 명중 굴림](dice-rolls.md)에서 발췌한 것이다.[편집]
 
-크리처는 대상을 공격할 때 명중 굴림을 하며, 보통 [무기](https://bg3.wiki/wiki/Weapon)나 [주문](https://bg3.wiki/wiki/Spell)을 사용한다.
+크리처는 대상을 공격할 때 명중 굴림을 하며, 보통 [무기](https://bg3.wiki/wiki/Weapons)나 [주문](https://bg3.wiki/wiki/Spells)을 사용한다.
 
-명중 굴림의 결과가 대상의 방어력 이상이면 공격이 명중하고, [면역](https://bg3.wiki/wiki/Immunity)이나 다른 특성이 막지 않는 한 공격자는 피해를 굴린다. 결과가 대상의 방어력보다 낮으면 [치명타](critical-hit.md)가 아닌 한 공격은 빗나간다.
+명중 굴림의 결과가 대상의 방어력 이상이면 공격이 명중하고, [면역](resistances.md)이나 다른 특성이 막지 않는 한 공격자는 피해를 굴린다. 결과가 대상의 방어력보다 낮으면 [치명타](critical-hit.md)가 아닌 한 공격은 빗나간다.
 
 ### 명중 굴림 수정치
 
@@ -41,22 +41,22 @@ wiki_categories:
 
 - 비무장 공격, 근접 무기 공격, 투척 무기 공격은 대체로 공격하는 크리처의 [근력](abilities/strength.md) 수정치를 더한다.
 - 원거리 무기로 하는 공격은 크리처의 [민첩](abilities/dexterity.md) 수정치를 더한다.
-- [교묘함](../unsorted/finesse.md) 속성이 있는 무기의 공격, 또는 [무술: 날렵한 공격](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)을 가진 크리처의 [몽크](../classes/monk.md) 무기 공격과 비무장 공격은 공격자의 근력 수정치와 민첩 수정치 중 높은 쪽을 더한다.
-- 주문 공격은 시전자의 [주문 시전 능력치 수정치](../spells/spells.md)를 더하며, 이는 대체로 [클래스](../classes/classes.md)에 따라 정해진다.
+- [교묘함](../unsorted/finesse.md) 속성이 있는 무기의 공격, 또는 [무술: 날렵한 공격](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)을 가진 크리처의 [몽크](https://bg3.wiki/wiki/Monk) 무기 공격과 비무장 공격은 공격자의 근력 수정치와 민첩 수정치 중 높은 쪽을 더한다.
+- 주문 공격은 시전자의 [주문 시전 능력치 수정치](https://bg3.wiki/wiki/Spells)를 더하며, 이는 대체로 [클래스](https://bg3.wiki/wiki/Classes)에 따라 정해진다.
 
 주문 공격, 비무장 공격, 공격자가 숙련된 무기로 하는 공격은 [숙련](proficiency.md) 보너스도 더한다. 특정 공격은 추가 수정치도 더한다:
 
-- 공격자가 [마법 부여](https://bg3.wiki/wiki/Enchantment) 무기를 사용하면 +1에서 +3까지의 마법 부여 수치가 더해진다.
+- 공격자가 [마법 부여](enchantment.md) 무기를 사용하면 +1에서 +3까지의 마법 부여 수치가 더해진다.
 - [고지대 규칙](high-ground-rules.md)에 따라, 최소 2.5 m (8 ft) 위에서 공격하면 명중 굴림에 +2 보너스가 적용되고, 최소 2.5 m (8 ft) 아래에서 공격하면 -2 페널티가 적용된다.
 
 명중 굴림은 다음으로도 수정된다:
 
-- [클래스](../classes/classes.md) [특성](features.md) - 예: [궁술](https://bg3.wiki/wiki/Archery)
-- [도포제](../items/consumables/coatings.md) - 예: [희석된 예리함의 기름](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
+- [클래스](https://bg3.wiki/wiki/Classes) [특성](features.md) - 예: [궁술](https://bg3.wiki/wiki/Archery)
+- [도포제](https://bg3.wiki/wiki/Coatings) - 예: [희석된 예리함의 기름](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
 - [상태](conditions.md) - 예: [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)
-- [재주](../feats/feats.md) - 예: [명사수](https://bg3.wiki/wiki/Sharpshooter)
-- [아이템](../items/items.md) - 예: [민첩의 장갑](https://bg3.wiki/wiki/Gloves_of_Dexterity)
-- [주문](../spells/spells.md) - 예: [축복](https://bg3.wiki/wiki/Bless)
+- [재주](https://bg3.wiki/wiki/Feats) - 예: [명사수](https://bg3.wiki/wiki/Feats#Sharpshooter)
+- [아이템](https://bg3.wiki/wiki/Items) - 예: [민첩의 장갑](https://bg3.wiki/wiki/Gloves_of_Dexterity)
+- [주문](https://bg3.wiki/wiki/Spells) - 예: [축복](https://bg3.wiki/wiki/Bless)
 
 전체 목록은 [명중 굴림에 영향을 주는 특성 및 아이템 목록](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_attack_rolls)을 참고한다.
 
@@ -78,7 +78,7 @@ wiki_categories:
 
 ### 방어력
 
-방어력(AC)은 크리처를 공격으로 맞히기가 얼마나 어려운지를 나타내는 수치다. 크리처를 맞히려면 명중 굴림의 결과가 대상의 방어력 이상이어야 한다. 방어력은 [갑옷](../equipment/armour/armour.md)과 [방패](https://bg3.wiki/wiki/Shields)를 장착하거나, 레벨 업 때 특정 [재주](../feats/feats.md)를 고르거나, 특정 [주문](../spells/spells.md)을 사용하여 올릴 수 있다.
+방어력(AC)은 크리처를 공격으로 맞히기가 얼마나 어려운지를 나타내는 수치다. 크리처를 맞히려면 명중 굴림의 결과가 대상의 방어력 이상이어야 한다. 방어력은 [갑옷](https://bg3.wiki/wiki/Armour)과 [방패](https://bg3.wiki/wiki/Shields_(equipment))를 장착하거나, 레벨 업 때 특정 [재주](https://bg3.wiki/wiki/Feats)를 고르거나, 특정 [주문](https://bg3.wiki/wiki/Spells)을 사용하여 올릴 수 있다.
 
 #### 기본 공식
 
@@ -88,9 +88,9 @@ wiki_categories:
 
 갑옷을 장착하면 10 대신 그 갑옷의 방어력 값이 쓰인다. 민첩에서 오는 방어력 보너스는 평갑을 입으면 보통 +2로 제한되고,[3][4] 중갑을 입으면 완전히 사라진다.
 
-대부분의 [방패](https://bg3.wiki/wiki/Shields)는 방어력 +2를 부여하지만, 일부 희귀한 방패는 방어력 +3을 부여한다.
+대부분의 [방패](https://bg3.wiki/wiki/Shields_(equipment))는 방어력 +2를 부여하지만, 일부 희귀한 방패는 방어력 +3을 부여한다.
 
-기타 보너스에는 갑옷을 입은 동안 방어력 +1을 부여하는 [방어술](../features/passive/defence.md) 전투 방식이나, 항상 방어력 +1을 부여하는 [보호의 망토](https://bg3.wiki/wiki/Cloak_of_Protection) 같은 것이 있다. 방어력 보너스는 서로 중첩된다.
+기타 보너스에는 갑옷을 입은 동안 방어력 +1을 부여하는 [방어술](https://bg3.wiki/wiki/Defence) 전투 방식이나, 항상 방어력 +1을 부여하는 [보호의 망토](https://bg3.wiki/wiki/Cloak_of_Protection) 같은 것이 있다. 방어력 보너스는 서로 중첩된다.
 
 #### 기타 공식
 
@@ -100,11 +100,11 @@ wiki_categories:
 
 - 13 + 민첩 수정치 + 방패 보너스 + 기타 보너스와 페널티
 
-[비무장 방어 (바바리안)](https://bg3.wiki/wiki/Unarmoured_Defence_(Barbarian)):
+[비무장 방어 (바바리안)](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian)):
 
 - 10 + 건강 수정치 + 민첩 수정치 + 방패 보너스 + 기타 보너스와 페널티
 
-[비무장 방어 (몽크)](https://bg3.wiki/wiki/Unarmoured_Defence_(Monk)):
+[비무장 방어 (몽크)](https://bg3.wiki/wiki/Unarmoured_Defence_(monk)):
 
 - 10 + 지혜 수정치 + 민첩 수정치 + 기타 보너스와 페널티
 
@@ -130,9 +130,9 @@ wiki_categories:
 
 | [지능](abilities/intelligence.md) | [지혜](abilities/wisdom.md) | [매력](abilities/charisma.md) |
 |---|---|---|
-| [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)<br> [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight)<br> [위저드](../classes/wizard.md)<br> | [클레릭](../classes/cleric.md)<br> [드루이드](../classes/druid.md)<br> [몽크](../classes/monk.md)<br> [레인저](../classes/ranger.md)<br> | [바바리안](../classes/barbarian.md)<br> [바드](../classes/bard.md)<br> [팔라딘](../classes/paladin.md)<br> [소서러](../classes/sorcerer.md)<br> [워락](../classes/warlock.md)<br> |
+| [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)<br> [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight)<br> [위저드](../classes/wizard.md)<br> | [클레릭](../classes/cleric.md)<br> [드루이드](../classes/druid.md)<br> [몽크](https://bg3.wiki/wiki/Monk)<br> [레인저](https://bg3.wiki/wiki/Ranger)<br> | [바바리안](https://bg3.wiki/wiki/Barbarian)<br> [바드](https://bg3.wiki/wiki/Bard)<br> [팔라딘](https://bg3.wiki/wiki/Paladin)<br> [소서러](../classes/sorcerer.md)<br> [워락](../classes/warlock.md)<br> |
 
-발더스 게이트 3에서는 [두루마리](../items/consumables/scrolls.md)로 주문을 시전할 때에도 같은 능력치 수정치가 적용되며, 시전하는 주문이 원래 자신의 클래스가 쓸 수 없는 주문이어도 마찬가지다. 예를 들어 [소서러](../classes/sorcerer.md)가 두루마리로 [유도 화살](https://bg3.wiki/wiki/Guiding_Bolt)([클레릭](../classes/cleric.md) 전용 주문)을 시전하면 그 주문의 명중 굴림에 자신의 [매력](abilities/charisma.md) 수정치를 더한다.
+발더스 게이트 3에서는 [두루마리](https://bg3.wiki/wiki/Scrolls)로 주문을 시전할 때에도 같은 능력치 수정치가 적용되며, 시전하는 주문이 원래 자신의 클래스가 쓸 수 없는 주문이어도 마찬가지다. 예를 들어 [소서러](../classes/sorcerer.md)가 두루마리로 [유도 화살](https://bg3.wiki/wiki/Guiding_Bolt)([클레릭](../classes/cleric.md) 전용 주문)을 시전하면 그 주문의 명중 굴림에 자신의 [매력](abilities/charisma.md) 수정치를 더한다.
 
 #### 수정치의 값
 
@@ -151,9 +151,9 @@ wiki_categories:
 
 ### 숙련 보너스
 
-공격하는 크리처가 자신이 하는 공격에 맞는 종류의 [숙련](proficiency.md)을 가지고 있으면, 그 크리처의 [숙련 보너스](https://bg3.wiki/wiki/Proficiency_Bonus)가 굴림 결과에 더해진다.
+공격하는 크리처가 자신이 하는 공격에 맞는 종류의 [숙련](proficiency.md)을 가지고 있으면, 그 크리처의 [숙련 보너스](proficiency.md)가 굴림 결과에 더해진다.
 
-[무기](../equipment/weapons/weapons.md) 공격의 경우, 크리처는 공격에 사용하는 무기에 숙련되어 있어야 한다. 주문 공격의 경우 모든 크리처가 자동으로 숙련된 것으로 본다.
+[무기](https://bg3.wiki/wiki/Weapons) 공격의 경우, 크리처는 공격에 사용하는 무기에 숙련되어 있어야 한다. 주문 공격의 경우 모든 크리처가 자동으로 숙련된 것으로 본다.
 
 보너스의 값은 공격하는 크리처의 레벨에 따라 다르다:
 
@@ -166,11 +166,11 @@ wiki_categories:
 ## 같이 보기
 
 - [명중 굴림에 영향을 주는 특성 및 아이템 목록](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_attack_rolls)
-- [명중 굴림의 이점 및 불리점 출처 목록](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md)
+- [명중 굴림의 이점 및 불리점 출처 목록](https://bg3.wiki/wiki/List_of_sources_of_advantage_and_disadvantage_on_attack_rolls)
 
 ## 주석 및 참고
 
 1. ↑ [하플링의 행운](https://bg3.wiki/wiki/Halfling_Luck)은 거의 모든 내추럴 1 굴림을 처음 한 번 다시 굴리게 해 준다. 다시 1이 나올 수도 있지만 이는 드물며, 따라서 이 종족 재주는 대부분의 치명적 실패를 무효로 한다.
 2. ↑ [노틸로이드](https://bg3.wiki/wiki/Nautiloid)에 있는 동안에는 파티원과 그 소환수가 치명적 실패를 하지 않는다.
-3. ↑ [평갑 숙련자](https://bg3.wiki/wiki/Medium_Armour_Master_(feat)) 재주는 이 제한을 +2에서 +3으로 올린다.
+3. ↑ [평갑 숙련자](https://bg3.wiki/wiki/Feats#Medium_Armour_Master) 재주는 이 제한을 +2에서 +3으로 올린다.
 4. ↑ 희귀한 평갑 네 가지에는 [특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 지속 효과가 있어, 착용자가 민첩 수정치 전체를 방어력에 더할 수 있다: [민첩의 갑옷](https://bg3.wiki/wiki/Armour_of_Agility), [날 선 올가미 흉갑](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass), [원치 않는 걸작 미늘 갑옷](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail), [유안티 미늘 갑옷](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail).
