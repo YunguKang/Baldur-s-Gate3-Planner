@@ -46,7 +46,7 @@ wiki_categories:
 
 - [하이 엘프](https://bg3.wiki/wiki/Elf#High_elf)
 - [우드 엘프](https://bg3.wiki/wiki/Elf#Wood_elf)
-- [롤스 서약 드로우](https://bg3.wiki/wiki/Drow#Lolth-sworn_drow)
+- [롤스의 맹신자 드로우](https://bg3.wiki/wiki/Drow#Lolth-sworn_drow)
 - [셀다린 드로우](https://bg3.wiki/wiki/Drow#Seldarine_drow)
 - [하이 하프엘프](https://bg3.wiki/wiki/Half-elf#High_half-elf)
 - [우드 하프엘프](https://bg3.wiki/wiki/Half-elf#Wood_half-elf)

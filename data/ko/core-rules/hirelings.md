@@ -90,7 +90,7 @@ wiki_categories:
 - [딥 노움](https://bg3.wiki/wiki/Gnome#Deep_Gnomes)
 - [드로우 하프엘프](https://bg3.wiki/wiki/Half-elf#Drow_half-elf)
 - [포레스트 노움](https://bg3.wiki/wiki/Gnome#Forest_gnome)
-- [롤스 서약 드로우](https://bg3.wiki/wiki/Drow#Lolth-sworn_drow) (동료 [민타라](https://bg3.wiki/wiki/Minthara)가 해당)
+- [롤스의 맹신자 드로우](https://bg3.wiki/wiki/Drow#Lolth-sworn_drow) (동료 [민타라](https://bg3.wiki/wiki/Minthara)가 해당)
 - [실드 드워프](https://bg3.wiki/wiki/Dwarf#Shield_dwarf)
 - [스트롱하트 하플링](https://bg3.wiki/wiki/Halfling#Strongheart_halfling)
 - [우드 엘프](https://bg3.wiki/wiki/Elf#Wood_elf) (동료 [할신](https://bg3.wiki/wiki/Halsin)이 해당)
