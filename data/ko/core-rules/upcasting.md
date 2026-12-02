@@ -23,7 +23,7 @@ wiki_categories:
 - 클래스별 주문 목록
 - • [바드](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [클레릭](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [드루이드](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [팔라딘](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [레인저](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [소서러](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [워락](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [위저드](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [비전 괴도](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [비술 기사](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
 - 기타 목록
-- • 상위 시전 가능한 주문<br>• [치유 주문](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [비플레이어 캐릭터 주문](https://bg3.wiki/wiki/List_of_비플레이어 캐릭터_spells)<br>• [의식 주문](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [두루마리](https://bg3.wiki/wiki/Scrolls)
+- • 상위 시전 가능한 주문<br>• [치유 주문](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC 주문](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [의식 주문](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [두루마리](https://bg3.wiki/wiki/Scrolls)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
 **상위 시전**은 주문시전자가 낮은 레벨의 주문을 시전하는 데 더 높은 레벨의 주문 슬롯을 쓰기로 선택하는 것이다.

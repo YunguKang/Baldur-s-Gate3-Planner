@@ -41,9 +41,9 @@ wiki_categories:
 - **[예리한 감각](https://bg3.wiki/wiki/Keen_Senses)**: [포착](../core-rules/skills/perception.md) 기술에 [숙련](../core-rules/proficiency.md)을 얻는다.
 - **[드로우 마법](../features/other/drow-magic.md)**: 다음 [주문](../spells/spells.md)을 사용할 수 있게 된다: • 소마법: [춤추는 빛](../spells/level-0/dancing-lights.md) (캐릭터 레벨 1에)<br>• 1레벨 주문: [드로우 마법: 요정불](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire) (캐릭터 레벨 3에) 재충전: [긴 휴식](../core-rules/resting.md)<br>• 2레벨 주문: [어둠](../spells/level-2/darkness.md) (캐릭터 레벨 5에) 재충전: [긴 휴식](../core-rules/resting.md)
 
-### 비플레이어 캐릭터 특성
+### NPC 특성
 
-플레이어 캐릭터는 그렇지 않지만, 일부 비플레이어 캐릭터 드로우 캐릭터는 위의 특성에 더해 다음 지속 효과 특성을 가진다:
+플레이어 캐릭터는 그렇지 않지만, 일부 NPC 드로우 캐릭터는 위의 특성에 더해 다음 지속 효과 특성을 가진다:
 
 - **[햇빛 민감성](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: 햇빛 속에 있는 동안 이 크리처는 [명중 굴림](../core-rules/attacks.md)과 시각에 의존하는 [포착](../core-rules/skills/perception.md) 판정에 [불리점](../core-rules/advantage.md)을 받는다.
 

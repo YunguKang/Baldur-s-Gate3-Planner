@@ -52,7 +52,7 @@ wiki_categories:
 
 ### 죽음
 
-- 중요한 비플레이어 캐릭터를 포함해 파티에 속하지 않은 캐릭터 대부분은 생명력이 0이 되면 즉시 죽는다.
+- 중요한 NPC를 포함해 파티에 속하지 않은 캐릭터 대부분은 생명력이 0이 되면 즉시 죽는다.
   - 이들은 죽음 내성 굴림을 하지 **않으며** **부활시킬 수 없다**.
   - 예외는 대부분의 아이들(고블린 아이 제외)로, 특정 스토리 이벤트가 아니면 죽일 수 없다.[1]
 - 파티원은 피해로 즉사하지 않는다. 생명력이 0이 된 파티원은 남은 피해가 최대 생명력을 넘는지와 상관없이 [쓰러짐](https://bg3.wiki/wiki/Downed) 상태가 된다. [야생 변신](https://bg3.wiki/wiki/Wild_Shape)한 크리처는 예외다. 다만 낭떠러지로 떨어지거나 각종 스토리 이벤트처럼 즉사하는 다른 경우는 있다.
@@ -85,7 +85,7 @@ wiki_categories:
   - [암시야](https://bg3.wiki/wiki/Darkvision)는 40ft로, [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision)는 80ft로 줄었다.
 - 엄폐 메커니즘은 구현되지 않았지만, 원거리 무기 공격, [던지기](https://bg3.wiki/wiki/Throw) 공격, 투사체 주문에는 여전히 대상까지의 시야가 필요하다.
 - 대상보다 10ft 이상 높은 곳에 있는 크리처가 원거리 공격을 하면 [고지대](high-ground-rules.md) 덕분에 명중 굴림에 +2 보너스를 받는다. 대상보다 10ft 이상 낮은 곳에 있는 크리처가 원거리 공격을 하면 저지대 때문에 명중 굴림에 -2 페널티를 받는다. [명사수](https://bg3.wiki/wiki/Feats#Sharpshooter) 재주는 저지대 페널티를 없앤다.
-- 청각 기반 감지 규칙은 구현되지 않았으며, 비플레이어 캐릭터는 눈에 보이는 것만 감지할 수 있다. 캐릭터가 어떤 크리처의 시야 원뿔에도 들어 있지 않을 때 [숨으면](https://bg3.wiki/wiki/Hide) 자동으로 성공한다. 크리처의 시야 원뿔 안에서 숨으려 하거나, 이미 숨은 상태에서 크리처의 시야 원뿔에 들어가면, 크리처의 감각(암시야나 [맹안시](https://bg3.wiki/wiki/Blindsight) 등)과 숨는 쪽의 [가려짐](obscurity.md) 정도에 따라 자동으로 발각되거나 크리처의 수동 포착을 상대로 [은신](skills/stealth.md) 판정을 굴릴 수 있다.
+- 청각 기반 감지 규칙은 구현되지 않았으며, NPC는 눈에 보이는 것만 감지할 수 있다. 캐릭터가 어떤 크리처의 시야 원뿔에도 들어 있지 않을 때 [숨으면](https://bg3.wiki/wiki/Hide) 자동으로 성공한다. 크리처의 시야 원뿔 안에서 숨으려 하거나, 이미 숨은 상태에서 크리처의 시야 원뿔에 들어가면, 크리처의 감각(암시야나 [맹안시](https://bg3.wiki/wiki/Blindsight) 등)과 숨는 쪽의 [가려짐](obscurity.md) 정도에 따라 자동으로 발각되거나 크리처의 수동 포착을 상대로 [은신](skills/stealth.md) 판정을 굴릴 수 있다.
 - [교묘함](https://bg3.wiki/wiki/Finesse)과 [투척](https://bg3.wiki/wiki/Thrown) 속성을 모두 가진 무기로 원거리 공격을 할 때, 명중 굴림은 공격자의 근력과 [민첩](abilities/dexterity.md) 수정치 중 높은 쪽을 고르는 대신 [근력](abilities/strength.md) 수정치를 사용한다(의도된 것이 아니라 개발진의 실수일 가능성이 높다). 하지만 피해 굴림은 공격자의 근력과 민첩 수정치 중 높은 쪽을 사용한다.
 
 ### 주문 시전
@@ -105,7 +105,7 @@ wiki_categories:
 - [위저드](../classes/wizard.md) 레벨이 1 이상인 캐릭터는 자신이 주문 슬롯을 가진 레벨까지의 주문서를 [필사](transcribing-scrolls.md)할 수 있다. 예를 들어 위저드 1레벨과 클레릭 2레벨인 캐릭터는 [유효 주문 시전자 레벨](https://bg3.wiki/wiki/Spells)이 3이어서 2레벨 주문 슬롯을 얻으므로, 주문서를 필사해 2레벨 위저드 주문을 배울 수 있다.
 - 소마법은 11레벨이 아니라 캐릭터 레벨 10에 두 번째 강화를 받는다.
 - 레벨 상한이 12이므로 캐릭터는 일반적으로 7레벨 이상의 주문을 쓸 수 없다(7레벨 주문 슬롯은 클래스 레벨 13에 생기기 때문이다).
-  - 예외는 비플레이어 캐릭터만 쓸 수 있고 기술적으로 9레벨로 분류되는 몇몇 주문과, 스토리에서 특정 선택을 하면 일회용 능력으로 쓸 수 있는 [권능어: 죽음](https://bg3.wiki/wiki/Power_Word_Kill)이다.
+  - 예외는 NPC만 쓸 수 있고 기술적으로 9레벨로 분류되는 몇몇 주문과, 스토리에서 특정 선택을 하면 일회용 능력으로 쓸 수 있는 [권능어: 죽음](https://bg3.wiki/wiki/Power_Word_Kill)이다.
 
 ### 행동 경제
 
@@ -194,9 +194,9 @@ wiki_categories:
 ## 비고
 
 1. ↑ 파티는 아이를 죽이거나 기절시켜도 경험치를 받지 않는다. 아이가 죽으면 게임의 전투 기록에는 그대로 반영되지만, (고블린이 아닌) 아이는 치명적인 사건 뒤에도 달아나는 모습이 나오고, 많은 경우 얼마 뒤 공격받았던 자리로 돌아온다. [의식 불명](https://bg3.wiki/wiki/Knocked_Out)한 아이는 긴 휴식을 마칠 때까지 그 상태로 남는다.
-2. ↑ 얼리 액세스 핫픽스 10에서[url 1] 라리안은 다음과 같이 썼다: "우리는 주사위 굴림 종형 곡선의 극단을 완화해 보려고 패치 4에서 조작된 주사위를 도입했습니다... 이제부터 조작된 주사위는 굴리는 캐릭터에게 유리한 쪽으로만 난수를 조정합니다. 즉 연속으로 운 좋게 명중했다고 해서 그것을 상쇄하려고 빗나가게 만들지 않습니다. 이 변경은 비플레이어 캐릭터와 적에게도 적용됩니다." 적이 훨씬 자주 명중한다고 많이 거론된 사례는 버그와 관련이 있었으며, 라리안은 이 버그가 정식 출시 전에 수정되었다고 말한다.[url 2]
+2. ↑ 얼리 액세스 핫픽스 10에서[url 1] 라리안은 다음과 같이 썼다: "우리는 주사위 굴림 종형 곡선의 극단을 완화해 보려고 패치 4에서 조작된 주사위를 도입했습니다... 이제부터 조작된 주사위는 굴리는 캐릭터에게 유리한 쪽으로만 난수를 조정합니다. 즉 연속으로 운 좋게 명중했다고 해서 그것을 상쇄하려고 빗나가게 만들지 않습니다. 이 변경은 NPC와 적에게도 적용됩니다." 적이 훨씬 자주 명중한다고 많이 거론된 사례는 버그와 관련이 있었으며, 라리안은 이 버그가 정식 출시 전에 수정되었다고 말한다.[url 2]
 3. ↑ 라리안은 그 쓰임을 "친절한 DM"이 있는 것과 비슷하다고 설명했다.[url 3]
 
 1. ↑ 라리안 스튜디오 포럼: Jess (2021-04-15). [Hotfix #10 Now Live! PC/Mac v4.1.104.3536 Stadia v4.1.103.0641](https://forums.larian.com/ubbthreads.php?Number=769744&ubb=showflat). 2025-11-26에 확인. 2025-09-14에 원본에서 [보존됨](https://web.archive.org/web/20250914070510/https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=769744).
-2. ↑ PCGamesN: Will Nelson (2023-07-29). [Baldur's Gate 3's rigged dice rolls won't give 비플레이어 캐릭터s 400% extra damage](https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix). 2025-11-26에 확인. 2025-09-13에 원본에서 [보존됨](https://web.archive.org/web/20250913022015/https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix).
+2. ↑ PCGamesN: Will Nelson (2023-07-29). [Baldur's Gate 3's rigged dice rolls won't give NPCs 400% extra damage](https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix). 2025-11-26에 확인. 2025-09-13에 원본에서 [보존됨](https://web.archive.org/web/20250913022015/https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix).
 3. ↑ PC Gamer: Mollie Taylor (2023-08-11). [If you're stuck in the middle of Baldur's Gate 3's karmic dice debate, Larian says you should think of it like 'a friendly DM'](https://www.pcgamer.com/if-youre-stuck-in-the-middle-of-baldurs-gate-3s-karmic-dice-debate-larian-says-you-should-think-of-it-like-a-friendly-dm/). 2025-11-26에 확인. 2025-04-06에 원본에서 [보존됨](https://web.archive.org/web/20250406095938/https://www.pcgamer.com/if-youre-stuck-in-the-middle-of-baldurs-gate-3s-karmic-dice-debate-larian-says-you-should-think-of-it-like-a-friendly-dm/).

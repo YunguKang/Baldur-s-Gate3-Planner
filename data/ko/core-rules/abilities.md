@@ -234,7 +234,7 @@ wiki_categories:
 
 - **민첩 판정**: 민첩 판정은 날렵하게 움직이려 할 때 이루어진다.
 - **곡예**: [곡예](skills/acrobatics.md)는 밀쳐짐 시도에 저항하는 데 쓰인다.
-- **손재주**: [손재주](skills/sleight-of-hand.md)는 자물쇠를 따거나, [함정](trap.md)을 해제하거나, 비플레이어 캐릭터를 소매치기하거나, 들키지 않고 아이템을 절도하려 할 때 쓰인다.
+- **손재주**: [손재주](skills/sleight-of-hand.md)는 자물쇠를 따거나, [함정](trap.md)을 해제하거나, NPC를 소매치기하거나, 들키지 않고 아이템을 절도하려 할 때 쓰인다.
 - **은신**: [은신](skills/stealth.md)은 다른 캐릭터로부터 [숨기](https://bg3.wiki/wiki/Hide)를 할 때와 [상급 투명](https://bg3.wiki/wiki/Greater_Invisibility_(condition)) 상태에서 들키지 않으려 할 때 쓰인다.
 
 #### 민첩 내성 굴림

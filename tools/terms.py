@@ -181,6 +181,8 @@ def align(apply: bool):
                     and sr["ko"] != r["ko"] and r.get("status") != "verified":
                 pairs.append((r["ko"], sr["ko"]))
                 r["ko"] = sr["ko"]
+    # never rename short or Latin-only strings globally (e.g. "NPC")
+    pairs = [(o, n) for o, n in pairs if len(o) >= 3 and re.search(r"[\uac00-\ud7a3]", o)]
     for old, new in pairs:
         print(f"{old} -> {new}")
     print(f"{len(pairs)} changes")

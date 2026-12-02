@@ -41,7 +41,7 @@ wiki_categories:
 
 ## 우선권 보너스
 
-많은 클래스 특성, [재주](https://bg3.wiki/wiki/Feats), 마법 아이템, 소모품이 굴림에 추가 보너스를 부여하여 캐릭터의 우선권을 높일 수 있다. 이 중 상당수는 [비플레이어 캐릭터](non-player-characters.md)도 사용한다. 테이블탑 규칙과 달리 우선권은 민첩 판정으로 취급되지 *않으므로*, [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades)이나 [능력 강화: 고양이의 우아함 (상태)](https://bg3.wiki/wiki/Cat's_Grace_(condition)) 같은 특성이나 효과의 영향을 받지 않는다.
+많은 클래스 특성, [재주](https://bg3.wiki/wiki/Feats), 마법 아이템, 소모품이 굴림에 추가 보너스를 부여하여 캐릭터의 우선권을 높일 수 있다. 이 중 상당수는 [NPC](non-player-characters.md)도 사용한다. 테이블탑 규칙과 달리 우선권은 민첩 판정으로 취급되지 *않으므로*, [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades)이나 [능력 강화: 고양이의 우아함 (상태)](https://bg3.wiki/wiki/Cat's_Grace_(condition)) 같은 특성이나 효과의 영향을 받지 않는다.
 
 | 출처 | 값 | 유형 | 하위 유형 | 기타 |
 |---|---|---|---|---|

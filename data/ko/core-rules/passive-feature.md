@@ -19,9 +19,9 @@ wiki_categories:
 
 ## 개요
 
-지속 효과 특성은 대부분 [아이템](https://bg3.wiki/wiki/Items), [클래스](https://bg3.wiki/wiki/Classes), [종족](https://bg3.wiki/wiki/Races), 이야기 진행 중에 내린 결정, 그 밖의 게임 내 행동을 통해 적용된다. 많은 [비플레이어 캐릭터](non-player-characters.md)가 고유한 지속 효과를 지니며, 그중에는 특정 [난이도](difficulty.md)에서만 적용되는 것도 있다.
+지속 효과 특성은 대부분 [아이템](https://bg3.wiki/wiki/Items), [클래스](https://bg3.wiki/wiki/Classes), [종족](https://bg3.wiki/wiki/Races), 이야기 진행 중에 내린 결정, 그 밖의 게임 내 행동을 통해 적용된다. 많은 [NPC](non-player-characters.md)가 고유한 지속 효과를 지니며, 그중에는 특정 [난이도](difficulty.md)에서만 적용되는 것도 있다.
 
-지속 효과 특성이 다른 [특성](features.md)과 다른 주된 점은 행동을 취하지 않아도 대상에게 계속 영향을 준다는 것이다. 다만 일부 지속 효과 특성은 그 자체가 행동을 취할 수 있게 해 준다. [명예 모드](difficulty.md) 전용 지속 효과 특성이 그 예로, 특정 비플레이어 캐릭터가 [전설적 행동](https://bg3.wiki/wiki/Legendary_actions)을 쓸 수 있게 한다.
+지속 효과 특성이 다른 [특성](features.md)과 다른 주된 점은 행동을 취하지 않아도 대상에게 계속 영향을 준다는 것이다. 다만 일부 지속 효과 특성은 그 자체가 행동을 취할 수 있게 해 준다. [명예 모드](difficulty.md) 전용 지속 효과 특성이 그 예로, 특정 NPC가 [전설적 행동](https://bg3.wiki/wiki/Legendary_actions)을 쓸 수 있게 한다.
 
 ## 같이 보기
 

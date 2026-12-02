@@ -15,7 +15,7 @@ wiki_categories:
 
 # 죽음 내성 굴림 (Death saving throw)
 
-**죽음 내성 굴림**은 [쓰러짐](https://bg3.wiki/wiki/Downed) 상태의 크리처가 죽지 않기 위해 해야 하는 특수한 종류의 [내성 굴림](saving-throws.md)이다. 보통 죽음 내성 굴림은 플레이어 캐릭터, [동료](https://bg3.wiki/wiki/Companions), 일부 주요 [비플레이어 캐릭터](non-player-characters.md)만 한다. 대부분의 적 크리처는 [비살상](https://bg3.wiki/wiki/Non-Lethal_Damage)이 아닌 [피해](damage.md)로 [생명력](hit-points.md)이 0이 되면 그대로 죽는다.
+**죽음 내성 굴림**은 [쓰러짐](https://bg3.wiki/wiki/Downed) 상태의 크리처가 죽지 않기 위해 해야 하는 특수한 종류의 [내성 굴림](saving-throws.md)이다. 보통 죽음 내성 굴림은 플레이어 캐릭터, [동료](https://bg3.wiki/wiki/Companions), 일부 주요 [NPC](non-player-characters.md)만 한다. 대부분의 적 크리처는 [비살상](https://bg3.wiki/wiki/Non-Lethal_Damage)이 아닌 [피해](damage.md)로 [생명력](hit-points.md)이 0이 되면 그대로 죽는다.
 
 ## 죽음 내성 굴림 굴리기
 

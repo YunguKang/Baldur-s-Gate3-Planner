@@ -83,7 +83,7 @@ wiki_categories:
 | [인도](https://bg3.wiki/wiki/Guidance) | - | 주문이 끝날 때까지 해당하는 모든 판정에 보너스가 자동으로 적용된다. 다시 사용하면 지속 시간이 초기화되며 주문이 끝나지 않는다. 대화 중에 불이익 없이 (다시) 시전할 수 있다. |
 | [빛](https://bg3.wiki/wiki/Light) | 지속 시간 증가: [긴 휴식](resting.md)까지. 효과 범위 증가: 반경 7.5 m (25 ft). | 지역 전체가 밝은 빛이 된다. |
 | [마법사의 손](https://bg3.wiki/wiki/Mage_Hand) | 사거리 증가: 18 m (60 ft). 지속 시간 증가: [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)는 [긴 휴식](resting.md)까지. | 짧은 휴식마다 한 번만 시전할 수 있다. 손은 소환된 크리처이며 [밀치기](https://bg3.wiki/wiki/Shove)와 [던지기](https://bg3.wiki/wiki/Throw) 행동을 사용할 수 있다. 손이 투명한 경우 그 투명은 [투명](https://bg3.wiki/wiki/Invisibility_(disambiguation)) 주문과 같은 방식으로 작동한다(단, 지속 시간은 무제한). 따라서 예를 들어 소매치기를 하고 나면 모습이 드러난다. |
-| [하급 환영](https://bg3.wiki/wiki/Minor_Illusion) | 사거리 증가: 18 m (60 ft). | 시전해도 은신이 풀리지 않는다. 이 주문으로는 비플레이어 캐릭터가 조사하러 다가오거나 돌아볼 수 있는 주의 분산 거리만 만들 수 있다. 환영술로 만들 수 있는 것은 한 번 야옹 하고 우는 고양이뿐이다. |
+| [하급 환영](https://bg3.wiki/wiki/Minor_Illusion) | 사거리 증가: 18 m (60 ft). | 시전해도 은신이 풀리지 않는다. 이 주문으로는 NPC가 조사하러 다가오거나 돌아볼 수 있는 주의 분산 거리만 만들 수 있다. 환영술로 만들 수 있는 것은 한 번 야옹 하고 우는 고양이뿐이다. |
 | [독 분사](https://bg3.wiki/wiki/Poison_Spray) | - | - |
 | [불꽃 생성](https://bg3.wiki/wiki/Produce_Flame) | 지속 시간 증가: [긴 휴식](resting.md)까지. 효과 범위 증가: 반경 9 m (30 ft). | [클레릭](../classes/cleric.md) 주문 목록에 추가되었다. 지역 전체가 밝은 빛이 된다. |
 | [서리 광선](https://bg3.wiki/wiki/Ray_of_Frost) | - | [물](surfaces/water-surface.md) 또는 [피](https://bg3.wiki/wiki/Blood_(surface)) 표면을 얼려 [얼음](surfaces/ice.md) 표면으로 만들 수 있다. 그런 표면 위에 서 있는 대상을 맞혀도 해당 표면이 얼며, 그 위에 서 있는 모두가 민첩 내성 굴림을 해야 하고 실패하면 넘어짐 상태가 된다. |
@@ -113,7 +113,7 @@ wiki_categories:
 | [결투 강요](https://bg3.wiki/wiki/Compelled_Duel) | 지속 시간 축소: 3턴. | 이 주문은 시전자의 행동이나 이동을 제한하지 않는다. 적이 플레이어가 조종하는 캐릭터에게 시전하면 대상 캐릭터를 조종할 수 없게 되며, 대상은 자기 턴마다 힘닿는 대로 시전자를 공격한다. |
 | [물 생성 또는 파괴](https://bg3.wiki/wiki/Create_or_Destroy_Water) | 효과 범위: 반경 4 m (13 ft) + 상위 시전 레벨당 2 m (7 ft). | 용기에 물을 채우거나 용기의 물을 없애는 선택지는 구현되지 않았다. 물 생성은 [물](surfaces/water-surface.md) 표면을 만들고 지역 내 크리처에게 [젖음](https://bg3.wiki/wiki/Wet) 상태를 부여하며, 물 파괴는 물 및 [기름칠](surfaces/grease-surface.md) 표면과 젖음 상태를 제거한다. 물 생성은 캐릭터에게 묻은 피와 먼지도 제거하고 화염도 끈다. |
 | [상처 치료](https://bg3.wiki/wiki/Cure_Wounds) | - | - |
-| [변장](https://bg3.wiki/wiki/Disguise_Self) | 지속 시간 증가: [긴 휴식](resting.md)까지. | [의식](https://bg3.wiki/wiki/Spells) 주문이 되었다. 시전자는 미리 정해진 외형 32개 중에서 골라야 하며, 그중 게임 속 비플레이어 캐릭터와 닮은 것은 없다. 크기 분류가 충분히 작은 변장을 쓰면 원래 더 작은 크리처만 갈 수 있는 지역에 들어갈 수 있고, 변장을 통해 [드워프 투척 망치](https://bg3.wiki/wiki/Dwarven_Thrower)처럼 종족에 따라 달라지는 마법 효과도 받을 수 있어, 완전 변이(True Polymorph)의 약한 버전에 더 가깝게 작동한다. |
+| [변장](https://bg3.wiki/wiki/Disguise_Self) | 지속 시간 증가: [긴 휴식](resting.md)까지. | [의식](https://bg3.wiki/wiki/Spells) 주문이 되었다. 시전자는 미리 정해진 외형 32개 중에서 골라야 하며, 그중 게임 속 NPC와 닮은 것은 없다. 크기 분류가 충분히 작은 변장을 쓰면 원래 더 작은 크리처만 갈 수 있는 지역에 들어갈 수 있고, 변장을 통해 [드워프 투척 망치](https://bg3.wiki/wiki/Dwarven_Thrower)처럼 종족에 따라 달라지는 마법 효과도 받을 수 있어, 완전 변이(True Polymorph)의 약한 버전에 더 가깝게 작동한다. |
 | [불협화음의 속삭임](https://bg3.wiki/wiki/Dissonant_Whispers) | - | [공포](https://bg3.wiki/wiki/Frightened) 상태를 부여하며, 이 상태는 크리처를 움직이지 못하게 한다. |
 | [신성한 은총](https://bg3.wiki/wiki/Divine_Favour) | 지속 시간 축소: 3턴. | - |
 | [도약 강화](https://bg3.wiki/wiki/Enhance_Leap) | - | [도약](https://bg3.wiki/wiki/Jump) 행동과 혼동하지 않도록 '도약'(Jump)에서 이름이 변경되었다. [의식](https://bg3.wiki/wiki/Spells) 주문이 되었다. 시전자의 *기본 도약 거리*에만 영향을 준다. 도약 거리를 늘리는 다른 수정치([운동선수](https://bg3.wiki/wiki/Feats)와 [상급 무갑 이동](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)의 효과 등)는 3배가 되지 않는다. |
@@ -279,7 +279,7 @@ wiki_categories:
 | [괴물 포박](https://bg3.wiki/wiki/Hold_Monster) | 사거리 축소: 18 m (60 ft). | 주문 자체는 변경되지 않았지만, 이 효과를 포함하는 *모든* [마비](https://bg3.wiki/wiki/Paralyzed_(status_group)) 계열 상태에서 자동 치명타가 되는 거리가 10 ft (3 m)로 늘었다. |
 | [곤충 떼](https://bg3.wiki/wiki/Insect_Plague) | 사거리 축소: 18 m (60 ft). | - |
 | [집단 상처 치료](https://bg3.wiki/wiki/Mass_Cure_Wounds) | - | - |
-| [이계 속박](https://bg3.wiki/wiki/Planar_Binding) | 지속 시간 축소: 10턴 ([집중](concentration.md)). | 시전 시간 축소: 1 [행동](resources.md). 크게 단순화되어, 대상이 내성 굴림에 실패하면 대상을 매혹하고 지속 시간 동안 아군 비플레이어 캐릭터로 만들 뿐이다. 상위 시전해도 지속 시간이 늘지 않는다. |
+| [이계 속박](https://bg3.wiki/wiki/Planar_Binding) | 지속 시간 축소: 10턴 ([집중](concentration.md)). | 시전 시간 축소: 1 [행동](resources.md). 크게 단순화되어, 대상이 내성 굴림에 실패하면 대상을 매혹하고 지속 시간 동안 아군 NPC로 만들 뿐이다. 상위 시전해도 지속 시간이 늘지 않는다. |
 | [외견 변화](https://bg3.wiki/wiki/Seeming) | 사거리 증가: 18 m (60 ft). 지속 시간 증가: [긴 휴식](resting.md)까지. | [변장](https://bg3.wiki/wiki/Disguise_Self)과 같은 제한된 변장 목록을 쓴다. 활성 파티의 파티원 4명에게만 적용할 수 있다. 집중이 필요하다. |
 | [염동력](https://bg3.wiki/wiki/Telekinesis) | 지속 시간 축소: 10턴. | 물건을 던지는 데 주문 시전 능력치 판정이 필요 없다. 크리처를 던지려면 그 크리처가 [근력](abilities/strength.md) [내성 굴림](saving-throws.md)에 실패해야 한다. |
 | [바위 벽](https://bg3.wiki/wiki/Wall_of_Stone) | 사거리 축소: 18 m (60 ft). | 바위 판은 [정신](damage-types/psychic.md) 피해에 면역이고 [역장](damage-types/force.md) 및 [천둥](damage-types/thunder.md) 피해에 취약하다. |

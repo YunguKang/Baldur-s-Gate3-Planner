@@ -172,25 +172,47 @@ def cmd_links(args, apply):
     print(f"{total} link texts differ from the glossary" + (" (fixed)" if apply else ""))
 
 
+# link targets "](...)" and code spans are never rewritten
+PROTECTED_RE = re.compile(r"\]\((?:[^()\s]|\([^()\s]*\))+\)|`[^`\n]*`")
+
+
+def _replace_text(text: str, pat: re.Pattern, new: str) -> tuple[str, int]:
+    """Replace in plain text only; fix the particle right after each hit,
+    looking past a following link target "](...)" if there is one."""
+    out, n, pos = [], 0, 0
+    spans = [(m.start(), m.end()) for m in PROTECTED_RE.finditer(text)]
+
+    def protected(i: int) -> bool:
+        return any(a <= i < b for a, b in spans)
+
+    for m in pat.finditer(text):
+        if protected(m.start()) or m.start() < pos:
+            continue
+        out.append(text[pos:m.start()])
+        out.append(new)
+        pos = m.end()
+        lead = re.match(r"(\]\((?:[^()\s]|\([^()\s]*\))+\))?", text[pos:])
+        lead_s = lead.group(0) if lead else ""
+        rest = text[pos + len(lead_s):pos + len(lead_s) + 3]  # particle (≤2) + boundary
+        out.append(lead_s + fix_particle(new, rest))
+        pos += len(lead_s) + len(rest)
+        n += 1
+    out.append(text[pos:])
+    return "".join(out), n
+
+
 def cmd_replace(old, new, args, apply):
     total = 0
     pat = re.compile(re.escape(old))
     for ko in files(args):
         head, body = body_split(ko.read_text(encoding="utf-8"))
-        n = len(pat.findall(body))
+        new_body, n = _replace_text(body, pat, new)
         if not n:
             continue
         total += n
-        print(f"{ko.relative_to(ROOT)}: {n}")
+        print(f"{ko.relative_to(ROOT) if ko.is_relative_to(ROOT) else ko}: {n}")
         if apply:
-            parts = pat.split(body)
-            res = parts[0]
-            for seg in parts[1:]:
-                # particle may follow directly or after a link's ](...)
-                m = re.match(r"(\]\((?:[^()\s]|\([^()\s]*\))+\))?", seg)
-                lead = m.group(0) if m else ""
-                res += new + lead + fix_particle(new, seg[len(lead):])
-            ko.write_text(head + res, encoding="utf-8")
+            ko.write_text(head + new_body, encoding="utf-8")
     print(f"{total} occurrences of '{old}'" + (f" replaced with '{new}'" if apply else ""))
 
 

@@ -70,7 +70,7 @@ wiki_categories:
 - [자연의 올가미](https://bg3.wiki/wiki/Nature's_Snare)
 - [독살자의 장갑](https://bg3.wiki/wiki/Poisoner's_Gloves)
 
-- 다음 비플레이어 캐릭터 지속 효과 특성:
+- 다음 NPC 지속 효과 특성:
 
 - [부우알의 신도](https://bg3.wiki/wiki/BOOOAL's_Faithful_(condition))
 - [부식성 타격](https://bg3.wiki/wiki/Caustic_Strikes)

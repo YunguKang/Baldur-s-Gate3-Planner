@@ -44,7 +44,7 @@ wiki_categories:
 행동은 출처에 따라 분류된다.
 
 - ***일반 행동***: 일반 행동은 모든 크리처가 사용할 수 있는 행동이다.
-- ***클래스 행동***: 클래스 행동은 [클래스](https://bg3.wiki/wiki/Classes)나 [장비](https://bg3.wiki/wiki/Equipment)에서 얻는 것과 같은 [특성](features.md)을 통해 사용할 수 있는 행동이다. [비플레이어 캐릭터](non-player-characters.md)가 취하는 많은 행동도 클래스 행동으로 간주된다.
+- ***클래스 행동***: 클래스 행동은 [클래스](https://bg3.wiki/wiki/Classes)나 [장비](https://bg3.wiki/wiki/Equipment)에서 얻는 것과 같은 [특성](features.md)을 통해 사용할 수 있는 행동이다. [NPC](non-player-characters.md)가 취하는 많은 행동도 클래스 행동으로 간주된다.
 - ***종족 행동***: 종족 행동은 종족 특성을 통해 사용할 수 있는 행동이며, 오직 [종족](https://bg3.wiki/wiki/Races)에서만 얻는다.
 - ***상황 행동***: 상황 행동은 다른 능력, 특성, 상태의 결과로 해금된다. 이를 만든 조건이 끝날 때까지 캐릭터의 단축바 옆에 남아 있다. 한 예로 [기동 공격 (근접)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee))의 결과로 생기는 [강제 기동](https://bg3.wiki/wiki/Forced_Manoeuvre)이 있다.
 - ***무기 행동***: [무기 행동](https://bg3.wiki/wiki/Weapon_actions)은 [무기](https://bg3.wiki/wiki/Weapons)를 장착하면 사용할 수 있는 행동이다.

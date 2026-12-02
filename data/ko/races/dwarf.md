@@ -75,7 +75,7 @@ wiki_categories:
 
 - **두에르가 마법**: 다음 [소마법](../spells/lists/list-of-cantrips.md)을 사용할 수 있게 된다: • 레벨 3: [확대](../spells/level-0/enlarge-duergar.md) (재충전: [긴 휴식](../core-rules/resting.md), [집중](../core-rules/concentration.md)이 필요 없고 주문 슬롯을 사용하지 않는다).<br>• 레벨 5: [투명](../spells/level-0/invisibility-duergar.md) (재충전: 전투마다, 주문 슬롯을 사용하지 않는다).
 
-#### 비플레이어 캐릭터 캐릭터
+#### NPC 캐릭터
 
 또한 플레이어가 아닌 두에르가 캐릭터는 다음도 가진다:
 

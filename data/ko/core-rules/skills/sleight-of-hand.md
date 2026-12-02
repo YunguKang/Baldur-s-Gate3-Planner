@@ -42,7 +42,7 @@ wiki_categories:
 
 - 자물쇠 따기 ([도둑 도구](https://bg3.wiki/wiki/Thieves'_Tools) 필요)
 - [함정](../trap.md) 해체 ([함정 해체 도구](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) 필요)
-- 비플레이어 캐릭터 [소매치기](../stealing.md)
+- NPC [소매치기](../stealing.md)
 - 들키지 않고 아이템 [절도](../stealing.md)
 
 ## 보너스 및 페널티 수단

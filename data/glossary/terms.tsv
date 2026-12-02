@@ -3349,10 +3349,10 @@ Non-Lethal	비살상	draft	medium	rule
 Non-Origin Companions	비오리진 동료	draft	low	character
 non-playable	플레이 불가	draft	low	other
 non-playable race	플레이 불가 종족	draft	low	other
-Non-player character	비플레이어 캐릭터	draft	medium	rule
+Non-player character	NPC	draft	medium	keep NPC
 Non-player character (long form)	비플레이어 캐릭터	draft	low	rule
 Non-player character only	NPC 전용	draft	medium	table phrase
-Non-player characters	비플레이어 캐릭터	draft	medium	other
+Non-player characters	NPC	draft	medium	keep NPC
 Nonabune	노나분	draft	low	character
 Normal weapon damage	일반 무기 피해	draft	medium	rule
 Not Another Soul	단 한 명도 더는 안 된다	draft	low	inspiration
@@ -3370,8 +3370,8 @@ Now It's a Party!	이제야 파티답군!	draft	low	background goal
 Noxious Fumes	유독 연기	draft	low	rule
 Noxious Myconid	유독한 마이코니드	draft	low	creature
 Noxious Spore Grenade	유독 포자 수류탄	draft	low	item
-NPC	NPC	draft	high	rule
-NPCs	NPC	draft	high	other
+NPC	NPC	draft	medium	keep NPC
+NPCs	NPC	draft	medium	keep NPC
 nurses	간호사	draft	low	creature
 Nym Orlith	님 올리스	draft	low	character
 Nymessa	니메사	draft	low	character

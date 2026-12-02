@@ -239,7 +239,7 @@ wiki_categories:
 
 ## 사용되지 않는 숙련
 
-일부 [비플레이어 캐릭터](non-player-characters.md)는 플레이어 캐릭터와 [동료](https://bg3.wiki/wiki/Companions)가 얻을 수 없는 특수 무기 숙련 두 가지를 가지고 있다. 이 숙련에 해당하는 무기는 정상적인 방법으로 얻을 수 없으며 게임 파일에서만 언급된다.
+일부 [NPC](non-player-characters.md)는 플레이어 캐릭터와 [동료](https://bg3.wiki/wiki/Companions)가 얻을 수 없는 특수 무기 숙련 두 가지를 가지고 있다. 이 숙련에 해당하는 무기는 정상적인 방법으로 얻을 수 없으며 게임 파일에서만 언급된다.
 
 | 클래스 무기 숙련 | 클래스 무기 숙련 |
 |---|---|

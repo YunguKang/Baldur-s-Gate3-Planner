@@ -23,7 +23,7 @@ wiki_categories:
 - 클래스별 주문 목록
 - • [바드](list-of-bard-spells.md)<br>• [클레릭](list-of-cleric-spells.md)<br>• [드루이드](list-of-druid-spells.md)<br>• [팔라딘](list-of-paladin-spells.md)<br>• [레인저](list-of-ranger-spells.md)<br>• 소서러<br>• [워락](list-of-warlock-spells.md)<br>• [위저드](list-of-wizard-spells.md)<br>• [비전 괴도](list-of-arcane-trickster-spells.md)<br>• [비술 기사](list-of-eldritch-knight-spells.md)
 - 기타 목록
-- • [상위 시전 가능 주문](../../core-rules/upcasting.md)<br>• [치유 주문](list-of-healing-spells.md)<br>• [비플레이어 캐릭터 주문](../../lists/list-of-npc-spells.md)<br>• [의식 주문](list-of-ritual-spells.md)<br>• [두루마리](../../items/consumables/scrolls.md)
+- • [상위 시전 가능 주문](../../core-rules/upcasting.md)<br>• [치유 주문](list-of-healing-spells.md)<br>• [NPC 주문](../../lists/list-of-npc-spells.md)<br>• [의식 주문](list-of-ritual-spells.md)<br>• [두루마리](../../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
 [소서러](../../classes/sorcerer.md) 클래스가 레벨 업 시 배울 수 있는 주문 목록이다.
