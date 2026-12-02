@@ -15,7 +15,7 @@ wiki_categories:
 
 # Armour Trader Table
 
-The **Armour Trader Table**, also known as `EquipmentTrader_BodyArmor`, is a leveled [Treasure Table](https://bg3.wiki/wiki/Treasure_Table) containing regular [armour](https://bg3.wiki/wiki/Armour).
+The **Armour Trader Table**, also known as `EquipmentTrader_BodyArmor`, is a leveled [Treasure Table](https://bg3.wiki/wiki/Treasure_Table) containing regular [armour](../equipment/armour/armour.md).
 
 ## Drop table
 
@@ -26,18 +26,18 @@ Every item that the player is eligible for is dropped. E.g. at level 6, both Hal
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
 | Up to level 3 | Up to level 3 | Up to level 3 | Up to level 3 |
-| [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) | [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) | 1 | Always |
+| [Leather Armour](../equipment/armour/leather-armour.md) | [Leather Armour](../equipment/armour/leather-armour.md) | 1 | Always |
 | Up to level 4 | Up to level 4 | Up to level 4 | Up to level 4 |
-| [Chain Shirt](https://bg3.wiki/wiki/Chain_Shirt) | [Chain Shirt](https://bg3.wiki/wiki/Chain_Shirt) | 1 | Always |
-| [Hide Armour](https://bg3.wiki/wiki/Hide_Armour) | [Hide Armour](https://bg3.wiki/wiki/Hide_Armour) | 1 | Always |
-| [Padded Armour](https://bg3.wiki/wiki/Padded_Armour) | [Padded Armour](https://bg3.wiki/wiki/Padded_Armour) | 1 | Always |
-| [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour) | [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour) | 1 | Always |
+| [Chain Shirt](../equipment/armour/chain-shirt.md) | [Chain Shirt](../equipment/armour/chain-shirt.md) | 1 | Always |
+| [Hide Armour](../equipment/armour/hide-armour.md) | [Hide Armour](../equipment/armour/hide-armour.md) | 1 | Always |
+| [Padded Armour](../equipment/armour/padded-armour.md) | [Padded Armour](../equipment/armour/padded-armour.md) | 1 | Always |
+| [Ring Mail Armour](../equipment/armour/ring-mail-armour.md) | [Ring Mail Armour](../equipment/armour/ring-mail-armour.md) | 1 | Always |
 | Up to level 5 | Up to level 5 | Up to level 5 | Up to level 5 |
-| [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) | [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) | 1 | Always |
+| [Scale Mail](../equipment/armour/scale-mail.md) | [Scale Mail](../equipment/armour/scale-mail.md) | 1 | Always |
 | Level 4+ | Level 4+ | Level 4+ | Level 4+ |
-| [Breastplate](https://bg3.wiki/wiki/Breastplate) | [Breastplate](https://bg3.wiki/wiki/Breastplate) | 1 | Always |
-| [Splint Armour](https://bg3.wiki/wiki/Splint_Armour) | [Splint Armour](https://bg3.wiki/wiki/Splint_Armour) | 1 | Always |
-| [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour) | [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour) | 1 | Always |
+| [Breastplate](../equipment/armour/breastplate.md) | [Breastplate](../equipment/armour/breastplate.md) | 1 | Always |
+| [Splint Armour](../equipment/armour/splint-armour.md) | [Splint Armour](../equipment/armour/splint-armour.md) | 1 | Always |
+| [Studded Leather Armour](../equipment/armour/studded-leather-armour.md) | [Studded Leather Armour](../equipment/armour/studded-leather-armour.md) | 1 | Always |
 | Level 6+ | Level 6+ | Level 6+ | Level 6+ |
-| [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour) | [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour) | 1 | Always |
-| [Plate Armour](https://bg3.wiki/wiki/Plate_Armour) | [Plate Armour](https://bg3.wiki/wiki/Plate_Armour) | 1 | Always |
+| [Half Plate Armour](../equipment/armour/half-plate-armour.md) | [Half Plate Armour](../equipment/armour/half-plate-armour.md) | 1 | Always |
+| [Plate Armour](../equipment/armour/plate-armour.md) | [Plate Armour](../equipment/armour/plate-armour.md) | 1 | Always |

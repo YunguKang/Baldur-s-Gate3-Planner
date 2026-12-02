@@ -14,23 +14,23 @@ wiki_categories:
 
 # Moonlight Butterflies (area)
 
-**Moonlight Butterflies** is an [area](https://bg3.wiki/wiki/Area) created by [Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies). It is a swarm of illusory butterflies that distract and enchant creatures inside.
+**Moonlight Butterflies** is an [area](../core-rules/areas.md) created by [Moonlight Butterflies](../features/actions/moonlight-butterflies.md). It is a swarm of illusory butterflies that distract and enchant creatures inside.
 
 ## Description
 
 An illusory swarm of moon-pale butterflies.
 
-Creatures inside the area are illuminated and all attacks against them have [Advantage](https://bg3.wiki/wiki/Advantage). Creatures fleeing the illusion suffer 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage when leaving the area.
+Creatures inside the area are illuminated and all attacks against them have [Advantage](../core-rules/advantage.md). Creatures fleeing the illusion suffer 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage when leaving the area.
 
 ## Properties
 
-- Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+- Type: [Summoned](../core-rules/areas.md)
 
 ## Condition: Moonlight Butterflies
 
 **[Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies_(condition))**
 
-- Surrounded in moon-pale butterflies, creatures have [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic).
+- Surrounded in moon-pale butterflies, creatures have [Advantage](../core-rules/advantage.md) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](../core-rules/damage-types/psychic.md).
 
 ## Creation
 
@@ -38,4 +38,4 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies)
+- [Moonlight Butterflies](../features/actions/moonlight-butterflies.md)
