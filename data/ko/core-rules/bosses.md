@@ -17,9 +17,9 @@ wiki_categories:
 
 > 함께 보기: [보스 목록](https://bg3.wiki/wiki/List_of_Bosses)
 
-**보스**는 [발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)에 등장하는 특별한 유형의 [NPC](non-player-characters.md)로, 독특하고 특히 강력한 적을 가리킨다. *보스*라는 비공식 용어는 커뮤니티에서 이러한 NPC를 가리키는 데 쓰이지만, [퀘스트](https://bg3.wiki/wiki/Quests)나 일지에는 언급되지 않는다.
+**보스**는 [발더스 게이트 3](https://bg3.wiki/wiki/Baldur's_Gate_3)에 등장하는 특별한 유형의 [비플레이어 캐릭터](non-player-characters.md)로, 독특하고 특히 강력한 적을 가리킨다. *보스*라는 비공식 용어는 커뮤니티에서 이러한 비플레이어 캐릭터를 가리키는 데 쓰이지만, [퀘스트](https://bg3.wiki/wiki/Quests)나 일지에는 언급되지 않는다.
 
-어떤 NPC가 보스인지는 결국 주관적이다.
+어떤 비플레이어 캐릭터가 보스인지는 결국 주관적이다.
 
 ## 보스 분류
 

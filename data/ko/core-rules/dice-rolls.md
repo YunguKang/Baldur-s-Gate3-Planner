@@ -311,13 +311,13 @@ d20 굴림에서 수정치를 적용하지 않은 1이나 20이 나오는 것을
 
 ## 업보 주사위
 
-업보 주사위 옵션[8]이 켜져 있으면(기본값은 켜짐), 게임은 피해 굴림의 확률 분포를 바꾸고, 굴림에 실패할 때마다 확률이 높아지는 자동 성공을 이따금 강제한다. 행운의 연속에 직접 불이익을 주지는 않지만,[9][10] 업보 주사위의 혜택은 적을 포함한 NPC에게도 적용된다. 라리안은 업보 주사위를 쓰는 것이 "친절한 DM"이 있는 것과 비슷하다고 설명했다.[url 3]
+업보 주사위 옵션[8]이 켜져 있으면(기본값은 켜짐), 게임은 피해 굴림의 확률 분포를 바꾸고, 굴림에 실패할 때마다 확률이 높아지는 자동 성공을 이따금 강제한다. 행운의 연속에 직접 불이익을 주지는 않지만,[9][10] 업보 주사위의 혜택은 적을 포함한 비플레이어 캐릭터에게도 적용된다. 라리안은 업보 주사위를 쓰는 것이 "친절한 DM"이 있는 것과 비슷하다고 설명했다.[url 3]
 
 자동 성공 메커니즘은 명중 굴림, 대상의 내성 굴림, 대화 중에 하는 능력 판정에 적용된다. 자물쇠 따기나 숨겨진 물체를 찾는 포착 판정처럼 대화 밖에서 하는 능력 판정에는 적용되지 않는다. 내성 굴림의 경우, 업보 주사위는 대상이 내성 굴림에 실패하게 만들어 내성 굴림을 유발한 크리처만 돕는다. 내성 굴림을 성공시키는 일은 없다. 이 때문에 업보 주사위를 켜면 내성 굴림이 실패할 확률이 높아진다.[11]
 
 ### 업보 부채
 
-게임은 내부적으로 각 굴림이 성공할 확률 p를 추적한다. 굴림에 실패하면 이 값이 "부채"에 더해진다. 이 부채는 각 플레이어(싱글플레이 게임에서는 파티 전체가 포함된다), 아군 NPC, 적에 대해 따로 추적된다. 소환수와 [동행 중인 추종자](https://bg3.wiki/wiki/Companions)는 이들을 조종하는 플레이어의 부채에 포함된다. 대화 판정은 따로 추적되며, 각 플레이어는 자신만의 대화 부채를 가진다. 부채가 양수인 크리처가 굴림을 하면, 게임은 자동으로 통과하는지 보기 위해 숨겨진 굴림을 한다. 자동 성공의 확률은 p1−Debt이다. 자동 성공이 되면 게임은 성공했을 d20 값 중에서 하나를 무작위로 고른다. 그 결과, 성공 가능성이 낮은 공격에서의 자동 성공은 치명타가 될 가능성이 더 높고, 20으로만 성공할 수 있는 공격에서는 항상 치명타가 된다. 그런 다음 게임은 해당 진영의 업보 부채에서 2(1−p)를 뺀다. 자동 성공이 일어나지 않으면 굴림은 평소대로 처리된다.
+게임은 내부적으로 각 굴림이 성공할 확률 p를 추적한다. 굴림에 실패하면 이 값이 "부채"에 더해진다. 이 부채는 각 플레이어(싱글플레이 게임에서는 파티 전체가 포함된다), 아군 비플레이어 캐릭터, 적에 대해 따로 추적된다. 소환수와 [동행 중인 추종자](https://bg3.wiki/wiki/Companions)는 이들을 조종하는 플레이어의 부채에 포함된다. 대화 판정은 따로 추적되며, 각 플레이어는 자신만의 대화 부채를 가진다. 부채가 양수인 크리처가 굴림을 하면, 게임은 자동으로 통과하는지 보기 위해 숨겨진 굴림을 한다. 자동 성공의 확률은 p1−Debt이다. 자동 성공이 되면 게임은 성공했을 d20 값 중에서 하나를 무작위로 고른다. 그 결과, 성공 가능성이 낮은 공격에서의 자동 성공은 치명타가 될 가능성이 더 높고, 20으로만 성공할 수 있는 공격에서는 항상 치명타가 된다. 그런 다음 게임은 해당 진영의 업보 부채에서 2(1−p)를 뺀다. 자동 성공이 일어나지 않으면 굴림은 평소대로 처리된다.
 
 이 목적상 적의 주문에 대한 내성 굴림 성공은 적의 굴림 실패로 계산되므로(반대의 경우도 같다), 여기서 p는 해당 내성 굴림에 실패할 확률이고 부채는 성공할 때마다 더해진다는 점에 유의한다.
 
@@ -457,10 +457,10 @@ Padv(i)=2P(i)∑j=1iP(j)−P(i)2=21n⋅in−1n2=2i−1n2
 6. ↑ [평갑 숙련자](https://bg3.wiki/wiki/Feats#Medium_Armour_Master) 재주는 이 제한을 +2에서 +3으로 올린다.
 7. ↑ 희귀한 평갑 네 가지에는 [특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 지속 효과가 있어, 착용자가 민첩 수정치 전체를 방어력에 더할 수 있다: [민첩의 갑옷](https://bg3.wiki/wiki/Armour_of_Agility), [날 선 올가미 흉갑](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass), [원치 않는 걸작 미늘 갑옷](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail), [유안티 미늘 갑옷](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail).
 8. ↑ 이전에는 "조작된 주사위"라고 불렸다
-9. ↑ 얼리 액세스 핫픽스 10에서[url 1] 라리안은 이렇게 썼다: "우리는 주사위 굴림 종형 곡선의 극단을 완화하고자 패치 4에서 조작된 주사위를 도입했습니다... 이제부터 조작된 주사위는 굴리는 캐릭터에게 유리한 쪽으로만 RNG를 조정합니다. 즉, 명중이 운 좋게 이어졌다고 해서 그것을 메우려고 빗나가게 만드는 일은 없습니다. 이 변경 사항은 NPC와 적에게도 적용됩니다."
+9. ↑ 얼리 액세스 핫픽스 10에서[url 1] 라리안은 이렇게 썼다: "우리는 주사위 굴림 종형 곡선의 극단을 완화하고자 패치 4에서 조작된 주사위를 도입했습니다... 이제부터 조작된 주사위는 굴리는 캐릭터에게 유리한 쪽으로만 RNG를 조정합니다. 즉, 명중이 운 좋게 이어졌다고 해서 그것을 메우려고 빗나가게 만드는 일은 없습니다. 이 변경 사항은 비플레이어 캐릭터와 적에게도 적용됩니다."
 10. ↑ 적이 훨씬 더 자주 명중시킨다고 많이 논의된 사례는 버그와 관련이 있었으며, 라리안은 이 버그가 정식 출시 전에 수정되었다고 한다.[url 2]
 11. ↑ 업보 주사위의 부정적 영향, 악용될 수 있는 경우, 장기적인 확률에 미치는 영향은 [이](https://redd.it/1ovj329) Reddit 스레드에서 더 살펴볼 수 있다.
 
 1. ↑ 라리안 스튜디오 포럼: Jess (2021-04-15). [Hotfix #10 Now Live! PC/Mac v4.1.104.3536 Stadia v4.1.103.0641](https://forums.larian.com/ubbthreads.php?Number=769744&ubb=showflat). 2025-11-26에 확인함. 2025-09-14에 원본에서 [보존됨](https://web.archive.org/web/20250914070510/https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=769744).
-2. ↑ PCGamesN: Will Nelson (2023-07-29). [Baldur's Gate 3's rigged dice rolls won't give NPCs 400% extra damage](https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix). 2025-11-26에 확인함. 2025-09-13에 원본에서 [보존됨](https://web.archive.org/web/20250913022015/https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix).
+2. ↑ PCGamesN: Will Nelson (2023-07-29). [Baldur's Gate 3's rigged dice rolls won't give 비플레이어 캐릭터s 400% extra damage](https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix). 2025-11-26에 확인함. 2025-09-13에 원본에서 [보존됨](https://web.archive.org/web/20250913022015/https://www.pcgamesn.com/baldurs-gate-3/karmic-dice-fix).
 3. ↑ PC Gamer: Mollie Taylor (2023-08-11). [If you're stuck in the middle of Baldur's Gate 3's karmic dice debate, Larian says you should think of it like 'a friendly DM'](https://www.pcgamer.com/if-youre-stuck-in-the-middle-of-baldurs-gate-3s-karmic-dice-debate-larian-says-you-should-think-of-it-like-a-friendly-dm/). 2025-11-26에 확인함. 2025-04-06에 원본에서 [보존됨](https://web.archive.org/web/20250406095938/https://www.pcgamer.com/if-youre-stuck-in-the-middle-of-baldurs-gate-3s-karmic-dice-debate-larian-says-you-should-think-of-it-like-a-friendly-dm/).

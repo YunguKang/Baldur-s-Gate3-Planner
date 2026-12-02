@@ -167,7 +167,7 @@ wiki_categories:
 | 계약 | 설명 | 부여 |
 |---|---|---|
 | [칼날의 계약](https://bg3.wiki/wiki/Pact_of_the_Blade_(passive_feature)) | 계약 무기를 소환하거나, 들고 있는 무기를 결속해 마법 무기로 만들 수 있다. 계약 무기는 근력이나 민첩 대신 사용자의 주문 시전 능력치 수정치를 사용한다. | • [칼날의 계약](https://bg3.wiki/wiki/Pact_of_the_Blade)<br>• [계약 무기 결속](https://bg3.wiki/wiki/Bind_Pact_Weapon) |
-| [사슬의 계약](https://bg3.wiki/wiki/Pact_of_the_Chain) | 패밀리어의 봉사를 얻는다. 패밀리어는 자신이 선택한 형태를 취하는 요정 영혼이다. 동물, 임프, 콰짓 중 하나가 될 수 있다. | [패밀리어 찾기](https://bg3.wiki/wiki/Find_Familiar) • [패밀리어 찾기: 임프](https://bg3.wiki/wiki/Find_Familiar:_Imp)<br>• [패밀리어 찾기: 콰짓](https://bg3.wiki/wiki/Find_Familiar:_Quasit) |
+| [사슬의 계약](https://bg3.wiki/wiki/Pact_of_the_Chain) | 패밀리어의 봉사를 얻는다. 패밀리어는 자신이 선택한 형태를 취하는 요정 영혼이다. 동물, 임프, 콰짓 중 하나가 될 수 있다. | [패밀리어 찾기](https://bg3.wiki/wiki/Find_Familiar) • [패밀리어 찾기: 임프](https://bg3.wiki/wiki/Find_Familiar:_Imp)<br>• [패밀리어 찾기: 쿼짓](https://bg3.wiki/wiki/Find_Familiar:_Quasit) |
 | [고서의 계약](https://bg3.wiki/wiki/Pact_of_the_Tome) | 후원자가 '그림자의 서'라는 마법서를 내려 주어, [인도](https://bg3.wiki/wiki/Guidance), [악랄한 조롱](https://bg3.wiki/wiki/Vicious_Mockery), [가시 채찍](https://bg3.wiki/wiki/Thorn_Whip)을 시전할 수 있게 된다. | • [인도](https://bg3.wiki/wiki/Guidance)<br>• [악랄한 조롱](https://bg3.wiki/wiki/Vicious_Mockery)<br>• [가시 채찍](https://bg3.wiki/wiki/Thorn_Whip) |
 
 - **주문 시전**: 향상된 워락 주문 슬롯 대부분의 워락 주문이 더 강해졌다. [워락 주문](https://bg3.wiki/wiki/List_of_Warlock_spells)을 항상 **2레벨**로 시전한다.

@@ -93,5 +93,5 @@ wiki_categories:
 - 2레벨 [바드](https://bg3.wiki/wiki/Bard) 특성 [휴식의 노래](https://bg3.wiki/wiki/Song_of_Rest)는 짧은 휴식과 똑같이 작동한다.
 - [천사의 유예 물약](https://bg3.wiki/wiki/Potion_of_Angelic_Reprieve)은 마신 캐릭터가 2턴 동안 방해받지 않고 수면 상태로 있으면 짧은 휴식으로 작동한다(여기에 더해 소모한 [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)도 모두 회복한다).
 - [천사의 수면 물약](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber)은 마신 캐릭터가 2턴 동안 방해받지 않고 수면 상태로 있으면 긴 휴식으로 작동한다.
-- [신의 개입: 호화로운 부활](https://bg3.wiki/wiki/Divine_Intervention:_Opulent_Revival)은 파티를 긴 휴식을 취한 것처럼 회복시키고, 쓰러진 파티원을 모두 되살리며, 전투 중에도 사용할 수 있다. 다만 어떤 형태든 신의 개입은 게임 전체에서 캐릭터당 한 번만 사용할 수 있다.
+- [신의 개입: 풍성한 부활](https://bg3.wiki/wiki/Divine_Intervention:_Opulent_Revival)은 파티를 긴 휴식을 취한 것처럼 회복시키고, 쓰러진 파티원을 모두 되살리며, 전투 중에도 사용할 수 있다. 다만 어떤 형태든 신의 개입은 게임 전체에서 캐릭터당 한 번만 사용할 수 있다.
 - 프롤로그의 [노틸로이드](https://bg3.wiki/wiki/Nautiloid)나 [2막](https://bg3.wiki/wiki/Act_Two)의 [마인드 플레이어 군락지](https://bg3.wiki/wiki/Mind_Flayer_Colony)에 있는 [회복](https://bg3.wiki/wiki/Restoration) 포드, [3막](https://bg3.wiki/wiki/Act_Three) [희망의 집](https://bg3.wiki/wiki/House_of_Hope)의 내실, 또는 역시 3막의 [높은 전당](https://bg3.wiki/wiki/High_Hall)을 이용하면 파티가 긴 휴식을 취한 것처럼 회복되며, [마법 열매](https://bg3.wiki/wiki/Goodberry)나 [영약](https://bg3.wiki/wiki/Elixirs) 같은 관련 효과는 끝나지 *않는다*.

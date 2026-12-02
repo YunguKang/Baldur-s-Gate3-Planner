@@ -235,6 +235,7 @@ Arcane Archer Lore	비전 궁수의 지식	draft	low	feature
 Arcane Arrow	비전 화살	draft	low	feature
 Arcane Arrows	비전 화살	draft	low	feature
 Arcane Cannon	비전 대포	draft	medium	item
+Arcane Critical	비전 치명타	draft	low	spell
 Arcane Gate	비전 관문	draft	medium	spell
 Arcane Hunger	비전의 굶주림	draft	low	condition
 Arcane Lock	비전 자물쇠	draft	medium	spell
@@ -262,7 +263,7 @@ Archery	궁술	draft	medium	feature
 archetype	아키타입	draft	low	rule
 Arctic	극지	draft	low	other
 Ardent Apostle	열렬한 사도	draft	low	condition
-Area	지역	draft	low	rule
+Area	지역 [장소] | 범위 [효과 범위·AoE]	draft	medium	homonym
 area level	지역 레벨	draft	medium	rule
 Areas	지역	draft	low	other
 Arfur	아퍼	draft	low	character
@@ -341,9 +342,11 @@ Astral Knowledge: Wisdom	아스트랄 지식: 지혜	draft	medium	feature
 Astral Manipulation Point	아스트랄 조작 점수	draft	low	rule
 Astral Plane	아스트랄계	draft	medium	location
 Astral Prism	아스트랄 프리즘	draft	medium	item
+Astral Rift	아스트랄 균열	draft	low	spell
 Astral Sea	아스트랄 해	draft	medium	location
 Astral-Touched Tadpole	아스트랄에 닿은 올챙이	draft	low	item
 At Death's Door	죽음의 문턱	draft	low	condition
+At higher levels	상위 레벨에서	draft	low	rule
 At Least They Didn't Throw Overripe Bananas...	적어도 너무 익은 바나나는 안 던졌잖아...	draft	low	inspiration
 at will	자유 사용	draft	low	rule
 Athlete	운동선수	draft	medium	feature; 재주
@@ -351,6 +354,7 @@ Athlete: Standing Up	운동선수: 일어서기	draft	low	feature
 Athletics	운동	draft	high	skill
 Atrophied	위축	draft	low	condition
 Attached Followers	동행 추종자	draft	low	character
+Attack	공격	draft	high	rule
 attack roll	명중 굴림	draft	high	rule
 attack roll modifier	명중 굴림 수정치	draft	medium	rule
 attack rolls	명중 굴림	draft	high	rule
@@ -629,6 +633,7 @@ Book of Ancient Secrets	고대 비밀의 서	draft	low	feature
 Book of Dead Gods	죽은 신들의 책	draft	low	item
 Book of Shadows	그림자의 서	draft	low	feature
 Booming Blade	굉음의 칼날	draft	low	spell
+Boon of Servitude	예속의 은혜	draft	low	spell
 BOOOAL	부우알	draft	low	character
 BOOOAL's Benediction	부우알의 은총	draft	low	feature
 BOOOAL's Faithful	부우알의 신도	draft	low	condition
@@ -985,14 +990,14 @@ Conjure Barrage: Melee Weapon	탄막 소환: 근접 무기	draft	low	spell
 Conjure Barrage: Ranged Weapon	탄막 소환: 원거리 무기	draft	low	spell
 Conjure Elemental	원소 소환	draft	medium	spell
 Conjure Elemental (disambiguation)	원소 소환 (동음이의)	draft	low	other
-Conjure Elemental: Air Elemental	원소 소환: 공기 원소	draft	low	spell
+Conjure Elemental: Air Elemental	원소 소환: 공기 정령	draft	low	spell
 Conjure Elemental: Air Myrmidon	원소 소환: 공기 미르미돈	draft	low	spell
 Conjure Elemental: Earth Elemental	원소 소환: 대지 원소	draft	low	spell
 Conjure Elemental: Earth Myrmidon	원소 소환: 대지 미르미돈	draft	low	spell
 Conjure Elemental: Fire Elemental	원소 소환: 화염 원소	draft	low	spell
 Conjure Elemental: Fire Myrmidon	원소 소환: 화염 미르미돈	draft	low	spell
-Conjure Elemental: Water Elemental	원소 소환: 물 원소	draft	low	spell
-Conjure Elemental: Water Myrmidon	원소 소환: 물 미르미돈	draft	low	spell
+Conjure Elemental: Water Elemental	원소 소환: 물 정령	draft	low	spell
+Conjure Elemental: Water Myrmidon	원소 소환: 물의 미르미돈	draft	low	spell
 Conjure Minor Elemental	하급 원소 소환	draft	medium	spell
 Conjure Minor Elemental: Azer	하급 원소 소환: 아제르	draft	low	spell
 Conjure Minor Elemental: Ice Mephits	하급 원소 소환: 얼음 메피트	draft	low	spell
@@ -1073,6 +1078,7 @@ Create Sorcery Points	마술 점수 생성	draft	low	align with Sorcery Point
 Create Spell Slot	주문 슬롯 생성	draft	medium	feature
 Create Undead	언데드 생성	draft	medium	spell
 Create Water	물 생성	draft	medium	spell
+Create Water (variant)	물 생성 (변형)	draft	low	spell
 creature	크리처	draft	medium	rule
 Creature size	크리처 크기	draft	low	rule
 creature type	크리처 유형	draft	medium	rule
@@ -1120,6 +1126,7 @@ Cunning Combo	교활한 연계	draft	low	feature
 Cup of Water	물 한 컵	draft	low	item
 Cure Wounds	상처 치료	draft	medium	spell
 Curriculum of Strategy: Artistry of War	전략 교과: 전쟁의 기예	draft	low	spell
+Curse of Regret	후회의 저주	draft	low	spell
 Curse of Strahd	스트라드의 저주	draft	medium	rule
 Curse of the Sired	권속의 저주	draft	low	condition
 Cursebreaker	저주 파괴자	draft	low	feature
@@ -1397,7 +1404,7 @@ Divine Allegiance	신성한 충성	draft	low	feature
 Divine Favour	신성한 은총	draft	medium	spell
 Divine Health	신성한 건강	draft	medium	feature
 Divine Intervention	신의 개입	draft	medium	feature
-Divine Intervention: Opulent Revival	신의 개입: 호화로운 부활	draft	low	feature
+Divine Intervention: Opulent Revival	신의 개입: 풍성한 부활	draft	low	feature
 Divine Retaliation	신성한 응징	draft	low	feature
 Divine Revelry	신성한 향연	draft	low	spell
 Divine Sense	신성한 감각	draft	medium	feature
@@ -1489,6 +1496,7 @@ Drunk set	취함 세트	draft	low	item
 Drunk-Purple Torch	취한 보랏빛 횃불	draft	low	item
 Drunkard's Luck	주정뱅이의 행운	draft	low	feature
 Drunken Cloth	취권의 옷	draft	low	item
+Drunken Inhale	취중 들이마시기	draft	low	spell
 Drunken Master	취권의 길	draft	low	class
 Drunken Performance	취중 공연	draft	low	feature
 Drunken Technique	취권 기술	draft	low	feature
@@ -1836,9 +1844,9 @@ Find Familiar: Cheeky Quasit	패밀리어 찾기: 건방진 콰짓	draft	low	spe
 Find Familiar: Crab	패밀리어 찾기: 게	draft	low	spell
 Find Familiar: Frog	패밀리어 찾기: 개구리	draft	low	spell
 Find Familiar: Imp	패밀리어 찾기: 임프	draft	medium	spell
-Find Familiar: Quasit	패밀리어 찾기: 콰짓	draft	medium	spell
+Find Familiar: Quasit	패밀리어 찾기: 쿼짓	draft	medium	spell
 Find Familiar: Rat	패밀리어 찾기: 쥐	draft	low	spell
-Find Familiar: Raven	패밀리어 찾기: 까마귀	draft	low	spell
+Find Familiar: Raven	패밀리어 찾기: 큰까마귀	draft	low	spell
 Find Familiar: Scratch	패밀리어 찾기: 스크래치	draft	low	spell
 Find Familiar: Spider	패밀리어 찾기: 거미	draft	low	spell
 Find Mystic Carrion's Servant	신비술사 캐리온의 하인 찾기	draft	medium	quest
@@ -1866,6 +1874,7 @@ Fire Shield	화염 방패	draft	medium	spell
 Fire Shield: Chill	화염 방패: 냉기	draft	low	spell
 Fire Shield: Warm	화염 방패: 온기	draft	low	spell
 Fireball	화염구	draft	high	spell
+Fireball (Cazador)	화염구 (카사도르)	draft	medium	spell
 Firebolt?	화염살?	draft	low	spell
 Firestoker	불지피개	draft	low	item
 Firewine Barrel	화염주 통	draft	low	item
@@ -1935,6 +1944,7 @@ Flymm Cargo	플림 화물	draft	low	location
 Focused Conjuration	집중된 소환술	draft	low	feature
 Fog	안개	draft	medium	other
 Fog Cloud	안개구름	draft	medium	spell
+Foharell	포하렐	draft	low	character
 Folk Hero	민중 영웅	draft	medium	background
 followers	추종자	draft	low	rule
 Following the Instructions	지시를 따라서	draft	low	feature
@@ -2151,6 +2161,7 @@ Grand Design	원대한 계획	draft	low	rule
 Grand Mausoleum	대영묘	draft	low	location
 Grand Slam	그랜드 슬램	draft	low	action
 Grant Flight	비행 부여	draft	medium	spell
+Granted spell	부여된 주문	draft	low	rule
 Grappled	붙잡힘	draft	low	condition
 Grasp of the Forest	숲의 손아귀	draft	low	feature
 Grasping Arrow	붙잡는 화살	draft	low	feature
@@ -2158,6 +2169,7 @@ Grasping Arrow: Entangled	붙잡는 화살: 얽힘	draft	low	condition
 Grasping Vine	움켜쥐는 덩굴	draft	medium	spell
 Grassland	초원	draft	low	other
 Grave Prospector	무덤 채굴꾼	draft	low	background goal
+Grave Repulsion	무덤의 반발	draft	low	spell
 Graveyard	묘지	draft	low	location
 Gray Dwarves	회색 드워프	draft	medium	race
 Grease	기름칠	draft	medium	spell
@@ -2451,6 +2463,7 @@ House of Healing	치유의 집	draft	medium	location
 House of Hope	희망의 집	draft	medium	location
 How High They Fall	얼마나 높은 데서 떨어지는가	draft	low	background goal
 How to Build a Watcher	감시자 만드는 법	draft	low	item
+How to learn	습득 방법	draft	low	rule
 Howl of the Dead	망자의 울부짖음	draft	low	spell
 Hr'a'cknir Bracers	흐라크니르 팔보호대	draft	low	item
 Huge	거대형	draft	medium	rule
@@ -2622,6 +2635,7 @@ It Came From Shadows	그림자에서 온 것	draft	low	inspiration
 It's Just Business	그저 사업일 뿐	draft	low	background goal
 Itchy	이치	draft	low	character
 item	아이템	draft	medium	rule
+Item spells	아이템 주문	draft	medium	rule
 Jacelyn	재슬린	draft	low	character
 Jack of All Trades	다재다능	draft	medium	feature
 Jack-of-all-Trades	팔방미인	draft	low	achievement
@@ -2683,6 +2697,7 @@ Key of the Ancients	고대의 열쇠	draft	low	item
 Key to the Vault	금고의 열쇠	draft	low	feature
 Khalid''s Gift: Aid	칼리드의 선물: 원조	draft	low	spell
 Khalid's Gift	칼리드의 선물	draft	low	item
+Khalid's Gift: Aid	칼리드의 선물: 원조	draft	medium	spell
 Ki	기	draft	high	rule
 Ki Point	기 점수	draft	medium	feature
 Ki Points	기 점수	draft	medium	feature
@@ -2967,6 +2982,7 @@ Magic Awareness	마법 감지	draft	low	feature
 Magic Initiate	마법 입문자	draft	low	feature
 Magic Mirror	마법 거울	draft	medium	other
 Magic Missile	마법 화살	draft	high	spell
+Magic Missile (Illithid Arcanist)	마법 화살 (일리시드 비전술사)	draft	low	spell
 Magic Resistance	마법 저항	draft	medium	feature
 Magic Retribution	마법 응징	draft	low	feature
 Magic Weapon	마법 무기	draft	medium	spell
@@ -3101,9 +3117,11 @@ Mind Flayer Domination	마인드 플레이어 지배	draft	low	feature
 Mind Flayer Form	마인드 플레이어 형상	draft	medium	feature
 Mind Flayer Parasite Specimen	마인드 플레이어 기생충 표본	draft	medium	item
 Mind Flayer Tadpole	마인드 플레이어 올챙이	draft	medium	item
+Mind Mastery	정신 지배	draft	low	spell
 Mind Over Mushrooms	버섯을 지배하는 정신	draft	low	feature
 Mind Sanctuary	정신 성역	draft	medium	feature
 Mind Spike	정신 가시	draft	low	spell
+Mind Spike (Foharell)	정신 가시 (포하렐)	draft	low	spell
 Mind Sundering Dagger	정신 분쇄 단검	draft	low	item
 Mind Tax	정신 징수	draft	low	action
 Mind-Archive Interface	정신 기록 보관소 인터페이스	draft	low	item
@@ -3243,6 +3261,7 @@ Mystra	미스트라	draft	high	character
 Mystra's Benevolence	미스트라의 자비	draft	low	condition
 Mystra's Blessing	미스트라의 축복	draft	medium	condition
 Nadira	나디라	draft	low	character
+Name	이름	draft	high	rule
 Nansi Gretta	난시 그레타	draft	low	character
 Naoise	니셔	draft	low	character
 Naoise Nallinto	니셔 날린토	draft	low	character
@@ -3330,9 +3349,12 @@ Non-Lethal	비살상	draft	medium	rule
 Non-Origin Companions	비오리진 동료	draft	low	character
 non-playable	플레이 불가	draft	low	other
 non-playable race	플레이 불가 종족	draft	low	other
+Non-player character	비플레이어 캐릭터	draft	medium	rule
 Non-player character (long form)	비플레이어 캐릭터	draft	low	rule
-Non-player characters	NPC	draft	medium	other
+Non-player character only	NPC 전용	draft	medium	table phrase
+Non-player characters	비플레이어 캐릭터	draft	medium	other
 Nonabune	노나분	draft	low	character
+Normal weapon damage	일반 무기 피해	draft	medium	rule
 Not Another Soul	단 한 명도 더는 안 된다	draft	low	inspiration
 Not My First Time	처음이 아니거든	draft	low	background goal
 Not On My Watch	내가 지켜보는 한 안 돼	draft	low	feature
@@ -3567,7 +3589,7 @@ Plague-Green Torch	역병빛 녹색 횃불	draft	low	item
 Planar Ally	이계의 조력자	draft	medium	spell
 Planar Ally: Cambion	이계의 조력자: 캠비온	draft	low	spell
 Planar Ally: Deva	이계의 조력자: 데바	draft	low	spell
-Planar Ally: Djinni	이계의 조력자: 지니	draft	low	spell
+Planar Ally: Djinni	이계의 조력자: 진니	draft	low	spell
 Planar Binding	이계 속박	draft	medium	spell
 plane	차원	draft	medium	lore
 Planeslayer Flail	차원 학살자 도리깨	draft	low	item
@@ -3686,6 +3708,12 @@ Psionic Backlash	사이오닉 역류	draft	low	feature
 Psionic Dominance	사이오닉 지배	draft	low	feature
 Psionic Drain	초능력 흡수	draft	low	feature
 Psionic Overload	초능력 과부하	draft	medium	feature
+Psionic Suggestion	사이오닉 암시	draft	low	spell
+Psionic Suggestion: Drop	사이오닉 암시: 떨어뜨리기	draft	low	spell
+Psionic Suggestion: Flee	사이오닉 암시: 도주	draft	low	spell
+Psionic Suggestion: Grovel	사이오닉 암시: 엎드리기	draft	low	spell
+Psionic Suggestion: Halt	사이오닉 암시: 정지	draft	low	spell
+Psionic Suggestion: Hush	사이오닉 암시: 침묵	draft	low	spell
 Psionic Visage	사이오닉 환영	draft	low	feature
 Psionic Ward Armour	초능력 수호 갑옷	draft	low	item
 Psionic Weakening	초능력 약화	draft	low	align Psionic with majority of rows (초능력)
@@ -3929,6 +3957,7 @@ Ritual Caster: Free Spells	의식 시전자: 무료 주문	draft	low	feature
 Ritual Dagger	의식 단검	draft	low	item
 Ritual Dagger of Shar	샤의 의식 단검	draft	low	item
 Ritual Point	의식 점수	draft	low	rule
+Ritual spells	의식 주문	draft	medium	rule
 Riverside Teahouse	강변 찻집	draft	low	location
 Rivington	리빙턴	draft	medium	location
 Rivington Rats	리빙턴 쥐떼	draft	low	other
@@ -3953,8 +3982,12 @@ Rogue's Morsel	로그의 한입거리	draft	low	item
 Rogues	로그	draft	high	class
 Roiling Hellfire	들끓는 지옥불	draft	low	condition
 Rolan	롤란	draft	medium	character
+Rolan's Colour Spray	롤란의 색 분사	draft	low	spell
 Rolan's Fireball	롤런의 화염구	draft	low	spell
 Rolan's Firestorm	롤런의 화염 폭풍	draft	low	feature
+Rolan's Mage Armour	롤란의 마법사의 갑옷	draft	low	spell
+Rolan's Magic Missile	롤란의 마법 화살	draft	low	spell
+Rolan's Thunderwave	롤란의 천둥파	draft	low	spell
 roll	굴림	draft	medium	rule
 Roll Again	다시 굴리기	draft	low	rule
 Romance	로맨스	draft	high	rule
@@ -4064,6 +4097,7 @@ Scroll of Find Familiar	패밀리어 찾기 주문서	draft	medium	item
 Scroll of Fire Shield: Chill	화염 방패: 냉기 주문서	draft	low	item
 Scroll of Flame Blade	화염 검 주문서	draft	medium	item
 Scroll of Goodberry	마법 열매 주문서	draft	medium	item
+Scroll of Heat Metal	금속 가열 두루마리	draft	medium	item
 Scroll of Jump	도약 주문서	draft	medium	item
 Scroll of Longstrider	성큼걸음 주문서	draft	medium	item
 Scroll of Misty Step	안개 걸음 두루마리	draft	low	item
@@ -4083,6 +4117,7 @@ Sea Memorial	바다의 추모	draft	low	inspiration
 Seams of Lavender and Thyme	라벤더와 백리향의 솔기	draft	low	background goal
 Searing Blood	타오르는 피	draft	low	feature
 Searing Smite	타오르는 강타	draft	medium	spell
+Searing Smite (Azer)	타오르는 강타 (아제르)	draft	low	spell
 Sebastian	세바스찬	draft	low	character
 Secluded Chamber	외딴 방	draft	low	location
 Secluded Cove	외딴 만	draft	low	location
@@ -4403,6 +4438,7 @@ Soul Charges	영혼 충전	draft	low	condition
 Soul Coin	영혼 주화	draft	medium	item
 Soul Drain	영혼 흡수	draft	low	spell
 Soul for Sale	영혼 팝니다	draft	low	inspiration
+Soul Offering	영혼 봉헌	draft	low	spell
 Soul Warden	영혼의 수호자	draft	low	inspiration
 Soulbreaker	영혼파괴자	draft	low	feature
 Soulbreaker Greatsword	영혼파괴자 대검	draft	low	item
@@ -4701,6 +4737,7 @@ Taxes? Never Heard of 'Em	세금? 들어 본 적도 없는데	draft	low	inspirat
 Teachings of Loss	상실의 가르침	draft	low	family base (align)
 Teachings of Loss: Dark Justiciar	상실의 가르침: 어둠의 심판관	draft	low	item
 Teachings of Loss: The Nightsinger	상실의 가르침: 밤의 가수	draft	low	item
+Technical details	기술 정보	draft	low	rule
 Teela	틸라	draft	low	character
 Telekinesis	염동력	draft	medium	spell
 Teleport	순간이동	draft	medium	spell
@@ -4857,6 +4894,7 @@ Tiefling	티플링	draft	high	race
 Tiefling Hideout	티플링 은신처	draft	medium	location
 Tiger Heart	호랑이의 심장	draft	medium	feature
 Tiger's Bloodlust	호랑이의 피의 갈증	draft	low	feature
+Tightening Orbit	조여드는 궤도	draft	low	spell
 Timber	팀버	draft	low	character
 Timmask	팀마스크	draft	low	item
 Timmask Spores	팀마스크 포자	draft	medium	item
@@ -4994,6 +5032,7 @@ Ulkov	울코프	draft	low	character
 Ulkov Sully	울코프 설리	draft	low	character
 Ulma	울마	draft	low	character
 Ulnar	울나	draft	low	character
+Umbral Ally	그림자 아군	draft	low	spell
 Umbral Gem	암영 보석	draft	low	item
 Umbral Shroud	그림자 장막	draft	low	feature
 Umbral Tangle	암영의 얽힘	draft	low	action
@@ -5039,10 +5078,13 @@ Unrelenting Ferocity	끈질긴 흉포함	draft	low	feature
 Unseen Menace	보이지 않는 위협	draft	low	item
 Unstable Backlash	불안정한 역류	draft	low	feature
 Unstable Blood	불안정한 피	draft	low	condition
+Until long rest	긴 휴식 전까지	draft	medium	table phrase
+Until short rest	짧은 휴식 전까지	draft	medium	table phrase
 Unwanted Masterwork Gauntlets	원치 않는 걸작 건틀릿	draft	low	item
 Unwanted Masterwork Greaves	원치 않는 걸작 각반	draft	low	item
 Unwanted Masterwork Scalemail	원치 않는 걸작 미늘 갑옷	draft	low	item
 upcast	상위 시전	draft	low	rule
+Upcastable spells	상위 시전 가능 주문	draft	low	rule
 Upcasting	상위 시전	draft	low	rule
 Updating Your Wardrobe	옷장 새로 채우기	draft	low	inspiration
 Upper City	상부 도시	draft	medium	location

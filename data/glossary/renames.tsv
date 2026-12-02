@@ -51,3 +51,13 @@ old	new	note
 블라이트 (종족)	황폐 (종족)	align
 롤스 서약 드로우	롤스의 맹신자 드로우	Lolth-Sworn family
 듀에르가	두에르가	Duergar
+비플레이어 캐릭터 전용	NPC 전용	table phrase
+사거리/지역	사거리/범위	Range/Area column
+원소 소환: 공기 원소	원소 소환: 공기 정령	align
+원소 소환: 물 원소	원소 소환: 물 정령	align
+원소 소환: 물 미르미돈	원소 소환: 물의 미르미돈	align
+신의 개입: 호화로운 부활	신의 개입: 풍성한 부활	align
+패밀리어 찾기: 콰짓	패밀리어 찾기: 쿼짓	align
+패밀리어 찾기: 까마귀	패밀리어 찾기: 큰까마귀	align
+이계의 조력자: 지니	이계의 조력자: 진니	align
+NPC	비플레이어 캐릭터	align

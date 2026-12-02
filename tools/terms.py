@@ -145,7 +145,12 @@ def align(apply: bool):
                         "confidence": "low", "note": "family base (align)"}
         for r in rs:
             ka, kb = r["ko"].split(": ")
-            if ka != want:
+            # the part after the colon reuses its own entry when there is one
+            b_en = r["en"].split(": ", 1)[1].lower()
+            b = g.get(b_en)
+            if b and b["ko"] and "|" not in b["ko"] and b is not r:
+                kb = b["ko"]
+            if f"{want}: {kb}" != r["ko"]:
                 pairs.append((r["ko"], f"{want}: {kb}"))
                 r["ko"] = f"{want}: {kb}"
     # parenthesised variants: "Name (Melee)" shares the Korean of "Name"
