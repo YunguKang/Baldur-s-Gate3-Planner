@@ -1,0 +1,40 @@
+---
+id: sparkstruck-set
+title_en: Sparkstruck set
+section: equipment/sets
+source_url: https://bg3.wiki/wiki/Sparkstruck_set
+source_revision: 403335
+source_lastmod: '2026-11-16T23:21:57Z'
+retrieved: '2026-12-01'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Equipment sets
+---
+
+# Sparkstruck set
+
+The Sparkstruck set consists of of items which grant or interact with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) and / or were invented by [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck. Synergizes with items from the [Lightning set](https://bg3.wiki/wiki/Lightning_set), which are not duplicated here.
+
+## Items that apply Lightning Charges
+
+| Name | Slot | Effect |
+|---|---|---|
+| <br>[The Joltshooter](https://bg3.wiki/wiki/The_Joltshooter) | [Main Hand Ranged](https://bg3.wiki/wiki/Main_Hand_Ranged) ([Longbow](https://bg3.wiki/wiki/Longbows)) | [Electric Blood](https://bg3.wiki/wiki/Electric_Blood)When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). |
+| <br>[The Sparkle Hands](https://bg3.wiki/wiki/The_Sparkle_Hands) | [Gloves](https://bg3.wiki/wiki/Gloves) ([Non-Armour](https://bg3.wiki/wiki/Handwear#Non-Armour)) | [Conductive Strikes](https://bg3.wiki/wiki/Conductive_Strikes)On a hit with an unarmed attack, the wearer gains 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). [Effective Transmitter](https://bg3.wiki/wiki/Effective_Transmitter)While imbued with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)), attacks against metal [constructs](https://bg3.wiki/wiki/Construct) and foes wearing metal armour gain [Advantage](https://bg3.wiki/wiki/Advantage). |
+| <br>[The Sparky Points](https://bg3.wiki/wiki/The_Sparky_Points) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Trident](https://bg3.wiki/wiki/Tridents)) | [Electric Blood](https://bg3.wiki/wiki/Electric_Blood)When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). |
+| <br>[Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Quarterstaff](https://bg3.wiki/wiki/Quarterstaves)) | **[Crackling with Kereska's Lightning](https://bg3.wiki/wiki/Crackling_with_Kereska%27s_Lightning)** • Affected entity has [resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.<br>• Its lightning spells deal additional damage equal to its [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).<br>• When it deals spell damage, it gains 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).<br>• While attuned to Kereska's lightning, it can cast [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) at 6th level and [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) at 3rd level once per short rest. |
+| <br>[The Speedy Lightfeet](https://bg3.wiki/wiki/The_Speedy_Lightfeet) | [Footwear](https://bg3.wiki/wiki/Footwear) ([Medium Armour](https://bg3.wiki/wiki/Footwear#Medium)) | • [Athletics](https://bg3.wiki/wiki/Athletics) +1 [Speedy Sparks](https://bg3.wiki/wiki/Speedy_Sparks)When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action in combat, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)) |
+| <br>[The Spellsparkler](https://bg3.wiki/wiki/The_Spellsparkler) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Quarterstaff](https://bg3.wiki/wiki/Quarterstaves)) | [Electric Veins](https://bg3.wiki/wiki/Electric_Veins)When the wielder deals damage with a spell or cantrip, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). |
+| <br>[The Watersparkers](https://bg3.wiki/wiki/The_Watersparkers) | [Footwear](https://bg3.wiki/wiki/Footwear) ([Non-Armour](https://bg3.wiki/wiki/Footwear#Non-Armour)) | [Electrify Water](https://bg3.wiki/wiki/Electrify_Water)When the wearer stands in [Water](https://bg3.wiki/wiki/Water_(surface)) during combat, it becomes [Electrified Water](https://bg3.wiki/wiki/Electrified_Water). [Watersparks](https://bg3.wiki/wiki/Watersparks)If the wearer starts their turn on an [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) surface, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). |
+
+## Items that interact with Lightning Charges
+
+| Name | Slot | Effect |
+|---|---|---|
+| <br>[The Blast Pendant](https://bg3.wiki/wiki/The_Blast_Pendant) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Lightning Blast](https://bg3.wiki/wiki/Lightning_Blast) (Bonus Action) Focus the electricity in your veins to strengthen your next spell or [cantrip](https://bg3.wiki/wiki/Cantrip). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
+| <br>[The Jolty Vest](https://bg3.wiki/wiki/The_Jolty_Vest) | [Armour](https://bg3.wiki/wiki/Armour) ([Medium Armour](https://bg3.wiki/wiki/Medium_Armour)) | [Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage. [Countershock](https://bg3.wiki/wiki/Countershock)When the wearer takes damage while having [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)), the attacker must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Shocked](https://bg3.wiki/wiki/Shocked_(condition)). |
+| <br>[The Lifebringer](https://bg3.wiki/wiki/The_Lifebringer) | [Headgear](https://bg3.wiki/wiki/Headgear) ([Non-Armour](https://bg3.wiki/wiki/Headwear#Non-Armour)) | [Lifecharger](https://bg3.wiki/wiki/Lifecharger)When the wearer gains [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)), they also gain 3 [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points). The temporary hit points disappear if the wearer runs out of Lightning Charges. |
+| <br>[The Protecty Sparkswall](https://bg3.wiki/wiki/The_Protecty_Sparkswall) | [Armour](https://bg3.wiki/wiki/Armour) ([Clothing](https://bg3.wiki/wiki/Clothing)) | [High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC). [Sparkswall Armour](https://bg3.wiki/wiki/Sparkswall_Armour)The wearer has +1 to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) as long as they have [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). |
+| <br>[The Real Sparky Sparkswall](https://bg3.wiki/wiki/The_Real_Sparky_Sparkswall) | [Off-Hand Melee](https://bg3.wiki/wiki/Off-Hand_Melee) [Shield](https://bg3.wiki/wiki/Shields) | [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura) (Action) Consume 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) and release a blast of electricity that damages and [Jolts](https://bg3.wiki/wiki/Jolted_(Condition)) nearby enemies. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
+| <br>[The Sparkswall](https://bg3.wiki/wiki/The_Sparkswall) | [Ring](https://bg3.wiki/wiki/Ring) | • Resistance to [Lightning](https://bg3.wiki/wiki/Lightning) damage. [Spark Blocker](https://bg3.wiki/wiki/Spark_Blocker)The wearer can't be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)). |
+| <br>[The Sparkle Hands](https://bg3.wiki/wiki/The_Sparkle_Hands) | [Gloves](https://bg3.wiki/wiki/Gloves) ([Non-Armour](https://bg3.wiki/wiki/Handwear#Non-Armour)) | [Conductive Strikes](https://bg3.wiki/wiki/Conductive_Strikes)On a hit with an unarmed attack, the wearer gains 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). [Effective Transmitter](https://bg3.wiki/wiki/Effective_Transmitter)While imbued with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)), attacks against metal [constructs](https://bg3.wiki/wiki/Construct) and foes wearing metal armour gain [Advantage](https://bg3.wiki/wiki/Advantage). |
