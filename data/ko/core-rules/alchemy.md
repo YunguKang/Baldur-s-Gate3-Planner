@@ -35,7 +35,7 @@ wiki_categories:
 
 ### 재료 찾기
 
-재료는 탐험 중 야생에서 찾거나 일부 상인에게서 살 수 있다. 필드에서 한 번 채집한 재료는 다시 생기지 않는다. 재료를 찾기 좋은 곳으로는 [1막](../unsorted/act-one.md)의 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village)에 있는 [약제상](https://bg3.wiki/wiki/Blighted_Village#Apothecary)과 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar), [2막](https://bg3.wiki/wiki/Act_Two)의 [기우는 달](https://bg3.wiki/wiki/The_Waning_Moon), [3막](https://bg3.wiki/wiki/Act_Three)의 [본클로크의 약제상](https://bg3.wiki/wiki/Bonecloak's_Apothecary)과 지하실이 있다.
+재료는 탐험 중 야생에서 찾거나 일부 상인에게서 살 수 있다. 필드에서 한 번 채집한 재료는 다시 생기지 않는다. 재료를 찾기 좋은 곳으로는 [1막](../unsorted/act-one.md)의 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village)에 있는 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village#Apothecary)과 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar), [2막](https://bg3.wiki/wiki/Act_Two)의 [기우는 달](https://bg3.wiki/wiki/The_Waning_Moon), [3막](https://bg3.wiki/wiki/Act_Three)의 [본클로크의 약제상](https://bg3.wiki/wiki/Bonecloak's_Apothecary)과 지하실이 있다.
 
 ### 연금술 상인
 
