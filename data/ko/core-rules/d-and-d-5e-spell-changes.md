@@ -53,7 +53,7 @@ wiki_categories:
 - 소마법의 두 번째 강화는 11레벨이 아니라 10레벨에 이루어진다. 예를 들어 [화염살](https://bg3.wiki/wiki/Fire_Bolt)은 10레벨에 3d10 피해를 준다. 유일한 예외는 [굉음의 칼날](https://bg3.wiki/wiki/Booming_Blade)로, 마지막 강화가 11레벨에 이루어진다.
 - 7레벨 이상의 주문은 없다. 7레벨 주문 슬롯은 보통 클래스 레벨 13에 처음 얻는데 BG3의 레벨 상한은 12이기 때문이다. 마찬가지로 6레벨 주문에는 상위 시전 효과가 표기되어 있지 않다.
 - [원소 소환](https://bg3.wiki/wiki/Conjure_Elemental)이나 [망자 조종](https://bg3.wiki/wiki/Animate_Dead)처럼 1분 넘게 지속되는 소환 주문은 [집중](concentration.md)이 필요 없으며 다음 [긴 휴식](resting.md)까지 지속된다. 각각 다른 주문으로 소환했다면 한 캐릭터가 여러 소환수를 동시에 유지할 수 있다.
-  - [마법사의 손](https://bg3.wiki/wiki/Mage_Hand)처럼 움직이는 효과를 만드는 일부 주문은 소환된 크리처를 만든다. 이들은 자체 우선권, 능력치, 방어도(AC), 내성 굴림, 생명력, 행동을 가진다. 따라서 시전자의 행동을 쓰지 않고 자신의 우선권에 따라 이동하며, 전투에서 쓰러뜨릴 수 있다.
+  - [마법사의 손](https://bg3.wiki/wiki/Mage_Hand)처럼 움직이는 효과를 만드는 일부 주문은 소환된 크리처를 만든다. 이들은 자체 우선권, 능력치, 방어력(AC), 내성 굴림, 생명력, 행동을 가진다. 따라서 시전자의 행동을 쓰지 않고 자신의 우선권에 따라 이동하며, 전투에서 쓰러뜨릴 수 있다.
 - 시전자가 어떤 이유로든 [넘어짐](https://bg3.wiki/wiki/Prone) 상태가 되면 주문에 대한 [집중](concentration.md)이 내성 굴림 없이 자동으로 깨진다.
   - 이때 내성 굴림이 없으므로, 주문 시전자를 넘어뜨리는 것이 피해를 주는 것보다 집중을 깨는 더 확실한 방법인 경우가 많다.
 - 서로 다른 대상에게 명중 굴림을 여러 번 할 수 있는 주문([작열 광선](https://bg3.wiki/wiki/Scorching_Ray), 레벨 5 이상의 [섬뜩한 파동](https://bg3.wiki/wiki/Eldritch_Blast) 등)은 주문을 시전하기 전에 모든 대상을 선택해야 한다. *현자의 조언 모음집*(Sage Advice Compendium)에서 명확히 밝혔듯이, 5E에서는 시전자가 각 공격의 대상을 정하고 굴림을 하고 결과를 처리한 뒤에 다음 공격의 대상을 고를 수 있다.
@@ -142,7 +142,7 @@ wiki_categories:
 | [질병 광선](https://bg3.wiki/wiki/Ray_of_Sickness) | - | 대상은 [중독](https://bg3.wiki/wiki/Poisoned) 상태에 대해 내성 굴림을 한다. 주문 설명에는 2턴이라고 되어 있지만, 실제로는 시전자의 다음 턴이 끝날 때까지 지속된다. 주문의 지속 시간에 시전한 턴이 포함되기 때문이다. |
 | [성역](https://bg3.wiki/wiki/Sanctuary) | 사거리 증가: 18 m (60 ft). | 적은 주문이 지속되는 동안 보호받는 크리처를 대상으로 삼을 수 없으며, 보호받는 크리처를 공격하기 위한 내성 굴림도 허용되지 않는다. 보호받는 크리처가 공격하면 1턴 동안 [성역 차단](https://bg3.wiki/wiki/Sanctuary_Blocked) 상태가 되어 이 주문의 대상이 될 수 없다. |
 | [타오르는 강타](https://bg3.wiki/wiki/Searing_Smite) | - | 이 주문은 공격 행동의 일부이며, 공격이 명중했을 때만 추가 행동과 주문 슬롯을 소모한다. |
-| [방패](https://bg3.wiki/wiki/Shield_(spell)) | - | 추가되는 방어도(AC)로 공격이 빗나가게 되는 경우가 아니면 반응 여부를 묻는 창이 뜨지 않는다. |
+| [방패](https://bg3.wiki/wiki/Shield_(spell)) | - | 추가되는 방어력(AC)로 공격이 빗나가게 되는 경우가 아니면 반응 여부를 묻는 창이 뜨지 않는다. |
 | [신앙의 방패](https://bg3.wiki/wiki/Shield_of_Faith) | 지속 시간 증가: [긴 휴식](resting.md)까지 ([집중](concentration.md)). | - |
 | [수면](https://bg3.wiki/wiki/Sleep) | 사거리 축소: 18 m (60 ft). 지속 시간 축소: 2턴. | 생명력 총량이 24 + 상위 시전 레벨당 8로 고정된다. 이는 5d8 + 레벨당 2d8의 평균과 비교해 1레벨과 2레벨에서는 약간 많고, 3레벨 이상에서는 약간 적다. |
 | [동물과 대화](https://bg3.wiki/wiki/Speak_with_Animals) | 지속 시간 증가: [긴 휴식](resting.md)까지. | BG3에서는 아울베어가 야수로 분류되므로, 이 주문으로 아울베어와 의사소통할 수 있다. |
@@ -181,7 +181,7 @@ wiki_categories:
 | [하급 회복](https://bg3.wiki/wiki/Lesser_Restoration) | - | [질병 상태](https://bg3.wiki/wiki/Diseased_(status_group))도 제거할 수 있다. (귀먹음 상태는 구현되지 않았다.) |
 | [마법 무기](https://bg3.wiki/wiki/Magic_Weapon) | 지속 시간 증가: [긴 휴식](resting.md)까지 ([집중](concentration.md)). | 이미 마법 무기인 무기에도 적용할 수 있으며, 그 무기의 마법 보너스와 중첩된다. 원거리 무기에는 적용할 수 없다. |
 | [멜프의 산성 화살](https://bg3.wiki/wiki/Melf's_Acid_Arrow) | 사거리 축소: 18 m (60 ft). | 다른 효과에 더해 대상 아래 지면에 반경 7 ft (2 m)의 원형 [산성](surfaces/acid-surface.md) 표면을 만든다. |
-| [거울 분신](https://bg3.wiki/wiki/Mirror_Image) | - | 이 주문은 여전히 환영 분신 3개를 부여하지만, 각 분신이 시전자의 방어도(AC)에 +3 보너스를 준다. 공격이 빗나갈 때마다 분신 하나가 사라진다. |
+| [거울 분신](https://bg3.wiki/wiki/Mirror_Image) | - | 이 주문은 여전히 환영 분신 3개를 부여하지만, 각 분신이 시전자의 방어력(AC)에 +3 보너스를 준다. 공격이 빗나갈 때마다 분신 하나가 사라진다. |
 | [안개 걸음](https://bg3.wiki/wiki/Misty_Step) | 사거리 증가: 18 m (60 ft). | - |
 | [달빛 광선](https://bg3.wiki/wiki/Moonbeam) | 사거리 축소: 18 m (60 ft). 효과 범위 축소: 반경 1 m (3 ft). | 변신 생물은 내성 굴림에 불리점을 받지 않으며, 실패해도 원래 모습으로 돌아가지 않는다. |
 | [흔적 없는 이동](https://bg3.wiki/wiki/Pass_Without_Trace) | 지속 시간 증가: [긴 휴식](resting.md)까지 ([집중](concentration.md)). | - |

@@ -96,7 +96,7 @@ wiki_categories:
 
 > 주 문서: [공격](attacks.md)
 
-공격은 [크리처](creatures.md)가 보통 [무기](https://bg3.wiki/wiki/Weapons)나 [주문](https://bg3.wiki/wiki/Spells)으로 대상을 맞히려는 시도다. 시도한 공격의 결과는 대상의 [방어도](armour-class.md)를 상대로 *명중 굴림*을 하여 정한다. 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 부여할 수 있으며, 둘 다일 수도 있다.
+공격은 [크리처](creatures.md)가 보통 [무기](https://bg3.wiki/wiki/Weapons)나 [주문](https://bg3.wiki/wiki/Spells)으로 대상을 맞히려는 시도다. 시도한 공격의 결과는 대상의 [방어력](armour-class.md)을 상대로 *명중 굴림*을 하여 정한다. 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 부여할 수 있으며, 둘 다일 수도 있다.
 
 **결과 = d20 + 능력치 수정치 + 숙련 보너스**
 

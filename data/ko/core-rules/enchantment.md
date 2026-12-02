@@ -33,7 +33,7 @@ wiki_categories:
 
 또한 +1 강화 갑옷은 종류에 따라 추가 지속 효과를 가지며, +2 강화 갑옷은 두 번째 지속 효과를 얻는다.
 
-| 갑옷 종류 | 기본 방어도 | +1 효과 | +2 효과 |
+| 갑옷 종류 | 기본 방어력 | +1 효과 | +2 효과 |
 |---|---|---|---|
 | [가죽 갑옷](https://bg3.wiki/wiki/Leather_Armour) | 11 + [민첩](abilities/dexterity.md) | [은신](skills/stealth.md) [판정](abilities.md) +1 | [민첩](abilities/dexterity.md) [내성 굴림](https://bg3.wiki/wiki/Saves) 및 [판정](abilities.md) +1 |
 | [누비 갑옷](https://bg3.wiki/wiki/Padded_Armour) | 11 + [민첩](abilities/dexterity.md) | [타격](damage-types/bludgeoning.md) 피해 1 감소 | [타격](damage-types/bludgeoning.md) 피해 1 감소 (총 2) |

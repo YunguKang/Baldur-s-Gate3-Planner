@@ -148,6 +148,18 @@ def align(apply: bool):
             if ka != want:
                 pairs.append((r["ko"], f"{want}: {kb}"))
                 r["ko"] = f"{want}: {kb}"
+    # parenthesised variants: "Name (Melee)" shares the Korean of "Name"
+    for k, r in g.items():
+        m_en = re.match(r"^(.+?) \(([^()]+)\)$", r["en"])
+        m_ko = re.match(r"^(.+?) \(([^()]+)\)$", r["ko"])
+        if not (m_en and m_ko) or "|" in r["ko"]:
+            continue
+        base = g.get(m_en.group(1).lower())
+        if base and base["ko"] and "|" not in base["ko"] and m_ko.group(1) != base["ko"] \
+                and r.get("status") != "verified":
+            new = f"{base['ko']} ({m_ko.group(2)})"
+            pairs.append((r["ko"], new))
+            r["ko"] = new
     # plurals
     for k, r in g.items():
         for sing in {re.sub(r"(?<=\w)s$", "", k), re.sub(r"(?<=\w)es$", "", k),
