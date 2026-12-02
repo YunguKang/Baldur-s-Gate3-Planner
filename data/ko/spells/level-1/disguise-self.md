@@ -121,13 +121,13 @@ UID
 
 그 밖의 습득 방법:
 
-- 2레벨 이상에서 [워락](../../classes/warlock.md) [여러 얼굴의[섬뜩한 영창](../../features/other/eldritch-invocation.md)을 선택한 [워[여러 얼굴의 가면](../../features/passive/mask-of-many-faces.md)에게 부여된다
+- 2레벨 이상에서 [섬뜩한 영창](../../features/other/eldritch-invocation.md) [여러 얼굴의 가면](../../features/passive/mask-of-many-faces.md)을 선택한 [워락](../../classes/warlock.md)에게 부여된다
 - [위저드](../../classes/wizard.md)는 [변장 두루마리](../../core-rules/transcribing-scrolls.md)를 주문책에 [변장 두루마리](https://bg3.wiki/wiki/Scroll_of_Disguise_Self)할 수 있다.
 
 ## 비고
 
 - 이 주문이 변환술이 아니라 환영술로 분류되어 있고, 던전 앤 드래곤 5판의 원래 설명과 제약을 고려하면 발더스 게이트 3에서도 주로 환영에 기반해 작동하리라 예상할 수 있지만, 아래에서 보듯 실제로는 그렇지 않다.
-- 다른 종족으로 변장해도 캐릭터는 그 종족의 특별한 재주나 속성을 얻지 못한다. [이동 속도](../../core-rules/resources.md) 조정, [요정 혈통](../../features/passive/fey-ancestry.md), [하플링의 행운](../../features/passive/halfling-luck.md), [아스트랄 지식](../../features/actions/astral-knowledge.md), 또는 [브레스 무기](../../unsorted/breath-weapon.md) 종족의 [브레[드래곤본](../../races/dragonborn.md) 공격 같은 종족 전용 행동이 그 예다.
+- 다른 종족으로 변장해도 캐릭터는 그 종족의 특별한 재주나 속성을 얻지 못한다. [이동 속도](../../core-rules/resources.md) 조정, [요정 혈통](../../features/passive/fey-ancestry.md), [하플링의 행운](../../features/passive/halfling-luck.md), [아스트랄 지식](../../features/actions/astral-knowledge.md), 또는 [드래곤본](../../races/dragonborn.md) 종족의 [브레스 무기](../../unsorted/breath-weapon.md) 공격 같은 종족 전용 행동이 그 예다.
 - 그러나 다른 여러 면에서 이 주문은 게임이 변장한 캐릭터를 근본적으로 새 모습의 존재로 취급하게 *만들며*, 일부 [종족](../../races/races.md) 관련 구분도 여기에 포함된다. 알려진 예는 다음과 같다.
   - 변장한 형태의 실제 크기를 갖게 된다. 선택한 형태가 [크리처 크기](../../core-rules/creature-size.md)가 다른 종족이면, 크기 제한이 있는 일부 입구를 통과하는 데 쓸 수 있다.
   - 캐릭터 시트 상단의 종족 표기가 변장한 종족으로 바뀌고, 그 종족의 대기 애니메이션이 사용된다.

@@ -157,13 +157,16 @@ def cmd_links(args, apply):
                 continue
             total += 1
             print(f"{ko.relative_to(ROOT)}: [{cur}] -> [{want}]  (en: {en_texts[i]})")
-            if apply:
+            if apply and m.start() >= pos:
                 out.append(ko_body[pos:m.start()])
                 out.append(f"[{want}]({m.group(2)})")
                 pos = m.end()
-                rest = ko_body[pos:pos + 8]
-                fixed = fix_particle(want, rest)
-                out.append(fixed)
+                # only the particle right after the link may change; never
+                # consume into a following link
+                nxt = ko_body.find("[", pos)
+                limit = 3 if nxt == -1 else min(3, nxt - pos)
+                rest = ko_body[pos:pos + limit]
+                out.append(fix_particle(want, rest))
                 pos += len(rest)
                 changed += 1
         if apply and changed:
