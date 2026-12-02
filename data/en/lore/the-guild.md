@@ -13,11 +13,11 @@ wiki_categories:
 
 # The Guild
 
-The **Guild** is a criminal organization run by Guildmaster [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), which operates from within [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) city.
+The **Guild** is a criminal organization run by Guildmaster [Nine-Fingers Keene](../creatures/nine-fingers-keene.md), which operates from within [Baldur's Gate](../locations/baldurs-gate.md) city.
 
 ## About the Guild
 
-The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is located beneath the [Lower City](https://bg3.wiki/wiki/Lower_City).
+The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is located beneath the [Lower City](../locations/lower-city.md).
 
 ## Related locations
 
@@ -27,19 +27,19 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 
 ### Guildmaster
 
-- [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene)
+- [Nine-Fingers Keene](../creatures/nine-fingers-keene.md)
 
 ### Nine-Fingers' Bodyguards
 
 - [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)
-- [Lady Croup](https://bg3.wiki/wiki/Lady_Croup)
-- [Lady Flux](https://bg3.wiki/wiki/Lady_Flux)
+- [Lady Croup](../creatures/lady-croup.md)
+- [Lady Flux](../creatures/lady-flux.md)
 - [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy)
 - [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw)
 
 ### Entrance Guards
 
-- [Don't-Call-Me-Runt](https://bg3.wiki/wiki/Don%27t-Call-Me-Runt)
+- [Don't-Call-Me-Runt](https://bg3.wiki/wiki/Don't-Call-Me-Runt)
 - [Skeeve Stabwell](https://bg3.wiki/wiki/Skeeve_Stabwell)
 - [Sledge Pettifeet](https://bg3.wiki/wiki/Sledge_Pettifeet)
 - [Sparks Musgravel](https://bg3.wiki/wiki/Sparks_Musgravel)
@@ -50,7 +50,7 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 
 - [Archer Velicia](https://bg3.wiki/wiki/Archer_Velicia)
 - [Bug Bludgeon](https://bg3.wiki/wiki/Bug_Bludgeon)
-- [Farlin](https://bg3.wiki/wiki/Farlin)
+- [Farlin](../creatures/farlin.md)
 - [Charming Latham](https://bg3.wiki/wiki/Charming_Latham)
 
 ### Rivington Rats
@@ -58,10 +58,10 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 > See also: [Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats)
 
 - [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster)
-- [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong)
+- [Gleeful Clong](../creatures/gleeful-clong.md)
 - [Earspoon](https://bg3.wiki/wiki/Earspoon)
 - [Scarpers](https://bg3.wiki/wiki/Scarpers)
-- [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg)
+- [Zenovia Dawg](../creatures/zenovia-dawg.md)
 
 ### Bursar Uktar and his Guards
 
@@ -72,7 +72,7 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 ### Fetcher's Brats
 
 - [Happy Hands](https://bg3.wiki/wiki/Happy_Hands)
-- [Li'l Fezmor](https://bg3.wiki/wiki/Li%27l_Fezmor)
+- [Li'l Fezmor](https://bg3.wiki/wiki/Li'l_Fezmor)
 
 ### Other Guild Members
 
@@ -104,14 +104,14 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 
 ## Related items
 
-- [Guild Ring](https://bg3.wiki/wiki/Guild_Ring)
+- [Guild Ring](../equipment/rings/guild-ring.md)
 
 ## Related literature
 
 - [A PARDON](https://bg3.wiki/wiki/A_PARDON)
 - [Eyes and Ears Report](https://bg3.wiki/wiki/Eyes_and_Ears_Report)
-- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil%27s_Fee_Observer%27s_Report)
-- [Guildmaster's Orders](https://bg3.wiki/wiki/Guildmaster%27s_Orders)
+- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil's_Fee_Observer's_Report)
+- [Guildmaster's Orders](https://bg3.wiki/wiki/Guildmaster's_Orders)
 - [Old notes](https://bg3.wiki/wiki/Old_notes)
 - [Queen of Kingpins](https://bg3.wiki/wiki/Queen_of_Kingpins)
 - [Register of Goods Received](https://bg3.wiki/wiki/Register_of_Goods_Received)
@@ -122,9 +122,9 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 - [Scroll (Lady Durinbold dossier)](https://bg3.wiki/wiki/Scroll_(Lady_Durinbold_dossier))
 - [Scroll (Party dossier)](https://bg3.wiki/wiki/Scroll_(dossier))
 - [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
-- [The Guild: Hidden Rulers of Baldur's Gate](https://bg3.wiki/wiki/The_Guild:_Hidden_Rulers_of_Baldur%27s_Gate)
+- [The Guild: Hidden Rulers of Baldur's Gate](https://bg3.wiki/wiki/The_Guild:_Hidden_Rulers_of_Baldur's_Gate)
 - [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
-- [You've Got Friends in the Guild](https://bg3.wiki/wiki/You%27ve_Got_Friends_in_the_Guild)
+- [You've Got Friends in the Guild](https://bg3.wiki/wiki/You've_Got_Friends_in_the_Guild)
 
 ## Notes
 
