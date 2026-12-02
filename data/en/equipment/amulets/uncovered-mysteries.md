@@ -20,13 +20,13 @@ properties:
 
 # Uncovered Mysteries
 
-Uncovered Mysteries is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) once per Long Rest.
+Uncovered Mysteries is a rare [Amulet](amulets.md) that allows the wearer to cast [Detect Thoughts](../../spells/level-2/detect-thoughts.md) once per Long Rest.
 
-Beneath the layers of dust covering this necklace, its inlaid gems still give off a blue sparkle - the colour of [Mystra's](https://bg3.wiki/wiki/Mystra) clergy.
+Beneath the layers of dust covering this necklace, its inlaid gems still give off a blue sparkle - the colour of [Mystra's](../../creatures/mystra.md) clergy.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,7 +39,7 @@ Beneath the layers of dust covering this necklace, its inlaid gems still give of
 
 The wearer of this item gains:
 
-- **[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Detect Thoughts](../../spells/level-2/detect-thoughts.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 

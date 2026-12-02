@@ -37,20 +37,20 @@ properties:
 
 # Sussur Sickle
 
-The Sussur Sickle is a Rare **+ 1** [Sickle](https://bg3.wiki/wiki/Sickles) which can [silence](https://bg3.wiki/wiki/Silenced_(condition)) the targets it strikes, making it very useful against spellcasters.
+The Sussur Sickle is a Rare **+ 1** [Sickle](../other/sickles.md) which can [silence](../../conditions/silenced.md) the targets it strikes, making it very useful against spellcasters.
 
 The sheen of sussur sap forged into this sickle glows blue, silencing every creature it cuts.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Sickles](https://bg3.wiki/wiki/Sickles)
+  - [Sickles](../other/sickles.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 120 gp
@@ -60,38 +60,38 @@ The sheen of sussur sap forged into this sickle glows blue, silencing every crea
 
 **The holder of this item gains:**
 
-- [Silences](https://bg3.wiki/wiki/Silenced) the target on hit if it fails a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- [Silences](../../conditions/silenced.md) the target on hit if it fails a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
+- [Blighted Village](../../meta/blighted-village.md) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
 
 ## Notes
 
-- To obtain this item, a [Sickle](https://bg3.wiki/wiki/Sickle) must be [combined](https://bg3.wiki/wiki/Combining) with the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) in the [Blacksmith's Forge](https://bg3.wiki/wiki/Blighted_Village#Blacksmith's_Forge).
-- Certain non-standard sickles, (the [Redcap Sickle](https://bg3.wiki/wiki/Sickle_(Redcap)) being a known example) cannot be used to craft this weapon.
-- The [Silencing](https://bg3.wiki/wiki/Silenced) effect only works on melee hits; not when throwing the item at a target.
-- Only two enchanted [Sickles](https://bg3.wiki/wiki/Sickles) exist in game, with the other being [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle).
+- To obtain this item, a [Sickle](sickle.md) must be [combined](../../core-rules/combining.md) with the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) in the [Blacksmith's Forge](../../meta/blighted-village.md).
+- Certain non-standard sickles, (the [Redcap Sickle](sickle-redcap.md) being a known example) cannot be used to craft this weapon.
+- The [Silencing](../../conditions/silenced.md) effect only works on melee hits; not when throwing the item at a target.
+- Only two enchanted [Sickles](../other/sickles.md) exist in game, with the other being [Wavemother's Sickle](wavemothers-sickle.md).
 - Prior to Hotfix #33, the item description incorrectly omitted the mention of a saving throw.
-- Sussur weapons cannot be [dyed](https://bg3.wiki/wiki/Dyes).
+- Sussur weapons cannot be [dyed](../../core-rules/dyes.md).
 
 ## See also
 
-- [Sussur Dagger](https://bg3.wiki/wiki/Sussur_Dagger)
-- [Sussur Greatsword](https://bg3.wiki/wiki/Sussur_Greatsword)
+- [Sussur Dagger](sussur-dagger.md)
+- [Sussur Greatsword](sussur-greatsword.md)

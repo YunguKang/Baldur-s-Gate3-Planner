@@ -20,13 +20,13 @@ uids:
 
 # Absolute's Talisman
 
-Absolute's Talisman is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast a self-only version of [Aid](https://bg3.wiki/wiki/Aid), and grants [Advantage](https://bg3.wiki/wiki/Advantage) on Death Saving Throws if they bear the [Absolute's](https://bg3.wiki/wiki/Absolute) Brand.
+Absolute's Talisman is an uncommon [Amulet](amulets.md) that allows the wearer to cast a self-only version of [Aid](../../spells/level-2/aid.md), and grants [Advantage](../../core-rules/advantage.md) on Death Saving Throws if they bear the [Absolute's](../../unsorted/absolute.md) Brand.
 
 Stained by blood, and gifted to only the most faithful of True Souls to help preserve their lives.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -36,13 +36,13 @@ Stained by blood, and gifted to only the most faithful of True Souls to help pre
 
 The wearer of this item gains:
 
-- **[Absolute's Talisman: Aid](https://bg3.wiki/wiki/Absolute%27s_Talisman:_Aid) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Absolute's Talisman: Aid](../../spells/level-2/absolutes-talisman-aid.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Absolute's Mercy](https://bg3.wiki/wiki/Absolute%27s_Mercy)**: If the wearer bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they have [Advantage](https://bg3.wiki/wiki/Advantage) on [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw).
+- **[Absolute's Mercy](../../features/passive/absolutes-mercy.md)**: If the wearer bears the [Absolute's Brand](../../features/passive/brand-of-the-absolute.md), they have [Advantage](../../core-rules/advantage.md) on [Death Saving Throws](../../core-rules/death-saving-throw.md).
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 298 Y: -16: Worn by [Priestess Gut](https://bg3.wiki/wiki/Gut)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 298 Y: -16: Worn by [Priestess Gut](../../creatures/gut.md)
 
 ## Notes
 

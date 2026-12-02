@@ -18,13 +18,13 @@ uids:
 
 # Beastmaster's Chain
 
-Beastmaster's Chain is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Beastmaster's Chain is an uncommon [Amulet](amulets.md) that allows the wearer to cast [Animal Friendship](../../spells/level-1/animal-friendship.md) once per [Long Rest](../../core-rules/resting.md).
 
 The green jewel set into this necklace's pendant is carved to resemble a cat's slivered pupil.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -34,7 +34,7 @@ The green jewel set into this necklace's pendant is carved to resemble a cat's s
 
 The wearer of this item gains:
 
-- **[Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Animal Friendship](../../spells/level-1/animal-friendship.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 

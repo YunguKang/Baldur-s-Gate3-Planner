@@ -17,13 +17,13 @@ uids:
 
 # Amulet of the Absolute
 
-Amulet of the Absolute is a common [Amulet](https://bg3.wiki/wiki/Amulets) with no enchantments.
+Amulet of the Absolute is a common [Amulet](amulets.md) with no enchantments.
 
-These grisly trinkets started popping up with the rise of the Cult of the [Absolute](https://bg3.wiki/wiki/Absolute). While the skull and triangle are made from cheap pewter, rumours suggest the red handprint is made exclusively with blood from ritual sacrifice.
+These grisly trinkets started popping up with the rise of the Cult of the [Absolute](../../unsorted/absolute.md). While the skull and triangle are made from cheap pewter, rumours suggest the red handprint is made exclusively with blood from ritual sacrifice.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -31,5 +31,5 @@ These grisly trinkets started popping up with the rise of the Cult of the [Absol
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -653 Y: -754: On the dismembered remains of a Zealot of the Absolute in a room beneath [Yurgir's](https://bg3.wiki/wiki/Yurgir) bedroom
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 874 Y: -16: On [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) desk
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -653 Y: -754: On the dismembered remains of a Zealot of the Absolute in a room beneath [Yurgir's](https://bg3.wiki/wiki/Yurgir) bedroom
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 874 Y: -16: On [Ketheric Thorm's](../../creatures/ketheric-thorm.md) desk

@@ -27,7 +27,7 @@ This beetle-shaped medallion thrums with a power redolent of older civilisations
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Legendary
 - Weight: 0.05 kg (0.1 lb)
 - Price: 320 gp
@@ -37,6 +37,6 @@ This beetle-shaped medallion thrums with a power redolent of older civilisations
 
 The wearer of this item gains:
 
-- **[Spell Protection](https://bg3.wiki/wiki/Spell_Protection)**: You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+- **[Spell Protection](https://bg3.wiki/wiki/Spell_Protection)**: You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
-- **[Necromantic Evasion](https://bg3.wiki/wiki/Necromantic_Evasion)**: When you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against necromancy spells or spells cast by undead foes, you can use your reaction to succeed instead.
+- **[Necromantic Evasion](https://bg3.wiki/wiki/Necromantic_Evasion)**: When you fail a [Saving Throw](../../core-rules/saving-throws.md) against necromancy spells or spells cast by undead foes, you can use your reaction to succeed instead.

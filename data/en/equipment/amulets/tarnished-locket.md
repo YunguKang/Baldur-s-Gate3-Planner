@@ -18,13 +18,13 @@ uids:
 
 # Tarnished Locket
 
-**Tarnished Locket** is a common [Amulet](https://bg3.wiki/wiki/Amulets) without any enchantments.
+**Tarnished Locket** is a common [Amulet](amulets.md) without any enchantments.
 
 This locket opens to reveal an intricate illustration of a stone tower. The words '[Elturel](https://bg3.wiki/wiki/Elturel): Strength in Unity' are inscribed across the top.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -32,8 +32,8 @@ This locket opens to reveal an intricate illustration of a stone tower. The word
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 2 Y: 365: Worn by the [Dead Tiefling](https://bg3.wiki/wiki/Dead_Tiefling), who [Lump the Enlightened](https://bg3.wiki/wiki/Lump_the_Enlightened), [Chock](https://bg3.wiki/wiki/Chock) and [Fank](https://bg3.wiki/wiki/Fank) are feasting on in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
+- [Blighted Village](../../meta/blighted-village.md) X: 2 Y: 365: Worn by the [Dead Tiefling](https://bg3.wiki/wiki/Dead_Tiefling), who [Lump the Enlightened](../../creatures/lump.md), [Chock](https://bg3.wiki/wiki/Chock) and [Fank](https://bg3.wiki/wiki/Fank) are feasting on in the [Blighted Village](../../meta/blighted-village.md)
 
 ## Notes
 
-- Despite the fact that the owner of this item claims to be a friend of [Zorru](https://bg3.wiki/wiki/Zorru) in one of her [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) lines, bringing this locket to him does not unlock any additional dialogue options.
+- Despite the fact that the owner of this item claims to be a friend of [Zorru](https://bg3.wiki/wiki/Zorru) in one of her [Speak with Dead](../../spells/level-3/speak-with-dead.md) lines, bringing this locket to him does not unlock any additional dialogue options.

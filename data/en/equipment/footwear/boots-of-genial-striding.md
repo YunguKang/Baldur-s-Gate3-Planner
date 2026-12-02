@@ -21,13 +21,13 @@ uids:
 
 # Boots of Genial Striding
 
-Boots of Genial Striding is a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that allow the wearer to move over difficult terrain without impediment.
+Boots of Genial Striding is a pair of rare [Boots](../other/footwear.md) that allow the wearer to move over difficult terrain without impediment.
 
 The soles of these boots warp and shift like warm clay manipulated by an unseen sculptor's hands.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -37,20 +37,20 @@ The soles of these boots warp and shift like warm clay manipulated by an unseen 
 
 The wearer of this item gains:
 
-- **[Genial Strider](https://bg3.wiki/wiki/Genial_Strider)**: The wearer's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is unimpeded by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)).
+- **[Genial Strider](../../features/passive/genial-strider.md)**: The wearer's [Movement Speed](../../core-rules/resources.md) is unimpeded by [Difficult Terrain](../../conditions/difficult-terrain.md).
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
 
 ## Notes
 
-*Notes included from [Genial Strider](https://bg3.wiki/wiki/Genial_Strider):*
+*Notes included from [Genial Strider](../../features/passive/genial-strider.md):*
 
-- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)), [Lava](https://bg3.wiki/wiki/Lava), [Mud](https://bg3.wiki/wiki/Mud), [Plant Growth](https://bg3.wiki/wiki/Plant_Growth), [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines), and [Web](https://bg3.wiki/wiki/Web_(surface)).
+- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](../../conditions/difficult-terrain.md), [Lava](https://bg3.wiki/wiki/Lava), [Mud](https://bg3.wiki/wiki/Mud), [Plant Growth](../../spells/level-3/plant-growth.md), [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines), and [Web](../../core-rules/surfaces/web-surface.md).
 
 ## Bugs
 
-*Bugs included from [Genial Strider](https://bg3.wiki/wiki/Genial_Strider):*
+*Bugs included from [Genial Strider](../../features/passive/genial-strider.md):*
 
 - **Genial Strider** does not prevent movement speed reduction from [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water_(condition)).

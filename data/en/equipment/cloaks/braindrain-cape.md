@@ -22,7 +22,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Braindrain Cape is a rare [Cloak](https://bg3.wiki/wiki/Cloaks) that exhausts attackers with mental fatigue.
+Braindrain Cape is a rare [Cloak](cloaks.md) that exhausts attackers with mental fatigue.
 
 What was life like before the mind flayers snatched you up? Road dust clots your boots, campfires roar up and diminish, faces swim by.
 
@@ -30,7 +30,7 @@ More and more that life distances itself like some other world. A dream world ma
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 190 gp / 460 gpHHonour
@@ -40,8 +40,8 @@ More and more that life distances itself like some other world. A dream world ma
 
 The wearer of this item gains:
 
-- **[Mental Debilitation](https://bg3.wiki/wiki/Mental_Debilitation)**: When the wearer succeeds a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against any foe's spells or actions, that foe gains [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue_(condition)).
+- **[Mental Debilitation](https://bg3.wiki/wiki/Mental_Debilitation)**: When the wearer succeeds a [Saving Throw](../../core-rules/saving-throws.md) against any foe's spells or actions, that foe gains [Mental Fatigue](../../conditions/mental-fatigue.md).
 
 ## Notes
 
-- This item appears in an [unused](https://bg3.wiki/wiki/Cut_and_unimplemented_content) treasure table intended for [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers): `InfernalTrader_SpecialStock`.
+- This item appears in an [unused](../../meta/cut-and-unimplemented-content.md) treasure table intended for [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md): `InfernalTrader_SpecialStock`.

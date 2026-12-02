@@ -30,7 +30,7 @@ Though this necklace looks simple in design, the tiny filigreed triangles holdin
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -44,7 +44,7 @@ Though this necklace looks simple in design, the tiny filigreed triangles holdin
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -58,7 +58,7 @@ Heavily embossed with filigree, this necklace reflects light in all directions.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -72,7 +72,7 @@ Heavily embossed with filigree, this necklace reflects light in all directions.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp

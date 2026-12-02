@@ -22,13 +22,13 @@ properties:
 
 # Dark Justiciar Mask
 
-Dark Justiciar Mask is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) that grants the wearer a bonus to [Intimidation](https://bg3.wiki/wiki/Intimidation) checks.
+Dark Justiciar Mask is an uncommon [Helmet](../other/headwear.md) that grants the wearer a bonus to [Intimidation](../../core-rules/skills/intimidation.md) checks.
 
-Worn by [Shar's](https://bg3.wiki/wiki/Shar) most loyal zealots, the mere sight of it strikes fear in the heart of even the bravest of souls.
+Worn by [Shar's](../../creatures/shar.md) most loyal zealots, the mere sight of it strikes fear in the heart of even the bravest of souls.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,9 +41,9 @@ Worn by [Shar's](https://bg3.wiki/wiki/Shar) most loyal zealots, the mere sight 
 
 The wearer of this item gains:
 
-- [Intimidation](https://bg3.wiki/wiki/Intimidation) +1
+- [Intimidation](../../core-rules/skills/intimidation.md) +1
 
 ## Where to find
 
 - [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -606 Y: 282: on a skeleton near the Ancient Forge [Waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -35 Y: -88: next to a skeleton, presumably of [Inquisitor Verzen Wranlock](https://bg3.wiki/wiki/Inquisitor_Verzen_Wranlock)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -35 Y: -88: next to a skeleton, presumably of [Inquisitor Verzen Wranlock](https://bg3.wiki/wiki/Inquisitor_Verzen_Wranlock)

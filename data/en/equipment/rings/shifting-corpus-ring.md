@@ -18,13 +18,13 @@ uids:
 
 # Shifting Corpus Ring
 
-The Shifting Corpus Ring is a rare [Ring](https://bg3.wiki/wiki/Rings) that grants the ability to cast Invisibility and Blur once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Shifting Corpus Ring is a rare [Ring](../other/rings.md) that grants the ability to cast Invisibility and Blur once per [Long Rest](../../core-rules/resting.md).
 
 A shiny, deceptively simple band, designed to look like those worn by battlefield scouts and city pickpockets alike.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -34,10 +34,10 @@ A shiny, deceptively simple band, designed to look like those worn by battlefiel
 
 The wearer of this item gains:
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Invisibility](../../spells/level-2/invisibility-spell.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Blur](https://bg3.wiki/wiki/Blur) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Blur](../../spells/level-2/blur.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -63 Y: 163: Worn by [Fist Marcus](https://bg3.wiki/wiki/Marcus_Falgor)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -63 Y: 163: Worn by [Fist Marcus](../../creatures/marcus-falgor.md)

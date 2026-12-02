@@ -22,7 +22,7 @@ uids:
 
 # Luminous Armour
 
-Luminous Armour is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that allows the wearer to cause radiant shockwaves whenever they deal Radiant damage.
+Luminous Armour is an uncommon [Medium Armour](armour.md) that allows the wearer to cause radiant shockwaves whenever they deal Radiant damage.
 
 Many an adventurer has found themselves swallowed up by the dark throat of some nameless dungeon, aching for a glimpse of light.
 
@@ -30,10 +30,10 @@ Many an adventurer has found themselves swallowed up by the dark throat of some 
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 9 kg (18 lb)
@@ -45,16 +45,16 @@ Many an adventurer has found themselves swallowed up by the dark throat of some 
 
 The wearer of this item gains:
 
-- **[Radiating Shockwave](https://bg3.wiki/wiki/Radiating_Shockwave)**: When the wearer deals [Radiant](https://bg3.wiki/wiki/Radiant) damage, they cause a [Radiant Shockwave](https://bg3.wiki/wiki/Radiant_Shockwave).
+- **[Radiating Shockwave](../../features/passive/radiating-shockwave.md)**: When the wearer deals [Radiant](../../core-rules/damage-types/radiant.md) damage, they cause a [Radiant Shockwave](../../features/actions/radiant-shockwave.md).
 
 ## Where to find
 
-- [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) X: 176 Y: -247: in a locked and trapped opulent chest
+- [Selûnite Outpost](../../locations/selunite-outpost.md) X: 176 Y: -247: in a locked and trapped opulent chest
 
 ## Notes
 
-- The chest is behind a hidden door revealed by a [Perception](https://bg3.wiki/wiki/Perception) check; it can also be accessed by jumping from the room with the waypoint.
+- The chest is behind a hidden door revealed by a [Perception](../../core-rules/skills/perception.md) check; it can also be accessed by jumping from the room with the waypoint.
 
-*Notes included from [Radiating Shockwave](https://bg3.wiki/wiki/Radiating_Shockwave):*
+*Notes included from [Radiating Shockwave](../../features/passive/radiating-shockwave.md):*
 
-- Radiating Shockwave does not work with [Moonbeam](https://bg3.wiki/wiki/Moonbeam).
+- Radiating Shockwave does not work with [Moonbeam](../../spells/level-2/moonbeam.md).

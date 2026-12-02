@@ -23,15 +23,15 @@ properties:
 
 # Sentient Amulet (Very Rare)
 
-> See also: [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare))
+> See also: [Sentient Amulet (Rare)](sentient-amulet-rare.md)
 
-[Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet) is a very rare [Amulet](https://bg3.wiki/wiki/Amulets) which allows the wearer to cast [Shatter](https://bg3.wiki/wiki/Shatter) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and [Ki Restoration (greater)](https://bg3.wiki/wiki/Ki_Restoration_(greater)) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest). It is a possible reward for the quest [Help the Cursed Monk](https://bg3.wiki/wiki/Help_the_Cursed_Monk).
+[Sentient Amulet](../../disambiguation/sentient-amulet.md) is a very rare [Amulet](amulets.md) which allows the wearer to cast [Shatter](../../spells/level-2/shatter.md) once per [Long Rest](../../core-rules/resting.md) and [Ki Restoration (greater)](../../features/actions/ki-restoration-greater.md) once per [Long Rest](../../core-rules/resting.md). It is a possible reward for the quest [Help the Cursed Monk](../../quests/help-the-spirit-of-the-amulet.md).
 
-[Sun-graced warmth](https://bg3.wiki/wiki/Lathander) radiates from both the pendant and its chain. Somehow, even a brief glance of it brings a smile to your face.
+[Sun-graced warmth](../../creatures/lathander.md) radiates from both the pendant and its chain. Somehow, even a brief glance of it brings a smile to your face.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -44,22 +44,22 @@ properties:
 
 The wearer of this item gains:
 
-- **[Shatter](https://bg3.wiki/wiki/Shatter) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Shatter](../../spells/level-2/shatter.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Ki Restoration](https://bg3.wiki/wiki/Ki_Restoration_(greater)) (Action)**: Using the spiritual energy in the amulet, you restore a number of [Ki Points](https://bg3.wiki/wiki/Ki_Point) equal to your martial arts die. *[[See Notes](https://bg3.wiki/wiki/Ki_Restoration_(greater)#Notes)]* (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ki Restoration](../../features/actions/ki-restoration-greater.md) (Action)**: Using the spiritual energy in the amulet, you restore a number of [Ki Points](../../features/other/ki-point.md) equal to your martial arts die. *[[See Notes](../../features/actions/ki-restoration-greater.md)]* (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) X: -7 Y: -1004: Obtained upon completing the [Help the Cursed Monk](https://bg3.wiki/wiki/Help_the_Cursed_Monk) quest
+- [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) X: -7 Y: -1004: Obtained upon completing the [Help the Cursed Monk](../../quests/help-the-spirit-of-the-amulet.md) quest
 
 ## Notes
 
 - To acquire this amulet, the player character must refuse to take on the monk's madness and fight him.
-- This page describes the version of the Sentient Amulet obtained after finishing the [Help the Cursed Monk](https://bg3.wiki/wiki/Help_the_Cursed_Monk) quest. For the version that starts the quest, see the [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)) page.
-- Unlike the other (rare) version of the amulet, Shatter can be cast from this amulet without requiring a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). However, the recharge time of this (very rare) version is [Long Rest](https://bg3.wiki/wiki/Long_Rest), rather than [Short Rest](https://bg3.wiki/wiki/Short_Rest).
-- The version of [Ki Restoration (greater)](https://bg3.wiki/wiki/Ki_Restoration_(greater)) granted by this amulet restores a random number of Ki Points equal to the martial arts die of the wearer, rather than always restoring 2 Ki Points. For example, a level 9 [Monk](https://bg3.wiki/wiki/Monk) (martial arts die of 1d8) restores 1~8 Ki Points.
+- This page describes the version of the Sentient Amulet obtained after finishing the [Help the Cursed Monk](../../quests/help-the-spirit-of-the-amulet.md) quest. For the version that starts the quest, see the [Sentient Amulet (Rare)](sentient-amulet-rare.md) page.
+- Unlike the other (rare) version of the amulet, Shatter can be cast from this amulet without requiring a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). However, the recharge time of this (very rare) version is [Long Rest](../../core-rules/resting.md), rather than [Short Rest](../../core-rules/resting.md).
+- The version of [Ki Restoration (greater)](../../features/actions/ki-restoration-greater.md) granted by this amulet restores a random number of Ki Points equal to the martial arts die of the wearer, rather than always restoring 2 Ki Points. For example, a level 9 [Monk](../../classes/monk.md) (martial arts die of 1d8) restores 1~8 Ki Points.
 - While the player character carries the Sentient Amulet, the Cursed Monk occasionally makes comments at various locations and after specific interactions.
 
 ## Bugs
 
-- Although the tooltip says the Shatter spell granted by this amulet is level 2, this upgraded version actually deals 4d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage, in line with the level 3 version of Shatter.
+- Although the tooltip says the Shatter spell granted by this amulet is level 2, this upgraded version actually deals 4d8 [Thunder](../../core-rules/damage-types/thunder.md) damage, in line with the level 3 version of Shatter.

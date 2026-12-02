@@ -20,13 +20,13 @@ uids:
 
 # Cloak of Cunning Brume
 
-Cloak of Cunning Brume is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks) which grants the user a [smokescreen cloud](https://bg3.wiki/wiki/Fog) effect when trying to [Disengage](https://bg3.wiki/wiki/Disengage).
+Cloak of Cunning Brume is an uncommon [Cloak](cloaks.md) which grants the user a [smokescreen cloud](https://bg3.wiki/wiki/Fog) effect when trying to [Disengage](../../features/actions/disengage.md).
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. The children found nothing of use in the vault and were discouraged. But in the morning the Vault Keykeeper's son, who admired the children, sought them out - and in his arms he brought a wealth of things, forged in shadow.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp
@@ -36,23 +36,23 @@ One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- **[Cunning Brume](https://bg3.wiki/wiki/Cunning_Brume)**: When the wearer [Disengages](https://bg3.wiki/wiki/Disengage), they also create a foggy cloud with 2 m (7 ft) radius that lasts for 1 turn.
+- **[Cunning Brume](../../features/passive/cunning-brume.md)**: When the wearer [Disengages](../../features/actions/disengage.md), they also create a foggy cloud with 2 m (7 ft) radius that lasts for 1 turn.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -56 Y: 141: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
 
 ## Notes
 
-*Notes included from [Cunning Brume](https://bg3.wiki/wiki/Cunning_Brume):*
+*Notes included from [Cunning Brume](../../features/passive/cunning-brume.md):*
 
-- The effect produces a miniature [fog cloud](https://bg3.wiki/wiki/Fog), obscuring and [blinding](https://bg3.wiki/wiki/Blinded_(condition)) all creatures within. This makes it very useful for thievery and getting [Advantage](https://bg3.wiki/wiki/Advantage) on enemies threatening the user.
+- The effect produces a miniature [fog cloud](https://bg3.wiki/wiki/Fog), obscuring and [blinding](../../conditions/blinded.md) all creatures within. This makes it very useful for thievery and getting [Advantage](../../core-rules/advantage.md) on enemies threatening the user.
 - This effect triggers when using one of the disengage actions:
-  - [Cunning Action: Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage)
-  - [Disengage](https://bg3.wiki/wiki/Disengage)
+  - [Cunning Action: Disengage](../../features/actions/cunning-action-disengage.md)
+  - [Disengage](../../features/actions/disengage.md)
   - [Disengage: Bonus Action](https://bg3.wiki/wiki/Disengage:_Bonus_Action)
-  - [Step of the Wind: Disengage](https://bg3.wiki/wiki/Step_of_the_Wind:_Disengage)
-- It *does not* trigger when disengaging through [Cautious Healer](https://bg3.wiki/wiki/Cautious_Healer)
+  - [Step of the Wind: Disengage](../../features/actions/step-of-the-wind-disengage.md)
+- It *does not* trigger when disengaging through [Cautious Healer](../../features/passive/cautious-healer.md)
 - The cloud's area can be expanded each turn if disengaging in a spot which adds any amount of *new* area to the cloud's existing mass, and given some portion of the new cloud overlaps a section of the current cloud's mass. In this way, the whole of the mass's duration is reset with each addition, and may be expanded indefinitely.
 - Within the cloud, a wearer illuminated by an effect will meet both the requirements for "obscured" and "illuminated" equipment.
 - While the cloud will not block line of sight for enemy ranged attacks once in combat, it does block vision for enemies into and behind the cloud for characters in stealth, bypassing the stealth check.

@@ -38,20 +38,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Rod of Resurrection is a common [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves)
+Rod of Resurrection is a common [Quarterstaff](../other/quarterstaves.md)
 
 The piece of electrum embedded at the top of this staff is filed to a point so it can 'pierce the Weave itself' - symbolically, at least.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 100 gp
@@ -59,9 +59,9 @@ The piece of electrum embedded at the top of this staff is filed to a point so i
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 

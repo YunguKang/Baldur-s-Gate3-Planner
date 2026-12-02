@@ -36,19 +36,19 @@ properties:
 
 # Hunting Shortbow
 
-Hunting Shortbow is an uncommon +1 [Shortbow](https://bg3.wiki/wiki/Shortbows) that grants [Advantage](https://bg3.wiki/wiki/Advantage) against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type enemies and the ability to cast [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
+Hunting Shortbow is an uncommon +1 [Shortbow](../other/shortbows.md) that grants [Advantage](../../core-rules/advantage.md) against [Monstrosity](../../creatures/monstrosity.md) type enemies and the ability to cast [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
 Supple and strong, this shortbow has been imbued with a ranger's solemn magic - running your fingers along the smooth ash, you can feel that solemnity like a ghost in the shaped wood.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp
@@ -58,26 +58,26 @@ Supple and strong, this shortbow has been imbued with a ranger's solemn magic - 
 
 **The holder of this item gains:**
 
-- **[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Hunter's Mark](../../spells/level-1/hunters-mark.md) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Feller of Monsters](https://bg3.wiki/wiki/Feller_of_Monsters)**: You have [Advantage](https://bg3.wiki/wiki/Advantage) against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type enemies.
+- **[Feller of Monsters](../../features/passive/feller-of-monsters.md)**: You have [Advantage](../../core-rules/advantage.md) against [Monstrosity](../../creatures/monstrosity.md) type enemies.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- [The Hollow](../../locations/the-hollow.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md) in the [Emerald Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
-*Notes included from [Feller of Monsters](https://bg3.wiki/wiki/Feller_of_Monsters):*
+*Notes included from [Feller of Monsters](../../features/passive/feller-of-monsters.md):*
 
-- The [Advantage](https://bg3.wiki/wiki/Advantage) granted by Feller of Monsters applies to all forms of attacks against Monstrosities, so long as the weapon with this passive feature is equipped.
+- The [Advantage](../../core-rules/advantage.md) granted by Feller of Monsters applies to all forms of attacks against Monstrosities, so long as the weapon with this passive feature is equipped.
 
 ## Bugs
 
-- This item can be unequipped after casting Hunter's Mark from it; the caster will still receive the use of Hunter's Mark until [long rest](https://bg3.wiki/wiki/Long_rest) or [concentration](https://bg3.wiki/wiki/Concentration) is broken.
+- This item can be unequipped after casting Hunter's Mark from it; the caster will still receive the use of Hunter's Mark until [long rest](../../core-rules/resting.md) or [concentration](../../core-rules/concentration.md) is broken.

@@ -20,13 +20,13 @@ uids:
 
 # Amulet of Branding
 
-The Amulet of Branding is a rare [Amulet](https://bg3.wiki/wiki/Amulets) which allows the wearer to cast [Brand the Weak](https://bg3.wiki/wiki/Brand_the_Weak) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Amulet of Branding is a rare [Amulet](amulets.md) which allows the wearer to cast [Brand the Weak](../../spells/level-1/brand-the-weak.md) once per [Long Rest](../../core-rules/resting.md).
 
 Though thin and delicate-looking, the amulet's pendant sits heavy against your chest.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -36,11 +36,11 @@ Though thin and delicate-looking, the amulet's pendant sits heavy against your c
 
 The wearer of this item gains:
 
-- **[Brand the Weak](https://bg3.wiki/wiki/Brand_the_Weak) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Brand the Weak](../../spells/level-1/brand-the-weak.md) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Carried by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Carried by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 

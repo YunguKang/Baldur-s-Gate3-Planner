@@ -21,9 +21,9 @@ uids:
 
 # Elven Chain
 
-> For the passive feature, see [Elven Chain (passive feature)](https://bg3.wiki/wiki/Elven_Chain_(passive_feature)).
+> For the passive feature, see [Elven Chain (passive feature)](../../features/passive/elven-chain-passive-feature.md).
 
-Elven Chain is a rare [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) that grants its wearer bonuses to Initiative Rolls and Dexterity Saving Throws.
+Elven Chain is a rare [Medium Armour](armour.md) that grants its wearer bonuses to Initiative Rolls and Dexterity Saving Throws.
 
 The weight of the interwoven steel rings is offset by clever elven craftsmanship - rustling against your undershirt, the mail feels like you're wearing a cloud.
 
@@ -31,9 +31,9 @@ The weight of the interwoven steel rings is offset by clever elven craftsmanship
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 9 kg (18 lb)
 - Price: 510 gp
@@ -43,19 +43,19 @@ The weight of the interwoven steel rings is offset by clever elven craftsmanship
 
 The wearer of this item gains:
 
-- **[Elven Chain](https://bg3.wiki/wiki/Elven_Chain_(passive_feature))**: You are considered [Proficient](https://bg3.wiki/wiki/Proficient) with this armour while wearing it.
+- **[Elven Chain](../../features/passive/elven-chain-passive-feature.md)**: You are considered [Proficient](../../core-rules/proficiency.md) with this armour while wearing it.
 
-- **[Elven Agility](https://bg3.wiki/wiki/Elven_Agility)**: The wearer has a +2 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) Rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Elven Agility](../../features/passive/elven-agility.md)**: The wearer has a +2 bonus to [Initiative](../../core-rules/initiative.md) Rolls and [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-- As this item does not have an armour [proficiency](https://bg3.wiki/wiki/Proficiency) group, any class can wear it without the normal [armour penalties](https://bg3.wiki/wiki/Armour_proficiency) that might otherwise be imposed.
+- As this item does not have an armour [proficiency](../../core-rules/proficiency.md) group, any class can wear it without the normal [armour penalties](../../core-rules/proficiency.md) that might otherwise be imposed.
 
 ## Bugs
 
-- Because this item does not have a proficiency group, items such as the [Bracers of Defence](https://bg3.wiki/wiki/Bracers_of_Defence), [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots), and [Corellon's Grace](https://bg3.wiki/wiki/Corellon%27s_Grace) that are not supposed to give their bonuses to characters wearing armour still provide their benefits with Elven Chain equipped. The extra movement speed granted to monks by [Unarmoured Movement](https://bg3.wiki/wiki/Unarmoured_Movement) is also not lost when wearing this armour.
-- For the same reason as above, the [Defence](https://bg3.wiki/wiki/Defence) fighting style does not consider Elven Chain as armour proper. To work around this, the armour itself has a hidden passive that grants +1 AC if the wearer has the Defence passive. However, if the wearer also has another piece of armour equipped, which has a proficiency group, the normal +1 AC from Defence is additionally applied for a total of +2 AC.
+- Because this item does not have a proficiency group, items such as the [Bracers of Defence](../handwear/bracers-of-defence.md), [Bonespike Boots](../footwear/bonespike-boots.md), and [Corellon's Grace](../weapons/corellons-grace.md) that are not supposed to give their bonuses to characters wearing armour still provide their benefits with Elven Chain equipped. The extra movement speed granted to monks by [Unarmoured Movement](../../features/passive/unarmoured-movement.md) is also not lost when wearing this armour.
+- For the same reason as above, the [Defence](../../features/passive/defence.md) fighting style does not consider Elven Chain as armour proper. To work around this, the armour itself has a hidden passive that grants +1 AC if the wearer has the Defence passive. However, if the wearer also has another piece of armour equipped, which has a proficiency group, the normal +1 AC from Defence is additionally applied for a total of +2 AC.

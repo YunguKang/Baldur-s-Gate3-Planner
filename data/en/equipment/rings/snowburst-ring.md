@@ -19,13 +19,13 @@ uids:
 
 # Snowburst Ring
 
-Snowburst Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that causes the wearer to create a 4.5m / 15ft circle of ice around their target when dealing Cold damage.
+Snowburst Ring is an uncommon [Ring](../other/rings.md) that causes the wearer to create a 4.5m / 15ft circle of ice around their target when dealing Cold damage.
 
 A series of names have been scratched out, one after the other, on the inside of the ring. The last word, untouched, is not a name. It simply reads: Mine.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -35,17 +35,17 @@ A series of names have been scratched out, one after the other, on the inside of
 
 The wearer of this item gains:
 
-- **[Snowburst](https://bg3.wiki/wiki/Snowburst)**: When the wearer deals [Cold](https://bg3.wiki/wiki/Cold) damage, they also create a 4.5 m (15 ft) circle of [Ice](https://bg3.wiki/wiki/Ice_(surface)) around the target(s).
+- **[Snowburst](../../features/passive/snowburst.md)**: When the wearer deals [Cold](../../core-rules/damage-types/cold.md) damage, they also create a 4.5 m (15 ft) circle of [Ice](../../core-rules/surfaces/ice.md) around the target(s).
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -80 Y: 158: Inside a loose plank in the bedroom north of the bar
+- [Last Light Inn](../../locations/last-light-inn.md) X: -80 Y: 158: Inside a loose plank in the bedroom north of the bar
 
 ## Notes
 
-- A DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) is required to spot the plank.
+- A DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) is required to spot the plank.
 
-*Notes included from [Snowburst](https://bg3.wiki/wiki/Snowburst):*
+*Notes included from [Snowburst](../../features/passive/snowburst.md):*
 
-- Snowburst does not work with some spell effects that deal Cold damage after the initial casting, such as [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) and the retaliation damage from [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) and [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill).
-- Snowburst does not work with [thrown](https://bg3.wiki/wiki/Thrown) weapons.
+- Snowburst does not work with some spell effects that deal Cold damage after the initial casting, such as [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md) and the retaliation damage from [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) and [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill).
+- Snowburst does not work with [thrown](../weapon-properties/thrown.md) weapons.

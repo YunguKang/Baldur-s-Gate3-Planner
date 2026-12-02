@@ -40,21 +40,21 @@ properties:
 
 # Halberd of Vigilance
 
-Halberd of Vigilance is a very rare +2 [Halberd](https://bg3.wiki/wiki/Halberds) that deals additional Force damage, gives a bonus to [Initiative](https://bg3.wiki/wiki/Initiative), and grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) checks and [Reactions](https://bg3.wiki/wiki/Reactions).
+Halberd of Vigilance is a very rare +2 [Halberd](../other/halberds.md) that deals additional Force damage, gives a bonus to [Initiative](../../core-rules/initiative.md), and grants [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) checks and [Reactions](../../core-rules/reactions.md).
 
 A variant of this halberd's design was thrown out in the early stages of development by its forgemaster. This was because the halberd kept expressing itself. 'ALARM!' it would shriek in peril. 'POTENCY FILLS ME LIKE A SONG OF HOPE!' it roared in triumph.
 
 ## Properties
 
-- **Damage**: 1d10 + 2 (3~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d4 (1~4) [Force](https://bg3.wiki/wiki/Force)
+- **Damage**: 1d10 + 2 (3~12) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d4 (1~4) [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [Halberds](https://bg3.wiki/wiki/Halberds)
+  - [Halberds](../other/halberds.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 960 gp
@@ -64,20 +64,20 @@ A variant of this halberd's design was thrown out in the early stages of develop
 
 **The holder of this item gains:**
 
-- **[Sentinel Weapon](https://bg3.wiki/wiki/Sentinel_Weapon)**: Gain a +1 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) [Ability Checks](https://bg3.wiki/wiki/Checks).
+- **[Sentinel Weapon](../../features/passive/sentinel-weapon.md)**: Gain a +1 bonus to [Initiative](../../core-rules/initiative.md) rolls and [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Ability Checks](../../core-rules/abilities.md).
 
-- **[Adroit Reflexes](https://bg3.wiki/wiki/Adroit_Reflexes)**: When you make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) as a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), you make it with [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Adroit Reflexes](../../features/passive/adroit-reflexes.md)**: When you make an [Attack Roll](../../core-rules/attacks.md) as a [Reaction](../../core-rules/resources.md), you make it with [Advantage](../../core-rules/advantage.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor

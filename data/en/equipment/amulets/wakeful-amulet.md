@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Wakeful Amulet is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that prevents the user from being put to sleep.
+Wakeful Amulet is an uncommon [Amulet](amulets.md) that prevents the user from being put to sleep.
 
 While this doesn't prevent wilful rest, it does protect you from being put to sleep from such sources as hypnotism, copious alcohol usage, or, indeed, magic.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -38,4 +38,4 @@ While this doesn't prevent wilful rest, it does protect you from being put to sl
 
 The wearer of this item gains:
 
-- **[Wakefulness](https://bg3.wiki/wiki/Wakefulness)**: You can't be unwillingly put to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
+- **[Wakefulness](https://bg3.wiki/wiki/Wakefulness)**: You can't be unwillingly put to [Sleep](../../conditions/sleeping.md).

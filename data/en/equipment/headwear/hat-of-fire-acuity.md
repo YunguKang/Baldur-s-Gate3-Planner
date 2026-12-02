@@ -21,13 +21,13 @@ uids:
 
 # Hat of Fire Acuity
 
-Hat of Fire Acuity is an uncommon [hat](https://bg3.wiki/wiki/Helmets) that grants the wearer [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity) whenever they deal Fire damage.
+Hat of Fire Acuity is an uncommon [hat](../other/headwear.md) that grants the wearer [Arcane Acuity](../../conditions/arcane-acuity.md) whenever they deal Fire damage.
 
 It is said some wizard hats grant the power to keep your head cool - both literally and figuratively.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -37,27 +37,27 @@ It is said some wizard hats grant the power to keep your head cool - both litera
 
 The wearer of this item gains:
 
-- **[Fire Acuity](https://bg3.wiki/wiki/Fire_Acuity)**: Whenever you deal [Fire](https://bg3.wiki/wiki/Fire) damage, you gain [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity_(condition)) for 2 turns.
+- **[Fire Acuity](../../features/passive/fire-acuity.md)**: Whenever you deal [Fire](../../core-rules/damage-types/fire.md) damage, you gain [Arcane Acuity](../../conditions/arcane-acuity.md) for 2 turns.
 
 ## Condition: Arcane Acuity
 
-**[Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity)**
+**[Arcane Acuity](../../conditions/arcane-acuity.md)**
 
-- Affected entity has a +1 bonus to its spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and spell [Difficulty Class](https://bg3.wiki/wiki/Spell_save_DC) for each remaining turn.
+- Affected entity has a +1 bonus to its spell [Attack Rolls](../../core-rules/attacks.md) and spell [Difficulty Class](../../core-rules/dice-rolls.md) for each remaining turn.
 - Reduce the duration by 2 each time the entity takes damage.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -28 Y: 170: Carried by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) in [Dammon's](https://bg3.wiki/wiki/Dammon) blacksmith in [Act Two](https://bg3.wiki/wiki/Act_Two)
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 38 Y: -149: Carried by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) on a hill west of the requisitioned barn at the beginning of [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -28 Y: 170: Carried by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) in [Dammon's](../../creatures/dammon.md) blacksmith in [Act Two](../../quests/acts/act-two.md)
+- [Rivington](../../locations/rivington.md) X: 38 Y: -149: Carried by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) on a hill west of the requisitioned barn at the beginning of [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-- Slaying the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) at the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) will only reward the [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring), because it does not have the Hat of Fire Acuity until reaching the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at the beginning of [Act Two](https://bg3.wiki/wiki/Act_Two).
-- Killing the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) will prevent summoning them during the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) quest in Act 3. However, there is no other way to acquire this hat.
+- Slaying the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) at the [Druid Grove](../../locations/emerald-grove.md) will only reward the [Shapeshifter's Boon Ring](../rings/shapeshifters-boon-ring.md), because it does not have the Hat of Fire Acuity until reaching the [Last Light Inn](../../locations/last-light-inn.md) at the beginning of [Act Two](../../quests/acts/act-two.md).
+- Killing the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) will prevent summoning them during the [Gather Your Allies](../../quests/gather-your-allies-quest.md) quest in Act 3. However, there is no other way to acquire this hat.
 
 ## Bugs
 
-*Bugs included from [Fire Acuity](https://bg3.wiki/wiki/Fire_Acuity):*
+*Bugs included from [Fire Acuity](../../features/passive/fire-acuity.md):*
 
-- Fire Acuity only functions once per attack, despite the in-game tooltip stating "whenever" you deal fire damage. It does however work for every ray of [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray), since each ray makes a separate attack roll.
+- Fire Acuity only functions once per attack, despite the in-game tooltip stating "whenever" you deal fire damage. It does however work for every ray of [Scorching Ray](../../spells/level-2/scorching-ray.md), since each ray makes a separate attack roll.

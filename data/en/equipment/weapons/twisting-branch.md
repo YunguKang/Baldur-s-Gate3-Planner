@@ -36,20 +36,20 @@ properties:
 
 # Twisting Branch
 
-**Twisting Branch** is a common variant of the [Clubs](https://bg3.wiki/wiki/Clubs) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Twisting Branch** is a common variant of the [Clubs](../other/clubs.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 A thick, gnarled branch, grown into a club-like shape.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -57,17 +57,17 @@ A thick, gnarled branch, grown into a club-like shape.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary): Carried by the [Wood Woads](https://bg3.wiki/wiki/Wood_Woad) in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands)
+- [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary): Carried by the [Wood Woads](../../creatures/wood-woad.md) in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md)
 
 ## Notes
 
 - While a Twisting Branch carried by a Wood Woad summoned via [Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) is enchanted with [Magic Club](https://bg3.wiki/wiki/Magic_Club), that does not apply to the Twisting Branch dropped as normal loot.
 - It is possible to acquire a version of the weapon which benefits from the [Magic Club](https://bg3.wiki/wiki/Magic_Club) passive.
   - With a keyboard and mouse, this is done by using the mouse to quickly drag the weapon from the inventory of a summoned Wood Woad to a party member's main hand after clicking the "Preview" button.
-  - With a controller, this is done by dropping any other [club](https://bg3.wiki/wiki/Clubs) on the ground, having the Wood Woad equip it, and then pickpocketing the Twisting Branch off of them.
+  - With a controller, this is done by dropping any other [club](../other/clubs.md) on the ground, having the Wood Woad equip it, and then pickpocketing the Twisting Branch off of them.

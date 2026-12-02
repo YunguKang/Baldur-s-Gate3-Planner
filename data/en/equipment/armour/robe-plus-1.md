@@ -22,7 +22,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The **Robe +1** is an uncommon enchanted [robe](https://bg3.wiki/wiki/Clothing).
+The **Robe +1** is an uncommon enchanted [robe](clothing.md).
 
 Artfully crafted, this robe is comfortable and elegant.
 
@@ -30,9 +30,9 @@ Artfully crafted, this robe is comfortable and elegant.
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 1.8 kg (3.6 lb)

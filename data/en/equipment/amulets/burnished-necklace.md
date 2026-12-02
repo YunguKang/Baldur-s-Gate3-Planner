@@ -17,13 +17,13 @@ uids:
 
 # Burnished Necklace
 
-**Burnished Necklace** is an unenchanted [Amulet](https://bg3.wiki/wiki/Amulets) found as random loot.
+**Burnished Necklace** is an unenchanted [Amulet](amulets.md) found as random loot.
 
 Bright and polished, this necklace was clearly cherished by its previous owner.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 20 gp
@@ -31,5 +31,5 @@ Bright and polished, this necklace was clearly cherished by its previous owner.
 
 ## Where to find
 
-- Aboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue) X: 5 Y: -363
+- Aboard the [Nautiloid](../../locations/nautiloid.md) in the [Prologue](../../quests/escape-the-nautiloid.md) X: 5 Y: -363
 - Random loot throughout the game

@@ -21,7 +21,7 @@ uids:
 
 # Unwanted Masterwork Scalemail
 
-The **Unwanted Masterwork Scalemail** is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) which does not limit the wearer's AC's Dexterity bonus. It is part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
+The **Unwanted Masterwork Scalemail** is a rare [Medium Armour](armour.md) which does not limit the wearer's AC's Dexterity bonus. It is part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
 
 Nothing stings the master blacksmith more than a cancelled commission - not even molten iron. This mail is engraved with the mark of a devillish forgemaster, as well as several curses stamped out in infernal, and hums with diabolic magic.
 
@@ -29,10 +29,10 @@ Nothing stings the master blacksmith more than a cancelled commission - not even
 
 16
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 12 kg (24 lb)
 - Price: 640 gp
@@ -42,21 +42,21 @@ Nothing stings the master blacksmith more than a cancelled commission - not even
 
 The wearer of this item gains:
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage
+- [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage
 
-- **[Exotic Material](https://bg3.wiki/wiki/Exotic_Material)**: Add your full Dexterity [Modifier](https://bg3.wiki/wiki/Ability_Modifier) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class). Additionally, this armour does not impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Stealth [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Exotic Material](../../features/passive/exotic-material.md)**: Add your full Dexterity [Modifier](../../core-rules/abilities.md) to your [Armour Class](../../core-rules/armour-class.md). Additionally, this armour does not impose [Disadvantage](../../core-rules/advantage.md) on Stealth [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
+- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md)
 
 ## Notes
 
-- This armour's model was specifically designed for [Karlach](https://bg3.wiki/wiki/Karlach), likely as her starter armour (see concept art below).
+- This armour's model was specifically designed for [Karlach](../../creatures/karlach.md), likely as her starter armour (see concept art below).
 
 ## Bugs
 
-*Bugs included from [Exotic Material](https://bg3.wiki/wiki/Exotic_Material):*
+*Bugs included from [Exotic Material](../../features/passive/exotic-material.md):*
 
-- Exotic Material does not work if [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
-- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass) does not work with [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master).
+- Exotic Material does not work if [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
+- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](sharpened-snare-cuirass.md) does not work with [Medium Armour Master](../../features/passive/medium-armour-master.md).

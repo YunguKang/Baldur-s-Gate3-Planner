@@ -34,7 +34,7 @@ uids:
 
 # Leather Armour
 
-**Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour). It is the starter Armour for [Rangers](../../classes/ranger.md).
+**Leather Armour** is a common [Light Armour](armour.md). It is the starter Armour for [Rangers](../../classes/ranger.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -44,8 +44,8 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -55,14 +55,14 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Rangers](../../classes/ranger.md)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Rangers](../../classes/ranger.md)
 - [Emerald Grove](../../locations/emerald-grove.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron)
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto): Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md): Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 - Worn by several enemies throughout the game
 
 # Variant
 
-**Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour). It is the starter Armour for [Rogues](../../classes/rogue.md).
+**Leather Armour** is a common [Light Armour](armour.md). It is the starter Armour for [Rogues](../../classes/rogue.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -72,8 +72,8 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -81,11 +81,11 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Rogues](../../classes/rogue.md)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Rogues](../../classes/rogue.md)
 
 # Variant
 
-**Leather Armor** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour) unique to [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Leather Armor** is a common [Light Armour](armour.md) unique to [Jaheira](../../creatures/jaheira.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -95,8 +95,8 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -104,11 +104,11 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- Worn by [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- Worn by [Jaheira](../../creatures/jaheira.md)
 
 # Variant
 
-**Leather Armor** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour) unique to [Minsc](https://bg3.wiki/wiki/Minsc).
+**Leather Armor** is a common [Light Armour](armour.md) unique to [Minsc](../../creatures/minsc.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -118,8 +118,8 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -127,11 +127,11 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- Worn by [Minsc](https://bg3.wiki/wiki/Minsc)
+- Worn by [Minsc](../../creatures/minsc.md)
 
 # Variant
 
-**Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour) worn by some members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+**Leather Armour** is a common [Light Armour](armour.md) worn by some members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -141,8 +141,8 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp

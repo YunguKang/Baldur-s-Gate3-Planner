@@ -40,21 +40,21 @@ properties:
 
 # Syringe (+1)
 
-[Syringe](https://bg3.wiki/wiki/Syringe) is an uncommon +1 [Dagger](https://bg3.wiki/wiki/Daggers) which grants the [Inject Nostrum](https://bg3.wiki/wiki/Inject_Nostrum) weapon action to non player characters only.
+[Syringe](syringe.md) is an uncommon +1 [Dagger](../other/daggers.md) which grants the [Inject Nostrum](../../features/actions/inject-nostrum.md) weapon action to non player characters only.
 
 The yellowish-green ooze dried to the syringe's long needle gives you the distinct impression that this medical device was never used to heal anyone.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 65 gp
@@ -62,15 +62,15 @@ The yellowish-green ooze dried to the syringe's long needle gives you the distin
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Inject Nostrum](https://bg3.wiki/wiki/Inject_Nostrum) (Action)**: Inject an enemy with the mysterious liquid in your syringe and possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Inject Nostrum](../../features/actions/inject-nostrum.md) (Action)**: Inject an enemy with the mysterious liquid in your syringe and possibly [Poison](../../conditions/poisoned.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -78,7 +78,7 @@ This weapon also grants the following:
 
 ## Notes
 
-- Collecting one of each of the nurses' tools grants the inspiration [Right Tool for the Job](https://bg3.wiki/wiki/Criminal#Right_Tool_for_the_Job) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+- Collecting one of each of the nurses' tools grants the inspiration [Right Tool for the Job](../../backgrounds/criminal.md) to party members with the [Criminal](../../backgrounds/criminal.md) background.
 - When wielded by any nurse, this weapon deals an additional 1d6 Necrotic damage.
 
 ## Bugs

@@ -38,16 +38,16 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **cannot be used by party members,** but can be accessed through normal gameplay. |
 |---|---|
 
-**Watcher Greatsword** is a common [greatsword](https://bg3.wiki/wiki/Greatswords). It can only be wielded by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+**Watcher Greatsword** is a common [greatsword](../other/greatswords.md). It can only be wielded by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
 
 ## Properties
 
-- **Damage**: 3d12 (3~36) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 3d12 (3~36) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 100 kg (200 lb)
   - Price: 65 gp
@@ -61,7 +61,7 @@ Can only be used by Steel Watchers.
 
 ## Where to find
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) X: -288 Y: -167: Leaning against the southern wall
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -288 Y: -167: Leaning against the southern wall
 - Carried by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature))
 
 ## Notes

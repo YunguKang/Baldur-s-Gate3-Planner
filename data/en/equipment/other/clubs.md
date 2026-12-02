@@ -22,54 +22,54 @@ properties:
 
 # Clubs
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• Clubs<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• Clubs<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Clubs are a type of one-handed simple melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most clubs, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Club](https://bg3.wiki/wiki/Club). Further down below, you can find a list of all clubs in the game.
+Clubs are a type of one-handed simple melee [weapon](../weapons/weapons.md). The following are some base attributes common to most clubs, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Club](../weapons/club.md). Further down below, you can find a list of all clubs in the game.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
   - One-Handed
   - Melee: 1.5 m (5 ft)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of clubs
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Cemetery-Blue Torch](https://bg3.wiki/wiki/Cemetery-Blue_Torch) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
-| [Club](https://bg3.wiki/wiki/Club) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
-| [Cultist Brand](https://bg3.wiki/wiki/Cultist_Brand) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
-| [Drunk-Purple Torch](https://bg3.wiki/wiki/Drunk-Purple_Torch) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
-| [Lantern](https://bg3.wiki/wiki/Lantern) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
-| [Plague-Green Torch](https://bg3.wiki/wiki/Plague-Green_Torch) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
-| [Torch](https://bg3.wiki/wiki/Torch) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
-| [Twisting Branch](https://bg3.wiki/wiki/Twisting_Branch) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
-| [Whipping Cane](https://bg3.wiki/wiki/Whipping_Cane) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
-| [Broken Club](https://bg3.wiki/wiki/Broken_Club) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
-| [Salami](https://bg3.wiki/wiki/Salami) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
-| [Club +1](https://bg3.wiki/wiki/Club_%2B1) | +1 | 1d4 + 1 | Bludgeoning | 0.9 kg<br>1.8 lb | 17 |  |
-| [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 65 | [Splinters of a Giant's Might](https://bg3.wiki/wiki/Splinters_of_a_Giant%27s_Might)Increases [Strength](https://bg3.wiki/wiki/Strength) to 19. |
-| [Ironwood Club](https://bg3.wiki/wiki/Ironwood_Club) | +1 | 1d4 + 1 | Bludgeoning | 0.9 kg<br>1.8 lb | 65 | • When [Shillelagh](https://bg3.wiki/wiki/Shillelagh) is cast on this weapon, it gains [Ironwood Harmony](https://bg3.wiki/wiki/Ironwood_Harmony_(Condition)). |
-| [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 190 | [Conjure Shadow Lantern Wraith](https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith) (Action) Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Moonlantern](https://bg3.wiki/wiki/Moonlantern) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 30 |  |
-| [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation) | +1 | 1d4 + 1<br>1d4<br>1d4 | Bludgeoning<br>Necrotic<br>Fire | 0.9 kg<br>1.8 lb | 145 |  |
+| [Cemetery-Blue Torch](../weapons/cemetery-blue-torch.md) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
+| [Club](../weapons/club.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
+| [Cultist Brand](../weapons/cultist-brand.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
+| [Drunk-Purple Torch](../weapons/drunk-purple-torch.md) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
+| [Lantern](../weapons/lantern.md) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
+| [Plague-Green Torch](../weapons/plague-green-torch.md) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
+| [Torch](../weapons/torch.md) |  | 1d4<br>1d4 | Bludgeoning<br>Fire | 0.9 kg<br>1.8 lb | 10 |  |
+| [Twisting Branch](../weapons/twisting-branch.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
+| [Whipping Cane](../weapons/whipping-cane.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
+| [Broken Club](../weapons/broken-club.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
+| [Salami](../weapons/salami.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 10 |  |
+| [Club +1](../weapons/club-plus-1.md) | +1 | 1d4 + 1 | Bludgeoning | 0.9 kg<br>1.8 lb | 17 |  |
+| [Club of Hill Giant Strength](../weapons/club-of-hill-giant-strength.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 65 | [Splinters of a Giant's Might](../../features/passive/splinters-of-a-giants-might.md)Increases [Strength](../../core-rules/abilities/strength.md) to 19. |
+| [Ironwood Club](../weapons/ironwood-club.md) | +1 | 1d4 + 1 | Bludgeoning | 0.9 kg<br>1.8 lb | 65 | • When [Shillelagh](../../spells/level-0/shillelagh.md) is cast on this weapon, it gains [Ironwood Harmony](../../conditions/ironwood-harmony.md). |
+| [Shadow Lantern](../weapons/shadow-lantern.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 190 | [Conjure Shadow Lantern Wraith](../../spells/level-6/conjure-shadow-lantern-wraith.md) (Action) Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Moonlantern](../weapons/moonlantern.md) |  | 1d4 | Bludgeoning | 0.9 kg<br>1.8 lb | 30 |  |
+| [Torch of Revocation](../weapons/torch-of-revocation.md) | +1 | 1d4 + 1<br>1d4<br>1d4 | Bludgeoning<br>Necrotic<br>Fire | 0.9 kg<br>1.8 lb | 145 |  |
 
 ## Legacy content
 
-- [Enforcer Club](https://bg3.wiki/wiki/Enforcer_Club) - *unobtainable*
+- [Enforcer Club](../weapons/enforcer-club.md) - *unobtainable*

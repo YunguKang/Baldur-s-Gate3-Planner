@@ -42,23 +42,23 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Shar's Sting is an uncommon +1 [Dagger](https://bg3.wiki/wiki/Daggers) that deals an additional 1d4 Necrotic damage on a hit.
+Shar's Sting is an uncommon +1 [Dagger](../other/daggers.md) that deals an additional 1d4 Necrotic damage on a hit.
 
 The blade is sharp, and the handle firm. Yet death exudes from this dagger as it might from a fresh corpse.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d4 (1~4) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d4 (1~4) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 65 gp
@@ -66,10 +66,10 @@ The blade is sharp, and the handle firm. Yet death exudes from this dagger as it
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 
-- This dagger is identical to the [Ritual Dagger of Shar](https://bg3.wiki/wiki/Ritual_Dagger_of_Shar) except for its name.
+- This dagger is identical to the [Ritual Dagger of Shar](ritual-dagger-of-shar.md) except for its name.

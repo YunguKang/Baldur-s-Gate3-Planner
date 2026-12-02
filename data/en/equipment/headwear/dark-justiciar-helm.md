@@ -20,14 +20,14 @@ uids:
 
 # Dark Justiciar Helm
 
-A Dark Justiciar Helm is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) worn by Shar's Dark Justiciars that grants a bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while obscured by shadow.
+A Dark Justiciar Helm is an uncommon [Helmet](../other/headwear.md) worn by Shar's Dark Justiciars that grants a bonus to [Saving Throws](../../core-rules/saving-throws.md) while obscured by shadow.
 
-Stamped with [Shar's](https://bg3.wiki/wiki/Shar) own sigil, this helm was worn by the Nightsinger's own crusaders. The darkness within seems deeper than night, somehow.
+Stamped with [Shar's](../../creatures/shar.md) own sigil, this helm was worn by the Nightsinger's own crusaders. The darkness within seems deeper than night, somehow.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 1 kg (2 lb)
 - Price: 115 gp
@@ -37,9 +37,9 @@ Stamped with [Shar's](https://bg3.wiki/wiki/Shar) own sigil, this helm was worn 
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Swathed in Shadow](https://bg3.wiki/wiki/Swathed_in_Shadow)**: While [obscured](https://bg3.wiki/wiki/Obscured) by shadow, the wearer gains +1 to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) when attacked.*[[See: Bugs](https://bg3.wiki/wiki/Swathed_in_Shadow#Bugs)]*
+- **[Swathed in Shadow](../../features/passive/swathed-in-shadow.md)**: While [obscured](../../core-rules/obscurity.md) by shadow, the wearer gains +1 to [Saving Throws](../../core-rules/saving-throws.md) when attacked.*[[See: Bugs](../../features/passive/swathed-in-shadow.md)]*
 
 ## Where to find
 
@@ -49,6 +49,6 @@ The wearer of this item gains:
 
 ## Bugs
 
-*Bugs included from [Swathed in Shadow](https://bg3.wiki/wiki/Swathed_in_Shadow):*
+*Bugs included from [Swathed in Shadow](../../features/passive/swathed-in-shadow.md):*
 
 - The Swathed in Shadow passive adds its saving throw bonus at all times, not just when attacked and in shadow.

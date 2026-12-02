@@ -17,14 +17,14 @@ uids:
 
 # Justiciar Helmet
 
-A **Justiciar Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Justiciar Helmet** is a common [Helmet](../other/headwear.md).
 
 Round-topped and fashioned to protect from errant arrows.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -34,8 +34,8 @@ Round-topped and fashioned to protect from errant arrows.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -840 Y: -813: Beside a skeleton in the room opposite to the [Altar to Shar](https://bg3.wiki/wiki/Altar_to_Shar)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -840 Y: -813: Beside a skeleton in the room opposite to the [Altar to Shar](https://bg3.wiki/wiki/Altar_to_Shar)

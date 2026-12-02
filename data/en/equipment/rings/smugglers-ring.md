@@ -18,13 +18,13 @@ uids:
 
 # Smuggler's Ring
 
-Smuggler's Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer bonuses to [Stealth](https://bg3.wiki/wiki/Stealth) and [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand).
+Smuggler's Ring is an uncommon [Ring](../other/rings.md) that grants the wearer bonuses to [Stealth](../../core-rules/skills/stealth.md) and [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md).
 
 A subtle accessory prized by purveyors of the covert arts.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -34,10 +34,10 @@ A subtle accessory prized by purveyors of the covert arts.
 
 The wearer of this item gains:
 
-- [Stealth](https://bg3.wiki/wiki/Stealth) +2
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +2
-- [Charisma](https://bg3.wiki/wiki/Charisma) -1
+- [Stealth](../../core-rules/skills/stealth.md) +2
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +2
+- [Charisma](../../core-rules/abilities/charisma.md) -1
 
 ## Where to find
 
-- [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) X: 58 Y: 516: On a skeleton, hidden in a bush on the lower path following the river, near the broken bridge section
+- [The Risen Road](../../locations/the-risen-road.md) X: 58 Y: 516: On a skeleton, hidden in a bush on the lower path following the river, near the broken bridge section

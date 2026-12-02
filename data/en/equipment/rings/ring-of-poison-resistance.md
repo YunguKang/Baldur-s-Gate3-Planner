@@ -18,13 +18,13 @@ uids:
 
 # Ring of Poison Resistance
 
-The Ring of Poison Resistance is a rare [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+The Ring of Poison Resistance is a rare [Ring](../other/rings.md) that grants the wearer [Resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 The ring's emerald glows a deep, deadly green.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -34,8 +34,8 @@ The ring's emerald glows a deep, deadly green.
 
 The wearer of this item gains:
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [Resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 338 Y: 14: On a skeleton inside an opened sarcophagus just before the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) area
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 338 Y: 14: On a skeleton inside an opened sarcophagus just before the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) area

@@ -23,13 +23,13 @@ properties:
 
 # Cap of Wrath
 
-The Cap of Wrath is a rare [Helmet](https://bg3.wiki/wiki/Headwear) that grants the wearer [Wrath](https://bg3.wiki/wiki/Wrath) when they start the turn with 50% Hit Points or less.
+The Cap of Wrath is a rare [Helmet](../other/headwear.md) that grants the wearer [Wrath](../../conditions/wrath.md) when they start the turn with 50% Hit Points or less.
 
 With every blow the skullcap seems to compress, narrowing the vision of the wearer.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,14 +42,14 @@ With every blow the skullcap seems to compress, narrowing the vision of the wear
 
 The wearer of this item gains:
 
-- **[Last Stand](https://bg3.wiki/wiki/Last_Stand)**: During combat, when the wearer starts their turn with 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 2 turns.
+- **[Last Stand](../../features/passive/last-stand.md)**: During combat, when the wearer starts their turn with 50% [Hit Points](../../core-rules/hit-points.md) or less, they gain [Wrath](../../conditions/wrath.md) for 2 turns.
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -617 Y: 320: Carried by [Thudd](https://bg3.wiki/wiki/Thudd)
+- [Grymforge](../../locations/grymforge.md) X: -617 Y: 320: Carried by [Thudd](../../creatures/thudd.md)
 
 ## Bugs
 
-*Bugs included from [Last Stand](https://bg3.wiki/wiki/Last_Stand):*
+*Bugs included from [Last Stand](../../features/passive/last-stand.md):*
 
 - Last Stand only applies 1 turn of Wrath.

@@ -22,7 +22,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Ironwood Breastplate is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Slashing damage by 1.
+Ironwood Breastplate is an uncommon [Medium Armour](armour.md) that reduces Slashing damage by 1.
 
 This armour's material has the coarse texture of a bramble patch, and the fragrance of a rose garden in springtime.
 
@@ -30,10 +30,10 @@ This armour's material has the coarse texture of a bramble patch, and the fragra
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 9 kg (18 lb)
 - Price: 200 gp
@@ -43,6 +43,6 @@ This armour's material has the coarse texture of a bramble patch, and the fragra
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))**: You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-1.md)**: You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.

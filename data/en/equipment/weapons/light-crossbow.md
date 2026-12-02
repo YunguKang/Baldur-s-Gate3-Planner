@@ -49,21 +49,21 @@ properties:
 
 # Light Crossbow
 
-> For the equipment type, see [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows).
+> For the equipment type, see [Light Crossbows](../other/light-crossbows.md).
 
-**Light Crossbow** is a common variant of the [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows) family of weapons. It is a [simple ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Light Crossbow** is a common variant of the [Light Crossbows](../other/light-crossbows.md) family of weapons. It is a [simple ranged weapon](weapons.md) that's wielded with both hands.
 
 This crossbow’s cast iron latch is mottled with blooms of rust.
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 (1~8) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+  - [Light Crossbows](../other/light-crossbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 2.25 kg (4.5 lb)
   - Price: 30 gp
@@ -71,25 +71,25 @@ This crossbow’s cast iron latch is mottled with blooms of rust.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 # Variant
 
-**Light Crossbow** is a common variant of the [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows) family of weapons. It is a [simple ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Light Crossbow** is a common variant of the [Light Crossbows](../other/light-crossbows.md) family of weapons. It is a [simple ranged weapon](weapons.md) that's wielded with both hands.
 
 This crossbow’s cast iron latch is mottled with blooms of rust.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 (1~4) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+  - [Light Crossbows](../other/light-crossbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 2.25 kg (4.5 lb)
   - Price: 30 gp
@@ -97,7 +97,7 @@ This crossbow’s cast iron latch is mottled with blooms of rust.
 
 ## Where to find
 
-- Carried by [Lesser Imps](https://bg3.wiki/wiki/Lesser_Imp) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid)
+- Carried by [Lesser Imps](../../creatures/lesser-imp.md) on the [Nautiloid](../../locations/nautiloid.md)
 
 ## Notes
 

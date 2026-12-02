@@ -23,13 +23,13 @@ uids:
 
 # Key of the Ancients
 
-This version of the Key of the Ancients is a story rarity [Helmet](https://bg3.wiki/wiki/Headwear) which grants the wearer a bonus to [Nature](https://bg3.wiki/wiki/Nature) checks.
+This version of the Key of the Ancients is a story rarity [Helmet](../other/headwear.md) which grants the wearer a bonus to [Nature](../../core-rules/skills/nature.md) checks.
 
-The branches of this circlet are half-fossilised, passed down through generations of [druids](https://bg3.wiki/wiki/Druid). Fabricated during the founding of the [grove](https://bg3.wiki/wiki/Emerald_Grove), the wreath is forever linked to its lands, the tiny rubies connected to its stones and structures, bidding them to do their bidding.
+The branches of this circlet are half-fossilised, passed down through generations of [druids](../../classes/druid.md). Fabricated during the founding of the [grove](../../locations/emerald-grove.md), the wreath is forever linked to its lands, the tiny rubies connected to its stones and structures, bidding them to do their bidding.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -39,22 +39,22 @@ The branches of this circlet are half-fossilised, passed down through generation
 
 The wearer of this item gains:
 
-- [Nature](https://bg3.wiki/wiki/Nature) +1
-- While standing in front of the stone door in [Nettie's](https://bg3.wiki/wiki/Nettie) room in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove), you can open a shortcut to the [Underground Passage](https://bg3.wiki/wiki/Underground_Passage).
+- [Nature](../../core-rules/skills/nature.md) +1
+- While standing in front of the stone door in [Nettie's](../../creatures/nettie.md) room in the [Druid Grove](../../locations/emerald-grove.md), you can open a shortcut to the [Underground Passage](../../locations/underground-passage.md).
 
 ## Where to find
 
-- [Underground Passage](https://bg3.wiki/wiki/Underground_Passage) X: -438 Y: -180: Carried by [Findal](https://bg3.wiki/wiki/Findal) in the [Underground Passage](https://bg3.wiki/wiki/Underground_Passage) that connects to the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- [Underground Passage](../../locations/underground-passage.md) X: -438 Y: -180: Carried by [Findal](../../creatures/findal.md) in the [Underground Passage](../../locations/underground-passage.md) that connects to the [Druid Grove](../../locations/emerald-grove.md)
 
 # Variant
 
-This version of the Key of the Ancients is an uncommon rarity [Helmet](https://bg3.wiki/wiki/Headwear) which grants the wearer a bonus to [Nature](https://bg3.wiki/wiki/Nature) checks.
+This version of the Key of the Ancients is an uncommon rarity [Helmet](../other/headwear.md) which grants the wearer a bonus to [Nature](../../core-rules/skills/nature.md) checks.
 
-The branches of this circlet are half-fossilised, passed down through generations of [druids](https://bg3.wiki/wiki/Druid). Fabricated during the founding of the [grove](https://bg3.wiki/wiki/Emerald_Grove), the wreath is forever linked to its lands, the tiny rubies connected to its stones and structures, bidding them to do their bidding.
+The branches of this circlet are half-fossilised, passed down through generations of [druids](../../classes/druid.md). Fabricated during the founding of the [grove](../../locations/emerald-grove.md), the wreath is forever linked to its lands, the tiny rubies connected to its stones and structures, bidding them to do their bidding.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -64,9 +64,9 @@ The branches of this circlet are half-fossilised, passed down through generation
 
 The wearer of this item gains:
 
-- [Nature](https://bg3.wiki/wiki/Nature) +1
-- While standing in front of the stone door in [Nettie's](https://bg3.wiki/wiki/Nettie) room in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove), you can open a shortcut to the [Underground Passage](https://bg3.wiki/wiki/Underground_Passage).
+- [Nature](../../core-rules/skills/nature.md) +1
+- While standing in front of the stone door in [Nettie's](../../creatures/nettie.md) room in the [Druid Grove](../../locations/emerald-grove.md), you can open a shortcut to the [Underground Passage](../../locations/underground-passage.md).
 
 ## Where to find
 
-- [Druids' Chambers](https://bg3.wiki/wiki/Druids%27_Chambers) X: -440 Y: 6: Carried by [Nettie](https://bg3.wiki/wiki/Nettie)
+- [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) X: -440 Y: 6: Carried by [Nettie](../../creatures/nettie.md)

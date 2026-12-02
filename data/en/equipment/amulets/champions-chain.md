@@ -20,13 +20,13 @@ properties:
 
 # Champion's Chain
 
-Champion's Chain is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to grant an ally a bonus to [Intimidation](https://bg3.wiki/wiki/Intimidation).
+Champion's Chain is a rare [Amulet](amulets.md) that allows the wearer to grant an ally a bonus to [Intimidation](../../core-rules/skills/intimidation.md).
 
 A plump mass torn from Sovereign Glut's own flesh. A marker of the colony's esteem - or perhaps its property.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,13 +39,13 @@ A plump mass torn from Sovereign Glut's own flesh. A marker of the colony's este
 
 The wearer of this item gains:
 
-- **[Tyrant Tongue](https://bg3.wiki/wiki/Tyrant_Tongue) (Action)**: Grant an ally a +2 bonus on [Intimidation](https://bg3.wiki/wiki/Intimidation) [Checks](https://bg3.wiki/wiki/Ability_check). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Tyrant Tongue](../../features/actions/tyrant-tongue.md) (Action)**: Grant an ally a +2 bonus on [Intimidation](../../core-rules/skills/intimidation.md) [Checks](../../core-rules/abilities.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 58 Y: -110: Reward for delivering [Nere's Head](https://bg3.wiki/wiki/Nere%27s_Head) to [Glut](https://bg3.wiki/wiki/Glut) during the quest [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 58 Y: -110: Reward for delivering [Nere's Head](https://bg3.wiki/wiki/Nere's_Head) to [Glut](https://bg3.wiki/wiki/Glut) during the quest [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
 
 ## Notes
 
-- Nere's head can be delivered to either [Glut](https://bg3.wiki/wiki/Glut) or [Spaw](https://bg3.wiki/wiki/Spaw), depending on which one of them is installed as Sovereign of the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony).
-- The reward for delivering the head to Spaw is the [Envoy's Amulet](https://bg3.wiki/wiki/Envoy%27s_Amulet).
+- Nere's head can be delivered to either [Glut](https://bg3.wiki/wiki/Glut) or [Spaw](https://bg3.wiki/wiki/Spaw), depending on which one of them is installed as Sovereign of the [Myconid Colony](../../unsorted/ebonlake-grotto.md).
+- The reward for delivering the head to Spaw is the [Envoy's Amulet](envoys-amulet.md).

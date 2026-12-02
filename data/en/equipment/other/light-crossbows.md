@@ -21,41 +21,41 @@ properties:
 
 # Light Crossbows
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• Light Crossbows<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• Light Crossbows<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Light Crossbows are a type of two-handed simple ranged [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most light crossbows, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow). Further down below, you can find a list of all light crossbows in the game.
+Light Crossbows are a type of two-handed simple ranged [weapon](../weapons/weapons.md). The following are some base attributes common to most light crossbows, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Light Crossbow](../weapons/light-crossbow.md). Further down below, you can find a list of all light crossbows in the game.
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 (1~8) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 18 m (60 ft)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of light crossbows
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow) |  | 1d8 | Piercing | 2.25 kg<br>4.5 lb | 30 |  |
-| [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow) |  | 1d4 | Piercing | 2.25 kg<br>4.5 lb | 30 |  |
-| [Rusty Light Crossbow](https://bg3.wiki/wiki/Rusty_Light_Crossbow) |  | 1d8 | Piercing | 2.25 kg<br>4.5 lb | 3 |  |
-| [Light Crossbow +1](https://bg3.wiki/wiki/Light_Crossbow_%2B1) | +1 | 1d8 + 1 | Piercing | 2.25 kg<br>4.5 lb | 40 |  |
-| [Sharran Crossbow](https://bg3.wiki/wiki/Sharran_Crossbow) | +1 | 1d8 + 1 | Piercing | 2.25 kg<br>4.5 lb | 65 |  |
+| [Light Crossbow](../weapons/light-crossbow.md) |  | 1d8 | Piercing | 2.25 kg<br>4.5 lb | 30 |  |
+| [Light Crossbow](../weapons/light-crossbow.md) |  | 1d4 | Piercing | 2.25 kg<br>4.5 lb | 30 |  |
+| [Rusty Light Crossbow](../weapons/rusty-light-crossbow.md) |  | 1d8 | Piercing | 2.25 kg<br>4.5 lb | 3 |  |
+| [Light Crossbow +1](../weapons/light-crossbow-plus-1.md) | +1 | 1d8 + 1 | Piercing | 2.25 kg<br>4.5 lb | 40 |  |
+| [Sharran Crossbow](../weapons/sharran-crossbow.md) | +1 | 1d8 + 1 | Piercing | 2.25 kg<br>4.5 lb | 65 |  |
 
 ## Legacy content
 
-- [Light Crossbow of Speed](https://bg3.wiki/wiki/Light_Crossbow_of_Speed) - *unobtainable*
+- [Light Crossbow of Speed](../weapons/light-crossbow-of-speed.md) - *unobtainable*

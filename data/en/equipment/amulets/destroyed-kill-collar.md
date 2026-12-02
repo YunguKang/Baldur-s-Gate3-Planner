@@ -17,13 +17,13 @@ uids:
 
 # Destroyed Kill Collar
 
-Destroyed Kill Collar is an common [Amulet](https://bg3.wiki/wiki/Amulets) that represents the destroyed collars used by [Gortash](https://bg3.wiki/wiki/Enver_Gortash) to keep the [Gondians](https://bg3.wiki/wiki/Gondians) within the [Iron Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) in check.
+Destroyed Kill Collar is an common [Amulet](amulets.md) that represents the destroyed collars used by [Gortash](../../creatures/enver-gortash.md) to keep the [Gondians](https://bg3.wiki/wiki/Gondians) within the [Iron Foundry](../../locations/steel-watch-foundry.md) in check.
 
 Smells a bit rusty, but looks stylish nonetheless.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -31,4 +31,4 @@ Smells a bit rusty, but looks stylish nonetheless.
 
 ## Where to find
 
-- Worn by several Gondian workers inside the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry)
+- Worn by several Gondian workers inside the [Steel Watch Foundry](../../locations/steel-watch-foundry.md)

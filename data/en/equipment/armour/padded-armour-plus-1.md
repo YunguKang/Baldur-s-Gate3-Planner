@@ -19,7 +19,7 @@ uids:
 
 # Padded Armour +1
 
-Padded Armour +1 is a uncommon [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+Padded Armour +1 is a uncommon [Light Armour](armour.md).
 
 The quilting threads running through this padded vest seem to gleam in the rising sun.
 
@@ -27,10 +27,10 @@ The quilting threads running through this padded vest seem to gleam in the risin
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 3.6 kg (7.2 lb)
 - Price: 105 gp
@@ -40,7 +40,7 @@ The quilting threads running through this padded vest seem to gleam in the risin
 
 The wearer of this item gains:
 
-- **[Superior Padding](https://bg3.wiki/wiki/Superior_Padding_(-1))**: You take 1 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Superior Padding](../../features/passive/superior-padding-1.md)**: You take 1 less [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Where to find
 

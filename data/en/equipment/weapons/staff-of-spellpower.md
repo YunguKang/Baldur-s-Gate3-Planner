@@ -37,20 +37,20 @@ properties:
 
 # Staff of Spellpower
 
-[Staff of Spell Power](https://bg3.wiki/wiki/Staff_of_Spell_Power) is a very rare + 2 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves). It empowers the wielder's spells and can cast one spell without a expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot), once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+[Staff of Spell Power](https://bg3.wiki/wiki/Staff_of_Spell_Power) is a very rare + 2 [Quarterstaff](../other/quarterstaves.md). It empowers the wielder's spells and can cast one spell without a expending a [spell slot](../../spells/spells.md), once per [Long Rest](../../core-rules/resting.md).
 
 A near-perfect relic that is only blemished by the collected palm-sweat of various archmagi from across the Realms.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 480 gp
@@ -60,28 +60,28 @@ A near-perfect relic that is only blemished by the collected palm-sweat of vario
 
 **The holder of this item gains:**
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
-- **[Arcane Battery](https://bg3.wiki/wiki/Arcane_Battery)**: Alleviate the arcane burden of spellcasting with the power of this staff. The next spell you cast doesn't cost a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- **[Arcane Battery](../../features/passive/arcane-battery.md)**: Alleviate the arcane burden of spellcasting with the power of this staff. The next spell you cast doesn't cost a [spell slot](../../spells/spells.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6486 Y: 2939: In [Raphael's Vault](https://bg3.wiki/wiki/House_of_Hope#Raphael's_vault) across from the entrance to the Boudoir
+- [House of Hope](../../locations/house-of-hope.md) X: -6486 Y: 2939: In [Raphael's Vault](../../locations/house-of-hope.md) across from the entrance to the Boudoir
 
 ## Notes
 
-- A party member must pass a DC 10 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) to activate the Inert Infernal Gem and then a DC 20 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) to use the Infernal Control Gem to open the door. Outside of feats and similar abilities, each party member has only one chance at each check. The staff is located on a stone pedestal to the right.
+- A party member must pass a DC 10 [Wisdom](../../core-rules/abilities/wisdom.md) [Check](../../core-rules/abilities.md) to activate the Inert Infernal Gem and then a DC 20 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md) to use the Infernal Control Gem to open the door. Outside of feats and similar abilities, each party member has only one chance at each check. The staff is located on a stone pedestal to the right.
 
 ## Bugs
 
-*Bugs included from [Arcane Battery](https://bg3.wiki/wiki/Arcane_Battery):*
+*Bugs included from [Arcane Battery](../../features/passive/arcane-battery.md):*
 
-- The [long rest](https://bg3.wiki/wiki/Resting#Long_rest) cooldown restriction on Arcane Battery is per *character*, rather than per *item*. As such, Arcane Battery can be used repeatedly by passing the weapon possessing this feature to different characters, activating it once on each.
+- The [long rest](../../core-rules/resting.md) cooldown restriction on Arcane Battery is per *character*, rather than per *item*. As such, Arcane Battery can be used repeatedly by passing the weapon possessing this feature to different characters, activating it once on each.
 - Arcane Battery is still consumed if active when the character casts a cantrip, despite cantrips not being highlighted in the character's cast bar.
-- Toggling Arcane Battery highlights some abilities and items that do not consume spell slots, such as [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre) and [spell scrolls](https://bg3.wiki/wiki/Scrolls); these abilities and items activate properly, but are still consumed (along with Arcane Battery) in the process.
+- Toggling Arcane Battery highlights some abilities and items that do not consume spell slots, such as [Danse Macabre](../../spells/level-5/danse-macabre.md) and [spell scrolls](../../items/consumables/scrolls.md); these abilities and items activate properly, but are still consumed (along with Arcane Battery) in the process.

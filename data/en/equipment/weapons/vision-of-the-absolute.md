@@ -39,21 +39,21 @@ properties:
 
 # Vision of the Absolute
 
-Vision of the Absolute is a [Spear](https://bg3.wiki/wiki/Spears) that possibly [blinds](https://bg3.wiki/wiki/Blinded_(condition)) targets and deals additional Piercing damage against targets with multiple sets of eyes.
+Vision of the Absolute is a [Spear](../other/spears.md) that possibly [blinds](../../conditions/blinded.md) targets and deals additional Piercing damage against targets with multiple sets of eyes.
 
 The tip of this spear strikes unerringly toward its target's eyes.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Spears](https://bg3.wiki/wiki/Spears)
+  - [Spears](../other/spears.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 330 gp
@@ -63,34 +63,34 @@ The tip of this spear strikes unerringly toward its target's eyes.
 
 **The holder of this item gains:**
 
-- **[Absolute Night](https://bg3.wiki/wiki/Absolute_Night)**: [Blind](https://bg3.wiki/wiki/Blinded_(condition)) targets that fail a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). Deals an additional 2d6 [Piercing](https://bg3.wiki/wiki/Piercing) to certain creatures that sport multiple sets of eyes.
+- **[Absolute Night](../../features/passive/absolute-night.md)**: [Blind](../../conditions/blinded.md) targets that fail a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md). Deals an additional 2d6 [Piercing](../../core-rules/damage-types/piercing.md) to certain creatures that sport multiple sets of eyes.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Wilderness](https://bg3.wiki/wiki/Wilderness): Created by [combining](https://bg3.wiki/wiki/Combining):
-  - [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear) - carried by [Edowin](https://bg3.wiki/wiki/Edowin) in the [Forest](https://bg3.wiki/wiki/Forest) west of the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) at X: 136 Y: 446
-  - [Head of a Broken Spear](https://bg3.wiki/wiki/Head_of_a_Broken_Spear) - carried by the [Owlbear mother](https://bg3.wiki/wiki/Owlbear) in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest)
+- [Wilderness](https://bg3.wiki/wiki/Wilderness): Created by [combining](../../core-rules/combining.md):
+  - [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear) - carried by [Edowin](../../creatures/edowin.md) in the [Forest](https://bg3.wiki/wiki/Forest) west of the [Druid Grove](../../locations/emerald-grove.md) at X: 136 Y: 446
+  - [Head of a Broken Spear](https://bg3.wiki/wiki/Head_of_a_Broken_Spear) - carried by the [Owlbear mother](../../creatures/owlbear.md) in the [Owlbear Nest](../../locations/owlbear-nest.md)
 
 ## Notes
 
-- Despite being themed around the [Absolute](https://bg3.wiki/wiki/Absolute), the spear does not seem to have any interactions with the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute).
-- The spear's specialty of dealing additional damage to spiders seems consistent with the positioning of the Absolute as a deific figure in opposition to [Lolth](https://bg3.wiki/wiki/Lolth), the [Drow](https://bg3.wiki/wiki/Drow) Queen of Spiders.
-- Reforging the spear grants the inspiration [A New Vision](https://bg3.wiki/wiki/Guild_Artisan#A_New_Vision) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Despite being themed around the [Absolute](../../unsorted/absolute.md), the spear does not seem to have any interactions with the [Brand of the Absolute](../../features/passive/brand-of-the-absolute.md).
+- The spear's specialty of dealing additional damage to spiders seems consistent with the positioning of the Absolute as a deific figure in opposition to [Lolth](../../creatures/lolth.md), the [Drow](../../races/drow.md) Queen of Spiders.
+- Reforging the spear grants the inspiration [A New Vision](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
 
-*Notes included from [Absolute Night](https://bg3.wiki/wiki/Absolute_Night):*
+*Notes included from [Absolute Night](../../features/passive/absolute-night.md):*
 
 - As implied in the description of Absolute Night, the passive feature deals extra damage to spiders, spider-like enemies, spectators and other creatures with many eyes. This only works with melee attacks. Thrown weapon hits do not trigger this bonus.
   - Likewise, the ability to blind opponents does not function when a weapon with this passive is thrown.
-- Although the combat log shows (if the target succeeds the roll) a breakdown of the roll indicating that Absolute Night uses the [Spell DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs), the actual DC is fixed at 11.
+- Although the combat log shows (if the target succeeds the roll) a breakdown of the roll indicating that Absolute Night uses the [Spell DC](../../core-rules/dice-rolls.md), the actual DC is fixed at 11.
 
 ## Bugs
 
-*Bugs included from [Absolute Night](https://bg3.wiki/wiki/Absolute_Night):*
+*Bugs included from [Absolute Night](../../features/passive/absolute-night.md):*
 
-- The saving throw against being [Blinded](https://bg3.wiki/wiki/Blinded_(condition)) is incorrectly attributed in the combat log against the attacker or the attack which was used, rather than against Absolute Night.
+- The saving throw against being [Blinded](../../conditions/blinded.md) is incorrectly attributed in the combat log against the attacker or the attack which was used, rather than against Absolute Night.

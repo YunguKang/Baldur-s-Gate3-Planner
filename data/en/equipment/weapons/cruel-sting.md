@@ -40,20 +40,20 @@ properties:
 
 # Cruel Sting
 
-Cruel Sting is a rare +1 [Longsword](https://bg3.wiki/wiki/Longswords) that deals extra Poison damage against [Restrained](https://bg3.wiki/wiki/Restrained) targets if the wielder is a drow elf. It also grants the [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands) spell.
+Cruel Sting is a rare +1 [Longsword](../other/longswords.md) that deals extra Poison damage against [Restrained](../../conditions/restrained.md) targets if the wielder is a drow elf. It also grants the [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md) spell.
 
-The trauma of becoming a [drider](https://bg3.wiki/wiki/Drider) is quickly set aside with a cold arachnid dispassion. This sword follows that disturbing trend - a replenishing [poison gland](https://bg3.wiki/wiki/Sting_The_Helpless) is built within, deployed only against trapped opponents.
+The trauma of becoming a [drider](../../races/drider.md) is quickly set aside with a cold arachnid dispassion. This sword follows that disturbing trend - a replenishing [poison gland](../../features/passive/sting-the-helpless.md) is built within, deployed only against trapped opponents.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 250 gp
@@ -63,37 +63,37 @@ The trauma of becoming a [drider](https://bg3.wiki/wiki/Drider) is quickly set a
 
 **The holder of this item gains:**
 
-- **[Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands) (Action)**: Your attack conjures thick sticky webbing that possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed_(Condition)) your target(s). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ensnaring Strands](../../spells/level-1/ensnaring-strands.md) (Action)**: Your attack conjures thick sticky webbing that possibly [Enwebs](../../conditions/enwebbed.md) your target(s). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Sting The Helpless](https://bg3.wiki/wiki/Sting_The_Helpless)**: A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) targets.
+- **[Sting The Helpless](../../features/passive/sting-the-helpless.md)**: A [Drow](../../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) against [Restrained](../../conditions/restrained.md) targets.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 0 Y: -15: Carried by [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 0 Y: -15: Carried by [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
 
 ## Notes
 
-*Notes included from [Sting The Helpless](https://bg3.wiki/wiki/Sting_The_Helpless):*
+*Notes included from [Sting The Helpless](../../features/passive/sting-the-helpless.md):*
 
-- Being [disguised](https://bg3.wiki/wiki/Disguise_Self) as a Drow when equipping a weapon with Sting The Helpless also activates the effect.
-- Sting The Helpless deals extra poison damage to a creature under any condition in the [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) status group, which includes (but is not limited to):
-  - [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)), via [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles)
-  - [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)_(condition)), via [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) and all its variations
-  - [Entangled](https://bg3.wiki/wiki/Entangled_(condition)), via [Entangle](https://bg3.wiki/wiki/Entangle) or [Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle)
-  - [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)), via [Web](https://bg3.wiki/wiki/Web) or [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands)
-  - [Hamstrung](https://bg3.wiki/wiki/Hamstrung_(condition)), via [Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) weapon action, available for [longbows](https://bg3.wiki/wiki/Longbows) and [shortbows](https://bg3.wiki/wiki/Shortbows)
+- Being [disguised](../../spells/level-1/disguise-self.md) as a Drow when equipping a weapon with Sting The Helpless also activates the effect.
+- Sting The Helpless deals extra poison damage to a creature under any condition in the [Restrained](../../conditions/restrained.md) status group, which includes (but is not limited to):
+  - [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)), via [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
+  - [Ensnared](../../conditions/ensnared-ensnaring-strike.md), via [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) and all its variations
+  - [Entangled](https://bg3.wiki/wiki/Entangled_(condition)), via [Entangle](../../spells/level-1/entangle.md) or [Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle)
+  - [Enwebbed](../../conditions/enwebbed.md), via [Web](../../spells/level-2/web.md) or [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
+  - [Hamstrung](https://bg3.wiki/wiki/Hamstrung_(condition)), via [Hamstring Shot](../../features/actions/hamstring-shot.md) weapon action, available for [longbows](../other/longbows.md) and [shortbows](../other/shortbows.md)
 
 ## Bugs
 
-- When this sword is looted from [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), it retains [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) until [Long Rest](https://bg3.wiki/wiki/Resting), granting additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage to weapon attacks.
+- When this sword is looted from [Kar'niss](https://bg3.wiki/wiki/Kar'niss), it retains [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) until [Long Rest](../../core-rules/resting.md), granting additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage to weapon attacks.
   - [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) can be retained indefinitely by dropping the weapon on the ground or stashing it in a container prior to each long rest.

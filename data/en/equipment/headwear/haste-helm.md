@@ -25,7 +25,7 @@ The helm throbs when violence is near, filling the wearer with a compulsion to a
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -38,24 +38,24 @@ The helm throbs when violence is near, filling the wearer with a compulsion to a
 
 The wearer of this item gains:
 
-- **[Smooth Start](https://bg3.wiki/wiki/Smooth_Start)**: At the start of combat, the wearer gains [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) for 3 turns.
+- **[Smooth Start](../../features/passive/smooth-start.md)**: At the start of combat, the wearer gains [Momentum](../../conditions/momentum.md) for 3 turns.
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
 Duration: 3 turns
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 29 Y: 405: Inside the [Moss-Covered Chest](https://bg3.wiki/wiki/Moss-Covered_Chest)
+- [Blighted Village](../../meta/blighted-village.md) X: 29 Y: 405: Inside the [Moss-Covered Chest](https://bg3.wiki/wiki/Moss-Covered_Chest)
 
 ## Notes
 
-*Notes included from [Smooth Start](https://bg3.wiki/wiki/Smooth_Start):*
+*Notes included from [Smooth Start](../../features/passive/smooth-start.md):*
 
 - Smooth Start activates at the start of a combat round. This means that if a character wearing this item joins combat after the combat round has already begun they will not receive this effect until the following round.

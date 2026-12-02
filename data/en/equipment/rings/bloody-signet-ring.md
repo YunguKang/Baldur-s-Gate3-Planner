@@ -16,13 +16,13 @@ uids:
 
 # Bloody Signet Ring
 
-**Bloody Signet Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to Traders.
+**Bloody Signet Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to Traders.
 
 The garnet embedded in this tarnished ring has been lovingly polised - the band worn thin from use.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -30,4 +30,4 @@ The garnet embedded in this tarnished ring has been lovingly polised - the band 
 
 ## Where to find
 
-- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern): On the floor in [Stelmane's](https://bg3.wiki/wiki/Stelmane) private room
+- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern): On the floor in [Stelmane's](../../creatures/belynne-stelmane.md) private room

@@ -25,7 +25,7 @@ uids:
 
 # Emblazoned Plate of the Marshal
 
-Emblazoned Plate of the Marshal is a very rare [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) that reduces all damage by 2, grants Fire Resistance, and the ability to cast [Fire Shield](https://bg3.wiki/wiki/Fire_Shield).
+Emblazoned Plate of the Marshal is a very rare [Heavy Armour](armour.md) that reduces all damage by 2, grants Fire Resistance, and the ability to cast [Fire Shield](../../spells/level-4/fire-shield.md).
 
 The tabard adoring this perfectly-kept platemail denotes the status of its wearer - Marshal of the Flaming Fist and ultimate military authority in Baldur's Gate.
 
@@ -33,10 +33,10 @@ The tabard adoring this perfectly-kept platemail denotes the status of its weare
 
 19
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Very rare
 - Weight: 20 kg (40 lb)
 - Price: 6400 gp
@@ -46,15 +46,15 @@ The tabard adoring this perfectly-kept platemail denotes the status of its weare
 
 The wearer of this item gains:
 
-- **[Fire Shield](https://bg3.wiki/wiki/Fire_Shield) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Fire Shield](../../spells/level-4/fire-shield.md) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Magical Plate](https://bg3.wiki/wiki/Magical_Plate_(-2))**: All incoming damage is reduced by 2.
+- **[Magical Plate](../../features/passive/magical-plate-2.md)**: All incoming damage is reduced by 2.
 
-- **[Endurance by Fire](https://bg3.wiki/wiki/Endurance_by_Fire)**: You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage and a +2 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Endurance by Fire](../../features/passive/endurance-by-fire.md)**: You have [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage and a +2 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress): Can be looted from the body of [Duke Ulder Ravengard](https://bg3.wiki/wiki/Duke_Ulder_Ravengard) if killed in the audience hall
-- [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Can also be looted from the body of Ravengard if he comes to the [Campsite](https://bg3.wiki/wiki/Campsite)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Can be looted from the body of [Duke Ulder Ravengard](https://bg3.wiki/wiki/Duke_Ulder_Ravengard) if killed in the audience hall
+- [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Can also be looted from the body of Ravengard if he comes to the [Campsite](../../locations/campsite.md)

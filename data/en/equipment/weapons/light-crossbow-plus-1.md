@@ -35,19 +35,19 @@ properties:
 
 # Light Crossbow +1
 
-**Light Crossbow +1** is an uncommon, lightly enchanted (+1) variant of the [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows) family of weapons. It is a [simple ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Light Crossbow +1** is an uncommon, lightly enchanted (+1) variant of the [Light Crossbows](../other/light-crossbows.md) family of weapons. It is a [simple ranged weapon](weapons.md) that's wielded with both hands.
 
 Though this crossbow's stock is hollowed out, its heavy trigger mechanism keeps it well balanced.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+  - [Light Crossbows](../other/light-crossbows.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 2.25 kg (4.5 lb)
   - Price: 40 gp
@@ -55,11 +55,11 @@ Though this crossbow's stock is hollowed out, its heavy trigger mechanism keeps 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- [The Hollow](../../locations/the-hollow.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)

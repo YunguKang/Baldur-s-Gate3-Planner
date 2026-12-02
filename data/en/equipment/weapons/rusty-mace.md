@@ -33,15 +33,15 @@ properties:
 
 # Rusty Mace
 
-**Rusty Mace** is a common variant of the [Maces](https://bg3.wiki/wiki/Maces) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand.
+**Rusty Mace** is a common variant of the [Maces](../other/maces.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand.
 
 The head of this mace is a scratchboard of peeling orange rust.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
@@ -52,10 +52,10 @@ The head of this mace is a scratchboard of peeling orange rust.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- In a buried casket next to a tombstone outside [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery)
+- In a buried casket next to a tombstone outside [Rosymorn Monastery](../../locations/rosymorn-monastery.md)

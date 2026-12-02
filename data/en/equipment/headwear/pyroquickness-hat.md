@@ -24,13 +24,13 @@ properties:
 
 # Pyroquickness Hat
 
-Pyroquickness Hat is a very rare [Hat](https://bg3.wiki/wiki/Headwear) that burns the wearer when casting a Fire spell, but also grants them an extra [Bonus Action](https://bg3.wiki/wiki/Bonus_Action).
+Pyroquickness Hat is a very rare [Hat](../other/headwear.md) that burns the wearer when casting a Fire spell, but also grants them an extra [Bonus Action](../../core-rules/resources.md).
 
 Merely holding the circlet makes your skin flush, filling you with determination and righteous fury.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -43,28 +43,28 @@ Merely holding the circlet makes your skin flush, filling you with determination
 
 The wearer of this item gains:
 
-- **[Fiery Return](https://bg3.wiki/wiki/Fiery_Return)**: When you deal [Fire](https://bg3.wiki/wiki/Fire) damage with a levelled spell, you [Burn](https://bg3.wiki/wiki/Burning_(condition)) yourself and gain an additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) this round.
+- **[Fiery Return](../../features/passive/fiery-return.md)**: When you deal [Fire](../../core-rules/damage-types/fire.md) damage with a levelled spell, you [Burn](../../conditions/burning.md) yourself and gain an additional [Bonus Action](../../core-rules/resources.md) this round.
 
 ## Where to find
 
-- [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) X: 411 Y: 997: In an invisible chest in the vault of Elminster
+- [Sorcerous Vault](../../locations/sorcerous-vault.md) X: 411 Y: 997: In an invisible chest in the vault of Elminster
 
 ## Notes
 
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) or [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) can be used to see the invisible chest.
-- The [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour) or [Wet](https://bg3.wiki/wiki/Wet) condition can negate the self-burning effect on the wearer while still allowing them to receive the extra bonus action.
+- [See Invisibility](../../spells/level-2/see-invisibility.md) or [Faerie Fire](../../spells/level-1/faerie-fire.md) can be used to see the invisible chest.
+- The [Helldusk Armour](../armour/helldusk-armour.md) or [Wet](../../conditions/wet.md) condition can negate the self-burning effect on the wearer while still allowing them to receive the extra bonus action.
 - The description and uid reference a circlet, as this item was adapted from the [Circlet of Fire](https://bg3.wiki/wiki/Circlet_of_Fire)
 
-*Notes included from [Fiery Return](https://bg3.wiki/wiki/Fiery_Return):*
+*Notes included from [Fiery Return](../../features/passive/fiery-return.md):*
 
 - The conditions for activating Fiery Return are to deal fire damage with a non-cantrip spell *or* a melee spell attack roll.
-  - Attacks with a [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) conjured by the druid spell count as melee spell attacks, so they trigger Fiery Return. However, this is not true of a Flame Blade summoned by a [mephistopheles tiefling's](https://bg3.wiki/wiki/Mephistopheles_tiefling) racial feature or a permanent Flame Blade acquired through the exploit described [here](https://bg3.wiki/wiki/Flame_Blade#Bugs).
-  - The [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) can turn ranged spell attacks into melee spell attacks, so cantrips like [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) *can* trigger Fiery Return when paired with the gloves.
+  - Attacks with a [Flame Blade](../../spells/level-2/flame-blade.md) conjured by the druid spell count as melee spell attacks, so they trigger Fiery Return. However, this is not true of a Flame Blade summoned by a [mephistopheles tiefling's](https://bg3.wiki/wiki/Mephistopheles_tiefling) racial feature or a permanent Flame Blade acquired through the exploit described [here](../../spells/level-2/flame-blade.md).
+  - The [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) can turn ranged spell attacks into melee spell attacks, so cantrips like [Fire Bolt](../../spells/level-0/fire-bolt.md) *can* trigger Fiery Return when paired with the gloves.
 
 ## Bugs
 
-*Bugs included from [Fiery Return](https://bg3.wiki/wiki/Fiery_Return):*
+*Bugs included from [Fiery Return](../../features/passive/fiery-return.md):*
 
-- If Fiery Return is triggered with a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) (for example, with [Metamagic: Quickened Spell](https://bg3.wiki/wiki/Metamagic:_Quickened_Spell)), the extra bonus action granted by this passive is wasted and consumed immediately.
-- [Hellcrawler](https://bg3.wiki/wiki/Hellcrawler), a class action granted by the [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots), triggers Fiery Return, essentially negating the bonus action cost.
-- [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) does not trigger Fiery Return.
+- If Fiery Return is triggered with a [Bonus Action](../../core-rules/resources.md) (for example, with [Metamagic: Quickened Spell](../../features/passive/metamagic-quickened-spell.md)), the extra bonus action granted by this passive is wasted and consumed immediately.
+- [Hellcrawler](../../features/actions/hellcrawler.md), a class action granted by the [Helldusk Boots](../footwear/helldusk-boots.md), triggers Fiery Return, essentially negating the bonus action cost.
+- [Searing Smite](../../spells/level-1/searing-smite.md) does not trigger Fiery Return.

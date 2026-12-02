@@ -21,13 +21,13 @@ uids:
 
 # Khalid's Gift
 
-Khalid's Gift is a very rare [Amulet](https://bg3.wiki/wiki/Amulets) that was gifted to [Jaheira](https://bg3.wiki/wiki/Jaheira) by [Khalid](https://bg3.wiki/wiki/Khalid) and stored away in the basement of her home. While wearing it, Jaheira cannot be cursed.
+Khalid's Gift is a very rare [Amulet](amulets.md) that was gifted to [Jaheira](../../creatures/jaheira.md) by [Khalid](https://bg3.wiki/wiki/Khalid) and stored away in the basement of her home. While wearing it, Jaheira cannot be cursed.
 
 A gift from Khalid for Jaheira.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 140 gp
@@ -37,24 +37,24 @@ A gift from Khalid for Jaheira.
 
 The wearer of this item gains:
 
-- [Wisdom](https://bg3.wiki/wiki/Wisdom) +1 (up to 21)
+- [Wisdom](../../core-rules/abilities/wisdom.md) +1 (up to 21)
 
-- **[Khalid's Gift: Aid](https://bg3.wiki/wiki/Khalid%27s_Gift:_Aid) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Khalid's Gift: Aid](../../spells/level-3/khalids-gift-aid.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Odd Gift](https://bg3.wiki/wiki/Odd_Gift)**: While wearing Khalid's Gift, [Jaheira](https://bg3.wiki/wiki/Jaheira) cannot be [Cursed](https://bg3.wiki/wiki/Cursed_(status_group)).
+- **[Odd Gift](../../features/passive/odd-gift.md)**: While wearing Khalid's Gift, [Jaheira](../../creatures/jaheira.md) cannot be [Cursed](../../conditions/technical/cursed-status-group.md).
 
 ## Where to find
 
-- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) X: -1572 Y: 976: in a display case in the basement
+- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home) X: -1572 Y: 976: in a display case in the basement
 
 ## Notes
 
 - This item is always present, even if Jaheira is not recruited or is killed.
-- The bookcase which holds this amulet can be opened with a DC 18 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check).
+- The bookcase which holds this amulet can be opened with a DC 18 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md).
 - This item has a hard cap at Wisdom 21. This means it does not grant a +1 bonus to Wisdom if the character would exceed this limit from other ability bonuses.
 - [Khalid](https://bg3.wiki/wiki/Khalid) is Jaheira's deceased husband, and a companion from the original *Baldur's Gate*. Helping him gather the materials for this amulet is the subject of a side quest in *Baldur's Gate: Siege of Dragonspear* after which it becomes an item in the game. See: [The Gift](https://baldursgate.fandom.com/wiki/The_Gift)
 
-*Notes included from [Odd Gift](https://bg3.wiki/wiki/Odd_Gift):*
+*Notes included from [Odd Gift](../../features/passive/odd-gift.md):*
 
-- If Jaheira is [Cursed](https://bg3.wiki/wiki/Cursed_(status_group)) and puts on Khalid's Gift, it instantly removes them all.
+- If Jaheira is [Cursed](../../conditions/technical/cursed-status-group.md) and puts on Khalid's Gift, it instantly removes them all.
 - The Odd Gift passive is unique both in granting blanket immunity to the cursed status group and in applying only to Jaheira.

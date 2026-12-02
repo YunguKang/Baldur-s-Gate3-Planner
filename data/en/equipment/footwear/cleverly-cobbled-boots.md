@@ -19,13 +19,13 @@ uids:
 
 # Cleverly Cobbled Boots
 
-Cleverly Cobbled Boots are a common pair of [Shoes](https://bg3.wiki/wiki/Footwear).
+Cleverly Cobbled Boots are a common pair of [Shoes](../other/footwear.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 5 gp

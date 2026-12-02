@@ -19,13 +19,13 @@ uids:
 
 # Gold Necklace
 
-A **Gold Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Necklace** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Tiny, ageless flower petals fill the amber stones of this necklace.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -37,13 +37,13 @@ Tiny, ageless flower petals fill the amber stones of this necklace.
 
 # Variant
 
-A **Gold Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Necklace** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Tiny, ageless flower petals fill the amber stones of this necklace.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp

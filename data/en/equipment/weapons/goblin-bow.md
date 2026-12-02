@@ -33,18 +33,18 @@ properties:
 
 # Goblin Bow
 
-**Goblin Bow** is the favoured ranged weapon among [Goblins](https://bg3.wiki/wiki/Goblin). Besides appearances, it functions exactly like a normal [Shortbow](https://bg3.wiki/wiki/Shortbow).
+**Goblin Bow** is the favoured ranged weapon among [Goblins](../../races/goblin.md). Besides appearances, it functions exactly like a normal [Shortbow](shortbow.md).
 
 Fashioned together from a rough-cut branch and stinking sinew.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 16 gp
@@ -52,10 +52,10 @@ Fashioned together from a rough-cut branch and stinking sinew.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by goblins in- and outside the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+- Carried by goblins in- and outside the [Goblin Camp](../../locations/goblin-camp.md)

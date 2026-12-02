@@ -22,14 +22,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Tenacious Boots are an uncommon medium-armour footwear that grants the wearer [Athletics](https://bg3.wiki/wiki/Athletics) +1 and a spell to plant the wearer's feet to the ground.
+Tenacious Boots are an uncommon medium-armour footwear that grants the wearer [Athletics](../../core-rules/skills/athletics.md) +1 and a spell to plant the wearer's feet to the ground.
 
 Plant your feet firm as an oak, your roots determinate, your balance as precise as the contour of the moon.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 2 kg (4 lb)
 - Price: 90 gp
@@ -39,5 +39,5 @@ Plant your feet firm as an oak, your roots determinate, your balance as precise 
 
 The wearer of this item gains:
 
-- **[Stand Like Stone](https://bg3.wiki/wiki/Stand_Like_Stone):** Spend 1 turn of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit) to become a strong bulwark that cannot be moved unwillingly (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- **[Stand Like Stone](https://bg3.wiki/wiki/Stand_Like_Stone):** Spend 1 turn of [Force Conduit](../../conditions/force-conduit.md) to become a strong bulwark that cannot be moved unwillingly (Recharge: [Short rest](../../core-rules/resting.md).
+- [Athletics](../../core-rules/skills/athletics.md) +1

@@ -36,20 +36,20 @@ properties:
 
 # Rain Dancer
 
-Rain Dancer is an uncommon [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that grants the wielder the ability to cast [Create Water](https://bg3.wiki/wiki/Create_Water), once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Rain Dancer is an uncommon [Quarterstaff](../other/quarterstaves.md) that grants the wielder the ability to cast [Create Water](../../spells/level-1/create-water.md), once per [Short Rest](../../core-rules/resting.md).
 
 A pale staff inlaid with a droplet-shaped topaz. It is cool to the touch.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 100 gp / 155 gpHHonour
@@ -59,14 +59,14 @@ A pale staff inlaid with a droplet-shaped topaz. It is cool to the touch.
 
 **The holder of this item gains:**
 
-- **[Create Water](https://bg3.wiki/wiki/Create_Water) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Create Water](../../spells/level-1/create-water.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue

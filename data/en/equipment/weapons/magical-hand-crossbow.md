@@ -38,20 +38,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Magical Hand Crossbow is a very rare +2 [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbows) that allows the wielder to shoot a target at close range and then make a melee attack against it as a reaction.
+Magical Hand Crossbow is a very rare +2 [Hand Crossbow](../other/hand-crossbows.md) that allows the wielder to shoot a target at close range and then make a melee attack against it as a reaction.
 
 The string of this crossbow, secured tightly against the stock, came from the lyre of a powerful bard who gave up his days as a magical minstrel for a more ascetic life.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 2 (3~8) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
+  - [Hand Crossbows](../other/hand-crossbows.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 770 gp
@@ -61,12 +61,12 @@ The string of this crossbow, secured tightly against the stock, came from the ly
 
 **The holder of this item gains:**
 
-- **[Cunning Combo](https://bg3.wiki/wiki/Cunning_Combo)**: When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](https://bg3.wiki/wiki/Resources#Reaction).
+- **[Cunning Combo](https://bg3.wiki/wiki/Cunning_Combo)**: When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](../../core-rules/resources.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Mobile Shot](https://bg3.wiki/wiki/Mobile_Shot) (Bonus Action)**: After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mobile Shot](../../features/actions/mobile-shot.md) (Bonus Action)**: After using [Dash](../../features/actions/dash.md) or [Disengage](../../features/actions/disengage.md) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](../../core-rules/resting.md).)

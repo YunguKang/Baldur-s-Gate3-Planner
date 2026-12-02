@@ -18,13 +18,13 @@ uids:
 
 # Ring of Flinging
 
-Ring of Flinging is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that improves [throwing](https://bg3.wiki/wiki/Throw) damage.
+Ring of Flinging is an uncommon [Ring](../other/rings.md) that improves [throwing](../../features/actions/throw.md) damage.
 
 Organisations like the [Harpers](https://bg3.wiki/wiki/Harpers) do not relegate their activities to head-to-head combat - many a moonlit chase with an evildoer has been resolved with a loose roof tile and a decent throwing arm.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon / RareHHonour
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp / 90 gpHHonour
@@ -34,14 +34,14 @@ Organisations like the [Harpers](https://bg3.wiki/wiki/Harpers) do not relegate 
 
 The wearer of this item gains:
 
-- **[Throwing Boost](https://bg3.wiki/wiki/Throwing_Boost)**: The wearer gains a **1d4** bonus to [Throw](https://bg3.wiki/wiki/Throw) damage.
+- **[Throwing Boost](../../features/passive/throwing-boost.md)**: The wearer gains a **1d4** bonus to [Throw](../../features/actions/throw.md) damage.
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
 
 ## Notes
 
-*Notes included from [Throwing Boost](https://bg3.wiki/wiki/Throwing_Boost):*
+*Notes included from [Throwing Boost](../../features/passive/throwing-boost.md):*
 
-- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](https://bg3.wiki/wiki/Kushigo%27s_Might) from [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo).
+- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](https://bg3.wiki/wiki/Kushigo's_Might) from [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo).

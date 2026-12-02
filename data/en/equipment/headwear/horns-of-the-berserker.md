@@ -22,13 +22,13 @@ uids:
 
 # Horns of the Berserker
 
-Horns of the Berserker is a very rare [Helmet](https://bg3.wiki/wiki/Headwear) which grants a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against damaged creatures, and an extra 2 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to melee hits made while damaged.
+Horns of the Berserker is a very rare [Helmet](../other/headwear.md) which grants a +2 bonus to [Attack Rolls](../../core-rules/attacks.md) against damaged creatures, and an extra 2 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to melee hits made while damaged.
 
 This was created by a designer and an enchanter who were going through a messy divorce at the time. As such, the armour is filled with active-aggressive rage. It also makes you feel like you've wasted the last ten years picking up after a complete tit.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 230 gp
@@ -38,19 +38,19 @@ This was created by a designer and an enchanter who were going through a messy d
 
 The wearer of this item gains:
 
-- **[Seeking Blood](https://bg3.wiki/wiki/Seeking_Blood)**: You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) when attacking creatures that have already taken damage.
+- **[Seeking Blood](../../features/passive/seeking-blood.md)**: You gain a +2 bonus to [Attack Rolls](../../core-rules/attacks.md) when attacking creatures that have already taken damage.
 
-- **[Blood Thirst](https://bg3.wiki/wiki/Blood_Thirst)**: Unarmed and melee attacks will deal an extra 2 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage as long as you don't have your full health. If you don't deal any damage this turn, you will take 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage at the end of your turn.
+- **[Blood Thirst](../../features/passive/blood-thirst.md)**: Unarmed and melee attacks will deal an extra 2 [Necrotic](../../core-rules/damage-types/necrotic.md) damage as long as you don't have your full health. If you don't deal any damage this turn, you will take 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage at the end of your turn.
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 
 - In British English, *"a complete tit"* is a derogatory term used to describe someone who is foolish, an idiot, or a clumsy person. It is considered a vulgar expression, though not as offensive as some other insults.
 
-*Notes included from [Blood Thirst](https://bg3.wiki/wiki/Blood_Thirst):*
+*Notes included from [Blood Thirst](../../features/passive/blood-thirst.md):*
 
 - Blood Thirst does not damage the wearer unless they are in combat, even if in turn-based mode.
-- Though not mentioned in the description, Blood Thirst's extra 2 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage also works with [Throw](https://bg3.wiki/wiki/Throw) attacks and [Caustic Reprisal](https://bg3.wiki/wiki/Caustic_Reprisal) from the [Fleshmelter Cloak](https://bg3.wiki/wiki/Fleshmelter_Cloak).
+- Though not mentioned in the description, Blood Thirst's extra 2 [Necrotic](../../core-rules/damage-types/necrotic.md) damage also works with [Throw](../../features/actions/throw.md) attacks and [Caustic Reprisal](../../features/passive/caustic-reprisal.md) from the [Fleshmelter Cloak](../cloaks/fleshmelter-cloak.md).

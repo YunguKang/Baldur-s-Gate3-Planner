@@ -25,7 +25,7 @@ Spots of crumbling green patina are slowly eating away at this once-bronze penda
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -33,7 +33,7 @@ Spots of crumbling green patina are slowly eating away at this once-bronze penda
 
 ## Where to find
 
-- [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel) X: 96 Y: -62: On top of a rustic chest upstairs
+- [Nortale's Hostel](https://bg3.wiki/wiki/Nortale's_Hostel) X: 96 Y: -62: On top of a rustic chest upstairs
 
 # Variant
 
@@ -43,7 +43,7 @@ Spots of crumbling green patina are slowly eating away at this once-bronze penda
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

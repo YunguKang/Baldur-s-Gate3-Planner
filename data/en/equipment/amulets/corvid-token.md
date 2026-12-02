@@ -19,13 +19,13 @@ uids:
 
 # Corvid Token
 
-Corvid Token is a very rare [Amulet](https://bg3.wiki/wiki/Amulets). It increases the wearer's [jump](https://bg3.wiki/wiki/Jump) distance and [flying](https://bg3.wiki/wiki/Flight_(condition)) [speed](https://bg3.wiki/wiki/Movement_Speed), grants the [Polymorph: Dire Raven](https://bg3.wiki/wiki/Polymorph:_Dire_Raven) action, and grants [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition)), which persists while [Polymorphed](https://bg3.wiki/wiki/Polymorph) or [Wild Shaped](https://bg3.wiki/wiki/Wild_Shape).
+Corvid Token is a very rare [Amulet](amulets.md). It increases the wearer's [jump](../../features/actions/jump.md) distance and [flying](https://bg3.wiki/wiki/Flight_(condition)) [speed](../../core-rules/resources.md), grants the [Polymorph: Dire Raven](../../features/actions/polymorph-dire-raven.md) action, and grants [Feather Fall](../../conditions/feather-fall-condition.md), which persists while [Polymorphed](../../spells/level-4/polymorph.md) or [Wild Shaped](../../features/actions/wild-shape.md).
 
 'Let your lips turn black as night/On this eve of frightful wights/Let your throat be filled with screams/Nearby looms the [Raven Queen](https://forgottenrealms.fandom.com/wiki/Raven_Queen)!' - A song of dark festivity
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 230 gp / 360 gpHHonour
@@ -35,30 +35,30 @@ Corvid Token is a very rare [Amulet](https://bg3.wiki/wiki/Amulets). It increase
 
 The wearer of this item gains:
 
-- **[Polymorph: Dire Raven](https://bg3.wiki/wiki/Polymorph:_Dire_Raven) (Action)**: Take the shape of a dire raven that can avoid attention and [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) enemies. It has 13 [hit points](https://bg3.wiki/wiki/Hit_points). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Polymorph: Dire Raven](../../features/actions/polymorph-dire-raven.md) (Action)**: Take the shape of a dire raven that can avoid attention and [Blind](../../conditions/blinded.md) enemies. It has 13 [hit points](../../core-rules/hit-points.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Boon of the Raven Queen](https://bg3.wiki/wiki/Boon_of_the_Raven_Queen)**: While wearing the amulet, the wearer's jump and flying speed increase by 1.5 m (5 ft), and they gain the [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition)) condition. Feather Fall's effect will persist while the wearer is [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(condition)) or [Wild-Shaped](https://bg3.wiki/wiki/Wild_Shape).
+- **[Boon of the Raven Queen](../../features/passive/boon-of-the-raven-queen.md)**: While wearing the amulet, the wearer's jump and flying speed increase by 1.5 m (5 ft), and they gain the [Feather Fall](../../conditions/feather-fall-condition.md) condition. Feather Fall's effect will persist while the wearer is [Polymorphed](../../conditions/polymorphed.md) or [Wild-Shaped](../../features/actions/wild-shape.md).
 
 ## Condition: Feather Fall
 
-**[Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))**
+**[Feather Fall](../../conditions/feather-fall-condition.md)**
 
 Duration: Permanent
 
-- Rate of falling is slowed, granting [Immunity](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- Rate of falling is slowed, granting [Immunity](../../core-rules/damage.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## Where to find
 
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 56 Y: -120: Sold by [Mattis](https://bg3.wiki/wiki/Mattis) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 56 Y: -120: Sold by [Mattis](https://bg3.wiki/wiki/Mattis) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
 
 ## Notes
 
-*Notes included from [Boon of the Raven Queen](https://bg3.wiki/wiki/Boon_of_the_Raven_Queen):*
+*Notes included from [Boon of the Raven Queen](../../features/passive/boon-of-the-raven-queen.md):*
 
 - Although many conditions from worn equipment are lost upon shapeshifting, Boon of the Raven Queen still triggers its condition when any condition in the [Polymorph Beast Shape](https://bg3.wiki/wiki/Polymorph_Beast_Shape_(status_group)) status group is applied.
 
 ## Bugs
 
-*Bugs included from [Boon of the Raven Queen](https://bg3.wiki/wiki/Boon_of_the_Raven_Queen):*
+*Bugs included from [Boon of the Raven Queen](../../features/passive/boon-of-the-raven-queen.md):*
 
-- The jumping distance increase applies *twice* when affected by any of the [Starry Form](https://bg3.wiki/wiki/Starry_Form) Wild Shapes, providing an increase of 3 m (10 ft).
+- The jumping distance increase applies *twice* when affected by any of the [Starry Form](../../features/passive/starry-form.md) Wild Shapes, providing an increase of 3 m (10 ft).

@@ -26,7 +26,7 @@ properties:
 
 # Psionic Ward Armour
 
-Psionic Ward Armour is a set of rare Medium [Armour](https://bg3.wiki/wiki/Armour). It heals the wearer if they if they pass a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell, and gives them [Resistance](https://bg3.wiki/wiki/Resistance) to Psychic damage if they are [Githyanki](https://bg3.wiki/wiki/Githyanki).
+Psionic Ward Armour is a set of rare Medium [Armour](armour.md). It heals the wearer if they if they pass a [Saving Throw](../../core-rules/saving-throws.md) against a spell, and gives them [Resistance](../../core-rules/resistances.md) to Psychic damage if they are [Githyanki](../../races/githyanki.md).
 
 After all that was done to them at the illithids' caprice, it is little wonder that the gith would construct armaments fit for combating the psionic might
 
@@ -34,10 +34,10 @@ After all that was done to them at the illithids' caprice, it is little wonder t
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -50,10 +50,10 @@ After all that was done to them at the illithids' caprice, it is little wonder t
 
 The wearer of this item gains:
 
-- **[Psionic Ward](https://bg3.wiki/wiki/Psionic_Ward_(passive_feature))**: If the item detects that the wearer is [gith](https://bg3.wiki/wiki/Gith), they have [Resistance](https://bg3.wiki/wiki/Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage. Whenever the wearer succeeds on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell, they regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Psionic Ward](../../features/passive/psionic-ward-passive-feature.md)**: If the item detects that the wearer is [gith](../../disambiguation/gith.md), they have [Resistance](../../core-rules/resistances.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage. Whenever the wearer succeeds on a [Saving Throw](../../core-rules/saving-throws.md) against a spell, they regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -249 Y: -33: Worn by [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an) near the bridge leading to the To Baldur's Gate waypoint
+- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -249 Y: -33: Worn by [Ch'r'ai Tska'an](../../creatures/tskaan.md) near the bridge leading to the To Baldur's Gate waypoint

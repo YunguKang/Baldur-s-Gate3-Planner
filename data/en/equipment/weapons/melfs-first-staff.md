@@ -38,20 +38,20 @@ properties:
 
 # Melf's First Staff
 
-The Melf's First Staff is an uncommon +1 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that improves [Spell Save DC](https://bg3.wiki/wiki/Saving_Throw#The_Difficulty_Class_of_Saving_Throws) and [Spell](https://bg3.wiki/wiki/Spell) [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and allows the wearer to cast [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow).
+The Melf's First Staff is an uncommon +1 [Quarterstaff](../other/quarterstaves.md) that improves [Spell Save DC](../../core-rules/saving-throws.md) and [Spell](../../spells/spells.md) [Attack Rolls](../../core-rules/attacks.md), and allows the wearer to cast [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md).
 
 In spite of (or perhaps because of) his suspiciously amusing name, the wizard [Melf](https://forgottenrealms.fandom.com/wiki/Melf) was actually quite a talented spellcaster and innovator in the field of the arcane. He even led an order called the Knights of Luna.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 100 gp
@@ -61,16 +61,16 @@ In spite of (or perhaps because of) his suspiciously amusing name, the wizard [M
 
 **The holder of this item gains:**
 
-- **[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)

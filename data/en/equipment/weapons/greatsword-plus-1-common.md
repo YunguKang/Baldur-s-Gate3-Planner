@@ -36,19 +36,19 @@ properties:
 
 # Greatsword +1 (Common)
 
-**Greatsword +1** is a common variant of the [Greatswords](https://bg3.wiki/wiki/Greatswords) family of weapons.
+**Greatsword +1** is a common variant of the [Greatswords](../other/greatswords.md) family of weapons.
 
 A rune etched into the base of this expertly-forged sword identifies its dwarven blacksmith.
 
 ## Properties
 
-- **Damage**: 2d6 (2~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d6 (2~12) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 65 gp
@@ -56,17 +56,17 @@ A rune etched into the base of this expertly-forged sword identifies its dwarven
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) X: 324 Y: 1005: On a weapon rack in the Karsus Vault in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower)
+- [Sorcerous Vault](../../locations/sorcerous-vault.md) X: 324 Y: 1005: On a weapon rack in the Karsus Vault in [Ramazith's Tower](../../locations/ramaziths-tower.md)
 
 ## Bugs
 

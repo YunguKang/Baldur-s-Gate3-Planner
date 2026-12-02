@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-A Sparking Promise is a rare [Ring](https://bg3.wiki/wiki/Rings). It grants a cantrip which can electrify surfaces the target walks on.
+A Sparking Promise is a rare [Ring](../other/rings.md). It grants a cantrip which can electrify surfaces the target walks on.
 
-A year into their union, [Lenore](https://bg3.wiki/wiki/Lenore_De_Hurst), [cleric](https://bg3.wiki/wiki/Cleric) of [Mystra](https://bg3.wiki/wiki/Mystra), gifted the gnome inventor [Yrre](https://bg3.wiki/wiki/Yrre) an invention of her own devising - a ring that held a spell of sparks. Eventually, the touch of Lenore's hand faded to a glinting memory, but the ring's tingling grip remained resolute.
+A year into their union, [Lenore](https://bg3.wiki/wiki/Lenore_De_Hurst), [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md), gifted the gnome inventor [Yrre](https://bg3.wiki/wiki/Yrre) an invention of her own devising - a ring that held a spell of sparks. Eventually, the touch of Lenore's hand faded to a glinting memory, but the ring's tingling grip remained resolute.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp / 580 gpHHonour
@@ -38,4 +38,4 @@ A year into their union, [Lenore](https://bg3.wiki/wiki/Lenore_De_Hurst), [cleri
 
 The wearer of this item gains:
 
-- **[Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) (Bonus Action)**: Consume 4 of your [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) to mark a foe. When the target moves create an electrical blast with Range: 2 m (6.5 ft) radius that deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) (Bonus Action)**: Consume 4 of your [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) to mark a foe. When the target moves create an electrical blast with Range: 2 m (6.5 ft) radius that deals 1d4 [Lightning](../../core-rules/damage-types/lightning.md). (Recharge: [Short rest](../../core-rules/resting.md).)

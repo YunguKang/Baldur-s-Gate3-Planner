@@ -39,20 +39,20 @@ properties:
 
 # Ironwood Club
 
-Ironwood Club is an uncommon +1 [Club](https://bg3.wiki/wiki/Clubs) that deals extra Bludgeoning damage when [Shillelagh](https://bg3.wiki/wiki/Shillelagh) is cast on it.
+Ironwood Club is an uncommon +1 [Club](../other/clubs.md) that deals extra Bludgeoning damage when [Shillelagh](../../spells/level-0/shillelagh.md) is cast on it.
 
 Fashioned from the hard, unforgiving trunk of an oak, this club still retains the perfume of the forest.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp
@@ -62,25 +62,25 @@ Fashioned from the hard, unforgiving trunk of an oak, this club still retains th
 
 **The holder of this item gains:**
 
-- When [Shillelagh](https://bg3.wiki/wiki/Shillelagh) is cast on this weapon, it gains [Ironwood Harmony](https://bg3.wiki/wiki/Ironwood_Harmony).
+- When [Shillelagh](../../spells/level-0/shillelagh.md) is cast on this weapon, it gains [Ironwood Harmony](../../conditions/ironwood-harmony.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Ironwood Harmony
 
-**[Ironwood Harmony](https://bg3.wiki/wiki/Ironwood_Harmony)**
+**[Ironwood Harmony](../../conditions/ironwood-harmony.md)**
 
-- Deals an additional 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage while imbued with the druidic magic of [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)).
+- Deals an additional 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage while imbued with the druidic magic of [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)).
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 40 Y: 60: Carried by by the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 40 Y: 60: Carried by by the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound)
 
 ## Bugs
 

@@ -33,18 +33,18 @@ properties:
 
 # Rusty Heavy Crossbow
 
-**Rusty Heavy Crossbow** is a common variant of the [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows) family of weapons. It is a [martial ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Rusty Heavy Crossbow** is a common variant of the [Heavy Crossbows](../other/heavy-crossbows.md) family of weapons. It is a [martial ranged weapon](weapons.md) that's wielded with both hands.
 
 Try firing a bolt from this rust-encrusted stock, see if you keep all your fingers.
 
 ## Properties
 
-- **Damage**: 1d10 (1~10) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 (1~10) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)
+  - [Heavy Crossbows](../other/heavy-crossbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 18 m (60 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 6 gp
@@ -52,11 +52,11 @@ Try firing a bolt from this rust-encrusted stock, see if you keep all your finge
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Ranged)](../../features/actions/brace-ranged.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

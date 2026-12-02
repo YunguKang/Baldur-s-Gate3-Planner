@@ -43,20 +43,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Impaler is a very rare, inaccessible, moderately enchanted (+2) [Pike](https://bg3.wiki/wiki/Pikes) that deals additional damage to targets at full hp and grants temporary hp on kills.
+The Impaler is a very rare, inaccessible, moderately enchanted (+2) [Pike](../other/pikes.md) that deals additional damage to targets at full hp and grants temporary hp on kills.
 
 This impaling pole of enchanted steel was commissioned as part of a set by Strahd von Zarovich, who presented the weapons to his honour guard one cold morning.
 
 ## Properties
 
-- **Damage**: 1d10 + 2 (3~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 + 2 (3~12) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Pikes](https://bg3.wiki/wiki/Pikes)
+  - [Pikes](../other/pikes.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 480 gp
@@ -67,25 +67,25 @@ This impaling pole of enchanted steel was commissioned as part of a set by Strah
 
 **The holder of this item gains:**
 
-- **[Break the Unbroken](https://bg3.wiki/wiki/Break_the_Unbroken_(1d10))**: Deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) to targets that still have all their [hit points](https://bg3.wiki/wiki/Hit_Points).
+- **[Break the Unbroken](https://bg3.wiki/wiki/Break_the_Unbroken_(1d10))**: Deals an additional 1d10 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md).
 
 - **[Death Drinker](https://bg3.wiki/wiki/Death_Drinker)**: Gain 2d10 temporary hit points when landing a killing blow on an enemy with this weapon.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Bloodrender](https://bg3.wiki/wiki/Bloodrender) (Action)**: Deal additional damage equal to your proficiency bonus. On a successful hit, you gain [Bloodrender](https://bg3.wiki/wiki/Bloodrender_(Condition)) which lets you deal more damage at the cost of some hitpoints. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Bloodrender](../../features/actions/bloodrender.md) (Action)**: Deal additional damage equal to your proficiency bonus. On a successful hit, you gain [Bloodrender](https://bg3.wiki/wiki/Bloodrender_(Condition)) which lets you deal more damage at the cost of some hitpoints. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 

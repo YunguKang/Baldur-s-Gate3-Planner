@@ -43,21 +43,21 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-Hits with this weapon deal an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hits with this weapon deal an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 Flecks of volcanic glass gleam darkly from the head of this warhammer - obsidian eyes regarding the world with the narrow, spite-inflamed convictions of its azer wielder.
 
 ## Properties
 
-- **One-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d6 (1~6) [Fire](https://bg3.wiki/wiki/Fire)
+- **One-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d6 (1~6) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 0 gp
@@ -65,24 +65,24 @@ Flecks of volcanic glass gleam darkly from the head of this warhammer - obsidian
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Overheat](https://bg3.wiki/wiki/Overheat) (Bonus Action)**: Release a fraction of your inner fire. All nearby creatures take damage and start [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely_(Condition)).
+- **[Overheat](../../features/actions/overheat.md) (Bonus Action)**: Release a fraction of your inner fire. All nearby creatures take damage and start [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely_(Condition)).
 
 ## Where to find
 
-- Carried by [Azers](https://bg3.wiki/wiki/Azer)
+- Carried by [Azers](../../races/azer.md)
 
 ## Bugs
 
-- Although intended to be inaccessible to players, this weapon can be obtained by summoning an [Azer](https://bg3.wiki/wiki/Azer) with [Conjure Minor Elemental: Azer](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Azer), getting the Azer arrested, and then taking the confiscated weapon from the equipment chest in jail.
+- Although intended to be inaccessible to players, this weapon can be obtained by summoning an [Azer](../../races/azer.md) with [Conjure Minor Elemental: Azer](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Azer), getting the Azer arrested, and then taking the confiscated weapon from the equipment chest in jail.

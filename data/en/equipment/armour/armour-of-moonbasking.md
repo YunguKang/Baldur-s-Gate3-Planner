@@ -28,7 +28,7 @@ uids:
 
 # Armour of Moonbasking
 
-Armour of Moonbasking is a very rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that bestows Temporary Hit Points and Armour Class to its wielder when they Wild Shape.
+Armour of Moonbasking is a very rare [Light Armour](armour.md) that bestows Temporary Hit Points and Armour Class to its wielder when they Wild Shape.
 
 This armour was designed by lunar-obsessed Cuthbertina, a gnomish arcane smith who now lives peacefully on a mountain plateau with her magical forge.
 
@@ -36,10 +36,10 @@ This armour was designed by lunar-obsessed Cuthbertina, a gnomish arcane smith w
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Very rare
 - Weight: 4.5 kg (9 lb)
 - Price: 1400 gp
@@ -52,9 +52,9 @@ This armour was designed by lunar-obsessed Cuthbertina, a gnomish arcane smith w
 
 The wearer of this item gains:
 
-- **[Lunar Bestial Vitality](https://bg3.wiki/wiki/Lunar_Bestial_Vitality)**: You gain 22 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) after casting [Wild Shape](https://bg3.wiki/wiki/Wild_Shape). While those temporary hit points are active reduce all incoming damage by 1.
+- **[Lunar Bestial Vitality](../../features/passive/lunar-bestial-vitality.md)**: You gain 22 [temporary hit points](../../core-rules/hit-points.md) after casting [Wild Shape](../../features/actions/wild-shape.md). While those temporary hit points are active reduce all incoming damage by 1.
 
-- **[Lunar Bestial Fortitude](https://bg3.wiki/wiki/Lunar_Bestial_Fortitude)**: You have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class). You also have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells. This effect persists while using your druidic [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) ability.
+- **[Lunar Bestial Fortitude](../../features/passive/lunar-bestial-fortitude.md)**: You have a +2 bonus to [Armour Class](../../core-rules/armour-class.md). You also have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells. This effect persists while using your druidic [Wild Shape](../../features/actions/wild-shape.md) ability.
 
 ## Where to find
 
@@ -62,24 +62,24 @@ The wearer of this item gains:
 
 ## Notes
 
-- This armour is largely intended for a [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) and [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids. It is one of three light armours designed for specific druid subclasses, the others being [Armour of Landfall](https://bg3.wiki/wiki/Armour_of_Landfall) for [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) and [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper) for [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores).
+- This armour is largely intended for a [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) and [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids. It is one of three light armours designed for specific druid subclasses, the others being [Armour of Landfall](armour-of-landfall.md) for [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) and [Armour of the Sporekeeper](armour-of-the-sporekeeper.md) for [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores).
 
-*Notes included from [Lunar Bestial Vitality](https://bg3.wiki/wiki/Lunar_Bestial_Vitality):*
+*Notes included from [Lunar Bestial Vitality](../../features/passive/lunar-bestial-vitality.md):*
 
-- Circle of the Stars [Starry Form](https://bg3.wiki/wiki/Starry_Form) counts as [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) for the purposes of **Lunar Bestial Vitality**.
-- Speaking to a party member in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and then ending the conversation briefly undoes the transformation, thus causing the temporary hit points to be refreshed.
+- Circle of the Stars [Starry Form](../../features/passive/starry-form.md) counts as [Wild Shape](../../features/actions/wild-shape.md) for the purposes of **Lunar Bestial Vitality**.
+- Speaking to a party member in [Wild Shape](../../features/actions/wild-shape.md) and then ending the conversation briefly undoes the transformation, thus causing the temporary hit points to be refreshed.
 
-*Notes included from [Lunar Bestial Fortitude](https://bg3.wiki/wiki/Lunar_Bestial_Fortitude):*
+*Notes included from [Lunar Bestial Fortitude](../../features/passive/lunar-bestial-fortitude.md):*
 
-- Circle of the Stars [Starry Form](https://bg3.wiki/wiki/Starry_Form) counts as [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) for the purposes of **Lunar Bestial Fortitude**.
+- Circle of the Stars [Starry Form](../../features/passive/starry-form.md) counts as [Wild Shape](../../features/actions/wild-shape.md) for the purposes of **Lunar Bestial Fortitude**.
 
 ## Bugs
 
-*Bugs included from [Lunar Bestial Vitality](https://bg3.wiki/wiki/Lunar_Bestial_Vitality):*
+*Bugs included from [Lunar Bestial Vitality](../../features/passive/lunar-bestial-vitality.md):*
 
-- Switching Starry Forms with [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations), or dismissing a disguise from [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) while affected by a Starry Form, removes the temporary hit points from [Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality_(condition)). The AC and saving throw bonus from Lunar Protection remains.
+- Switching Starry Forms with [Twinkling Constellations](../../features/passive/twinkling-constellations.md), or dismissing a disguise from [Disguise Self](../../spells/level-1/disguise-self.md) while affected by a Starry Form, removes the temporary hit points from [Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality_(condition)). The AC and saving throw bonus from Lunar Protection remains.
 
-*Bugs included from [Lunar Bestial Fortitude](https://bg3.wiki/wiki/Lunar_Bestial_Fortitude):*
+*Bugs included from [Lunar Bestial Fortitude](../../features/passive/lunar-bestial-fortitude.md):*
 
 - [Lunar Protection](https://bg3.wiki/wiki/Lunar_Protection_(condition)) granted by **Lunar Bestial Fortitude** incorrectly states it provides a +1d4 bonus to Armour Class; it is a flat +2 bonus.
 - Lunar Protection persists on the character after unequipping Armour of Moonbasking while affected by Starry Form.

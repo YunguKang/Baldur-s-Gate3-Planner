@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Phasmid Cloak is a common [Cloak](https://bg3.wiki/wiki/Cloaks) that provides no bonuses to the wearer.
+Phasmid Cloak is a common [Cloak](cloaks.md) that provides no bonuses to the wearer.
 
 Zhentarim spies have been known to take on the aspect of the phasmid - an insect sometimes called the devil's darning needle - to blend into their surroundings.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp

@@ -20,13 +20,13 @@ uids:
 
 # Caustic Band
 
-Caustic Band is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer 2 Acid damage with weapon attacks.
+Caustic Band is an uncommon [Ring](../other/rings.md) that grants the wearer 2 Acid damage with weapon attacks.
 
 Adjusting this unassuming ring on your finger, you hear a faint sizzle, as of pressure being released.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon / Very rareHHonour
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp / 590 gpHHonour
@@ -36,14 +36,14 @@ Adjusting this unassuming ring on your finger, you hear a faint sizzle, as of pr
 
 The wearer of this item gains:
 
-- **[Malefic Excretion](https://bg3.wiki/wiki/Malefic_Excretion)**: Your weapon attacks also deal 2 [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Malefic Excretion](../../features/passive/malefic-excretion.md)**: Your weapon attacks also deal 2 [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: -55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
 
 ## Notes
 
-*Notes included from [Malefic Excretion](https://bg3.wiki/wiki/Malefic_Excretion):*
+*Notes included from [Malefic Excretion](../../features/passive/malefic-excretion.md):*
 
-- The extra damage from Malefic Excretion applies to all weapons proper: [melee](https://bg3.wiki/wiki/Main_Hand_Attack), [ranged](https://bg3.wiki/wiki/Ranged_Attack) and [Thrown](https://bg3.wiki/wiki/Thrown), but not [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike).
+- The extra damage from Malefic Excretion applies to all weapons proper: [melee](../../features/actions/main-hand-attack.md), [ranged](../../features/actions/ranged-attack.md) and [Thrown](../weapon-properties/thrown.md), but not [Unarmed Strike](../../features/actions/unarmed-strike.md).

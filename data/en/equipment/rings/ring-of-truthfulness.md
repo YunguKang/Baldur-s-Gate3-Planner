@@ -18,13 +18,13 @@ uids:
 
 # Ring of Truthfulness
 
-Ring of Truthfulness is a rare [ring](https://bg3.wiki/wiki/Rings) that grants its wearer [Advantage](https://bg3.wiki/wiki/Advantage) on [Insight](https://bg3.wiki/wiki/Insight) [Checks](https://bg3.wiki/wiki/Ability_check).
+Ring of Truthfulness is a rare [ring](../other/rings.md) that grants its wearer [Advantage](../../core-rules/advantage.md) on [Insight](../../core-rules/skills/insight.md) [Checks](../../core-rules/abilities.md).
 
 'Fib now, and forever hold your teeth.' - Folk saying
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -34,11 +34,11 @@ Ring of Truthfulness is a rare [ring](https://bg3.wiki/wiki/Rings) that grants i
 
 The wearer of this item gains:
 
-- **[Ring of Veracity](https://bg3.wiki/wiki/Ring_of_Veracity)**: You gain an [Advantage](https://bg3.wiki/wiki/Advantage) on [Insight Checks](https://bg3.wiki/wiki/Insight).
+- **[Ring of Veracity](../../features/passive/ring-of-veracity.md)**: You gain an [Advantage](../../core-rules/advantage.md) on [Insight Checks](../../core-rules/skills/insight.md).
 
 ## Where to find
 
-- [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) X: 44 Y: -38: Worn by the newborn [Mind Flayer](https://bg3.wiki/wiki/Mind_flayer_(windmill)) hiding in the basement
+- [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) X: 44 Y: -38: Worn by the newborn [Mind Flayer](../../creatures/mind-flayer-windmill.md) hiding in the basement
 
 ## Notes
 

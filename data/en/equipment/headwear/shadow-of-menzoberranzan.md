@@ -20,14 +20,14 @@ properties:
 
 # Shadow of Menzoberranzan
 
-The Shadow of Menzoberranzan is a rare [Helmet](https://bg3.wiki/wiki/Headwear) that allows the wearer to use [Shrouded in Shadow](https://bg3.wiki/wiki/Shrouded_in_Shadow) to become [Invisible](https://bg3.wiki/wiki/Invisible_(condition)).
+The Shadow of Menzoberranzan is a rare [Helmet](../other/headwear.md) that allows the wearer to use [Shrouded in Shadow](../../features/actions/shrouded-in-shadow.md) to become [Invisible](../../conditions/invisible.md).
 
 You sense the shadows that envelop this drowcraft cowl, eagerly awaiting to envelop you and shield you from view.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,12 +40,12 @@ You sense the shadows that envelop this drowcraft cowl, eagerly awaiting to enve
 
 The wearer of this item gains:
 
-- **[Shrouded in Shadow](https://bg3.wiki/wiki/Shrouded_in_Shadow) (Action)**: Become [Invisible](https://bg3.wiki/wiki/Invisible_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Shrouded in Shadow](../../features/actions/shrouded-in-shadow.md) (Action)**: Become [Invisible](../../conditions/invisible.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 52 Y: -70: On the ground next to Xargrim the [Pale Corpse](https://bg3.wiki/wiki/Xargrim), in the secret area unlocked by completing the quest [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 52 Y: -70: On the ground next to Xargrim the [Pale Corpse](https://bg3.wiki/wiki/Xargrim), in the secret area unlocked by completing the quest [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
 
 ## Notes
 
-- In D&D lore, [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) is an underground city built into a cavern in the [Underdark](https://bg3.wiki/wiki/Underdark), largely populated by [Drow](https://bg3.wiki/wiki/Drow) and known for complex political intrigues.
+- In D&D lore, [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) is an underground city built into a cavern in the [Underdark](../../locations/underdark.md), largely populated by [Drow](../../races/drow.md) and known for complex political intrigues.

@@ -18,14 +18,14 @@ uids:
 
 # Formidable Helmet
 
-A **Formidable Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Formidable Helmet** is a common [Helmet](../other/headwear.md).
 
 Hammered from an alloy of strong mountain metals.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -35,9 +35,9 @@ Hammered from an alloy of strong mountain metals.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -372 Y: -1671: on top of a rack inside the Armoury
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -372 Y: -1671: on top of a rack inside the Armoury
 - [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) X: -68 Y: -33: on the second floor, sitting on a shelf

@@ -19,14 +19,14 @@ uids:
 
 # Flawed Helldusk Helmet
 
-Flawed Helldusk Helmet is a rare [Helmet](https://bg3.wiki/wiki/Headwear) crafted from [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) that improves the wearer's saving throws against spells by 2.
+Flawed Helldusk Helmet is a rare [Helmet](../other/headwear.md) crafted from [Infernal Iron](../../items/other/infernal-iron.md) that improves the wearer's saving throws against spells by 2.
 
-'When I found [Carixim](https://bg3.wiki/wiki/Carixim), he turned to me, all those poor people's souls crammed into him like too many bees in a rotten hive, and he... He grinned at me. And he said: I been expecting you, boy.' - Overheard from the smith [Dammon](https://bg3.wiki/wiki/Dammon)
+'When I found [Carixim](https://bg3.wiki/wiki/Carixim), he turned to me, all those poor people's souls crammed into him like too many bees in a rotten hive, and he... He grinned at me. And he said: I been expecting you, boy.' - Overheard from the smith [Dammon](../../creatures/dammon.md)
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 1 kg (2 lb)
 - Price: 300 gp
@@ -36,15 +36,15 @@ Flawed Helldusk Helmet is a rare [Helmet](https://bg3.wiki/wiki/Headwear) crafte
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Magical Durability](https://bg3.wiki/wiki/Magical_Durability_(%2B2))**: The wielder has a +2 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+- **[Magical Durability](../../features/passive/magical-durability-plus-2.md)**: The wielder has a +2 bonus to [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Crafted by [Dammon](https://bg3.wiki/wiki/Dammon)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Crafted by [Dammon](../../creatures/dammon.md)
 
 ## Notes
 
-- The party must give [Dammon](https://bg3.wiki/wiki/Dammon) two pieces of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron). Upon obtaining the second piece, he crafts this item.
-- Asking Dammon to create [Flawed Helldusk Armour](https://bg3.wiki/wiki/Flawed_Helldusk_Armour), the Flawed Helldusk Helmet or [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves) requires a piece of Infernal Iron for each piece of equipment.
+- The party must give [Dammon](../../creatures/dammon.md) two pieces of [Infernal Iron](../../items/other/infernal-iron.md). Upon obtaining the second piece, he crafts this item.
+- Asking Dammon to create [Flawed Helldusk Armour](../armour/flawed-helldusk-armour.md), the Flawed Helldusk Helmet or [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves) requires a piece of Infernal Iron for each piece of equipment.

@@ -35,20 +35,20 @@ properties:
 
 # Pactbound Glaive
 
-A summoned weapon from [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade). It uses the wielder's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers), and its damage is magical.
+A summoned weapon from [Pact of the Blade](../../features/actions/pact-of-the-blade.md). It uses the wielder's [Charisma modifier](../../core-rules/abilities.md), and its damage is magical.
 
 A summonable glaive granted by a warlock's patron. Its surface crackles with interdimensional energy.
 
 ## Properties
 
-- **Damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Glaives](https://bg3.wiki/wiki/Glaives)
+  - [Glaives](../other/glaives.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 0 gp
@@ -56,20 +56,20 @@ A summonable glaive granted by a warlock's patron. Its surface crackles with int
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Pact Weapon
 
-**[Pact Weapon](https://bg3.wiki/wiki/Pact_Weapon)**
+**[Pact Weapon](../../conditions/pact-weapon.md)**
 
-- The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficiency) with it. The weapon's damage is magical.
-- The weapon uses the caster's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and damage rolls.
+- The warlock bound to this weapon is always [Proficient](../../core-rules/proficiency.md) with it. The weapon's damage is magical.
+- The weapon uses the caster's [Charisma modifier](../../core-rules/abilities.md) for [Attack Rolls](../../core-rules/attacks.md) and damage rolls.
 - Prevents the weapon from being dropped or otherwise disarmed.
 
 ## Where to find

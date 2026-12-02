@@ -17,13 +17,13 @@ uids:
 
 # Absolute Confidence Amulet
 
-The Absolute Confidence Amulet is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that grants the wearer a +1 bonus to [Performance](https://bg3.wiki/wiki/Performance) checks at the cost of -1 to [Intimidation](https://bg3.wiki/wiki/Intimidation) checks.
+The Absolute Confidence Amulet is an uncommon [Amulet](amulets.md) that grants the wearer a +1 bonus to [Performance](../../core-rules/skills/performance.md) checks at the cost of -1 to [Intimidation](../../core-rules/skills/intimidation.md) checks.
 
 The interlocked bronze links of this necklace tinkle softly every time you move.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 45 gp
@@ -33,15 +33,15 @@ The interlocked bronze links of this necklace tinkle softly every time you move.
 
 The wearer of this item gains:
 
-- [Performance](https://bg3.wiki/wiki/Performance) +1
-- [Intimidation](https://bg3.wiki/wiki/Intimidation) -1
+- [Performance](../../core-rules/skills/performance.md) +1
+- [Intimidation](../../core-rules/skills/intimidation.md) -1
 
 ## Where to find
 
-- [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms) X: 23 Y: 131: Reward by [Naaber](https://bg3.wiki/wiki/Naaber)
+- [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms) X: 23 Y: 131: Reward by [Naaber](https://bg3.wiki/wiki/Naaber)
 
 ## Notes
 
 - The party must initiate a conversation with him multiple times until all dialogue options are exhausted.
 - The amulet can alternatively be pickpocked from Naaber.
-- If this amulet is pickpocked from Naaber first, he rewards the party with the [Seemingly Gleaming Ring](https://bg3.wiki/wiki/Seemingly_Gleaming_Ring) instead.
+- If this amulet is pickpocked from Naaber first, he rewards the party with the [Seemingly Gleaming Ring](../rings/seemingly-gleaming-ring.md) instead.

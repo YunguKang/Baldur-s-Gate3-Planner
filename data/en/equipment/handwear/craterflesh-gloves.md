@@ -24,13 +24,13 @@ uids:
 
 # Craterflesh Gloves
 
-Craterflesh Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that deal additional Force damage on a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Craterflesh Gloves are a rare pair of [Gloves](../other/handwear.md) that deal additional Force damage on a [Critical Hit](../../core-rules/critical-hit.md).
 
 Indents on the fingertips of these gloves are ringed with tiny meteorites, lined in a shimmering purple light rather than the rich red of astral flame.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 290 gp
@@ -40,9 +40,9 @@ Indents on the fingertips of these gloves are ringed with tiny meteorites, lined
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds)**: Whenever you score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), deal an additional 1d6 [Force](https://bg3.wiki/wiki/Force)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- **[Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds)**: Whenever you score a [Critical Hit](../../core-rules/critical-hit.md), deal an additional 1d6 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Where to find
 
@@ -50,17 +50,17 @@ The wearer of this item gains:
 
 ## Notes
 
-- The player character can only *purchase* the Craterflesh Gloves from the Echo of Abazigal if they accept becoming an [Unholy Assassin](https://bg3.wiki/wiki/Bhaal#Unholy_Assassins) of [Bhaal](https://bg3.wiki/wiki/Bhaal). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
+- The player character can only *purchase* the Craterflesh Gloves from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
 
 *Notes included from [Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds):*
 
-- Craterous Wounds is one of few [DRS](https://bg3.wiki/wiki/Damage_mechanics) that still works in Honour mode.
+- Craterous Wounds is one of few [DRS](../../core-rules/damage-mechanics.md) that still works in Honour mode.
 
 ## Bugs
 
 *Bugs included from [Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds):*
 
-- Craterous Wounds actually deals an additional 2d6 [Force](https://bg3.wiki/wiki/Force) damage, as the damage is doubled due to being a [critical hit](https://bg3.wiki/wiki/Critical_hit).
+- Craterous Wounds actually deals an additional 2d6 [Force](../../core-rules/damage-types/force.md) damage, as the damage is doubled due to being a [critical hit](../../core-rules/critical-hit.md).
   - When damage is added to a spell or unarmed attack, it is not listed as Craterous Wounds in the combat log.
-- [Throw](https://bg3.wiki/wiki/Throw) with a weapon with the [Thrown](https://bg3.wiki/wiki/Thrown) property activates Craterous Wounds an additional time.
-  - [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver) or [Throwing: Lightning Damage](https://bg3.wiki/wiki/Throwing:_Lightning_Damage) activates Craterous Wounds an additional time. When combined, it results in Craterous Wounds activating three times on a critical hit Throw attack.
+- [Throw](../../features/actions/throw.md) with a weapon with the [Thrown](../weapon-properties/thrown.md) property activates Craterous Wounds an additional time.
+  - [Elemental Cleaver](../../features/actions/elemental-cleaver.md) or [Throwing: Lightning Damage](../../features/passive/throwing-lightning-damage.md) activates Craterous Wounds an additional time. When combined, it results in Craterous Wounds activating three times on a critical hit Throw attack.

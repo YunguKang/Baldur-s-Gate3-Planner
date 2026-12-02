@@ -19,13 +19,13 @@ properties:
 
 # Tarnished Charm
 
-The Tarnished Charm is an uncommon [amulet](https://bg3.wiki/wiki/Amulets) that reduces the [DC](https://bg3.wiki/wiki/DC) of the wearer's [death saving throws](https://bg3.wiki/wiki/Death_Saving_Throw).
+The Tarnished Charm is an uncommon [amulet](amulets.md) that reduces the [DC](../../core-rules/dice-rolls.md) of the wearer's [death saving throws](../../core-rules/death-saving-throw.md).
 
 A menacing cackle emanates from this twisted charm. It whispers to bite, to maim, to kill...
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -38,18 +38,18 @@ A menacing cackle emanates from this twisted charm. It whispers to bite, to maim
 
 The wearer of this item gains:
 
-- **[Fey Life](https://bg3.wiki/wiki/Fey_Life)**: Makes it easier for the wearer to succeed on [death saving throws](https://bg3.wiki/wiki/Death_Saving_Throw).
+- **[Fey Life](../../features/passive/fey-life.md)**: Makes it easier for the wearer to succeed on [death saving throws](../../core-rules/death-saving-throw.md).
 
 ## Where to find
 
-- [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) X: -58 Y: 263: Carried by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
-- [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) X: -412 Y: 577: Carried by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), if it hadn't been looted already
-- [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) X: -2329 Y: -95: Carried by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), if it hadn't been looted already
+- [Riverside Teahouse](../../locations/sunlit-wetlands.md) X: -58 Y: 263: Carried by [Auntie Ethel](../../creatures/auntie-ethel.md)
+- [Overgrown Tunnel](../../locations/overgrown-tunnel.md) X: -412 Y: 577: Carried by [Auntie Ethel](../../creatures/auntie-ethel.md), if it hadn't been looted already
+- [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) X: -2329 Y: -95: Carried by [Auntie Ethel](../../creatures/auntie-ethel.md), if it hadn't been looted already
 
 ## Notes
 
-- If a party member casts [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) while this amulet is still on her corpse, her responses to questions are much more lively and vicious than normal.
+- If a party member casts [Speak with Dead](../../spells/level-3/speak-with-dead.md) on [Auntie Ethel](../../creatures/auntie-ethel.md) while this amulet is still on her corpse, her responses to questions are much more lively and vicious than normal.
 
-*Notes included from [Fey Life](https://bg3.wiki/wiki/Fey_Life):*
+*Notes included from [Fey Life](../../features/passive/fey-life.md):*
 
-- Fey Life lowers the [DC](https://bg3.wiki/wiki/DC) of [death saving throws](https://bg3.wiki/wiki/Death_Saving_Throw) for the wearer from 10 to 5.
+- Fey Life lowers the [DC](../../core-rules/dice-rolls.md) of [death saving throws](../../core-rules/death-saving-throw.md) for the wearer from 10 to 5.

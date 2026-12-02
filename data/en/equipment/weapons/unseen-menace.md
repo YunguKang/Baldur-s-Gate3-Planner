@@ -36,20 +36,20 @@ properties:
 
 # Unseen Menace
 
-Unseen Menace is a rare **+ 1** [Pike](https://bg3.wiki/wiki/Pikes) which increases [critical hit](https://bg3.wiki/wiki/Critical_Hit) chance and grants [Advantage](https://bg3.wiki/wiki/Advantage) as long as the wielder keeps connecting hits.
+Unseen Menace is a rare **+ 1** [Pike](../other/pikes.md) which increases [critical hit](../../core-rules/critical-hit.md) chance and grants [Advantage](../../core-rules/advantage.md) as long as the wielder keeps connecting hits.
 
 Yes, but what exactly is hitting you?
 
 ## Properties
 
-- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Pikes](https://bg3.wiki/wiki/Pikes)
+  - [Pikes](../other/pikes.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 190 gp / 310 gpHHonour
@@ -59,26 +59,26 @@ Yes, but what exactly is hitting you?
 
 **The holder of this item gains:**
 
-- **[Invisible Weapon](https://bg3.wiki/wiki/Invisible_Weapon)**: This weapon is [Invisible](https://bg3.wiki/wiki/Invisible_Weapon_(condition)) while equipped. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It loses this property for 2 rounds on a missed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll). The weapon also scores a [critical hit](https://bg3.wiki/wiki/Critical_hit) when rolling a 19.
+- **[Invisible Weapon](../../features/passive/invisible-weapon.md)**: This weapon is [Invisible](../../conditions/invisible-weapon-condition.md) while equipped. It has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It loses this property for 2 rounds on a missed [Attack Roll](../../core-rules/attacks.md). The weapon also scores a [critical hit](../../core-rules/critical-hit.md) when rolling a 19.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 
-*Notes included from [Invisible Weapon](https://bg3.wiki/wiki/Invisible_Weapon):*
+*Notes included from [Invisible Weapon](../../features/passive/invisible-weapon.md):*
 
 - Prior to [Patch #6](https://baldursgate3.game/news/patch-6-now-live_108), this feature did not actually prevent disarming.
-- Although not explicitly stated, as is with most other [critical threshold reducing items](https://bg3.wiki/wiki/Critical_hit#Reducing_critical_threshold), the critical hit reduction from Unseen Menace stacks with all other sources of increased critical hit range.
-- This passive is not applied when the weapon is [Thrown](https://bg3.wiki/wiki/Throw). Consequently, a miss when the weapon is thrown does not render it visible.
+- Although not explicitly stated, as is with most other [critical threshold reducing items](../../core-rules/critical-hit.md), the critical hit reduction from Unseen Menace stacks with all other sources of increased critical hit range.
+- This passive is not applied when the weapon is [Thrown](../../features/actions/throw.md). Consequently, a miss when the weapon is thrown does not render it visible.

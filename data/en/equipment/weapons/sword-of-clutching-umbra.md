@@ -39,20 +39,20 @@ properties:
 
 # Sword of Clutching Umbra
 
-Sword of Clutching Umbra is a rare, lightly enchanted (+1) [Shortsword](https://bg3.wiki/wiki/Shortswords) that grants the wielder the unique weapon action [Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow).
+Sword of Clutching Umbra is a rare, lightly enchanted (+1) [Shortsword](../other/shortswords.md) that grants the wielder the unique weapon action [Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md).
 
 Fingers of Shadow seem to beckon from the dark edge of the blade.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 190 gp
@@ -60,26 +60,26 @@ Fingers of Shadow seem to beckon from the dark edge of the blade.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow) (Action)**: Strike an enemy, adding your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to the damage. Moreover, if the attack hits, it deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage. This attack doesn't break concealment. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md) (Action)**: Strike an enemy, adding your [proficiency bonus](../../core-rules/proficiency.md) to the damage. Moreover, if the attack hits, it deals an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md)[DRS](../../core-rules/damage-mechanics.md) damage. This attack doesn't break concealment. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md)
 
 ## Notes
 
-*Notes included from [Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow):*
+*Notes included from [Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md):*
 
-- "Not breaking concealment" means that the attacker can remain [Hidden](https://bg3.wiki/wiki/Hide) after performing the attack, though it still ends [Invisibility](https://bg3.wiki/wiki/Invisible).
+- "Not breaking concealment" means that the attacker can remain [Hidden](../../features/actions/hide.md) after performing the attack, though it still ends [Invisibility](../../conditions/invisible.md).
   - A solo character can use this attack while hidden without entering combat. This lets them get two attacks off before their opponent is aware of them, making it an excellent candidate for use in assassinating isolated NPCs.
 - The psychic damage of Shadowsoaked blow works as DRS even in honor mode.

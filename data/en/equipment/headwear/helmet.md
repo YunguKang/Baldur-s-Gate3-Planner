@@ -21,14 +21,14 @@ uids:
 
 # Helmet
 
-A **Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Helmet** is a common [Helmet](../other/headwear.md).
 
 Any padding that once lined this helmet has long since worn away.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -38,7 +38,7 @@ Any padding that once lined this helmet has long since worn away.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
@@ -47,14 +47,14 @@ The wearer of this item gains:
 
 # Variant
 
-A **Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Helmet** is a common [Helmet](../other/headwear.md).
 
 Eaten by time, this rusted helmet once bore a prominent sigil. Alas, it's long since faded to nothing.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -64,4 +64,4 @@ Eaten by time, this rusted helmet once bore a prominent sigil. Alas, it's long s
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1

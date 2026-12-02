@@ -38,20 +38,20 @@ properties:
 
 # Hellfire Engine Crossbow
 
-> Not to be confused with [Hellfire Hand Crossbow](https://bg3.wiki/wiki/Hellfire_Hand_Crossbow)
+> Not to be confused with [Hellfire Hand Crossbow](hellfire-hand-crossbow.md)
 
-Hellfire Engine Crossbow is a very rare +2 [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbows). It grants the [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow) spell and can pull targets with the [Reposition Malefactor](https://bg3.wiki/wiki/Reposition_Malefactor) weapon action.
+Hellfire Engine Crossbow is a very rare +2 [Heavy Crossbow](../other/heavy-crossbows.md). It grants the [Lightning Arrow](../../spells/level-3/lightning-arrow.md) spell and can pull targets with the [Reposition Malefactor](../../features/actions/reposition-malefactor.md) weapon action.
 
 'Trundling, mashing, mincing, crushing, grinding, blasting, biting! Hear their peeling thunder, their roaring flames, their clicking, whirring, metallic melody, and know that the hellfire engines of [Avernus](https://bg3.wiki/wiki/Avernus) are on the move!' - Edict in [Elturel](https://bg3.wiki/wiki/Elturel)
 
 ## Properties
 
-- **Damage**: 1d10 + 2 (3~12) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 + 2 (3~12) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)
+  - [Heavy Crossbows](../other/heavy-crossbows.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 18 m (60 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 960 gp
@@ -61,43 +61,43 @@ Hellfire Engine Crossbow is a very rare +2 [Heavy Crossbow](https://bg3.wiki/wik
 
 **The holder of this item gains:**
 
-- **[Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Lightning Arrow](../../spells/level-3/lightning-arrow.md) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Ranged)](../../features/actions/brace-ranged.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Reposition Malefactor](https://bg3.wiki/wiki/Reposition_Malefactor) (Action)**: Pulls the creature 9 m (30 ft) closer to you.
+- **[Reposition Malefactor](../../features/actions/reposition-malefactor.md) (Action)**: Pulls the creature 9 m (30 ft) closer to you.
 
 ## Where to find
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry): Created by [combining](https://bg3.wiki/wiki/Combining) the following components at the workbench located at X: -325 Y: -134, by the stairway on the main floor in the Security Office:
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md): Created by [combining](../../core-rules/combining.md) the following components at the workbench located at X: -325 Y: -134, by the stairway on the main floor in the Security Office:
   - [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint) - on a desk at X: -333 Y: -157 on the main floor of the Steel Watch Foundry
   - [Targeting Module](https://bg3.wiki/wiki/Targeting_Module) - on a table at X: -307 Y: -157, next to the plaque labeled "Watcher Targeting Module" on the main floor of the Steel Watch Foundry
   - [Steel Watcher Arm](https://bg3.wiki/wiki/Steel_Watcher_Arm) - on a table at X: -280 Y: -165, next to the plaque labeled "Steel Watcher Arm Unit" on the main floor of the Steel Watch Foundry
 
 ## Notes
 
-*Notes included from [Reposition Malefactor](https://bg3.wiki/wiki/Reposition_Malefactor):*
+*Notes included from [Reposition Malefactor](../../features/actions/reposition-malefactor.md):*
 
-- Reposition Malefactor does not use an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) to determine if it hits. As a consequence, it does not qualify for [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+- Reposition Malefactor does not use an [Attack Roll](../../core-rules/attacks.md) to determine if it hits. As a consequence, it does not qualify for [Extra Attack](../../features/passive/extra-attack.md).
 - Unlike most weapon actions, Reposition Malefactor does not have a cooldown.
 
 ## Bugs
 
-*Bugs included from [Reposition Malefactor](https://bg3.wiki/wiki/Reposition_Malefactor):*
+*Bugs included from [Reposition Malefactor](../../features/actions/reposition-malefactor.md):*
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
   - [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy_(Condition))
   - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
-  - [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
-  - [Sharpshooter: All In](https://bg3.wiki/wiki/Sharpshooter:_All_In)
-  - [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow)
+  - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
+  - [Sharpshooter: All In](../../features/passive/sharpshooter-all-in.md)
+  - [Titanstring Bow](titanstring-bow.md)

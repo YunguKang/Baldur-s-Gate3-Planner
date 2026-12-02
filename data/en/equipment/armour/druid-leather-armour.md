@@ -25,7 +25,7 @@ uids:
 
 # Druid Leather Armour
 
-**Druid Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+**Druid Leather Armour** is a common [Light Armour](armour.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -33,10 +33,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -46,11 +46,11 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Druids](https://bg3.wiki/wiki/Druid)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Druids](../../classes/druid.md)
 
 # Variant
 
-**Druid Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour) unique to [Halsin](https://bg3.wiki/wiki/Halsin)
+**Druid Leather Armour** is a common [Light Armour](armour.md) unique to [Halsin](../../creatures/halsin.md)
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -58,10 +58,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -69,4 +69,4 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- Worn by [Halsin](https://bg3.wiki/wiki/Halsin)
+- Worn by [Halsin](../../creatures/halsin.md)

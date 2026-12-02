@@ -22,16 +22,16 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Oathbreaker Knight Armour** is a set of [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour), worn by the Oathbreaker Knight.
+**Oathbreaker Knight Armour** is a set of [Heavy Armour](armour.md), worn by the Oathbreaker Knight.
 
 ## Properties
 
 19
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 20 kg (40 lb)
 - Price: 3200 gp
@@ -41,8 +41,8 @@ uids:
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Notes
 
-- This armour is visually similar to the armor worn by [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight), but the Oathbreaker's is a visual override on [Plate Armour](https://bg3.wiki/wiki/Plate_Armour) whereas this armor is based on [Plate Armour +1](https://bg3.wiki/wiki/Plate_Armour_%2B1). There are also slight visual differences (for example, in the belt).
+- This armour is visually similar to the armor worn by [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), but the Oathbreaker's is a visual override on [Plate Armour](plate-armour.md) whereas this armor is based on [Plate Armour +1](plate-armour-plus-1.md). There are also slight visual differences (for example, in the belt).

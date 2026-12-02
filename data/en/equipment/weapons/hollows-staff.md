@@ -38,20 +38,20 @@ properties:
 
 # Hollow's Staff
 
-Hollow's Staff is a rare +1 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) which makes it difficult for enemies to resist the wielder's spells, and grants the wielder the [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar) spell.
+Hollow's Staff is a rare +1 [Quarterstaff](../other/quarterstaves.md) which makes it difficult for enemies to resist the wielder's spells, and grants the wielder the [Arms of Hadar](../../spells/level-1/arms-of-hadar.md) spell.
 
 This staff was wielded by Thibault Hollow, a supremely talented necromancer notable for his overwhelming fear of zombies. Many was the time when his dread lair would echo with a high-pitched shriek when one of them surprised him in a corridor, or when he was taking a bath.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d4 (1~4) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d4 (1~4) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -61,39 +61,39 @@ This staff was wielded by Thibault Hollow, a supremely talented necromancer nota
 
 **The holder of this item gains:**
 
-- **[Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Arms of Hadar](../../spells/level-1/arms-of-hadar.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Heightened Necromancy](https://bg3.wiki/wiki/Heightened_Necromancy)**: Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
+- **[Heightened Necromancy](../../features/passive/heightened-necromancy.md)**: Creatures have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against your [necromancy spells](../../lists/necromancy.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -82 Y: -33: Carried by [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -82 Y: -33: Carried by [Lucretious](https://bg3.wiki/wiki/Lucretious)
 
 ## Notes
 
-- Relevant Necromancy spells for Heightened Necromancy include [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead), [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness), [Blindness](https://bg3.wiki/wiki/Blindness), [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse), [Blight](https://bg3.wiki/wiki/Blight), [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death), [Eyebite](https://bg3.wiki/wiki/Eyebite), and [Harm](https://bg3.wiki/wiki/Harm).
+- Relevant Necromancy spells for Heightened Necromancy include [Toll the Dead](../../spells/level-0/toll-the-dead.md), [Ray of Sickness](../../spells/level-1/ray-of-sickness.md), [Blindness](../../spells/level-2/blindness.md), [Bestow Curse](../../spells/level-3/bestow-curse.md), [Blight](../../spells/level-4/blight.md), [Circle of Death](../../spells/level-6/circle-of-death.md), [Eyebite](../../spells/level-6/eyebite.md), and [Harm](../../spells/level-6/harm.md).
 
-*Notes included from [Heightened Necromancy](https://bg3.wiki/wiki/Heightened_Necromancy):*
+*Notes included from [Heightened Necromancy](../../features/passive/heightened-necromancy.md):*
 
 - Any Necromancy spell that has a saving throw benefits from Heightened Necromancy. These are:
-  - [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew)
-  - [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-  - [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-  - [Blindness](https://bg3.wiki/wiki/Blindness)
-  - [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel%27s_Ray_of_Sickness)
-  - [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)
-  - [Paralyzing Ray](https://bg3.wiki/wiki/Paralyzing_Ray)
-  - [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear)
-  - [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray)
-  - [Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness)
-  - [Blight](https://bg3.wiki/wiki/Blight)
-  - [Dethrone](https://bg3.wiki/wiki/Dethrone)
-  - [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death)
-  - [Eyebite](https://bg3.wiki/wiki/Eyebite)
-  - [Harm](https://bg3.wiki/wiki/Harm)
+  - [Bursting Sinew](../../spells/level-0/bursting-sinew.md)
+  - [Toll the Dead](../../spells/level-0/toll-the-dead.md)
+  - [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
+  - [Blindness](../../spells/level-2/blindness.md)
+  - [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel's_Ray_of_Sickness)
+  - [Bestow Curse](../../spells/level-3/bestow-curse.md)
+  - [Paralyzing Ray](../../spells/level-3/paralyzing-ray.md)
+  - [Ray of Fear](../../spells/level-3/ray-of-fear.md)
+  - [Wounding Ray](../../spells/level-3/wounding-ray.md)
+  - [Beckoning Darkness](../../spells/level-4/beckoning-darkness.md)
+  - [Blight](../../spells/level-4/blight.md)
+  - [Dethrone](../../spells/level-5/dethrone.md)
+  - [Circle of Death](../../spells/level-6/circle-of-death.md)
+  - [Eyebite](../../spells/level-6/eyebite.md)
+  - [Harm](../../spells/level-6/harm.md)

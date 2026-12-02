@@ -21,13 +21,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Lofty Sorcerer's Amulet is a very rare inaccessible [Amulet](https://bg3.wiki/wiki/Amulets) that grants the wearer an additional sorcery point.
+Lofty Sorcerer's Amulet is a very rare inaccessible [Amulet](amulets.md) that grants the wearer an additional sorcery point.
 
 Chiselled into the back of the amulet with great care: "sorcery > wizardry".
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 330 gp

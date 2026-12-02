@@ -38,21 +38,21 @@ properties:
 
 # Shortsword of First Blood
 
-The Shortsword of First Blood is an uncommon [Shortsword](https://bg3.wiki/wiki/Shortswords). It deals more damage to enemies who have not been injured yet.
+The Shortsword of First Blood is an uncommon [Shortsword](../other/shortswords.md). It deals more damage to enemies who have not been injured yet.
 
 A golden blade, exquisitely made and astonishingly sharp.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -63,22 +63,22 @@ A golden blade, exquisitely made and astonishingly sharp.
 
 **The holder of this item gains:**
 
-- **[Break the Unbroken](https://bg3.wiki/wiki/Break_the_Unbroken)**: Deals an additional 1d8 [Piercing](https://bg3.wiki/wiki/Piercing) to targets that still have all their [hit points](https://bg3.wiki/wiki/Hit_Points).
+- **[Break the Unbroken](../../features/passive/break-the-unbroken.md)**: Deals an additional 1d8 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 73 Y: -187: On the corpse of an executed [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome), at the entrance of the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), if approaching from the Myconid Colony
+- [Underdark](../../locations/underdark.md) X: 73 Y: -187: On the corpse of an executed [Deep Gnome](../../races/gnome.md), at the entrance of the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), if approaching from the Myconid Colony
 
 ## Notes
 
-*Notes included from [Break the Unbroken](https://bg3.wiki/wiki/Break_the_Unbroken):*
+*Notes included from [Break the Unbroken](../../features/passive/break-the-unbroken.md):*
 
 - The additional damage is only added to attacks made by the Shortsword of First Blood.

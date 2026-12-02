@@ -20,13 +20,13 @@ uids:
 
 # Amulet of Restoration
 
-Amulet of Restoration is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Healing Word](https://bg3.wiki/wiki/Healing_Word) and [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) once per Long Rest.
+Amulet of Restoration is a rare [Amulet](amulets.md) that allows the wearer to cast [Healing Word](../../spells/level-1/healing-word.md) and [Mass Healing Word](../../spells/level-3/mass-healing-word.md) once per Long Rest.
 
 The gemstone centrepiece of the amulet was long ago mottled and dyed by the tears of a martyr.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 160 gp / 210 gpHHonour
@@ -36,11 +36,11 @@ The gemstone centrepiece of the amulet was long ago mottled and dyed by the tear
 
 The wearer of this item gains:
 
-- **[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Healing Word](../../spells/level-1/healing-word.md) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) (Bonus Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Mass Healing Word](../../spells/level-3/mass-healing-word.md) (Bonus Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: -55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -85 Y: -185: In a chest titled 'Private Stash', in the eastern room down the very first flight of stairs
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
+- [The Counting House](../../locations/the-counting-house.md) X: -85 Y: -185: In a chest titled 'Private Stash', in the eastern room down the very first flight of stairs

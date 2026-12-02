@@ -20,13 +20,13 @@ properties:
 
 # Ring of Mind-Shielding
 
-The Ring of Mind-Shielding is a rare [Ring](https://bg3.wiki/wiki/Rings) that gives advantage on saving throws against being Charmed.
+The Ring of Mind-Shielding is a rare [Ring](../other/rings.md) that gives advantage on saving throws against being Charmed.
 
 This ring is forged from a smooth, alien metal, capped with eyes of emerald that watch the world unblinking.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,14 +39,14 @@ This ring is forged from a smooth, alien metal, capped with eyes of emerald that
 
 The wearer of this item gains:
 
-- **[Shelter](https://bg3.wiki/wiki/Shelter)**: You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)).
+- **[Shelter](../../features/passive/shelter.md)**: You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Charmed](../../conditions/charmed.md).
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 144 Y: 29: Offered by [Omeluum](https://bg3.wiki/wiki/Omeluum) upon completion of the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Offered by [Omeluum](../../creatures/omeluum.md) upon completion of the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 
-- Although offered by Omeluum, it does not do so for free. The player character must [persuade](https://bg3.wiki/wiki/Persuasion) or [intimidate](https://bg3.wiki/wiki/Intimidation) it, or pay for it; either with gold or by trading a story or information about the [Nautiloid](https://bg3.wiki/wiki/Nautiloid). It is also possible to pickpocket the ring, once it becomes available.
-- This ring was originally called the *Ring of Psionic Protection* in [Early Access](https://bg3.wiki/wiki/Early_Access). It blocked the use of [Illithid powers](https://bg3.wiki/wiki/Illithid_powers) for the wearer.
+- Although offered by Omeluum, it does not do so for free. The player character must [persuade](../../core-rules/skills/persuasion.md) or [intimidate](../../core-rules/skills/intimidation.md) it, or pay for it; either with gold or by trading a story or information about the [Nautiloid](../../locations/nautiloid.md). It is also possible to pickpocket the ring, once it becomes available.
+- This ring was originally called the *Ring of Psionic Protection* in [Early Access](../../meta/early-access.md). It blocked the use of [Illithid powers](../../features/illithid-powers/illithid-powers.md) for the wearer.
 - This ring is particularly useful in Act One as it grants advantage on the saving throws against the [Luring Song](https://bg3.wiki/wiki/Luring_Song) of the [Harpies](https://bg3.wiki/wiki/Harpy_(creature)).

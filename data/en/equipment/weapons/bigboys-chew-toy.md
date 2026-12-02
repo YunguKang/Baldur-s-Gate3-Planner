@@ -36,19 +36,19 @@ properties:
 
 # Bigboy's Chew Toy
 
-Bigboy's Chew Toy is a rare +1 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that grants its wielder the ability to cast [Enlarge](https://bg3.wiki/wiki/Enlarge) on themselves once per Long Rest.
+Bigboy's Chew Toy is a rare +1 [Quarterstaff](../other/quarterstaves.md) that grants its wielder the ability to cast [Enlarge](../../spells/level-2/enlarge.md) on themselves once per Long Rest.
 
 Often mistaken for a relic of the wizard [Bigby's](https://forgottenrealms.fandom.com/wiki/Bigby) creation, this staff was, ironically, made as a bite stick for Bigby's dog, Bigboy.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -58,18 +58,18 @@ Often mistaken for a relic of the wizard [Bigby's](https://forgottenrealms.fando
 
 **The holder of this item gains:**
 
-- **[Whossa Large Fellow?](https://bg3.wiki/wiki/Whossa_Large_Fellow%3F) (Action)**: Grow in size to become stronger. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Whossa Large Fellow?](../../spells/level-2/whossa-large-fellow.md) (Action)**: Grow in size to become stronger. (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)

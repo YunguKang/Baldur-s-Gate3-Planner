@@ -50,22 +50,22 @@ properties:
 
 # Longsword
 
-> For the equipment type, see [Longswords](https://bg3.wiki/wiki/Longswords).
+> For the equipment type, see [Longswords](../other/longswords.md).
 
-**Longsword** is a mundane, nonmagical variant of the [Longswords](https://bg3.wiki/wiki/Longswords) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Longsword** is a mundane, nonmagical variant of the [Longswords](../other/longswords.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 A common sword, passed between hands both fresh and battle-scarred.
 
 ## Properties
 
-- **One-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 40 gp
@@ -73,34 +73,34 @@ A common sword, passed between hands both fresh and battle-scarred.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Fighters](https://bg3.wiki/wiki/Fighter)
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Fighters](../../classes/fighter.md)
 
 # Variant
 
-**Longsword** is a mundane, nonmagical variant of the [Longswords](https://bg3.wiki/wiki/Longswords) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Longsword** is a mundane, nonmagical variant of the [Longswords](../other/longswords.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 A common sword, passed between hands both fresh and battle-scarred.
 
 ## Properties
 
-- **One-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 40 gp
@@ -108,14 +108,14 @@ A common sword, passed between hands both fresh and battle-scarred.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar): Found scattered around skeletons in Gauntlet and the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md): Found scattered around skeletons in Gauntlet and the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)

@@ -17,13 +17,13 @@ uids:
 
 # 'Magic' Ring
 
-'Magic' Ring is a common [Ring](https://bg3.wiki/wiki/Rings) which can be sold or bartered with.
+'Magic' Ring is a common [Ring](../other/rings.md) which can be sold or bartered with.
 
 The runes encircling this ring appear to have been scratched into the metal with a rock.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 3 gp
@@ -31,11 +31,11 @@ The runes encircling this ring appear to have been scratched into the metal with
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 246 Y: 553: Received from [Mattis](https://bg3.wiki/wiki/Mattis) at his stall
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Received from [Mattis](https://bg3.wiki/wiki/Mattis) at his stall
 
 ## Notes
 
 Stealing the ring from Mattis before talking to him grants the following inspiration:
 
-- [Made You Look](https://bg3.wiki/wiki/Entertainer#Made_You_Look) ([Entertainer](https://bg3.wiki/wiki/Entertainer) backgrounds)
-- [Artful Dodger](https://bg3.wiki/wiki/Urchin#Artful_Dodger) ([Urchin](https://bg3.wiki/wiki/Urchin) backgrounds)
+- [Made You Look](../../backgrounds/entertainer.md) ([Entertainer](../../backgrounds/entertainer.md) backgrounds)
+- [Artful Dodger](../../backgrounds/urchin.md) ([Urchin](../../backgrounds/urchin.md) backgrounds)

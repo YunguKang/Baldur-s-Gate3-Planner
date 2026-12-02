@@ -23,7 +23,7 @@ uids:
 
 # Elegant Studded Leather
 
-Elegant Studded Leather is a very rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) which provides bonuses to [initiative](https://bg3.wiki/wiki/Initiative), [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks, and grants access to the [Shield](https://bg3.wiki/wiki/Shield_(spell)) spell.*[See: Bugs]*
+Elegant Studded Leather is a very rare [Light Armour](armour.md) which provides bonuses to [initiative](../../core-rules/initiative.md), [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks, and grants access to the [Shield](../../spells/level-1/shield-spell.md) spell.*[See: Bugs]*
 
 After she returned from her confinement at the hands of the demon prince [Graz'zt](https://forgottenrealms.fandom.com/wiki/Graz%27zt), the Goddess of prosperity, [Waukeen](https://forgottenrealms.fandom.com/wiki/Waukeen), appointed a champion, who donned this studded leather and took up arms against those who had schismed and corrupted her church in the interim.
 
@@ -31,10 +31,10 @@ After she returned from her confinement at the hands of the demon prince [Graz'z
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Very rare
 - Weight: 5.85 kg (11.7 lb)
 - Price: 2000 gp
@@ -46,19 +46,19 @@ After she returned from her confinement at the hands of the demon prince [Graz'z
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth checks](https://bg3.wiki/wiki/Stealth).
+- [Advantage](../../core-rules/advantage.md) on [Stealth checks](../../core-rules/skills/stealth.md).
 
-- **[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Shield](../../spells/level-1/shield-spell.md) (Reaction)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Ambusher](https://bg3.wiki/wiki/Ambusher_(%2B2))**: Gain a +2 bonus to [Initiative Rolls](https://bg3.wiki/wiki/Initiative).
+- **[Ambusher](../../features/passive/ambusher-plus-2.md)**: Gain a +2 bonus to [Initiative Rolls](../../core-rules/initiative.md).
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -686 Y: 874: in the [High Security Vault nº9](https://bg3.wiki/wiki/The_Counting_House#High_security_vaults)
+- [The Counting House](../../locations/the-counting-house.md) X: -686 Y: 874: in the [High Security Vault nº9](../../locations/the-counting-house.md)
 
 ## Notes
 
-- A key for the vault can be obtained by completing [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath%27s_Gold).
+- A key for the vault can be obtained by completing [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold).
 
 ## Bugs
 

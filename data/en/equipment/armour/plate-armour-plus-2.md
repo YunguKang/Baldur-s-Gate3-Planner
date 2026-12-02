@@ -21,16 +21,16 @@ uids:
 
 # Plate Armour +2
 
-Plate Armour +2 is a rare [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces damage from Piercing, Bludgeoning and Slashing sources by 2.
+Plate Armour +2 is a rare [Heavy Armour](armour.md) that reduces damage from Piercing, Bludgeoning and Slashing sources by 2.
 
 ## Properties
 
 20
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 20 kg (40 lb)
@@ -41,9 +41,9 @@ Plate Armour +2 is a rare [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armo
 
 The wearer of this item gains:
 
-- **[Exceptional Plate](https://bg3.wiki/wiki/Exceptional_Plate)**: You take 2 less damage from [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing) and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) sources.
+- **[Exceptional Plate](../../features/passive/exceptional-plate.md)**: You take 2 less damage from [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md) and [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) sources.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

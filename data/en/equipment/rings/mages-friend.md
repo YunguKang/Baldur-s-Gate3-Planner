@@ -20,13 +20,13 @@ properties:
 
 # Mage's Friend
 
-Mage's Friend is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that improves the wearer's knowledge of [Arcana](https://bg3.wiki/wiki/Arcana) and [Religion](https://bg3.wiki/wiki/Religion).
+Mage's Friend is an uncommon [Ring](../other/rings.md) that improves the wearer's knowledge of [Arcana](../../core-rules/skills/arcana.md) and [Religion](../../core-rules/skills/religion.md).
 
 Though carefully stowed away in a bedside chest, this ring is covered in dust and cobwebs.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,8 +39,8 @@ Though carefully stowed away in a bedside chest, this ring is covered in dust an
 
 The wearer of this item gains:
 
-- [Arcana](https://bg3.wiki/wiki/Arcana) +1
-- [Religion](https://bg3.wiki/wiki/Religion) +1
+- [Arcana](../../core-rules/skills/arcana.md) +1
+- [Religion](../../core-rules/skills/religion.md) +1
 
 ## Where to find
 

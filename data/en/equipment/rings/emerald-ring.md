@@ -21,13 +21,13 @@ uids:
 
 # Emerald Ring
 
-An **Emerald Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+An **Emerald Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Imported in bulk from [Calimshan](https://forgottenrealms.fandom.com/wiki/Calimshan), the gemstone set in this ring is roughly finished and marred with visible flaws.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -39,13 +39,13 @@ Imported in bulk from [Calimshan](https://forgottenrealms.fandom.com/wiki/Calims
 
 # Variant
 
-An **Emerald Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+An **Emerald Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Imported in bulk from Calimshan, the gemstone set in this ring is roughly finished and marred with visible flaws.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp

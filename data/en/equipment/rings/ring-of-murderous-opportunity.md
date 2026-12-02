@@ -21,13 +21,13 @@ uids:
 
 # Ring of Murderous Opportunity
 
-The **Ring of Murderous Opportunity** is a unique [Ring](https://bg3.wiki/wiki/Rings).
+The **Ring of Murderous Opportunity** is a unique [Ring](../other/rings.md).
 
 Formless, unsettling dread fills any normal folk that don this ring - the transpositional magic thrumming within wishes to be used by only one specific scion of murder.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -36,7 +36,7 @@ Formless, unsettling dread fills any normal folk that don this ring - the transp
 
 ## Where to find
 
-- [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) X: 859 Y: -22: Carried by [Orin](https://bg3.wiki/wiki/Orin)
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 859 Y: -22: Carried by [Orin](../../creatures/orin.md)
 
 ## Notes
 

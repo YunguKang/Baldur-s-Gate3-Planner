@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Sandthief's Ring is an inaccessible uncommon [Ring](https://bg3.wiki/wiki/Rings) that allows the wearer to cast the [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Sandthief's Ring is an inaccessible uncommon [Ring](../other/rings.md) that allows the wearer to cast the [Invisibility](../../spells/level-2/invisibility-spell.md) spell once per [Long Rest](../../core-rules/resting.md).
 
 Multiple amethysts fresh off the boat from [Chult](https://forgottenrealms.fandom.com/wiki/Chult) line this ring's band.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -38,7 +38,7 @@ Multiple amethysts fresh off the boat from [Chult](https://forgottenrealms.fando
 
 The wearer of this item gains:
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) (Action + Level 2 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Invisibility](../../spells/level-2/invisibility-spell.md) (Action + Level 2 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Notes
 

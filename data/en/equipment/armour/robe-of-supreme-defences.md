@@ -19,7 +19,7 @@ uids:
 
 # Robe of Supreme Defences
 
-The Robe of Supreme Defences is a very rare piece of [Clothing](https://bg3.wiki/wiki/Clothing). It adds the wearer's [Spellcasting Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) to their [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) while concentrating on a spell.
+The Robe of Supreme Defences is a very rare piece of [Clothing](clothing.md). It adds the wearer's [Spellcasting Modifier](../../spells/spells.md) to their [Saving Throws](../../core-rules/saving-throws.md) while concentrating on a spell.
 
 Long ago, the young wizard [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby) noticed his friend [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) spending a lot of time with his robe. One of nature's pranksters, Bigby sent his dog, Bigboy, to savage the garment. The ensuing struggle between canine and nude wizard was brutal, and eventually led to Tenser designing more durable robes like this one.
 
@@ -27,9 +27,9 @@ Long ago, the young wizard [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Very rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 1600 gp
@@ -39,12 +39,12 @@ Long ago, the young wizard [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby
 
 The wearer of this item gains:
 
-- **[Exquisite Focus](https://bg3.wiki/wiki/Exquisite_Focus)**: While [concentrating](https://bg3.wiki/wiki/Concentration), you add your [Spellcasting Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) to your [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and gain a +1 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- **[Exquisite Focus](../../features/passive/exquisite-focus.md)**: While [concentrating](../../core-rules/concentration.md), you add your [Spellcasting Modifier](../../spells/spells.md) to your [Saving Throws](../../core-rules/saving-throws.md) and gain a +1 bonus to your [Armour Class](../../core-rules/armour-class.md).
 
 ## Where to find
 
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
 
 ## Notes
 
-- This Robe is part of Ferg Drogher's special stock, which requires a [Persuasion](https://bg3.wiki/wiki/Persuasion) check to be accessed. He does not sell any items (including this one) if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is nearby, unless she killed [The Nightsong](https://bg3.wiki/wiki/Aylin) earlier in [Act Two](https://bg3.wiki/wiki/Act_Two), in which case no persuasion check is needed.
+- This Robe is part of Ferg Drogher's special stock, which requires a [Persuasion](../../core-rules/skills/persuasion.md) check to be accessed. He does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md), in which case no persuasion check is needed.

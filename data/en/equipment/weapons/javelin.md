@@ -36,22 +36,22 @@ properties:
 
 # Javelin
 
-> For the equipment type, see [Javelins](https://bg3.wiki/wiki/Javelins).
+> For the equipment type, see [Javelins](../other/javelins.md).
 
-**Javelin** is a mundane, nonmagical variant of the [Javelins](https://bg3.wiki/wiki/Javelins) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Javelin** is a mundane, nonmagical variant of the [Javelins](../other/javelins.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 A rusted fishing harpoon, repurposed as a weapon.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Javelins](https://bg3.wiki/wiki/Javelins)
+  - [Javelins](../other/javelins.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -59,10 +59,10 @@ A rusted fishing harpoon, repurposed as a weapon.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Paladins](https://bg3.wiki/wiki/Paladin) - 2x
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Paladins](../../classes/paladin.md) - 2x

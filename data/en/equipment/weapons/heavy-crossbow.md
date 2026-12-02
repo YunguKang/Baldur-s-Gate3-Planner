@@ -34,21 +34,21 @@ properties:
 
 # Heavy Crossbow
 
-> For the equipment type, see [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows).
+> For the equipment type, see [Heavy Crossbows](../other/heavy-crossbows.md).
 
-**Heavy Crossbow** is a mundane, nonmagical variant of the [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows) family of weapons. It is a [martial ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Heavy Crossbow** is a mundane, nonmagical variant of the [Heavy Crossbows](../other/heavy-crossbows.md) family of weapons. It is a [martial ranged weapon](weapons.md) that's wielded with both hands.
 
 A standard-issue crossbow, used by many guardsmen.
 
 ## Properties
 
-- **Damage**: 1d10 (1~10) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 (1~10) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)
+  - [Heavy Crossbows](../other/heavy-crossbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 65 gp
@@ -56,8 +56,8 @@ A standard-issue crossbow, used by many guardsmen.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Ranged)](../../features/actions/brace-ranged.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)

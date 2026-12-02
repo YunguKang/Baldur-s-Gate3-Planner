@@ -38,21 +38,21 @@ properties:
 
 # Jagged Spear
 
-Jagged Spear is an uncommon [Spear](https://bg3.wiki/wiki/Spears) that allows the wielder to possibly give their targets [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Jagged Spear is an uncommon [Spear](../other/spears.md) that allows the wielder to possibly give their targets [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 The blade of this spear is blackened and melted, leaving a cruel, rugged edge.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Spears](https://bg3.wiki/wiki/Spears)
+  - [Spears](../other/spears.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
@@ -63,22 +63,22 @@ The blade of this spear is blackened and melted, leaving a cruel, rugged edge.
 
 **The holder of this item gains:**
 
-- **[Torturous Edges](https://bg3.wiki/wiki/Torturous_Edges)**: Tortured creatures may receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Torturous Edges](../../features/passive/torturous-edges.md)**: Tortured creatures may receive [Disadvantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 334 Y: -37: On the ground near Torturer Spike, east of the Sanctum entrance
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 334 Y: -37: On the ground near Torturer Spike, east of the Sanctum entrance
 
 ## Notes
 
-*Notes included from [Torturous Edges](https://bg3.wiki/wiki/Torturous_Edges):*
+*Notes included from [Torturous Edges](../../features/passive/torturous-edges.md):*
 
-- Many [Beast](https://bg3.wiki/wiki/Beast) and [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type creatures have low Charisma, making them less likely to succeed a saving throw against Torturous Edges.
-- The [Charisma](https://bg3.wiki/wiki/Charisma) saving throw for Torturous Edges is not shown in the combat log.
-- The [Tortured](https://bg3.wiki/wiki/Tortured_(condition)) condition has a similar effect to [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)), but fewer foes are immune to it.
+- Many [Beast](../../creatures/beast.md) and [Monstrosity](../../creatures/monstrosity.md) type creatures have low Charisma, making them less likely to succeed a saving throw against Torturous Edges.
+- The [Charisma](../../core-rules/abilities/charisma.md) saving throw for Torturous Edges is not shown in the combat log.
+- The [Tortured](https://bg3.wiki/wiki/Tortured_(condition)) condition has a similar effect to [Bleeding](../../conditions/bleeding.md), but fewer foes are immune to it.

@@ -37,20 +37,20 @@ properties:
 
 # Pactbound Sickle
 
-A weapon summoned by [Hexblades](https://bg3.wiki/wiki/Hexblade) with the [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade). It uses the wielder's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers), and its damage is magical.
+A weapon summoned by [Hexblades](../../classes/subclasses/the-hexblade.md) with the [Pact of the Blade](../../features/actions/pact-of-the-blade.md). It uses the wielder's [Charisma modifier](../../core-rules/abilities.md), and its damage is magical.
 
 A summonable sickle granted by a warlock's patron. Its surface crackles with interdimensional energy.
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Sickles](https://bg3.wiki/wiki/Sickles)
+  - [Sickles](../other/sickles.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 0 gp
@@ -58,27 +58,27 @@ A summonable sickle granted by a warlock's patron. Its surface crackles with int
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Hexed Weapon
 
-**[Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon)**
+**[Hexed Weapon](../../conditions/hexed-weapon.md)**
 
-- The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficient) with it.
-- The weapon's damage is magical and uses the warlock's [Charisma](https://bg3.wiki/wiki/Charisma) modifier.
-- When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) will be applied to the target.
+- The warlock bound to this weapon is always [Proficient](../../core-rules/proficiency.md) with it.
+- The weapon's damage is magical and uses the warlock's [Charisma](../../core-rules/abilities/charisma.md) modifier.
+- When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](../../conditions/hexblades-curse-condition.md) will be applied to the target.
 
 ## Where to find
 
-- Summoned by a [Hexblade](https://bg3.wiki/wiki/Hexblade) with [Pact of the Blade: Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle)
+- Summoned by a [Hexblade](../../classes/subclasses/the-hexblade.md) with [Pact of the Blade: Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle)
 
 ## Notes
 
-- This pact weapon option is exclusive to [Hexblades](https://bg3.wiki/wiki/Hexblade). Warlocks of other subclasses with [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade) cannot summon this weapon.
+- This pact weapon option is exclusive to [Hexblades](../../classes/subclasses/the-hexblade.md). Warlocks of other subclasses with [Pact of the Blade](../../features/actions/pact-of-the-blade.md) cannot summon this weapon.
 
 ## Bugs
 
-- This sickle deals 1d8 [Slashing](https://bg3.wiki/wiki/Slashing), twice as much damage as a normal sickle's 1d4 [Slashing](https://bg3.wiki/wiki/Slashing).
-- This summoned weapon includes a hidden boost which provides proficiency for its weapon type, redundant with the innate [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon) it receives. Thus, when this weapon is equipped on a character, the character is able to wield another weapon of this type with full proficiency in both hands.
+- This sickle deals 1d8 [Slashing](../../core-rules/damage-types/slashing.md), twice as much damage as a normal sickle's 1d4 [Slashing](../../core-rules/damage-types/slashing.md).
+- This summoned weapon includes a hidden boost which provides proficiency for its weapon type, redundant with the innate [Hexed Weapon](../../conditions/hexed-weapon.md) it receives. Thus, when this weapon is equipped on a character, the character is able to wield another weapon of this type with full proficiency in both hands.

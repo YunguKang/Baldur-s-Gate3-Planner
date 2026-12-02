@@ -20,13 +20,13 @@ uids:
 
 # Periapt of Wound Closure
 
-Periapt of Wound Closure is a rare [Amulet](https://bg3.wiki/wiki/Amulets). Its wearer is automatically stabilised if [Downed](https://bg3.wiki/wiki/Downed) at the start of their turn and the maximum the amount of hit points are restored to them when they receive healing.
+Periapt of Wound Closure is a rare [Amulet](amulets.md). Its wearer is automatically stabilised if [Downed](../../conditions/downed.md) at the start of their turn and the maximum the amount of hit points are restored to them when they receive healing.
 
 Sometimes the best thing you can do for your friends is to stop bleeding and give them a chance to sort everything out.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp / 410 gpHHonour
@@ -36,16 +36,16 @@ Sometimes the best thing you can do for your friends is to stop bleeding and giv
 
 The wearer of this item gains:
 
-- **[Wound Closure](https://bg3.wiki/wiki/Wound_Closure)**: When [Downed](https://bg3.wiki/wiki/Downed_(condition)), automatically stabilise at the start of the turn.
+- **[Wound Closure](../../features/passive/wound-closure.md)**: When [Downed](../../conditions/downed.md), automatically stabilise at the start of the turn.
 
-- **[Potent Healing](https://bg3.wiki/wiki/Potent_Healing)**: Whenever you are healed, you restore the maximum number of possible [hit points](https://bg3.wiki/wiki/Hit_points).
+- **[Potent Healing](../../features/passive/potent-healing.md)**: Whenever you are healed, you restore the maximum number of possible [hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](https://bg3.wiki/wiki/Esther), north-east of the Trielta Crags waypoint
+- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint
 
 ## Notes
 
-*Notes included from [Potent Healing](https://bg3.wiki/wiki/Potent_Healing):*
+*Notes included from [Potent Healing](../../features/passive/potent-healing.md):*
 
-- Potent Healing only maximizes [Hit Points](https://bg3.wiki/wiki/Hit_Points) restored *to* the wearer. There is no change to healing done *by* the wearer of the amulet to other creatures.
+- Potent Healing only maximizes [Hit Points](../../core-rules/hit-points.md) restored *to* the wearer. There is no change to healing done *by* the wearer of the amulet to other creatures.

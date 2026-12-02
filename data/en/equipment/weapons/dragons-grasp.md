@@ -38,21 +38,21 @@ properties:
 
 # Dragon's Grasp
 
-Dragon's Grasp is an uncommon [Handaxe](https://bg3.wiki/wiki/Handaxes) that deals extra Slashing damage to [Burning](https://bg3.wiki/wiki/Burning_(condition)) targets.
+Dragon's Grasp is an uncommon [Handaxe](../other/handaxes.md) that deals extra Slashing damage to [Burning](../../conditions/burning.md) targets.
 
 Somehow, this axe perpetually feels warm to the touch.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Handaxes](https://bg3.wiki/wiki/Handaxes)
+  - [Handaxes](../other/handaxes.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -63,14 +63,14 @@ Somehow, this axe perpetually feels warm to the touch.
 
 **The holder of this item gains:**
 
-- **[Burned Alive](https://bg3.wiki/wiki/Burned_Alive)**: Deals an additional 1d4 [Weapon](https://bg3.wiki/wiki/Weapon) damage to [Burning](https://bg3.wiki/wiki/Burning_(condition)) targets.
+- **[Burned Alive](../../features/passive/burned-alive.md)**: Deals an additional 1d4 [Weapon](weapons.md) damage to [Burning](../../conditions/burning.md) targets.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue

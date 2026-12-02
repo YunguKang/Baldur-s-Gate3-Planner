@@ -20,7 +20,7 @@ uids:
 
 # Armour of Agility
 
-The **Armour of Agility** is a very rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that doesn't limit your AC's Dexterity bonus, and boosts all of the user's [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) by 2.
+The **Armour of Agility** is a very rare [Medium Armour](armour.md) that doesn't limit your AC's Dexterity bonus, and boosts all of the user's [Saving Throws](../../core-rules/saving-throws.md) by 2.
 
 Layered sheets of smelted, shaped, and smithed steel have been etched with a sweetly luminous gold. Its outward appearance is heavy. And yet it's so light when you lift it, like lifting a bag of shrunken dead leaves.
 
@@ -28,10 +28,10 @@ Layered sheets of smelted, shaped, and smithed steel have been etched with a swe
 
 17
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Very rare
 - Weight: 12 kg (24 lb)
 - Price: 2900 gp
@@ -41,17 +41,17 @@ Layered sheets of smelted, shaped, and smithed steel have been etched with a swe
 
 The wearer of this item gains:
 
-- [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +2.
+- [Saving Throws](../../core-rules/saving-throws.md) +2.
 
-- **[Exotic Material](https://bg3.wiki/wiki/Exotic_Material)**: Add your full Dexterity [Modifier](https://bg3.wiki/wiki/Ability_Modifier) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class). Additionally, this armour does not impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Stealth [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Exotic Material](../../features/passive/exotic-material.md)**: Add your full Dexterity [Modifier](../../core-rules/abilities.md) to your [Armour Class](../../core-rules/armour-class.md). Additionally, this armour does not impose [Disadvantage](../../core-rules/advantage.md) on Stealth [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) X: -41 Y: -71: Sold by [Gloomy Fentonson](https://bg3.wiki/wiki/Gloomy_Fentonson), near the [Lower City Central Wall](https://bg3.wiki/wiki/Lower_City#Waypoints) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) X: -41 Y: -71: Sold by [Gloomy Fentonson](https://bg3.wiki/wiki/Gloomy_Fentonson), near the [Lower City Central Wall](../../locations/lower-city.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
 
 ## Bugs
 
-*Bugs included from [Exotic Material](https://bg3.wiki/wiki/Exotic_Material):*
+*Bugs included from [Exotic Material](../../features/passive/exotic-material.md):*
 
-- Exotic Material does not work if [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
-- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass) does not work with [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master).
+- Exotic Material does not work if [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
+- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](sharpened-snare-cuirass.md) does not work with [Medium Armour Master](../../features/passive/medium-armour-master.md).

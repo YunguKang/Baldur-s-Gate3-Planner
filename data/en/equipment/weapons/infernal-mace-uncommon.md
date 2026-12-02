@@ -36,16 +36,16 @@ properties:
 
 # Infernal Mace (Uncommon)
 
-[Infernal Mace](https://bg3.wiki/wiki/Infernal_Mace) is an uncommion +1 [Mace](https://bg3.wiki/wiki/Maces) that deals an extra 3 Poison damage and possibly [Poisons](https://bg3.wiki/wiki/Poisoned_(condition)) the target on a hit.
+[Infernal Mace](infernal-mace.md) is an uncommion +1 [Mace](../other/maces.md) that deals an extra 3 Poison damage and possibly [Poisons](../../conditions/poisoned.md) the target on a hit.
 
 Precise infernal runes are woven into this weapon's filigree, implying a creator well-versed in hellish arcana.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 3 [Poison](https://bg3.wiki/wiki/Poison)
+- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 3 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
@@ -58,25 +58,25 @@ Precise infernal runes are woven into this weapon's filigree, implying a creator
 
 **The holder of this item gains:**
 
-- **[Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon)**: On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
+- **[Infernal Weapon](../../features/passive/infernal-weapon.md)**: On a hit, this weapon deals an additional 3 [Poison](../../core-rules/damage-types/poison.md) damage and can possibly [Poison](../../conditions/poisoned.md) its target.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks): Carried by Black Gauntlets of Bane [Uva](https://bg3.wiki/wiki/Uva) as well as [Fists of Bane](https://bg3.wiki/wiki/Fist_of_Bane) [Hyrriet](https://bg3.wiki/wiki/Hyrriet), and [Volgu Drak](https://bg3.wiki/wiki/Volgu_Drak)
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress): Carried by Black Gauntlets of Bane [Aischa](https://bg3.wiki/wiki/Aischa), [Greyward](https://bg3.wiki/wiki/Greyward), [Ignur](https://bg3.wiki/wiki/Ignur), and [Mohlen](https://bg3.wiki/wiki/Mohlen)
+- [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks): Carried by Black Gauntlets of Bane [Uva](https://bg3.wiki/wiki/Uva) as well as [Fists of Bane](https://bg3.wiki/wiki/Fist_of_Bane) [Hyrriet](https://bg3.wiki/wiki/Hyrriet), and [Volgu Drak](https://bg3.wiki/wiki/Volgu_Drak)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by Black Gauntlets of Bane [Aischa](https://bg3.wiki/wiki/Aischa), [Greyward](https://bg3.wiki/wiki/Greyward), [Ignur](https://bg3.wiki/wiki/Ignur), and [Mohlen](https://bg3.wiki/wiki/Mohlen)
 
 ## Notes
 
-- This mace [Poisons](https://bg3.wiki/wiki/Poisoned) targets on hit if a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) is failed. The save for this effect is not shown in the combat log.
+- This mace [Poisons](../../conditions/poisoned.md) targets on hit if a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) is failed. The save for this effect is not shown in the combat log.
 
 ## Bugs
 
-*Bugs included from [Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon):*
+*Bugs included from [Infernal Weapon](../../features/passive/infernal-weapon.md):*
 
-- The roll for the [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) saving throw is not shown in the combat log for either a successful or failed save. Because it has a low [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), this can give the impression that the poison effect does not work at all.
+- The roll for the [Poisoned](../../conditions/poisoned.md) saving throw is not shown in the combat log for either a successful or failed save. Because it has a low [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), this can give the impression that the poison effect does not work at all.

@@ -26,15 +26,15 @@ uids:
 
 # Brass Locket
 
-> Not to be confused with [Brass Locket (Common)](https://bg3.wiki/wiki/Brass_Locket_(Common))
+> Not to be confused with [Brass Locket (Common)](brass-locket-common.md)
 
-Brass Locket is an [Amulet](https://bg3.wiki/wiki/Amulets) and a [Story Item](https://bg3.wiki/wiki/Story_Item).
+Brass Locket is an [Amulet](amulets.md) and a [Story Item](https://bg3.wiki/wiki/Story_Item).
 
 Instead of a picture, a folded piece of paper is trapped inside. It reads, 'To Barth, You can do more than you realise. Love always, Mum'.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -46,9 +46,9 @@ Instead of a picture, a folded piece of paper is trapped inside. It reads, 'To B
 
 ## Where to find
 
-- In a chest inside the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- In a chest inside the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) in the [Druid Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
 - This item can also be looted from the corpse of [Barth](https://bg3.wiki/wiki/Barth) if he dies outside the grove.
-- It features in [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket); after the quest is finished its only nominal value is for [trading](https://bg3.wiki/wiki/Traders).[*verify*]
+- It features in [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket); after the quest is finished its only nominal value is for [trading](../../core-rules/traders.md).[*verify*]

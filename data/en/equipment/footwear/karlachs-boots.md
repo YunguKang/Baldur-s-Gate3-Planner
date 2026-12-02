@@ -20,13 +20,13 @@ uids:
 
 # Karlach's Boots
 
-**Karlach's Boots** is the default [Boots](https://bg3.wiki/wiki/Boots) for [Karlach](https://bg3.wiki/wiki/Karlach).
+**Karlach's Boots** is the default [Boots](../other/footwear.md) for [Karlach](../../creatures/karlach.md).
 
 Warmed by occasionally wiggling infernal toes.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 5 gp
@@ -34,4 +34,4 @@ Warmed by occasionally wiggling infernal toes.
 
 ## Where to find
 
-- Worn by [Karlach](https://bg3.wiki/wiki/Karlach)
+- Worn by [Karlach](../../creatures/karlach.md)

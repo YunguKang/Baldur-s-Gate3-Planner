@@ -21,46 +21,46 @@ properties:
 
 # Greatclubs
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• Greatclubs<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• Greatclubs<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Greatclubs are a type of two-handed simple melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most greatclubs, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Greatclub](https://bg3.wiki/wiki/Greatclub). Further down below, you can find a list of all greatclubs in the game.
+Greatclubs are a type of two-handed simple melee [weapon](../weapons/weapons.md). The following are some base attributes common to most greatclubs, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Greatclub](../weapons/greatclub.md). Further down below, you can find a list of all greatclubs in the game.
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Melee: 1.5 m (5 ft)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Tenacity](https://bg3.wiki/wiki/Tenacity) (Reaction)**: When you miss a melee attack, you deal [Strength](https://bg3.wiki/wiki/Strength) [Modifier](https://bg3.wiki/wiki/Modifier) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage (minimum of 1) anyway.
+- **[Tenacity](../../features/passive/tenacity.md) (Reaction)**: When you miss a melee attack, you deal [Strength](../../core-rules/abilities/strength.md) [Modifier](../../core-rules/abilities.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage (minimum of 1) anyway.
 
 ## List of greatclubs
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Greatclub](https://bg3.wiki/wiki/Greatclub) |  | 1d8 | Bludgeoning | 4.5 kg<br>9 lb | 16 |  |
-| [Argument Solver](https://bg3.wiki/wiki/Argument_Solver) | +1 | 1d8 + 1 | Bludgeoning | 4.5 kg<br>9 lb | 65 | [Poison Mist](https://bg3.wiki/wiki/Poison_Mist) (Action) On a hit, deal extra [Poison](https://bg3.wiki/wiki/Poison) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) and surround the target in a [noxious cloud](https://bg3.wiki/wiki/Poison_Cloud) that possibly [Poisons](https://bg3.wiki/wiki/Poisoned_(Condition)) those within it. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1) | +1 | 1d8 + 1 | Bludgeoning | 4.5 kg<br>9 lb | 40 |  |
-| [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard) | +1 | 1d8 + 1 | Bludgeoning | 4.5 kg<br>9 lb | 190 | [Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage)While you are [Drunk](https://bg3.wiki/wiki/Drunk_(condition)), you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself. |
-| [Rat Bat](https://bg3.wiki/wiki/Rat_Bat) | +1 | 1d8 + 1<br>1d6 | Bludgeoning<br>Piercing | 4.5 kg<br>9 lb | 190 | [Rat Catcher](https://bg3.wiki/wiki/Rat_Catcher)[Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [beasts](https://bg3.wiki/wiki/List_of_Creature_Types#Beast) have [Advantage](https://bg3.wiki/wiki/Advantage). |
+| [Greatclub](../weapons/greatclub.md) |  | 1d8 | Bludgeoning | 4.5 kg<br>9 lb | 16 |  |
+| [Argument Solver](../weapons/argument-solver.md) | +1 | 1d8 + 1 | Bludgeoning | 4.5 kg<br>9 lb | 65 | [Poison Mist](../../features/actions/poison-mist.md) (Action) On a hit, deal extra [Poison](../../core-rules/damage-types/poison.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md) and surround the target in a [noxious cloud](../../core-rules/surfaces/poison-cloud.md) that possibly [Poisons](../../conditions/poisoned.md) those within it. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Greatclub +1](../weapons/greatclub-plus-1.md) | +1 | 1d8 + 1 | Bludgeoning | 4.5 kg<br>9 lb | 40 |  |
+| [Punch-Drunk Bastard](../weapons/punch-drunk-bastard.md) | +1 | 1d8 + 1 | Bludgeoning | 4.5 kg<br>9 lb | 190 | [Tippler's Rage](../../features/passive/tipplers-rage.md)While you are [Drunk](../../conditions/drunk.md), you have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself. |
+| [Rat Bat](../weapons/rat-bat.md) | +1 | 1d8 + 1<br>1d6 | Bludgeoning<br>Piercing | 4.5 kg<br>9 lb | 190 | [Rat Catcher](../../features/passive/rat-catcher.md)[Attack Rolls](../../core-rules/attacks.md) against [beasts](../../lists/list-of-creature-types.md) have [Advantage](../../core-rules/advantage.md). |
 
 ## Legacy content
 
-- [Gnarled Tree Branch](https://bg3.wiki/wiki/Gnarled_Tree_Branch) - *unusable*
-- [Greatclub](https://bg3.wiki/wiki/Greatclub) - *unusable*
-- [Greatclub +2](https://bg3.wiki/wiki/Greatclub_%2B2) - *unobtainable*
-- [Heavy Spiked Club](https://bg3.wiki/wiki/Heavy_Spiked_Club) - *unusable*
+- [Gnarled Tree Branch](../weapons/gnarled-tree-branch.md) - *unusable*
+- [Greatclub](../weapons/greatclub.md) - *unusable*
+- [Greatclub +2](../weapons/greatclub-plus-2.md) - *unobtainable*
+- [Heavy Spiked Club](../weapons/heavy-spiked-club.md) - *unusable*

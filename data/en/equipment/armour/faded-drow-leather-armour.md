@@ -18,7 +18,7 @@ uids:
 
 # Faded Drow Leather Armour
 
-**Faded Drow Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+**Faded Drow Leather Armour** is a common [Light Armour](armour.md).
 
 The sun's harsh light has dulled this armour's dark lustre.
 
@@ -26,10 +26,10 @@ The sun's harsh light has dulled this armour's dark lustre.
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 5.85 kg (11.7 lb)
 - Price: 130 gp
@@ -37,10 +37,10 @@ The sun's harsh light has dulled this armour's dark lustre.
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -71 Y: 592: On the [Dead Drow Raider](https://bg3.wiki/wiki/Sszaryn) in the courtyard
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -71 Y: 592: On the [Dead Drow Raider](https://bg3.wiki/wiki/Sszaryn) in the courtyard
 
 ## Notes
 
-- Succeeding in identifying the armour awards the [The Spider's Gift](https://bg3.wiki/wiki/Guild_Artisan#The_Spider's_Gift) inspirational event to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Succeeding in identifying the armour awards the [The Spider's Gift](../../backgrounds/guild-artisan.md) inspirational event to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
 
-- The party must include a character who has +5 to [History](https://bg3.wiki/wiki/History) or higher, or one belonging to any [Underdark](https://bg3.wiki/wiki/Underdark) race ([Drow](https://bg3.wiki/wiki/Drow), [Duergar](https://bg3.wiki/wiki/Duergar), or [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome)), at the moment when the armour is picked up. This includes [hirelings](https://bg3.wiki/wiki/Hirelings) belonging to these races.
+- The party must include a character who has +5 to [History](../../core-rules/skills/history.md) or higher, or one belonging to any [Underdark](../../locations/underdark.md) race ([Drow](../../races/drow.md), [Duergar](../../races/dwarf.md), or [Deep Gnome](../../races/gnome.md)), at the moment when the armour is picked up. This includes [hirelings](../../core-rules/hirelings.md) belonging to these races.

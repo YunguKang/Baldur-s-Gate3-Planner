@@ -20,13 +20,13 @@ properties:
 
 # Ring of Colour Spray
 
-Ring of Colour Spray is an uncommon [Ring](https://bg3.wiki/wiki/Rings) which allows the wearer to cast [Colour Spray](https://bg3.wiki/wiki/Colour_Spray) once per short rest.
+Ring of Colour Spray is an uncommon [Ring](../other/rings.md) which allows the wearer to cast [Colour Spray](../../spells/level-1/colour-spray.md) once per short rest.
 
 When the light hits it just so, the centre jewel shimmers with every colour of the rainbow.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,7 +39,7 @@ When the light hits it just so, the centre jewel shimmers with every colour of t
 
 The wearer of this item gains:
 
-- **[Colour Spray](https://bg3.wiki/wiki/Colour_Spray) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Colour Spray](../../spells/level-1/colour-spray.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

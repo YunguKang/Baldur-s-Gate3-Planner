@@ -24,13 +24,13 @@ uids:
 
 # Leather Boots
 
-**Leather Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Leather Boots** are a common pair of [Boots](../other/footwear.md).
 
 These boots are well-maintained and clean, though their soles are thin from wear.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 15 gp
@@ -38,17 +38,17 @@ These boots are well-maintained and clean, though their soles are thin from wear
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting boots for [Bards](https://bg3.wiki/wiki/Bard), [Clerics](https://bg3.wiki/wiki/Cleric), [Fighters](https://bg3.wiki/wiki/Fighter), [Paladins](https://bg3.wiki/wiki/Paladin), [Rangers](https://bg3.wiki/wiki/Ranger) and [Rogues](https://bg3.wiki/wiki/Rogue)
+- [Nautiloid](../../locations/nautiloid.md): Starting boots for [Bards](../../classes/bard.md), [Clerics](../../classes/cleric.md), [Fighters](../../classes/fighter.md), [Paladins](../../classes/paladin.md), [Rangers](../../classes/ranger.md) and [Rogues](../../classes/rogue.md)
 
 # Variant
 
-**Leather Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Leather Boots** are a common pair of [Boots](../other/footwear.md).
 
 Warm, supple boots, made to cross the roughest of terrains with ease.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 5 gp
@@ -56,4 +56,4 @@ Warm, supple boots, made to cross the roughest of terrains with ease.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting boots for [Barbarians](https://bg3.wiki/wiki/Barbarian)
+- [Nautiloid](../../locations/nautiloid.md): Starting boots for [Barbarians](../../classes/barbarian.md)

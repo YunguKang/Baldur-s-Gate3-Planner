@@ -24,7 +24,7 @@ uids:
 
 # Rippling Force Mail
 
-Rippling Force Mail is a rare [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces physical damage taken and causes its wearer to deal force damage around them after being struck with physical attacks enough times.
+Rippling Force Mail is a rare [Heavy Armour](armour.md) that reduces physical damage taken and causes its wearer to deal force damage around them after being struck with physical attacks enough times.
 
 Dents, notches, and nicks add character to each ring of this mail - yet each blemish also speaks to those who tasted magical vengeance on the armour's behalf.
 
@@ -32,10 +32,10 @@ Dents, notches, and nicks add character to each ring of this mail - yet each ble
 
 17
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Rare
 - Weight: 18 kg (36 lb)
 - Price: 1000 gp
@@ -47,18 +47,18 @@ Dents, notches, and nicks add character to each ring of this mail - yet each ble
 
 The wearer of this item gains:
 
-- **[Force Absorption](https://bg3.wiki/wiki/Force_Absorption)**: Gain **2** turns of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) when taking [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), or [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Force Absorption](../../features/passive/force-absorption.md)**: Gain **2** turns of [Force Conduit](../../conditions/force-conduit.md) when taking [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md), or [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -22 Y: 175: in a locked **Rustic Chest** on the second floor of [Dammon's](https://bg3.wiki/wiki/Dammon) blacksmith
+- [Last Light Inn](../../locations/last-light-inn.md) X: -22 Y: 175: in a locked **Rustic Chest** on the second floor of [Dammon's](../../creatures/dammon.md) blacksmith
 
 ## Notes
 
-*Notes included from [Force Absorption](https://bg3.wiki/wiki/Force_Absorption):*
+*Notes included from [Force Absorption](../../features/passive/force-absorption.md):*
 
-- **Force Absorption** adds 2 turns of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) when the character takes at least 1 point of [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), or [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, including damage from falling, [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) redirected damage, or self-damage effects (such as [Blood Sacrifice](https://bg3.wiki/wiki/Blood_Sacrifice) and [The Scourge Mistress' Bane](https://bg3.wiki/wiki/The_Scourge_Mistress%27_Bane)).
-- If the incoming damage is reduced to zero by a damage reduction effect, such as [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) or [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master), no turns are added.
-- When [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) triggers its 1d4 [Force](https://bg3.wiki/wiki/Force) area damage, it normally reduces its own stacks to zero. With **Force Absorption**, however, the character immediately regains 2 stacks, keeping some damage reduction.
+- **Force Absorption** adds 2 turns of [Force Conduit](../../conditions/force-conduit.md) when the character takes at least 1 point of [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md), or [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, including damage from falling, [Warding Bond](../../spells/level-2/warding-bond.md) redirected damage, or self-damage effects (such as [Blood Sacrifice](../../features/actions/blood-sacrifice.md) and [The Scourge Mistress' Bane](../../features/passive/the-scourge-mistress-bane.md)).
+- If the incoming damage is reduced to zero by a damage reduction effect, such as [Force Conduit](../../conditions/force-conduit.md) or [Heavy Armour Master](../../features/passive/heavy-armour-master.md), no turns are added.
+- When [Force Conduit](../../conditions/force-conduit.md) triggers its 1d4 [Force](../../core-rules/damage-types/force.md) area damage, it normally reduces its own stacks to zero. With **Force Absorption**, however, the character immediately regains 2 stacks, keeping some damage reduction.

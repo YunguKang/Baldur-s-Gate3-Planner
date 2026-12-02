@@ -19,13 +19,13 @@ uids:
 
 # Embroidered Bycocket
 
-**Embroidered Bycocket** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Embroidered Bycocket** is a common Non-Armour [Headwear](../other/headwear.md).
 
 Tapered to a precise point, such as the wizardly mind when focusing on a nice big dinner, instead of all these complicated spells.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp

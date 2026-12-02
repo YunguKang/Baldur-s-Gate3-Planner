@@ -34,19 +34,19 @@ properties:
 
 # Rusty Sickle
 
-**Rusty Sickle** is a common variant of the [Sickles](https://bg3.wiki/wiki/Sickles) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Rusty Sickle** is a common variant of the [Sickles](../other/sickles.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 Not even useful in the herbalist trade.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Sickles](https://bg3.wiki/wiki/Sickles)
+  - [Sickles](../other/sickles.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 1 gp
@@ -54,9 +54,9 @@ Not even useful in the herbalist trade.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

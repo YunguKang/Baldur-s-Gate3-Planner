@@ -40,20 +40,20 @@ properties:
 
 # Adamantine Longsword
 
-Adamantine Longsword is a rare +1 [longsword](https://bg3.wiki/wiki/Longswords) that automatically critical hits objects and ignores [resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Adamantine Longsword is a rare +1 [longsword](../other/longswords.md) that automatically critical hits objects and ignores [resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 Though heavy, this longsword swings effortlessly in your hand -- ready to take down a hundred enemies.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
@@ -64,19 +64,19 @@ Though heavy, this longsword swings effortlessly in your hand -- ready to take d
 
 **The holder of this item gains:**
 
-- **[Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)**: If an adamantine weapon hits an object, the hit is always critical.
+- **[Diamondsbane](../../features/passive/diamondsbane.md)**: If an adamantine weapon hits an object, the hit is always critical.
 
-- **[Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing))**: This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Lethal Weapon](../../features/passive/lethal-weapon-slashing.md)**: This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -84,13 +84,13 @@ Though heavy, this longsword swings effortlessly in your hand -- ready to take d
 
 ## Notes
 
-*Notes included from [Lethal Weapon (Slashing)](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing)):*
+*Notes included from [Lethal Weapon (Slashing)](../../features/passive/lethal-weapon-slashing.md):*
 
 - Immunity to Slashing is not affected by Lethal Weapon.
-- Lethal Weapon works on another equipped slashing weapon while [dual wielding](https://bg3.wiki/wiki/Dual_Wielder).
+- Lethal Weapon works on another equipped slashing weapon while [dual wielding](../../features/passive/dual-wielder.md).
 
 ## Bugs
 
-*Bugs included from [Lethal Weapon (Slashing)](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing)):*
+*Bugs included from [Lethal Weapon (Slashing)](../../features/passive/lethal-weapon-slashing.md):*
 
-- Lethal Weapon also works on [handaxes](https://bg3.wiki/wiki/Handaxe) [Thrown](https://bg3.wiki/wiki/Thrown) from inventory while an adamantine weapon is equipped.
+- Lethal Weapon also works on [handaxes](handaxe.md) [Thrown](../weapon-properties/thrown.md) from inventory while an adamantine weapon is equipped.

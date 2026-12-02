@@ -18,13 +18,13 @@ uids:
 
 # The Amulet of Lost Voices
 
-The Amulet of Lost Voices is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) once per Long Rest.
+The Amulet of Lost Voices is a rare [Amulet](amulets.md) that allows the wearer to cast [Speak with Dead](../../spells/level-3/speak-with-dead.md) once per Long Rest.
 
 The dead hold no secrets from Jergal's Scriveners of Doom.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -34,8 +34,8 @@ The dead hold no secrets from Jergal's Scriveners of Doom.
 
 The wearer of this item gains:
 
-- **[Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Speak with Dead](../../spells/level-3/speak-with-dead.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) X: -290 Y: -235: In a heavy chest in the room that [Withers](https://bg3.wiki/wiki/Withers) emerges from.
+- [Dank Crypt](../../locations/overgrown-ruins.md) X: -290 Y: -235: In a heavy chest in the room that [Withers](../../creatures/withers.md) emerges from.

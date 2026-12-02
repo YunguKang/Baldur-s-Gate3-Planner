@@ -23,55 +23,55 @@ properties:
 
 # Spears
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• Spears<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• Spears<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Spears are a type of versatile simple melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most spears, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Spear](https://bg3.wiki/wiki/Spear). Further down below, you can find a list of all spears in the game.
+Spears are a type of versatile simple melee [weapon](../weapons/weapons.md). The following are some base attributes common to most spears, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Spear](../weapons/spear.md). Further down below, you can find a list of all spears in the game.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of spears
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [False Spear of the Night](https://bg3.wiki/wiki/False_Spear_of_the_Night) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 2 |  |
-| [Makeshift Spear](https://bg3.wiki/wiki/Makeshift_Spear) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 16 |  |
-| [Pitchfork](https://bg3.wiki/wiki/Pitchfork) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 16 |  |
-| [Rusty Spear](https://bg3.wiki/wiki/Rusty_Spear) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 2 |  |
-| [Sahuagin Spear](https://bg3.wiki/wiki/Sahuagin_Spear) |  | 1d8 | Piercing | 1.35 kg<br>2.7 lb | 16 |  |
-| [Spear](https://bg3.wiki/wiki/Spear) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 10 |  |
-| [Jagged Spear](https://bg3.wiki/wiki/Jagged_Spear) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 330 | [Torturous Edges](https://bg3.wiki/wiki/Torturous_Edges)Tortured creatures may receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber) | +1 | 1d6 + 1<br>1d4 | Piercing<br>Lightning | 1.35 kg<br>2.7 lb | 65 | [Shocking Sting](https://bg3.wiki/wiki/Shocking_Sting)On a hit, possibly [Shock](https://bg3.wiki/wiki/Shocking_Grasp_(condition))*[[See: Bugs](https://bg3.wiki/wiki/Shocking_Sting#Bugs)]* your target.[Throwing: Lightning Damage](https://bg3.wiki/wiki/Throwing:_Lightning_Damage)When launched at a target, deal an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage. |
-| [Spear +1](https://bg3.wiki/wiki/Spear_%2B1) | +1 | 1d6 + 1 | Piercing | 1.35 kg<br>2.7 lb | 40 |  |
-| [The Watcher's Guide](https://bg3.wiki/wiki/The_Watcher%27s_Guide) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 200 | [Death's Promise](https://bg3.wiki/wiki/Death%27s_Promise)When the spear misses its target, the wielder's next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against that target gains [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)). |
-| [Vision of the Absolute](https://bg3.wiki/wiki/Vision_of_the_Absolute) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 330 | [Absolute Night](https://bg3.wiki/wiki/Absolute_Night) [Blind](https://bg3.wiki/wiki/Blinded_(condition)) targets that fail a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). Deals an additional 2d6 [Piercing](https://bg3.wiki/wiki/Piercing) to certain creatures that sport multiple sets of eyes. |
-| [Infernal Spear](https://bg3.wiki/wiki/Infernal_Spear) | +1 | 1d6 + 1<br>3 | Piercing<br>Poison | 1.35 kg<br>2.7 lb | 190 | [Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target. |
-| [Spear +2](https://bg3.wiki/wiki/Spear_%2B2) | +2 | 1d6 + 2 | Piercing | 1.35 kg<br>2.7 lb | 95 |  |
-| [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night) | +1 | 1d6 + 1 | Piercing | 1.35 kg<br>2.7 lb | 190 | [Shar's Blessing](https://bg3.wiki/wiki/Shar%27s_Blessing_(Spear_of_Night))If Shar allows it, use this spear to kill Nightsong. |
-| [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night) | +3 | 1d6 + 3 | Piercing | 1.35 kg<br>2.7 lb | 640 | [Selûne's Blessing](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Blessing_(passive_feature))You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Perception](https://bg3.wiki/wiki/Perception) Checks.[Darkvision](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to 12 m (40 ft). [Moonbeam](https://bg3.wiki/wiki/Moonbeam) (Action) Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) [Moonmote](https://bg3.wiki/wiki/Moonmote) (Action) Illuminate the area around you with wisps of moonish light that make movement difficult for enemies and bolster your allies' damage. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening) | +3 | 1d6 + 3 | Piercing | 2.7 kg<br>5.4 lb | 640 | [Shar's Blessing](https://bg3.wiki/wiki/Shar%27s_Blessing)You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while Lightly or Heavily [Obscured](https://bg3.wiki/wiki/Obscured). This weapon deals an additional 1d6 damage to creatures that are Lightly or Heavily Obscured.[Blind Immunity](https://bg3.wiki/wiki/Blind_Immunity)The wearer cannot be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)). [Shar's Darkness](https://bg3.wiki/wiki/Shar%27s_Darkness) (Action) Cast as a level 2 spell (Recharge: Per turn.) [Edge of Darkness](https://bg3.wiki/wiki/Edge_of_Darkness) (Action) Create a cloud of Darkness while you attack.*[[See Notes](https://bg3.wiki/wiki/Edge_of_Darkness#Notes)]* (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
+| [False Spear of the Night](../weapons/false-spear-of-the-night.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 2 |  |
+| [Makeshift Spear](../weapons/makeshift-spear.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 16 |  |
+| [Pitchfork](../weapons/pitchfork.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 16 |  |
+| [Rusty Spear](../weapons/rusty-spear.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 2 |  |
+| [Sahuagin Spear](../weapons/sahuagin-spear.md) |  | 1d8 | Piercing | 1.35 kg<br>2.7 lb | 16 |  |
+| [Spear](../weapons/spear.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 10 |  |
+| [Jagged Spear](../weapons/jagged-spear.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 330 | [Torturous Edges](../../features/passive/torturous-edges.md)Tortured creatures may receive [Disadvantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md). |
+| [Lightning Jabber](../weapons/lightning-jabber.md) | +1 | 1d6 + 1<br>1d4 | Piercing<br>Lightning | 1.35 kg<br>2.7 lb | 65 | [Shocking Sting](../../features/passive/shocking-sting.md)On a hit, possibly [Shock](../../conditions/shocking-grasp-condition.md)*[[See: Bugs](../../features/passive/shocking-sting.md)]* your target.[Throwing: Lightning Damage](../../features/passive/throwing-lightning-damage.md)When launched at a target, deal an additional 1d4 [Lightning](../../core-rules/damage-types/lightning.md) damage. |
+| [Spear +1](../weapons/spear-plus-1.md) | +1 | 1d6 + 1 | Piercing | 1.35 kg<br>2.7 lb | 40 |  |
+| [The Watcher's Guide](../weapons/the-watchers-guide.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 200 | [Death's Promise](../../features/passive/deaths-promise.md)When the spear misses its target, the wielder's next [Attack Roll](../../core-rules/attacks.md) against that target gains [True Strike](../../conditions/true-strike-condition.md). |
+| [Vision of the Absolute](../weapons/vision-of-the-absolute.md) |  | 1d6 | Piercing | 1.35 kg<br>2.7 lb | 330 | [Absolute Night](../../features/passive/absolute-night.md) [Blind](../../conditions/blinded.md) targets that fail a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md). Deals an additional 2d6 [Piercing](../../core-rules/damage-types/piercing.md) to certain creatures that sport multiple sets of eyes. |
+| [Infernal Spear](../weapons/infernal-spear.md) | +1 | 1d6 + 1<br>3 | Piercing<br>Poison | 1.35 kg<br>2.7 lb | 190 | [Infernal Weapon](../../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../../core-rules/damage-types/poison.md) damage and can possibly [Poison](../../conditions/poisoned.md) its target. |
+| [Spear +2](../weapons/spear-plus-2.md) | +2 | 1d6 + 2 | Piercing | 1.35 kg<br>2.7 lb | 95 |  |
+| [Spear of Night](../weapons/spear-of-night.md) | +1 | 1d6 + 1 | Piercing | 1.35 kg<br>2.7 lb | 190 | [Shar's Blessing](../../features/passive/shars-blessing-spear-of-night.md)If Shar allows it, use this spear to kill Nightsong. |
+| [Selûne's Spear of Night](../weapons/selunes-spear-of-night.md) | +3 | 1d6 + 3 | Piercing | 1.35 kg<br>2.7 lb | 640 | [Selûne's Blessing](../../features/passive/selunes-blessing-passive-feature.md)You gain [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) and [Perception](../../core-rules/skills/perception.md) Checks.[Darkvision](../../features/passive/darkvision.md)Can see in the dark up to 12 m (40 ft). [Moonbeam](../../spells/level-2/moonbeam.md) (Action) Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).) [Moonmote](../../spells/level-0/moonmote.md) (Action) Illuminate the area around you with wisps of moonish light that make movement difficult for enemies and bolster your allies' damage. (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Shar's Spear of Evening](../weapons/shars-spear-of-evening.md) | +3 | 1d6 + 3 | Piercing | 2.7 kg<br>5.4 lb | 640 | [Shar's Blessing](../../features/passive/shars-blessing.md)You gain [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) while Lightly or Heavily [Obscured](../../core-rules/obscurity.md). This weapon deals an additional 1d6 damage to creatures that are Lightly or Heavily Obscured.[Blind Immunity](../../features/passive/blind-immunity.md)The wearer cannot be [Blinded](../../conditions/blinded.md). [Shar's Darkness](../../spells/level-2/shars-darkness.md) (Action) Cast as a level 2 spell (Recharge: Per turn.) [Edge of Darkness](../../features/actions/edge-of-darkness.md) (Action) Create a cloud of Darkness while you attack.*[[See Notes](../../features/actions/edge-of-darkness.md)]* (Recharge: [Short rest](../../core-rules/resting.md).) |
 
 ## See also
 
-- [Javelins](https://bg3.wiki/wiki/Javelins)
-- [Pikes](https://bg3.wiki/wiki/Pikes)
+- [Javelins](javelins.md)
+- [Pikes](pikes.md)

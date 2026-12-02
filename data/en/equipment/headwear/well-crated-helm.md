@@ -18,14 +18,14 @@ uids:
 
 # Well Crated Helm
 
-A **Well Crated Helm** is a common [helmet](https://bg3.wiki/wiki/Headwear).
+A **Well Crated Helm** is a common [helmet](../other/headwear.md).
 
 Hammered into a fine shape by competent smiths.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -35,7 +35,7 @@ Hammered into a fine shape by competent smiths.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 

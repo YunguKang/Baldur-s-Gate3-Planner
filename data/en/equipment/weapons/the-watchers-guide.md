@@ -39,21 +39,21 @@ properties:
 
 # The Watcher's Guide
 
-The Watcher's Guide is an uncommon [Spear](https://bg3.wiki/wiki/Spears) that increases the chance to hit a target after the wielder misses it.
+The Watcher's Guide is an uncommon [Spear](../other/spears.md) that increases the chance to hit a target after the wielder misses it.
 
 Time has dampened this spear's sheen, but the centre glows a faint blue. The magic it exudes feels old, terrible... and divine. The spear was given to its previous owner for his unerring loyalty - even after death.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Spears](https://bg3.wiki/wiki/Spears)
+  - [Spears](../other/spears.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
@@ -64,28 +64,28 @@ Time has dampened this spear's sheen, but the centre glows a faint blue. The mag
 
 **The holder of this item gains:**
 
-- **[Death's Promise](https://bg3.wiki/wiki/Death%27s_Promise)**: When the spear misses its target, the wielder's next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against that target gains [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)).
+- **[Death's Promise](../../features/passive/deaths-promise.md)**: When the spear misses its target, the wielder's next [Attack Roll](../../core-rules/attacks.md) against that target gains [True Strike](../../conditions/true-strike-condition.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: True Strike
 
-**[True Strike](https://bg3.wiki/wiki/True_Strike_(condition))**
+**[True Strike](../../conditions/true-strike-condition.md)**
 
 Duration: 2 turns
 
-- The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- The spellcaster has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature.
 
 ## Where to find
 
-- [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) X: -293 Y: -323: In the sarcophagus surrounded by statues and traps
+- [Dank Crypt](../../locations/overgrown-ruins.md) X: -293 Y: -323: In the sarcophagus surrounded by statues and traps
 
 ## Notes
 
-*Notes included from [Death's Promise](https://bg3.wiki/wiki/Death%27s_Promise):*
+*Notes included from [Death's Promise](../../features/passive/deaths-promise.md):*
 
-- Death's Promise triggers on missed melee attacks only, including [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack). It does not trigger when [Thrown](https://bg3.wiki/wiki/Thrown).
+- Death's Promise triggers on missed melee attacks only, including [Opportunity Attacks](../../features/passive/opportunity-attack.md). It does not trigger when [Thrown](../weapon-properties/thrown.md).

@@ -19,13 +19,13 @@ uids:
 
 # Wide-Brimmed Hat
 
-Wide-Brimmed Hat is a common non-armour [Headwear](https://bg3.wiki/wiki/Headwear).
+Wide-Brimmed Hat is a common non-armour [Headwear](../other/headwear.md).
 
 Very wide brimmed, really. Almost a kind of grinning sombrero.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp
@@ -33,6 +33,6 @@ Very wide brimmed, really. Almost a kind of grinning sombrero.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) X: -163 Y: -38: Sold by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
-- [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms) X: 18 Y: 135: Sold by [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) X: -14 Y: -72: Sold by from [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection) or [Rolan's Projection](https://bg3.wiki/wiki/Rolan%27s_Projection)
+- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -163 Y: -38: Sold by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
+- [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms) X: 18 Y: 135: Sold by [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by from [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan's Projection](https://bg3.wiki/wiki/Rolan's_Projection)

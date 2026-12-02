@@ -38,20 +38,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Spiderstep Staff** is an uncommon variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Spiderstep Staff** is an uncommon variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 Slightly sticky to the touch, this staff has excellent grip.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 180 gp
@@ -61,18 +61,18 @@ Slightly sticky to the touch, this staff has excellent grip.
 
 **The holder of this item gains:**
 
-- **[Spider Step](https://bg3.wiki/wiki/Spider_Step)**: Immune to being [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)). Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is not affected by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces.
+- **[Spider Step](../../features/passive/spider-step.md)**: Immune to being [Enwebbed](../../conditions/enwebbed.md). Your [Movement Speed](../../core-rules/resources.md) is not affected by [Web](../../core-rules/surfaces/web-surface.md) surfaces.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 
-- Visual effects tied to this item appear in `MOO_Execution` suggesting it was intended to appear during [Minthara's](https://bg3.wiki/wiki/Minthara) trial.
+- Visual effects tied to this item appear in `MOO_Execution` suggesting it was intended to appear during [Minthara's](../../creatures/minthara.md) trial.
 
-*Notes included from [Spider Step](https://bg3.wiki/wiki/Spider_Step):*
+*Notes included from [Spider Step](../../features/passive/spider-step.md):*
 
-- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) instead of the usual [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) condition.
+- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.

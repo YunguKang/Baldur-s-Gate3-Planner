@@ -23,13 +23,13 @@ properties:
 
 # Bracers of Defence
 
-Bracers of Defence are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) which increase the wearer's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2 when unarmoured and not holding a shield.
+Bracers of Defence are a rare pair of [Gloves](../other/handwear.md) which increase the wearer's [Armour Class](../../core-rules/armour-class.md) by 2 when unarmoured and not holding a shield.
 
 Delicate twists of magical iron - painstakingly gilded - have been fashioned into these fortifying vambraces.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,14 +42,14 @@ Delicate twists of magical iron - painstakingly gilded - have been fashioned int
 
 The wearer of this item gains:
 
-- **[Become the Bulwark](https://bg3.wiki/wiki/Become_the_Bulwark)**: You gain a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) as long as you are not wearing [armour](https://bg3.wiki/wiki/Armour) or holding a [shield](https://bg3.wiki/wiki/Shields).
+- **[Become the Bulwark](../../features/passive/become-the-bulwark.md)**: You gain a +2 bonus to [Armour Class](../../core-rules/armour-class.md) as long as you are not wearing [armour](../armour/armour.md) or holding a [shield](../other/shields-equipment.md).
 
 ## Where to find
 
-- [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) X: -656 Y: -370: In a gilded chest in the secret cellar area of the Apothecary, beneath the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
+- [Apothecary's Cellar](../../locations/apothecarys-cellar.md) X: -656 Y: -370: In a gilded chest in the secret cellar area of the Apothecary, beneath the [Blighted Village](../../meta/blighted-village.md)
 
 ## Bugs
 
-*Bugs included from [Become the Bulwark](https://bg3.wiki/wiki/Become_the_Bulwark):*
+*Bugs included from [Become the Bulwark](../../features/passive/become-the-bulwark.md):*
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour) and [Elven Chain](https://bg3.wiki/wiki/Elven_Chain) lack an [armour proficiency](https://bg3.wiki/wiki/Armour_proficiency) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Become the Bulwark and can therefore be used in combination with it.
+- [Helldusk Armour](../armour/helldusk-armour.md) and [Elven Chain](../armour/elven-chain.md) lack an [armour proficiency](../../core-rules/proficiency.md) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Become the Bulwark and can therefore be used in combination with it.

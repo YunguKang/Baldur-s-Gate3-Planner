@@ -20,14 +20,14 @@ properties:
 
 # Frayed Drow Hood
 
-A **Frayed Drow Hood** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Frayed Drow Hood** is a common [Helmet](../other/headwear.md).
 
 A supple leather cowl. Its spiderweb embroidery is stained, and pieces of leather and thread are slowly disintegrating.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Common
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,11 +40,11 @@ A supple leather cowl. Its spiderweb embroidery is stained, and pieces of leathe
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- In a backpack amongst the petrified drow, to the west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the [Underdark](https://bg3.wiki/wiki/Underdark), at X: 125 Y: -253
+- In a backpack amongst the petrified drow, to the west of the [Selûnite Outpost](../../locations/selunite-outpost.md) in the [Underdark](../../locations/underdark.md), at X: 125 Y: -253
 
 ## Bugs
 

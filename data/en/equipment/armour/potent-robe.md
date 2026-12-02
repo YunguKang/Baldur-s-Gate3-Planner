@@ -22,7 +22,7 @@ uids:
 
 # Potent Robe
 
-The Potent Robe is a very rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that uses the wearer's Charisma modifier to increase their cantrips' damage as well as give them temporary hit points.
+The Potent Robe is a very rare piece of [Clothing](clothing.md) that uses the wearer's Charisma modifier to increase their cantrips' damage as well as give them temporary hit points.
 
 This robe is a difficult look to pull off unless one is blessed with an otherwordly charisma.
 
@@ -30,9 +30,9 @@ This robe is a difficult look to pull off unless one is blessed with an otherwor
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Very rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 1600 gp
@@ -42,26 +42,26 @@ This robe is a difficult look to pull off unless one is blessed with an otherwor
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
 
-- **[Gregarious Caster](https://bg3.wiki/wiki/Gregarious_Caster)**: Your [cantrips](https://bg3.wiki/wiki/Cantrip) deal additional damage equal to your [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+- **[Gregarious Caster](../../features/passive/gregarious-caster.md)**: Your [cantrips](../../spells/lists/list-of-cantrips.md) deal additional damage equal to your [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
-- **[Well-Liked and Well-Fortified](https://bg3.wiki/wiki/Well-Liked_and_Well-Fortified)**: At the beginning of the wearer's turn, the robe activates, granting them [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to their [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+- **[Well-Liked and Well-Fortified](../../features/passive/well-liked-and-well-fortified.md)**: At the beginning of the wearer's turn, the robe activates, granting them [Temporary Hit Points](../../core-rules/hit-points.md) equal to their [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -56 Y: 141: Rewarded by [Alfira](https://bg3.wiki/wiki/Alfira) for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Rewarded by [Alfira](../../creatures/alfira.md) for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
 
 ## Notes
 
-- Alfira must be alive to receive this item. Although the quest can technically be completed with her dead, there is no one else to provide this specific reward. The only way to obtain this robe as the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) is to knock Alfira out (in [Act One](https://bg3.wiki/wiki/Act_One)) by using non-lethal attacks prior to actually going to sleep on the night she appears at camp, thereby forcing a substitute, [Quil](https://bg3.wiki/wiki/Quil_Grootslang), to appear and be murdered in her place as a victim of the Dark Urge.
+- Alfira must be alive to receive this item. Although the quest can technically be completed with her dead, there is no one else to provide this specific reward. The only way to obtain this robe as the [Dark Urge](../../creatures/the-dark-urge-origin.md) is to knock Alfira out (in [Act One](../../quests/acts/act-one.md)) by using non-lethal attacks prior to actually going to sleep on the night she appears at camp, thereby forcing a substitute, [Quil](../../creatures/quil-grootslang.md), to appear and be murdered in her place as a victim of the Dark Urge.
 
-*Notes included from [Gregarious Caster](https://bg3.wiki/wiki/Gregarious_Caster):*
+*Notes included from [Gregarious Caster](../../features/passive/gregarious-caster.md):*
 
-- **Gregarious Caster** stacks with similar effects such as the [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) [Sorcerer](https://bg3.wiki/wiki/Sorcerer)'s [Elemental Affinity](https://bg3.wiki/wiki/Elemental_Affinity:_Damage) feature and the [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation), leading to the ability modifier potentially being added to the damage of certain spells several times. It also stacks with Warlock's [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast).
+- **Gregarious Caster** stacks with similar effects such as the [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) [Sorcerer](../../classes/sorcerer.md)'s [Elemental Affinity](../../features/passive/elemental-affinity-damage.md) feature and the [Necklace of Elemental Augmentation](../amulets/necklace-of-elemental-augmentation.md), leading to the ability modifier potentially being added to the damage of certain spells several times. It also stacks with Warlock's [Agonising Blast](../../features/passive/agonising-blast.md).
 
 ## Bugs
 
-*Bugs included from [Well-Liked and Well-Fortified](https://bg3.wiki/wiki/Well-Liked_and_Well-Fortified):*
+*Bugs included from [Well-Liked and Well-Fortified](../../features/passive/well-liked-and-well-fortified.md):*
 
 - The temporary hit points from **Well-Liked and Well-Fortified** only have a `StackPriority` of 1, and as such are overridden by any other source of temporary hit points that have a `StackPriority` of 1 or higher, even if the new source is of a lesser value.

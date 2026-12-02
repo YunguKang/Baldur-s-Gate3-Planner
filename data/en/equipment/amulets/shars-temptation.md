@@ -17,13 +17,13 @@ uids:
 
 # Shar's Temptation
 
-Shar's Temptation is an [Amulet](https://bg3.wiki/wiki/Amulets) that allows its wearer to cast [Charm Person](https://bg3.wiki/wiki/Charm_Person) once per Short Rest.
+Shar's Temptation is an [Amulet](amulets.md) that allows its wearer to cast [Charm Person](../../spells/level-1/charm-person.md) once per Short Rest.
 
 The inlaid jewels are so rich in colour, so deep in hue, you could lose yourself in them.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -33,7 +33,7 @@ The inlaid jewels are so rich in colour, so deep in hue, you could lose yourself
 
 The wearer of this item gains:
 
-- **[Charm Person](https://bg3.wiki/wiki/Charm_Person) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Charm Person](../../spells/level-1/charm-person.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

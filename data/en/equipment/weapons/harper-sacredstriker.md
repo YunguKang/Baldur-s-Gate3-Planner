@@ -37,20 +37,20 @@ properties:
 
 # Harper Sacredstriker
 
-Harper Sacredstriker is a rare +1 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that grants the wielder the [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon) spell at level 6.
+Harper Sacredstriker is a rare +1 [Quarterstaff](../other/quarterstaves.md) that grants the wielder the [Spiritual Weapon](../../spells/level-2/spiritual-weapon.md) spell at level 6.
 
 This quarterstaff is as solid as the bond between each member of the [Harpers](https://bg3.wiki/wiki/Harpers) - even working in anonymity, they do so with a common and righteous cause.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -60,14 +60,14 @@ This quarterstaff is as solid as the bond between each member of the [Harpers](h
 
 **The holder of this item gains:**
 
-- **[Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon) (Bonus Action)**: Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Spiritual Weapon](../../spells/level-2/spiritual-weapon.md) (Bonus Action)**: Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection) or [Rolan](https://bg3.wiki/wiki/Rolan) on the ground floor
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan](../../creatures/rolan.md) on the ground floor

@@ -18,13 +18,13 @@ uids:
 
 # Risky Ring
 
-The Risky Ring is a rare [Ring](https://bg3.wiki/wiki/Rings). The wearer gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) but receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The Risky Ring is a rare [Ring](../other/rings.md). The wearer gains [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) but receives [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 
 Life is just a series of risks taken while blindfolded.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp / 580 gpHHonour
@@ -34,9 +34,9 @@ Life is just a series of risks taken while blindfolded.
 
 The wearer of this item gains:
 
-- **[Risky Attack](https://bg3.wiki/wiki/Risky_Attack)**: You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Risky Attack](../../features/passive/risky-attack.md)**: You gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and receive [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -128 Y: -193: Sold by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the main floor
-- [Lower City](https://bg3.wiki/wiki/Lower_City) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) if not acquired from her in [Act Two](https://bg3.wiki/wiki/Act_Two)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -128 Y: -193: Sold by [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor
+- [Lower City](../../locations/lower-city.md) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](../../locations/crimson-draughts.md) if not acquired from her in [Act Two](../../quests/acts/act-two.md)

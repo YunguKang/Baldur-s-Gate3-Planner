@@ -22,13 +22,13 @@ uids:
 
 # Icebite Robe
 
-Icebite Robe is a rare piece of [clothing](https://bg3.wiki/wiki/Clothing). It grants the wearer [resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage and allows them to cast [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) as a 3rd level spell once per [long rest](https://bg3.wiki/wiki/Long_rest).
+Icebite Robe is a rare piece of [clothing](clothing.md). It grants the wearer [resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage and allows them to cast [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) as a 3rd level spell once per [long rest](../../core-rules/resting.md).
 
 Delicate ferns of frost glitter in the lining of this robe.
 
 ## Properties
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -38,9 +38,9 @@ Delicate ferns of frost glitter in the lining of this robe.
 
 The wearer of this item gains:
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
 
-- **[Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Armour of Agathys](../../spells/level-1/armour-of-agathys.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -48,4 +48,4 @@ The wearer of this item gains:
 
 ## Notes
 
-- If the robe is removed while its version of [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) is active, the spell ends.
+- If the robe is removed while its version of [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) is active, the spell ends.

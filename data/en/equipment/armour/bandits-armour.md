@@ -18,7 +18,7 @@ uids:
 
 # Bandit's Armour
 
-**Bandit's Armour** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour), and can only be obtained under specific circumstances.
+**Bandit's Armour** is a common [Light Armour](armour.md), and can only be obtained under specific circumstances.
 
 This lightweight armour appears to have been quickly produced, skipped stitches and fraying edges betraying the inattention of its maker.
 
@@ -26,10 +26,10 @@ This lightweight armour appears to have been quickly produced, skipped stitches 
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -37,13 +37,13 @@ This lightweight armour appears to have been quickly produced, skipped stitches 
 
 ## Where to find
 
-- Worn by [Shadowheart](https://bg3.wiki/wiki/Shadowheart) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- Worn by [Shadowheart](../../creatures/shadowheart.md) in the [Emerald Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
 - Shadowheart has this armour equipped if all of the following conditions are met:
-  1. She was recruited on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid).
-  2. She has no armour equipped and no armour in her inventory at the end of the [Prologue](https://bg3.wiki/wiki/Prologue).
-  3. She was not recruited again on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach).
+  1. She was recruited on the [Nautiloid](../../locations/nautiloid.md).
+  2. She has no armour equipped and no armour in her inventory at the end of the [Prologue](../../quests/escape-the-nautiloid.md).
+  3. She was not recruited again on the [Ravaged Beach](../../locations/ravaged-beach.md).
   - Prior to Patch 7, she also had this armour equipped on the Ravaged Beach if the first two conditions were met.
-- This armour has the same appearance as regular [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) when equipped.
+- This armour has the same appearance as regular [Leather Armour](leather-armour.md) when equipped.

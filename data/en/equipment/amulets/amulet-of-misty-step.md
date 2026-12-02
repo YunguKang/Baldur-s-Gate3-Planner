@@ -20,13 +20,13 @@ properties:
 
 # Amulet of Misty Step
 
-Amulet of Misty Step is an uncommon [amulet](https://bg3.wiki/wiki/Amulets) that grants its wearer the [Misty Step](https://bg3.wiki/wiki/Misty_Step) spell on a [short rest](https://bg3.wiki/wiki/Short_rest) cooldown.
+Amulet of Misty Step is an uncommon [amulet](amulets.md) that grants its wearer the [Misty Step](../../spells/level-2/misty-step.md) spell on a [short rest](../../core-rules/resting.md) cooldown.
 
 This necklace allows the wearer to cast Misty Step. Made of blue gems unique to a privately-owned mine in Menzoberranzan, this necklace was likely a token of esteem - or perhaps a desperate attempt to win its recipient's mercy.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,12 +39,12 @@ This necklace allows the wearer to cast Misty Step. Made of blue gems unique to 
 
 The wearer of this item gains:
 
-- **[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)**: Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Misty Step](../../spells/level-2/misty-step.md) (Bonus Action)**: Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) X: 386 Y: 8: In a Gilded chest next to the bed behind [Polma](https://bg3.wiki/wiki/Polma) in [Gut's](https://bg3.wiki/wiki/Gut) private chambers
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 112 Y: -88: Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) X: 386 Y: 8: In a Gilded chest next to the bed behind [Polma](https://bg3.wiki/wiki/Polma) in [Gut's](../../creatures/gut.md) private chambers
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 112 Y: -88: Sold by [Omeluum](../../creatures/omeluum.md) after completing [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 

@@ -36,20 +36,20 @@ properties:
 
 # Javelin +1
 
-**Javelin +1** is an uncommon, lightly enchanted (+1) variant of the [Javelins](https://bg3.wiki/wiki/Javelins) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Javelin +1** is an uncommon, lightly enchanted (+1) variant of the [Javelins](../other/javelins.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 The worn leather strap at the end of this javelin loops around the wrist to let it be thrown with devastating force.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Javelins](https://bg3.wiki/wiki/Javelins)
+  - [Javelins](../other/javelins.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -57,11 +57,11 @@ The worn leather strap at the end of this javelin loops around the wrist to let 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
 - Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress): Carried by [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard) - 5x
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard) - 5x

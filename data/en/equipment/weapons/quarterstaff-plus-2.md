@@ -36,20 +36,20 @@ properties:
 
 # Quarterstaff +2
 
-**Quarterstaff +2** is a rare, moderately enchanted (+2) variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Quarterstaff +2** is a rare, moderately enchanted (+2) variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 Steel bands wrap around a wooden core, giving this staff extra momentum.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 95 gp
@@ -57,13 +57,13 @@ Steel bands wrap around a wooden core, giving this staff extra momentum.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
-- Carried by [Helsik](https://bg3.wiki/wiki/Helsik)
-- Carried by [Hope](https://bg3.wiki/wiki/Hope)
-- Carried by the [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor) in the final fight [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if a [sorcerer](https://bg3.wiki/wiki/Sorcerer) is in the party
+- Carried by [Aelis Siryasius](../../creatures/aelis-siryasius.md)
+- Carried by [Helsik](../../creatures/helsik.md)
+- Carried by [Hope](../../creatures/hope.md)
+- Carried by the [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a [sorcerer](../../classes/sorcerer.md) is in the party

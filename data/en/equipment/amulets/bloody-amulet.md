@@ -22,13 +22,13 @@ uids:
 
 # Bloody Amulet
 
-Bloody Amulet is an [Amulet](https://bg3.wiki/wiki/Amulets) and a [Story Item](https://bg3.wiki/wiki/Story_Item).
+Bloody Amulet is an [Amulet](amulets.md) and a [Story Item](https://bg3.wiki/wiki/Story_Item).
 
 Tiny specks of blood cover this amulet. They have pooled into the engravings on the back, spelling out the name 'Wulbren' in a grisly brown hue.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -38,12 +38,12 @@ Tiny specks of blood cover this amulet. They have pooled into the engravings on 
 ## Where to find
 
 - The **Bloody Amulet** can be obtained from [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot), who can be met in several different locations:
-  - Tied to the windmill in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 0 Y: 425
-  - In [Grymforge](https://bg3.wiki/wiki/Grymforge), if been freed from the windmill
-  - In [Camp](https://bg3.wiki/wiki/Campsite), if been encountered in [Grymforge](https://bg3.wiki/wiki/Grymforge) and asked to join as a [Camp Follower](https://bg3.wiki/wiki/Camp_Follower)
-  - In [Last Light](https://bg3.wiki/wiki/Last_Light_Inn), if he survives into [Act 2](https://bg3.wiki/wiki/Act_2)
+  - Tied to the windmill in [Blighted Village](../../meta/blighted-village.md) X: 0 Y: 425
+  - In [Grymforge](../../locations/grymforge.md), if been freed from the windmill
+  - In [Camp](../../locations/campsite.md), if been encountered in [Grymforge](../../locations/grymforge.md) and asked to join as a [Camp Follower](../../characters/camp-followers.md)
+  - In [Last Light](../../locations/last-light-inn.md), if he survives into [Act 2](https://bg3.wiki/wiki/Act_2)
 
 ## Notes
 
-- Casting [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on Barcus reveals, that he found this amulet bloodied while searching for his friend [Wulbren](https://bg3.wiki/wiki/Wulbren).
+- Casting [Speak with Dead](../../spells/level-3/speak-with-dead.md) on Barcus reveals, that he found this amulet bloodied while searching for his friend [Wulbren](../../creatures/wulbren-bongle.md).
 - As of Patch #7, this item does not appear to have any quest significance.

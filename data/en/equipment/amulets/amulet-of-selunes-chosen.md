@@ -22,13 +22,13 @@ properties:
 
 # Amulet of Selûne's Chosen
 
-The Amulet of Selûne's Chosen is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Selûne's Dream](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Dream) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Amulet of Selûne's Chosen is an uncommon [Amulet](amulets.md) that allows the wearer to cast [Selûne's Dream](../../spells/level-0/selunes-dream.md) once per [Long Rest](../../core-rules/resting.md).
 
 The gems and pearls of this necklace have a brilliant shine to them, as if reflecting unseen moonlight.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,8 +41,8 @@ The gems and pearls of this necklace have a brilliant shine to them, as if refle
 
 The wearer of this item gains:
 
-- **[Selûne's Dream](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Dream) (Action)**: An ally you touch regains 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points), but possibly falls [asleep](https://bg3.wiki/wiki/Sleeping_(Condition)). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Selûne's Dream](../../spells/level-0/selunes-dream.md) (Action)**: An ally you touch regains 1d8 [Hit Points](../../core-rules/hit-points.md), but possibly falls [asleep](../../conditions/sleeping.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 296 Y: 71: In [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) treasure pile
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 296 Y: 71: In [Dror Ragzlin's](../../creatures/dror-ragzlin.md) treasure pile

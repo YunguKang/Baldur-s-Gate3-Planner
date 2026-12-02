@@ -34,19 +34,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Doom Axe is an uncommon [Greataxe](https://bg3.wiki/wiki/Greataxes) that afflicts targets with [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) condition on each successful hit.
+Doom Axe is an uncommon [Greataxe](../other/greataxes.md) that afflicts targets with [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) condition on each successful hit.
 
 Bringer of that which it is.
 
 ## Properties
 
-- **Damage**: 1d12 (1~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d12 (1~12) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greataxes](https://bg3.wiki/wiki/Greataxes)
+  - [Greataxes](../other/greataxes.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 3.15 kg (6.3 lb)
   - Price: 65 gp
@@ -55,18 +55,18 @@ Bringer of that which it is.
 
 **The holder of this item gains:**
 
-- **[Edge of Terror](https://bg3.wiki/wiki/Edge_of_Terror)**: Each strike fills the target with a chilling dread that prevents it from regaining [hit points](https://bg3.wiki/wiki/Hit_Points). Undead creatures also get [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- **[Edge of Terror](../../features/passive/edge-of-terror.md)**: Each strike fills the target with a chilling dread that prevents it from regaining [hit points](../../core-rules/hit-points.md). Undead creatures also get [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Prepare](https://bg3.wiki/wiki/Prepare) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prepare](../../features/actions/prepare.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md) to deal an additional Strength modifier [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 
-- This item is not present in the launch version of the game. Its effects were largely replaced by the [Doom Hammer](https://bg3.wiki/wiki/Doom_Hammer), which is identical save for being a maul instead of an axe.
+- This item is not present in the launch version of the game. Its effects were largely replaced by the [Doom Hammer](doom-hammer.md), which is identical save for being a maul instead of an axe.

@@ -48,21 +48,21 @@ properties:
 
 > For the condition used by Gnolls, see [Bloodthirst (condition)](https://bg3.wiki/wiki/Bloodthirst_(condition)).
 
-Bloodthirst is a legendary +2 [Dagger](https://bg3.wiki/wiki/Dagger) wielded by [Orin](https://bg3.wiki/wiki/Orin) which makes critical hits more likely. Also, depending on which hand this weapon is equipped on, it can either make targets vulnerable to Piercing or more likely to be hit.
+Bloodthirst is a legendary +2 [Dagger](dagger.md) wielded by [Orin](../../creatures/orin.md) which makes critical hits more likely. Also, depending on which hand this weapon is equipped on, it can either make targets vulnerable to Piercing or more likely to be hit.
 
-The Lord of Murder wasn't always a lord. He was once just a petty killer. When [Bhaal](https://bg3.wiki/wiki/Bhaal) first drew blood in a Baldurian back-alley, it dropped to the ground and lingered. When he ascended, this dried blood-drop grew, warped - and became sharp.
+The Lord of Murder wasn't always a lord. He was once just a petty killer. When [Bhaal](../../creatures/bhaal.md) first drew blood in a Baldurian back-alley, it dropped to the ground and lingered. When he ascended, this dried blood-drop grew, warped - and became sharp.
 
 ## Properties
 
-- **Damage**: 1d4 + 2 (3~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 2 (3~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Legendary
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 640 gp
@@ -74,51 +74,51 @@ The Lord of Murder wasn't always a lord. He was once just a petty killer. When [
 
 **The holder of this item gains:**
 
-- **[True Strike](https://bg3.wiki/wiki/True_Strike) (Bonus Action)**: Cast as a cantrip (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[True Strike](../../spells/level-0/true-strike.md) (Bonus Action)**: Cast as a cantrip (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- [Bound Weapon](https://bg3.wiki/wiki/Bound_Weapon)
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1 (Off-Hand Only)
+- [Bound Weapon](../../conditions/bound-weapon.md)
+- [Armour Class](../../core-rules/armour-class.md) +1 (Off-Hand Only)
 
-- **[Improved Critical](https://bg3.wiki/wiki/Improved_Critical)**: The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- **[Improved Critical](../../features/passive/improved-critical.md)**: The number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 *Main Hand Only*
 
-- **[Exploit Weakness](https://bg3.wiki/wiki/Exploit_Weakness)**: Creatures hit with this weapon receive [Vulnerability](https://bg3.wiki/wiki/Vulnerability) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Exploit Weakness](../../features/passive/exploit-weakness.md)**: Creatures hit with this weapon receive [Vulnerability](../../core-rules/resistances.md) to [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 *Off-Hand Only*
 
-- **[True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte)**: When a creature misses you with a melee attack, you may retaliate and gain [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)).
+- **[True Strike Riposte](../../features/passive/true-strike-riposte.md)**: When a creature misses you with a melee attack, you may retaliate and gain [True Strike](../../conditions/true-strike-condition.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Bound Weapon
 
-**[Bound Weapon](https://bg3.wiki/wiki/Bound_Weapon)**
+**[Bound Weapon](../../conditions/bound-weapon.md)**
 
 - Ritually bound to its wielder.
-- The weapon cannot be knocked out of the wielder's hand, and automatically returns to its wielder when [thrown](https://bg3.wiki/wiki/Throw).
+- The weapon cannot be knocked out of the wielder's hand, and automatically returns to its wielder when [thrown](../../features/actions/throw.md).
 
 ## Where to find
 
-- [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) X: 61 Y: 1004: Carried by [Orin](https://bg3.wiki/wiki/Orin) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone)
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
 
 ## Notes
 
-- After looting [Netherstone-Pommelled Bloodthirst](https://bg3.wiki/wiki/Netherstone-Pommelled_Bloodthirst) from [Orin's](https://bg3.wiki/wiki/Orin) remains, the game automatically separates it into two new items in the interacting party member's inventory: [Orin's Netherstone](https://bg3.wiki/wiki/Orin%27s_Netherstone) and *Bloodthirst*.
+- After looting [Netherstone-Pommelled Bloodthirst](netherstone-pommelled-bloodthirst.md) from [Orin's](../../creatures/orin.md) remains, the game automatically separates it into two new items in the interacting party member's inventory: [Orin's Netherstone](https://bg3.wiki/wiki/Orin's_Netherstone) and *Bloodthirst*.
 
-*Notes included from [Improved Critical](https://bg3.wiki/wiki/Improved_Critical):*
+*Notes included from [Improved Critical](../../features/passive/improved-critical.md):*
 
 - Improved Critical also applies to all attacks, not just those made with the corresponding weapon.
-- Improved Critical stacks with features that increase critical hit range. This includes multiple copies of Improved Critical itself (with both Bloodthirst and [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot) equipped) or similar features like [Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger) (from [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King)). For a full list, see [Reducing critical threshold](https://bg3.wiki/wiki/Critical_hit#Reducing_critical_threshold).
+- Improved Critical stacks with features that increase critical hit range. This includes multiple copies of Improved Critical itself (with both Bloodthirst and [The Dead Shot](the-dead-shot.md) equipped) or similar features like [Organ Rearranger](../../features/passive/organ-rearranger.md) (from [Knife of the Undermountain King](knife-of-the-undermountain-king.md)). For a full list, see [Reducing critical threshold](../../core-rules/critical-hit.md).
 
-*Notes included from [Exploit Weakness](https://bg3.wiki/wiki/Exploit_Weakness):*
+*Notes included from [Exploit Weakness](../../features/passive/exploit-weakness.md):*
 
-- Exploit Weakness is only applied by Bloodthirst and only when used in melee combat; [throwing](https://bg3.wiki/wiki/Throw) this weapon does not apply the passive.
+- Exploit Weakness is only applied by Bloodthirst and only when used in melee combat; [throwing](../../features/actions/throw.md) this weapon does not apply the passive.
 
-*Notes included from [True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte):*
+*Notes included from [True Strike Riposte](../../features/passive/true-strike-riposte.md):*
 
-- The retaliatory attack granted by True Strike Riposte uses the main hand weapon and expends a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource.
+- The retaliatory attack granted by True Strike Riposte uses the main hand weapon and expends a [Reaction](../../core-rules/resources.md) resource.

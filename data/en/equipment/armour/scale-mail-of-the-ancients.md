@@ -21,7 +21,7 @@ uids:
 
 # Scale Mail of the Ancients
 
-**Scale Mail of the Ancients** is common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Scale Mail of the Ancients** is common [Medium Armour](armour.md).
 
 Four embroidered sentences decorate the tabard - the tenets of the ancients: 'Kindle the Light. Shelter the Light. Preserve your own Light. Be the Light.'
 
@@ -29,10 +29,10 @@ Four embroidered sentences decorate the tabard - the tenets of the ancients: 'Ki
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 65 gp
@@ -43,8 +43,8 @@ Four embroidered sentences decorate the tabard - the tenets of the ancients: 'Ki
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) [Paladins](https://bg3.wiki/wiki/Paladin)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) [Paladins](../../classes/paladin.md)

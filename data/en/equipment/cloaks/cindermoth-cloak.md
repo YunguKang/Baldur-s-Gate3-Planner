@@ -21,13 +21,13 @@ uids:
 
 # Cindermoth Cloak
 
-Cindermoth Cloak is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks) that inflicts [Burning](https://bg3.wiki/wiki/Burning_(condition)) on any foe within 2 m (7 ft) which damages the wearer.
+Cindermoth Cloak is an uncommon [Cloak](cloaks.md) that inflicts [Burning](../../conditions/burning.md) on any foe within 2 m (7 ft) which damages the wearer.
 
 With every rustle of this cloak, small moths like windblown embers appear around you - they flutter for a moment, then fade into inconsequence.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp
@@ -37,26 +37,26 @@ With every rustle of this cloak, small moths like windblown embers appear around
 
 The wearer of this item gains:
 
-- **[Flaming Shroud](https://bg3.wiki/wiki/Flaming_Shroud)**: A creature that damages the wearer within 2 m (7 ft) receives [Burning](https://bg3.wiki/wiki/Burning_(condition)).
+- **[Flaming Shroud](../../features/passive/flaming-shroud.md)**: A creature that damages the wearer within 2 m (7 ft) receives [Burning](../../conditions/burning.md).
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Where to find
 
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -123 Y: 834: Worn by [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) in the area filled with greasy surfaces
+- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -123 Y: 834: Worn by [Aelis Siryasius](../../creatures/aelis-siryasius.md) in the area filled with greasy surfaces
 
 ## Bugs
 
-*Bugs included from [Flaming Shroud](https://bg3.wiki/wiki/Flaming_Shroud):*
+*Bugs included from [Flaming Shroud](../../features/passive/flaming-shroud.md):*
 
-- Despite the tooltip stating that an attacker receives [Burning](https://bg3.wiki/wiki/Burning_(condition)) upon damaging the wearer, **Flaming Shroud** requires failing a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) before Burning is applied.
+- Despite the tooltip stating that an attacker receives [Burning](../../conditions/burning.md) upon damaging the wearer, **Flaming Shroud** requires failing a [DC](../../core-rules/dice-rolls.md) 12 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) before Burning is applied.
   - The required saving throw is attributed to the *wearer* of the cloak, rather than the attacker, making successful application at higher levels less likely.
   - Though **Flaming Shroud** states an attacker must be within 2 m (7 ft), it only triggers on a melee attack.

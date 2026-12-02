@@ -24,13 +24,13 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Ring of Fire is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer additional fire damage when dealing fire damage.
+The Ring of Fire is an uncommon [Ring](../other/rings.md) that grants the wearer additional fire damage when dealing fire damage.
 
 A burning heat radiates from this ring, warming the wearer from head to toe.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -43,13 +43,13 @@ A burning heat radiates from this ring, warming the wearer from head to toe.
 
 The wearer of this item gains:
 
-- **[Burning Fury](https://bg3.wiki/wiki/Burning_Fury)**: When dealing [Fire](https://bg3.wiki/wiki/Fire) damage, the wearer deals an additional 1 [Fire](https://bg3.wiki/wiki/Fire).
+- **[Burning Fury](https://bg3.wiki/wiki/Burning_Fury)**: When dealing [Fire](../../core-rules/damage-types/fire.md) damage, the wearer deals an additional 1 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Where to find
 
-- Rewarded by [Sovereign Glut](https://bg3.wiki/wiki/Glut) for completing [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle) ([Early Access](https://bg3.wiki/wiki/Early_Access) only)
+- Rewarded by [Sovereign Glut](https://bg3.wiki/wiki/Glut) for completing [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut's_Circle) ([Early Access](../../meta/early-access.md) only)
 
 ## Notes
 
-- This reward was changed to [Winter's Clutches](https://bg3.wiki/wiki/Winter%27s_Clutches) in the full release of the game.
-- The quest reward was a choice between this item and [Featherlight Boots](https://bg3.wiki/wiki/Featherlight_Boots).
+- This reward was changed to [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches) in the full release of the game.
+- The quest reward was a choice between this item and [Featherlight Boots](../footwear/featherlight-boots.md).

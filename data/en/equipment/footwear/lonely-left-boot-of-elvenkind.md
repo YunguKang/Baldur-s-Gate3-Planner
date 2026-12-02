@@ -17,13 +17,13 @@ uids:
 
 # Lonely Left Boot of Elvenkind
 
-**Lonely Left Boot of Elvenkind** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Lonely Left Boot of Elvenkind** are a common pair of [Boots](../other/footwear.md).
 
 This is the left boot of the famous magical footwear. Unfortunately, useless without its pair.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 5 gp
@@ -31,7 +31,7 @@ This is the left boot of the famous magical footwear. Unfortunately, useless wit
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 

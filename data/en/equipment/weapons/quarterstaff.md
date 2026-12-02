@@ -63,21 +63,21 @@ properties:
 
 # Quarterstaff
 
-> For the equipment type, see [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves).
+> For the equipment type, see [Quarterstaves](../other/quarterstaves.md).
 
-**Quarterstaff** is a mundane, nonmagical variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
+**Quarterstaff** is a mundane, nonmagical variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 Someone has carved twenty-seven small lines into the hard wood.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -88,11 +88,11 @@ Someone has carved twenty-seven small lines into the hard wood.
 
 *If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Monks](../../classes/monk.md), [Sorcerers](../../classes/sorcerer.md), and [Wizards](../../classes/wizard.md)
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Monks](../../classes/monk.md), [Sorcerers](../../classes/sorcerer.md), and [Wizards](../../classes/wizard.md)
 
 # Variant
 
@@ -102,13 +102,13 @@ Someone has carved twenty-seven small lines into the hard wood.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -119,27 +119,27 @@ Someone has carved twenty-seven small lines into the hard wood.
 
 *If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Druids](../../classes/druid.md)
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Druids](../../classes/druid.md)
 
 # Variant
 
-**Quarterstaff** is a mundane, nonmagical variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
+**Quarterstaff** is a mundane, nonmagical variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 Part of this staff has taken on a deep red colour.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -150,7 +150,7 @@ Part of this staff has taken on a deep red colour.
 
 *If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

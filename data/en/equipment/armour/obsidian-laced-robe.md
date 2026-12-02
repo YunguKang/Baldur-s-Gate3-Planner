@@ -21,13 +21,13 @@ uids:
 
 # Obsidian Laced Robe
 
-Obsidian Laced Robe is rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that deals Fire damage to enemies on successful [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against their spells, and grants its wearer [resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to Fire damage.
+Obsidian Laced Robe is rare piece of [Clothing](clothing.md) that deals Fire damage to enemies on successful [Saving Throws](../../core-rules/saving-throws.md) against their spells, and grants its wearer [resistance](../../core-rules/damage.md) to Fire damage.
 
 The inside of this robe is dark and faceted like volcanic glass, yet the material is light and soft. Against the skin, it also produces a heat like a toasty fire on a day of snow.
 
 ## Properties
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -37,16 +37,16 @@ The inside of this robe is dark and faceted like volcanic glass, yet the materia
 
 The wearer of this item gains:
 
-- Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Grants [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
-- **[Flaming Revenge](https://bg3.wiki/wiki/Flaming_Revenge)**: On a successful [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a foe's [spell](https://bg3.wiki/wiki/Spell), deal 1d4 + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Fire](https://bg3.wiki/wiki/Fire) damage to them.
+- **[Flaming Revenge](../../features/passive/flaming-revenge.md)**: On a successful [Saving Throw](../../core-rules/saving-throws.md) against a foe's [spell](../../spells/spells.md), deal 1d4 + [proficiency bonus](../../core-rules/proficiency.md) [Fire](../../core-rules/damage-types/fire.md) damage to them.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
 
 ## Notes
 
-*Notes included from [Flaming Revenge](https://bg3.wiki/wiki/Flaming_Revenge):*
+*Notes included from [Flaming Revenge](../../features/passive/flaming-revenge.md):*
 
-- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](https://bg3.wiki/wiki/Sanctuary), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).

@@ -36,19 +36,19 @@ properties:
 
 # Caitiff Staff
 
-**Caitiff Staff** is a rare, moderately enchanted (+2) special variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Caitiff Staff** is a rare, moderately enchanted (+2) special variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 The texture of magic granted by a warlock's patron is largely dependent upon the patron themselves - for example, your standard eldritch patron's probably going to work some eyeball-mottled tentacles in there somewhere.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 190 gp / 530 gpHHonour
@@ -58,16 +58,16 @@ The texture of magic granted by a warlock's patron is largely dependent upon the
 
 **The holder of this item gains:**
 
-- **[Caitiff's Restoration](https://bg3.wiki/wiki/Caitiff%27s_Restoration) (Action)**: Replenish 1 expended Warlock [spell slots](https://bg3.wiki/wiki/Spell_Slot). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Caitiff's Restoration](../../features/actions/caitiffs-restoration.md) (Action)**: Replenish 1 expended Warlock [spell slots](../../spells/spells.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -38 Y: 17: Sold by [Helsik](https://bg3.wiki/wiki/Helsik) once her special stock is unlocked
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) once her special stock is unlocked

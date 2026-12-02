@@ -23,13 +23,13 @@ properties:
 
 # Cap of Curing
 
-The Cap of Curing is an uncommon [Hat](https://bg3.wiki/wiki/Headwear) that heals those inspired by the wearer using [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+The Cap of Curing is an uncommon [Hat](../other/headwear.md) that heals those inspired by the wearer using [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md).
 
 Putting on this hat is somehow enough to lift your spirits.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,16 +42,16 @@ Putting on this hat is somehow enough to lift your spirits.
 
 The wearer of this item gains:
 
-- **[Soothing Songs](https://bg3.wiki/wiki/Soothing_Songs)**: When you inspire an ally using [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), they also regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Soothing Songs](../../features/passive/soothing-songs.md)**: When you inspire an ally using [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md), they also regain 1d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 289 Y: 488: In a locked gilded chest behind a pillar near to where [Alfira](https://bg3.wiki/wiki/Alfira) is composing her song in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 289 Y: 488: In a locked gilded chest behind a pillar near to where [Alfira](../../creatures/alfira.md) is composing her song in the [Emerald Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
-*Notes included from [Soothing Songs](https://bg3.wiki/wiki/Soothing_Songs):*
+*Notes included from [Soothing Songs](../../features/passive/soothing-songs.md):*
 
-- When a creature is healed by [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), the game does not equate this with the wearer of the Cap of Curing directly healing the creature. As such, it does not trigger effects like [Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy) from [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise).
+- When a creature is healed by [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md), the game does not equate this with the wearer of the Cap of Curing directly healing the creature. As such, it does not trigger effects like [Blessed Mercy](../../features/passive/blessed-mercy.md) from [The Whispering Promise](../rings/the-whispering-promise.md).
 - The healing occurs when Bardic Inspiration is given to a creature, not when they actually use it.
-- This effect is only triggered by [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) or [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration). The special [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) granted by [Alfira](https://bg3.wiki/wiki/Alfira) does not trigger the healing, nor does [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration) from the [College of Glamour](https://bg3.wiki/wiki/College_of_Glamour).
+- This effect is only triggered by [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md) or [Combat Inspiration](../../features/actions/combat-inspiration.md). The special [Improved Bardic Inspiration](../../features/actions/improved-bardic-inspiration-class-action.md) granted by [Alfira](../../creatures/alfira.md) does not trigger the healing, nor does [Mantle of Inspiration](../../features/actions/mantle-of-inspiration.md) from the [College of Glamour](../../classes/subclasses/college-of-glamour.md).

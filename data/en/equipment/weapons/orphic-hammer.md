@@ -44,21 +44,21 @@ properties:
 
 # Orphic Hammer
 
-The Orphic Hammer is a legendary, plot-critical +3 [Warhammer](https://bg3.wiki/wiki/Warhammers) with the power to shatter infernal bonds. It also grants the wielder [Advantage](https://bg3.wiki/wiki/Advantage) on saving throws vs spells.
+The Orphic Hammer is a legendary, plot-critical +3 [Warhammer](../other/warhammers.md) with the power to shatter infernal bonds. It also grants the wielder [Advantage](../../core-rules/advantage.md) on saving throws vs spells.
 
-Every contract a devil makes has some form of insurance - this one is cast in [infernal iron](https://bg3.wiki/wiki/Infernal_iron) and was forged in deep, ruinous hellfire.
+Every contract a devil makes has some form of insurance - this one is cast in [infernal iron](../../items/other/infernal-iron.md) and was forged in deep, ruinous hellfire.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 3 (4~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d10 + 3 (4~13) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d8 + 3 (4~11) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d10 + 3 (4~13) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Story Item
   - Enchantment: **+ 3**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 770 gp
@@ -69,41 +69,41 @@ Every contract a devil makes has some form of insurance - this one is cast in [i
 
 **The holder of this item gains:**
 
-- **[Spell Resistance](https://bg3.wiki/wiki/Spell_Resistance)**: You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+- **[Spell Resistance](../../features/passive/spell-resistance.md)**: You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike) (Action)**: Smite the magical bonds keeping a creature [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)), [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)), and [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)), freeing it.
+- **[Unshackling Strike](../../features/actions/unshackling-strike.md) (Action)**: Smite the magical bonds keeping a creature [Restrained](../../conditions/technical/restrained-status-group.md), [Paralyzed](../../conditions/technical/paralyzed-status-group.md), and [Stunned](../../conditions/technical/stunned-status-group.md), freeing it.
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6543 Y: 2921: On the central pedestal in the [Archive](https://bg3.wiki/wiki/House_of_Hope#Archive)
+- [House of Hope](../../locations/house-of-hope.md) X: -6543 Y: 2921: On the central pedestal in the [Archive](../../locations/house-of-hope.md)
 
 ## Notes
 
 - This hammer is the only way to shatter the infernal crystals that shackle:
-  - [Orpheus](https://bg3.wiki/wiki/Orpheus) within the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
-  - [Hope](https://bg3.wiki/wiki/Hope) within the House of Hope
+  - [Orpheus](../../creatures/orpheus.md) within the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
+  - [Hope](../../creatures/hope.md) within the House of Hope
 - While listed here as a story item, it is also a legendary item. See: the `Rarity` data field for `LOW_OrphicHammer`
-- If the player does not have the Orphic Hammer on hand and they choose side with [Orpheus](https://bg3.wiki/wiki/Orpheus), [Raphael](https://bg3.wiki/wiki/Raphael), if still alive, comes to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) to either hand it over to the party after signing a deal or return it to the party if the deal was signed. Refusing the deal, attacking him or not having the Orphic Hammer if Raphael is dead causes an instant Game Over.
+- If the player does not have the Orphic Hammer on hand and they choose side with [Orpheus](../../creatures/orpheus.md), [Raphael](https://bg3.wiki/wiki/Raphael), if still alive, comes to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) to either hand it over to the party after signing a deal or return it to the party if the deal was signed. Refusing the deal, attacking him or not having the Orphic Hammer if Raphael is dead causes an instant Game Over.
 - Attempting to throw the Orphic Hammer into a chasm immediately teleports it back to the nearest safe spot.
 
-*Notes included from [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike):*
+*Notes included from [Unshackling Strike](../../features/actions/unshackling-strike.md):*
 
-- This is the only action in the game able to destroy the Infernal Crystals keeping [Hope](https://bg3.wiki/wiki/Hope) imprisoned.
-- Unshackling Strike does not free [Orpheus](https://bg3.wiki/wiki/Orpheus), instead, the Infernal Crystals (*not* the Minor Orb of Domination) need to be struck with a regular attack while wielding the Orphic Hammer.
+- This is the only action in the game able to destroy the Infernal Crystals keeping [Hope](../../creatures/hope.md) imprisoned.
+- Unshackling Strike does not free [Orpheus](../../creatures/orpheus.md), instead, the Infernal Crystals (*not* the Minor Orb of Domination) need to be struck with a regular attack while wielding the Orphic Hammer.
 - Unshackling Strike uses a melee weapon attack roll, meaning that using it against a friendly creature with high [Armor Class](https://bg3.wiki/wiki/Armor_Class) is likely to result in a miss.
 - Despite its name, this action does not remove the [Shackled](https://bg3.wiki/wiki/Shackled) condition, meaning it cannot be used to free [Valeria](https://bg3.wiki/wiki/Valeria) from the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
 - The icon for this action is reminiscent of the [Dispel Magic](https://baldursgate.fandom.com/wiki/Dispel_Magic_(priest)) icons in *Baldur's Gate 1* and *Baldur's Gate 2*, and it is in fact labelled `Spell_Abjuration_DispelMagic` within the game files. For more details about this [cut content](https://bg3.wiki/wiki/Cut_content), see [Dispel Magic](https://bg3.wiki/wiki/Dispel_Magic).

@@ -25,7 +25,7 @@ uids:
 
 # Scale Mail
 
-**Scale Mail** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Scale Mail** is a common [Medium Armour](armour.md).
 
 A hefty shirt of scale, offering some protection against the slings and arrows of the world.
 
@@ -33,10 +33,10 @@ A hefty shirt of scale, offering some protection against the slings and arrows o
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 65 gp
@@ -47,14 +47,14 @@ A hefty shirt of scale, offering some protection against the slings and arrows o
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for a [Fighter](https://bg3.wiki/wiki/Fighter)
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove): Sold by from [Dammon](https://bg3.wiki/wiki/Dammon)
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid) X: -53 Y: -391: Worn by [Commander Zhalk](https://bg3.wiki/wiki/Zhalk) and [Cambions](https://bg3.wiki/wiki/Cambion_(creature))
-- [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) X: 57 Y: 134: Worn by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for a [Fighter](../../classes/fighter.md)
+- [Emerald Grove](../../locations/emerald-grove.md): Sold by from [Dammon](../../creatures/dammon.md)
+- [Nautiloid](../../locations/nautiloid.md) X: -53 Y: -391: Worn by [Commander Zhalk](../../creatures/zhalk.md) and [Cambions](https://bg3.wiki/wiki/Cambion_(creature))
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Worn by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
 - Worn by several enemies through out the game
 
 # Variant
@@ -62,7 +62,7 @@ The wearer of this item gains:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Scale Mail** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) worn by some members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
+**Scale Mail** is a common [Medium Armour](armour.md) worn by some members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
 
 A hefty shirt of scale, offering some protection against the slings and arrows of the world.
 
@@ -70,10 +70,10 @@ A hefty shirt of scale, offering some protection against the slings and arrows o
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 65 gp
@@ -83,9 +83,9 @@ A hefty shirt of scale, offering some protection against the slings and arrows o
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -61 Y: 599: Worn by [Gauntlet Dain](https://bg3.wiki/wiki/Dain)
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -63 Y: 588: Worn by [Fist Recruit Ephren](https://bg3.wiki/wiki/Ephren)
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -61 Y: 599: Worn by [Gauntlet Dain](https://bg3.wiki/wiki/Dain)
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 588: Worn by [Fist Recruit Ephren](https://bg3.wiki/wiki/Ephren)

@@ -22,69 +22,69 @@ properties:
 
 # Longswords
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• Longswords<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• Longswords<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Longswords are a type of versatile martial melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most longswords, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Longsword](https://bg3.wiki/wiki/Longsword). Further down below, you can find a list of all longswords in the game.
+Longswords are a type of versatile martial melee [weapon](../weapons/weapons.md). The following are some base attributes common to most longswords, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Longsword](../weapons/longsword.md). Further down below, you can find a list of all longswords in the game.
 
 ## Properties
 
-- **One-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of longswords
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Battle-Worn Blade](https://bg3.wiki/wiki/Battle-Worn_Blade) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [Bonesaw](https://bg3.wiki/wiki/Bonesaw) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [Githyanki Longsword](https://bg3.wiki/wiki/Githyanki_Longsword) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [King's Knife](https://bg3.wiki/wiki/King%27s_Knife) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [Rusty Longsword](https://bg3.wiki/wiki/Rusty_Longsword) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 4 |  |
-| [Longsword](https://bg3.wiki/wiki/Longsword) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [Longsword](https://bg3.wiki/wiki/Longsword) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [Bonesaw (+1)](https://bg3.wiki/wiki/Bonesaw_(%2B1)) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 85 | [Incise Ligaments](https://bg3.wiki/wiki/Incise_Ligaments) (Action) Grind your saw's blackest teeth into an enemy's calves and possibly [Slow](https://bg3.wiki/wiki/Slowed_(condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Ceremonial Longsword](https://bg3.wiki/wiki/Ceremonial_Longsword) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
-| [Githyanki Longsword (+1)](https://bg3.wiki/wiki/Githyanki_Longsword_(%2B1)) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
-| [Katana](https://bg3.wiki/wiki/Katana) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
-| [Longsword +1](https://bg3.wiki/wiki/Longsword_%2B1) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
-| [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 100 | [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)If an adamantine weapon hits an object, the hit is always critical.[Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing))This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage. |
-| [Blackguard's Sword](https://bg3.wiki/wiki/Blackguard%27s_Sword) | +2 | 1d8 + 2<br>1d4 | Slashing<br>Necrotic | 1.35 kg<br>2.7 lb | 250 | [Dazing Smite](https://bg3.wiki/wiki/Dazing_Smite)On a hit infused with one of your [Smites](https://bg3.wiki/wiki/Divine_Smite), the target must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed_(condition)). |
-| [Blade of Oppressed Souls](https://bg3.wiki/wiki/Blade_of_Oppressed_Souls) | +1 | 1d8 + 1<br>1d4 | Slashing<br>Psychic | 1.35 kg<br>2.7 lb | 250 | [Crowning Strike](https://bg3.wiki/wiki/Crowning_Strike) (Action) Unleash the wails of the dead that fell to your blade, and possibly instil [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness_(Condition)) in the target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Sting The Helpless](https://bg3.wiki/wiki/Sting_The_Helpless)A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) targets. [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands) (Action) Your attack conjures thick sticky webbing that possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed_(Condition)) your target(s). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Stirring Execution](https://bg3.wiki/wiki/Stirring_Execution)When you kill an enemy, allies within 9 m (30 ft) gain [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your*[[See: Bugs](https://bg3.wiki/wiki/Stirring_Execution#Bugs)]* Charisma [Modifier](https://bg3.wiki/wiki/Ability_Modifier) (minimum 1). • **[Charisma](https://bg3.wiki/wiki/Charisma)** +2 [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike) (Action + Bonus Action) Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](https://bg3.wiki/wiki/Commander%27s_Strike_(Attack)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Larethian's Wrath](https://bg3.wiki/wiki/Larethian%27s_Wrath) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Razor Gale](https://bg3.wiki/wiki/Razor_Gale) (Action) Swing your weapon in a cyclone of steel that deals razorblade-sharp damage to all enemies within range. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Longsword +2](https://bg3.wiki/wiki/Longsword_%2B2) | +2 | 1d8 + 2 | Slashing | 1.35 kg<br>2.7 lb | 125 |  |
-| [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | • [Performance](https://bg3.wiki/wiki/Performance) +1 [Phalar Aluve: Melody](https://bg3.wiki/wiki/Phalar_Aluve:_Melody) (Action) The sword hums in anticipation, ready to [Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing) or [Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek) (see bugs on their respective pages). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Sword of the Emperor](https://bg3.wiki/wiki/Sword_of_the_Emperor) | +2 | 1d8 + 2 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Shapeshifter Slayer](https://bg3.wiki/wiki/Shapeshifter_Slayer)This weapon deals an additional **1d4** damage against shapeshifters or polymorphed creatures.[Magical Durability](https://bg3.wiki/wiki/Magical_Durability_(%2B2))The wielder has a +2 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells. |
-| [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword) | +2 | 1d8 + 2<br>1d4 | Slashing<br>Psychic | 1.35 kg<br>2.7 lb | 630 | [Interplanar Slayer](https://bg3.wiki/wiki/Interplanar_Slayer)This weapon grants a +1d4 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [githyanki](https://bg3.wiki/wiki/Githyanki), [aberrations](https://bg3.wiki/wiki/Aberration), [fiends](https://bg3.wiki/wiki/Fiend), and [elementals](https://bg3.wiki/wiki/Elemental). [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite) (Action + Bonus Action) Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
+| [Battle-Worn Blade](../weapons/battle-worn-blade.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [Bonesaw](../weapons/bonesaw.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [Githyanki Longsword](../weapons/githyanki-longsword.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [King's Knife](../weapons/kings-knife.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [Rusty Longsword](../weapons/rusty-longsword.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 4 |  |
+| [Longsword](../weapons/longsword.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [Longsword](../weapons/longsword.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [Bonesaw (+1)](../weapons/bonesaw-plus-1.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 85 | [Incise Ligaments](../../features/actions/incise-ligaments.md) (Action) Grind your saw's blackest teeth into an enemy's calves and possibly [Slow](../../conditions/slowed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Ceremonial Longsword](../weapons/ceremonial-longsword.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
+| [Githyanki Longsword (+1)](../weapons/githyanki-longsword-plus-1.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
+| [Katana](../weapons/katana.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
+| [Longsword +1](../weapons/longsword-plus-1.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 55 |  |
+| [Adamantine Longsword](../weapons/adamantine-longsword.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 100 | [Diamondsbane](../../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical.[Lethal Weapon](../../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage. |
+| [Blackguard's Sword](../weapons/blackguards-sword.md) | +2 | 1d8 + 2<br>1d4 | Slashing<br>Necrotic | 1.35 kg<br>2.7 lb | 250 | [Dazing Smite](../../features/passive/dazing-smite.md)On a hit infused with one of your [Smites](../../features/actions/divine-smite.md), the target must succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Dazed](../../conditions/dazed.md). |
+| [Blade of Oppressed Souls](../weapons/blade-of-oppressed-souls.md) | +1 | 1d8 + 1<br>1d4 | Slashing<br>Psychic | 1.35 kg<br>2.7 lb | 250 | [Crowning Strike](../../features/actions/crowning-strike.md) (Action) Unleash the wails of the dead that fell to your blade, and possibly instil [Crown of Madness](../../conditions/crown-of-madness-condition.md) in the target. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Cruel Sting](../weapons/cruel-sting.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Sting The Helpless](../../features/passive/sting-the-helpless.md)A [Drow](../../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) against [Restrained](../../conditions/restrained.md) targets. [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md) (Action) Your attack conjures thick sticky webbing that possibly [Enwebs](../../conditions/enwebbed.md) your target(s). (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Duke Ravengard's Longsword](../weapons/duke-ravengards-longsword.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Stirring Execution](../../features/passive/stirring-execution.md)When you kill an enemy, allies within 9 m (30 ft) gain [temporary hit points](../../core-rules/hit-points.md) equal to your*[[See: Bugs](../../features/passive/stirring-execution.md)]* Charisma [Modifier](../../core-rules/abilities.md) (minimum 1). • **[Charisma](../../core-rules/abilities/charisma.md)** +2 [Commander's Strike](../../features/actions/commanders-strike.md) (Action + Bonus Action) Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](../../features/actions/commanders-strike-attack.md). (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Larethian's Wrath](../weapons/larethians-wrath.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Razor Gale](../../features/actions/razor-gale.md) (Action) Swing your weapon in a cyclone of steel that deals razorblade-sharp damage to all enemies within range. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Longsword +2](../weapons/longsword-plus-2.md) | +2 | 1d8 + 2 | Slashing | 1.35 kg<br>2.7 lb | 125 |  |
+| [Phalar Aluve](../weapons/phalar-aluve.md) | +1 | 1d8 + 1 | Slashing | 1.35 kg<br>2.7 lb | 250 | • [Performance](../../core-rules/skills/performance.md) +1 [Phalar Aluve: Melody](../../features/actions/phalar-aluve-melody.md) (Action) The sword hums in anticipation, ready to [Sing](../../features/actions/phalar-aluve-sing.md) or [Shriek](../../features/actions/phalar-aluve-shriek.md) (see bugs on their respective pages). (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Sword of the Emperor](../weapons/sword-of-the-emperor.md) | +2 | 1d8 + 2 | Slashing | 1.35 kg<br>2.7 lb | 250 | [Shapeshifter Slayer](../../features/passive/shapeshifter-slayer.md)This weapon deals an additional **1d4** damage against shapeshifters or polymorphed creatures.[Magical Durability](../../features/passive/magical-durability-plus-2.md)The wielder has a +2 bonus to [Saving Throws](../../core-rules/saving-throws.md) against spells. |
+| [Voss' Silver Sword](../weapons/voss-silver-sword.md) | +2 | 1d8 + 2<br>1d4 | Slashing<br>Psychic | 1.35 kg<br>2.7 lb | 630 | [Interplanar Slayer](../../features/passive/interplanar-slayer.md)This weapon grants a +1d4 bonus to damage and [Attack Rolls](../../core-rules/attacks.md) against [githyanki](../../races/githyanki.md), [aberrations](../../races/aberration.md), [fiends](../../races/fiend.md), and [elementals](../../races/elemental.md). [Wrathful Smite](../../spells/level-1/wrathful-smite.md) (Action + Bonus Action) Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).) |
 
 ## Legacy content
 
-- [Arduous Flame Blade](https://bg3.wiki/wiki/Arduous_Flame_Blade) - *unobtainable*
-- [Blood-Bound Blade](https://bg3.wiki/wiki/Blood-Bound_Blade) - *unobtainable*
-- [Githyanki Longsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Longsword_(Psionic)) - *unobtainable*
-- [Infernal Longsword](https://bg3.wiki/wiki/Infernal_Longsword) - *unobtainable*
-- [Moonblade](https://bg3.wiki/wiki/Moonblade) - *unobtainable*
-- [Render of Scrumptious Flesh](https://bg3.wiki/wiki/Render_of_Scrumptious_Flesh) - *unobtainable*
-- [Singing Sword](https://bg3.wiki/wiki/Singing_Sword) - *unobtainable*
+- [Arduous Flame Blade](../weapons/arduous-flame-blade.md) - *unobtainable*
+- [Blood-Bound Blade](../weapons/blood-bound-blade.md) - *unobtainable*
+- [Githyanki Longsword (Psionic)](../weapons/githyanki-longsword-psionic.md) - *unobtainable*
+- [Infernal Longsword](../weapons/infernal-longsword.md) - *unobtainable*
+- [Moonblade](../weapons/moonblade.md) - *unobtainable*
+- [Render of Scrumptious Flesh](../weapons/render-of-scrumptious-flesh.md) - *unobtainable*
+- [Singing Sword](../weapons/singing-sword.md) - *unobtainable*

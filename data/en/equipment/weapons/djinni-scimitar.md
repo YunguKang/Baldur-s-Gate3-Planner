@@ -50,16 +50,16 @@ Contrary to popular belief, your standard djinni doesn't grant wishes, unless th
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 2d10 (2~20) [Poison](https://bg3.wiki/wiki/Poison)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 2d10 (2~20) [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Common
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 30 gp
@@ -67,20 +67,20 @@ Contrary to popular belief, your standard djinni doesn't grant wishes, unless th
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by [Djinni](https://bg3.wiki/wiki/Djinni)
+- Carried by [Djinni](../../creatures/djinni.md)
 
 ## Notes
 
 - As of Patch 6, this weapon is obtainable using a controller by following the same steps that worked on keyboard and mouse before patch 5:
-  - Kill a Djinni summoned by [Castigated By Divinity](https://bg3.wiki/wiki/Castigated_By_Divinity) and pick up its body
+  - Kill a Djinni summoned by [Castigated By Divinity](../../conditions/castigated-by-divinity.md) and pick up its body
   - Open any character's inventory, select their melee main-hand equipment slot and press A/X
   - Select the Djinni Scimitar from the menu that appears to equip it to the currently selected character
   - This also works on PC but must be done using a controller, as this same glitch no longer works using keyboard & mouse
@@ -89,4 +89,4 @@ Contrary to popular belief, your standard djinni doesn't grant wishes, unless th
   - Place a weapon with the "[Can be consumed by Gale](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale)" tag on the ground.
   - As the Djinni, select the weapon and select the 'use' option. This will equip the weapon.
   - Pickpocket the Scimitar from the Djinni's inventory.
-- Djinni summoned through [Planar Ally](https://bg3.wiki/wiki/Planar_Ally) can be bugged into swapping this weapon to a player character's equipment with a mouse and keyboard.
+- Djinni summoned through [Planar Ally](../../spells/level-6/planar-ally.md) can be bugged into swapping this weapon to a player character's equipment with a mouse and keyboard.

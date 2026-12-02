@@ -22,13 +22,13 @@ properties:
 
 # Spiderstep Boots
 
-Spiderstep Boots are an uncommon pair of [Boots](https://bg3.wiki/wiki/Footwear) that allow the wearer to walk across webs freely.
+Spiderstep Boots are an uncommon pair of [Boots](../other/footwear.md) that allow the wearer to walk across webs freely.
 
 Slightly sticky to the touch, these boots have an excellent grip.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,14 +41,14 @@ Slightly sticky to the touch, these boots have an excellent grip.
 
 The wearer of this item gains:
 
-- **[Spider Step](https://bg3.wiki/wiki/Spider_Step)**: Immune to being [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)). Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is not affected by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces.
+- **[Spider Step](../../features/passive/spider-step.md)**: Immune to being [Enwebbed](../../conditions/enwebbed.md). Your [Movement Speed](../../core-rules/resources.md) is not affected by [Web](../../core-rules/surfaces/web-surface.md) surfaces.
 
 ## Where to find
 
-- [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) X: -514 Y: -411: In a heavy chest in the Arachnomancer's lab
+- [Whispering Depths](../../locations/whispering-depths.md) X: -514 Y: -411: In a heavy chest in the Arachnomancer's lab
 
 ## Notes
 
-*Notes included from [Spider Step](https://bg3.wiki/wiki/Spider_Step):*
+*Notes included from [Spider Step](../../features/passive/spider-step.md):*
 
-- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) instead of the usual [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) condition.
+- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.

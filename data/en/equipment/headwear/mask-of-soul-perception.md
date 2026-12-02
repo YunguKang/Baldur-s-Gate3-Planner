@@ -20,13 +20,13 @@ uids:
 
 # Mask of Soul Perception
 
-Mask of Soul Perception is a very rare [Helmet](https://bg3.wiki/wiki/Helmets) that increases a wearer's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Initiative Rolls](https://bg3.wiki/wiki/Initiative), and [Perception Checks](https://bg3.wiki/wiki/Perception) by 2. The wearer can also cast [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Mask of Soul Perception is a very rare [Helmet](../other/headwear.md) that increases a wearer's [Attack Rolls](../../core-rules/attacks.md), [Initiative Rolls](../../core-rules/initiative.md), and [Perception Checks](../../core-rules/skills/perception.md) by 2. The wearer can also cast [Detect Thoughts](../../spells/level-2/detect-thoughts.md) once per [Short Rest](../../core-rules/resting.md).
 
 Formerly worn by Autumnal Baskin, a professional mediator turned bare-knuckle champion, who gained enlightenment via two methods. The first was giving up her addictive reliance on secluded caves and lonely mountaintops, and getting a bit more sociable. This involved many new skirts. Most of them lavender.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 1300 gp
@@ -36,10 +36,10 @@ Formerly worn by Autumnal Baskin, a professional mediator turned bare-knuckle ch
 
 The wearer of this item gains:
 
-- **[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) (Action)**: Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Detect Thoughts](../../spells/level-2/detect-thoughts.md) (Action)**: Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Soul Perception](https://bg3.wiki/wiki/Soul_Perception)**: Gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Initiative Rolls](https://bg3.wiki/wiki/Initiative), and [Perception Checks](https://bg3.wiki/wiki/Perception).
+- **[Soul Perception](../../features/passive/soul-perception.md)**: Gain a +2 bonus to [Attack Rolls](../../core-rules/attacks.md), [Initiative Rolls](../../core-rules/initiative.md), and [Perception Checks](../../core-rules/skills/perception.md).
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -33 Y: 20: in a locked [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) (DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) in [Helsik's](https://bg3.wiki/wiki/Helsik) room upstairs
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -33 Y: 20: in a locked [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) (DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) in [Helsik's](../../creatures/helsik.md) room upstairs

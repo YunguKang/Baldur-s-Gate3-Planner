@@ -21,13 +21,13 @@ uids:
 
 # Hoarfrost Boots
 
-Hoarfrost Boots are an uncommon pair of [Boots](https://bg3.wiki/wiki/Boots) that allow the wearer to not slip on icy surfaces.
+Hoarfrost Boots are an uncommon pair of [Boots](../other/footwear.md) that allow the wearer to not slip on icy surfaces.
 
 A smattering of tiny ice crystals have formed cleats on the soles of these hardy boots.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp
@@ -37,8 +37,8 @@ A smattering of tiny ice crystals have formed cleats on the soles of these hardy
 
 The wearer of this item gains:
 
-- **[Hoarfrost Balance](https://bg3.wiki/wiki/Hoarfrost_Balance)**: You cannot fall [Prone](https://bg3.wiki/wiki/Prone_(condition)) while traversing [Icy](https://bg3.wiki/wiki/Ice_(surface)) terrain.
+- **[Hoarfrost Balance](../../features/passive/hoarfrost-balance.md)**: You cannot fall [Prone](../../conditions/prone.md) while traversing [Icy](../../core-rules/surfaces/ice.md) terrain.
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1335 Y: -660: Inside a display case in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Inquisitor's_Chamber)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1335 Y: -660: Inside a display case in the [Inquisitor's Chamber](../../locations/creche-yllek.md)

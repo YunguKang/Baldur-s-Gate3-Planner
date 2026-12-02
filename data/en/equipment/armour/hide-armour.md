@@ -19,7 +19,7 @@ uids:
 
 # Hide Armour
 
-**Hide Armour** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Hide Armour** is a common [Medium Armour](armour.md).
 
 Constructed from carefully-chosen animal hides tanned, hardened and varnished to a gleaming finish.
 
@@ -27,10 +27,10 @@ Constructed from carefully-chosen animal hides tanned, hardened and varnished to
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 5.4 kg (10.8 lb)
 - Price: 60 gp
@@ -38,4 +38,4 @@ Constructed from carefully-chosen animal hides tanned, hardened and varnished to
 
 ## Notes
 
-Since Patch #7, this armour can be found worn by [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) in the cage after the crash of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), if she was stripped of her personal armour in the [Prologue](https://bg3.wiki/wiki/Prologue). Her original armour must not be in her inventory or she will requip it instead of having this armour.
+Since Patch #7, this armour can be found worn by [Lae'zel](../../creatures/laezel.md) in the cage after the crash of the [Nautiloid](../../locations/nautiloid.md), if she was stripped of her personal armour in the [Prologue](../../quests/escape-the-nautiloid.md). Her original armour must not be in her inventory or she will requip it instead of having this armour.

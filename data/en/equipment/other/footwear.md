@@ -23,57 +23,57 @@ These pieces of footwear don't require any kind of [Armour Proficiency](../armou
 
 | Item | Weight | Price | Special |
 |---|---|---|---|
-| [Appreciably-Cared-For Boots](https://bg3.wiki/wiki/Appreciably-Cared-For_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Cleverly Cobbled Boots](https://bg3.wiki/wiki/Cleverly_Cobbled_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Curled-Toe Boots](https://bg3.wiki/wiki/Curled-Toe_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Drow Leather Boots](https://bg3.wiki/wiki/Drow_Leather_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Firm-Soled Boots](https://bg3.wiki/wiki/Firm-Soled_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Grovetender Boots](https://bg3.wiki/wiki/Grovetender_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Hardily Constructed Boots](https://bg3.wiki/wiki/Hardily_Constructed_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Heavy Boots](https://bg3.wiki/wiki/Heavy_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Humbly Cobbled Shoes](https://bg3.wiki/wiki/Humbly_Cobbled_Shoes) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Jaheira's Boots](https://bg3.wiki/wiki/Jaheira's_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Karlach's Boots](https://bg3.wiki/wiki/Karlach's_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Leather Boots](https://bg3.wiki/wiki/Leather_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Leather Boots](https://bg3.wiki/wiki/Leather_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Lonely Left Boot of Elvenkind](https://bg3.wiki/wiki/Lonely_Left_Boot_of_Elvenkind) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Monastic Boots](https://bg3.wiki/wiki/Monastic_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Plain Boots](https://bg3.wiki/wiki/Plain_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Quite Fashionable Boots](https://bg3.wiki/wiki/Quite_Fashionable_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Simple Boots](https://bg3.wiki/wiki/Simple_Boots) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Smarmy Swaggerer Boots](https://bg3.wiki/wiki/Smarmy_Swaggerer_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Soft and Comfortable Shoes](https://bg3.wiki/wiki/Soft_and_Comfortable_Shoes) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Stiffly-Shod Boots](https://bg3.wiki/wiki/Stiffly-Shod_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Thin-Soled Shoes](https://bg3.wiki/wiki/Thin-Soled_Shoes) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Tidy Slender Boots](https://bg3.wiki/wiki/Tidy_Slender_Boots) | 0.55 kg<br>1.1 lb | 15 |  |
-| [Tough Shoes](https://bg3.wiki/wiki/Tough_Shoes) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Tough-Soled Shoes](https://bg3.wiki/wiki/Tough-Soled_Shoes) | 0.55 kg<br>1.1 lb | 5 |  |
-| [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort) | 0.55 kg<br>1.1 lb | 70 | [The Comeback](https://bg3.wiki/wiki/The_Comeback)When the wearer heals a target, it gains an additional 3 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). |
-| [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour) | 0.55 kg<br>1.1 lb | 70 | [Arcane Echomalefaction](https://bg3.wiki/wiki/Arcane_Echomalefaction)When the wearer inflicts a condition upon a hostile creature, they also inflict 2 turns of [Reverberation](https://bg3.wiki/wiki/Reverberation_(condition)).*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Echomalefaction#Bugs)]* |
-| [Boots of Very Fast Blinking](https://bg3.wiki/wiki/Boots_of_Very_Fast_Blinking) | 0.55 kg<br>1.1 lb | 1 | [Disrobing Blinkstep](https://bg3.wiki/wiki/Disrobing_Blinkstep) (Bonus Action) You teleport to an unoccupied space you can see. However, your clothes do not teleport with you. (Recharge: Per turn.) |
-| [Cinder Shoes](https://bg3.wiki/wiki/Cinder_Shoes) | 0.55 kg<br>1.1 lb | 70 | [Cinders](https://bg3.wiki/wiki/Cinders)Whenever you [Burn](../../conditions/burning.md) an enemy, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)). |
-| [Hoarfrost Boots](https://bg3.wiki/wiki/Hoarfrost_Boots) | 0.55 kg<br>1.1 lb | 70 | [Hoarfrost Balance](https://bg3.wiki/wiki/Hoarfrost_Balance)You cannot fall [Prone](https://bg3.wiki/wiki/Prone_(condition)) while traversing [Icy](https://bg3.wiki/wiki/Ice_(surface)) terrain. |
-| [Mystra's Grace](https://bg3.wiki/wiki/Mystra's_Grace) | 0.55 kg<br>1.1 lb | 70 | [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) (Bonus Action) Cast as a level 1 spell at will. |
-| [Spiderstep Boots](https://bg3.wiki/wiki/Spiderstep_Boots) | 0.55 kg<br>1.1 lb | 70 | [Spider Step](https://bg3.wiki/wiki/Spider_Step)Immune to being [Enwebbed](../../conditions/enwebbed.md). Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is not affected by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces. |
-| [Tyrannical Jackboots](https://bg3.wiki/wiki/Tyrannical_Jackboots) | 0.55 kg<br>1.1 lb | 100 | [Scintillating](https://bg3.wiki/wiki/Scintillating)You gain a +1 bonus to [Charisma](../../core-rules/abilities/charisma.md) [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Varsh Ko'kuu's Boots](https://bg3.wiki/wiki/Varsh_Ko'kuu's_Boots) | 0.55 kg<br>1.1 lb | 70 | [Caretaker's Care](https://bg3.wiki/wiki/Caretaker's_Care) [Acidic](https://bg3.wiki/wiki/Acid_(surface)) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage. |
-| [Acrobat Shoes](https://bg3.wiki/wiki/Acrobat_Shoes) | 0.55 kg<br>1.1 lb | 35 | • [Acrobatics](../../core-rules/skills/acrobatics.md) +1<br>• [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Boots of Apparent Death](https://bg3.wiki/wiki/Boots_of_Apparent_Death) | 0.55 kg<br>1.1 lb | 190 | [Feign Death](https://bg3.wiki/wiki/Feign_Death) (Action + Level 3 Spell Slot) Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Boots of Arcane Bolstering](https://bg3.wiki/wiki/Boots_of_Arcane_Bolstering) | 0.55 kg<br>1.1 lb | 190 | [Rapid Caster](https://bg3.wiki/wiki/Rapid_Caster)Each time they [Dash](https://bg3.wiki/wiki/Dash), the wearer gains [Arcane Charge](../../conditions/arcane-charge.md) for 2 turns. |
-| [Boots of Brilliance](https://bg3.wiki/wiki/Boots_of_Brilliance) | 0.55 kg<br>1.1 lb | 190 | [Restore Bardic Inspiration](https://bg3.wiki/wiki/Restore_Bardic_Inspiration) (Action) Play your instrument to restore one of your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) slots. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Boots of Genial Striding](https://bg3.wiki/wiki/Boots_of_Genial_Striding) | 0.55 kg<br>1.1 lb | 190 | [Genial Strider](https://bg3.wiki/wiki/Genial_Strider)The wearer's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is unimpeded by [Difficult Terrain](../../conditions/difficult-terrain.md). |
-| [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed) | 0.55 kg<br>1.1 lb | 190 | [Click Heels](https://bg3.wiki/wiki/Click_Heels) (Bonus Action) Click the heels of your boots to gain speed and freedom of movement. |
-| [Boots of Uninhibited Kushigo](https://bg3.wiki/wiki/Boots_of_Uninhibited_Kushigo) | 0.55 kg<br>1.1 lb | 190 | [Experienced And Deadly](https://bg3.wiki/wiki/Experienced_And_Deadly)The wearer deals additional damage equal to their [Wisdom](../../core-rules/abilities/wisdom.md) Modifier with unarmed strikes. |
-| [Evasive Shoes](https://bg3.wiki/wiki/Evasive_Shoes) | 0.55 kg<br>1.1 lb | 95 | • [Acrobatics](../../core-rules/skills/acrobatics.md) +1<br>• [Armour Class](../../core-rules/armour-class.md) +1 |
-| [Linebreaker Boots](https://bg3.wiki/wiki/Linebreaker_Boots) | 0.55 kg<br>1.1 lb | 190 | [Adrenaline Rush](https://bg3.wiki/wiki/Adrenaline_Rush)When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 3 turns.*[[See: Bugs](https://bg3.wiki/wiki/Adrenaline_Rush#Bugs)]* |
-| [Slinging Shoes](https://bg3.wiki/wiki/Slinging_Shoes) | 0.55 kg<br>1.1 lb | 35 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1 [Shoe Slinger](https://bg3.wiki/wiki/Shoe_Slinger)Returns to its owner when thrown. On a hit deal an additional 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
-| [Spaceshunt Boots](https://bg3.wiki/wiki/Spaceshunt_Boots) | 0.55 kg<br>1.1 lb | 190 | [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) (Action + Level 4 Spell Slot) Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Springstep Boots](https://bg3.wiki/wiki/Springstep_Boots) | 0.55 kg<br>1.1 lb | 190 | [Swift Strides](https://bg3.wiki/wiki/Swift_Strides)When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action during combat, they gain [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) for 3 turns. |
-| [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes) | 0.55 kg<br>1.1 lb | 35 | • [Acrobatics](../../core-rules/skills/acrobatics.md) +1 [Refined Vaulting](https://bg3.wiki/wiki/Refined_Vaulting) [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft). |
-| [The Watersparkers](https://bg3.wiki/wiki/The_Watersparkers) | 0.55 kg<br>1.1 lb | 190 | [Electrify Water](https://bg3.wiki/wiki/Electrify_Water)When the wearer stands in [Water](https://bg3.wiki/wiki/Water_(surface)) during combat, it becomes [Electrified Water](https://bg3.wiki/wiki/Electrified_Water).[Watersparks](https://bg3.wiki/wiki/Watersparks)If the wearer starts their turn on an [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) surface, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)). |
-| [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots) | 0.55 kg<br>1.1 lb | 70 | [Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) (Bonus Action + Movement Speed) Leap at a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: Per turn.) [Evasive Instinct](https://bg3.wiki/wiki/Evasive_Instinct)You have a +1 bonus to [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) as long as you are not wearing [armour](../armour/armour.md) or holding a [shield](https://bg3.wiki/wiki/Shields).[Refined Vaulting](https://bg3.wiki/wiki/Refined_Vaulting) [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft). |
-| [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots) | 2 kg<br>4 lb | 450 | [Hellcrawler](https://bg3.wiki/wiki/Hellcrawler) (Bonus Action) Teleport to an area and deal 2d8[Fire](../../unsorted/fire.md) damage where you land. The impact blast spreads in a 3 m / 10 ft zone. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) [Steadfast](https://bg3.wiki/wiki/Steadfast)You cannot be forcibly moved by a foe's spells or actions, and you ignore the effects of [Difficult Terrain](../../conditions/difficult-terrain.md).[Infernal Evasion](https://bg3.wiki/wiki/Infernal_Evasion)When you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you may use your [Reaction](../../core-rules/resources.md) to succeed instead. |
-| [Disintegrating Night Walkers](https://bg3.wiki/wiki/Disintegrating_Night_Walkers) | 0.55 kg<br>1.1 lb | 360 | [Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action) Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) [Night Walker](https://bg3.wiki/wiki/Night_Walker)The affected creature cannot be [Enwebbed](../../conditions/enwebbed.md), [Entangled](https://bg3.wiki/wiki/Entangled), or [Ensnared](../../conditions/ensnared-ensnaring-strike.md) and cannot slip on [Grease](https://bg3.wiki/wiki/Grease_(surface)) or [Ice](https://bg3.wiki/wiki/Ice). |
+| [Appreciably-Cared-For Boots](../footwear/appreciably-cared-for-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Cleverly Cobbled Boots](../footwear/cleverly-cobbled-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Curled-Toe Boots](../footwear/curled-toe-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Drow Leather Boots](../footwear/drow-leather-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Firm-Soled Boots](../footwear/firm-soled-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Grovetender Boots](../footwear/grovetender-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Hardily Constructed Boots](../footwear/hardily-constructed-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Heavy Boots](../footwear/heavy-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Humbly Cobbled Shoes](../footwear/humbly-cobbled-shoes.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Jaheira's Boots](../footwear/jaheiras-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Karlach's Boots](../footwear/karlachs-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Leather Boots](../footwear/leather-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Leather Boots](../footwear/leather-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Lonely Left Boot of Elvenkind](../footwear/lonely-left-boot-of-elvenkind.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Monastic Boots](../footwear/monastic-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Plain Boots](../footwear/plain-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Quite Fashionable Boots](../footwear/quite-fashionable-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Simple Boots](../footwear/simple-boots.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Smarmy Swaggerer Boots](../footwear/smarmy-swaggerer-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Soft and Comfortable Shoes](../footwear/soft-and-comfortable-shoes.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Stiffly-Shod Boots](../footwear/stiffly-shod-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Thin-Soled Shoes](../footwear/thin-soled-shoes.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Tidy Slender Boots](../footwear/tidy-slender-boots.md) | 0.55 kg<br>1.1 lb | 15 |  |
+| [Tough Shoes](../footwear/tough-shoes.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Tough-Soled Shoes](../footwear/tough-soled-shoes.md) | 0.55 kg<br>1.1 lb | 5 |  |
+| [Boots of Aid and Comfort](../footwear/boots-of-aid-and-comfort.md) | 0.55 kg<br>1.1 lb | 70 | [The Comeback](../../features/passive/the-comeback.md)When the wearer heals a target, it gains an additional 3 [temporary hit points](../../core-rules/hit-points.md). |
+| [Boots of Stormy Clamour](../footwear/boots-of-stormy-clamour.md) | 0.55 kg<br>1.1 lb | 70 | [Arcane Echomalefaction](../../features/passive/arcane-echomalefaction.md)When the wearer inflicts a condition upon a hostile creature, they also inflict 2 turns of [Reverberation](../../conditions/reverberation.md).*[[See: Bugs](../../features/passive/arcane-echomalefaction.md)]* |
+| [Boots of Very Fast Blinking](../footwear/boots-of-very-fast-blinking.md) | 0.55 kg<br>1.1 lb | 1 | [Disrobing Blinkstep](../../spells/level-2/disrobing-blinkstep.md) (Bonus Action) You teleport to an unoccupied space you can see. However, your clothes do not teleport with you. (Recharge: Per turn.) |
+| [Cinder Shoes](../footwear/cinder-shoes.md) | 0.55 kg<br>1.1 lb | 70 | [Cinders](../../features/passive/cinders.md)Whenever you [Burn](../../conditions/burning.md) an enemy, you gain 2 turns of [Heat](../../conditions/heat.md). |
+| [Hoarfrost Boots](../footwear/hoarfrost-boots.md) | 0.55 kg<br>1.1 lb | 70 | [Hoarfrost Balance](../../features/passive/hoarfrost-balance.md)You cannot fall [Prone](../../conditions/prone.md) while traversing [Icy](../../core-rules/surfaces/ice.md) terrain. |
+| [Mystra's Grace](../footwear/mystras-grace.md) | 0.55 kg<br>1.1 lb | 70 | [Feather Fall](../../spells/level-1/feather-fall.md) (Bonus Action) Cast as a level 1 spell at will. |
+| [Spiderstep Boots](../footwear/spiderstep-boots.md) | 0.55 kg<br>1.1 lb | 70 | [Spider Step](../../features/passive/spider-step.md)Immune to being [Enwebbed](../../conditions/enwebbed.md). Your [Movement Speed](../../core-rules/resources.md) is not affected by [Web](../../core-rules/surfaces/web-surface.md) surfaces. |
+| [Tyrannical Jackboots](../footwear/tyrannical-jackboots.md) | 0.55 kg<br>1.1 lb | 100 | [Scintillating](../../features/passive/scintillating.md)You gain a +1 bonus to [Charisma](../../core-rules/abilities/charisma.md) [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md). |
+| [Varsh Ko'kuu's Boots](../footwear/varsh-kokuus-boots.md) | 0.55 kg<br>1.1 lb | 70 | [Caretaker's Care](../../features/passive/caretakers-care.md) [Acidic](../../core-rules/surfaces/acid-surface.md) surfaces don't affect you, and you are [Resistant](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage. |
+| [Acrobat Shoes](../footwear/acrobat-shoes.md) | 0.55 kg<br>1.1 lb | 35 | • [Acrobatics](../../core-rules/skills/acrobatics.md) +1<br>• [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md). |
+| [Boots of Apparent Death](../footwear/boots-of-apparent-death.md) | 0.55 kg<br>1.1 lb | 190 | [Feign Death](../../spells/level-3/feign-death.md) (Action + Level 3 Spell Slot) Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Boots of Arcane Bolstering](../footwear/boots-of-arcane-bolstering.md) | 0.55 kg<br>1.1 lb | 190 | [Rapid Caster](../../features/passive/rapid-caster.md)Each time they [Dash](../../features/actions/dash.md), the wearer gains [Arcane Charge](../../conditions/arcane-charge.md) for 2 turns. |
+| [Boots of Brilliance](../footwear/boots-of-brilliance.md) | 0.55 kg<br>1.1 lb | 190 | [Restore Bardic Inspiration](../../features/actions/restore-bardic-inspiration.md) (Action) Play your instrument to restore one of your [Bardic Inspiration](../../features/other/bardic-inspiration-resource.md) slots. (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Boots of Genial Striding](../footwear/boots-of-genial-striding.md) | 0.55 kg<br>1.1 lb | 190 | [Genial Strider](../../features/passive/genial-strider.md)The wearer's [Movement Speed](../../core-rules/resources.md) is unimpeded by [Difficult Terrain](../../conditions/difficult-terrain.md). |
+| [Boots of Speed](../footwear/boots-of-speed.md) | 0.55 kg<br>1.1 lb | 190 | [Click Heels](../../features/actions/click-heels.md) (Bonus Action) Click the heels of your boots to gain speed and freedom of movement. |
+| [Boots of Uninhibited Kushigo](../footwear/boots-of-uninhibited-kushigo.md) | 0.55 kg<br>1.1 lb | 190 | [Experienced And Deadly](../../features/passive/experienced-and-deadly.md)The wearer deals additional damage equal to their [Wisdom](../../core-rules/abilities/wisdom.md) Modifier with unarmed strikes. |
+| [Evasive Shoes](../footwear/evasive-shoes.md) | 0.55 kg<br>1.1 lb | 95 | • [Acrobatics](../../core-rules/skills/acrobatics.md) +1<br>• [Armour Class](../../core-rules/armour-class.md) +1 |
+| [Linebreaker Boots](../footwear/linebreaker-boots.md) | 0.55 kg<br>1.1 lb | 190 | [Adrenaline Rush](../../features/passive/adrenaline-rush.md)When you [Dash](../../features/actions/dash.md) you gain [Wrath](../../conditions/wrath.md) for 3 turns.*[[See: Bugs](../../features/passive/adrenaline-rush.md)]* |
+| [Slinging Shoes](../footwear/slinging-shoes.md) | 0.55 kg<br>1.1 lb | 35 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1 [Shoe Slinger](../../features/passive/shoe-slinger.md)Returns to its owner when thrown. On a hit deal an additional 2d4 [Psychic](../../core-rules/damage-types/psychic.md) damage. |
+| [Spaceshunt Boots](../footwear/spaceshunt-boots.md) | 0.55 kg<br>1.1 lb | 190 | [Dimension Door](../../spells/level-4/dimension-door.md) (Action + Level 4 Spell Slot) Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Springstep Boots](../footwear/springstep-boots.md) | 0.55 kg<br>1.1 lb | 190 | [Swift Strides](../../features/passive/swift-strides.md)When the wearer [Dashes](../../features/actions/dash.md) or takes a similar action during combat, they gain [Momentum](../../conditions/momentum.md) for 3 turns. |
+| [Swiresy Shoes](../footwear/swiresy-shoes.md) | 0.55 kg<br>1.1 lb | 35 | • [Acrobatics](../../core-rules/skills/acrobatics.md) +1 [Refined Vaulting](../../features/passive/refined-vaulting.md) [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft). |
+| [The Watersparkers](../footwear/the-watersparkers.md) | 0.55 kg<br>1.1 lb | 190 | [Electrify Water](../../features/passive/electrify-water.md)When the wearer stands in [Water](../../core-rules/surfaces/water-surface.md) during combat, it becomes [Electrified Water](../../core-rules/surfaces/electrified-water.md).[Watersparks](../../features/passive/watersparks.md)If the wearer starts their turn on an [Electrified Water](../../core-rules/surfaces/electrified-water.md) surface, they gain 3 [Lightning Charges](../../conditions/lightning-charges.md). |
+| [Bonespike Boots](../footwear/bonespike-boots.md) | 0.55 kg<br>1.1 lb | 70 | [Brutal Leap](../../features/actions/brutal-leap.md) (Bonus Action + Movement Speed) Leap at a target and possibly knock it [Prone](../../conditions/prone.md). (Recharge: Per turn.) [Evasive Instinct](../../features/passive/evasive-instinct.md)You have a +1 bonus to [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) as long as you are not wearing [armour](../armour/armour.md) or holding a [shield](shields-equipment.md).[Refined Vaulting](../../features/passive/refined-vaulting.md) [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft). |
+| [Helldusk Boots](../footwear/helldusk-boots.md) | 2 kg<br>4 lb | 450 | [Hellcrawler](../../features/actions/hellcrawler.md) (Bonus Action) Teleport to an area and deal 2d8[Fire](../../unsorted/fire.md) damage where you land. The impact blast spreads in a 3 m / 10 ft zone. (Recharge: [Short rest](../../core-rules/resting.md).) [Steadfast](../../features/passive/steadfast.md)You cannot be forcibly moved by a foe's spells or actions, and you ignore the effects of [Difficult Terrain](../../conditions/difficult-terrain.md).[Infernal Evasion](../../features/passive/infernal-evasion.md)When you fail a [Saving Throw](../../core-rules/saving-throws.md), you may use your [Reaction](../../core-rules/resources.md) to succeed instead. |
+| [Disintegrating Night Walkers](../footwear/disintegrating-night-walkers.md) | 0.55 kg<br>1.1 lb | 360 | [Misty Step](../../spells/level-2/misty-step.md) (Bonus Action) Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).) [Night Walker](../../features/passive/night-walker.md)The affected creature cannot be [Enwebbed](../../conditions/enwebbed.md), [Entangled](../../conditions/entangled.md), or [Ensnared](../../conditions/ensnared-ensnaring-strike.md) and cannot slip on [Grease](../../core-rules/surfaces/grease-surface.md) or [Ice](../../core-rules/surfaces/ice.md). |
 
 ### Light
 
@@ -87,23 +87,23 @@ These pieces of footwear require [Medium Armour Proficiency](../armour/armour.md
 
 | Item | Weight | Price | Special |
 |---|---|---|---|
-| [Dreamsome Boots](https://bg3.wiki/wiki/Dreamsome_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Githyanki Boots](https://bg3.wiki/wiki/Githyanki_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Boots of Elemental Momentum](https://bg3.wiki/wiki/Boots_of_Elemental_Momentum) | 2 kg<br>4 lb | 90 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Elemental Momentum](https://bg3.wiki/wiki/Elemental_Momentum)Whenever the wearer deals [Acid](https://bg3.wiki/wiki/Acid), [Cold](../../unsorted/cold.md), [Fire](../../unsorted/fire.md), [Lightning](../../unsorted/lightning.md) or [Thunder](https://bg3.wiki/wiki/Thunder) damage with [Spells](https://bg3.wiki/wiki/Spell) or [Cantrip](../../spells/lists/list-of-cantrips.md), they gain [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) for 2 turns. |
-| [Boots of Striding](https://bg3.wiki/wiki/Boots_of_Striding) | 2 kg<br>4 lb | 90 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Focused Stride](https://bg3.wiki/wiki/Focused_Stride)When you cast a spell that requires [Concentration](../../core-rules/concentration.md), you gain [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) for 1 turn. While you are concentrating, you cannot be knocked [Prone](https://bg3.wiki/wiki/Prone_(condition)) or moved against your will. |
-| [Blackguard's Greaves](https://bg3.wiki/wiki/Blackguard's_Greaves) | 2 kg<br>4 lb | 640 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Strider Movement](https://bg3.wiki/wiki/Strider_Movement)You gain [Longstrider](https://bg3.wiki/wiki/Longstrider_(condition)). |
-| [Dark Justiciar Boots](https://bg3.wiki/wiki/Dark_Justiciar_Boots) | 2 kg<br>4 lb | 240 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1 [Shadow Teleportation](https://bg3.wiki/wiki/Shadow_Teleportation) (Action) Teleport to an unoccupied, obscured spot. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [The Speedy Lightfeet](https://bg3.wiki/wiki/The_Speedy_Lightfeet) | 2 kg<br>4 lb | 240 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Speedy Sparks](https://bg3.wiki/wiki/Speedy_Sparks)When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action in combat, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)) |
-| [Unwanted Masterwork Greaves](https://bg3.wiki/wiki/Unwanted_Masterwork_Greaves) | 2 kg<br>4 lb | 240 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
-| [Vital Conduit Boots](https://bg3.wiki/wiki/Vital_Conduit_Boots) | 2 kg<br>4 lb | 240 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Vital Conduit](https://bg3.wiki/wiki/Vital_Conduit)Grants the wearer 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) when they cast a [Spell](https://bg3.wiki/wiki/Spell) that requires [Concentration](../../core-rules/concentration.md). |
-| [Boots of Persistence](https://bg3.wiki/wiki/Boots_of_Persistence) | 2 kg<br>4 lb | 1300 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1 [Legendary Mobility](https://bg3.wiki/wiki/Legendary_Mobility)You gain [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)) and [Longstrider](https://bg3.wiki/wiki/Longstrider_(condition)). |
-| [Boots of Psionic Movement](https://bg3.wiki/wiki/Boots_of_Psionic_Movement) | 2 kg<br>4 lb | 450 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1 [Githborn: Flying Boots](https://bg3.wiki/wiki/Githborn:_Flying_Boots) (Bonus Action) Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) [Flying Strike](https://bg3.wiki/wiki/Flying_Strike)When a [githyanki](../../races/githyanki.md) casts [Fly](https://bg3.wiki/wiki/Fly), their next melee weapon attack deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
+| [Dreamsome Boots](../footwear/dreamsome-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Githyanki Boots](../footwear/githyanki-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Metallic Boots](../footwear/metallic-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Metallic Boots](../footwear/metallic-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Metallic Boots](../footwear/metallic-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Metallic Boots](../footwear/metallic-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Metallic Boots](../footwear/metallic-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Metallic Boots](../footwear/metallic-boots.md) | 2 kg<br>4 lb | 30 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Boots of Elemental Momentum](../footwear/boots-of-elemental-momentum.md) | 2 kg<br>4 lb | 90 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Elemental Momentum](../../features/passive/elemental-momentum.md)Whenever the wearer deals [Acid](../../core-rules/damage-types/acid.md), [Cold](../../unsorted/cold.md), [Fire](../../unsorted/fire.md), [Lightning](../../unsorted/lightning.md) or [Thunder](../../core-rules/damage-types/thunder.md) damage with [Spells](../../spells/spells.md) or [Cantrip](../../spells/lists/list-of-cantrips.md), they gain [Momentum](../../conditions/momentum.md) for 2 turns. |
+| [Boots of Striding](../footwear/boots-of-striding.md) | 2 kg<br>4 lb | 90 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Focused Stride](../../features/passive/focused-stride.md)When you cast a spell that requires [Concentration](../../core-rules/concentration.md), you gain [Momentum](../../conditions/momentum.md) for 1 turn. While you are concentrating, you cannot be knocked [Prone](../../conditions/prone.md) or moved against your will. |
+| [Blackguard's Greaves](../footwear/blackguards-greaves.md) | 2 kg<br>4 lb | 640 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Strider Movement](../../features/passive/strider-movement.md)You gain [Longstrider](../../conditions/longstrider-condition.md). |
+| [Dark Justiciar Boots](../footwear/dark-justiciar-boots.md) | 2 kg<br>4 lb | 240 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1 [Shadow Teleportation](../../features/actions/shadow-teleportation.md) (Action) Teleport to an unoccupied, obscured spot. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [The Speedy Lightfeet](../footwear/the-speedy-lightfeet.md) | 2 kg<br>4 lb | 240 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Speedy Sparks](../../features/passive/speedy-sparks.md)When the wearer [Dashes](../../features/actions/dash.md) or takes a similar action in combat, they gain 3 [Lightning Charges](../../conditions/lightning-charges.md) |
+| [Unwanted Masterwork Greaves](../footwear/unwanted-masterwork-greaves.md) | 2 kg<br>4 lb | 240 | • [Athletics](../../core-rules/skills/athletics.md) +1 |
+| [Vital Conduit Boots](../footwear/vital-conduit-boots.md) | 2 kg<br>4 lb | 240 | • [Athletics](../../core-rules/skills/athletics.md) +1 [Vital Conduit](../../features/passive/vital-conduit.md)Grants the wearer 8 [temporary hit points](../../core-rules/hit-points.md) when they cast a [Spell](../../spells/spells.md) that requires [Concentration](../../core-rules/concentration.md). |
+| [Boots of Persistence](../footwear/boots-of-persistence.md) | 2 kg<br>4 lb | 1300 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1 [Legendary Mobility](../../features/passive/legendary-mobility.md)You gain [Freedom of Movement](../../conditions/freedom-of-movement-condition.md) and [Longstrider](../../conditions/longstrider-condition.md). |
+| [Boots of Psionic Movement](../footwear/boots-of-psionic-movement.md) | 2 kg<br>4 lb | 450 | • [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1 [Githborn: Flying Boots](../../spells/level-3/githborn-flying-boots.md) (Bonus Action) Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).) [Flying Strike](../../features/passive/flying-strike.md)When a [githyanki](../../races/githyanki.md) casts [Fly](../../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage. |
 
 ### Heavy
 
@@ -113,11 +113,11 @@ These pieces of footwear require [Heavy Armour Proficiency](../armour/armour.md)
 
 ### Legacy content
 
-- [Nightsong Boots](https://bg3.wiki/wiki/Nightsong_Boots) - *inaccessible*
-- [Briskwind Boots](https://bg3.wiki/wiki/Briskwind_Boots) - *unobtainable*
-- [Featherlight Boots](https://bg3.wiki/wiki/Featherlight_Boots) - *unobtainable*
-- [Gargoyle Boots](https://bg3.wiki/wiki/Gargoyle_Boots) - *unobtainable*
-- [Oathbreaker Knight Boots](https://bg3.wiki/wiki/Oathbreaker_Knight_Boots) - *unobtainable*
-- [Shadowstep Boots](https://bg3.wiki/wiki/Shadowstep_Boots) - *unobtainable*
-- [Tenacious Boots](https://bg3.wiki/wiki/Tenacious_Boots) - *unobtainable*
-- [Wavemother's Boots](https://bg3.wiki/wiki/Wavemother's_Boots) - *unobtainable*
+- [Nightsong Boots](../footwear/nightsong-boots.md) - *inaccessible*
+- [Briskwind Boots](../footwear/briskwind-boots.md) - *unobtainable*
+- [Featherlight Boots](../footwear/featherlight-boots.md) - *unobtainable*
+- [Gargoyle Boots](../footwear/gargoyle-boots.md) - *unobtainable*
+- [Oathbreaker Knight Boots](../footwear/oathbreaker-knight-boots.md) - *unobtainable*
+- [Shadowstep Boots](../footwear/shadowstep-boots.md) - *unobtainable*
+- [Tenacious Boots](../footwear/tenacious-boots.md) - *unobtainable*
+- [Wavemother's Boots](../footwear/wavemothers-boots.md) - *unobtainable*

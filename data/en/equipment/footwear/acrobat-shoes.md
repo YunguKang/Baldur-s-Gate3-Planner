@@ -21,13 +21,13 @@ uids:
 
 # Acrobat Shoes
 
-Acrobat Shoes is a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that grants a bonus to [Acrobatics](https://bg3.wiki/wiki/Acrobatics) and [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Acrobat Shoes is a pair of rare [Boots](../other/footwear.md) that grants a bonus to [Acrobatics](../../core-rules/skills/acrobatics.md) and [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 These flexible shoes were once owned by Audreyne Willoughs, who, in a somewhat ironic twist of fate, ran away from the circus to join her parents back home.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 35 gp
@@ -37,12 +37,12 @@ These flexible shoes were once owned by Audreyne Willoughs, who, in a somewhat i
 
 The wearer of this item gains:
 
-- [Acrobatics](https://bg3.wiki/wiki/Acrobatics) +1
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Acrobatics](../../core-rules/skills/acrobatics.md) +1
+- [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -56 Y: 133: Sold by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at his workshop
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 133: Sold by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at his workshop
 
 ## Bugs
 

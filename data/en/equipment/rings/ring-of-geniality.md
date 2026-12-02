@@ -18,13 +18,13 @@ uids:
 
 # Ring of Geniality
 
-Ring of Geniality is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants a boost to [Persuasion](https://bg3.wiki/wiki/Persuasion) and [Deception](https://bg3.wiki/wiki/Deception).
+Ring of Geniality is an uncommon [Ring](../other/rings.md) that grants a boost to [Persuasion](../../core-rules/skills/persuasion.md) and [Deception](../../core-rules/skills/deception.md).
 
 Glibness is not only in the tongue, but in the body. Gesture is powerful. Think of how many words of comfort can be stored and saved, when a hug will do just as sweetly.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -34,9 +34,9 @@ Glibness is not only in the tongue, but in the body. Gesture is powerful. Think 
 
 The wearer of this item gains:
 
-- [Persuasion](https://bg3.wiki/wiki/Persuasion) +1
-- [Deception](https://bg3.wiki/wiki/Deception) +1
+- [Persuasion](../../core-rules/skills/persuasion.md) +1
+- [Deception](../../core-rules/skills/deception.md) +1
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -56 Y: 133: Sold by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at his workshop
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 133: Sold by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at his workshop

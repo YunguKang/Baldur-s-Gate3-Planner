@@ -41,20 +41,20 @@ properties:
 
 # Rupturing Blade
 
-Rupturing Blade is an uncommon +1 [Rapier](https://bg3.wiki/wiki/Rapiers) that grants the [Searing Blood](https://bg3.wiki/wiki/Searing_Blood) weapon action that deals extra Fire damage on hit, but deals Slashing damage to the wielder. In addition, it also may cause [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) and [Burning](https://bg3.wiki/wiki/Burning_(condition)).
+Rupturing Blade is an uncommon +1 [Rapier](../other/rapiers.md) that grants the [Searing Blood](../../features/actions/searing-blood.md) weapon action that deals extra Fire damage on hit, but deals Slashing damage to the wielder. In addition, it also may cause [Bleeding](../../conditions/bleeding.md) and [Burning](../../conditions/burning.md).
 
 The point of the rapier is capable of splitting into heated barbs should the wielder device to prick themselves to activate them - sacrifice for reward.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Rapiers](https://bg3.wiki/wiki/Rapiers)
+  - [Rapiers](../other/rapiers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -63,33 +63,33 @@ The point of the rapier is capable of splitting into heated barbs should the wie
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Searing Blood](https://bg3.wiki/wiki/Searing_Blood) (Action)**: Cut into an enemy, dealing an extra Proficiency bonus [Fire](https://bg3.wiki/wiki/Fire) and 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to them, while you yourself take 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage. Additionally, the attack might cause the target to [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)) and [Burn](https://bg3.wiki/wiki/Burning_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Searing Blood](../../features/actions/searing-blood.md) (Action)**: Cut into an enemy, dealing an extra Proficiency bonus [Fire](../../core-rules/damage-types/fire.md) and 1d6 [Fire](../../core-rules/damage-types/fire.md) damage to them, while you yourself take 1d6 [Slashing](../../core-rules/damage-types/slashing.md) damage. Additionally, the attack might cause the target to [Bleed](../../conditions/bleeding.md) and [Burn](../../conditions/burning.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
 
 ## Notes
 
-*Notes included from [Searing Blood](https://bg3.wiki/wiki/Searing_Blood):*
+*Notes included from [Searing Blood](../../features/actions/searing-blood.md):*
 
-- The target makes separate saving throws to avoid [Bleeding](https://bg3.wiki/wiki/Bleeding) and [Burning](https://bg3.wiki/wiki/Burning).
-- This attack's damage modifiers function as [damage rider sources](https://bg3.wiki/wiki/Damage_rider_source), even in [Honour mode](https://bg3.wiki/wiki/Honour_mode). Consequently, riders such as [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek) and [Hex](https://bg3.wiki/wiki/Hex) trigger separately for the weapon's base damage, the 1d6 fire damage, and the proficiency bonus fire damage. Notably, these bonuses also apply to the 1d6 slashing damage reflected back onto the attacker.
+- The target makes separate saving throws to avoid [Bleeding](../../conditions/bleeding.md) and [Burning](../../conditions/burning.md).
+- This attack's damage modifiers function as [damage rider sources](https://bg3.wiki/wiki/Damage_rider_source), even in [Honour mode](../../core-rules/difficulty.md). Consequently, riders such as [Phalar Aluve: Shriek](../../features/actions/phalar-aluve-shriek.md) and [Hex](../../spells/level-1/hex.md) trigger separately for the weapon's base damage, the 1d6 fire damage, and the proficiency bonus fire damage. Notably, these bonuses also apply to the 1d6 slashing damage reflected back onto the attacker.
 
 ## Bugs
 
-*Bugs included from [Searing Blood](https://bg3.wiki/wiki/Searing_Blood):*
+*Bugs included from [Searing Blood](../../features/actions/searing-blood.md):*
 
 - The tooltip makes no mention of applying Bleeding and Burning.

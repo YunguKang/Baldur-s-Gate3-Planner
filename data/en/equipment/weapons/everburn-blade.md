@@ -40,19 +40,19 @@ properties:
 
 # Everburn Blade
 
-Everburn Blade is an uncommon [greatsword](https://bg3.wiki/wiki/Greatswords) that deals additional [Fire](https://bg3.wiki/wiki/Fire) damage.
+Everburn Blade is an uncommon [greatsword](../other/greatswords.md) that deals additional [Fire](../../core-rules/damage-types/fire.md) damage.
 
 Silent flames surge the length of the blade as soon as it clears the scabbard.
 
 ## Properties
 
-- **Damage**: 2d6 (2~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d4 (1~4) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 2d6 (2~12) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d4 (1~4) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
@@ -61,24 +61,24 @@ Silent flames surge the length of the blade as soon as it clears the scabbard.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid) X: -53 Y: -391: Carried by [Commander Zhalk](https://bg3.wiki/wiki/Zhalk) at the helm of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the [Prologue](https://bg3.wiki/wiki/Prologue).
+- [Nautiloid](../../locations/nautiloid.md) X: -53 Y: -391: Carried by [Commander Zhalk](../../creatures/zhalk.md) at the helm of the [Nautiloid](../../locations/nautiloid.md) during the [Prologue](../../quests/escape-the-nautiloid.md).
 
 ## Notes
 
-- This is one of very few non-[Dippable](https://bg3.wiki/wiki/Dippable) weapons in the game, as its special property functions largely the same as being dipped in [Fire](https://bg3.wiki/wiki/Fire_(surface)).
-- This weapon is the earliest "magical" weapon which can be obtained, which means its physical damage component ignores the non-magical slashing [resistance](https://bg3.wiki/wiki/Resistance) that, for example, the [Cambions](https://bg3.wiki/wiki/Cambion_(creature)) have in the [Prologue](https://bg3.wiki/wiki/Prologue).
-- Although the blade seems to cast light in a small area around the wielder, this does not protect against the [Shadow curse](https://bg3.wiki/wiki/Shadow_curse).
-- Can be obtained by casting [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) on Commander Zhalk instead of killing him, though his chance of succeeding the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) is high.
+- This is one of very few non-[Dippable](../../features/actions/dip.md) weapons in the game, as its special property functions largely the same as being dipped in [Fire](../../core-rules/surfaces/fire-surface.md).
+- This weapon is the earliest "magical" weapon which can be obtained, which means its physical damage component ignores the non-magical slashing [resistance](../../core-rules/resistances.md) that, for example, the [Cambions](https://bg3.wiki/wiki/Cambion_(creature)) have in the [Prologue](../../quests/escape-the-nautiloid.md).
+- Although the blade seems to cast light in a small area around the wielder, this does not protect against the [Shadow curse](../../lore/shadow-curse.md).
+- Can be obtained by casting [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) on Commander Zhalk instead of killing him, though his chance of succeeding the [Saving Throw](../../core-rules/saving-throws.md) is high.
 
 ## Bugs
 

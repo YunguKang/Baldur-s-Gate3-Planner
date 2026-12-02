@@ -21,13 +21,13 @@ uids:
 
 # Diadem of Arcane Synergy
 
-The Diadem of Arcane Synergy is a rare [circlet](https://bg3.wiki/wiki/Headwear) that grants [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy) when the wearer inflicts a condition.
+The Diadem of Arcane Synergy is a rare [circlet](../other/headwear.md) that grants [Arcane Synergy](../../conditions/arcane-synergy.md) when the wearer inflicts a condition.
 
 This circlet shimmers with a hundred otherworldly metals.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -37,18 +37,18 @@ This circlet shimmers with a hundred otherworldly metals.
 
 The wearer of this item gains:
 
-- **[Synergetic Moments](https://bg3.wiki/wiki/Synergetic_Moments)**: When you inflict a condition, gain [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy_(condition)) for 2 turns.*[[See: Bugs](https://bg3.wiki/wiki/Synergetic_Moments#Bugs)]*
+- **[Synergetic Moments](../../features/passive/synergetic-moments.md)**: When you inflict a condition, gain [Arcane Synergy](../../conditions/arcane-synergy.md) for 2 turns.*[[See: Bugs](../../features/passive/synergetic-moments.md)]*
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1365 Y: -663: Carried by [Ardent Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath) in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Creche_Y%27llek#Inquisitor's_Chamber)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1365 Y: -663: Carried by [Ardent Jhe'rezath](https://bg3.wiki/wiki/Jhe'rezath) in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Creche_Y'llek#Inquisitor's_Chamber)
 
 ## Notes
 
-- Most *positive* conditions, such as [Silvanus' Blessing](https://bg3.wiki/wiki/Silvanus%27_Blessing) do not trigger [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy) when applied to an enemy, however [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate_(condition)) triggers Arcane Synergy when applied to enemy undead.
+- Most *positive* conditions, such as [Silvanus' Blessing](https://bg3.wiki/wiki/Silvanus'_Blessing) do not trigger [Arcane Synergy](../../conditions/arcane-synergy.md) when applied to an enemy, however [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate_(condition)) triggers Arcane Synergy when applied to enemy undead.
 
 ## Bugs
 
-*Bugs included from [Synergetic Moments](https://bg3.wiki/wiki/Synergetic_Moments):*
+*Bugs included from [Synergetic Moments](../../features/passive/synergetic-moments.md):*
 
-- Synergetic Moments triggers under many circumstances even though it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](https://bg3.wiki/wiki/Sanctuary) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+- Synergetic Moments triggers under many circumstances even though it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](../../spells/level-1/sanctuary.md) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](../../spells/level-2/see-invisibility.md).

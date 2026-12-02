@@ -20,7 +20,7 @@ uids:
 
 # Cloth of Authority
 
-Cloth of Authority is a rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants immunity to emotion-altering conditions. It also grants +1 [Armour Class](https://bg3.wiki/wiki/Armour_Class) as well as [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) and [Insight](https://bg3.wiki/wiki/Insight) checks.
+Cloth of Authority is a rare piece of [Clothing](clothing.md) that grants immunity to emotion-altering conditions. It also grants +1 [Armour Class](../../core-rules/armour-class.md) as well as [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) and [Insight](../../core-rules/skills/insight.md) checks.
 
 One can hardly be called a lord if they aren't dressed as such. A cursory glance at Gortash's finery would reveal intricate garb - a closer look would reveal a maddening attention to even the most minute details of the filigree.
 
@@ -28,9 +28,9 @@ One can hardly be called a lord if they aren't dressed as such. A cursory glance
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -40,23 +40,23 @@ One can hardly be called a lord if they aren't dressed as such. A cursory glance
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
 
-- **[Dauntless](https://bg3.wiki/wiki/Dauntless)**: You can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) or afflicted with other emotion-altering conditions.
+- **[Dauntless](../../features/passive/dauntless.md)**: You can't be [Frightened](../../conditions/frightened.md) or afflicted with other emotion-altering conditions.
 
-- **[Authority](https://bg3.wiki/wiki/Authority)**: You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) checks and [Insight](https://bg3.wiki/wiki/Insight) checks.
+- **[Authority](../../features/passive/authority.md)**: You have [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) checks and [Insight](../../core-rules/skills/insight.md) checks.
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) X: -26 Y: 211: worn by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -26 Y: 211: worn by [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- [Gortash](https://bg3.wiki/wiki/Enver_Gortash) can be found in the audience hall during the coronation or in his personal quarters on top of the fortress.
+- [Gortash](../../creatures/enver-gortash.md) can be found in the audience hall during the coronation or in his personal quarters on top of the fortress.
 
-*Notes included from [Dauntless](https://bg3.wiki/wiki/Dauntless):*
+*Notes included from [Dauntless](../../features/passive/dauntless.md):*
 
-- Dauntless prevents any condition in the [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) or [Fleeing](https://bg3.wiki/wiki/Fleeing_(status_group)) status groups, as well as [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
+- Dauntless prevents any condition in the [Frightened](../../conditions/technical/frightened-status-group.md) or [Fleeing](../../conditions/technical/fleeing-status-group.md) status groups, as well as [Hideous Laughter](../../conditions/hideous-laughter.md).
 
 ## Bugs
 

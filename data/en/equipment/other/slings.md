@@ -25,28 +25,28 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• Slings<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• Slings<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Slings are a type of one-handed simple ranged [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most slings, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Sling](https://bg3.wiki/wiki/Sling). Further down below, you can find a list of all slings in the game.
+Slings are a type of one-handed simple ranged [weapon](../weapons/weapons.md). The following are some base attributes common to most slings, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Sling](../weapons/sling.md). Further down below, you can find a list of all slings in the game.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Dexterity modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
   - One-Handed
   - Range: 18 m (60 ft)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*{{{actions}}}
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*{{{actions}}}
 
 ## List of slings
 
@@ -54,6 +54,6 @@ Slings are a type of one-handed simple ranged [weapon](https://bg3.wiki/wiki/Wea
 
 ## Legacy content
 
-- [Sling](https://bg3.wiki/wiki/Sling) - *unobtainable*
+- [Sling](../weapons/sling.md) - *unobtainable*
 
 ￪ Back to top

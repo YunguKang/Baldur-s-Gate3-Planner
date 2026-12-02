@@ -20,13 +20,13 @@ uids:
 
 # Shade-Slayer Cloak
 
-Shade-Slayer Cloak is a very rare [Cloak](https://bg3.wiki/wiki/Cloaks) that reduces the number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while [hiding](https://bg3.wiki/wiki/Hiding_(condition)).
+Shade-Slayer Cloak is a very rare [Cloak](cloaks.md) that reduces the number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while [hiding](../../conditions/hiding.md).
 
 Rough and coarse, the cloak's materials soften to silk when immersed in shadow.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 360 gp / 570 gpHHonour
@@ -36,7 +36,7 @@ Rough and coarse, the cloak's materials soften to silk when immersed in shadow.
 
 The wearer of this item gains:
 
-- **[Stealthy Critical](https://bg3.wiki/wiki/Stealthy_Critical)**: While [Hiding](https://bg3.wiki/wiki/Hiding_(condition)), the number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- **[Stealthy Critical](../../features/passive/stealthy-critical.md)**: While [Hiding](../../conditions/hiding.md), the number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Where to find
 
@@ -44,6 +44,6 @@ The wearer of this item gains:
 
 ## Bugs
 
-*Bugs included from [Stealthy Critical](https://bg3.wiki/wiki/Stealthy_Critical):*
+*Bugs included from [Stealthy Critical](../../features/passive/stealthy-critical.md):*
 
 - The [Skilled Skullduggery](https://bg3.wiki/wiki/Skilled_Skullduggery_(condition)) condition granted by **Stealthy Critical** remains even when the cloak is unequipped.

@@ -22,51 +22,51 @@ properties:
 
 # Glaives
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• Glaives<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• Glaives<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Glaives are a type of two-handed martial melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most glaives, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Glaive](https://bg3.wiki/wiki/Glaive). Further down below, you can find a list of all glaives in the game.
+Glaives are a type of two-handed martial melee [weapon](../weapons/weapons.md). The following are some base attributes common to most glaives, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Glaive](../weapons/glaive.md). Further down below, you can find a list of all glaives in the game.
 
 ## Properties
 
-- **Damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 2.5 m (8 ft)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of glaives
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Glaive](https://bg3.wiki/wiki/Glaive) |  | 1d10 | Slashing | 2.7 kg<br>5.4 lb | 65 |  |
-| [Pactbound Glaive](https://bg3.wiki/wiki/Pactbound_Glaive) |  | 1d10 | Slashing | 2.7 kg<br>5.4 lb | 0 |  |
-| [Rusty Glaive](https://bg3.wiki/wiki/Rusty_Glaive) |  | 1d10 | Slashing | 2.7 kg<br>5.4 lb | 6 |  |
-| [Glaive +1](https://bg3.wiki/wiki/Glaive_%2B1) | +1 | 1d10 + 1 | Slashing | 2.7 kg<br>5.4 lb | 85 |  |
-| [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) | +2 | 1d10 + 2 | Slashing | 2.7 kg<br>5.4 lb | 960 | [Vicious Dragon Breath](https://bg3.wiki/wiki/Vicious_Dragon_Breath)Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your [dragonborn](https://bg3.wiki/wiki/Dragonborn) [breath weapon](https://bg3.wiki/wiki/Breath_weapon). [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon) (Action) Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Glaive +2](https://bg3.wiki/wiki/Glaive_%2B2) | +2 | 1d10 + 2 | Slashing | 2.7 kg<br>5.4 lb | 85 |  |
-| [Monster Slayer Glaive](https://bg3.wiki/wiki/Monster_Slayer_Glaive) | +1 | 1d10 + 1 | Slashing | 2.7 kg<br>5.4 lb | 380 | [Monsterslayer](https://bg3.wiki/wiki/Monsterslayer)This weapon deals an additional **1d4** damage against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type foes.[Refined Vaulting](https://bg3.wiki/wiki/Refined_Vaulting) [Jump](https://bg3.wiki/wiki/Jump) distance is increased by 1.5 m (5 ft). |
-| [Moonlight Glaive](https://bg3.wiki/wiki/Moonlight_Glaive) | +2 | 1d10 + 2<br>1d4 | Slashing<br>Radiant | 2.7 kg<br>5.4 lb | 380 | [Moonlight Glaive: Glowing](https://bg3.wiki/wiki/Moonlight_Glaive:_Glowing)This object shines with a glowing light in a radius of 6 m (20 ft). [Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies) (Action) Strike a foe, conjuring an illusory swarm of moon-pale butterflies and gaining [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against the target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Sorrow](https://bg3.wiki/wiki/Sorrow) | +1 | 1d10 + 1 | Slashing | 2.7 kg<br>5.4 lb | 380 | [Sorrowful Lash](https://bg3.wiki/wiki/Sorrowful_Lash) (Bonus Action) Cast as a cantrip (Recharge: Per turn.) |
-| [The Dancing Breeze](https://bg3.wiki/wiki/The_Dancing_Breeze) | +2 | 1d10 + 2 | Slashing | 2.7 kg<br>5.4 lb | 960 | [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)) (Action) Strike out at all nearby foes, making separate [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against each target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
+| [Glaive](../weapons/glaive.md) |  | 1d10 | Slashing | 2.7 kg<br>5.4 lb | 65 |  |
+| [Pactbound Glaive](../weapons/pactbound-glaive.md) |  | 1d10 | Slashing | 2.7 kg<br>5.4 lb | 0 |  |
+| [Rusty Glaive](../weapons/rusty-glaive.md) |  | 1d10 | Slashing | 2.7 kg<br>5.4 lb | 6 |  |
+| [Glaive +1](../weapons/glaive-plus-1.md) | +1 | 1d10 + 1 | Slashing | 2.7 kg<br>5.4 lb | 85 |  |
+| [Drakethroat Glaive](../weapons/drakethroat-glaive.md) | +2 | 1d10 + 2 | Slashing | 2.7 kg<br>5.4 lb | 960 | [Vicious Dragon Breath](../../features/passive/vicious-dragon-breath.md)Enemies have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against your [dragonborn](../../races/dragonborn.md) [breath weapon](../../unsorted/breath-weapon.md). [Draconic Elemental Weapon](../../spells/level-3/draconic-elemental-weapon.md) (Action) Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Glaive +2](../weapons/glaive-plus-2.md) | +2 | 1d10 + 2 | Slashing | 2.7 kg<br>5.4 lb | 85 |  |
+| [Monster Slayer Glaive](../weapons/monster-slayer-glaive.md) | +1 | 1d10 + 1 | Slashing | 2.7 kg<br>5.4 lb | 380 | [Monsterslayer](../../features/passive/monsterslayer.md)This weapon deals an additional **1d4** damage against [Monstrosity](../../creatures/monstrosity.md) type foes.[Refined Vaulting](../../features/passive/refined-vaulting.md) [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft). |
+| [Moonlight Glaive](../weapons/moonlight-glaive.md) | +2 | 1d10 + 2<br>1d4 | Slashing<br>Radiant | 2.7 kg<br>5.4 lb | 380 | [Moonlight Glaive: Glowing](../../features/passive/moonlight-glaive-glowing.md)This object shines with a glowing light in a radius of 6 m (20 ft). [Moonlight Butterflies](../../features/actions/moonlight-butterflies.md) (Action) Strike a foe, conjuring an illusory swarm of moon-pale butterflies and gaining [Advantage](../../core-rules/advantage.md) on attacks against the target. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Sorrow](../weapons/sorrow.md) | +1 | 1d10 + 1 | Slashing | 2.7 kg<br>5.4 lb | 380 | [Sorrowful Lash](../../spells/level-0/sorrowful-lash.md) (Bonus Action) Cast as a cantrip (Recharge: Per turn.) |
+| [The Dancing Breeze](../weapons/the-dancing-breeze.md) | +2 | 1d10 + 2 | Slashing | 2.7 kg<br>5.4 lb | 960 | [Whirlwind Attack](../../features/actions/whirlwind-attack-weapon-action.md) (Action) Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target. (Recharge: [Short rest](../../core-rules/resting.md).) |
 
 ## Legacy content
 
-- [Scythe of Myrkul](https://bg3.wiki/wiki/Scythe_of_Myrkul) - *unusable*
+- [Scythe of Myrkul](../weapons/scythe-of-myrkul.md) - *unusable*

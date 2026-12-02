@@ -19,13 +19,13 @@ uids:
 
 # Drow Leather Boots
 
-**Drow Leather Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Drow Leather Boots** are a common pair of [Boots](../other/footwear.md).
 
 Shallow, web-like lines have been tooled into these boiled leather boots.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 15 gp

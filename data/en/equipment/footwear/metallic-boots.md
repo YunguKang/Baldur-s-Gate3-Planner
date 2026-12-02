@@ -35,14 +35,14 @@ uids:
 
 # Metallic Boots
 
-**Metallic Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Metallic Boots** are a common pair of [Boots](../other/footwear.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -52,25 +52,25 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Where to find
 
 - Sold by the following traders:
-  - [Dammon](https://bg3.wiki/wiki/Dammon) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+  - [Dammon](../../creatures/dammon.md) in the [Druid Grove](../../locations/emerald-grove.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 - Worn by several characters throughout the game
 
 # Variant
 
-**Metallic Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Metallic Boots** are a common pair of [Boots](../other/footwear.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -80,18 +80,18 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 # Variant
 
-**Metallic Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Metallic Boots** are a common pair of [Boots](../other/footwear.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -101,18 +101,18 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 # Variant
 
-**Metallic Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Metallic Boots** are a common pair of [Boots](../other/footwear.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -122,22 +122,22 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Where to find
 
-- * On a shelf upstairs in the [Rivington General](https://bg3.wiki/wiki/Rivington_General) in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 10 Y: -32
+- * On a shelf upstairs in the [Rivington General](../../locations/rivington-general.md) in [Rivington](../../locations/rivington.md) at X: 10 Y: -32
 
 # Variant
 
-**Metallic Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Metallic Boots** are a common pair of [Boots](../other/footwear.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -147,18 +147,18 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 # Variant
 
-**Metallic Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Metallic Boots** are a common pair of [Boots](../other/footwear.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -168,4 +168,4 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1

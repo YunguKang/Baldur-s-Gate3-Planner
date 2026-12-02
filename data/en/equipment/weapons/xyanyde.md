@@ -37,19 +37,19 @@ properties:
 
 # Xyanyde
 
-Xyanyde is an uncommon +1 [Mace](https://bg3.wiki/wiki/Maces). Once per [short rest](https://bg3.wiki/wiki/Short_Rest), it applies [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)) on targets that the wielder misses.
+Xyanyde is an uncommon +1 [Mace](../other/maces.md). Once per [short rest](../../core-rules/resting.md), it applies [Faerie Fire](../../conditions/faerie-fire-condition.md) on targets that the wielder misses.
 
 Cast deep in the Underdark by duergar slaves, the head of this mace is engraved with spiderwebs. It is ice-cold to the touch.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -60,14 +60,14 @@ Cast deep in the Underdark by duergar slaves, the head of this mace is engraved 
 
 **The holder of this item gains:**
 
-- **[Xyanyde's Fire](https://bg3.wiki/wiki/Xyanyde%27s_Fire)**: Once per [short rest](https://bg3.wiki/wiki/Short_rest), you can encase a target in [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)) for 2 turns if you miss an attack against it.
+- **[Xyanyde's Fire](../../features/passive/xyanydes-fire.md)**: Once per [short rest](../../core-rules/resting.md), you can encase a target in [Faerie Fire](../../conditions/faerie-fire-condition.md) for 2 turns if you miss an attack against it.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 335 Y: 43: Carried by [Minthara](https://bg3.wiki/wiki/Minthara) in [Act One](https://bg3.wiki/wiki/Act_One) or in the Evidence Chest in the Warden's Office's in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during [Act Two](https://bg3.wiki/wiki/Act_Two) if Minthara is imprisoned in Moonrise Towers.
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 335 Y: 43: Carried by [Minthara](../../creatures/minthara.md) in [Act One](../../quests/acts/act-one.md) or in the Evidence Chest in the Warden's Office's in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during [Act Two](../../quests/acts/act-two.md) if Minthara is imprisoned in Moonrise Towers.

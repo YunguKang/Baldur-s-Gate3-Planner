@@ -23,7 +23,7 @@ The interlocked bronze links of this necklace tinkle softly every time you move.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

@@ -39,20 +39,20 @@ properties:
 
 # Staff of Crones
 
-Staff of Crones is a [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) and [Story Item](https://bg3.wiki/wiki/Story_Item). It grants the wielder the ability to cast [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness), once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Staff of Crones is a [Quarterstaff](../other/quarterstaves.md) and [Story Item](https://bg3.wiki/wiki/Story_Item). It grants the wielder the ability to cast [Ray of Sickness](../../spells/level-1/ray-of-sickness.md), once per [Short Rest](../../core-rules/resting.md).
 
 Live worms wriggle beneath the crumbling surface of this half-rotten staff. Merely touching it fills you with a wave of unbearable nausea and a strange longing, as if it's calling out for its like.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 430 gp
@@ -62,14 +62,14 @@ Live worms wriggle beneath the crumbling surface of this half-rotten staff. Mere
 
 **The holder of this item gains:**
 
-- **[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ray of Sickness](../../spells/level-1/ray-of-sickness.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) X: -416 Y: 599: on the ground in the treasure room of the [Ancient Abode](https://bg3.wiki/wiki/Overgrown_Tunnel#Ancient_Abode) (the Hag's lair) beneath [Auntie Ethel's Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse)
+- [Overgrown Tunnel](../../locations/overgrown-tunnel.md) X: -416 Y: 599: on the ground in the treasure room of the [Ancient Abode](../../locations/overgrown-tunnel.md) (the Hag's lair) beneath [Auntie Ethel's Teahouse](../../locations/sunlit-wetlands.md)

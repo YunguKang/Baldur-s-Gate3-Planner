@@ -20,13 +20,13 @@ properties:
 
 # Komira's Locket
 
-Komira's Locket is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) given to the party by [Arabella's](https://bg3.wiki/wiki/Arabella) parents. Grants its wearer the ability to cast [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights).
+Komira's Locket is an uncommon [Amulet](amulets.md) given to the party by [Arabella's](../../creatures/arabella.md) parents. Grants its wearer the ability to cast [Dancing Lights](../../spells/level-0/dancing-lights.md).
 
 Worked carefully into the locket's metal back are the words, 'Never dark again.'
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,8 +39,8 @@ Worked carefully into the locket's metal back are the words, 'Never dark again.'
 
 The wearer of this item gains:
 
-- **[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) (Action)**: Cast as a cantrip (Recharge: Per turn.)
+- **[Dancing Lights](../../spells/level-0/dancing-lights.md) (Action)**: Cast as a cantrip (Recharge: Per turn.)
 
 ## Where to find
 
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 262 Y: 542: Given to the party by Arabella's parents [Komira](https://bg3.wiki/wiki/Komira) and [Locke](https://bg3.wiki/wiki/Locke), after protecting her from [Kagha](https://bg3.wiki/wiki/Kagha) in [Save Arabella](https://bg3.wiki/wiki/Save_Arabella)
+- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 262 Y: 542: Given to the party by Arabella's parents [Komira](https://bg3.wiki/wiki/Komira) and [Locke](https://bg3.wiki/wiki/Locke), after protecting her from [Kagha](../../creatures/kagha.md) in [Save Arabella](https://bg3.wiki/wiki/Save_Arabella)

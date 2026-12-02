@@ -20,13 +20,13 @@ properties:
 
 # Amulet of Silvanus
 
-The Amulet of Silvanus is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets). It allows the wearer to cast [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+The Amulet of Silvanus is an uncommon [Amulet](amulets.md). It allows the wearer to cast [Lesser Restoration](../../spells/level-2/lesser-restoration.md) once per [Short Rest](../../core-rules/resting.md).
 
 This amulet, engraved with a small waterfall, imparts a feeling of calm serenity when worn.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,8 +39,8 @@ This amulet, engraved with a small waterfall, imparts a feeling of calm serenity
 
 The wearer of this item gains:
 
-- **[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action)**: Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lesser Restoration](../../spells/level-2/lesser-restoration.md) (Action)**: Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 262 Y: 481: Near [Ormn](https://bg3.wiki/wiki/Ormn) the bear, hidden under a flat rock which must be moved
+- [Emerald Grove](../../locations/emerald-grove.md) X: 262 Y: 481: Near [Ormn](https://bg3.wiki/wiki/Ormn) the bear, hidden under a flat rock which must be moved

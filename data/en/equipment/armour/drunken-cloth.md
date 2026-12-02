@@ -26,7 +26,7 @@ properties:
 
 # Drunken Cloth
 
-Drunken Cloth is a rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants the wearer [Advantage](https://bg3.wiki/wiki/Advantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) while [Drunk](https://bg3.wiki/wiki/Drunk_(condition)). They also gain temporary hit points at the start of each turn.
+Drunken Cloth is a rare piece of [Clothing](clothing.md) that grants the wearer [Advantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md) while [Drunk](../../conditions/drunk.md). They also gain temporary hit points at the start of each turn.
 
 Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warrior. Bedecked in enormous, stag-antlered plate, his arrival spelled doom for the enemy. This flimsy cloth speaks nothing to that legacy.
 
@@ -34,9 +34,9 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -50,13 +50,13 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 
 The wearer of this item gains:
 
-- **[Snowy Liver](https://bg3.wiki/wiki/Snowy_Liver)**: While [Drunk](https://bg3.wiki/wiki/Drunk_(condition)) you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and you gain [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your [Constitution](https://bg3.wiki/wiki/Constitution) Modifier at the start of your turn.
+- **[Snowy Liver](../../features/passive/snowy-liver.md)**: While [Drunk](../../conditions/drunk.md) you have [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md), and you gain [Temporary Hit Points](../../core-rules/hit-points.md) equal to your [Constitution](../../core-rules/abilities/constitution.md) Modifier at the start of your turn.
 
 ## Condition: Temporary Hit Points (Drunken Cloth)
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Drunken_Cloth))**
 
-- Kept from death's door by a brief magical boost. Gained Constitution modifier [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained Constitution modifier [temporary hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
@@ -64,6 +64,6 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Snowy Liver](https://bg3.wiki/wiki/Snowy_Liver):*
+*Notes included from [Snowy Liver](../../features/passive/snowy-liver.md):*
 
-- Snowy Liver works with [Drunk](https://bg3.wiki/wiki/Drunk_(condition)), [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) or [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)_(condition)) conditions
+- Snowy Liver works with [Drunk](../../conditions/drunk.md), [Alcohol](../../conditions/alcohol-condition.md) or [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)_(condition)) conditions

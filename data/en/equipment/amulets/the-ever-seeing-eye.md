@@ -21,13 +21,13 @@ properties:
 
 # The Ever-Seeing Eye
 
-The Ever-Seeing Eye is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+The Ever-Seeing Eye is an uncommon [Amulet](amulets.md) that allows the wearer to cast [Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md) once per [Short Rest](../../core-rules/resting.md).
 
-A pale green eye, pierced by the twisting branches of a dead tree - the result of a foolhardy woman begging [Auntie](https://bg3.wiki/wiki/Auntie_Ethel) for a favour.
+A pale green eye, pierced by the twisting branches of a dead tree - the result of a foolhardy woman begging [Auntie](../../creatures/auntie-ethel.md) for a favour.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,12 +40,12 @@ A pale green eye, pierced by the twisting branches of a dead tree - the result o
 
 The wearer of this item gains:
 
-- **[Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) X: -416 Y: 599: In the treasure room in the Hag's Lair underneath the [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse)
+- [Overgrown Tunnel](../../locations/overgrown-tunnel.md) X: -416 Y: 599: In the treasure room in the Hag's Lair underneath the [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse)
 
 ## Bugs
 
-- This item can be unequipped after casting Protection from Evil and Good from it; the caster will still receive the use of Protection from Evil and Good until [long rest](https://bg3.wiki/wiki/Long_rest) or [concentration](https://bg3.wiki/wiki/Concentration) is broken.
+- This item can be unequipped after casting Protection from Evil and Good from it; the caster will still receive the use of Protection from Evil and Good until [long rest](../../core-rules/resting.md) or [concentration](../../core-rules/concentration.md) is broken.

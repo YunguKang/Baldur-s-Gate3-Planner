@@ -35,19 +35,19 @@ properties:
 
 # BOOOAL's Arms
 
-**BOOOAL's Arms** is a common variant of the [Javelins](https://bg3.wiki/wiki/Javelins) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**BOOOAL's Arms** is a common variant of the [Javelins](../other/javelins.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 The cut-off pincer of some Underdark crustacean seems to magically adhere to a bone shaft, creating a make-shift javelin.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Javelins](https://bg3.wiki/wiki/Javelins)
+  - [Javelins](../other/javelins.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -55,10 +55,10 @@ The cut-off pincer of some Underdark crustacean seems to magically adhere to a b
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Equipped by the [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) in the [Underdark](https://bg3.wiki/wiki/Underdark) within [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove)
+- Equipped by the [Kuo-toa](../../races/kuo-toa.md) in the [Underdark](../../locations/underdark.md) within [The Festering Cove](../../locations/the-festering-cove.md)

@@ -20,9 +20,9 @@ uids:
 
 # Cloth Armour
 
-> This item is a copy of the [Bloodguzzler Garb](https://bg3.wiki/wiki/Bloodguzzler_Garb) with a different name and inventory icon.
+> This item is a copy of the [Bloodguzzler Garb](bloodguzzler-garb.md) with a different name and inventory icon.
 
-Cloth Armour is an uncommon piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants [Wrath](https://bg3.wiki/wiki/Conditions#Wrath) when an enemy damages the wearer.
+Cloth Armour is an uncommon piece of [Clothing](clothing.md) that grants [Wrath](../../core-rules/conditions.md) when an enemy damages the wearer.
 
 No sooner does blood speck the armour than it's absorbed, as if sustaining something within.
 
@@ -30,9 +30,9 @@ No sooner does blood speck the armour than it's absorbed, as if sustaining somet
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 - Weight: 1.8 kg (3.6 lb)
 - Price: 250 gp
@@ -42,7 +42,7 @@ No sooner does blood speck the armour than it's absorbed, as if sustaining somet
 
 The wearer of this item gains:
 
-- **[Grievous Retribution](https://bg3.wiki/wiki/Grievous_Retribution)**: When an enemy damages the wearer, the wearer gains [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 2 turns.
+- **[Grievous Retribution](../../features/passive/grievous-retribution.md)**: When an enemy damages the wearer, the wearer gains [Wrath](../../conditions/wrath.md) for 2 turns.
 
 ## Where to find
 
@@ -54,6 +54,6 @@ The wearer of this item gains:
 
 ## Bugs
 
-*Bugs included from [Grievous Retribution](https://bg3.wiki/wiki/Grievous_Retribution):*
+*Bugs included from [Grievous Retribution](../../features/passive/grievous-retribution.md):*
 
 - The in game tooltip incorrectly states Grievous Retribution grants 1 turn of Wrath; it actually grants 2 turns of the condition.

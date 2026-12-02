@@ -51,19 +51,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Scimitar of Cinder** is a common, highly enchanted (+3) variant of the [Scimitars](https://bg3.wiki/wiki/Scimitars) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Scimitar of Cinder** is a common, highly enchanted (+3) variant of the [Scimitars](../other/scimitars.md) family of weapons. It is a [martial melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 ## Properties
 
-- **Damage**: 1d6 + 3 (4~9) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d6 (1~6) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 1d6 + 3 (4~9) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d6 (1~6) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Common
   - Enchantment: **+ 3**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.2 kg (2.4 lb)
   - Price: 30 gp
@@ -75,11 +75,11 @@ properties:
 
 This weapon also grants the following:
 
-- **[Scorching Strike](https://bg3.wiki/wiki/Scorching_Strike) (Action)**: Lash out with a blazing strike and possibly [Burn](https://bg3.wiki/wiki/Burning_(Condition)) your target.
+- **[Scorching Strike](../../features/actions/scorching-strike.md) (Action)**: Lash out with a blazing strike and possibly [Burn](../../conditions/burning.md) your target.
 
 ## Where to find
 
-- Carried by [Fire Myrmidons](https://bg3.wiki/wiki/Fire_Myrmidon)
+- Carried by [Fire Myrmidons](../../creatures/fire-myrmidon.md)
 
 ## Notes
 
@@ -87,6 +87,6 @@ This weapon also grants the following:
   - A previous exploit involving getting the myrmidon arrested has been patched out.
 - The version carried by NPC Myrmidons (as opposed to wildshape or player summons) is neither enchanted, nor deals elemental damage.
 
-*Notes included from [Scorching Strike](https://bg3.wiki/wiki/Scorching_Strike):*
+*Notes included from [Scorching Strike](../../features/actions/scorching-strike.md):*
 
 - This weapon action has no recharge time or other limitations and is strictly better than the myrmidon's standard attack.

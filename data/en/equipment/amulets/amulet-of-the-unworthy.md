@@ -20,13 +20,13 @@ properties:
 
 # Amulet of the Unworthy
 
-The Amulet of the Unworthy is an uncommon [Amulet](https://bg3.wiki/wiki/Amulet) that protects the wearer from [Slashing](https://bg3.wiki/wiki/Slashing) damage, but leaves them vulnerable to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+The Amulet of the Unworthy is an uncommon [Amulet](https://bg3.wiki/wiki/Amulet) that protects the wearer from [Slashing](../../core-rules/damage-types/slashing.md) damage, but leaves them vulnerable to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 Once part of the Girdle of Blades, this buckle was torn off and fashioned into an amulet that can be worn by creatures of all sizes.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,9 +39,9 @@ Once part of the Girdle of Blades, this buckle was torn off and fashioned into a
 
 The wearer of this item gains:
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage
-- [Vulnerability](https://bg3.wiki/wiki/Vulnerability) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage
+- [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage
+- [Vulnerability](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 160 Y: -147: Carried by a [Minotaur](https://bg3.wiki/wiki/Minotaur) wandering around
+- [Underdark](../../locations/underdark.md) X: 160 Y: -147: Carried by a [Minotaur](../../creatures/minotaur.md) wandering around

@@ -35,20 +35,20 @@ properties:
 
 # Handaxe +1
 
-**Handaxe +1** is an uncommon, lightly enchanted (+1) variant of the [Handaxes](https://bg3.wiki/wiki/Handaxes) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Handaxe +1** is an uncommon, lightly enchanted (+1) variant of the [Handaxes](../other/handaxes.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 This axe's hooked blade is crafted to cleave flesh and bone.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Handaxes](https://bg3.wiki/wiki/Handaxes)
+  - [Handaxes](../other/handaxes.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 40 gp
@@ -56,11 +56,11 @@ This axe's hooked blade is crafted to cleave flesh and bone.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
 - Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) X: 57 Y: 134: Carried by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Carried by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)

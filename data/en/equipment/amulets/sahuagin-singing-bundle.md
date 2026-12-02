@@ -20,11 +20,11 @@ The deep emerald stones on this chain sparkle like Eldath's eyes.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
 
 ## Where to find
 
-- Inside the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne)
+- Inside the [Iron Throne](../../locations/iron-throne.md)

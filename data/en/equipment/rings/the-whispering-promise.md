@@ -21,13 +21,13 @@ properties:
 
 # The Whispering Promise
 
-The Whispering Promise is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants a bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) to creatures healed by the wearer.
+The Whispering Promise is an uncommon [Ring](../other/rings.md) that grants a bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) to creatures healed by the wearer.
 
 A soft, soothing voice floats from this ring, reciting a prayer over and over.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,15 +40,15 @@ A soft, soothing voice floats from this ring, reciting a prayer over and over.
 
 The wearer of this item gains:
 
-- **[Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy)**: When you heal a creature, it gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) for 2 turns.
+- **[Blessed Mercy](../../features/passive/blessed-mercy.md)**: When you heal a creature, it gains a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) for 2 turns.
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 260 Y: 510: Sold by [Volo](https://bg3.wiki/wiki/Volo)
-- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Sold by [Volo](https://bg3.wiki/wiki/Volo)
-- [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Sold by [Volo](https://bg3.wiki/wiki/Volo)
-- [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Sold by [Volo](https://bg3.wiki/wiki/Volo)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 260 Y: 510: Sold by [Volo](../../creatures/volo.md)
+- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Sold by [Volo](../../creatures/volo.md)
+- [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Sold by [Volo](../../creatures/volo.md)
+- [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Sold by [Volo](../../creatures/volo.md)
 
 ## Notes
 
@@ -56,13 +56,13 @@ The wearer of this item gains:
 - This ring can only be bought or stolen from Grat if it was not previously acquired from Volo. It is the same ring, confiscated from Volo when he is captured.
 - If Volo is rescued and joins the party's camp, he sells the ring there if it was not previously acquired from him or Grat. Additionally, Grat no longer sells the ring after Volo leaves the Goblin Camp, even if Volo later dies or leaves the party's camp.
 
-*Notes included from [Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy):*
+*Notes included from [Blessed Mercy](../../features/passive/blessed-mercy.md):*
 
-- Applies the same condition as the standard [Bless](https://bg3.wiki/wiki/Bless) spell, and therefore cannot stack with it.
-  - Despite also being called [Bless](https://bg3.wiki/wiki/Bless), this buff is not enhanced by the [Staff of Arcane Blessing](https://bg3.wiki/wiki/Staff_of_Arcane_Blessing).
-- Multi-target healing abilities, such as [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) or a thrown [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing), bless all affected creatures (potentially including the caster).
-- Drinking a [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) counts as healing oneself and triggers the effect of the ring as well.
+- Applies the same condition as the standard [Bless](../../spells/level-1/bless.md) spell, and therefore cannot stack with it.
+  - Despite also being called [Bless](../../spells/level-1/bless.md), this buff is not enhanced by the [Staff of Arcane Blessing](../weapons/staff-of-arcane-blessing.md).
+- Multi-target healing abilities, such as [Mass Healing Word](../../spells/level-3/mass-healing-word.md) or a thrown [Potion of Healing](../../items/consumables/potion-of-healing.md), bless all affected creatures (potentially including the caster).
+- Drinking a [Potion of Healing](../../items/consumables/potion-of-healing.md) counts as healing oneself and triggers the effect of the ring as well.
 - The Bless effect is applied even if the target being healed is already at full health.
-- Healing effects from the [Ring of Regeneration](https://bg3.wiki/wiki/Ring_of_Regeneration), [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran), or taking a [Short Rest](https://bg3.wiki/wiki/Short_Rest) all count as healing oneself and trigger the effect of the ring as well.
-- The self-healing from [Life Domain](https://bg3.wiki/wiki/Life_Domain) Cleric's [Blessed Healer](https://bg3.wiki/wiki/Blessed_Healer) does not trigger the effect.
+- Healing effects from the [Ring of Regeneration](ring-of-regeneration.md), [Helm of Balduran](../headwear/helm-of-balduran.md), or taking a [Short Rest](../../core-rules/resting.md) all count as healing oneself and trigger the effect of the ring as well.
+- The self-healing from [Life Domain](../../classes/subclasses/life-domain.md) Cleric's [Blessed Healer](../../features/passive/blessed-healer.md) does not trigger the effect.
 - Gaining [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points) does not count as healing and therefore does not trigger the effect.

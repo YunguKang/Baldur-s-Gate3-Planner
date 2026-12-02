@@ -23,13 +23,13 @@ uids:
 
 # Fleshmelter Cloak
 
-Fleshmelter Cloak is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks). It deals acid damage to creatures that deal melee damage to the wearer.
+Fleshmelter Cloak is an uncommon [Cloak](cloaks.md). It deals acid damage to creatures that deal melee damage to the wearer.
 
 Droplets of foul acid drip from the tails of this cloak, as if from the stinger of a demonic scorpion.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp
@@ -39,7 +39,7 @@ Droplets of foul acid drip from the tails of this cloak, as if from the stinger 
 
 The wearer of this item gains:
 
-- **[Caustic Reprisal](https://bg3.wiki/wiki/Caustic_Reprisal)**: Whenever a creature deals melee damage to the wearer, that creature takes 1d4 [Acid](https://bg3.wiki/wiki/Acid)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) Damage.
+- **[Caustic Reprisal](../../features/passive/caustic-reprisal.md)**: Whenever a creature deals melee damage to the wearer, that creature takes 1d4 [Acid](../../core-rules/damage-types/acid.md)[DRS](../../core-rules/damage-mechanics.md) Damage.
 
 ## Where to find
 
@@ -47,14 +47,14 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Caustic Reprisal](https://bg3.wiki/wiki/Caustic_Reprisal):*
+*Notes included from [Caustic Reprisal](../../features/passive/caustic-reprisal.md):*
 
 - Due to the way the game handles damage calculations, if the attacker lands a critical hit, Caustic Reprisal damage is doubled from 1d4 to 2d4.
-- Caustic Reprisal only activates if the wearer takes damage. For example, when damage is reduced to 0 by [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward), Caustic Reprisal does not activate.
+- Caustic Reprisal only activates if the wearer takes damage. For example, when damage is reduced to 0 by [Arcane Ward](../../features/passive/arcane-ward.md), Caustic Reprisal does not activate.
 - Acid damage from Caustic Reprisal does not activate the [Ichorous Corrosion](https://bg3.wiki/wiki/Ichorous_Corrosion) passive on the [Ichorous Gloves](https://bg3.wiki/wiki/Ichorous_Gloves).
 
 ## Bugs
 
-*Bugs included from [Caustic Reprisal](https://bg3.wiki/wiki/Caustic_Reprisal):*
+*Bugs included from [Caustic Reprisal](../../features/passive/caustic-reprisal.md):*
 
-- If a creature protected by Caustic Reprisal (i.e., the *target* of an attack) has the [Brutal Critical](https://bg3.wiki/wiki/Brutal_Critical) passive or the [Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks) passive, and the *attacker* lands a critical hit, then another 1d4 is added to the damage dealt back to the attacker, for each of these passives. For example, if a party member is a [half-orc](https://bg3.wiki/wiki/Half-orc) and a [barbarian](https://bg3.wiki/wiki/Barbarian) with both of these passives, then the total damage dealt back to the attacker becomes 4d4 [Acid](https://bg3.wiki/wiki/Acid) on a critical hit.[*verify*]
+- If a creature protected by Caustic Reprisal (i.e., the *target* of an attack) has the [Brutal Critical](../../features/passive/brutal-critical.md) passive or the [Savage Attacks](../../features/passive/savage-attacks.md) passive, and the *attacker* lands a critical hit, then another 1d4 is added to the damage dealt back to the attacker, for each of these passives. For example, if a party member is a [half-orc](../../races/half-orc.md) and a [barbarian](../../classes/barbarian.md) with both of these passives, then the total damage dealt back to the attacker becomes 4d4 [Acid](../../core-rules/damage-types/acid.md) on a critical hit.[*verify*]

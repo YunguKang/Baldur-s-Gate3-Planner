@@ -19,13 +19,13 @@ uids:
 
 # Circlet
 
-The **Circlet** is a common [Circlet](https://bg3.wiki/wiki/Headwear).
+The **Circlet** is a common [Circlet](../other/headwear.md).
 
 Provides its wearer a touch of elegance but no additional protection.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 15 gp
@@ -33,4 +33,4 @@ Provides its wearer a touch of elegance but no additional protection.
 
 ## Where to find
 
-- Starting headwear for [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+- Starting headwear for [Shadowheart](../../creatures/shadowheart.md)

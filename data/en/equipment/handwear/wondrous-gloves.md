@@ -22,13 +22,13 @@ uids:
 
 # Wondrous Gloves
 
-The **Wondrous Gloves** are a rare pair of [gloves](https://bg3.wiki/wiki/Gloves) that increase the wearer's AC and give [Bards](https://bg3.wiki/wiki/Bard) an additional [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+The **Wondrous Gloves** are a rare pair of [gloves](../other/handwear.md) that increase the wearer's AC and give [Bards](../../classes/bard.md) an additional [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md).
 
 A series of motivational quotes have been enthusiastically removed from the embroidery of these gloves, as if in protest.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp
@@ -38,22 +38,22 @@ A series of motivational quotes have been enthusiastically removed from the embr
 
 The wearer of this item gains:
 
-- **[Troubadour's Wonder](https://bg3.wiki/wiki/Troubadour%27s_Wonder)**: Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases by **1**. In addition, if you have [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), you gain 1 more use of it.
+- **[Troubadour's Wonder](../../features/passive/troubadours-wonder.md)**: Your [Armour Class](../../core-rules/armour-class.md) increases by **1**. In addition, if you have [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md), you gain 1 more use of it.
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -691 Y: 374: Carried by a [Mimic](https://bg3.wiki/wiki/Mimic) near the [harper cache](https://bg3.wiki/wiki/Grymforge#Hidden_treasure)
+- [Grymforge](../../locations/grymforge.md) X: -691 Y: 374: Carried by a [Mimic](../../creatures/mimic.md) near the [harper cache](../../locations/grymforge.md)
 
 ## Notes
 
 - If Bardic Inspiration is given to an ally wearing these gloves and the gloves are then unequipped, the inspired ally loses the second use of bardic inspiration and is left with just one. If the inspired ally used one of the bardic inspiration points while wearing the gloves and then unequips them, the remaining bardic inspiration point will be lost.
 
-*Notes included from [Troubadour's Wonder](https://bg3.wiki/wiki/Troubadour%27s_Wonder):*
+*Notes included from [Troubadour's Wonder](../../features/passive/troubadours-wonder.md):*
 
-- Troubadour's Wonder does not give the [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) feature to a character who does not already have it, even though it causes a Bardic Inspiration icon to appear on the resource bar. The AC bonus is provided to all characters.
+- Troubadour's Wonder does not give the [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md) feature to a character who does not already have it, even though it causes a Bardic Inspiration icon to appear on the resource bar. The AC bonus is provided to all characters.
 
 ## Bugs
 
-*Bugs included from [Troubadour's Wonder](https://bg3.wiki/wiki/Troubadour%27s_Wonder):*
+*Bugs included from [Troubadour's Wonder](../../features/passive/troubadours-wonder.md):*
 
 - Troubadour's Wonder can grant an extra Bardic Inspiration Charge once *per character* per long rest, despite the Wondrous Gloves: Bardic Inspiration Depleted condition on the item.

@@ -18,13 +18,13 @@ uids:
 
 # Ring of Jumping
 
-Ring of Jumping is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer the ability to cast [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Ring of Jumping is an uncommon [Ring](../other/rings.md) that grants the wearer the ability to cast [Enhance Leap](../../spells/level-1/enhance-leap.md) once per [Short Rest](../../core-rules/resting.md).
 
 The ring is scuffed and twisted out of shape, as if worn by big stony fingers. The owner of those fingers has carved 'Karthol' into the warped metal in a fit of affection or possessiveness.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 55 gp
@@ -34,11 +34,11 @@ The ring is scuffed and twisted out of shape, as if worn by big stony fingers. T
 
 The wearer of this item gains:
 
-- **[Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Enhance Leap](../../spells/level-1/enhance-leap.md) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: -55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
 
 ## Notes
 

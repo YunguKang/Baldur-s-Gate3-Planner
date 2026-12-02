@@ -19,13 +19,13 @@ uids:
 
 # Embroidered Hat
 
-**Embroidered Hat** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Embroidered Hat** is a common Non-Armour [Headwear](../other/headwear.md).
 
 Silvery wings spread over the stiff unyielding leather.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp
@@ -33,4 +33,4 @@ Silvery wings spread over the stiff unyielding leather.
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: On a shelf in the Infiltration Training room.
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room.

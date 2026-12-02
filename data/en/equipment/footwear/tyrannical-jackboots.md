@@ -20,13 +20,13 @@ uids:
 
 # Tyrannical Jackboots
 
-Tyrannical Jackboots are an uncommon pair of [Boots](https://bg3.wiki/wiki/Footwear) that grant a +1 bonus to [Charisma](https://bg3.wiki/wiki/Charisma) checks and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Tyrannical Jackboots are an uncommon pair of [Boots](../other/footwear.md) that grant a +1 bonus to [Charisma](../../core-rules/abilities/charisma.md) checks and [Saving Throws](../../core-rules/saving-throws.md).
 
 Each step taken in Gortash's shoes is a reflection of the man himself: quick, sharp, and terrible.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
 - Price: 100 gp
@@ -36,12 +36,12 @@ Each step taken in Gortash's shoes is a reflection of the man himself: quick, sh
 
 The wearer of this item gains:
 
-- **[Scintillating](https://bg3.wiki/wiki/Scintillating)**: You gain a +1 bonus to [Charisma](https://bg3.wiki/wiki/Charisma) [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Scintillating](../../features/passive/scintillating.md)**: You gain a +1 bonus to [Charisma](../../core-rules/abilities/charisma.md) [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) X: -26 Y: 211: Worn by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -26 Y: 211: Worn by [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is in the audience hall during his installation and moves to his personal quarters on top of the fortress after the party's next long rest.
+- [Enver Gortash](../../creatures/enver-gortash.md) is in the audience hall during his installation and moves to his personal quarters on top of the fortress after the party's next long rest.

@@ -20,13 +20,13 @@ uids:
 
 # Circlet of Mental Anguish
 
-The Circlet of Mental Anguish is a rare [Circlet](https://bg3.wiki/wiki/Headwear) that heals the wearer for 1d4 hit points when an enemy fails a [Charisma](https://bg3.wiki/wiki/Charisma), [Intelligence](https://bg3.wiki/wiki/Intelligence), or [Wisdom](https://bg3.wiki/wiki/Wisdom) Saving Throw against one of the wearer's spells or cantrips.
+The Circlet of Mental Anguish is a rare [Circlet](../other/headwear.md) that heals the wearer for 1d4 hit points when an enemy fails a [Charisma](../../core-rules/abilities/charisma.md), [Intelligence](../../core-rules/abilities/intelligence.md), or [Wisdom](../../core-rules/abilities/wisdom.md) Saving Throw against one of the wearer's spells or cantrips.
 
 Fell magic has seeped into this circlet, rejoicing at the slightest touch of despair.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -36,14 +36,14 @@ Fell magic has seeped into this circlet, rejoicing at the slightest touch of des
 
 The wearer of this item gains:
 
-- **[Psychic Leech](https://bg3.wiki/wiki/Psychic_Leech)**: When an enemy fails a [Charisma](https://bg3.wiki/wiki/Charisma), [Intelligence](https://bg3.wiki/wiki/Intelligence), or [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against one of your spells or cantrips, you regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Psychic Leech](../../features/passive/psychic-leech.md)**: When an enemy fails a [Charisma](../../core-rules/abilities/charisma.md), [Intelligence](../../core-rules/abilities/intelligence.md), or [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) against one of your spells or cantrips, you regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 748 Y: -141: On a skeleton in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 748 Y: -141: On a skeleton in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory)
 
 ## Notes
 
-*Notes included from [Psychic Leech](https://bg3.wiki/wiki/Psychic_Leech):*
+*Notes included from [Psychic Leech](../../features/passive/psychic-leech.md):*
 
 - The healing effect can only heal the caster once per spell, even if multiple creatures fail their saving throws.

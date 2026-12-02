@@ -14,21 +14,21 @@ wiki_categories:
 
 # Tarnished Wedding Ring
 
-**Tarnished Wedding Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Tarnished Wedding Ring** is a common [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 An old wedding ring. The inside is engraved with this small devotion: Forever yours, Teffeco.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) X: -1946 Y: 625: In a wall safe in the basement, unlocked using [Tefoco's Basement Chest Key](https://bg3.wiki/wiki/Tefoco%27s_Basement_Chest_Key)
+- [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) X: -1946 Y: 625: In a wall safe in the basement, unlocked using [Tefoco's Basement Chest Key](https://bg3.wiki/wiki/Tefoco's_Basement_Chest_Key)
 
 ## Notes
 
-- This rings likely belongs to [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco) or his wife, despite the surname in the description not matching, as it is found in the basement of his shop.
+- This rings likely belongs to [Oliver Tefoco](../../creatures/oliver-tefoco.md) or his wife, despite the surname in the description not matching, as it is found in the basement of his shop.

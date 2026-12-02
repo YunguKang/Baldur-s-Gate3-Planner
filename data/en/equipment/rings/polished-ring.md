@@ -19,13 +19,13 @@ uids:
 
 # Polished Ring
 
-A **Polished Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Polished Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Each purple gemstone set in this thin silver band has been polished until it gleams.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -37,13 +37,13 @@ Each purple gemstone set in this thin silver band has been polished until it gle
 
 # Variant
 
-A **Polished Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Polished Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Each purple gemstone set in this thin silver band has been polished until it gleams.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp

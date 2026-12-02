@@ -22,7 +22,7 @@ properties:
 
 # Robe of Summer
 
-The Robe of Summer is an uncommon piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants its wearer [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to Cold damage.
+The Robe of Summer is an uncommon piece of [Clothing](clothing.md) that grants its wearer [Resistance](../../core-rules/damage.md) to Cold damage.
 
 This robe's thin fabric is pleasantly warm to the touch.
 
@@ -30,9 +30,9 @@ This robe's thin fabric is pleasantly warm to the touch.
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -45,8 +45,8 @@ This robe's thin fabric is pleasantly warm to the touch.
 
 The wearer of this item gains:
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Where to find
 
-- [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault) X: 183 Y: -82: inside a crate in the Hidden Vault within the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault) X: 183 Y: -82: inside a crate in the Hidden Vault within the [Druid Grove](../../locations/emerald-grove.md)

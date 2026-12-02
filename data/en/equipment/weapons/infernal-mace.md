@@ -38,16 +38,16 @@ properties:
 
 # Infernal Mace
 
-Infernal Mace is a rare +2 [Mace](https://bg3.wiki/wiki/Maces) which deals an extra 3 Poison damage and possibly [Poisons](https://bg3.wiki/wiki/Poisoned_(condition)) the target on a hit.
+Infernal Mace is a rare +2 [Mace](../other/maces.md) which deals an extra 3 Poison damage and possibly [Poisons](../../conditions/poisoned.md) the target on a hit.
 
 Precise infernal runes are woven into this weapon's filigree, implying a creator well-versed in hellish arcana.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 3 [Poison](https://bg3.wiki/wiki/Poison)
+- **Damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 3 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
   - One-Handed
@@ -60,30 +60,30 @@ Precise infernal runes are woven into this weapon's filigree, implying a creator
 
 **The holder of this item gains:**
 
-- **[Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon)**: On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
+- **[Infernal Weapon](../../features/passive/infernal-weapon.md)**: On a hit, this weapon deals an additional 3 [Poison](../../core-rules/damage-types/poison.md) damage and can possibly [Poison](../../conditions/poisoned.md) its target.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry): Carried by the Black Gauntlets of Bane [Borri Paver](https://bg3.wiki/wiki/Borri_Paver), [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives), [Ifran](https://bg3.wiki/wiki/Ifran), [Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston), and [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md): Carried by the Black Gauntlets of Bane [Borri Paver](https://bg3.wiki/wiki/Borri_Paver), [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives), [Ifran](https://bg3.wiki/wiki/Ifran), [Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston), and [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
 
 ## Bugs
 
-*Bugs included from [Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon):*
+*Bugs included from [Infernal Weapon](../../features/passive/infernal-weapon.md):*
 
-- The roll for the [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) saving throw is not shown in the combat log for either a successful or failed save. Because it has a low [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), this can give the impression that the poison effect does not work at all.
+- The roll for the [Poisoned](../../conditions/poisoned.md) saving throw is not shown in the combat log for either a successful or failed save. Because it has a low [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), this can give the impression that the poison effect does not work at all.

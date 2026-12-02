@@ -23,7 +23,7 @@ uids:
 
 # Chain Shirt
 
-A **Chain Shirt** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+A **Chain Shirt** is a common [Medium Armour](armour.md).
 
 Tight chains protect the wearer from many sharp weapons, while fabric padding protects the skin from cold metal.
 
@@ -31,10 +31,10 @@ Tight chains protect the wearer from many sharp weapons, while fabric padding pr
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 9 kg (18 lb)
 - Price: 50 gp
@@ -42,13 +42,13 @@ Tight chains protect the wearer from many sharp weapons, while fabric padding pr
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Clerics](https://bg3.wiki/wiki/Cleric)
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Clerics](../../classes/cleric.md)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md)
 - Worn by several characters throughout the game
 
 # Variant
 
-**Chain Shirt** is a common [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) unique to [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+**Chain Shirt** is a common [Medium Armour](armour.md) unique to [Shadowheart](../../creatures/shadowheart.md)
 
 While the stitching on the shirt is rushed and uneven, the chain mail is sturdy, and the garment is decorated with an obsidian disk that seems to swallow all light.
 
@@ -56,10 +56,10 @@ While the stitching on the shirt is rushed and uneven, the chain mail is sturdy,
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 9 kg (18 lb)
 - Price: 50 gp
@@ -67,4 +67,4 @@ While the stitching on the shirt is rushed and uneven, the chain mail is sturdy,
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Worn by [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+- [Nautiloid](../../locations/nautiloid.md): Worn by [Shadowheart](../../creatures/shadowheart.md)

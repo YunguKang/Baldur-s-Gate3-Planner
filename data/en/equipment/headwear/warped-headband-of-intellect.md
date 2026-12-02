@@ -23,13 +23,13 @@ properties:
 
 # Warped Headband of Intellect
 
-The Warped Headband of Intellect is an uncommon [Circlet](https://bg3.wiki/wiki/Headwear) that raises the wearer's [Intelligence](https://bg3.wiki/wiki/Intelligence) to 17.
+The Warped Headband of Intellect is an uncommon [Circlet](../other/headwear.md) that raises the wearer's [Intelligence](../../core-rules/abilities/intelligence.md) to 17.
 
 This particular circlet is covered in yellow slime and has pieces of half-digested mutton stuck behind the gems.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,16 +42,16 @@ This particular circlet is covered in yellow slime and has pieces of half-digest
 
 The wearer of this item gains:
 
-- Set the wearer's [Intelligence](https://bg3.wiki/wiki/Intelligence) score to 17. The enchantment has no effect if their Intelligence score is higher without it.
+- Set the wearer's [Intelligence](../../core-rules/abilities/intelligence.md) score to 17. The enchantment has no effect if their Intelligence score is higher without it.
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 13 Y: 366: Carried by [Lump the Enlightened](https://bg3.wiki/wiki/Lump)
+- [Blighted Village](../../meta/blighted-village.md) X: 13 Y: 366: Carried by [Lump the Enlightened](../../creatures/lump.md)
 
 ## Notes
 
-- This item originally provided the same effect as a regular D&D [Headband of Intellect](https://bg3.wiki/wiki/Headband_of_Intellect), setting Intelligence to 19; it was decreased to 17 to reduce its power during [Early Access](https://bg3.wiki/wiki/Early_Access).
-- This item is not worn by [Lump](https://bg3.wiki/wiki/Lump), he carries it in his gut, which (although not stated in game) both explains and gives better context to its in-game description.
-- Most effective on characters who need Intelligence as a secondary ability score and also have several other needed ability scores, such as [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) [Fighters](https://bg3.wiki/wiki/Fighter) and [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster) [Rogues](https://bg3.wiki/wiki/Rogue).
-- If [Wizards](https://bg3.wiki/wiki/Wizard) use this item to to prepare more spells than they are normally able to, those spells stay prepared even after taking it off.
-- If convinced to fight for the party, Lump can be called and looted later within [Act One](https://bg3.wiki/wiki/Act_One).
+- This item originally provided the same effect as a regular D&D [Headband of Intellect](headband-of-intellect.md), setting Intelligence to 19; it was decreased to 17 to reduce its power during [Early Access](../../meta/early-access.md).
+- This item is not worn by [Lump](../../creatures/lump.md), he carries it in his gut, which (although not stated in game) both explains and gives better context to its in-game description.
+- Most effective on characters who need Intelligence as a secondary ability score and also have several other needed ability scores, such as [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) [Fighters](../../classes/fighter.md) and [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) [Rogues](../../classes/rogue.md).
+- If [Wizards](../../classes/wizard.md) use this item to to prepare more spells than they are normally able to, those spells stay prepared even after taking it off.
+- If convinced to fight for the party, Lump can be called and looted later within [Act One](../../quests/acts/act-one.md).

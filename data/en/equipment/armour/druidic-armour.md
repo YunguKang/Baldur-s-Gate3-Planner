@@ -34,7 +34,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Druidic Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour).
+**Druidic Armour** is a common [Light Armour](armour.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -42,10 +42,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -53,14 +53,14 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Notes
 
-- This armour appears to share a model with [Armour of Landfall](https://bg3.wiki/wiki/Armour_of_Landfall).
+- This armour appears to share a model with [Armour of Landfall](armour-of-landfall.md).
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Druidic Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour).
+**Druidic Armour** is a common [Light Armour](armour.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -68,10 +68,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -79,14 +79,14 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Notes
 
-- This armour shares a model with [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper).
+- This armour shares a model with [Armour of the Sporekeeper](armour-of-the-sporekeeper.md).
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Druidic Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour).
+**Druidic Armour** is a common [Light Armour](armour.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -94,10 +94,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -105,14 +105,14 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Notes
 
-- This armour shares a model with [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking).
+- This armour shares a model with [Armour of Moonbasking](armour-of-moonbasking.md).
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Druidic Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour).
+**Druidic Armour** is a common [Light Armour](armour.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -120,10 +120,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp

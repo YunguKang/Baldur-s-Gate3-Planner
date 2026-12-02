@@ -39,16 +39,16 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Infernal Warhammer is a rare +1 [Warhammer](https://bg3.wiki/wiki/Warhammer) that deals an additional 3 Poison Damage on hit and has a chance to [Poison](https://bg3.wiki/wiki/Poisoned) targets it strikes.
+Infernal Warhammer is a rare +1 [Warhammer](warhammer.md) that deals an additional 3 Poison Damage on hit and has a chance to [Poison](../../conditions/poisoned.md) targets it strikes.
 
 Precise infernal runes are woven into this weapon's filigree, implying a creator well-versed in hellish arcana.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 3 [Poison](https://bg3.wiki/wiki/Poison)
+- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 3 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
@@ -61,20 +61,20 @@ Precise infernal runes are woven into this weapon's filigree, implying a creator
 
 **The holder of this item gains:**
 
-- **[Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon)**: On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
+- **[Infernal Weapon](../../features/passive/infernal-weapon.md)**: On a hit, this weapon deals an additional 3 [Poison](../../core-rules/damage-types/poison.md) damage and can possibly [Poison](../../conditions/poisoned.md) its target.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Bugs
 
-*Bugs included from [Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon):*
+*Bugs included from [Infernal Weapon](../../features/passive/infernal-weapon.md):*
 
-- The roll for the [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) saving throw is not shown in the combat log for either a successful or failed save. Because it has a low [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), this can give the impression that the poison effect does not work at all.
+- The roll for the [Poisoned](../../conditions/poisoned.md) saving throw is not shown in the combat log for either a successful or failed save. Because it has a low [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), this can give the impression that the poison effect does not work at all.

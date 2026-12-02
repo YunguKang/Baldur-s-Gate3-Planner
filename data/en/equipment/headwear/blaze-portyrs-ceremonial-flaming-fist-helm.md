@@ -14,14 +14,14 @@ wiki_categories:
 
 # Blaze Portyr's Ceremonial Flaming Fist Helm
 
-**Blaze Portyr's Ceremonial Flaming Fist Helm** is a common [Helmet](https://bg3.wiki/wiki/Headwear). It is a unique variant of [Flaming Fist Helmet](https://bg3.wiki/wiki/Flaming_Fist_Helmet).
+**Blaze Portyr's Ceremonial Flaming Fist Helm** is a common [Helmet](../other/headwear.md). It is a unique variant of [Flaming Fist Helmet](flaming-fist-helmet.md).
 
 The brutish thuggery of the Enforcer's position is summarized in this helmet's design.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -30,7 +30,7 @@ The brutish thuggery of the Enforcer's position is summarized in this helmet's d
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Notes
 
-- Taking this item to [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr) does not provide any unique dialogue or interactions.
+- Taking this item to [Liara Portyr](../../creatures/liara-portyr.md) does not provide any unique dialogue or interactions.

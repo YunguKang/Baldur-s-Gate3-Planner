@@ -42,21 +42,21 @@ properties:
 
 # Skybreaker
 
-Skybreaker is an uncommon +1 [Light Hammer](https://bg3.wiki/wiki/Light_Hammers) that grants the wielder the spell [Searing Smite](https://bg3.wiki/wiki/Searing_Smite).
+Skybreaker is an uncommon +1 [Light Hammer](../other/light-hammers.md) that grants the wielder the spell [Searing Smite](../../spells/level-1/searing-smite.md).
 
 "And they shall have [Celestia's](https://forgottenrealms.fandom.com/wiki/Mount_Celestia) light, even if we must crack wide the heavens to bring it."
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)
+  - [Light Hammers](../other/light-hammers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -67,13 +67,13 @@ Skybreaker is an uncommon +1 [Light Hammer](https://bg3.wiki/wiki/Light_Hammers)
 
 **The holder of this item gains:**
 
-- **[Searing Smite](https://bg3.wiki/wiki/Searing_Smite) (Action + Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Searing Smite](../../spells/level-1/searing-smite.md) (Action + Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -81,5 +81,5 @@ Skybreaker is an uncommon +1 [Light Hammer](https://bg3.wiki/wiki/Light_Hammers)
 
 ## Bugs
 
-- The version of Searing Smite granted by this hammer consumes a [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) on hit.
-- Due to a missing VFX entry, the version of Searing Smite granted by this hammer does not display a visual effect underneath a creature when being prepared for use unless that creature is also a paladin. This is in contrast to [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) gained from [Cacophony](https://bg3.wiki/wiki/Cacophony) and [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite) gained from [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword).
+- The version of Searing Smite granted by this hammer consumes a [Level 1 Spell Slot](../../spells/spells.md) on hit.
+- Due to a missing VFX entry, the version of Searing Smite granted by this hammer does not display a visual effect underneath a creature when being prepared for use unless that creature is also a paladin. This is in contrast to [Thunderous Smite](../../spells/level-1/thunderous-smite.md) gained from [Cacophony](cacophony.md) and [Wrathful Smite](../../spells/level-1/wrathful-smite.md) gained from [Voss' Silver Sword](voss-silver-sword.md).

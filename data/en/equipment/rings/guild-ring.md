@@ -22,13 +22,13 @@ uids:
 
 # Guild Ring
 
-Guild Ring is a [story-related](https://bg3.wiki/wiki/Story_items) [Ring](https://bg3.wiki/wiki/Rings) found in [Act 3](https://bg3.wiki/wiki/Act_3).
+Guild Ring is a [story-related](../../items/other/story-items.md) [Ring](../other/rings.md) found in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 Calishite emeralds are embedded in this heavy silver ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -36,9 +36,9 @@ Calishite emeralds are embedded in this heavy silver ring.
 
 ## Where to find
 
-- Carried by [Tusgront](https://bg3.wiki/wiki/Tusgront) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: 58 Y: -102
-- In a locked wooden chest (DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: 58 Y: -102
-- In the basement of the same house, in a trapped chest (DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) hidden behind a pressure-plate activated false wall at X: -2325 Y: 1056
+- Carried by [Tusgront](https://bg3.wiki/wiki/Tusgront) in the [Lower City](../../locations/lower-city.md) at X: 58 Y: -102
+- In a locked wooden chest (DC 15 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) in the [Lower City](../../locations/lower-city.md) at X: 58 Y: -102
+- In the basement of the same house, in a trapped chest (DC 15 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) hidden behind a pressure-plate activated false wall at X: -2325 Y: 1056
 
 ## Notes
 
@@ -52,7 +52,7 @@ Calishite emeralds are embedded in this heavy silver ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp

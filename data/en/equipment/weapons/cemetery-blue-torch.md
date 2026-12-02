@@ -40,21 +40,21 @@ properties:
 
 # Cemetery-Blue Torch
 
-The **Cemetery-Blue Torch** can be used as a [Light Source](https://bg3.wiki/wiki/Light_Sources) or as an improvised [club](https://bg3.wiki/wiki/Clubs). It can be wielded as a [simple melee weapon](https://bg3.wiki/wiki/Weapons) in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual wield without special training. It can ignite flammable surfaces or clouds if it makes contact.
+The **Cemetery-Blue Torch** can be used as a [Light Source](../other/light-sources.md) or as an improvised [club](../other/clubs.md). It can be wielded as a [simple melee weapon](weapons.md) in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual wield without special training. It can ignite flammable surfaces or clouds if it makes contact.
 
 A deep oily smell wafts from this crude tree branch.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d4 (1~4) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d4 (1~4) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -62,9 +62,9 @@ A deep oily smell wafts from this crude tree branch.
 
 ## Where to find
 
-- [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) X: 530 Y: 1056: in a chest in the basement
+- [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks) X: 530 Y: 1056: in a chest in the basement
 
 ## Notes
 
-- When equipped, the Cemetery-Blue Torch is automatically lit and it deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage and gains the [Burning](https://bg3.wiki/wiki/Burning) condition until extinguished.
-- As the name would imply, this [torch](https://bg3.wiki/wiki/Torch) burns with a blue flame when lit.
+- When equipped, the Cemetery-Blue Torch is automatically lit and it deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage and gains the [Burning](../../conditions/burning.md) condition until extinguished.
+- As the name would imply, this [torch](torch.md) burns with a blue flame when lit.

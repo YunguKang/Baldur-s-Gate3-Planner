@@ -22,13 +22,13 @@ properties:
 
 # Springstep Boots
 
-Springstep Boots is a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that allows the wearer to gain [Momentum](https://bg3.wiki/wiki/Conditions#Momentum) whenever they dash in combat, further improving their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Springstep Boots is a pair of rare [Boots](../other/footwear.md) that allows the wearer to gain [Momentum](../../core-rules/conditions.md) whenever they dash in combat, further improving their [Movement Speed](../../core-rules/resources.md).
 
 Supple leather rebounds with every step, as if urging the wearer on.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,24 +41,24 @@ Supple leather rebounds with every step, as if urging the wearer on.
 
 The wearer of this item gains:
 
-- **[Swift Strides](https://bg3.wiki/wiki/Swift_Strides)**: When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action during combat, they gain [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) for 3 turns.
+- **[Swift Strides](../../features/passive/swift-strides.md)**: When the wearer [Dashes](../../features/actions/dash.md) or takes a similar action during combat, they gain [Momentum](../../conditions/momentum.md) for 3 turns.
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
 Duration: 3 turns
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 296 Y: 71: in the treasure room behind [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) throne
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 296 Y: 71: in the treasure room behind [Dror Ragzlin's](../../creatures/dror-ragzlin.md) throne
 
 ## Notes
 
-*Notes included from [Swift Strides](https://bg3.wiki/wiki/Swift_Strides):*
+*Notes included from [Swift Strides](../../features/passive/swift-strides.md):*
 
-- [Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) and [Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash) both work to trigger **Swift Strides**.
+- [Cunning Action: Dash](../../features/actions/cunning-action-dash.md) and [Step of the Wind: Dash](../../features/actions/step-of-the-wind-dash.md) both work to trigger **Swift Strides**.

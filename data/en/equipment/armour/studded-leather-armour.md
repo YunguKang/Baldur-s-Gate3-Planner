@@ -19,7 +19,7 @@ uids:
 
 # Studded Leather Armour
 
-**Studded Leather Armour** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+**Studded Leather Armour** is a common [Light Armour](armour.md).
 
 Shaped, hardened, and reinforced with metal studs, leather is the armour of choice for those who value agility as much as protection.
 
@@ -27,10 +27,10 @@ Shaped, hardened, and reinforced with metal studs, leather is the armour of choi
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 5.9 kg (11.8 lb)
 - Price: 100 gp
@@ -38,5 +38,5 @@ Shaped, hardened, and reinforced with metal studs, leather is the armour of choi
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum): Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md): Sold by [Roah Moonglow](../../creatures/roah-moonglow.md)
 - Worn by several enemies throughout the game

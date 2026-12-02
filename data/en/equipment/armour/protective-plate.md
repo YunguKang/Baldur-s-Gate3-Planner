@@ -20,16 +20,16 @@ uids:
 
 # Protective Plate
 
-Protective Plate is a set of Heavy [Armour](https://bg3.wiki/wiki/Armour) that grants [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to Necrotic damage.
+Protective Plate is a set of Heavy [Armour](armour.md) that grants [Resistance](../../core-rules/damage.md) to Necrotic damage.
 
 ## Properties
 
 18
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 20 kg (40 lb)
 - Price: 1000 gp
@@ -39,7 +39,7 @@ Protective Plate is a set of Heavy [Armour](https://bg3.wiki/wiki/Armour) that g
 
 The wearer of this item gains:
 
-- Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage
+- Grants [Resistance](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage
 - Does not give disadvantage on stealth checks.
 
 ## Where to find
@@ -48,4 +48,4 @@ The wearer of this item gains:
 
 ## Notes
 
-- This item shares a visual model with [Plate Armour](https://bg3.wiki/wiki/Plate_Armour).
+- This item shares a visual model with [Plate Armour](plate-armour.md).

@@ -39,21 +39,21 @@ properties:
 
 # Light of Creation
 
-Light of Creation is an uncommon +1 [Halberd](https://bg3.wiki/wiki/Halberds) that deals additional Lightning damage, but has a chance to [Stun](https://bg3.wiki/wiki/Stunned_(condition)) its wielder on each successful attack.
+Light of Creation is an uncommon +1 [Halberd](../other/halberds.md) that deals additional Lightning damage, but has a chance to [Stun](../../conditions/stunned.md) its wielder on each successful attack.
 
 Small lodestones have been inserted along the halberd's shaft, a strange blue current running through them.
 
 ## Properties
 
-- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d6 (1~6) [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d6 (1~6) [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [Halberds](https://bg3.wiki/wiki/Halberds)
+  - [Halberds](../other/halberds.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 130 gp
@@ -63,17 +63,17 @@ Small lodestones have been inserted along the halberd's shaft, a strange blue cu
 
 **The holder of this item gains:**
 
-- **[Overcharge](https://bg3.wiki/wiki/Overcharge)**: Chance to [Stun](https://bg3.wiki/wiki/Stunned_(condition)) the wielder, unless it is a [Construct](https://bg3.wiki/wiki/Construct).
+- **[Overcharge](../../features/passive/overcharge.md)**: Chance to [Stun](../../conditions/stunned.md) the wielder, unless it is a [Construct](../../creatures/construct.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -81,10 +81,10 @@ Small lodestones have been inserted along the halberd's shaft, a strange blue cu
 
 ## Notes
 
-- The only known way to be considered a [Construct](https://bg3.wiki/wiki/Construct) is to wear the [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton), purchased in [Act Two](https://bg3.wiki/wiki/Act_Two).
-- Despite being considered a halberd, its appearance is more akin to a [glaive](https://bg3.wiki/wiki/Glaive).
+- The only known way to be considered a [Construct](../../creatures/construct.md) is to wear the [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton), purchased in [Act Two](../../quests/acts/act-two.md).
+- Despite being considered a halberd, its appearance is more akin to a [glaive](glaive.md).
 
-*Notes included from [Overcharge](https://bg3.wiki/wiki/Overcharge):*
+*Notes included from [Overcharge](../../features/passive/overcharge.md):*
 
 - This chance to stun the wielder is hidden from combat log, after every attack with this passive feature.
-- [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran) grants immunity to Overcharged passive.
+- [Helm of Balduran](../headwear/helm-of-balduran.md) grants immunity to Overcharged passive.

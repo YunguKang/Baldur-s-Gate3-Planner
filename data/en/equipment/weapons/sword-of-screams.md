@@ -40,21 +40,21 @@ properties:
 
 # Sword of Screams
 
-Sword of Screams is an uncommon [Rapier](https://bg3.wiki/wiki/Rapiers) that deals an additional 1d4 Psychic damage.
+Sword of Screams is an uncommon [Rapier](../other/rapiers.md) that deals an additional 1d4 Psychic damage.
 
 A blade of flawless craft. As it parts the air, you fancy you can hear a faint, whispering shriek...
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d4 (1~4) [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Damage**: 1d8 (1~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d4 (1~4) [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [Rapiers](https://bg3.wiki/wiki/Rapiers)
+  - [Rapiers](../other/rapiers.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -63,14 +63,14 @@ A blade of flawless craft. As it parts the air, you fancy you can hear a faint, 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -854 Y: -780: Carried by [Nere](https://bg3.wiki/wiki/Nere) near the cave-in in the main forge area
+- [Grymforge](../../locations/grymforge.md) X: -854 Y: -780: Carried by [Nere](../../creatures/nere.md) near the cave-in in the main forge area

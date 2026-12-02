@@ -19,13 +19,13 @@ uids:
 
 # Snakeskin Hat
 
-**Snakeskin Hat** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Snakeskin Hat** is a common Non-Armour [Headwear](../other/headwear.md).
 
 As classic a design as one can hope for. It even has the frumpy wrinkles.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp
@@ -33,5 +33,5 @@ As classic a design as one can hope for. It even has the frumpy wrinkles.
 
 ## Where to find
 
-- In the disguise room of the Sharran Enclave in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
-- On the outer walkway of [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower)
+- In the disguise room of the Sharran Enclave in [Baldur's Gate](../../locations/baldurs-gate.md)
+- On the outer walkway of [Ramazith's Tower](../../locations/ramaziths-tower.md)

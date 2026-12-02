@@ -39,21 +39,21 @@ properties:
 
 # Larethian's Wrath
 
-Larethian's Wrath is a rare +1 [Longsword](https://bg3.wiki/wiki/Longswords) that grants the wielder the [Razor Gale](https://bg3.wiki/wiki/Razor_Gale) weapon action, and is a [Finesse](https://bg3.wiki/wiki/Finesse) weapon, unlike most Longswords.
+Larethian's Wrath is a rare +1 [Longsword](../other/longswords.md) that grants the wielder the [Razor Gale](../../features/actions/razor-gale.md) weapon action, and is a [Finesse](../weapon-properties/finesse.md) weapon, unlike most Longswords.
 
-Deceptively light, the blade rasps through castle-forged plate as easily as [Corellon Larethian's](https://bg3.wiki/wiki/Corellon_Larethian) own anarchic holy sword through the hearts of evil orcs.
+Deceptively light, the blade rasps through castle-forged plate as easily as [Corellon Larethian's](../../creatures/corellon-larethian.md) own anarchic holy sword through the hearts of evil orcs.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
@@ -62,33 +62,33 @@ Deceptively light, the blade rasps through castle-forged plate as easily as [Cor
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Razor Gale](https://bg3.wiki/wiki/Razor_Gale) (Action)**: Swing your weapon in a cyclone of steel that deals razorblade-sharp damage to all enemies within range. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Razor Gale](../../features/actions/razor-gale.md) (Action)**: Swing your weapon in a cyclone of steel that deals razorblade-sharp damage to all enemies within range. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 
-*Notes included from [Razor Gale](https://bg3.wiki/wiki/Razor_Gale):*
+*Notes included from [Razor Gale](../../features/actions/razor-gale.md):*
 
-- Unlike [Cleave](https://bg3.wiki/wiki/Cleave), Razor Gale does not have a maximum number of targets, nor is its damage halved.
-- Instead, the weapon damage is halved *on a miss*. Same as Cleave's halved damage, bonus damage from sources like [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In) or [Rage](https://bg3.wiki/wiki/Rage) is not halved.
+- Unlike [Cleave](../../features/actions/cleave.md), Razor Gale does not have a maximum number of targets, nor is its damage halved.
+- Instead, the weapon damage is halved *on a miss*. Same as Cleave's halved damage, bonus damage from sources like [Great Weapon Master: All In](../../features/passive/great-weapon-master-all-in.md) or [Rage](../../features/actions/rage.md) is not halved.
 
 ## Bugs
 
-*Bugs included from [Razor Gale](https://bg3.wiki/wiki/Razor_Gale):*
+*Bugs included from [Razor Gale](../../features/actions/razor-gale.md):*
 
 - This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).

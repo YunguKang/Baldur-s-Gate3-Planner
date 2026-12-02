@@ -18,13 +18,13 @@ uids:
 
 # Firzu's Ring of Trading
 
-Firzu's Ring of Trading is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants +1 to [Deception](https://bg3.wiki/wiki/Deception).
+Firzu's Ring of Trading is an uncommon [Ring](../other/rings.md) that grants +1 to [Deception](../../core-rules/skills/deception.md).
 
 Belonged to a trader Firzu. Increases Deception Checks by 1.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -34,7 +34,7 @@ Belonged to a trader Firzu. Increases Deception Checks by 1.
 
 The wearer of this item gains:
 
-- [Deception](https://bg3.wiki/wiki/Deception) +1
+- [Deception](../../core-rules/skills/deception.md) +1
 
 ## Where to find
 

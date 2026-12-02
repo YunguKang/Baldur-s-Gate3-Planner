@@ -20,13 +20,13 @@ uids:
 
 # Cape of the Red Prince
 
-**Cape of the Red Prince** is a common [Cloak](https://bg3.wiki/wiki/Cloaks).
+**Cape of the Red Prince** is a common [Cloak](cloaks.md).
 
 A noble warrior's cloak, woven in the heart of an ancient empire.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -34,7 +34,7 @@ A noble warrior's cloak, woven in the heart of an ancient empire.
 
 ## Where to find
 
-- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the [Campsite](https://bg3.wiki/wiki/Campsite)
+- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](../../items/other/travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Notes
 

@@ -40,20 +40,20 @@ properties:
 
 # Sorrow
 
-Sorrow is a rare +1 [Glaive](https://bg3.wiki/wiki/Glaives) that grants its wielder the [Sorrowful Lash](https://bg3.wiki/wiki/Sorrowful_Lash) cantrip as [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) once per turn.
+Sorrow is a rare +1 [Glaive](../other/glaives.md) that grants its wielder the [Sorrowful Lash](../../spells/level-0/sorrowful-lash.md) cantrip as [Bonus Action](../../core-rules/resources.md) once per turn.
 
 For every drop of blood spilled, a piece of the soul perishes - until nothing remains but regret.
 
 ## Properties
 
-- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Glaives](https://bg3.wiki/wiki/Glaives)
+  - [Glaives](../other/glaives.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 380 gp
@@ -63,17 +63,17 @@ For every drop of blood spilled, a piece of the soul perishes - until nothing re
 
 **The holder of this item gains:**
 
-- **[Sorrowful Lash](https://bg3.wiki/wiki/Sorrowful_Lash) (Bonus Action)**: Cast as a cantrip (Recharge: Per turn.)
+- **[Sorrowful Lash](../../spells/level-0/sorrowful-lash.md) (Bonus Action)**: Cast as a cantrip (Recharge: Per turn.)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -81,11 +81,11 @@ For every drop of blood spilled, a piece of the soul perishes - until nothing re
 
 ## Notes
 
-- The altar is unlocked by solving the [Enclave Library Puzzle](https://bg3.wiki/wiki/Enclave_Library) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
-- All characters besides the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) comment when picking this glaive up for the first time.
-- The [Druid Notebook](https://bg3.wiki/wiki/Druid_Notebook) beside [Halsin's](https://bg3.wiki/wiki/Halsin) bed implies that Sorrow first belonged to [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
-- [Sorrowful Lash](https://bg3.wiki/wiki/Sorrowful_Lash) is a versatile cantrip at the cost of a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), enabling many different tactics for the Sorrow holder:
+- The altar is unlocked by solving the [Enclave Library Puzzle](../../locations/inner-sanctum.md) in the [Druid Grove](../../locations/emerald-grove.md).
+- All characters besides the [Dark Urge](../../creatures/the-dark-urge-origin.md) comment when picking this glaive up for the first time.
+- The [Druid Notebook](https://bg3.wiki/wiki/Druid_Notebook) beside [Halsin's](../../creatures/halsin.md) bed implies that Sorrow first belonged to [Ketheric Thorm](../../creatures/ketheric-thorm.md).
+- [Sorrowful Lash](../../spells/level-0/sorrowful-lash.md) is a versatile cantrip at the cost of a [Bonus Action](../../core-rules/resources.md), enabling many different tactics for the Sorrow holder:
   - Elimination of enemies with very low Hit Points, without expending a full attack
   - Pulling enemies off ledges, removing their advantageous position and dealing both cantrip and [fall damage](https://bg3.wiki/wiki/Fall_damage), or pulling them into chasms for instant eliminations
-  - Repositioning enemies to set up abilities requiring nearby targets, such as [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker), [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust), or area-of-effect spells
-  - Triggering other equipment, such as [Ring of Arcane Synergy](https://bg3.wiki/wiki/Ring_of_Arcane_Synergy) and [Bracing Band](https://bg3.wiki/wiki/Bracing_Band)
+  - Repositioning enemies to set up abilities requiring nearby targets, such as [Horde Breaker](../../features/passive/horde-breaker.md), [Tiger's Bloodlust](../../features/actions/tigers-bloodlust.md), or area-of-effect spells
+  - Triggering other equipment, such as [Ring of Arcane Synergy](../rings/ring-of-arcane-synergy.md) and [Bracing Band](../rings/bracing-band.md)

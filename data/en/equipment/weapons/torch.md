@@ -40,21 +40,21 @@ properties:
 
 # Torch
 
-A **Torch** can be used as a [Light Source](https://bg3.wiki/wiki/Light_Sources) or as an improvised [club](https://bg3.wiki/wiki/Clubs). It can be wielded as a [simple melee weapon](https://bg3.wiki/wiki/Weapons) in one hand. The torch is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual wield without special training. Torches can also be used to ignite flammable surfaces or clouds upon contact.
+A **Torch** can be used as a [Light Source](../other/light-sources.md) or as an improvised [club](../other/clubs.md). It can be wielded as a [simple melee weapon](weapons.md) in one hand. The torch is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual wield without special training. Torches can also be used to ignite flammable surfaces or clouds upon contact.
 
 A deep oily smell wafts from this crude tree branch.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d4 (1~4) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d4 (1~4) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -66,4 +66,4 @@ A deep oily smell wafts from this crude tree branch.
 
 ## Notes
 
-- When equipped, torches are automatically lit and they deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage and gain the [Burning](https://bg3.wiki/wiki/Burning) condition until extinguished.
+- When equipped, torches are automatically lit and they deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage and gain the [Burning](../../conditions/burning.md) condition until extinguished.

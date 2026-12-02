@@ -25,20 +25,20 @@ uids:
 
 # Dark Justiciar Half-Plate (Very Rare)
 
-> See also: [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare))
+> See also: [Dark Justiciar Half-Plate (Rare)](dark-justiciar-half-plate-rare.md)
 
-**[Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate)** is a very rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks while [Obscured](https://bg3.wiki/wiki/Obscured) in shadow. It also grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), allows its wearer to cast [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), and reduces damage while [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) is active on its wearer.
+**[Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate)** is a very rare [Medium Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks while [Obscured](../../core-rules/obscurity.md) in shadow. It also grants [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md), allows its wearer to cast [Shield of Faith](../../spells/level-1/shield-of-faith.md) once per [Long Rest](../../core-rules/resting.md), and reduces damage while [Shield of Faith](../../spells/level-1/shield-of-faith.md) is active on its wearer.
 
-[Shar's](https://bg3.wiki/wiki/Shar) aspect winds its way though the patterns and pauldrons of this half plate, and any light cast nearby seems to almost quiver away from it, afraid. For even the light knows that the clank of this armour is swiftly followed by the [Dark Justiciar's](https://bg3.wiki/wiki/Dark_Justiciar) silent blade.
+[Shar's](../../creatures/shar.md) aspect winds its way though the patterns and pauldrons of this half plate, and any light cast nearby seems to almost quiver away from it, afraid. For even the light knows that the clank of this armour is swiftly followed by the [Dark Justiciar's](../../races/dark-justiciar.md) silent blade.
 
 ## Properties
 
 17
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Very rare
 - Weight: 12 kg (24 lb)
 - Price: 2900 gp
@@ -49,25 +49,25 @@ uids:
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Shar's Aegis](https://bg3.wiki/wiki/Shar%27s_Aegis) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Shar's Aegis](../../spells/level-1/shars-aegis.md) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Shar's Umbrae](https://bg3.wiki/wiki/Shar%27s_Umbrae)**: While [obscured](https://bg3.wiki/wiki/Obscured), the wearer has [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+- **[Shar's Umbrae](../../features/passive/shars-umbrae.md)**: While [obscured](../../core-rules/obscurity.md), the wearer has [Advantage](../../core-rules/advantage.md) on [Stealth Checks](../../core-rules/skills/stealth.md).
 
-- **[Shar's Protection](https://bg3.wiki/wiki/Shar%27s_Protection)**: While the wearer has [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition)) active, reduce all incoming damage by 2 and reflect damage received back at the attacker, who takes 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- **[Shar's Protection](../../features/passive/shars-protection.md)**: While the wearer has [Shield of Faith](../../conditions/shield-of-faith-condition.md) active, reduce all incoming damage by 2 and reflect damage received back at the attacker, who takes 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Awarded to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) for killing the [Nightsong](https://bg3.wiki/wiki/Aylin)
+- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Awarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
 
 ## Bugs
 
-*Bugs included from [Shar's Umbrae](https://bg3.wiki/wiki/Shar%27s_Umbrae):*
+*Bugs included from [Shar's Umbrae](../../features/passive/shars-umbrae.md):*
 
 - Shar's Umbrae applies its Advantage on Stealth checks without any obscurity level checks, even if in a [Clear Area](https://bg3.wiki/wiki/Clear_Area_(condition)).
 
-*Bugs included from [Shar's Protection](https://bg3.wiki/wiki/Shar%27s_Protection):*
+*Bugs included from [Shar's Protection](../../features/passive/shars-protection.md):*
 
-- If a a wearer of this item with [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) casts [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) on an ally, when that ally takes damage, it may trigger an infinite Necrotic damage loop. This loop continues until either the ally or the caster dies; however, if both characters have enough hit points to survive the cycle for an extended period, the game usually freezes or crashes.
-- Even though Shar's Protection is not listed as a passive feature on [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)), casting [Shar's Aegis](https://bg3.wiki/wiki/Shar%27s_Aegis) with that armour equipped still applies [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) to the wearer. However, only the damage reduction effect is functional.
+- If a a wearer of this item with [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) casts [Warding Bond](../../spells/level-2/warding-bond.md) on an ally, when that ally takes damage, it may trigger an infinite Necrotic damage loop. This loop continues until either the ally or the caster dies; however, if both characters have enough hit points to survive the cycle for an extended period, the game usually freezes or crashes.
+- Even though Shar's Protection is not listed as a passive feature on [Dark Justiciar Half-Plate (Rare)](dark-justiciar-half-plate-rare.md), casting [Shar's Aegis](../../spells/level-1/shars-aegis.md) with that armour equipped still applies [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) to the wearer. However, only the damage reduction effect is functional.

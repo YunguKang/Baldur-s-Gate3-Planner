@@ -19,11 +19,11 @@ uids:
 
 **Barnabus' Collar** is a common [Amulet](https://bg3.wiki/wiki/Amulet). It has no enchantments.
 
-Necklace the [Gnoll Master](https://bg3.wiki/wiki/Linsella) gave Barnabus when she first met him.
+Necklace the [Gnoll Master](../../creatures/linsella.md) gave Barnabus when she first met him.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 25 gp
@@ -31,4 +31,4 @@ Necklace the [Gnoll Master](https://bg3.wiki/wiki/Linsella) gave Barnabus when s
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -106 Y: -192: Worn by ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -106 Y: -192: Worn by ['Barnabus'](../../creatures/barnabus.md)

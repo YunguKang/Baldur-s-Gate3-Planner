@@ -39,19 +39,19 @@ properties:
 
 # Blooded Greataxe
 
-Blooded Greataxe is a rare +1 [Greataxe](https://bg3.wiki/wiki/Greataxes) that deals additional Slashing damage when the wielder has 50% [hit points](https://bg3.wiki/wiki/Hit_points) or less.
+Blooded Greataxe is a rare +1 [Greataxe](../other/greataxes.md) that deals additional Slashing damage when the wielder has 50% [hit points](../../core-rules/hit-points.md) or less.
 
 Stained brown and reeking of iron, this greataxe once belonged to a killer so deranged, his name was magically scrubbed from all histories.
 
 ## Properties
 
-- **Damage**: 1d12 + 1 (2~13) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d12 + 1 (2~13) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greataxes](https://bg3.wiki/wiki/Greataxes)
+  - [Greataxes](../other/greataxes.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 3.15 kg (6.3 lb)
@@ -62,30 +62,30 @@ Stained brown and reeking of iron, this greataxe once belonged to a killer so de
 
 **The holder of this item gains:**
 
-- **[Relentless Revenge](https://bg3.wiki/wiki/Relentless_Revenge)**: When the wielder has 50% [hit points](https://bg3.wiki/wiki/Hit_points) or less, they deal an additional 1d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Relentless Revenge](../../features/passive/relentless-revenge.md)**: When the wielder has 50% [hit points](../../core-rules/hit-points.md) or less, they deal an additional 1d4 [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Prepare](https://bg3.wiki/wiki/Prepare) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prepare](../../features/actions/prepare.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md) to deal an additional Strength modifier [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 272 Y: -31: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), to the left beyond the sanctum entrance
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md), to the left beyond the sanctum entrance
 
 ## Notes
 
-*Notes included from [Relentless Revenge](https://bg3.wiki/wiki/Relentless_Revenge):*
+*Notes included from [Relentless Revenge](../../features/passive/relentless-revenge.md):*
 
 - The bonus damage applies only to attacks made with the weapon that has Relentless Revenge.
 
 ## Bugs
 
-*Bugs included from [Relentless Revenge](https://bg3.wiki/wiki/Relentless_Revenge):*
+*Bugs included from [Relentless Revenge](../../features/passive/relentless-revenge.md):*
 
-- In Honour mode, once the wielder has 50% [hit points](https://bg3.wiki/wiki/Hit_points) or less, the weapon tooltip incorrectly lists two entries of *+1d4 [Slashing](https://bg3.wiki/wiki/Slashing)*, with one also stating *(Conditional)*. This is merely a UI bug, and the weapon will correctly deal 1d4 [Slashing](https://bg3.wiki/wiki/Slashing) additional damage.
+- In Honour mode, once the wielder has 50% [hit points](../../core-rules/hit-points.md) or less, the weapon tooltip incorrectly lists two entries of *+1d4 [Slashing](../../core-rules/damage-types/slashing.md)*, with one also stating *(Conditional)*. This is merely a UI bug, and the weapon will correctly deal 1d4 [Slashing](../../core-rules/damage-types/slashing.md) additional damage.

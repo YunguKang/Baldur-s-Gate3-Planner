@@ -17,13 +17,13 @@ uids:
 
 # Dowry Ring
 
-A **Dowry Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). It can be sold or bartered with, but it is better used to complete [Rescue the Trapped Man](https://bg3.wiki/wiki/Rescue_the_Trapped_Man) by giving it to [Benryn](https://bg3.wiki/wiki/Benryn).
+A **Dowry Ring** is a common type of [Ring](../other/rings.md). It can be sold or bartered with, but it is better used to complete [Rescue the Trapped Man](https://bg3.wiki/wiki/Rescue_the_Trapped_Man) by giving it to [Benryn](https://bg3.wiki/wiki/Benryn).
 
 A simple gold ring with a simple inscription: 'From Miri and Benryn'.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -31,11 +31,11 @@ A simple gold ring with a simple inscription: 'From Miri and Benryn'.
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -99 Y: 619: In a [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest), in a haystack, inside a barn, in the building to the west
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -99 Y: 619: In a [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest), in a haystack, inside a barn, in the building to the west
 
 ## Notes
 
-- A DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) must be passed on the haystack to discover the chest, if Benryn has not told the party before.
+- A DC 15 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) must be passed on the haystack to discover the chest, if Benryn has not told the party before.
 
 ## Related quests
 

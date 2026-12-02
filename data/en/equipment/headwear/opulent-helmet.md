@@ -17,14 +17,14 @@ uids:
 
 # Opulent Helmet
 
-Opulent Helm is a common [Helmet](https://bg3.wiki/wiki/Helmets), it provides minimal bonuses to a character but may be worn of aesthetic reasons.
+Opulent Helm is a common [Helmet](../other/headwear.md), it provides minimal bonuses to a character but may be worn of aesthetic reasons.
 
 Donned by the aristocracy during festivals involving a militaristic component.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -34,8 +34,8 @@ Donned by the aristocracy during festivals involving a militaristic component.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- On a shelf in [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique)[*verify*]
+- On a shelf in [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique)[*verify*]

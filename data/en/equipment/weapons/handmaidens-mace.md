@@ -41,16 +41,16 @@ properties:
 
 # Handmaiden's Mace
 
-Handmaiden's Mace is a very rare +2 [Mace](https://bg3.wiki/wiki/Maces) which sets the wielder's [Strength](https://bg3.wiki/wiki/Strength) to 18.
+Handmaiden's Mace is a very rare +2 [Mace](../other/maces.md) which sets the wielder's [Strength](../../core-rules/abilities/strength.md) to 18.
 
-This mace was designed by [Lolth's](https://bg3.wiki/wiki/Lolth) assassins to fell heretics who dared turn their back on the Spider Queen. However, even the best-laid designs fall to nothingness when brought to bear against [Shar's](https://bg3.wiki/wiki/Shar) faithfull.
+This mace was designed by [Lolth's](../../creatures/lolth.md) assassins to fell heretics who dared turn their back on the Spider Queen. However, even the best-laid designs fall to nothingness when brought to bear against [Shar's](../../creatures/shar.md) faithfull.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d6 (1~6) [Poison](https://bg3.wiki/wiki/Poison)
+- **Damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d6 (1~6) [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
@@ -63,32 +63,32 @@ This mace was designed by [Lolth's](https://bg3.wiki/wiki/Lolth) assassins to fe
 
 **The holder of this item gains:**
 
-- Set the wearer's [Strength](https://bg3.wiki/wiki/Strength) score to 18. The enchantment has no effect if their Strength score is higher without it.
+- Set the wearer's [Strength](../../core-rules/abilities/strength.md) score to 18. The enchantment has no effect if their Strength score is higher without it.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -400 Y: -1651: Carried by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -400 Y: -1651: Carried by [Viconia DeVir](../../creatures/viconia-devir.md)
 
 ## Notes
 
-- The Handmaiden's Mace is [also found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games). The description of the item in Baldur's Gate 3 refers to the events of the previous storyline.
+- The Handmaiden's Mace is [also found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games). The description of the item in Baldur's Gate 3 refers to the events of the previous storyline.
 
 ## Bugs
 
-- It is not stated anywhere in-game, but this mace [Poisons](https://bg3.wiki/wiki/Poisoned) targets on hit if a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) is failed. The save for this effect is not shown in the combat log.
+- It is not stated anywhere in-game, but this mace [Poisons](../../conditions/poisoned.md) targets on hit if a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) is failed. The save for this effect is not shown in the combat log.

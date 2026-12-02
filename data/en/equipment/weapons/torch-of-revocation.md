@@ -44,23 +44,23 @@ properties:
 
 # Torch of Revocation
 
-Torch of Revocation is a story rarity +1 utility item carried by [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) and used in exorcisms.
+Torch of Revocation is a story rarity +1 utility item carried by [Mystic Carrion](../../creatures/mystic-carrion.md) and used in exorcisms.
 
 This staple of any worthwhile [exorcist](https://forgottenrealms.fandom.com/wiki/Exorcise) burns with a pale flame that destroys the anchors of troublesome ghosts in need of banishment.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Extra damage**
-  - 1d4 (1~4) [Necrotic](https://bg3.wiki/wiki/Necrotic)
-  - 1d4 (1~4) [Fire](https://bg3.wiki/wiki/Fire)
+  - 1d4 (1~4) [Necrotic](../../core-rules/damage-types/necrotic.md)
+  - 1d4 (1~4) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Story Item
   - Enchantment: **+ 1**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 145 gp
@@ -68,11 +68,11 @@ This staple of any worthwhile [exorcist](https://forgottenrealms.fandom.com/wiki
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) X: 14 Y: -160: Given by [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) as a potential reward for the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant), or in the locked chest behind Mystic Carrion
+- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Given by [Mystic Carrion](../../creatures/mystic-carrion.md) as a potential reward for the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant), or in the locked chest behind Mystic Carrion
 
 ## Notes
 
 - This item is needed for the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist).
-  - Using the torch on the [Painting of a Smiling Maiden](https://bg3.wiki/wiki/Painting_of_a_Smiling_Maiden) throughout the quest may grant one or more of the following inspirations: [Flames of Passion](https://bg3.wiki/wiki/Guild_Artisan#Flames_of_Passion) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background), [True Exorcism](https://bg3.wiki/wiki/Acolyte#True_Exorcism) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background), and [Using the Proper Means](https://bg3.wiki/wiki/Sage#Using_the_Proper_Means) ([Sage](https://bg3.wiki/wiki/Sage) background).
+  - Using the torch on the [Painting of a Smiling Maiden](https://bg3.wiki/wiki/Painting_of_a_Smiling_Maiden) throughout the quest may grant one or more of the following inspirations: [Flames of Passion](../../backgrounds/guild-artisan.md) ([Guild Artisan](../../backgrounds/guild-artisan.md) background), [True Exorcism](../../backgrounds/acolyte.md) ([Acolyte](../../backgrounds/acolyte.md) background), and [Using the Proper Means](../../backgrounds/sage.md) ([Sage](../../backgrounds/sage.md) background).
 - The Torch of Revocation is one of only a few weapons in the game that deals two types of extra damage at once (only true when it is lit).
 - The flame of this torch burns green, rather than orange like standard torches.

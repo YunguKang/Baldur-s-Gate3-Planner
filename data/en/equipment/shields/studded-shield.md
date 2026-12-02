@@ -17,7 +17,7 @@ uids:
 
 # Studded Shield
 
-A **Studded Shield** is a common [Shield](https://bg3.wiki/wiki/Shields).
+A **Studded Shield** is a common [Shield](../other/shields-equipment.md).
 
 The side of this shield has a slightly lighter colour - as if part of it was cut away and replaced.
 
@@ -25,10 +25,10 @@ The side of this shield has a slightly lighter colour - as if part of it was cut
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -36,7 +36,7 @@ The side of this shield has a slightly lighter colour - as if part of it was cut
 
 ## Where to find
 
-- Starting equipment for [Clerics](https://bg3.wiki/wiki/Cleric)
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 272 Y: -31: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow)
+- Starting equipment for [Clerics](../../classes/cleric.md)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md)
 - Carried by many characters throughout the game

@@ -34,19 +34,19 @@ properties:
 
 # War Pick +1
 
-**War Pick +1** is an uncommon, lightly enchanted (+1) variant of the [War Picks](https://bg3.wiki/wiki/War_Picks) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand.
+**War Pick +1** is an uncommon, lightly enchanted (+1) variant of the [War Picks](../other/war-picks.md) family of weapons. It is a [martial melee weapon](weapons.md) wielded in one hand.
 
 When swung, the arc of this weapon perfectly matches the curve of its beak-like pick.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [War Picks](https://bg3.wiki/wiki/War_Picks)
+  - [War Picks](../other/war-picks.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 40 gp
@@ -54,15 +54,15 @@ When swung, the arc of this weapon perfectly matches the curve of its beak-like 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
 - Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp): Always sold by [Grat the Trader](https://bg3.wiki/wiki/Grat) X: -99 Y: 424
+- [Goblin Camp](../../locations/goblin-camp.md): Always sold by [Grat the Trader](https://bg3.wiki/wiki/Grat) X: -99 Y: 424

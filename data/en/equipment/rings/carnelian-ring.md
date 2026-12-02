@@ -19,13 +19,13 @@ uids:
 
 # Carnelian Ring
 
-An **Carnelian Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+An **Carnelian Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Considered a token of good fortune, this ring's stones are perfectly smooth.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -37,13 +37,13 @@ Considered a token of good fortune, this ring's stones are perfectly smooth.
 
 # Variant
 
-An **Carnelian Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+An **Carnelian Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Considered a token of good fortune, this ring's stones are perfectly smooth.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp

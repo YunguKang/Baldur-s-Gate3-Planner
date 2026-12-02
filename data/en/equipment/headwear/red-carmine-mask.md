@@ -18,14 +18,14 @@ uids:
 
 # Red Carmine Mask
 
-A **Red Carmine Mask** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Red Carmine Mask** is a common [Helmet](../other/headwear.md).
 
 Dyed as red as gladiatorial blood.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 25 gp
@@ -35,9 +35,9 @@ Dyed as red as gladiatorial blood.
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) X: 19 Y: -155: on the top floor, sitting on a table
+- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 19 Y: -155: on the top floor, sitting on a table
 - [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) X: -66 Y: -34: on the second floor, sitting on a shelf

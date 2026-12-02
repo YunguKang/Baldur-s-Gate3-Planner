@@ -22,14 +22,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-[Enforcer Helm](https://bg3.wiki/wiki/Enforcer_Helm) is an uncommon [Helmet](https://bg3.wiki/wiki/Helmet) that heals the wearer when knocking out creatures.
+[Enforcer Helm](https://bg3.wiki/wiki/Enforcer_Helm) is an uncommon [Helmet](helmet.md) that heals the wearer when knocking out creatures.
 
 The brutish thuggery of the Enforcer's position is summarised in this helmet's design.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 1 kg (2 lb)
 - Price: 115 gp
@@ -39,11 +39,11 @@ The brutish thuggery of the Enforcer's position is summarised in this helmet's d
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Rejuvenating Takedown](https://bg3.wiki/wiki/Rejuvenating_Takedown)**: Whenever the wearer knocks a creature unconscious, the wearer regains 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Rejuvenating Takedown](https://bg3.wiki/wiki/Rejuvenating_Takedown)**: Whenever the wearer knocks a creature unconscious, the wearer regains 1d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Notes
 
-- This item appears in [Dammon's](https://bg3.wiki/wiki/Dammon) Act Two treasure table, but with a quantity of 0.
+- This item appears in [Dammon's](../../creatures/dammon.md) Act Two treasure table, but with a quantity of 0.
 - The description of this shield might refer to the [Enforcers](https://forgottenrealms.fandom.com/wiki/Enforcers), a vigilante law-enforcement company whose activities included hunting down [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer).

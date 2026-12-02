@@ -20,13 +20,13 @@ uids:
 
 # Ring of Self Immolation
 
-The Ring of Self Immolation is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants its wearer the ability to use the Self Immolation ability to gain the [Heat](https://bg3.wiki/wiki/Heat) condition.
+The Ring of Self Immolation is an uncommon [Ring](../other/rings.md) that grants its wearer the ability to use the Self Immolation ability to gain the [Heat](../../conditions/heat.md) condition.
 
 Every one of the three gems in this ring is searing hot - enough to burn yourself with the slightest brush of your fingers.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -36,11 +36,11 @@ Every one of the three gems in this ring is searing hot - enough to burn yoursel
 
 The wearer of this item gains:
 
-- **[Self Immolation](https://bg3.wiki/wiki/Self_Immolation) (Bonus Action)**: Set yourself on fire to gain [Heat](https://bg3.wiki/wiki/Heat_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Self Immolation](../../features/actions/self-immolation.md) (Bonus Action)**: Set yourself on fire to gain [Heat](../../conditions/heat.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 29 Y: 63: In a locked wooden chest in the tower north of the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) ambush
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 29 Y: 63: In a locked wooden chest in the tower north of the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) ambush
 
 ## Notes
 

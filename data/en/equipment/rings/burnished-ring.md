@@ -18,13 +18,13 @@ uids:
 
 # Burnished Ring
 
-The Burnished Ring is a very rare [Ring](https://bg3.wiki/wiki/Rings) that allows the wearer to cast [Paralyzing Ray](https://bg3.wiki/wiki/Paralyzing_Ray) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Burnished Ring is a very rare [Ring](../other/rings.md) that allows the wearer to cast [Paralyzing Ray](../../spells/level-3/paralyzing-ray.md) once per [Long Rest](../../core-rules/resting.md).
 
 A paralysing eyestalk harvested from a beholder was boiled in a broth, and poured down the throat of a dwarven ringsmith. Not one fortnight thence, he crafted this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 360 gp
@@ -34,8 +34,8 @@ A paralysing eyestalk harvested from a beholder was boiled in a broth, and poure
 
 The wearer of this item gains:
 
-- **[Paralyzing Ray](https://bg3.wiki/wiki/Paralyzing_Ray) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Paralyzing Ray](../../spells/level-3/paralyzing-ray.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6481 Y: 2921: Carried by [Spectator](https://bg3.wiki/wiki/Spectator) in [Hope's prison](https://bg3.wiki/wiki/House_of_Hope#Hope's_prison)
+- [House of Hope](../../locations/house-of-hope.md) X: -6481 Y: 2921: Carried by [Spectator](../../creatures/spectator.md) in [Hope's prison](../../locations/house-of-hope.md)

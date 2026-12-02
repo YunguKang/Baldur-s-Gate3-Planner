@@ -23,47 +23,47 @@ properties:
 
 # Hand Crossbows
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• Hand Crossbows<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• Hand Crossbows<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Hand Crossbows are a type of one-handed martial ranged [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most hand crossbows, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow). Further down below, you can find a list of all hand crossbows in the game.
+Hand Crossbows are a type of one-handed martial ranged [weapon](../weapons/weapons.md). The following are some base attributes common to most hand crossbows, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Hand Crossbow](../weapons/hand-crossbow.md). Further down below, you can find a list of all hand crossbows in the game.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
   - One-Handed
   - Range: 15 m (50 ft)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Mobile Shot](https://bg3.wiki/wiki/Mobile_Shot) (Bonus Action)**: After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mobile Shot](../../features/actions/mobile-shot.md) (Bonus Action)**: After using [Dash](../../features/actions/dash.md) or [Disengage](../../features/actions/disengage.md) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of hand crossbows
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 50 |  |
-| [Firestoker](https://bg3.wiki/wiki/Firestoker) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 100 | [Burned Alive](https://bg3.wiki/wiki/Burned_Alive)Deals an additional 1d4 [Weapon](https://bg3.wiki/wiki/Weapon) damage to [Burning](https://bg3.wiki/wiki/Burning_(condition)) targets. |
-| [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 65 |  |
-| [Hand Crossbow +2](https://bg3.wiki/wiki/Hand_Crossbow_%2B2) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 155 |  |
-| [Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser) | +1 | 1d6 + 1 | Force | 0.9 kg<br>1.8 lb | 310 | [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action) Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Hellfire Hand Crossbow](https://bg3.wiki/wiki/Hellfire_Hand_Crossbow) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 770 | [Hellstalker](https://bg3.wiki/wiki/Hellstalker)Possibly inflict [Burning](https://bg3.wiki/wiki/Burning_(condition)) when hitting a creature with this weapon while [Hiding](https://bg3.wiki/wiki/Hiding_(condition)) or [Invisible](https://bg3.wiki/wiki/Invisible_(condition)). [Scorching Ray Shot](https://bg3.wiki/wiki/Scorching_Ray) (Action) Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
+| [Hand Crossbow](../weapons/hand-crossbow.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 50 |  |
+| [Firestoker](../weapons/firestoker.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 100 | [Burned Alive](../../features/passive/burned-alive.md)Deals an additional 1d4 [Weapon](../weapons/weapons.md) damage to [Burning](../../conditions/burning.md) targets. |
+| [Hand Crossbow +1](../weapons/hand-crossbow-plus-1.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 65 |  |
+| [Hand Crossbow +2](../weapons/hand-crossbow-plus-2.md) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 155 |  |
+| [Ne'er Misser](../weapons/neer-misser.md) | +1 | 1d6 + 1 | Force | 0.9 kg<br>1.8 lb | 310 | [Magic Missile](../../spells/level-1/magic-missile.md) (Action) Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Hellfire Hand Crossbow](../weapons/hellfire-hand-crossbow.md) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 770 | [Hellstalker](../../features/passive/hellstalker.md)Possibly inflict [Burning](../../conditions/burning.md) when hitting a creature with this weapon while [Hiding](../../conditions/hiding.md) or [Invisible](../../conditions/invisible.md). [Scorching Ray Shot](../../spells/level-2/scorching-ray.md) (Action) Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).) |
 
 ## Legacy content
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow) - *unusable*
-- [Magical Hand Crossbow](https://bg3.wiki/wiki/Magical_Hand_Crossbow) - *unobtainable*
-- [Rusty Hand Crossbow](https://bg3.wiki/wiki/Rusty_Hand_Crossbow) - *unobtainable*
+- [Hand Crossbow](../weapons/hand-crossbow.md) - *unusable*
+- [Magical Hand Crossbow](../weapons/magical-hand-crossbow.md) - *unobtainable*
+- [Rusty Hand Crossbow](../weapons/rusty-hand-crossbow.md) - *unobtainable*

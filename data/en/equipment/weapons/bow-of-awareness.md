@@ -35,19 +35,19 @@ properties:
 
 # Bow of Awareness
 
-Bow of Awareness is an uncommon +1 [Shortbow](https://bg3.wiki/wiki/Shortbows) that boosts the wielder's [Initiative](https://bg3.wiki/wiki/Initiative).
+Bow of Awareness is an uncommon +1 [Shortbow](../other/shortbows.md) that boosts the wielder's [Initiative](../../core-rules/initiative.md).
 
 This halfling bow requires a full draw for smaller folk, but serves as a quick off-hand for those of greater height.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp / 130 gpHHonour
@@ -57,14 +57,14 @@ This halfling bow requires a full draw for smaller folk, but serves as a quick o
 
 **The holder of this item gains:**
 
-- **[Seldom Caught Unawares](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1))**: You gain a +1 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
+- **[Seldom Caught Unawares](../../features/passive/seldom-caught-unawares-plus-1.md)**: You gain a +1 bonus to [Initiative rolls](../../core-rules/initiative.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 272 Y: -31: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), to the left beyond the sanctum entrance
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md), to the left beyond the sanctum entrance

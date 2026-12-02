@@ -39,20 +39,20 @@ properties:
 
 # The Skinburster
 
-The Skinburster is an uncommon +1 [Halberd](https://bg3.wiki/wiki/Halberds) that grants its wielder [Force Conduit](https://bg3.wiki/wiki/Force_Conduit) on each successful hit.
+The Skinburster is an uncommon +1 [Halberd](../other/halberds.md) that grants its wielder [Force Conduit](../../conditions/force-conduit.md) on each successful hit.
 
 In mellow light, the halberd's curved steel head eerily resembles a grin.
 
 ## Properties
 
-- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Halberds](https://bg3.wiki/wiki/Halberds)
+  - [Halberds](../other/halberds.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 130 gp
@@ -62,31 +62,31 @@ In mellow light, the halberd's curved steel head eerily resembles a grin.
 
 **The holder of this item gains:**
 
-- **[Skinburster Force](https://bg3.wiki/wiki/Skinburster_Force)**: When the wielder deals melee damage with this weapon, they gain 2 turns of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)).
+- **[Skinburster Force](../../features/passive/skinburster-force.md)**: When the wielder deals melee damage with this weapon, they gain 2 turns of [Force Conduit](../../conditions/force-conduit.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1383 Y: -659: Leaning against a display case in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Creche_Y%27llek#Inquisitor's_Chamber)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1383 Y: -659: Leaning against a display case in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Creche_Y'llek#Inquisitor's_Chamber)
 
 ## Notes
 
-*Notes included from [Skinburster Force](https://bg3.wiki/wiki/Skinburster_Force):*
+*Notes included from [Skinburster Force](../../features/passive/skinburster-force.md):*
 
 - Skinburster Force can stack multiple times per attack when using [Cleave](https://bg3.wiki/wiki/Cleave_(Weapon_Action)) or similar multi-hit abilities.
 
 ## Bugs
 
-*Bugs included from [Skinburster Force](https://bg3.wiki/wiki/Skinburster_Force):*
+*Bugs included from [Skinburster Force](../../features/passive/skinburster-force.md):*
 
-- Skinburster Force triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and the various [Smite](https://bg3.wiki/wiki/Smite) spells.
-- After successfully dealing damage with an attack, this passive's code incorrectly checks the *target* of the attack for turns of Force Conduit instead of the *attacker*, and applies certain technical conditions to the target instead of the attacker. As a result, this passive triggers effects such as [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill) from [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat) against the target.
+- Skinburster Force triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](../../spells/level-0/booming-blade.md) and the various [Smite](../../spells/other/smite.md) spells.
+- After successfully dealing damage with an attack, this passive's code incorrectly checks the *target* of the attack for turns of Force Conduit instead of the *attacker*, and applies certain technical conditions to the target instead of the attacker. As a result, this passive triggers effects such as [Coldbrim Chill](../../features/passive/coldbrim-chill.md) from [Coldbrim Hat](../headwear/coldbrim-hat.md) against the target.

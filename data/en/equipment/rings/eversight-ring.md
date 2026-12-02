@@ -20,7 +20,7 @@ uids:
 
 # Eversight Ring
 
-Eversight Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that imparts immunity to [Blindness](https://bg3.wiki/wiki/Blinded) upon the wearer.
+Eversight Ring is an uncommon [Ring](../other/rings.md) that imparts immunity to [Blindness](../../conditions/blinded.md) upon the wearer.
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Paranoid by nature, Duerra had erected a vast array of biting, blasting, blinding traps and safeguards to keep her enemies from gaining her sanctum.
 
@@ -28,7 +28,7 @@ Of course, this also meant her children were sealed in with her by those same de
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -38,7 +38,7 @@ Of course, this also meant her children were sealed in with her by those same de
 
 The wearer of this item gains:
 
-- **[Blind Immunity](https://bg3.wiki/wiki/Blind_Immunity)**: The wearer cannot be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
+- **[Blind Immunity](../../features/passive/blind-immunity.md)**: The wearer cannot be [Blinded](../../conditions/blinded.md).
 
 ## Where to find
 
@@ -46,14 +46,14 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Blind Immunity](https://bg3.wiki/wiki/Blind_Immunity):*
+*Notes included from [Blind Immunity](../../features/passive/blind-immunity.md):*
 
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet) and [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet) provide similar immunity to blindness; however, only the latter allows the wearer to see through [magical darkness](https://bg3.wiki/wiki/Darkness_(cloud)).
+- [Helldusk Helmet](../headwear/helldusk-helmet.md) and [Steelwatcher Helmet](../headwear/steelwatcher-helmet.md) provide similar immunity to blindness; however, only the latter allows the wearer to see through [magical darkness](../../core-rules/surfaces/darkness-cloud.md).
 
 ## Bugs
 
 - If a hireling is dismissed with the Eversight Ring equipped, then they are later resummoned, the ring will have turned into a nonmagical version of itself. This is due to the item template not including the ring's `Stats` entry.
 
-*Bugs included from [Blind Immunity](https://bg3.wiki/wiki/Blind_Immunity):*
+*Bugs included from [Blind Immunity](../../features/passive/blind-immunity.md):*
 
 - Despite not stating such in the description, Blind Immunity also allows the wearer to see through magical darkness.

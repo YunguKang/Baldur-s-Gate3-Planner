@@ -22,53 +22,53 @@ properties:
 
 # Rapiers
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• Rapiers<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• Rapiers<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Rapiers are a type of one-handed martial melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most rapiers, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Rapier](https://bg3.wiki/wiki/Rapier). Further down below, you can find a list of all rapiers in the game.
+Rapiers are a type of one-handed martial melee [weapon](../weapons/weapons.md). The following are some base attributes common to most rapiers, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Rapier](../weapons/rapier.md). Further down below, you can find a list of all rapiers in the game.
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 (1~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
   - One-Handed
   - Melee: 1.5 m (5 ft)
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of rapiers
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Pactbound Rapier](https://bg3.wiki/wiki/Pactbound_Rapier) |  | 1d8 | Piercing | 0.9 kg<br>1.8 lb | 0 |  |
-| [Rapier](https://bg3.wiki/wiki/Rapier) |  | 1d8 | Piercing | 0.9 kg<br>1.8 lb | 65 |  |
-| [Rapier +1](https://bg3.wiki/wiki/Rapier_%2B1) | +1 | 1d8 + 1 | Piercing | 0.9 kg<br>1.8 lb | 85 |  |
-| [Rupturing Blade](https://bg3.wiki/wiki/Rupturing_Blade) | +1 | 1d8 + 1 | Piercing | 0.9 kg<br>1.8 lb | 130 | [Searing Blood](https://bg3.wiki/wiki/Searing_Blood) (Action) Cut into an enemy, dealing an extra Proficiency bonus [Fire](https://bg3.wiki/wiki/Fire) and 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to them, while you yourself take 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage. Additionally, the attack might cause the target to [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)) and [Burn](https://bg3.wiki/wiki/Burning_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Sword of Screams](https://bg3.wiki/wiki/Sword_of_Screams) |  | 1d8<br>1d4 | Piercing<br>Psychic | 0.9 kg<br>1.8 lb | 130 |  |
-| [Harmonic Dueller](https://bg3.wiki/wiki/Harmonic_Dueller) | +1 | 1d8 + 1 | Piercing | 0.9 kg<br>1.8 lb | 380 | [Mellow Harmony](https://bg3.wiki/wiki/Mellow_Harmony) (Action) You make a DC 15 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check), success granting all your melee weapon attacks additional damage equal to your [Charisma modifier](https://bg3.wiki/wiki/Charisma) (minimum 1 additional damage). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Rapier +2](https://bg3.wiki/wiki/Rapier_%2B2) | +2 | 1d8 + 2 | Piercing | 0.9 kg<br>1.8 lb | 190 |  |
-| [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier) | +2 | 1d8 + 2 | Piercing | 0.9 kg<br>1.8 lb | 960 | [High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).[Melee Caster](https://bg3.wiki/wiki/Melee_Caster)Instead of its Dexterity [Modifier](https://bg3.wiki/wiki/Ability_score_modifier), the affected entity add its [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). [Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion) (Action) Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Pelorsun Blade](https://bg3.wiki/wiki/Pelorsun_Blade) | +1 | 1d8 + 1<br>1d4 | Piercing<br>Radiant | 0.9 kg<br>1.8 lb | 960 | [Undead Bane](https://bg3.wiki/wiki/Undead_Bane)[Attack rolls](https://bg3.wiki/wiki/Attack_roll) with this weapon have [Advantage](https://bg3.wiki/wiki/Advantage) against Undead.*[[See: Bugs](https://bg3.wiki/wiki/Undead_Bane#Bugs)]* |
-| [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative) | +3 | 1d8 + 3<br>1d4 | Piercing<br>Necrotic | 0.9 kg<br>1.8 lb | 1300 | [Elegant Duellist](https://bg3.wiki/wiki/Elegant_Duellist)While your off-hand is empty, you score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when rolling a 19. Moreover, you gain an additional [Reaction](https://bg3.wiki/wiki/Resources#Reaction) per turn.[Withering Cut](https://bg3.wiki/wiki/Withering_Cut)On a hit with a melee weapon, use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to deal additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus). [Challenge to Duel](https://bg3.wiki/wiki/Challenge_to_Duel) (Bonus Action) Challenge an enemy to attack only you, inflicting [Bleeding](https://bg3.wiki/wiki/Bleeding_(Condition)) on the target. [Dueller's Enthusiasm](https://bg3.wiki/wiki/Dueller%27s_Enthusiasm) (Bonus Action) While you are not dual-wielding and your off hand is empty, you can make an additional melee attack with The Dueller. (Recharge: Per turn.) |
+| [Pactbound Rapier](../weapons/pactbound-rapier.md) |  | 1d8 | Piercing | 0.9 kg<br>1.8 lb | 0 |  |
+| [Rapier](../weapons/rapier.md) |  | 1d8 | Piercing | 0.9 kg<br>1.8 lb | 65 |  |
+| [Rapier +1](../weapons/rapier-plus-1.md) | +1 | 1d8 + 1 | Piercing | 0.9 kg<br>1.8 lb | 85 |  |
+| [Rupturing Blade](../weapons/rupturing-blade.md) | +1 | 1d8 + 1 | Piercing | 0.9 kg<br>1.8 lb | 130 | [Searing Blood](../../features/actions/searing-blood.md) (Action) Cut into an enemy, dealing an extra Proficiency bonus [Fire](../../core-rules/damage-types/fire.md) and 1d6 [Fire](../../core-rules/damage-types/fire.md) damage to them, while you yourself take 1d6 [Slashing](../../core-rules/damage-types/slashing.md) damage. Additionally, the attack might cause the target to [Bleed](../../conditions/bleeding.md) and [Burn](../../conditions/burning.md). (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Sword of Screams](../weapons/sword-of-screams.md) |  | 1d8<br>1d4 | Piercing<br>Psychic | 0.9 kg<br>1.8 lb | 130 |  |
+| [Harmonic Dueller](../weapons/harmonic-dueller.md) | +1 | 1d8 + 1 | Piercing | 0.9 kg<br>1.8 lb | 380 | [Mellow Harmony](../../features/actions/mellow-harmony.md) (Action) You make a DC 15 [Performance](../../core-rules/skills/performance.md) [Check](../../core-rules/abilities.md), success granting all your melee weapon attacks additional damage equal to your [Charisma modifier](../../core-rules/abilities/charisma.md) (minimum 1 additional damage). (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Rapier +2](../weapons/rapier-plus-2.md) | +2 | 1d8 + 2 | Piercing | 0.9 kg<br>1.8 lb | 190 |  |
+| [Infernal Rapier](../weapons/infernal-rapier.md) | +2 | 1d8 + 2 | Piercing | 0.9 kg<br>1.8 lb | 960 | [High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).[Melee Caster](../../features/passive/melee-caster.md)Instead of its Dexterity [Modifier](../../core-rules/abilities.md), the affected entity add its [Spellcasting Ability Modifier](../../spells/spells.md) to [Attack Rolls](../../core-rules/attacks.md). [Planar Ally: Cambion](../../spells/level-6/planar-ally-cambion.md) (Action) Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Pelorsun Blade](../weapons/pelorsun-blade.md) | +1 | 1d8 + 1<br>1d4 | Piercing<br>Radiant | 0.9 kg<br>1.8 lb | 960 | [Undead Bane](../../features/passive/undead-bane.md)[Attack rolls](../../core-rules/attacks.md) with this weapon have [Advantage](../../core-rules/advantage.md) against Undead.*[[See: Bugs](../../features/passive/undead-bane.md)]* |
+| [Duellist's Prerogative](../weapons/duellists-prerogative.md) | +3 | 1d8 + 3<br>1d4 | Piercing<br>Necrotic | 0.9 kg<br>1.8 lb | 1300 | [Elegant Duellist](../../features/passive/elegant-duellist.md)While your off-hand is empty, you score a [Critical Hit](../../core-rules/critical-hit.md) when rolling a 19. Moreover, you gain an additional [Reaction](../../core-rules/resources.md) per turn.[Withering Cut](../../features/passive/withering-cut.md)On a hit with a melee weapon, use a [Reaction](../../core-rules/resources.md) to deal additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md). [Challenge to Duel](../../features/actions/challenge-to-duel.md) (Bonus Action) Challenge an enemy to attack only you, inflicting [Bleeding](../../conditions/bleeding.md) on the target. [Dueller's Enthusiasm](../../features/actions/duellers-enthusiasm.md) (Bonus Action) While you are not dual-wielding and your off hand is empty, you can make an additional melee attack with The Dueller. (Recharge: Per turn.) |
 
 ## Legacy content
 
-- [Rusty Rapier](https://bg3.wiki/wiki/Rusty_Rapier) - *unobtainable*
-- [Sanguine Blade](https://bg3.wiki/wiki/Sanguine_Blade) - *unobtainable*
-- [Verminsign](https://bg3.wiki/wiki/Verminsign) - *unobtainable*
+- [Rusty Rapier](../weapons/rusty-rapier.md) - *unobtainable*
+- [Sanguine Blade](../weapons/sanguine-blade.md) - *unobtainable*
+- [Verminsign](../weapons/verminsign.md) - *unobtainable*

@@ -19,13 +19,13 @@ uids:
 
 # Curled-Toe Boots
 
-**Curled-Toe Boots** are a common pair of [boots](https://bg3.wiki/wiki/Footwear).
+**Curled-Toe Boots** are a common pair of [boots](../other/footwear.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 5 gp
@@ -33,4 +33,4 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers) X: -22 Y: -110: On a shelf in [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers)
+- [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers) X: -22 Y: -110: On a shelf in [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers)

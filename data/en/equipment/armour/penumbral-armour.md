@@ -24,7 +24,7 @@ uids:
 
 # Penumbral Armour
 
-Penumbral Armour is a rare Light [Armour](https://bg3.wiki/wiki/Armour) that enhances [Stealth](https://bg3.wiki/wiki/Stealth) when the wearer is [Obscured](https://bg3.wiki/wiki/Obscured).
+Penumbral Armour is a rare Light [Armour](armour.md) that enhances [Stealth](../../core-rules/skills/stealth.md) when the wearer is [Obscured](../../core-rules/obscurity.md).
 
 One of the Relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Kitted out though they were for escape, the older siblings had a horrible time encouraging their younger brothers and sisters, who at the crux were frightened of what their mother would do to them should they be caught.
 
@@ -32,10 +32,10 @@ One of the Relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Weight: 5.85 kg (11.7 lb)
 - Price: 1000 gp
@@ -47,8 +47,8 @@ One of the Relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- **[Stealthier](https://bg3.wiki/wiki/Stealthier)**: While [obscured](https://bg3.wiki/wiki/Obscured), the wearer gains a +3 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks.
+- **[Stealthier](../../features/passive/stealthier.md)**: While [obscured](../../core-rules/obscurity.md), the wearer gains a +3 bonus to [Stealth](../../core-rules/skills/stealth.md) Checks.
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 33 Y: 145: In a locked opulent chest in the abandoned house by the river east of the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 33 Y: 145: In a locked opulent chest in the abandoned house by the river east of the [Last Light Inn](../../locations/last-light-inn.md)

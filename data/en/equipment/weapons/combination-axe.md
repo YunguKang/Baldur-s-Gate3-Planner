@@ -37,19 +37,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Combination Axe** is a rare, lightly enchanted (+1) variant of the [Battleaxes](https://bg3.wiki/wiki/Battleaxes) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Combination Axe** is a rare, lightly enchanted (+1) variant of the [Battleaxes](../other/battleaxes.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 The intricate engravings on this axe's blade and handle make plain the skill of its smith.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
+  - [Battleaxes](../other/battleaxes.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -59,26 +59,26 @@ The intricate engravings on this axe's blade and handle make plain the skill of 
 
 **The holder of this item gains:**
 
-- **[Critical Virtuoso](https://bg3.wiki/wiki/Critical_Virtuoso)**: When you score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) you can spend a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to make an additional attack.
+- **[Critical Virtuoso](https://bg3.wiki/wiki/Critical_Virtuoso)**: When you score a [Critical Hit](../../core-rules/critical-hit.md) you can spend a [Bonus Action](../../core-rules/resources.md) to make an additional attack.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Press the Advantage](https://bg3.wiki/wiki/Press_the_Advantage) (Bonus Action)**: After scoring a [critical hit](https://bg3.wiki/wiki/Critical_hit), use your [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to make an additional attack.
+- **[Press the Advantage](../../features/actions/press-the-advantage.md) (Bonus Action)**: After scoring a [critical hit](../../core-rules/critical-hit.md), use your [Bonus Action](../../core-rules/resources.md) to make an additional attack.
 
 ## Notes
 
-*Notes included from [Press the Advantage](https://bg3.wiki/wiki/Press_the_Advantage):*
+*Notes included from [Press the Advantage](../../features/actions/press-the-advantage.md):*
 
 - This weapon action requires and consumes the [Critical Hit!](https://bg3.wiki/wiki/Critical_Hit!) condition which is applied for 1 turn by landing a critical hit with the Combination Axe.

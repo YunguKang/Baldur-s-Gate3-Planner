@@ -20,13 +20,13 @@ uids:
 
 # Spaceshunt Boots
 
-Spaceshunt Boots is a rare pair of [Boots](https://bg3.wiki/wiki/Footwear) that allow the wearer to cast the [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) spell as an Action once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Spaceshunt Boots is a rare pair of [Boots](../other/footwear.md) that allow the wearer to cast the [Dimension Door](../../spells/level-4/dimension-door.md) spell as an Action once per [Long Rest](../../core-rules/resting.md).
 
 These boots are well-maintained and clean, though their soles are thin from wear.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -36,12 +36,12 @@ These boots are well-maintained and clean, though their soles are thin from wear
 
 The wearer of this item gains:
 
-- **[Dimension Door](https://bg3.wiki/wiki/Dimension_Door) (Action + Level 4 Spell Slot)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Dimension Door](../../spells/level-4/dimension-door.md) (Action + Level 4 Spell Slot)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) X: 20 Y: -34: Worn by [Dolor](https://bg3.wiki/wiki/Dolor) the assassin
+- [Highberry's Home](../../locations/highberrys-home.md) X: 20 Y: -34: Worn by [Dolor](../../creatures/dolor.md) the assassin
 
 ## Notes
 
-- If not killed at Highberry's Home, [Dolor](https://bg3.wiki/wiki/Dolor) moves to the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique).
+- If not killed at Highberry's Home, [Dolor](../../creatures/dolor.md) moves to the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique).

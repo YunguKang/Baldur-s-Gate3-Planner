@@ -23,13 +23,13 @@ properties:
 
 # The Watersparkers
 
-The Watersparkers are a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that allow the wearer to electrify water surfaces and gain [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+The Watersparkers are a pair of rare [Boots](../other/footwear.md) that allow the wearer to electrify water surfaces and gain [Lightning Charges](../../conditions/lightning-charges.md).
 
-An enormous storm was raging the first time [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck left the [Underdark](https://bg3.wiki/wiki/Underdark). The [deep gnome](https://bg3.wiki/wiki/Deep_gnome)'s interest in lightning became at once an all-consuming obsession, and they would spend the rest of their years striving to recreate that storm's power themselves.
+An enormous storm was raging the first time [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck left the [Underdark](../../locations/underdark.md). The [deep gnome](https://bg3.wiki/wiki/Deep_gnome)'s interest in lightning became at once an all-consuming obsession, and they would spend the rest of their years striving to recreate that storm's power themselves.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,19 +42,19 @@ An enormous storm was raging the first time [Yrre](https://bg3.wiki/wiki/Yrre) t
 
 The wearer of this item gains:
 
-- **[Electrify Water](https://bg3.wiki/wiki/Electrify_Water)**: When the wearer stands in [Water](https://bg3.wiki/wiki/Water_(surface)) during combat, it becomes [Electrified Water](https://bg3.wiki/wiki/Electrified_Water).
+- **[Electrify Water](../../features/passive/electrify-water.md)**: When the wearer stands in [Water](../../core-rules/surfaces/water-surface.md) during combat, it becomes [Electrified Water](../../core-rules/surfaces/electrified-water.md).
 
-- **[Watersparks](https://bg3.wiki/wiki/Watersparks)**: If the wearer starts their turn on an [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) surface, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)).
+- **[Watersparks](../../features/passive/watersparks.md)**: If the wearer starts their turn on an [Electrified Water](../../core-rules/surfaces/electrified-water.md) surface, they gain 3 [Lightning Charges](../../conditions/lightning-charges.md).
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum): In a gilded chest in [Minthara's](https://bg3.wiki/wiki/Minthara) area of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 339 Y: 41
+- [Shattered Sanctum](../../locations/shattered-sanctum.md): In a gilded chest in [Minthara's](../../creatures/minthara.md) area of the [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 339 Y: 41
 
 ## Notes
 
-- Synergizes with [The Sparkswall](https://bg3.wiki/wiki/The_Sparkswall), which provides immunity to being electrocuted each round by the electrified water.
+- Synergizes with [The Sparkswall](../rings/the-sparkswall.md), which provides immunity to being electrocuted each round by the electrified water.
 
-*Notes included from [Electrify Water](https://bg3.wiki/wiki/Electrify_Water):*
+*Notes included from [Electrify Water](../../features/passive/electrify-water.md):*
 
 - **Electrify Water** electrifys a surface of water immediately when entering it during combat, or when standing on one as combat starts. However, it will run out in a few turns and only reactivate by leaving and entering the area of the water again.
 - Using this in combat where friendly but non-controllable NPCs are present may result in them turning hostile afterwards if they walk through electrified water surfaces.

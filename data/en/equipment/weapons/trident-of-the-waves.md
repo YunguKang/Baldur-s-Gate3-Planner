@@ -44,21 +44,21 @@ properties:
 
 # Trident of the Waves
 
-Trident of the Waves is a +1 [Trident](https://bg3.wiki/wiki/Tridents). It creates a [Water](https://bg3.wiki/wiki/Water_(surface)) surface around the target and also applies the [Wet](https://bg3.wiki/wiki/Wet) condition.
+Trident of the Waves is a +1 [Trident](../other/tridents.md). It creates a [Water](../../core-rules/surfaces/water-surface.md) surface around the target and also applies the [Wet](../../conditions/wet.md) condition.
 
 [Umberlee](https://bg3.wiki/wiki/Umberlee), the goddess of the sea, is deeply capricious, intelligent, and not nearly as wet around the edges as her domain might suggest. She often demands sacrificial tribute from sailors, such as their ships, their cargo, and, while she's at it, them.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Tridents](https://bg3.wiki/wiki/Tridents)
+  - [Tridents](../other/tridents.md)
   - Rarity: Very rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 630 gp
@@ -69,27 +69,27 @@ Trident of the Waves is a +1 [Trident](https://bg3.wiki/wiki/Tridents). It creat
 
 **The holder of this item gains:**
 
-- **[The Water Caller](https://bg3.wiki/wiki/The_Water_Caller)**: On a hit, inflict [Wet](https://bg3.wiki/wiki/Wet_(condition)) and create a 2 m (7 ft) [Water](https://bg3.wiki/wiki/Water_(surface)) surface centred around the target.
+- **[The Water Caller](../../features/passive/the-water-caller.md)**: On a hit, inflict [Wet](../../conditions/wet.md) and create a 2 m (7 ft) [Water](../../core-rules/surfaces/water-surface.md) surface centred around the target.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike) (Action)**: Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Disarming Strike](../../features/actions/disarming-strike.md) (Action)**: Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -711 Y: 882: In the High Security Vault nº4
+- [The Counting House](../../locations/the-counting-house.md) X: -711 Y: 882: In the High Security Vault nº4
 
 ## Notes
 
-- The water surface is not applied when the weapon is [Thrown](https://bg3.wiki/wiki/Thrown).
+- The water surface is not applied when the weapon is [Thrown](../weapon-properties/thrown.md).
 
 ## Bugs
 
-- This [weapon's](https://bg3.wiki/wiki/Weapon) game code indicates it should deal an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage, but it is not present when acquired normally; the extra damage can still be acquired by recruiting a [hireling](https://bg3.wiki/wiki/Hireling), having them equip the trident, dismissing them to the Fugue Plane, and then recruiting them again. The version of the trident the hireling spawns back with has the additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage.
-  - Another method to force the game to spawn the trident with the additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage is to duplicate it using [the exploit](https://bg3.wiki/wiki/Invoke_Duplicity#Bugs) described on the [Invoke Duplicity](https://bg3.wiki/wiki/Invoke_Duplicity) page.
+- This [weapon's](weapons.md) game code indicates it should deal an additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage, but it is not present when acquired normally; the extra damage can still be acquired by recruiting a [hireling](../../core-rules/hirelings.md), having them equip the trident, dismissing them to the Fugue Plane, and then recruiting them again. The version of the trident the hireling spawns back with has the additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage.
+  - Another method to force the game to spawn the trident with the additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage is to duplicate it using [the exploit](../../features/actions/invoke-duplicity.md) described on the [Invoke Duplicity](../../features/actions/invoke-duplicity.md) page.

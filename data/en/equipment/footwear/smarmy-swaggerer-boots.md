@@ -19,13 +19,13 @@ uids:
 
 # Smarmy Swaggerer Boots
 
-**Smarmy Swaggerer Boots** is a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Smarmy Swaggerer Boots** is a common pair of [Boots](../other/footwear.md).
 
 These boots are well-maintained and clean, though their soles are thin from wear.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 15 gp
@@ -33,4 +33,4 @@ These boots are well-maintained and clean, though their soles are thin from wear
 
 ## Where to find
 
-- [Lower City](https://bg3.wiki/wiki/Lower_City) X: -213 Y: -17: Near a picnic basket on the small ruined dock behind [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home)
+- [Lower City](../../locations/lower-city.md) X: -213 Y: -17: Near a picnic basket on the small ruined dock behind [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home)

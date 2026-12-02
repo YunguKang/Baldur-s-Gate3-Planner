@@ -37,22 +37,22 @@ properties:
 
 # Dagger +2
 
-**Dagger +2** is a rare, moderately enchanted (+2) variant of the [Daggers](https://bg3.wiki/wiki/Daggers) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Dagger +2** is a rare, moderately enchanted (+2) variant of the [Daggers](../other/daggers.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 A light, slender blade, magically honed to stay razor-sharp.
 
 ## Properties
 
-- **Damage**: 1d4 + 2 (3~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 2 (3~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 95 gp
@@ -60,12 +60,12 @@ A light, slender blade, magically honed to stay razor-sharp.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) X: 20 Y: -34: Carried by [Dolor](https://bg3.wiki/wiki/Dolor) at the [Wine Festival](https://bg3.wiki/wiki/Wine_Festival)
-- Sold by various traders in [Act Three](https://bg3.wiki/wiki/Act_Three)
-- [Upper City](https://bg3.wiki/wiki/Upper_City): Carried by [Assassin's Folly](https://bg3.wiki/wiki/Assassin%27s_Folly) at the end of Act Three, if a [Rogue](https://bg3.wiki/wiki/Rogue) is in the party
+- [Highberry's Home](../../locations/highberrys-home.md) X: 20 Y: -34: Carried by [Dolor](../../creatures/dolor.md) at the [Wine Festival](../../locations/highberrys-home.md)
+- Sold by various traders in [Act Three](../../quests/acts/act-three.md)
+- [Upper City](https://bg3.wiki/wiki/Upper_City): Carried by [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly) at the end of Act Three, if a [Rogue](../../classes/rogue.md) is in the party

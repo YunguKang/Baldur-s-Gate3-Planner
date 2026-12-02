@@ -36,21 +36,21 @@ properties:
 
 # Poo-Scraper
 
-**Poo-Scraper** is a named non-magical [dagger](https://bg3.wiki/wiki/Dagger).
+**Poo-Scraper** is a named non-magical [dagger](dagger.md).
 
 Fecund and revolting, the Abyss is not the worst place this has been.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 2 gp
@@ -58,13 +58,13 @@ Fecund and revolting, the Abyss is not the worst place this has been.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) X: -666 Y: -330: In the skeleton area
+- [Apothecary's Cellar](../../locations/apothecarys-cellar.md) X: -666 Y: -330: In the skeleton area
 
 ## Notes
 

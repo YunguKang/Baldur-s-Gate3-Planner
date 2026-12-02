@@ -14,19 +14,19 @@ wiki_categories:
 
 # Brass Locket (Common)
 
-> Not to be confused with [Brass Locket](https://bg3.wiki/wiki/Brass_Locket)
+> Not to be confused with [Brass Locket](brass-locket.md)
 
-**Brass Locket** is a common [Amulet](https://bg3.wiki/wiki/Amulets) without any enchantments.
+**Brass Locket** is a common [Amulet](amulets.md) without any enchantments.
 
 Slightly tarnished, and opened with a mere flick of the thumb.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
 
 ## Where to find
 
-- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) X: -262 Y: -60: in the ashes of the fireplace on the ground floor
+- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) X: -262 Y: -60: in the ashes of the fireplace on the ground floor

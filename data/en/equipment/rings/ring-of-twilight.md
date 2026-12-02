@@ -19,13 +19,13 @@ uids:
 
 # Ring of Twilight
 
-The Ring of Twilight is a rare [Ring](https://bg3.wiki/wiki/Rings) that increases the wearer's [Armour Class](https://bg3.wiki/wiki/Armour_Class) while obscured.
+The Ring of Twilight is a rare [Ring](../other/rings.md) that increases the wearer's [Armour Class](../../core-rules/armour-class.md) while obscured.
 
 Dark smoke swirls in the ring's onyx, protecting something within.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -35,8 +35,8 @@ Dark smoke swirls in the ring's onyx, protecting something within.
 
 The wearer of this item gains:
 
-- **[Treader by Twilight](https://bg3.wiki/wiki/Treader_by_Twilight)**: You gain a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) while [obscured](https://bg3.wiki/wiki/Obscured).
+- **[Treader by Twilight](../../features/passive/treader-by-twilight.md)**: You gain a +1 bonus to [Armour Class](../../core-rules/armour-class.md) while [obscured](../../core-rules/obscurity.md).
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -34 Y: -12: In a traveller's chest hidden behind some pots inside a ruined tower
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -34 Y: -12: In a traveller's chest hidden behind some pots inside a ruined tower

@@ -19,13 +19,13 @@ uids:
 
 # Till Death Do Us Part
 
-[Til Death Do Us Part](https://bg3.wiki/wiki/Til_Death_Do_Us_Part) is a rare [Ring](https://bg3.wiki/wiki/Rings) that grants its wearer the ability to cast [Beacon of Hope](https://bg3.wiki/wiki/Beacon_of_Hope).
+[Til Death Do Us Part](https://bg3.wiki/wiki/Til_Death_Do_Us_Part) is a rare [Ring](../other/rings.md) that grants its wearer the ability to cast [Beacon of Hope](../../spells/level-3/beacon-of-hope.md).
 
 Love is the sweetest bird that might migrate to the charming country of your heart.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -35,15 +35,15 @@ Love is the sweetest bird that might migrate to the charming country of your hea
 
 The wearer of this item gains:
 
-- **[Beacon of Hope](https://bg3.wiki/wiki/Beacon_of_Hope) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Beacon of Hope](../../spells/level-3/beacon-of-hope.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) X: -250 Y: -44: Given by [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath)
+- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) X: -250 Y: -44: Given by [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath)
 
 ## Notes
 
-- Given as a quest reward in [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist), if the party is honest about [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras).
-- The ring can also be looted or stolen from Lady Jannath whether or not Oskar was saved in [Act One](https://bg3.wiki/wiki/Act_One).
+- Given as a quest reward in [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist), if the party is honest about [Oskar Fevras](../../creatures/oskar-fevras.md).
+- The ring can also be looted or stolen from Lady Jannath whether or not Oskar was saved in [Act One](../../quests/acts/act-one.md).
 - The name of this ring is a quote from *The Form of Solemnization of Matrimony* from the Anglican *[Book of Common Prayer](https://en.wikipedia.org/wiki/Book_of_Common_Prayer)*.
-- See also: [After Death Do Us Part](https://bg3.wiki/wiki/After_Death_Do_Us_Part)
+- See also: [After Death Do Us Part](after-death-do-us-part.md)

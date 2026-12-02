@@ -23,14 +23,14 @@ properties:
 
 # Helmet of Smiting
 
-The Helmet of Smiting is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) which grants the wearer [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points) whenever they apply a [Condition](https://bg3.wiki/wiki/Condition) using a Smite spell.
+The Helmet of Smiting is an uncommon [Helmet](../other/headwear.md) which grants the wearer [Temporary Hit Points](../../core-rules/hit-points.md) whenever they apply a [Condition](../../core-rules/conditions.md) using a Smite spell.
 
 A set of runes have been expertly worked into the helmet's filigree. Almost imperceptibly - but powerful nonetheless.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -43,25 +43,25 @@ A set of runes have been expertly worked into the helmet's filigree. Almost impe
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Bolstering Smite](https://bg3.wiki/wiki/Bolstering_Smite)**: When you apply a condition with one of your Smite spells, you gain [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your [Charisma modifier](https://bg3.wiki/wiki/Charisma).
+- **[Bolstering Smite](../../features/passive/bolstering-smite.md)**: When you apply a condition with one of your Smite spells, you gain [Temporary Hit Points](../../core-rules/hit-points.md) equal to your [Charisma modifier](../../core-rules/abilities/charisma.md).
 
 ## Where to find
 
-- [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) X: 163 Y: -248: Inside a locked gilded chest south-west of the waypoint
+- [Selûnite Outpost](../../locations/selunite-outpost.md) X: 163 Y: -248: Inside a locked gilded chest south-west of the waypoint
 
 ## Notes
 
-*Notes included from [Bolstering Smite](https://bg3.wiki/wiki/Bolstering_Smite):*
+*Notes included from [Bolstering Smite](../../features/passive/bolstering-smite.md):*
 
-- The spells that currently work with Bolstering Smite are: [Banishing Smite](https://bg3.wiki/wiki/Banishing_Smite), [Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite), [Branding Smite](https://bg3.wiki/wiki/Branding_Smite), [Searing Smite](https://bg3.wiki/wiki/Searing_Smite), and [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite).
+- The spells that currently work with Bolstering Smite are: [Banishing Smite](../../spells/level-5/banishing-smite.md), [Blinding Smite](../../spells/level-3/blinding-smite.md), [Branding Smite](../../spells/level-2/branding-smite.md), [Searing Smite](../../spells/level-1/searing-smite.md), and [Wrathful Smite](../../spells/level-1/wrathful-smite.md).
 
 ## Bugs
 
-*Bugs included from [Bolstering Smite](https://bg3.wiki/wiki/Bolstering_Smite):*
+*Bugs included from [Bolstering Smite](../../features/passive/bolstering-smite.md):*
 
-- Bolstering Smite does not function with [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) or [Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite).
-- Any application of [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by the wearer triggers Bolstering Smite.
+- Bolstering Smite does not function with [Thunderous Smite](../../spells/level-1/thunderous-smite.md) or [Staggering Smite](../../spells/level-4/staggering-smite.md).
+- Any application of [Frightened](../../conditions/frightened.md) by the wearer triggers Bolstering Smite.
 - Though not stated in the description, the temporary hit points only last for two turns.
   - The temporary hit points only have a `StackPriority` of 1, and as such are overridden by any other source of temporary hit points which have a `StackPriority` of 1 or higher, even if the new source is of a lesser value.

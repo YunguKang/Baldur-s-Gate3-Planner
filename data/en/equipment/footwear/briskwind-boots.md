@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Briskwind Boots is a rare pair of [Boots](https://bg3.wiki/wiki/Boots) that allows the wearer to regain all movement speed upon landing a critical hit or killing a hostile creature.
+The Briskwind Boots is a rare pair of [Boots](../other/footwear.md) that allows the wearer to regain all movement speed upon landing a critical hit or killing a hostile creature.
 
 The wind seems to lap encouragingly at the heels of these boots, no matter which direction they take.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -38,4 +38,4 @@ The wind seems to lap encouragingly at the heels of these boots, no matter which
 
 The wearer of this item gains:
 
-- **[Critical Swiftness](https://bg3.wiki/wiki/Critical_Swiftness)**: After scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) or killing a hostile creature, [movement speed](https://bg3.wiki/wiki/Movement_speed) is restored to maximum.
+- **[Critical Swiftness](https://bg3.wiki/wiki/Critical_Swiftness)**: After scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, [movement speed](../../core-rules/resources.md) is restored to maximum.

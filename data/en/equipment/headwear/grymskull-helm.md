@@ -23,14 +23,14 @@ properties:
 
 # Grymskull Helm
 
-The Grymskull Helm is a very rare [helmet](https://bg3.wiki/wiki/Headwear). It grants [fire resistance](https://bg3.wiki/wiki/Damage_types#Resistance), protects its wearer from [critical hits](https://bg3.wiki/wiki/Critical_hit) and grants the [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) spell.
+The Grymskull Helm is a very rare [helmet](../other/headwear.md). It grants [fire resistance](https://bg3.wiki/wiki/Damage_types#Resistance), protects its wearer from [critical hits](../../core-rules/critical-hit.md) and grants the [Hunter's Mark](../../spells/level-1/hunters-mark.md) spell.
 
 Once home to an inscrutable machine intelligence, Grym's skull now serves as a simple helm.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Heavy Armour](../armour/armour.md)
 - Rarity: Very rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -43,10 +43,10 @@ Once home to an inscrutable machine intelligence, Grym's skull now serves as a s
 
 The wearer of this item gains:
 
-- Attackers can't land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer.
-- Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Attackers can't land [Critical Hits](../../core-rules/critical-hit.md) on the wearer.
+- Grants [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
-- **[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Hunter's Mark](../../spells/level-1/hunters-mark.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -58,4 +58,4 @@ The wearer of this item gains:
 
 ## Bugs
 
-- This item can be unequipped after casting Hunter's Mark from it; the caster will still receive the use of Hunter's Mark until [long rest](https://bg3.wiki/wiki/Long_rest) or [concentration](https://bg3.wiki/wiki/Concentration) is broken.
+- This item can be unequipped after casting Hunter's Mark from it; the caster will still receive the use of Hunter's Mark until [long rest](../../core-rules/resting.md) or [concentration](../../core-rules/concentration.md) is broken.

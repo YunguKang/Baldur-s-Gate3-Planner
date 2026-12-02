@@ -23,43 +23,43 @@ properties:
 
 # Handaxes
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• Handaxes<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• Handaxes<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Handaxes are a type of one-handed simple melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most handaxes, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Handaxe](https://bg3.wiki/wiki/Handaxe). Further down below, you can find a list of all handaxes in the game.
+Handaxes are a type of one-handed simple melee [weapon](../weapons/weapons.md). The following are some base attributes common to most handaxes, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Handaxe](../weapons/handaxe.md). Further down below, you can find a list of all handaxes in the game.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
   - One-Handed
   - Melee: 1.5 m (5 ft)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of handaxes
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Cleaver](https://bg3.wiki/wiki/Cleaver) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Rusty Handaxe](https://bg3.wiki/wiki/Rusty_Handaxe) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 2 |  |
-| [Dad's Axe](https://bg3.wiki/wiki/Dad%27s_Axe) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Handaxe](https://bg3.wiki/wiki/Handaxe) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Handaxe](https://bg3.wiki/wiki/Handaxe) |  | 1d4 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Comeback Handaxe](https://bg3.wiki/wiki/Comeback_Handaxe) | +1 | 1d6 + 1 | Slashing | 0.9 kg<br>1.8 lb | 1 |  |
-| [Dragon's Grasp](https://bg3.wiki/wiki/Dragon%27s_Grasp) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 65 | [Burned Alive](https://bg3.wiki/wiki/Burned_Alive)Deals an additional 1d4 [Weapon](https://bg3.wiki/wiki/Weapon) damage to [Burning](https://bg3.wiki/wiki/Burning_(condition)) targets. |
-| [Handaxe +1](https://bg3.wiki/wiki/Handaxe_%2B1) | +1 | 1d6 + 1 | Slashing | 0.9 kg<br>1.8 lb | 40 |  |
-| [Ritual Axe](https://bg3.wiki/wiki/Ritual_Axe) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 280 | [The Scourge Mistress' Bane](https://bg3.wiki/wiki/The_Scourge_Mistress%27_Bane)Chance to inflict upon the target a 1d4 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). If the attacker still has 50% or more [hit points](https://bg3.wiki/wiki/Hit_Points), they take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) themselves. |
+| [Cleaver](../weapons/cleaver.md) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Rusty Handaxe](../weapons/rusty-handaxe.md) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 2 |  |
+| [Dad's Axe](../weapons/dads-axe.md) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Handaxe](../weapons/handaxe.md) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Handaxe](../weapons/handaxe.md) |  | 1d4 | Slashing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Comeback Handaxe](../weapons/comeback-handaxe.md) | +1 | 1d6 + 1 | Slashing | 0.9 kg<br>1.8 lb | 1 |  |
+| [Dragon's Grasp](../weapons/dragons-grasp.md) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 65 | [Burned Alive](../../features/passive/burned-alive.md)Deals an additional 1d4 [Weapon](../weapons/weapons.md) damage to [Burning](../../conditions/burning.md) targets. |
+| [Handaxe +1](../weapons/handaxe-plus-1.md) | +1 | 1d6 + 1 | Slashing | 0.9 kg<br>1.8 lb | 40 |  |
+| [Ritual Axe](../weapons/ritual-axe.md) |  | 1d6 | Slashing | 0.9 kg<br>1.8 lb | 280 | [The Scourge Mistress' Bane](../../features/passive/the-scourge-mistress-bane.md)Chance to inflict upon the target a 1d4 penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md). If the attacker still has 50% or more [hit points](../../core-rules/hit-points.md), they take 1d6 [Piercing](../../core-rules/damage-types/piercing.md) themselves. |

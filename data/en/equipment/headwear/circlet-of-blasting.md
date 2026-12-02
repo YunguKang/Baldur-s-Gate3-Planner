@@ -23,13 +23,13 @@ properties:
 
 # Circlet of Blasting
 
-The Circlet of Blasting is a rare circlet that grants the wearer the ability to cast the [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) spell.
+The Circlet of Blasting is a rare circlet that grants the wearer the ability to cast the [Scorching Ray](../../spells/level-2/scorching-ray.md) spell.
 
 This delicate circlet grants the wearer the ability to cast the Scorching Ray spell.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,8 +42,8 @@ This delicate circlet grants the wearer the ability to cast the Scorching Ray sp
 
 The wearer of this item gains:
 
-- **[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Scorching Ray](../../spells/level-2/scorching-ray.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)

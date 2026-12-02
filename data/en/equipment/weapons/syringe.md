@@ -38,23 +38,23 @@ properties:
 
 # Syringe
 
-> For the lightly enchanted variant see [Syringe (+1)](https://bg3.wiki/wiki/Syringe_(%2B1))
+> For the lightly enchanted variant see [Syringe (+1)](syringe-plus-1.md)
 
-**Syringe** is a common variant of the [Daggers](https://bg3.wiki/wiki/Daggers) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Syringe** is a common variant of the [Daggers](../other/daggers.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 The yellowish-green ooze dried to the syringe's long needle gives you the distinct impression that this medical device was never used to heal anyone.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 16 gp

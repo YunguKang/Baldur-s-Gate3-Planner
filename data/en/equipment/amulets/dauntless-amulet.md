@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Dauntless Amulet is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that prevents the wearer from being Frightened.
+Dauntless Amulet is a rare [Amulet](amulets.md) that prevents the wearer from being Frightened.
 
 Flowing through your chest, threads of whiskey-like warmth - they spread and spread, and who could lay you low, you champion in hopeful hours?
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -38,12 +38,12 @@ Flowing through your chest, threads of whiskey-like warmth - they spread and spr
 
 The wearer of this item gains:
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Dauntless](https://bg3.wiki/wiki/Dauntless)**: You can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) or afflicted with other emotion-altering conditions.
+- **[Dauntless](../../features/passive/dauntless.md)**: You can't be [Frightened](../../conditions/frightened.md) or afflicted with other emotion-altering conditions.
 
 ## Notes
 
-*Notes included from [Dauntless](https://bg3.wiki/wiki/Dauntless):*
+*Notes included from [Dauntless](../../features/passive/dauntless.md):*
 
-- Dauntless prevents any condition in the [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) or [Fleeing](https://bg3.wiki/wiki/Fleeing_(status_group)) status groups, as well as [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
+- Dauntless prevents any condition in the [Frightened](../../conditions/technical/frightened-status-group.md) or [Fleeing](../../conditions/technical/fleeing-status-group.md) status groups, as well as [Hideous Laughter](../../conditions/hideous-laughter.md).

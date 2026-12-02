@@ -25,7 +25,7 @@ properties:
 
 # Armour of Uninhibited Kushigo
 
-The Armour of Uninhibited Kushigo is an uncommon piece of [Clothing](https://bg3.wiki/wiki/Clothing) that allows the wearer to counter attack an enemy that misses them, so long as [Patient Defence](https://bg3.wiki/wiki/Patient_Defence) is active.
+The Armour of Uninhibited Kushigo is an uncommon piece of [Clothing](clothing.md) that allows the wearer to counter attack an enemy that misses them, so long as [Patient Defence](../../features/actions/patient-defence.md) is active.
 
 Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warrior. Bedecked in an enormous set of plate steel, its shoulder pauldrons fashioned like great antlered stags, his arrival on a battlefield spelled doom for the enemy.<br><br>Yet this armour - so light and fine - speaks nothing to that legacy.
 
@@ -33,9 +33,9 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -49,22 +49,22 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 
 The wearer of this item gains:
 
-- **[Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter)**: While [Patient Defence](https://bg3.wiki/wiki/Patient_Defence_(condition)) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses.
+- **[Kushigo Counter](../../features/passive/kushigo-counter.md)**: While [Patient Defence](../../conditions/patient-defence-condition.md) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses.
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -628 Y: 320: Rewarded by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) after returning her boots in the quest [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Rewarded by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) after returning her boots in the quest [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
 
 ## Notes
 
-- This is one of two possible rewards for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), the other being [Bracing Band](https://bg3.wiki/wiki/Bracing_Band).
+- This is one of two possible rewards for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), the other being [Bracing Band](../rings/bracing-band.md).
 
-*Notes included from [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter):*
+*Notes included from [Kushigo Counter](../../features/passive/kushigo-counter.md):*
 
-- The attack performed by this reaction is a normal [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike). If this reaction is triggered on the monk's turn (i.e. by counterattacking an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack)), it will trigger [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+- The attack performed by this reaction is a normal [Unarmed Strike](../../features/actions/unarmed-strike.md). If this reaction is triggered on the monk's turn (i.e. by counterattacking an [Opportunity Attack](../../features/passive/opportunity-attack.md)), it will trigger [Extra Attack](../../features/passive/extra-attack.md).
 
 ## Bugs
 
-*Bugs included from [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter):*
+*Bugs included from [Kushigo Counter](../../features/passive/kushigo-counter.md):*
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](../../features/passive/wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

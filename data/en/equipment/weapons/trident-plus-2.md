@@ -37,21 +37,21 @@ properties:
 
 # Trident +2
 
-**Trident +2** is a rare, moderately enchanted (+2) variant of the [Tridents](https://bg3.wiki/wiki/Tridents) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Trident +2** is a rare, moderately enchanted (+2) variant of the [Tridents](../other/tridents.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 An elegant, vicious weapon designed to eviscerate flesh and organs.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Tridents](https://bg3.wiki/wiki/Tridents)
+  - [Tridents](../other/tridents.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 125 gp
@@ -59,14 +59,14 @@ An elegant, vicious weapon designed to eviscerate flesh and organs.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike) (Action)**: Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Disarming Strike](../../features/actions/disarming-strike.md) (Action)**: Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by [The Darkening Hunt](https://bg3.wiki/wiki/The_Darkening_Hunt) in the final fight [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain), if a ranger is in the party
+- Carried by [The Darkening Hunt](https://bg3.wiki/wiki/The_Darkening_Hunt) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md), if a ranger is in the party

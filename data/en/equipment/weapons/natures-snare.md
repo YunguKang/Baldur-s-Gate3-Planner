@@ -37,20 +37,20 @@ properties:
 
 # Nature's Snare
 
-Nature's Snare is a variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons that gives its wielder a chance to [Ensnare](https://bg3.wiki/wiki/Ensnared_(condition)) non-plants and non-beasts on hit.
+Nature's Snare is a variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons that gives its wielder a chance to [Ensnare](https://bg3.wiki/wiki/Ensnared_(condition)) non-plants and non-beasts on hit.
 
 Thread-like vines wriggle along this wooden staff.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 400 gp
@@ -60,26 +60,26 @@ Thread-like vines wriggle along this wooden staff.
 
 **The holder of this item gains:**
 
-- **[Fly Trap](https://bg3.wiki/wiki/Fly_Trap)**: Chance to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)_(condition)) target if it is not a plant or a beast.
+- **[Fly Trap](../../features/passive/fly-trap.md)**: Chance to [Ensnare](../../conditions/ensnared-ensnaring-strike.md) target if it is not a plant or a beast.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Underground Passage](https://bg3.wiki/wiki/Underground_Passage) X: -425 Y: -200: In a trapped [Heavy Chest](https://bg3.wiki/wiki/Heavy_Chest)
+- [Underground Passage](../../locations/underground-passage.md) X: -425 Y: -200: In a trapped [Heavy Chest](https://bg3.wiki/wiki/Heavy_Chest)
 
 ## Notes
 
-*Notes included from [Fly Trap](https://bg3.wiki/wiki/Fly_Trap):*
+*Notes included from [Fly Trap](../../features/passive/fly-trap.md):*
 
-- In addition to the combat round, [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)_(condition)) also loses a turn of duration at the beginning of the target's turn. Therefore, Fly Trap can prevent an opponent from moving for *one* turn at most.
+- In addition to the combat round, [Ensnare](../../conditions/ensnared-ensnaring-strike.md) also loses a turn of duration at the beginning of the target's turn. Therefore, Fly Trap can prevent an opponent from moving for *one* turn at most.
 - Piercing damage from Ensnare is applied each turn regardless of whether the save fails or succeeds.
 - There are three different kinds saves:
   - The first is when the condition is applied. The DC for this is 12.
   - The second is at the beginning of the victim's first turn after receiving the condition. The DC for this is Spell save DC. The condition ends if save succeeds.
   - The third is at the beginning of the possible second turn, but this one is redundant, because the condition always ends at the start of the second round (see bugs below) regardless of whether the save fails or succeeds. The DC for this is Spell save DC.
-- The [Sharpened Snare](https://bg3.wiki/wiki/Sharpened_Snare) passive feature from [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass) affects the second and third save but not the first one.
+- The [Sharpened Snare](../../features/passive/sharpened-snare.md) passive feature from [Sharpened Snare Cuirass](../armour/sharpened-snare-cuirass.md) affects the second and third save but not the first one.

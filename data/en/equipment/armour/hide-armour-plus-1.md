@@ -21,7 +21,7 @@ uids:
 
 # Hide Armour +1
 
-**Hide Armour +1** is a uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Hide Armour +1** is a uncommon [Medium Armour](armour.md).
 
 Tight stitches bind panels of hard leather into a formfitting carapace that moves like a second skin.
 
@@ -29,10 +29,10 @@ Tight stitches bind panels of hard leather into a formfitting carapace that move
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 5.4 kg (10.8 lb)
@@ -44,7 +44,7 @@ Tight stitches bind panels of hard leather into a formfitting carapace that move
 
 The wearer of this item gains:
 
-- **[Balance](https://bg3.wiki/wiki/Balance)**: Gain a +1 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- **[Balance](../../features/passive/balance.md)**: Gain a +1 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md)
 
 ## Where to find
 
@@ -52,6 +52,6 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Balance](https://bg3.wiki/wiki/Balance):*
+*Notes included from [Balance](../../features/passive/balance.md):*
 
 - The bonus to Dexterity ability checks from **Balance** does not appear on the character but is correctly added when rolled.

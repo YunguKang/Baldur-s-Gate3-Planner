@@ -20,13 +20,13 @@ properties:
 
 # Guiding Light
 
-The Guiding Light is a [story-related](https://bg3.wiki/wiki/Story_items) [Ring](https://bg3.wiki/wiki/Rings) that allows the wearer to cast the [Light](https://bg3.wiki/wiki/Light) cantrip.
+The Guiding Light is a [story-related](../../items/other/story-items.md) [Ring](../other/rings.md) that allows the wearer to cast the [Light](../../spells/level-0/light.md) cantrip.
 
-Used by the [previous owner](https://bg3.wiki/wiki/Lenore_De_Hurst) to access both the [Underdark's](https://bg3.wiki/wiki/Underdark) darkest corners and her own basement, this ring seems to reflect light where there should be none.
+Used by the [previous owner](https://bg3.wiki/wiki/Lenore_De_Hurst) to access both the [Underdark's](../../locations/underdark.md) darkest corners and her own basement, this ring seems to reflect light where there should be none.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Story Item
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -39,7 +39,7 @@ Used by the [previous owner](https://bg3.wiki/wiki/Lenore_De_Hurst) to access bo
 
 The wearer of this item gains:
 
-- **[Light](https://bg3.wiki/wiki/Light) (Action)**: Cast as a cantrip at will.
+- **[Light](../../spells/level-0/light.md) (Action)**: Cast as a cantrip at will.
 
 ## Where to find
 
@@ -49,5 +49,5 @@ The wearer of this item gains:
 
 - This ring can be obtained by telling [Bernard](https://bg3.wiki/wiki/Bernard) the appropriate play line. Alternatively, it can be looted from Bernard after defeating it.
 - While this ring is equipped, it reveals secret elevator buttons on the elevator panels of top and the bottom floors of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower). The buttons get the elevator down to the basement.
-- Once the [Light](https://bg3.wiki/wiki/Light) cantrip is cast on the wearer the ring can be unequipped and the spell effect remains.
+- Once the [Light](../../spells/level-0/light.md) cantrip is cast on the wearer the ring can be unequipped and the spell effect remains.
   - The spell can be cast by multiple party members this way, for multiple sources of light.

@@ -23,13 +23,13 @@ uids:
 
 # Pearl Necklace
 
-A **Pearl Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Pearl Necklace** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Tiny rainbows reflect in the pearls' iridescent shine.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -37,17 +37,17 @@ Tiny rainbows reflect in the pearls' iridescent shine.
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House): In high security vault nº4
+- [The Counting House](../../locations/the-counting-house.md): In high security vault nº4
 
 # Variant
 
-A **Pearl Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Pearl Necklace** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Dozens of tiny pearls adorn this necklace, knotted in place by clever gnomish hands.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -55,17 +55,17 @@ Dozens of tiny pearls adorn this necklace, knotted in place by clever gnomish ha
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House): In high security vault nº4
+- [The Counting House](../../locations/the-counting-house.md): In high security vault nº4
 
 # Variant
 
-A **Pearl Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Pearl Necklace** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Well-to-do households sometimes let their maids wear pearls, believing that the servants' body heat will increase the pearls' lustre.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -73,18 +73,18 @@ Well-to-do households sometimes let their maids wear pearls, believing that the 
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House): In high security vault nº4
+- [The Counting House](../../locations/the-counting-house.md): In high security vault nº4
 - Can be found at the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) in Baldur's Gate.
 
 # Variant
 
-A **Pearl Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Pearl Necklace** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Tiny rainbows reflect in the pearls' iridescent shine.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -92,4 +92,4 @@ Tiny rainbows reflect in the pearls' iridescent shine.
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House): In high security vault nº4
+- [The Counting House](../../locations/the-counting-house.md): In high security vault nº4

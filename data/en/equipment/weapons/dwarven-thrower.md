@@ -38,20 +38,20 @@ properties:
 
 # Dwarven Thrower
 
-Dwarven Thrower is a very rare +2 [Warhammer](https://bg3.wiki/wiki/Warhammers) that returns to the wielder when thrown, and deals extra damage if the wielder is a [Dwarf](https://bg3.wiki/wiki/Dwarf) or the target is [Large](https://bg3.wiki/wiki/Large) or greater.
+Dwarven Thrower is a very rare +2 [Warhammer](../other/warhammers.md) that returns to the wielder when thrown, and deals extra damage if the wielder is a [Dwarf](../../races/dwarf.md) or the target is [Large](https://bg3.wiki/wiki/Large) or greater.
 
 The first Dwarven Thrower was created unintentionally. The moment was transcribed in the annals of dwarfdom thusly: 'Ach, it doesn't work. Another design down the bloody drain. Now to... Does er... Does anyone else hear a sort of humming whistle? Growing louder?'
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 770 gp
@@ -61,35 +61,35 @@ The first Dwarven Thrower was created unintentionally. The moment was transcribe
 
 **The holder of this item gains:**
 
-- **[Homing Weapon](https://bg3.wiki/wiki/Homing_Weapon)**: This weapon will return to its owner when thrown.
+- **[Homing Weapon](../../features/passive/homing-weapon.md)**: This weapon will return to its owner when thrown.
 
-- **[Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower_(passive_feature))**: When a [dwarf](https://bg3.wiki/wiki/Dwarf) throws this warhammer, it deals an extra 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, or an extra 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage if the target is a Large, Huge, or Gargantuan creature.
+- **[Dwarven Thrower](../../features/passive/dwarven-thrower-passive-feature.md)**: When a [dwarf](../../races/dwarf.md) throws this warhammer, it deals an extra 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, or an extra 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage if the target is a Large, Huge, or Gargantuan creature.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
 
 ## Notes
 
-- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) does not sell any items (including this one) if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is nearby, unless she killed [The Nightsong](https://bg3.wiki/wiki/Aylin) earlier in [Act Two](https://bg3.wiki/wiki/Act_Two). Otherwise Ferg Drogher disappears from the game after the first interaction with him and there is no other opportunity to get the Dwarven Thrower.
-- As this weapon returns when thrown, it works well with [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler) and [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw).
+- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md). Otherwise Ferg Drogher disappears from the game after the first interaction with him and there is no other opportunity to get the Dwarven Thrower.
+- As this weapon returns when thrown, it works well with [Tavern Brawler](../../features/passive/tavern-brawler.md) and [Enraged Throw](../../features/actions/enraged-throw.md).
 
-*Notes included from [Dwarven Thrower (passive feature)](https://bg3.wiki/wiki/Dwarven_Thrower_(passive_feature)):*
+*Notes included from [Dwarven Thrower (passive feature)](../../features/passive/dwarven-thrower-passive-feature.md):*
 
-- Being [disguised](https://bg3.wiki/wiki/Disguise_Self) as a Dwarf when equipping the weapon also activates Dwarven Thrower.
+- Being [disguised](../../spells/level-1/disguise-self.md) as a Dwarf when equipping the weapon also activates Dwarven Thrower.
 
 ## Bugs
 
-*Bugs included from [Homing Weapon](https://bg3.wiki/wiki/Homing_Weapon):*
+*Bugs included from [Homing Weapon](../../features/passive/homing-weapon.md):*
 
 - Once a weapon with the Homing Weapon passive is dropped, this passive will not show if the weapon is examined while it is on the ground. Additionally, when a dropped weapon with this passive is subsequently picked up and thrown (regardless of which character throws it), it will return to the *Main Hand* (melee) of the character who initially dropped the item.

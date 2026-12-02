@@ -24,7 +24,7 @@ uids:
 
 # Leather Armour +1
 
-Leather Armour +1 is an uncommon [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that grants a +1 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+Leather Armour +1 is an uncommon [Light Armour](armour.md) that grants a +1 bonus to [Stealth](../../core-rules/skills/stealth.md) checks.
 
 This well-tailored leather tunic is reinforced by geometric quilting.
 
@@ -32,10 +32,10 @@ This well-tailored leather tunic is reinforced by geometric quilting.
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 4.5 kg (9 lb)
 - Price: 130 gp
@@ -49,7 +49,7 @@ This well-tailored leather tunic is reinforced by geometric quilting.
 
 The wearer of this item gains:
 
-- **[Stealthy](https://bg3.wiki/wiki/Stealthy)**: Gain a +1 bonus to [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+- **[Stealthy](../../features/passive/stealthy.md)**: Gain a +1 bonus to [Stealth Checks](../../core-rules/skills/stealth.md).
 
 ## Where to find
 

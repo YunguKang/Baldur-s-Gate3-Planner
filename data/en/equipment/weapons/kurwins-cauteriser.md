@@ -40,21 +40,21 @@ properties:
 
 # Kurwin's Cauteriser
 
-Kurwin's Cauteriser is an uncommon +1 [Scimitar](https://bg3.wiki/wiki/Scimitars) that deals extra Fire damage on hit, and possibly [Burns](https://bg3.wiki/wiki/Burning_(condition)) the target as well.
+Kurwin's Cauteriser is an uncommon +1 [Scimitar](../other/scimitars.md) that deals extra Fire damage on hit, and possibly [Burns](../../conditions/burning.md) the target as well.
 
 Mortician Kurwin was known to use his trusty Cauteriser on all sorts of interesting subjects. At first there were cadavers, then people who wouldn't be missed, and it was only after he targeted a well-liked tavern owner that he was ratted out to the law.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d4 (1~4) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d4 (1~4) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 65 gp
@@ -64,15 +64,15 @@ Mortician Kurwin was known to use his trusty Cauteriser on all sorts of interest
 
 **The holder of this item gains:**
 
-- **[Cauteriser](https://bg3.wiki/wiki/Cauteriser)**: Deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire). On a hit, the target starts [Burning](https://bg3.wiki/wiki/Burning_(condition)) unless it succeeds a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Cauteriser](../../features/passive/cauteriser.md)**: Deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md). On a hit, the target starts [Burning](../../conditions/burning.md) unless it succeeds a Constitution [Saving Throw](../../core-rules/saving-throws.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

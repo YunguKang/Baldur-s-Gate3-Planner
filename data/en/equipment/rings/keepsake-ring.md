@@ -18,13 +18,13 @@ uids:
 
 # Keepsake Ring
 
-Keepsake Ring is a rare [Ring](https://bg3.wiki/wiki/Rings) that allows its wearer to cast [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) as a 5th level spell once per Long Rest.
+Keepsake Ring is a rare [Ring](../other/rings.md) that allows its wearer to cast [Dominate Beast](../../spells/level-4/dominate-beast.md) as a 5th level spell once per Long Rest.
 
 Created by a conglomerate of druids one moonlit night when all the stirring violins of insect, elms, and whispering winds consorted, and when wild beasts in need of taming prowled unseen.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp
@@ -34,7 +34,7 @@ Created by a conglomerate of druids one moonlit night when all the stirring viol
 
 The wearer of this item gains:
 
-- **[Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Dominate Beast](../../spells/level-4/dominate-beast.md) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 

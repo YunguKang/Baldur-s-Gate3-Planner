@@ -39,22 +39,22 @@ properties:
 
 # Hellfire Hand Crossbow
 
-> Not to be confused with [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow)
+> Not to be confused with [Hellfire Engine Crossbow](hellfire-engine-crossbow.md)
 
-Hellfire Hand Crossbow is a very rare +2 [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbows) that has a chance to set targets burning when attacking while [Hiding](https://bg3.wiki/wiki/Hiding_(condition)) or [Invisible](https://bg3.wiki/wiki/Invisible_(condition)).
+Hellfire Hand Crossbow is a very rare +2 [Hand Crossbow](../other/hand-crossbows.md) that has a chance to set targets burning when attacking while [Hiding](../../conditions/hiding.md) or [Invisible](../../conditions/invisible.md).
 
 Rigged to draw on the skin-peeling hellfire of [Avernus](https://bg3.wiki/wiki/Avernus) by a resourceful devil, this crossbow's size is no indication of its deadly potential.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 2 (3~8) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
+  - [Hand Crossbows](../other/hand-crossbows.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 770 gp
@@ -64,28 +64,28 @@ Rigged to draw on the skin-peeling hellfire of [Avernus](https://bg3.wiki/wiki/A
 
 **The holder of this item gains:**
 
-- **[Scorching Ray Shot](https://bg3.wiki/wiki/Scorching_Ray) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Scorching Ray Shot](../../spells/level-2/scorching-ray.md) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Hellstalker](https://bg3.wiki/wiki/Hellstalker)**: Possibly inflict [Burning](https://bg3.wiki/wiki/Burning_(condition)) when hitting a creature with this weapon while [Hiding](https://bg3.wiki/wiki/Hiding_(condition)) or [Invisible](https://bg3.wiki/wiki/Invisible_(condition)).
+- **[Hellstalker](../../features/passive/hellstalker.md)**: Possibly inflict [Burning](../../conditions/burning.md) when hitting a creature with this weapon while [Hiding](../../conditions/hiding.md) or [Invisible](../../conditions/invisible.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Mobile Shot](https://bg3.wiki/wiki/Mobile_Shot) (Bonus Action)**: After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mobile Shot](../../features/actions/mobile-shot.md) (Bonus Action)**: After using [Dash](../../features/actions/dash.md) or [Disengage](../../features/actions/disengage.md) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -653 Y: -764: Carried by [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -653 Y: -764: Carried by [Yurgir](https://bg3.wiki/wiki/Yurgir)
 
 ## Notes
 
-- Obtaining the crossbow grants the [Tools of the Trade](https://bg3.wiki/wiki/Outlander#Tools_of_the_Trade) inspiration to party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+- Obtaining the crossbow grants the [Tools of the Trade](../../backgrounds/outlander.md) inspiration to party members with the [Outlander](../../backgrounds/outlander.md) background.
 
 ## Bugs
 
-*Bugs included from [Hellstalker](https://bg3.wiki/wiki/Hellstalker):*
+*Bugs included from [Hellstalker](../../features/passive/hellstalker.md):*
 
 - The saving throw for Hellstalker generally does not show in the combat log.

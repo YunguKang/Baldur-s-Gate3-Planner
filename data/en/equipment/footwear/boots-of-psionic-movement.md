@@ -24,14 +24,14 @@ uids:
 
 # Boots of Psionic Movement
 
-Boots of Psionic Movement are a very rare pair of [Boots](https://bg3.wiki/wiki/Footwear) that allow [Githyanki](https://bg3.wiki/wiki/Githyanki) wearers to fly, and enhances their attacks with Psychic damage.
+Boots of Psionic Movement are a very rare pair of [Boots](../other/footwear.md) that allow [Githyanki](../../races/githyanki.md) wearers to fly, and enhances their attacks with Psychic damage.
 
 When not atop their dragons, gith are not particularly air-worthy. This is probably for the best. The imposition of downward gravity tends to put most people in a mood.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 2 kg (4 lb)
 - Price: 450 gp
@@ -41,25 +41,25 @@ When not atop their dragons, gith are not particularly air-worthy. This is proba
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Githborn: Flying Boots](https://bg3.wiki/wiki/Githborn:_Flying_Boots) (Bonus Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Githborn: Flying Boots](../../spells/level-3/githborn-flying-boots.md) (Bonus Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Flying Strike](https://bg3.wiki/wiki/Flying_Strike)**: When a [githyanki](https://bg3.wiki/wiki/Githyanki) casts [Fly](https://bg3.wiki/wiki/Fly), their next melee weapon attack deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- **[Flying Strike](../../features/passive/flying-strike.md)**: When a [githyanki](../../races/githyanki.md) casts [Fly](../../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Where to find
 
-- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) X: -731 Y: 553: Worn by [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) X: -731 Y: 553: Worn by [Ch'r'ai Har'rak](../../creatures/harrak.md)
 
 ## Notes
 
-*Notes included from [Flying Strike](https://bg3.wiki/wiki/Flying_Strike):*
+*Notes included from [Flying Strike](../../features/passive/flying-strike.md):*
 
 - Flying Strike acts as a [DRS](https://bg3.wiki/wiki/DRS) and can apply its damage bonus multiple times to a single melee weapon attack.
   - The damage bonus effect is lost when a melee weapon attack misses.
 
 ## Bugs
 
-*Bugs included from [Flying Strike](https://bg3.wiki/wiki/Flying_Strike):*
+*Bugs included from [Flying Strike](../../features/passive/flying-strike.md):*
 
-- Flying Strike does not activate on [Fly (Illithid Power)](https://bg3.wiki/wiki/Fly_(Illithid_Power)), [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form)), [Tempestuous Magic](https://bg3.wiki/wiki/Tempestuous_Magic), or [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide).
+- Flying Strike does not activate on [Fly (Illithid Power)](../../features/illithid-powers/fly-illithid-power.md), [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form)), [Tempestuous Magic](../../features/passive/tempestuous-magic.md), or [Writhing Tide](../../features/actions/writhing-tide.md).

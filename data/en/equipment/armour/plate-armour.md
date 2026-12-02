@@ -19,16 +19,16 @@ uids:
 
 # Plate Armour
 
-**Plate Armour** is a common [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour).
+**Plate Armour** is a common [Heavy Armour](armour.md).
 
 ## Properties
 
 18
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 400 gp
@@ -38,11 +38,11 @@ uids:
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 

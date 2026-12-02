@@ -37,19 +37,19 @@ properties:
 
 # Sethan
 
-Sethan is a very rare +2 [Greataxe](https://bg3.wiki/wiki/Greataxes) that grants its wielder the [Sethan: Spiritual Greataxe](https://bg3.wiki/wiki/Sethan:_Spiritual_Greataxe) and [Sethan: Reduce](https://bg3.wiki/wiki/Sethan:_Reduce) weapon actions.
+Sethan is a very rare +2 [Greataxe](../other/greataxes.md) that grants its wielder the [Sethan: Spiritual Greataxe](../../spells/level-6/sethan-spiritual-greataxe.md) and [Sethan: Reduce](../../spells/level-2/sethan-reduce.md) weapon actions.
 
 When this axe careens through the air towards an unfortunate head - the whistle of its spiritual counterpart is never far behind.
 
 ## Properties
 
-- **Damage**: 1d12 + 2 (3~14) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d12 + 2 (3~14) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greataxes](https://bg3.wiki/wiki/Greataxes)
+  - [Greataxes](../other/greataxes.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 3.15 kg (6.3 lb)
   - Price: 960 gp
@@ -59,25 +59,25 @@ When this axe careens through the air towards an unfortunate head - the whistle 
 
 **The holder of this item gains:**
 
-- **[Sethan: Spiritual Greataxe](https://bg3.wiki/wiki/Sethan:_Spiritual_Greataxe) (Bonus Action)**: Summon a spiritual twin of Sethan in a point you can see, dealing 3d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability)[Force](https://bg3.wiki/wiki/Force) damage on a hit. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Sethan: Spiritual Greataxe](../../spells/level-6/sethan-spiritual-greataxe.md) (Bonus Action)**: Summon a spiritual twin of Sethan in a point you can see, dealing 3d8 + 1 + [Spellcasting modifier](../../spells/spells.md)[Force](../../core-rules/damage-types/force.md) damage on a hit. (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Sethan: Reduce](https://bg3.wiki/wiki/Sethan:_Reduce) (Action)**: Make a creature smaller. Its weapons deal **1d4** less damage (minimum of 1 damage). It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [checks](https://bg3.wiki/wiki/Ability_check) and [Strength](https://bg3.wiki/wiki/Strength) [saving throws](https://bg3.wiki/wiki/Saving_throw). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Sethan: Reduce](../../spells/level-2/sethan-reduce.md) (Action)**: Make a creature smaller. Its weapons deal **1d4** less damage (minimum of 1 damage). It has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [checks](../../core-rules/abilities.md) and [Strength](../../core-rules/abilities/strength.md) [saving throws](../../core-rules/saving-throws.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Prepare](https://bg3.wiki/wiki/Prepare) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prepare](../../features/actions/prepare.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md) to deal an additional Strength modifier [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
 
 ## Notes
 
-- Sethan is part of Ferg Drogher's special stock, which requires a [Persuasion](https://bg3.wiki/wiki/Persuasion) check to be accessed. He does not sell any items (including this one) if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is nearby, unless she killed [The Nightsong](https://bg3.wiki/wiki/Aylin) earlier in [Act Two](https://bg3.wiki/wiki/Act_Two), in which case no persuasion check is needed.
+- Sethan is part of Ferg Drogher's special stock, which requires a [Persuasion](../../core-rules/skills/persuasion.md) check to be accessed. He does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md), in which case no persuasion check is needed.
 - This weapon and its abilities are a reference to a character in *Jojo's Bizarre Adventure: Stardust Crusaders* named [Alessi](https://jojowiki.com/Alessi). Alessi wields an axe and possesses a stand spirit named *Sethan* that similarly wields an axe and who has the power to de-age people, usually reducing them into young children.

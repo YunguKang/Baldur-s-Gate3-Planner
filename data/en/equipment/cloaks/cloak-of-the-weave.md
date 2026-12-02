@@ -22,13 +22,13 @@ uids:
 
 # Cloak of the Weave
 
-Cloak of the Weave is a very rare [Cloak](https://bg3.wiki/wiki/Cloaks) that allows the wearer to absorb a small amount of magical damage, and add it to their next attack. It also increases [Spell Save DC](https://bg3.wiki/wiki/Saving_Throw#The_Difficulty_Class_of_Saving_Throws) and [Spell](https://bg3.wiki/wiki/Spell) [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Cloak of the Weave is a very rare [Cloak](cloaks.md) that allows the wearer to absorb a small amount of magical damage, and add it to their next attack. It also increases [Spell Save DC](../../core-rules/saving-throws.md) and [Spell](../../spells/spells.md) [Attack Rolls](../../core-rules/attacks.md).
 
 Part of an outfit worn by the wizard [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) when he was inducted into the organization of eminent wizards called the Circle of Eight.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp / 940 gpHHonour
@@ -38,25 +38,25 @@ Part of an outfit worn by the wizard [Tenser](https://forgottenrealms.fandom.com
 
 The wearer of this item gains:
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
-- **[Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements)**: Absorb elemental damage once per [Short Rest](https://bg3.wiki/wiki/Short_Rest). Take half damage from the next elemental attack targeting you, and deal an additional 1d6 of that element type on your next attack.
+- **[Absorb Elements](../../features/passive/absorb-elements.md)**: Absorb elemental damage once per [Short Rest](../../core-rules/resting.md). Take half damage from the next elemental attack targeting you, and deal an additional 1d6 of that element type on your next attack.
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -38 Y: 17: Sold by [Helsik](https://bg3.wiki/wiki/Helsik) once her special stock is unlocked
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) once her special stock is unlocked
 
 ## Notes
 
-*Notes included from [Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements):*
+*Notes included from [Absorb Elements](../../features/passive/absorb-elements.md):*
 
-- This reaction halves damage by granting [resistance](https://bg3.wiki/wiki/Resistance) to the elemental damage type when triggered. Since resistances do not stack, this will not reduce the damage further if the user already has the applicable resistances.
-- Absorb Elements can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single weapon attack.
+- This reaction halves damage by granting [resistance](../../core-rules/resistances.md) to the elemental damage type when triggered. Since resistances do not stack, this will not reduce the damage further if the user already has the applicable resistances.
+- Absorb Elements can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single weapon attack.
 
 ## Bugs
 
 - This item lacks the necessary passives in the game code to allow Absorb Elements to function properly.
 
-*Bugs included from [Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements):*
+*Bugs included from [Absorb Elements](../../features/passive/absorb-elements.md):*
 
-- This reaction cannot be used while affected by [Starry Form](https://bg3.wiki/wiki/Starry_Form).
+- This reaction cannot be used while affected by [Starry Form](../../features/passive/starry-form.md).

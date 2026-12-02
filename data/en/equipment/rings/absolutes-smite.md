@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Absolute's Smite is an inaccessible uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants its wearer the ability to cast [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) once per Long Rest.
+Absolute's Smite is an inaccessible uncommon [Ring](../other/rings.md) that grants its wearer the ability to cast [Searing Smite](../../spells/level-1/searing-smite.md) once per Long Rest.
 
 This ring coaxes anyone branded by the Absolute. Their fingers veritably itch to slip it on.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -38,4 +38,4 @@ This ring coaxes anyone branded by the Absolute. Their fingers veritably itch to
 
 The wearer of this item gains:
 
-- **[Searing Smite](https://bg3.wiki/wiki/Searing_Smite) (Action + Bonus Action + Level 1 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Searing Smite](../../spells/level-1/searing-smite.md) (Action + Bonus Action + Level 1 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)

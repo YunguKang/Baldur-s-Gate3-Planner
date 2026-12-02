@@ -20,13 +20,13 @@ uids:
 
 # Marksmanship Hat
 
-Marksmanship Hat is an uncommon [hat](https://bg3.wiki/wiki/Headwear) that grants its wearer a bonus to ranged and thrown attack rolls.
+Marksmanship Hat is an uncommon [hat](../other/headwear.md) that grants its wearer a bonus to ranged and thrown attack rolls.
 
 Silvery wings spread over the stiff unyielding leather.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 24 gp / 220 gpHHonour
@@ -36,20 +36,20 @@ Silvery wings spread over the stiff unyielding leather.
 
 The wearer of this item gains:
 
-- **[Marksmanship](https://bg3.wiki/wiki/Marksmanship)**: You gain a +1 bonus to Ranged [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Thrown](https://bg3.wiki/wiki/Throw) Attack Rolls.
+- **[Marksmanship](../../features/passive/marksmanship.md)**: You gain a +1 bonus to Ranged [Attack Rolls](../../core-rules/attacks.md) and [Thrown](../../features/actions/throw.md) Attack Rolls.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -174 Y: -179: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -174 Y: -179: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) on the main floor
 
 ## Notes
 
-*Notes included from [Marksmanship](https://bg3.wiki/wiki/Marksmanship):*
+*Notes included from [Marksmanship](../../features/passive/marksmanship.md):*
 
 - The bonus also applies to spell attack rolls.
 
 ## Bugs
 
-*Bugs included from [Marksmanship](https://bg3.wiki/wiki/Marksmanship):*
+*Bugs included from [Marksmanship](../../features/passive/marksmanship.md):*
 
-- Marksmanship only applies to ranged weapons in the main hand, thus [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbow) equipped in the off-hand are unaffected.
+- Marksmanship only applies to ranged weapons in the main hand, thus [Hand Crossbows](../weapons/hand-crossbow.md) equipped in the off-hand are unaffected.

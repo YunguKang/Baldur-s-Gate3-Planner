@@ -37,22 +37,22 @@ properties:
 
 # Shadow Lantern
 
-> See also: [Moonlantern](https://bg3.wiki/wiki/Moonlantern)
+> See also: [Moonlantern](moonlantern.md)
 
-The Shadow Lantern is a unique type of [Moonlantern](https://bg3.wiki/wiki/Moonlantern) which provides a [Moonshield](https://bg3.wiki/wiki/Moonshield) and grants the unique [Conjure Shadow Lantern Wraith](https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith) spell.
+The Shadow Lantern is a unique type of [Moonlantern](moonlantern.md) which provides a [Moonshield](https://bg3.wiki/wiki/Moonshield) and grants the unique [Conjure Shadow Lantern Wraith](../../spells/level-6/conjure-shadow-lantern-wraith.md) spell.
 
-Encased in a cocoon of shadow within the lantern, the mangled [pixie](https://bg3.wiki/wiki/Pixie) lies like some deformed pupa, its mouth slack, and those same shadows crawling over its graying tongue.
+Encased in a cocoon of shadow within the lantern, the mangled [pixie](../../creatures/pixie.md) lies like some deformed pupa, its mouth slack, and those same shadows crawling over its graying tongue.
 
 ## Properties
 
-- **One-handed damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Rare
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 190 gp
@@ -62,27 +62,27 @@ Encased in a cocoon of shadow within the lantern, the mangled [pixie](https://bg
 
 **The holder of this item gains:**
 
-- **[Conjure Shadow Lantern Wraith](https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith) (Action)**: Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Conjure Shadow Lantern Wraith](../../spells/level-6/conjure-shadow-lantern-wraith.md) (Action)**: Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Condition: Moonshield
 
 **[Moonshield](https://bg3.wiki/wiki/Moonshield)**
 
-- Protected by the light of a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) or Shadow Lantern. The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not affect this entity.
+- Protected by the light of a [Moonlantern](moonlantern.md) or Shadow Lantern. The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not affect this entity.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -150 Y: -165: [Gale](https://bg3.wiki/wiki/Gale) can [craft](https://bg3.wiki/wiki/Combining) one from a [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern) and [Dead Pixie](https://bg3.wiki/wiki/Dead_Pixie) at the table within [Balthazar's](https://bg3.wiki/wiki/Balthazar) hidden room.
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -150 Y: -165: [Gale](https://bg3.wiki/wiki/Gale) can [craft](../../core-rules/combining.md) one from a [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern) and [Dead Pixie](https://bg3.wiki/wiki/Dead_Pixie) at the table within [Balthazar's](../../creatures/balthazar.md) hidden room.
 
 ## Notes
 
 - Both ingredients can be found in Baltazar's hidden room.
-- See [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar%27s_Experiment) for more information. While in-game dialogue also allows the slim possibility for the player character to craft this item, the option is only available if Gale is present.
-- Merely equipping the lantern in the [light source](https://bg3.wiki/wiki/Light_source) slot is not sufficient to gain the [Conjure Shadow Lantern Wraith](https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith) ability and the [Moonshield](https://bg3.wiki/wiki/Moonshield) condition; it must be actively wielded, such as by switching to it via the light source toggle button or equipping it directly in the weapon slot.
+- See [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar's_Experiment) for more information. While in-game dialogue also allows the slim possibility for the player character to craft this item, the option is only available if Gale is present.
+- Merely equipping the lantern in the [light source](https://bg3.wiki/wiki/Light_source) slot is not sufficient to gain the [Conjure Shadow Lantern Wraith](../../spells/level-6/conjure-shadow-lantern-wraith.md) ability and the [Moonshield](https://bg3.wiki/wiki/Moonshield) condition; it must be actively wielded, such as by switching to it via the light source toggle button or equipping it directly in the weapon slot.
 - Although not clear from the flavour text's description, the lantern emits a bright sphere of light when used in a weapon slot, providing full protection from the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)).
-- Unequipping the lantern or switching back to active weapons via the light source toggle button automatically dismisses the conjured [Shadow](https://bg3.wiki/wiki/Shadow_(creature)).
+- Unequipping the lantern or switching back to active weapons via the light source toggle button automatically dismisses the conjured [Shadow](../../creatures/shadow-creature.md).
 
 ## Bugs
 
-- Despite being tagged as a Rare item, the in-game tooltip for the lantern is coloured as a Story Item, like any other [Moonlantern](https://bg3.wiki/wiki/Moonlantern).
-- Despite this spell's name, the creature summoned is a [Shadow](https://bg3.wiki/wiki/Shadow_(creature)), not the more powerful [Wraith](https://bg3.wiki/wiki/Wraith_(creature)). It is is unable to climb surfaces such as ladders and knotted roots, and is unable to [Jump](https://bg3.wiki/wiki/Jump), [Fly](https://bg3.wiki/wiki/Fly_(class_action)), or [Warp](https://bg3.wiki/wiki/Elemental_Warp), meaning it may be unable to follow the party to certain areas. Regrouping is possible by entering a new area or using [Waypoints](https://bg3.wiki/wiki/Ancient_Sigil_Circle).
+- Despite being tagged as a Rare item, the in-game tooltip for the lantern is coloured as a Story Item, like any other [Moonlantern](moonlantern.md).
+- Despite this spell's name, the creature summoned is a [Shadow](../../creatures/shadow-creature.md), not the more powerful [Wraith](https://bg3.wiki/wiki/Wraith_(creature)). It is is unable to climb surfaces such as ladders and knotted roots, and is unable to [Jump](../../features/actions/jump.md), [Fly](../../features/actions/fly-class-action.md), or [Warp](https://bg3.wiki/wiki/Elemental_Warp), meaning it may be unable to follow the party to certain areas. Regrouping is possible by entering a new area or using [Waypoints](https://bg3.wiki/wiki/Ancient_Sigil_Circle).

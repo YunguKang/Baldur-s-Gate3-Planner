@@ -41,21 +41,21 @@ properties:
 
 # The Sparky Points
 
-The Sparky Points is a rare [Trident](https://bg3.wiki/wiki/Trident) that allows the wielder to generate [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) upon dealing melee damage with this weapon.
+The Sparky Points is a rare [Trident](trident.md) that allows the wielder to generate [Lightning Charges](../../conditions/lightning-charges.md) upon dealing melee damage with this weapon.
 
 When [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was asked why they'd created a trident twice their size, they simply replied, 'The question is - why not create another weapon with spikes like lightning bolts?'
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Tridents](https://bg3.wiki/wiki/Tridents)
+  - [Tridents](../other/tridents.md)
   - Rarity: Rare
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -66,27 +66,27 @@ When [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was asked why they'd cre
 
 **The holder of this item gains:**
 
-- **[Electric Blood](https://bg3.wiki/wiki/Electric_Blood)**: When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)).
+- **[Electric Blood](../../features/passive/electric-blood.md)**: When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](../../conditions/lightning-charges.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike) (Action)**: Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Disarming Strike](../../features/actions/disarming-strike.md) (Action)**: Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
 
 ## Notes
 
-- The Sparky Points is one of three possible quest rewards. The other two are [The Joltshooter](https://bg3.wiki/wiki/The_Joltshooter) and [The Spellsparkler](https://bg3.wiki/wiki/The_Spellsparkler).
-- Electric Blood does not generate Lightning Charges when the trident is used as a [thrown](https://bg3.wiki/wiki/Thrown) weapon.
+- The Sparky Points is one of three possible quest rewards. The other two are [The Joltshooter](the-joltshooter.md) and [The Spellsparkler](the-spellsparkler.md).
+- Electric Blood does not generate Lightning Charges when the trident is used as a [thrown](../weapon-properties/thrown.md) weapon.
 
-*Notes included from [Electric Blood](https://bg3.wiki/wiki/Electric_Blood):*
+*Notes included from [Electric Blood](../../features/passive/electric-blood.md):*
 
-- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged)) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.
+- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../../features/actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.

@@ -24,14 +24,14 @@ properties:
 
 # The Speedy Lightfeet
 
-The Speedy Lightfeet are a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that allow the wearer to gain [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) when [Dashing](https://bg3.wiki/wiki/Dash) in combat.
+The Speedy Lightfeet are a pair of rare [Boots](../other/footwear.md) that allow the wearer to gain [Lightning Charges](../../conditions/lightning-charges.md) when [Dashing](../../features/actions/dash.md) in combat.
 
 It is said the Speedy Lightfeet were the first of many lightning inventions made by [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck. The boots' old, frayed edges zap and crackle with even the slightest movement.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -44,18 +44,18 @@ It is said the Speedy Lightfeet were the first of many lightning inventions made
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
-- **[Speedy Sparks](https://bg3.wiki/wiki/Speedy_Sparks)**: When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action in combat, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition))
+- **[Speedy Sparks](../../features/passive/speedy-sparks.md)**: When the wearer [Dashes](../../features/actions/dash.md) or takes a similar action in combat, they gain 3 [Lightning Charges](../../conditions/lightning-charges.md)
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: -711 Y: -412: In a heavy chest in the cellar behind the windmill
+- [Blighted Village](../../meta/blighted-village.md) X: -711 Y: -412: In a heavy chest in the cellar behind the windmill
 
 ## Notes
 
-- The Speedy Lightfeet may appear ideal for [rogues](https://bg3.wiki/wiki/Rogue), [barbarians](https://bg3.wiki/wiki/Barbarian), and [monks](https://bg3.wiki/wiki/Monk), but rogues and monks do not gain [medium armour proficiency](https://bg3.wiki/wiki/Armour_proficiency) from their class, and barbarians and monks lose the benefits of their respective [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence) trait if wearing medium armour.
+- The Speedy Lightfeet may appear ideal for [rogues](../../classes/rogue.md), [barbarians](../../classes/barbarian.md), and [monks](../../classes/monk.md), but rogues and monks do not gain [medium armour proficiency](../../core-rules/proficiency.md) from their class, and barbarians and monks lose the benefits of their respective [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence) trait if wearing medium armour.
 
-*Notes included from [Speedy Sparks](https://bg3.wiki/wiki/Speedy_Sparks):*
+*Notes included from [Speedy Sparks](../../features/passive/speedy-sparks.md):*
 
 - Can only activate once per turn, even if the wearer dashes multiple times in one turn.

@@ -35,20 +35,20 @@ properties:
 
 # Magical Pike
 
-**Magical Pike** is an uncommon, lightly enchanted (+1) variant of the [Pikes](https://bg3.wiki/wiki/Pikes) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands. It gives the user [extra reach](https://bg3.wiki/wiki/Extra_reach) in melee combat.
+**Magical Pike** is an uncommon, lightly enchanted (+1) variant of the [Pikes](../other/pikes.md) family of weapons. It is a [martial melee weapon](weapons.md) that's wielded with both hands. It gives the user [extra reach](../weapon-properties/extra-reach.md) in melee combat.
 
 The base of this polearm's shaft is splintered, likely having borne the weight of a rider plucked from their mount.
 
 ## Properties
 
-- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Pikes](https://bg3.wiki/wiki/Pikes)
+  - [Pikes](../other/pikes.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 40 gp
@@ -56,14 +56,14 @@ The base of this polearm's shaft is splintered, likely having borne the weight o
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- In a rosewood casket in the [Lower City](https://bg3.wiki/wiki/Lower_City) [Graveyard](https://bg3.wiki/wiki/Graveyard) at X: 16 Y: 25, after digging up a dirt mound
+- In a rosewood casket in the [Lower City](../../locations/lower-city.md) [Graveyard](https://bg3.wiki/wiki/Graveyard) at X: 16 Y: 25, after digging up a dirt mound

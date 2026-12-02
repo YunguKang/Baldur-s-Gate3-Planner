@@ -22,7 +22,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Nightsong's Armour** is an uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces Piercing damage. It is only worn by [Aylin](https://bg3.wiki/wiki/Aylin).
+**Nightsong's Armour** is an uncommon [Heavy Armour](armour.md) that reduces Piercing damage. It is only worn by [Aylin](../../creatures/aylin.md).
 
 Nightsong's armour is evocative of her personality - prickly, hardy, and about as agreeable as a clenched fist.
 
@@ -30,10 +30,10 @@ Nightsong's armour is evocative of her personality - prickly, hardy, and about a
 
 19
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 20 kg (40 lb)
@@ -44,10 +44,10 @@ Nightsong's armour is evocative of her personality - prickly, hardy, and about a
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- Worn by [Aylin](https://bg3.wiki/wiki/Aylin)
+- Worn by [Aylin](../../creatures/aylin.md)

@@ -22,13 +22,13 @@ uids:
 
 # Gloves of Dexterity
 
-The Gloves of Dexterity are a very rare pair of [gloves](https://bg3.wiki/wiki/Gloves) that give a character 18 [Dexterity](https://bg3.wiki/wiki/Dexterity) and increase their [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) by 1.
+The Gloves of Dexterity are a very rare pair of [gloves](../other/handwear.md) that give a character 18 [Dexterity](../../core-rules/abilities/dexterity.md) and increase their [Attack Rolls](../../core-rules/attacks.md) by 1.
 
 The point at which the gloves meet the wrist is form-fitting and very snug; almost a hint at the supple quickness and skill these gloves permit the wearer.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp / 860 gpHHonour
@@ -38,15 +38,15 @@ The point at which the gloves meet the wrist is form-fitting and very snug; almo
 
 The wearer of this item gains:
 
-- Set the wearer's [Dexterity](https://bg3.wiki/wiki/Dexterity) score to 18. The enchantment has no effect if their Dexterity score is higher without it.
-- [Attack rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) +1
+- Set the wearer's [Dexterity](../../core-rules/abilities/dexterity.md) score to 18. The enchantment has no effect if their Dexterity score is higher without it.
+- [Attack rolls](../../core-rules/attacks.md) +1
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 
 - If the character's base Dexterity is below 10, skill check screens will show a -1 from Dexterity and a +5 from the gloves.
 - The +1 to attack rolls includes spell attacks.
-- The +2 Dexterity bonus from [The Graceful Cloth's](https://bg3.wiki/wiki/The_Graceful_Cloth) **Cat's Grace** does not stack.
+- The +2 Dexterity bonus from [The Graceful Cloth's](../armour/the-graceful-cloth.md) **Cat's Grace** does not stack.

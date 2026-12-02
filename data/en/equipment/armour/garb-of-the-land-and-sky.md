@@ -25,13 +25,13 @@ uids:
 
 # Garb of the Land and Sky
 
-Garb of the Land and Sky is rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants the wearer [Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition)) when using [Patient Defence](https://bg3.wiki/wiki/Patient_Defence). When using [Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind), the wearer's next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) has [Advantage](https://bg3.wiki/wiki/Advantage) and deals an additional 1d8 Force damage.
+Garb of the Land and Sky is rare piece of [Clothing](clothing.md) that grants the wearer [Blade Ward](../../conditions/blade-ward-condition.md) when using [Patient Defence](../../features/actions/patient-defence.md). When using [Step of the Wind](../../conditions/step-of-the-wind.md), the wearer's next [Attack Roll](../../core-rules/attacks.md) has [Advantage](../../core-rules/advantage.md) and deals an additional 1d8 Force damage.
 
 Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warrior. Bedecked in an enormous set of plate steel, its shoulder pauldrons fashioned like great antlered stags, his arrival on a battlefield spelled doom for the enemy.<br><br>Yet this armour - so light and fine - speaks nothing to the legacy.
 
 ## Properties
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -42,27 +42,27 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
 
-- **[Mountainous Poise](https://bg3.wiki/wiki/Mountainous_Poise)**: While using [Patient Defence](https://bg3.wiki/wiki/Patient_Defence), you also benefit from the effect of [Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition)).
+- **[Mountainous Poise](../../features/passive/mountainous-poise.md)**: While using [Patient Defence](../../features/actions/patient-defence.md), you also benefit from the effect of [Blade Ward](../../conditions/blade-ward-condition.md).
 
-- **[Breezeswift Speed](https://bg3.wiki/wiki/Breezeswift_Speed)**: While using [Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind), your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) has [Advantage](https://bg3.wiki/wiki/Advantage) and deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[Breezeswift Speed](../../features/passive/breezeswift-speed.md)**: While using [Step of the Wind](../../conditions/step-of-the-wind.md), your next [Attack Roll](../../core-rules/attacks.md) has [Advantage](../../core-rules/advantage.md) and deals an additional 1d8 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 
-*Notes included from [Breezeswift Speed](https://bg3.wiki/wiki/Breezeswift_Speed):*
+*Notes included from [Breezeswift Speed](../../features/passive/breezeswift-speed.md):*
 
 - The effect of Breezeswift Speed is dispelled when landing a successful weapon attack, but can boost attacks other than with proper weapons.
-  - The [Advantage](https://bg3.wiki/wiki/Advantage) component of the effect applies to *all* attack rolls including unarmed attacks, throwing items, and spells. When making one of these (non-weapon) attacks, the effect remains.
+  - The [Advantage](../../core-rules/advantage.md) component of the effect applies to *all* attack rolls including unarmed attacks, throwing items, and spells. When making one of these (non-weapon) attacks, the effect remains.
   - The damage component applies to [thrown](https://bg3.wiki/wiki/Throwing) weapons as well. Again, the effect is not lost when making a throwing attack, so Breezeswift Speed can be used buff the damage of all throwing attacks in a turn.
 
 ## Bugs
 
-*Bugs included from [Breezeswift Speed](https://bg3.wiki/wiki/Breezeswift_Speed):*
+*Bugs included from [Breezeswift Speed](../../features/passive/breezeswift-speed.md):*
 
 - **Breezeswift Speed** provides [Swift as Wind](https://bg3.wiki/wiki/Swift_as_Wind_(condition)), which is only removed when making a weapon attack, as opposed to the next attack roll.
   - Breezeswift Speed states it affects the next "Attack Roll", while Swift As Wind states it affects the next "weapon attack".

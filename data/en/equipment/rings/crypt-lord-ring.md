@@ -19,13 +19,13 @@ uids:
 
 # Crypt Lord Ring
 
-Crypt Lord Ring is a very rare [Ring](https://bg3.wiki/wiki/Rings). It allows the wearer to cast [Create Undead](https://bg3.wiki/wiki/Create_Undead) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Crypt Lord Ring is a very rare [Ring](../other/rings.md). It allows the wearer to cast [Create Undead](../../spells/level-6/create-undead.md) once per [Long Rest](../../core-rules/resting.md).
 
 Slipping one's finger through this ring fills the senses with the waft of tombs, the urine-yellow smell of old bandages, images of dead spiders curled into husks, and the sensation of hot, slobbering breath at the nape of one's neck.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 1000 gp
@@ -35,11 +35,11 @@ Slipping one's finger through this ring fills the senses with the waft of tombs,
 
 The wearer of this item gains:
 
-- **[Create Undead](https://bg3.wiki/wiki/Create_Undead) (Action)**: Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Create Undead](../../spells/level-6/create-undead.md) (Action)**: Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) X: 14 Y: -160: Rewarded for completion of the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant), if [Thrumbo](https://bg3.wiki/wiki/Thrumbo) survives
+- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Rewarded for completion of the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant), if [Thrumbo](https://bg3.wiki/wiki/Thrumbo) survives
 
 ## Notes
 

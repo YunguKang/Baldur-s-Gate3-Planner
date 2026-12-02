@@ -19,13 +19,13 @@ uids:
 
 # The Spectator Eyes
 
-The Spectator Eyes is a very rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear) and [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray) once per Long Rest.
+The Spectator Eyes is a very rare [Amulet](amulets.md) that allows the wearer to cast [Ray of Fear](../../spells/level-3/ray-of-fear.md) and [Wounding Ray](../../spells/level-3/wounding-ray.md) once per Long Rest.
 
 Spectators are hideous aberrations that float above the ground, fiercely staring around and shooting beams at anything they don't appreciate.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 360 gp
@@ -35,10 +35,10 @@ Spectators are hideous aberrations that float above the ground, fiercely staring
 
 The wearer of this item gains:
 
-- **[Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ray of Fear](../../spells/level-3/ray-of-fear.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Wounding Ray](../../spells/level-3/wounding-ray.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 112 Y: -249: Worn by the [Spectator](https://bg3.wiki/wiki/Spectator) located in the [Petrified Battlefield](https://bg3.wiki/wiki/Underdark#Petrified_Battlefield)
+- [Underdark](../../locations/underdark.md) X: 112 Y: -249: Worn by the [Spectator](../../creatures/spectator.md) located in the [Petrified Battlefield](../../locations/underdark.md)

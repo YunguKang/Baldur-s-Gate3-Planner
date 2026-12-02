@@ -19,16 +19,16 @@ uids:
 
 # Ring Mail Armour
 
-**Ring Mail Armour** is a common [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour).
+**Ring Mail Armour** is a common [Heavy Armour](armour.md).
 
 ## Properties
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Common
 - Weight: 17 kg (34 lb)
 - Price: 100 gp
@@ -38,11 +38,11 @@ uids:
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in [The Hollow](https://bg3.wiki/wiki/The_Hollow)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md) in [The Hollow](../../locations/the-hollow.md)
 
 ## Notes
 

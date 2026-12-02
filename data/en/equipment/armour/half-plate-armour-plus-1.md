@@ -21,7 +21,7 @@ uids:
 
 # Half Plate Armour +1
 
-**Half Plate Armour +1** is a uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Piercing damage.
+**Half Plate Armour +1** is a uncommon [Medium Armour](armour.md) that reduces Piercing damage.
 
 Heraldic runes are sewn into the padding of this armour, offering a gift of protection to whoever dons it.
 
@@ -29,10 +29,10 @@ Heraldic runes are sewn into the padding of this armour, offering a gift of prot
 
 16
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 12 kg (24 lb)
@@ -43,13 +43,13 @@ Heraldic runes are sewn into the padding of this armour, offering a gift of prot
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 # Variant
 
-**Half Plate Armour +1** is a uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Piercing damage.
+**Half Plate Armour +1** is a uncommon [Medium Armour](armour.md) that reduces Piercing damage.
 
 Heraldic runes are sewn into the padding of this armour, offering a gift of protection to whoever dons it.
 
@@ -57,10 +57,10 @@ Heraldic runes are sewn into the padding of this armour, offering a gift of prot
 
 16
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 12 kg (24 lb)
@@ -71,9 +71,9 @@ Heraldic runes are sewn into the padding of this armour, offering a gift of prot
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

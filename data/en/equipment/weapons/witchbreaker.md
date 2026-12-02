@@ -38,20 +38,20 @@ properties:
 
 # Witchbreaker
 
-Witchbreaker is an uncommon +1 [Battleaxe](https://bg3.wiki/wiki/Battleaxes) that grants [Advantage](https://bg3.wiki/wiki/Advantage) against [concentrating](https://bg3.wiki/wiki/Concentration) foes and has a unique weapon action, [Hush You!](https://bg3.wiki/wiki/Hush_You!_(Weapon_Action)).
+Witchbreaker is an uncommon +1 [Battleaxe](../other/battleaxes.md) that grants [Advantage](../../core-rules/advantage.md) against [concentrating](../../core-rules/concentration.md) foes and has a unique weapon action, [Hush You!](https://bg3.wiki/wiki/Hush_You!_(Weapon_Action)).
 
 Thou shalt not suffer a witch to... well, keep doing whatever she's doing. It's probably malefic, involving toads and... and things.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
+  - [Battleaxes](../other/battleaxes.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -62,30 +62,30 @@ Thou shalt not suffer a witch to... well, keep doing whatever she's doing. It's 
 
 **The holder of this item gains:**
 
-- **[Witchbreaker](https://bg3.wiki/wiki/Witchbreaker_(passive_feature))**: You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [concentrating](https://bg3.wiki/wiki/Concentration) creatures.
+- **[Witchbreaker](../../features/passive/witchbreaker-passive-feature.md)**: You gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against [concentrating](../../core-rules/concentration.md) creatures.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Hush You!](https://bg3.wiki/wiki/Hush_You!) (Action)**: Slash a target and possibly [Silence](https://bg3.wiki/wiki/Silenced_(Condition)) it. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hush You!](../../features/actions/hush-you.md) (Action)**: Slash a target and possibly [Silence](../../conditions/silenced.md) it. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 
-*Notes included from [Witchbreaker (passive feature)](https://bg3.wiki/wiki/Witchbreaker_(passive_feature)):*
+*Notes included from [Witchbreaker (passive feature)](../../features/passive/witchbreaker-passive-feature.md):*
 
 - Advantage is applied to all attacks against concentrating creatures while Witchbreaker is equipped, including spell attacks and attacks with an equipped ranged weapon.

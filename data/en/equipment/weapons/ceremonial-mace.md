@@ -36,19 +36,19 @@ properties:
 
 # Ceremonial Mace
 
-Ceremonial Mace is an uncommon, lightly enchanted (+1) [Mace](https://bg3.wiki/wiki/Mace). While functionally the same as a [Mace +1](https://bg3.wiki/wiki/Mace_%2B1), it can be used for solving the puzzle inside the Rosymorn Monastery chapel.
+Ceremonial Mace is an uncommon, lightly enchanted (+1) [Mace](mace.md). While functionally the same as a [Mace +1](mace-plus-1.md), it can be used for solving the puzzle inside the Rosymorn Monastery chapel.
 
 The leather handle of this mace smells badly of rotting blood.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 40 gp
@@ -56,14 +56,14 @@ The leather handle of this mace smells badly of rotting blood.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) X: 45 Y: 37: Carried by a random [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter) in the Firewine storage room
+- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 45 Y: 37: Carried by a random [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter) in the Firewine storage room
 
 ## Notes
 
-- This is part of the solution to the [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster%27s_Crest) puzzle in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+- This is part of the solution to the [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).

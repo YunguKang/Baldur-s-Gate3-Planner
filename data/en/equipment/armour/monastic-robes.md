@@ -21,7 +21,7 @@ uids:
 
 # Monastic Robes
 
-**Monastic Robes** are a common piece of [Clothing](https://bg3.wiki/wiki/Clothing).
+**Monastic Robes** are a common piece of [Clothing](clothing.md).
 
 This garment's pristine condition despite years of martial training speaks to a supremely disciplined owner.
 
@@ -29,9 +29,9 @@ This garment's pristine condition despite years of martial training speaks to a 
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -40,4 +40,4 @@ This garment's pristine condition despite years of martial training speaks to a 
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting clothing for [Monks](https://bg3.wiki/wiki/Monk)
+- [Nautiloid](../../locations/nautiloid.md): Starting clothing for [Monks](../../classes/monk.md)

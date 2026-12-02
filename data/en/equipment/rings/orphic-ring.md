@@ -18,13 +18,13 @@ uids:
 
 # Orphic Ring
 
-Orphic Ring is a very rare [ring](https://bg3.wiki/wiki/Rings) that grants its wearer the [Confusion](https://bg3.wiki/wiki/Confusion) (level 5) spell on a [long rest](https://bg3.wiki/wiki/Long_rest) cooldown.
+Orphic Ring is a very rare [ring](../other/rings.md) that grants its wearer the [Confusion](../../spells/level-4/confusion.md) (level 5) spell on a [long rest](../../core-rules/resting.md) cooldown.
 
 When light catches this ring at the right angle, it pulses with a dizzying, intoxicating glow befitting the jewellery of the Prince of the Comet.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 360 gp
@@ -34,8 +34,8 @@ When light catches this ring at the right angle, it pulses with a dizzying, into
 
 The wearer of this item gains:
 
-- **[Confusion](https://bg3.wiki/wiki/Confusion) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Confusion](../../spells/level-4/confusion.md) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: 53 Y: 3238: Worn by [Orpheus](https://bg3.wiki/wiki/Orpheus)
+- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: 53 Y: 3238: Worn by [Orpheus](../../creatures/orpheus.md)

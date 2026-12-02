@@ -39,20 +39,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **cannot be used by party members,** but can be accessed through normal gameplay. |
 |---|---|
 
-**Scythe of Myrkul** is a unique variant of the [Glaives](https://bg3.wiki/wiki/Glaives) family of weapons. It can only be wielded by the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul).
+**Scythe of Myrkul** is a unique variant of the [Glaives](../other/glaives.md) family of weapons. It can only be wielded by the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul).
 
 Simple but sharp. The shaft of this glaive is worn smooth with use.
 
 ## Properties
 
-- **Damage**: 2d12 (2~24) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d12 (2~24) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Glaives](https://bg3.wiki/wiki/Glaives)
+  - [Glaives](../other/glaives.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 65 gp
@@ -64,10 +64,10 @@ Simple but sharp. The shaft of this glaive is worn smooth with use.
 
 Only useable by the Apostle of Myrkul
 
-- **[Reaper's Scythe](https://bg3.wiki/wiki/Reaper%27s_Scythe):** Swing your weapon in a large arc that knocks targets back 3 m / 10 ft and deals an additional 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+- **[Reaper's Scythe](https://bg3.wiki/wiki/Reaper's_Scythe):** Swing your weapon in a large arc that knocks targets back 3 m / 10 ft and deals an additional 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Notes
 
 - This item is used by the the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) and cannot be acquired under normal gameplay conditions.
-- An [Oathbreaker Paladin](https://bg3.wiki/wiki/Oathbreaker) levelled up to level 12 (e.g., by using mods, cheats, or – possibly – [meticulous XP management](https://bg3.wiki/wiki/Guide:Reaching_Level_12_in_Act_II)[*verify*]) before facing the apostle, can use [Control Undead](https://bg3.wiki/wiki/Control_Undead) on [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). Level 12 is salient here because Control Undead requires the target's level be under the user's level, and Ketheric is level 11.[*verify*] Killing him while under this condition causes him to drop the scythe. However doing this severely hampers the party and also softlocks the game under most circumstances, as Ketheric's body does not appear, and his [Netherstone](https://bg3.wiki/wiki/Ketheric%27s_Netherstone) cannot be obtained. This also likely results in the party being unable to leave the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
-  - However, if Ketheric is killed using the method listed above, a party member can ring the [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell) and insult [Dolly Dolly Dolly](https://bg3.wiki/wiki/Dolly_Dolly_Dolly), prompting her to polymorph them; in turn circumventing the restriction on fast traveling out of the colony.[*verify*]
+- An [Oathbreaker Paladin](../../classes/subclasses/oathbreaker.md) levelled up to level 12 (e.g., by using mods, cheats, or – possibly – [meticulous XP management](https://bg3.wiki/wiki/Guide:Reaching_Level_12_in_Act_II)[*verify*]) before facing the apostle, can use [Control Undead](../../features/actions/control-undead.md) on [Ketheric Thorm](../../creatures/ketheric-thorm.md). Level 12 is salient here because Control Undead requires the target's level be under the user's level, and Ketheric is level 11.[*verify*] Killing him while under this condition causes him to drop the scythe. However doing this severely hampers the party and also softlocks the game under most circumstances, as Ketheric's body does not appear, and his [Netherstone](https://bg3.wiki/wiki/Ketheric's_Netherstone) cannot be obtained. This also likely results in the party being unable to leave the [Mind Flayer Colony](../../locations/mind-flayer-colony.md).
+  - However, if Ketheric is killed using the method listed above, a party member can ring the [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell) and insult [Dolly Dolly Dolly](../../creatures/dolly-dolly-dolly.md), prompting her to polymorph them; in turn circumventing the restriction on fast traveling out of the colony.[*verify*]

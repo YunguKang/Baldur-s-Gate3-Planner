@@ -37,21 +37,21 @@ properties:
 
 # Slicing Shortsword
 
-The Slicing Shortsword is a rare +1 [shortsword](https://bg3.wiki/wiki/Shortswords) that inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) when the wielder attacks with advantage.
+The Slicing Shortsword is a rare +1 [shortsword](../other/shortswords.md) that inflicts [Bleeding](../../conditions/bleeding.md) when the wielder attacks with advantage.
 
 So sharp you can cut yourself just talking about it.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 190 gp
@@ -61,22 +61,22 @@ So sharp you can cut yourself just talking about it.
 
 **The holder of this item gains:**
 
-- **[Deepflesh Slice](https://bg3.wiki/wiki/Deepflesh_Slice)**: When the wielder attacks with [Advantage](https://bg3.wiki/wiki/Advantage), the attack inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)).
+- **[Deepflesh Slice](../../features/passive/deepflesh-slice.md)**: When the wielder attacks with [Advantage](../../core-rules/advantage.md), the attack inflicts [Bleeding](../../conditions/bleeding.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
 
 ## Notes
 
-*Notes included from [Deepflesh Slice](https://bg3.wiki/wiki/Deepflesh_Slice):*
+*Notes included from [Deepflesh Slice](../../features/passive/deepflesh-slice.md):*
 
 - The condition is only applied to attacks made with a weapon that has Deepflesh Slice.

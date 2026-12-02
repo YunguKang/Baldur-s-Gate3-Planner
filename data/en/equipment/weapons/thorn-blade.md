@@ -40,20 +40,20 @@ properties:
 
 # Thorn Blade
 
-Thorn Blade is a rare, lightly enchanted (+1) [Scimitar](https://bg3.wiki/wiki/Scimitars) that deals 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage with melee weapons attacks while [Concentrating](https://bg3.wiki/wiki/Concentration) and grants the ability to cast [Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)).
+Thorn Blade is a rare, lightly enchanted (+1) [Scimitar](../other/scimitars.md) that deals 1d4 [Poison](../../core-rules/damage-types/poison.md) damage with melee weapons attacks while [Concentrating](../../core-rules/concentration.md) and grants the ability to cast [Ensnaring Strike (Melee)](../../spells/level-1/ensnaring-strike-melee.md).
 
 This Blade is sharp and slender as a serpent's fang - and just as likely to inflict a hideous sting.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 190 gp
@@ -63,26 +63,26 @@ This Blade is sharp and slender as a serpent's fang - and just as likely to infl
 
 **The holder of this item gains:**
 
-- **[Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)) (Action + Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ensnaring Strike (Melee)](../../spells/level-1/ensnaring-strike-melee.md) (Action + Bonus Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Poisonous Synergy](https://bg3.wiki/wiki/Poisonous_Synergy)**: While [concentrating](https://bg3.wiki/wiki/Concentration), your melee weapon attacks deal an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison).
+- **[Poisonous Synergy](../../features/passive/poisonous-synergy.md)**: While [concentrating](../../core-rules/concentration.md), your melee weapon attacks deal an additional 1d4 [Poison](../../core-rules/damage-types/poison.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md)
 
 ## Notes
 
 - Thorn Blade has a chance to reappear in Dammon's merchant stock whenever it resets, like non-unique equipment, and can be acquired multiple times.
-- If a character has two copies of Thorn Blade equipped, their damage bonus while concentrating stacks, resulting in additional 2d4 damage instead of 1d4. This behaviour only applies outside of [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+- If a character has two copies of Thorn Blade equipped, their damage bonus while concentrating stacks, resulting in additional 2d4 damage instead of 1d4. This behaviour only applies outside of [Honour mode](../../core-rules/difficulty.md).
 
 ## Bugs
 

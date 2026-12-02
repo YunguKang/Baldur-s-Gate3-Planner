@@ -18,13 +18,13 @@ uids:
 
 # Bicorne of the Sea Beast
 
-Bicorne of the Sea Beast is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+Bicorne of the Sea Beast is a common [Helmet](../other/headwear.md).
 
 A battered two-point hat that's seen the wear and tear of rebellion.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -32,7 +32,7 @@ A battered two-point hat that's seen the wear and tear of rebellion.
 
 ## Where to find
 
-- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the [Campsite](https://bg3.wiki/wiki/Campsite)
+- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](../../items/other/travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Notes
 

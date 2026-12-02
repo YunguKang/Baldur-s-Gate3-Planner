@@ -20,13 +20,13 @@ uids:
 
 # Vivacious Cloak
 
-Vivacious Cloak is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks) that grants the wearer 8 temporary [Hit Points](https://bg3.wiki/wiki/Hit_Points) when casting a spell in melee.
+Vivacious Cloak is an uncommon [Cloak](cloaks.md) that grants the wearer 8 temporary [Hit Points](../../core-rules/hit-points.md) when casting a spell in melee.
 
 The sheer mortal terror of the low-vitality spellcaster (who can be blown over by a wafted spoon) can be partially offset by cloaks like this one.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp
@@ -36,7 +36,7 @@ The sheer mortal terror of the low-vitality spellcaster (who can be blown over b
 
 The wearer of this item gains:
 
-- **[Arcane Vivaciousness](https://bg3.wiki/wiki/Arcane_Vivaciousness)**: You gain 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) after casting a [spell](https://bg3.wiki/wiki/Spells) while in melee.
+- **[Arcane Vivaciousness](../../features/passive/arcane-vivaciousness.md)**: You gain 8 [temporary hit points](../../core-rules/hit-points.md) after casting a [spell](../../spells/spells.md) while in melee.
 
 ## Where to find
 
@@ -44,7 +44,7 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Arcane Vivaciousness](https://bg3.wiki/wiki/Arcane_Vivaciousness):*
+*Notes included from [Arcane Vivaciousness](../../features/passive/arcane-vivaciousness.md):*
 
 - Spells with attack rolls or saving throws will trigger Arcane Vivaciousness if they miss/fail.
-- *In melee* means that the wearer must be in range of a melee enemy and under the [Threatened](https://bg3.wiki/wiki/Threatened_(condition)) condition. Enemies wielding ranged weapons do not impose this condition and thus do not trigger Arcane Vivaciousness.
+- *In melee* means that the wearer must be in range of a melee enemy and under the [Threatened](../../conditions/threatened.md) condition. Enemies wielding ranged weapons do not impose this condition and thus do not trigger Arcane Vivaciousness.

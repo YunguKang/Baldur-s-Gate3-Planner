@@ -21,7 +21,7 @@ uids:
 
 # Barkskin Armour
 
-Barkskin Armour is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that sets the user's [Armour Class](https://bg3.wiki/wiki/Armour_Class) to 16 and grants [Advantage](https://bg3.wiki/wiki/Advantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Barkskin Armour is a rare [Medium Armour](armour.md) that sets the user's [Armour Class](../../core-rules/armour-class.md) to 16 and grants [Advantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 The bark motifs in this armour are like the boles of oak trees in a wood where the acorns slept long and grew proud.
 
@@ -29,10 +29,10 @@ The bark motifs in this armour are like the boles of oak trees in a wood where t
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 5.4 kg (10.8 lb)
 - Price: 420 gp
@@ -43,22 +43,22 @@ The bark motifs in this armour are like the boles of oak trees in a wood where t
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Forest Aegis](https://bg3.wiki/wiki/Forest_Aegis)**: You are invested with the power of the meadows and woods of the land, and have the effect of [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)), increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) to 16.
+- **[Forest Aegis](../../features/passive/forest-aegis.md)**: You are invested with the power of the meadows and woods of the land, and have the effect of [Barkskin](../../conditions/barkskin-condition.md), increasing your [Armour Class](../../core-rules/armour-class.md) to 16.
 
 ## Condition: Barkskin
 
-**[Barkskin](https://bg3.wiki/wiki/Barkskin_(condition))**
+**[Barkskin](../../conditions/barkskin-condition.md)**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased to 16.
+- [Armour Class](../../core-rules/armour-class.md) increased to 16.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
 
 ## Notes
 
-*Notes included from [Forest Aegis](https://bg3.wiki/wiki/Forest_Aegis):*
+*Notes included from [Forest Aegis](../../features/passive/forest-aegis.md):*
 
-- [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)) from **Forest Aegis** does not remain active while in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
+- [Barkskin](../../conditions/barkskin-condition.md) from **Forest Aegis** does not remain active while in [Wild Shape](../../features/actions/wild-shape.md).

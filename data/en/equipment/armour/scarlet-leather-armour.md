@@ -19,7 +19,7 @@ uids:
 
 # Scarlet Leather Armour
 
-Scarlet Leather Armour is an uncommon [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that grants its wearer +1 to [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+Scarlet Leather Armour is an uncommon [Light Armour](armour.md) that grants its wearer +1 to [Stealth](../../core-rules/skills/stealth.md) checks.
 
 This well-tailored leather tunic is reinforced by geometric quilting.
 
@@ -27,10 +27,10 @@ This well-tailored leather tunic is reinforced by geometric quilting.
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 4.5 kg (9 lb)
 - Price: 160 gp
@@ -40,13 +40,13 @@ This well-tailored leather tunic is reinforced by geometric quilting.
 
 The wearer of this item gains:
 
-- **[Stealthy](https://bg3.wiki/wiki/Stealthy)**: Gain a +1 bonus to [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+- **[Stealthy](../../features/passive/stealthy.md)**: Gain a +1 bonus to [Stealth Checks](../../core-rules/skills/stealth.md).
 
 ## Where to find
 
-- [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) X: 20 Y: -34: Worn by [Dolor](https://bg3.wiki/wiki/Dolor) the assassin
-- [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) X: -14 Y: 75: In the Shabby Wardobe in the secret room of the attic
+- [Highberry's Home](../../locations/highberrys-home.md) X: 20 Y: -34: Worn by [Dolor](../../creatures/dolor.md) the assassin
+- [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse) X: -14 Y: 75: In the Shabby Wardobe in the secret room of the attic
 
 ## Notes
 
-- If Dolor is not killed at Highberry's Home, he can later be found at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique).
+- If Dolor is not killed at Highberry's Home, he can later be found at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique).

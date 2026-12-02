@@ -26,7 +26,7 @@ uids:
 
 # Shadeclinger Armour
 
-Shadeclinger Armour is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) while Obscured.
+Shadeclinger Armour is a rare [Light Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) while Obscured.
 
 Glutted with lone wolves and well-meaning scallywags, the [Harpers](https://bg3.wiki/wiki/Harpers) are not averse to shadows - quite the contrary. For many such individuals, being swallowed in the dark throat of the night is the only method they know or care to know.
 
@@ -34,10 +34,10 @@ Glutted with lone wolves and well-meaning scallywags, the [Harpers](https://bg3.
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Weight: 4.5 kg (9 lb)
 - Price: 130 gp
@@ -51,13 +51,13 @@ Glutted with lone wolves and well-meaning scallywags, the [Harpers](https://bg3.
 
 The wearer of this item gains:
 
-- [Stealth](https://bg3.wiki/wiki/Stealth) +1
+- [Stealth](../../core-rules/skills/stealth.md) +1
 
-- **[Shadeclinger](https://bg3.wiki/wiki/Shadeclinger)**: While [obscured](https://bg3.wiki/wiki/Obscured), the wearer has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shadeclinger](../../features/passive/shadeclinger.md)**: While [obscured](../../core-rules/obscurity.md), the wearer has [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) [waypoint](https://bg3.wiki/wiki/Waypoint)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Waypoint)
 
 ## Bugs
 

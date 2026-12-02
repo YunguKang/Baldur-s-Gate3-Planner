@@ -29,7 +29,7 @@ properties:
 
 # Enraging Heart Garb
 
-The Enraging Heart Garb is a rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) while the wearer is [Raging](https://bg3.wiki/wiki/Rage). It also increases Constitution by 2.
+The Enraging Heart Garb is a rare piece of [Clothing](clothing.md) that grants [Wrath](../../conditions/wrath.md) while the wearer is [Raging](../../features/actions/rage.md). It also increases Constitution by 2.
 
 Created by a designer and an enchanter who were going through a messy divorce at the time. As such the armour is filled with passive-aggresive rage.
 
@@ -37,9 +37,9 @@ Created by a designer and an enchanter who were going through a messy divorce at
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -55,18 +55,18 @@ Created by a designer and an enchanter who were going through a messy divorce at
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) +2 (up to 20)
+- [Constitution](../../core-rules/abilities/constitution.md) +2 (up to 20)
 
-- **[Ruintamer Heart](https://bg3.wiki/wiki/Ruintamer_Heart)**: While [Raging](https://bg3.wiki/wiki/Rage_(condition)), the wearer generates 2 turns of [Wrath](https://bg3.wiki/wiki/Wrath_(condition)).*[[See: Bugs](https://bg3.wiki/wiki/Ruintamer_Heart#Bugs)]*
+- **[Ruintamer Heart](../../features/passive/ruintamer-heart.md)**: While [Raging](../../conditions/rage-condition.md), the wearer generates 2 turns of [Wrath](../../conditions/wrath.md).*[[See: Bugs](../../features/passive/ruintamer-heart.md)]*
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
 
 ## Bugs
 
 - Switching from camp clothing to default view briefly (about 4 frames) shows the character from the waist up with no clothing.
 
-*Bugs included from [Ruintamer Heart](https://bg3.wiki/wiki/Ruintamer_Heart):*
+*Bugs included from [Ruintamer Heart](../../features/passive/ruintamer-heart.md):*
 
 - Ruintamer Heart has no effect, and does not function in-game.

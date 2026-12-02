@@ -35,20 +35,20 @@ properties:
 
 # Battle-Worn Blade
 
-**Battle-Worn Blade** is a common variant of the [Longswords](https://bg3.wiki/wiki/Longswords) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Battle-Worn Blade** is a common variant of the [Longswords](../other/longswords.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 A fine but well-used sword. It seemed to have once belonged to a holy order, but the indication of rank and patron deity at the hilt have recently been filed down.
 
 ## Properties
 
-- **One-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 40 gp
@@ -56,14 +56,14 @@ A fine but well-used sword. It seemed to have once belonged to a holy order, but
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) X: -55 Y: 65: In [Zevlor's](https://bg3.wiki/wiki/Zevlor) [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest), which can be opened with [Zevlor's Key](https://bg3.wiki/wiki/Zevlor%27s_Key) or [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_Check)
+- [Secluded Chamber](../../locations/the-hollow.md) X: -55 Y: 65: In [Zevlor's](../../creatures/zevlor.md) [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest), which can be opened with [Zevlor's Key](https://bg3.wiki/wiki/Zevlor's_Key) or [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)

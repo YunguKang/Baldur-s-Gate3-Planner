@@ -21,7 +21,7 @@ uids:
 
 # Wooden Shield
 
-A **Wooden Shield** is a common [Shield](https://bg3.wiki/wiki/Shields).
+A **Wooden Shield** is a common [Shield](../other/shields-equipment.md).
 
 Despite the chips and dents, you can still make out the faded painting of a flower on the face of this shield.
 
@@ -29,10 +29,10 @@ Despite the chips and dents, you can still make out the faded painting of a flow
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -40,11 +40,11 @@ Despite the chips and dents, you can still make out the faded painting of a flow
 
 ## Where to find
 
-- Starting equipment for [Paladins](https://bg3.wiki/wiki/Paladin)
+- Starting equipment for [Paladins](../../classes/paladin.md)
 
 # Variant
 
-A **Wooden Shield** is a common [Shield](https://bg3.wiki/wiki/Shields).
+A **Wooden Shield** is a common [Shield](../other/shields-equipment.md).
 
 Blood splatters this shield - both inside and out.
 
@@ -52,10 +52,10 @@ Blood splatters this shield - both inside and out.
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -63,15 +63,15 @@ Blood splatters this shield - both inside and out.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -25 Y: 133: On the ground and against the walls of [Talli's](https://bg3.wiki/wiki/Talli) tent
+- [Last Light Inn](../../locations/last-light-inn.md) X: -25 Y: 133: On the ground and against the walls of [Talli's](https://bg3.wiki/wiki/Talli) tent
 
 ## Notes
 
-Prior to Patch #7 this shield could be found equipped by [Shadowheart](https://bg3.wiki/wiki/Shadowheart) following the crash of the Nautiloid in [Act One](https://bg3.wiki/wiki/Act_One), if her original shield was taken from her in the [Prologue](https://bg3.wiki/wiki/Prologue) and not in her inventory.<br>Since Patch #7 Shadowheart will not be given this shield and instead will have nothing equipped if her shield is removed during the prologue.
+Prior to Patch #7 this shield could be found equipped by [Shadowheart](../../creatures/shadowheart.md) following the crash of the Nautiloid in [Act One](../../quests/acts/act-one.md), if her original shield was taken from her in the [Prologue](../../quests/escape-the-nautiloid.md) and not in her inventory.<br>Since Patch #7 Shadowheart will not be given this shield and instead will have nothing equipped if her shield is removed during the prologue.
 
 # Variant
 
-A **Wooden Shield** is a common [Shield](https://bg3.wiki/wiki/Shields).
+A **Wooden Shield** is a common [Shield](../other/shields-equipment.md).
 
 Blood splatters this shield - both inside and out.
 
@@ -79,10 +79,10 @@ Blood splatters this shield - both inside and out.
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -90,4 +90,4 @@ Blood splatters this shield - both inside and out.
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge): Carried by some Duergar
+- [Grymforge](../../locations/grymforge.md): Carried by some Duergar

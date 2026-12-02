@@ -41,21 +41,21 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Dagger of Shar** is an uncommon variant of the [Daggers](https://bg3.wiki/wiki/Daggers) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Dagger of Shar** is an uncommon variant of the [Daggers](../other/daggers.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 This dagger's handle is smooth and light, its jagged blade sharpened into a thin, cruel edge.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d6 (1~6) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d6 (1~6) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 270 gp
@@ -65,34 +65,34 @@ This dagger's handle is smooth and light, its jagged blade sharpened into a thin
 
 **The holder of this item gains:**
 
-- **[Grip of Shadows](https://bg3.wiki/wiki/Grip_of_Shadows)**: Deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if the target is not standing in sunlight.
+- **[Grip of Shadows](https://bg3.wiki/wiki/Grip_of_Shadows)**: Deals an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if the target is not standing in sunlight.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Edge of Darkness](https://bg3.wiki/wiki/Edge_of_Darkness) (Action)**: Create a cloud of Darkness while you attack.*[[See Notes](https://bg3.wiki/wiki/Edge_of_Darkness#Notes)]* (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Edge of Darkness](../../features/actions/edge-of-darkness.md) (Action)**: Create a cloud of Darkness while you attack.*[[See Notes](../../features/actions/edge-of-darkness.md)]* (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Wielded by [Shadowheart](https://bg3.wiki/wiki/Shadowheart) during her camp night confrontation with [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+- Wielded by [Shadowheart](../../creatures/shadowheart.md) during her camp night confrontation with [Lae'zel](../../creatures/laezel.md)
 
 ## Notes
 
-*Notes included from [Edge of Darkness](https://bg3.wiki/wiki/Edge_of_Darkness):*
+*Notes included from [Edge of Darkness](../../features/actions/edge-of-darkness.md):*
 
 - This action is actually an AoE attack. After striking the main target, an additional attack is made against *every* creature and object within the 3 m (10 ft) cloud radius around that target, including allies.
-- On-hit reactions such as [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) can be applied to each creature hit by this action (at the cost of multiple spell slots, in the case of Divine Smite).
+- On-hit reactions such as [Divine Smite](../../features/actions/divine-smite.md) can be applied to each creature hit by this action (at the cost of multiple spell slots, in the case of Divine Smite).
 
 ## Bugs
 
-*Bugs included from [Edge of Darkness](https://bg3.wiki/wiki/Edge_of_Darkness):*
+*Bugs included from [Edge of Darkness](../../features/actions/edge-of-darkness.md):*
 
 - The in-game tooltip for this action is inaccurate and missing key information about it being an AoE attack.
-- The tooltip claims there is an associated [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), but this is not true.
+- The tooltip claims there is an associated [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), but this is not true.

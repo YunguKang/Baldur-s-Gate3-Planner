@@ -40,21 +40,21 @@ properties:
 
 # Hammer of the Just
 
-Hammer of the Just is a rare +2 [Warhammer](https://bg3.wiki/wiki/Warhammers) which allows the wielder to cast [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) and deals additional Radiant damage. It also deals additional Bludgeoning damage to Fiends and Undead.
+Hammer of the Just is a rare +2 [Warhammer](../other/warhammers.md) which allows the wielder to cast [Detect Thoughts](../../spells/level-2/detect-thoughts.md) and deals additional Radiant damage. It also deals additional Bludgeoning damage to Fiends and Undead.
 
 Tyr is often known as the Maimed God - a descriptor he shares with most victims of this heavy warhammer.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d4 (1~4) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d4 (1~4) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 310 gp
@@ -64,36 +64,36 @@ Tyr is often known as the Maimed God - a descriptor he shares with most victims 
 
 **The holder of this item gains:**
 
-- **[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Detect Thoughts](../../spells/level-2/detect-thoughts.md) (Action)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Slay the Wicked](https://bg3.wiki/wiki/Slay_the_Wicked_(Bludgeoning))**: This weapon deals an additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead).
+- **[Slay the Wicked](../../features/passive/slay-the-wicked-bludgeoning.md)**: This weapon deals an additional 1d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage against [Fiends](../../races/fiend.md) and [Undead](../../races/undead.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) X: 796 Y: 1159: In the *Offerings to Tyr* chest in the basement
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) X: 796 Y: 1159: In the *Offerings to Tyr* chest in the basement
 
 ## Notes
 
-- The basement of the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) can be reached by entering the secret hatch in the corner of the tabernacle.
-- Looting any of the items from the offering chests curses the player with [Castigated By Divinity](https://bg3.wiki/wiki/Castigated_By_Divinity).
+- The basement of the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) can be reached by entering the secret hatch in the corner of the tabernacle.
+- Looting any of the items from the offering chests curses the player with [Castigated By Divinity](../../conditions/castigated-by-divinity.md).
 
-*Notes included from [Slay the Wicked (Bludgeoning)](https://bg3.wiki/wiki/Slay_the_Wicked_(Bludgeoning)):*
+*Notes included from [Slay the Wicked (Bludgeoning)](../../features/passive/slay-the-wicked-bludgeoning.md):*
 
 - Slay the Wicked is applied to all melee weapons while having the source weapon equipped.
-- Slay the Wicked can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single melee weapon attack.
+- Slay the Wicked can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single melee weapon attack.
 
 ## Bugs
 
-*Bugs included from [Slay the Wicked (Bludgeoning)](https://bg3.wiki/wiki/Slay_the_Wicked_(Bludgeoning)):*
+*Bugs included from [Slay the Wicked (Bludgeoning)](../../features/passive/slay-the-wicked-bludgeoning.md):*
 
 - Due to the way the bonus damage is applied to attacks against Fiends and Undead, the bonus damage can never critically hit even if the attack itself does.

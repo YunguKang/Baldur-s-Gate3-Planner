@@ -39,23 +39,23 @@ properties:
 
 # Selûne's Spear of Night
 
-> Not to be confused with [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night) and [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+> Not to be confused with [Spear of Night](spear-of-night.md) and [Shar's Spear of Evening](shars-spear-of-evening.md)
 
-Selûne's Spear of Night is a legendary +3 [Spear](https://bg3.wiki/wiki/Spears) which allows the wielder to cast [Moonbeam](https://bg3.wiki/wiki/Moonbeam) and grants [Darkvision](https://bg3.wiki/wiki/Darkvision) as well as [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and [Perception](https://bg3.wiki/wiki/Perception) Checks.
+Selûne's Spear of Night is a legendary +3 [Spear](../other/spears.md) which allows the wielder to cast [Moonbeam](../../spells/level-2/moonbeam.md) and grants [Darkvision](../../features/passive/darkvision.md) as well as [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) and [Perception](../../core-rules/skills/perception.md) Checks.
 
-'One of the goddess [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) titles, Moonmaiden, has often been debated among the ecclesiastical. Common symbology certainly rejects the assumption of virginity. More to the point, 'maiden' itself carries some dusty connotations. How about Lunar Lady? Keeps the alliteration, too' - Margaery Henderplum
+'One of the goddess [Selûne's](../../creatures/selune.md) titles, Moonmaiden, has often been debated among the ecclesiastical. Common symbology certainly rejects the assumption of virginity. More to the point, 'maiden' itself carries some dusty connotations. How about Lunar Lady? Keeps the alliteration, too' - Margaery Henderplum
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 3 (4~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 + 3 (4~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 + 3 (4~9) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 + 3 (4~11) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Spears](https://bg3.wiki/wiki/Spears)
+  - [Spears](../other/spears.md)
   - Rarity: Legendary
   - Enchantment: **+ 3**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 640 gp
@@ -65,45 +65,45 @@ Selûne's Spear of Night is a legendary +3 [Spear](https://bg3.wiki/wiki/Spears)
 
 **The holder of this item gains:**
 
-- **[Moonbeam](https://bg3.wiki/wiki/Moonbeam) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Moonbeam](../../spells/level-2/moonbeam.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Moonmote](https://bg3.wiki/wiki/Moonmote) (Action)**: Illuminate the area around you with wisps of moonish light that make movement difficult for enemies and bolster your allies' damage. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Moonmote](../../spells/level-0/moonmote.md) (Action)**: Illuminate the area around you with wisps of moonish light that make movement difficult for enemies and bolster your allies' damage. (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Selûne's Blessing](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Blessing_(passive_feature))**: You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Perception](https://bg3.wiki/wiki/Perception) Checks.
+- **[Selûne's Blessing](../../features/passive/selunes-blessing-passive-feature.md)**: You gain [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) and [Perception](../../core-rules/skills/perception.md) Checks.
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Given to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) by [Aylin](https://bg3.wiki/wiki/Aylin) at the [campsite](https://bg3.wiki/wiki/Campsite#Act_Two)
+- Given to [Shadowheart](../../creatures/shadowheart.md) by [Aylin](../../creatures/aylin.md) at the [campsite](../../locations/campsite.md)
 
 ## Notes
 
 - Steps for acquisition:
-  - Shadowheart must be present in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell); she leaves the party upon returning from the Shadowfell if they enter without her and becomes hostile if the party insist on entering the Shadowfell without the [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night) in the inventory of the active party.
+  - Shadowheart must be present in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell); she leaves the party upon returning from the Shadowfell if they enter without her and becomes hostile if the party insist on entering the Shadowfell without the [Spear of Night](spear-of-night.md) in the inventory of the active party.
   - Aylin must survive [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar).
-  - The player character must speak with Aylin in camp after [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.
+  - The player character must speak with Aylin in camp after [Ketheric](../../creatures/ketheric-thorm.md) is defeated.
 
-*Notes included from [Darkvision](https://bg3.wiki/wiki/Darkvision):*
+*Notes included from [Darkvision](../../features/passive/darkvision.md):*
 
 - The actual distance of Darkvision often depends on the creature that has this feature. The values above are the default for playable races.
-- When a [hiding](https://bg3.wiki/wiki/Hide) creature enters the line of sight of a creature with darkvision, and is within the range of darkvision:
-  - Being [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured_(condition)) counts as being under [Clear Area](https://bg3.wiki/wiki/Clear_Area) instead.
-  - Being [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured_(condition)) counts as being [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured_(condition)) instead.
-- The same applies to [Superior Darkvision](https://bg3.wiki/wiki/Superior_Darkvision), just with a longer range.
-- Also granted by [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok%27s_Horned_Helmet) and [Sunwalker's Gift](https://bg3.wiki/wiki/Sunwalker%27s_Gift).
-- More information on Darkvision mechanics and its potential combat implications can be found [here](https://bg3.wiki/wiki/Darkvision_Mechanics).
+- When a [hiding](../../features/actions/hide.md) creature enters the line of sight of a creature with darkvision, and is within the range of darkvision:
+  - Being [Lightly Obscured](../../conditions/lightly-obscured.md) counts as being under [Clear Area](../../conditions/clear-area.md) instead.
+  - Being [Heavily Obscured](../../conditions/heavily-obscured.md) counts as being [Lightly Obscured](../../conditions/lightly-obscured.md) instead.
+- The same applies to [Superior Darkvision](../../features/passive/superior-darkvision.md), just with a longer range.
+- Also granted by [Sarevok's Horned Helmet](../headwear/sarevoks-horned-helmet.md) and [Sunwalker's Gift](../rings/sunwalkers-gift.md).
+- More information on Darkvision mechanics and its potential combat implications can be found [here](../../core-rules/darkvision-mechanics.md).
 
 ## Bugs
 
-*Bugs included from [Darkvision](https://bg3.wiki/wiki/Darkvision):*
+*Bugs included from [Darkvision](../../features/passive/darkvision.md):*
 
-- Normally, a creature gains [Advantage](https://bg3.wiki/wiki/Advantage) when making a ranged attack from within magical [Darkness](https://bg3.wiki/wiki/Darkness), assuming it can do so via a feature such as [Devil's Sight](https://bg3.wiki/wiki/Devil%27s_Sight) that grants vision in magical darkness. However, if the target of the attack has Darkvision, and the attacker is within the target's Darkvision range, then the attacker gains no advantage. This is despite the fact that Darkvision does not grant vision in magical darkness.
+- Normally, a creature gains [Advantage](../../core-rules/advantage.md) when making a ranged attack from within magical [Darkness](../../spells/level-2/darkness.md), assuming it can do so via a feature such as [Devil's Sight](../../features/passive/devils-sight.md) that grants vision in magical darkness. However, if the target of the attack has Darkvision, and the attacker is within the target's Darkvision range, then the attacker gains no advantage. This is despite the fact that Darkvision does not grant vision in magical darkness.

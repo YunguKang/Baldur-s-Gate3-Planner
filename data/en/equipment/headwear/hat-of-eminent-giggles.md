@@ -18,13 +18,13 @@ uids:
 
 # Hat of Eminent Giggles
 
-**Hat Of Eminent Giggles** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Hat Of Eminent Giggles** is a common Non-Armour [Headwear](../other/headwear.md).
 
 'What do you get when you cross a fiend with a rogue? A thiefling' - nameless comedian moments before his (perhaps timely) murder.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp
@@ -32,6 +32,6 @@ uids:
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: On a shelf in the Infiltration Training room
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -32 Y: -51: Looted from a traveller's chest
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) X: -162 Y: -26: On a shelf
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -32 Y: -51: Looted from a traveller's chest
+- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -162 Y: -26: On a shelf

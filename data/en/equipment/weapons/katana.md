@@ -36,20 +36,20 @@ properties:
 
 # Katana
 
-**Katana** is an uncommon, lightly enchanted (+1) variant of the [Longswords](https://bg3.wiki/wiki/Longswords) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Katana** is an uncommon, lightly enchanted (+1) variant of the [Longswords](../other/longswords.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 The hilt of this slender sword is wrapped with soft, black silk — the dark colour hiding any possible stains.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 55 gp
@@ -57,19 +57,19 @@ The hilt of this slender sword is wrapped with soft, black silk — the dark col
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar) X: -2343 Y: 811: Lying on a table in the basement of [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar)
+- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar) X: -2343 Y: 811: Lying on a table in the basement of [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar)
 
 ## Notes
 
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar) can be accessed through a hatch.
-- Another Katana can be found on a shelf behind [Akabi](https://bg3.wiki/wiki/Akabi) in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days), but this one is not interactable.
+- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar) can be accessed through a hatch.
+- Another Katana can be found on a shelf behind [Akabi](https://bg3.wiki/wiki/Akabi) in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md), but this one is not interactable.

@@ -39,21 +39,21 @@ properties:
 
 # Wulbren's Hammer
 
-Wulbren's Hammer is an uncommon +1 [Light Hammer](https://bg3.wiki/wiki/Light_Hammers) that deals an extra 2d4 Force damage on each hit against constructs and world objects.
+Wulbren's Hammer is an uncommon +1 [Light Hammer](../other/light-hammers.md) that deals an extra 2d4 Force damage on each hit against constructs and world objects.
 
 "Constructs and objects melt beneath this hefty blunt tool when wielded by a sharp mind."
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 + 1 (2~5) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)
+  - [Light Hammers](../other/light-hammers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp
@@ -63,18 +63,18 @@ Wulbren's Hammer is an uncommon +1 [Light Hammer](https://bg3.wiki/wiki/Light_Ha
 
 **The holder of this item gains:**
 
-- 2d4 [Force](https://bg3.wiki/wiki/Force) damage against items and world objects (unlisted).
+- 2d4 [Force](../../core-rules/damage-types/force.md) damage against items and world objects (unlisted).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 575 Y: -647: On a table up the ladder in [the Warden's](https://bg3.wiki/wiki/The_Warden) room
+- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 575 Y: -647: On a table up the ladder in [the Warden's](../../creatures/the-warden.md) room
 
 ## Notes
 
-- This weapon can be given to [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle) as part of [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren), in which case he recognizes it and rejoices at getting it back.
+- This weapon can be given to [Wulbren Bongle](../../creatures/wulbren-bongle.md) as part of [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren), in which case he recognizes it and rejoices at getting it back.

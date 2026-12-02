@@ -21,7 +21,7 @@ uids:
 
 # Hedge Wanderer Armour
 
-The Hedge Wanderer Armour is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that provides a small boost to [Dexterity](https://bg3.wiki/wiki/Dexterity) related rolls and towards [Nature](https://bg3.wiki/wiki/Nature) [Skill Checks](https://bg3.wiki/wiki/Ability_Check).
+The Hedge Wanderer Armour is an uncommon [Medium Armour](armour.md) that provides a small boost to [Dexterity](../../core-rules/abilities/dexterity.md) related rolls and towards [Nature](../../core-rules/skills/nature.md) [Skill Checks](../../core-rules/abilities.md).
 
 This simple cured goat hide was enchanted by a travelling druid. A goatherd once helped her negotiate a strange maze of hedges, so she blessed all his goats in thanks.
 
@@ -29,10 +29,10 @@ This simple cured goat hide was enchanted by a travelling druid. A goatherd once
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 5.4 kg (10.8 lb)
 - Price: 130 gp
@@ -43,18 +43,18 @@ This simple cured goat hide was enchanted by a travelling druid. A goatherd once
 
 The wearer of this item gains:
 
-- [Nature](https://bg3.wiki/wiki/Nature) +1.
+- [Nature](../../core-rules/skills/nature.md) +1.
 
-- **[Balance](https://bg3.wiki/wiki/Balance)**: Gain a +1 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- **[Balance](../../features/passive/balance.md)**: Gain a +1 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md)
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
 
 ## Notes
 
-- Essentially a superior variant of [Hide Armour +1](https://bg3.wiki/wiki/Hide_Armour_%2B1), being visually identical and having all the same features plus the Nature skill bonus.
+- Essentially a superior variant of [Hide Armour +1](hide-armour-plus-1.md), being visually identical and having all the same features plus the Nature skill bonus.
 
-*Notes included from [Balance](https://bg3.wiki/wiki/Balance):*
+*Notes included from [Balance](../../features/passive/balance.md):*
 
 - The bonus to Dexterity ability checks from **Balance** does not appear on the character but is correctly added when rolled.

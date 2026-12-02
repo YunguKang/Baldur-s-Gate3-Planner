@@ -20,12 +20,12 @@ uids:
 
 # Nightsinger's Half-Plate
 
-> Not to be confused with [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare))
+> Not to be confused with [Dark Justiciar Half-Plate (Rare)](dark-justiciar-half-plate-rare.md)
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Nightsinger's Half-Plate is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Piercing damage by 2.
+Nightsinger's Half-Plate is a rare [Medium Armour](armour.md) that reduces Piercing damage by 2.
 
 Shar's aspect winds its way through the patterns and pauldrons of this half plate, and any light cast nearby seems to almost quiver away from it, afraid. For even the light knows that the clank of this armour is swiftly followed by a Dark Justiciar's silent blade.
 
@@ -33,10 +33,10 @@ Shar's aspect winds its way through the patterns and pauldrons of this half plat
 
 17
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 12 kg (24 lb)
 - Price: 1100 gp
@@ -46,6 +46,6 @@ Shar's aspect winds its way through the patterns and pauldrons of this half plat
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-2))**: You take 2 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-2.md)**: You take 2 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.

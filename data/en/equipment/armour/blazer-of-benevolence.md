@@ -23,7 +23,7 @@ properties:
 
 # Blazer of Benevolence
 
-The Blazer of Benevolence is an uncommon [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that grants the wearer [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points) when they inspire an ally with [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+The Blazer of Benevolence is an uncommon [Light Armour](armour.md) that grants the wearer [Temporary Hit Points](../../core-rules/hit-points.md) when they inspire an ally with [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md).
 
 Even though the embroidered velvet won't help against a sharp blade, wearing it fills you with self-assuredness.
 
@@ -31,10 +31,10 @@ Even though the embroidered velvet won't help against a sharp blade, wearing it 
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -47,15 +47,15 @@ Even though the embroidered velvet won't help against a sharp blade, wearing it 
 
 The wearer of this item gains:
 
-- **[Remedial Rhymes](https://bg3.wiki/wiki/Remedial_Rhymes)**: When you inspire an ally using [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), you gain 4 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[Remedial Rhymes](../../features/passive/remedial-rhymes.md)**: When you inspire an ally using [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md), you gain 4 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Reward for rescuing [Volo](https://bg3.wiki/wiki/Volo) from the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during the quest [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)
+- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Reward for rescuing [Volo](../../creatures/volo.md) from the [Goblin Camp](../../locations/goblin-camp.md) during the quest [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)
 
 ## Notes
 
-*Notes included from [Remedial Rhymes](https://bg3.wiki/wiki/Remedial_Rhymes):*
+*Notes included from [Remedial Rhymes](../../features/passive/remedial-rhymes.md):*
 
-- **Remedial Rhymes** is only triggered by [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) or [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration).
-  - The [Improved Bardic Inspiration (class action)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) provided by [Alfira](https://bg3.wiki/wiki/Alfira) does not trigger the healing, nor does [College of Glamour's](https://bg3.wiki/wiki/College_of_Glamour) [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration).
+- **Remedial Rhymes** is only triggered by [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md) or [Combat Inspiration](../../features/actions/combat-inspiration.md).
+  - The [Improved Bardic Inspiration (class action)](../../features/actions/improved-bardic-inspiration-class-action.md) provided by [Alfira](../../creatures/alfira.md) does not trigger the healing, nor does [College of Glamour's](../../classes/subclasses/college-of-glamour.md) [Mantle of Inspiration](../../features/actions/mantle-of-inspiration.md).

@@ -40,19 +40,19 @@ properties:
 
 # Argument Solver
 
-Argument Solver is an uncommon +1 [Greatclub](https://bg3.wiki/wiki/Greatclubs) that grants the wielder the [Poison Mist](https://bg3.wiki/wiki/Poison_Mist) weapon action, which deals extra Poison damage and creates a poison cloud.
+Argument Solver is an uncommon +1 [Greatclub](../other/greatclubs.md) that grants the wielder the [Poison Mist](../../features/actions/poison-mist.md) weapon action, which deals extra Poison damage and creates a poison cloud.
 
 Few things solve a disagreement faster than displaying a greatclub. And this one reeks, too.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Greatclubs](https://bg3.wiki/wiki/Greatclubs)
+  - [Greatclubs](../other/greatclubs.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 4.5 kg (9 lb)
@@ -65,40 +65,40 @@ Few things solve a disagreement faster than displaying a greatclub. And this one
 
 *Main Hand Only*
 
-- **[Tenacity](https://bg3.wiki/wiki/Tenacity)**: When you miss a melee attack, you deal [Strength](https://bg3.wiki/wiki/Strength) [Modifier](https://bg3.wiki/wiki/Modifier) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage (minimum of 1) anyway.
+- **[Tenacity](../../features/passive/tenacity.md)**: When you miss a melee attack, you deal [Strength](../../core-rules/abilities/strength.md) [Modifier](../../core-rules/abilities.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage (minimum of 1) anyway.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Poison Mist](https://bg3.wiki/wiki/Poison_Mist) (Action)**: On a hit, deal extra [Poison](https://bg3.wiki/wiki/Poison) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) and surround the target in a [noxious cloud](https://bg3.wiki/wiki/Poison_Cloud) that possibly [Poisons](https://bg3.wiki/wiki/Poisoned_(Condition)) those within it. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Poison Mist](../../features/actions/poison-mist.md) (Action)**: On a hit, deal extra [Poison](../../core-rules/damage-types/poison.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md) and surround the target in a [noxious cloud](../../core-rules/surfaces/poison-cloud.md) that possibly [Poisons](../../conditions/poisoned.md) those within it. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -196 Y: -195: Carried by [Mig](https://bg3.wiki/wiki/Mig) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -196 Y: -195: Carried by [Mig](https://bg3.wiki/wiki/Mig) on the main floor
 
 ## Notes
 
-*Notes included from [Tenacity](https://bg3.wiki/wiki/Tenacity):*
+*Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring), [weapon coatings](https://bg3.wiki/wiki/Coatings), or any infusion from the [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
-*Notes included from [Poison Mist](https://bg3.wiki/wiki/Poison_Mist):*
+*Notes included from [Poison Mist](../../features/actions/poison-mist.md):*
 
-- Targets inside the [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud) created by Poison Mist roll their saving throws against your [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) rather than your [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
+- Targets inside the [Poison Cloud](../../core-rules/surfaces/poison-cloud.md) created by Poison Mist roll their saving throws against your [spell save DC](../../core-rules/dice-rolls.md) rather than your [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
 - This action is actually an AoE attack. After striking the main target, an additional attack is made against *every* creature and object within the 1.5 m (5 ft) cloud radius around that target, including allies. Additional poison clouds are then spawned for each creature and object struck this way.
 
 ## Bugs
 
-*Bugs included from [Tenacity](https://bg3.wiki/wiki/Tenacity):*
+*Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
 - As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

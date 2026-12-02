@@ -19,13 +19,13 @@ uids:
 
 # Gibus of the Worshipful Servant
 
-Gibus of the Worshipful Servant is a rare [Headwear](https://bg3.wiki/wiki/Headwear) which grants [Momentum](https://bg3.wiki/wiki/Momentum) equal to the wearer's [Charisma Modifier](https://bg3.wiki/wiki/Charisma) at the start of combat and [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) Saving Throws.
+Gibus of the Worshipful Servant is a rare [Headwear](../other/headwear.md) which grants [Momentum](../../conditions/momentum.md) equal to the wearer's [Charisma Modifier](../../core-rules/abilities/charisma.md) at the start of combat and [Advantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) Saving Throws.
 
 Corroded by Sceleritas' insouciant perversion, this little gibus hat was worn by the Butler before he sank throat-deep into Bhaal's clutches. Once, it was beyond besmirchment. Once, it was lovely.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 35 gp
@@ -35,31 +35,31 @@ Corroded by Sceleritas' insouciant perversion, this little gibus hat was worn by
 
 The wearer of this item gains:
 
-- **[Lickspittle's Alertness](https://bg3.wiki/wiki/Lickspittle%27s_Alertness)**: At the start of combat, the wearer gains [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) equal to their [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+- **[Lickspittle's Alertness](../../features/passive/lickspittles-alertness.md)**: At the start of combat, the wearer gains [Momentum](../../conditions/momentum.md) equal to their [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
-- **[Multitasking](https://bg3.wiki/wiki/Multitasking)**: You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Multitasking](../../features/passive/multitasking.md)**: You gain [Advantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## Where to find
 
-- [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) X: 56 Y: 1006: On [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) if the Dark Urge refuses [Bhaal's](https://bg3.wiki/wiki/Bhaal) gift after defeating [Orin](https://bg3.wiki/wiki/Orin)
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -38 Y: 17: Given by [Helsik](https://bg3.wiki/wiki/Helsik) to [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) upon first speaking with her (while not [disguised](https://bg3.wiki/wiki/Disguise_Self))
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -38 Y: 17: Sold by [Helsik](https://bg3.wiki/wiki/Helsik) if [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is played as [Origin](https://bg3.wiki/wiki/Origin), but has not yet spoken with her (while undisguised)
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -38 Y: 17: Lying on [Helsik's](https://bg3.wiki/wiki/Helsik) desk on the ground floor (if [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is not played as [Origin](https://bg3.wiki/wiki/Origin)) [*verify*]
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 56 Y: 1006: On [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) if the Dark Urge refuses [Bhaal's](../../creatures/bhaal.md) gift after defeating [Orin](../../creatures/orin.md)
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Given by [Helsik](../../creatures/helsik.md) to [The Dark Urge](../../creatures/the-dark-urge-origin.md) upon first speaking with her (while not [disguised](../../spells/level-1/disguise-self.md))
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) if [The Dark Urge](../../creatures/the-dark-urge-origin.md) is played as [Origin](../../character-creation/origins.md), but has not yet spoken with her (while undisguised)
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Lying on [Helsik's](../../creatures/helsik.md) desk on the ground floor (if [The Dark Urge](../../creatures/the-dark-urge-origin.md) is not played as [Origin](../../character-creation/origins.md)) [*verify*]
 
 ## Notes
 
 - This hat is not affected by most dyes, though [Deep Lilac Dye](https://bg3.wiki/wiki/Deep_Lilac_Dye) applies a golden tint or wash effect, with the default colour scheme still mostly visible through the tint.
 - A [Gibus](https://en.wikipedia.org/wiki/Opera_hat) is a collapsible top hat worn to the opera or other indoor venues.
-- If [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is wearing this hat when entering the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) comments on it, saying that he is honored but advising to take it off since it is *"the garb of a lowly servant."*
+- If [The Dark Urge](../../creatures/the-dark-urge-origin.md) is wearing this hat when entering the [Bhaal Temple](../../locations/bhaal-temple.md), [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) comments on it, saying that he is honored but advising to take it off since it is *"the garb of a lowly servant."*
 
-*Notes included from [Lickspittle's Alertness](https://bg3.wiki/wiki/Lickspittle%27s_Alertness):*
+*Notes included from [Lickspittle's Alertness](../../features/passive/lickspittles-alertness.md):*
 
 - Lickspittle's Alertness activates at the start of a combat round. If a character with this passive joins combat after the combat round has already begun, they do not receive this effect until the following round.

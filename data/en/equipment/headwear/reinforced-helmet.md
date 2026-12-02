@@ -18,14 +18,14 @@ uids:
 
 # Reinforced Helmet
 
-A **Reinforced Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Reinforced Helmet** is a common [Helmet](../other/headwear.md).
 
 Forged from an unfamiliar alloy. Uncommonly rugged.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -35,13 +35,13 @@ Forged from an unfamiliar alloy. Uncommonly rugged.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- In the swamp north of [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse), [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) at X: -4 Y: 277
+- In the swamp north of [Riverside Teahouse](../../locations/sunlit-wetlands.md), [Sunlit Wetlands](../../locations/sunlit-wetlands.md) at X: -4 Y: 277
 
 ## Notes
 
-- This helmet can be found next to the [Reinforced Greatsword](https://bg3.wiki/wiki/Reinforced_Greatsword).
-- Upon a successful perception roll, if [Karlach](https://bg3.wiki/wiki/Karlach) is in the party, she will say. "Nice sword. Jaunty hat. Karlach like."
+- This helmet can be found next to the [Reinforced Greatsword](../weapons/reinforced-greatsword.md).
+- Upon a successful perception roll, if [Karlach](../../creatures/karlach.md) is in the party, she will say. "Nice sword. Jaunty hat. Karlach like."

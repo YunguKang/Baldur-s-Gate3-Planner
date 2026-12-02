@@ -20,13 +20,13 @@ uids:
 
 # Wavemother's Cloak
 
-Wavemother's Cloak is a rare [Cloak](https://bg3.wiki/wiki/Cloaks) that grants its wearer [Water Layer Protection](https://bg3.wiki/wiki/Water_Layer_Protection_(condition)) every turn.
+Wavemother's Cloak is a rare [Cloak](cloaks.md) that grants its wearer [Water Layer Protection](../../conditions/water-layer-protection.md) every turn.
 
 Little jellyfish-shaped pockets line the inside of this cloak.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 190 gp
@@ -36,29 +36,29 @@ Little jellyfish-shaped pockets line the inside of this cloak.
 
 The wearer of this item gains:
 
-- **[Damp Aegis](https://bg3.wiki/wiki/Damp_Aegis)**: During Combat, once per turn, the cloak grants the wearer [Water Layer Protection](https://bg3.wiki/wiki/Water_Layer_Protection_(condition))*[[See: Bugs](https://bg3.wiki/wiki/Damp_Aegis#Bugs)]* until the wearer takes damage.
+- **[Damp Aegis](../../features/passive/damp-aegis.md)**: During Combat, once per turn, the cloak grants the wearer [Water Layer Protection](../../conditions/water-layer-protection.md)*[[See: Bugs](../../features/passive/damp-aegis.md)]* until the wearer takes damage.
 
 ## Condition: Water Layer Protection
 
-**[Water Layer Protection](https://bg3.wiki/wiki/Water_Layer_Protection)**
+**[Water Layer Protection](../../conditions/water-layer-protection.md)**
 
-- Prevented from [Burning](https://bg3.wiki/wiki/Burning).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +2
-- [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) +2
+- Prevented from [Burning](../../conditions/burning.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Armour Class](../../core-rules/armour-class.md) +2
+- [Saving Throw](../../core-rules/saving-throws.md) +2
 
 ## Where to find
 
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) X: -248 Y: -249: in an opulent chest behind [Allandra Grey's](https://bg3.wiki/wiki/Allandra_Grey) desk on the upper floor
+- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) X: -248 Y: -249: in an opulent chest behind [Allandra Grey's](../../creatures/allandra-grey.md) desk on the upper floor
 
 ## Notes
 
-*Notes included from [Damp Aegis](https://bg3.wiki/wiki/Damp_Aegis):*
+*Notes included from [Damp Aegis](../../features/passive/damp-aegis.md):*
 
 - This passive is merely a visual aid. It does not apply any conditions.
 
 ## Bugs
 
-*Bugs included from [Damp Aegis](https://bg3.wiki/wiki/Damp_Aegis):*
+*Bugs included from [Damp Aegis](../../features/passive/damp-aegis.md):*
 
-- The description on Water Layer Protection incorrectly uses the same description as [Wet](https://bg3.wiki/wiki/Wet_(condition)), despite the two conditions having different effects.
+- The description on Water Layer Protection incorrectly uses the same description as [Wet](../../conditions/wet.md), despite the two conditions having different effects.

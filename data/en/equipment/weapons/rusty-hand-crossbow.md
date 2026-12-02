@@ -39,20 +39,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Rusty Hand Crossbow** is a common variant of the [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows) family of weapons. It is a [martial ranged weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Rusty Hand Crossbow** is a common variant of the [Hand Crossbows](../other/hand-crossbows.md) family of weapons. It is a [martial ranged weapon](weapons.md) wielded in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 This adroit little crossbow is undone with rust.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
+  - [Hand Crossbows](../other/hand-crossbows.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 5 gp
@@ -60,8 +60,8 @@ This adroit little crossbow is undone with rust.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Mobile Shot](https://bg3.wiki/wiki/Mobile_Shot) (Bonus Action)**: After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mobile Shot](../../features/actions/mobile-shot.md) (Bonus Action)**: After using [Dash](../../features/actions/dash.md) or [Disengage](../../features/actions/disengage.md) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)

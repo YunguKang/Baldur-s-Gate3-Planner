@@ -21,13 +21,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Ilmater's Aid is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to deal additional force damage with non-cantrip spells when their health drops below half.
+Ilmater's Aid is an uncommon [Amulet](amulets.md) that allows the wearer to deal additional force damage with non-cantrip spells when their health drops below half.
 
 Named after the god of martyrs, this amulet seems to shine in the presence of the wearer's blood.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -37,12 +37,12 @@ Named after the god of martyrs, this amulet seems to shine in the presence of th
 
 The wearer of this item gains:
 
-- **[Strength in Suffering](https://bg3.wiki/wiki/Strength_in_Suffering)**: Non-[Cantrip](https://bg3.wiki/wiki/Cantrip) spells deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage when the wearer drops to half their hit points or lower.
+- **[Strength in Suffering](https://bg3.wiki/wiki/Strength_in_Suffering)**: Non-[Cantrip](../../spells/lists/list-of-cantrips.md) spells deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage when the wearer drops to half their hit points or lower.
 
 ## Where to find
 
-- In a gilded chest near [Polma](https://bg3.wiki/wiki/Polma) ([Early Access](https://bg3.wiki/wiki/Early_Access) only)
+- In a gilded chest near [Polma](https://bg3.wiki/wiki/Polma) ([Early Access](../../meta/early-access.md) only)
 
 ## Notes
 
-- Replaced by [Amulet of Misty Step](https://bg3.wiki/wiki/Amulet_of_Misty_Step) after release.
+- Replaced by [Amulet of Misty Step](amulet-of-misty-step.md) after release.

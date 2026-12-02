@@ -25,13 +25,13 @@ uids:
 
 # Stalker Gloves
 
-Stalker Gloves are a rare pair of [gloves](https://bg3.wiki/wiki/Handwear) which improve the wearer's [sneak attacks](https://bg3.wiki/wiki/Sneak_Attack) and [initiative](https://bg3.wiki/wiki/Initiative).
+Stalker Gloves are a rare pair of [gloves](../other/handwear.md) which improve the wearer's [sneak attacks](../../disambiguation/sneak-attack-disambiguation.md) and [initiative](../../core-rules/initiative.md).
 
 It's a difficult life being a modern rogue - everyone expects the surprise attack. These gloves assist in making sure that the surprisee doesn't live long enough to decide whether they were surprised.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 400 gp / 580 gpHHonour
@@ -41,17 +41,17 @@ It's a difficult life being a modern rogue - everyone expects the surprise attac
 
 The wearer of this item gains:
 
-- **[Seldom Caught Unawares](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1))**: You gain a +1 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
+- **[Seldom Caught Unawares](../../features/passive/seldom-caught-unawares-plus-1.md)**: You gain a +1 bonus to [Initiative rolls](../../core-rules/initiative.md).
 
-- **[Skullduggery Attack](https://bg3.wiki/wiki/Skullduggery_Attack)**: Your [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack) deals an additional 1d4 [Force](https://bg3.wiki/wiki/Force)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- **[Skullduggery Attack](https://bg3.wiki/wiki/Skullduggery_Attack)**: Your [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) deals an additional 1d4 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Where to find
 
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-- Though the [Initiative](https://bg3.wiki/wiki/Initiative) bonus helps any character, these gloves hold extra value for [Rogues](https://bg3.wiki/wiki/Rogue), as this is the only class with access to [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack).
+- Though the [Initiative](../../core-rules/initiative.md) bonus helps any character, these gloves hold extra value for [Rogues](../../classes/rogue.md), as this is the only class with access to [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md).
 - In Honour mode, the force damage is not treated as a DRS.
 
 ## Bugs

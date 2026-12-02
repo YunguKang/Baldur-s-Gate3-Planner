@@ -37,20 +37,20 @@ properties:
 
 # Staff of Interruption
 
-Staff of Interruption is a rare +2 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that allows the wielder to cast [Counterspell](https://bg3.wiki/wiki/Counterspell) at Level 5.
+Staff of Interruption is a rare +2 [Quarterstaff](../other/quarterstaves.md) that allows the wielder to cast [Counterspell](../../spells/level-3/counterspell.md) at Level 5.
 
 This staff hums with a disruptive arcane energy that drives nearby spellcasters to distraction
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 190 gp
@@ -60,18 +60,18 @@ This staff hums with a disruptive arcane energy that drives nearby spellcasters 
 
 **The holder of this item gains:**
 
-- **[Counterspell](https://bg3.wiki/wiki/Counterspell) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Counterspell](../../spells/level-3/counterspell.md) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: -55 Y: -1470: Rewarded by [Mayrina](https://bg3.wiki/wiki/Mayrina) after finishing the quest [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: -55 Y: -1470: Given by [Adrielle](https://bg3.wiki/wiki/Adrielle), if [Mayrina](https://bg3.wiki/wiki/Mayrina) is a captive of the Hag after accepting the quest to kill the Hag
+- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) at X: -55 Y: -1470: Rewarded by [Mayrina](https://bg3.wiki/wiki/Mayrina) after finishing the quest [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
+- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) at X: -55 Y: -1470: Given by [Adrielle](../../creatures/adrielle.md), if [Mayrina](https://bg3.wiki/wiki/Mayrina) is a captive of the Hag after accepting the quest to kill the Hag
 
 ## Bugs
 

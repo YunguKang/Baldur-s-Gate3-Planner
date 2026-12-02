@@ -23,13 +23,13 @@ properties:
 
 # Boots of Aid and Comfort
 
-Boots of Aid and Comfort are an uncommon pair of [Boots](https://bg3.wiki/wiki/Boots) that grant additional [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) to creatures healed by the wearer.
+Boots of Aid and Comfort are an uncommon pair of [Boots](../other/footwear.md) that grant additional [Temporary Hit Points](../../core-rules/hit-points.md) to creatures healed by the wearer.
 
 Sturdy and well-worn, these boots make a snug fit on any wearer.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,17 +42,17 @@ Sturdy and well-worn, these boots make a snug fit on any wearer.
 
 The wearer of this item gains:
 
-- **[The Comeback](https://bg3.wiki/wiki/The_Comeback)**: When the wearer heals a target, it gains an additional 3 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[The Comeback](../../features/passive/the-comeback.md)**: When the wearer heals a target, it gains an additional 3 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
 
 ## Notes
 
-*Notes included from [The Comeback](https://bg3.wiki/wiki/The_Comeback):*
+*Notes included from [The Comeback](../../features/passive/the-comeback.md):*
 
 - The target of the healing, not the healer, gets the temporary hit points from **The Comeback**.
-- Healing multiple creatures at the same time (e.g. via [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word)) will grant temporary hit points to all of them.
-- Taking a [Short Rest](https://bg3.wiki/wiki/Short_Rest) counts as healing oneself and grants the temporary hit points to the wearer, but not to other characters benefiting from the same short rest.
-- The temporary hit points will still be granted if the wearer directs a healing effect at a target that's already at full hit points. However, they will *not* be granted if the target can't be healed for some *other* reason, such as being under the effect of [Bone Chill](https://bg3.wiki/wiki/Bone_Chill).
+- Healing multiple creatures at the same time (e.g. via [Mass Healing Word](../../spells/level-3/mass-healing-word.md)) will grant temporary hit points to all of them.
+- Taking a [Short Rest](../../core-rules/resting.md) counts as healing oneself and grants the temporary hit points to the wearer, but not to other characters benefiting from the same short rest.
+- The temporary hit points will still be granted if the wearer directs a healing effect at a target that's already at full hit points. However, they will *not* be granted if the target can't be healed for some *other* reason, such as being under the effect of [Bone Chill](../../spells/level-0/bone-chill.md).

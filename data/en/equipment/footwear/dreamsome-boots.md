@@ -20,14 +20,14 @@ uids:
 
 # Dreamsome Boots
 
-**Dreamsome Boots** are a pair of [Boots](https://bg3.wiki/wiki/Footwear) worn by the guardian who appears in the player character's dreams.
+**Dreamsome Boots** are a pair of [Boots](../other/footwear.md) worn by the guardian who appears in the player character's dreams.
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -37,8 +37,8 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Where to find
 
-- Worn by [Dream Guardians](https://bg3.wiki/wiki/Dream_Guardian) in the final fight scenario
+- Worn by [Dream Guardians](../../creatures/dream-guardian.md) in the final fight scenario

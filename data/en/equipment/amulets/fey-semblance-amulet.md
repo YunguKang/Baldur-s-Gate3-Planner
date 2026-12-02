@@ -18,13 +18,13 @@ uids:
 
 # Fey Semblance Amulet
 
-Fey Semblance Amulet is a very rare [Amulet](https://bg3.wiki/wiki/Amulets) that gives the user advantage on all mental saving throws.
+Fey Semblance Amulet is a very rare [Amulet](amulets.md) that gives the user advantage on all mental saving throws.
 
 Originally the kidney stone of an archfey, this object has been, ahem, passed down through the centuries.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 210 gp
@@ -34,11 +34,11 @@ Originally the kidney stone of an archfey, this object has been, ahem, passed do
 
 The wearer of this item gains:
 
-- **[Semblance of Fey](https://bg3.wiki/wiki/Semblance_of_Fey)**: You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Semblance of Fey](../../features/passive/semblance-of-fey.md)**: You have [Advantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) X: -55 Y: -147: Reward from [Mayrina](https://bg3.wiki/wiki/Mayrina) for completing the quest [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
+- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) X: -55 Y: -147: Reward from [Mayrina](https://bg3.wiki/wiki/Mayrina) for completing the quest [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
 
 ## Notes
 

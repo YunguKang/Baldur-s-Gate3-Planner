@@ -20,13 +20,13 @@ uids:
 
 # Ring of Feywild Sparks
 
-Ring of Feywild Sparks is a very rare [Ring](https://bg3.wiki/wiki/Rings). It forces [Wild Magic Surges](https://bg3.wiki/wiki/Wild_Magic_(Sorcerer_Subclass)#_Controlled_Chaos) to always trigger while [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos) feature is active. It also grants a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Saving_Throw#The_Difficulty_Class_of_Saving_Throws).
+Ring of Feywild Sparks is a very rare [Ring](../other/rings.md). It forces [Wild Magic Surges](https://bg3.wiki/wiki/Wild_Magic_(Sorcerer_Subclass)#_Controlled_Chaos) to always trigger while [Tides of Chaos](../../features/passive/tides-of-chaos.md) feature is active. It also grants a +1 bonus to [Spell Save DC](../../core-rules/saving-throws.md).
 
 This otherwise unassuming ring ties a spellcaster indelibly to the sporadic arcana of the Faerie realm.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 140 gp
@@ -36,14 +36,14 @@ This otherwise unassuming ring ties a spellcaster indelibly to the sporadic arca
 
 The wearer of this item gains:
 
-- You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).*[See: Bugs]*
+- You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).*[See: Bugs]*
 
-- **[Feywild Sparks](https://bg3.wiki/wiki/Feywild_Sparks)**: While your sorcerous [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos) feature is active, you will always trigger [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) when casting spells.
+- **[Feywild Sparks](../../features/passive/feywild-sparks.md)**: While your sorcerous [Tides of Chaos](../../features/passive/tides-of-chaos.md) feature is active, you will always trigger [Wild Magic](../../features/passive/wild-magic-passive-feature.md) when casting spells.
 
 ## Where to find
 
-- [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) X: -2329 Y: -95: Carried by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) X: -2329 Y: -95: Carried by [Auntie Ethel](../../creatures/auntie-ethel.md)
 
 ## Bugs
 
-- The bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) is not indicated by the in-game tooltip.
+- The bonus to [Spell Save DC](../../core-rules/dice-rolls.md) is not indicated by the in-game tooltip.

@@ -20,13 +20,13 @@ uids:
 
 # Evasive Shoes
 
-The **Evasive Shoes** are a rare pair of [Boots](https://bg3.wiki/wiki/Boots) that give a small bonus to Acrobatics and Armour Class.
+The **Evasive Shoes** are a rare pair of [Boots](../other/footwear.md) that give a small bonus to Acrobatics and Armour Class.
 
 Rogues in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep) prefer these spring-loaded boots that make evading the city watch a breeze.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 95 gp / 1050 gpHHonour
@@ -36,9 +36,9 @@ Rogues in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep) prefer 
 
 The wearer of this item gains:
 
-- [Acrobatics](https://bg3.wiki/wiki/Acrobatics) +1
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
+- [Acrobatics](../../core-rules/skills/acrobatics.md) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -56 Y: 141: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)

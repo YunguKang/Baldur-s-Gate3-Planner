@@ -24,62 +24,62 @@ properties:
 
 # Scimitars
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• Scimitars<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• Scimitars<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Scimitars are a type of one-handed martial melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most scimitars, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Scimitar](https://bg3.wiki/wiki/Scimitar). Further down below, you can find a list of all scimitars in the game.
+Scimitars are a type of one-handed martial melee [weapon](../weapons/weapons.md). The following are some base attributes common to most scimitars, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Scimitar](../weapons/scimitar.md). Further down below, you can find a list of all scimitars in the game.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
   - One-Handed
   - Melee: 1.5 m (5 ft)
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of scimitars
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Flame Blade (weapon)](https://bg3.wiki/wiki/Flame_Blade_(weapon)) |  | 3d6 | Fire | 0.5 kg<br>1 lb | 30 |  |
-| [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
-| [Rusty Scimitar](https://bg3.wiki/wiki/Rusty_Scimitar) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 3 |  |
-| [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran)) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
-| [Scimitar (Akabi)](https://bg3.wiki/wiki/Scimitar_(Akabi)) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
-| [Scimitar](https://bg3.wiki/wiki/Scimitar) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
-| [Scimitar](https://bg3.wiki/wiki/Scimitar) |  | 1d4 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
-| [Kurwin's Cauteriser](https://bg3.wiki/wiki/Kurwin%27s_Cauteriser) | +1 | 1d6 + 1<br>1d4 | Slashing<br>Fire | 1.35 kg<br>2.7 lb | 65 | [Cauteriser](https://bg3.wiki/wiki/Cauteriser)Deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire). On a hit, the target starts [Burning](https://bg3.wiki/wiki/Burning_(condition)) unless it succeeds a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
-| [Scimitar +1](https://bg3.wiki/wiki/Scimitar_%2B1) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
-| [Speedy Reply](https://bg3.wiki/wiki/Speedy_Reply) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 65 | [Nimble Attack](https://bg3.wiki/wiki/Nimble_Attack)When the wielder hits an enemy with this weapon, they gain [Momentum](https://bg3.wiki/wiki/Momentum_(condition)) for 2 turns. |
-| [Sylvan Scimitar](https://bg3.wiki/wiki/Sylvan_Scimitar) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 65 | [Melee Caster](https://bg3.wiki/wiki/Melee_Caster)Instead of its Dexterity [Modifier](https://bg3.wiki/wiki/Ability_score_modifier), the affected entity add its [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). |
-| [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 190 | [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)If an adamantine weapon hits an object, the hit is always critical.[Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing))This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage. |
-| [Salty Scimitar(rrr)](https://bg3.wiki/wiki/Salty_Scimitar(rrr)) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 190 | [Command](https://bg3.wiki/wiki/Command) (Action) Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Scimitar +2](https://bg3.wiki/wiki/Scimitar_%2B2) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 95 |  |
-| [Thorn Blade](https://bg3.wiki/wiki/Thorn_Blade) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 190 | [Poisonous Synergy](https://bg3.wiki/wiki/Poisonous_Synergy)While [concentrating](https://bg3.wiki/wiki/Concentration), your melee weapon attacks deal an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison). [Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)) (Action + Bonus Action) Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
-| [Belm](https://bg3.wiki/wiki/Belm) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 480 | [Perfectly Balanced Strike](https://bg3.wiki/wiki/Perfectly_Balanced_Strike) (Bonus Action) Send Belm snaking out with an adder's speed, the very exemplar of swiftness embodied in steel. (Recharge: Per turn.)[Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)) (Action) Strike out at all nearby foes, making separate [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against each target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Justiciar's Scimitar](https://bg3.wiki/wiki/Justiciar%27s_Scimitar) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 480 | [Shadow-Blinding](https://bg3.wiki/wiki/Shadow-Blinding)If you attack with [Advantage](https://bg3.wiki/wiki/Advantage), you have a chance to [Blind](https://bg3.wiki/wiki/Blinded_(condition)) your target.*[[See: Bugs](https://bg3.wiki/wiki/Shadow-Blinding#Bugs)]*[Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade_(passive_feature))You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against Lightly or Heavily Obscured targets when using this blade.[Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow) (Action) Strike an enemy, adding your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to the damage. Moreover, if the attack hits, it deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage. This attack doesn't break concealment. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
+| [Flame Blade (weapon)](../weapons/flame-blade-weapon.md) |  | 3d6 | Fire | 0.5 kg<br>1 lb | 30 |  |
+| [Goblin Scimitar](../weapons/goblin-scimitar.md) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
+| [Rusty Scimitar](../weapons/rusty-scimitar.md) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 3 |  |
+| [Scimitar (Sharran)](../weapons/scimitar-sharran.md) |  | 1d8 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
+| [Scimitar (Akabi)](../weapons/scimitar-akabi.md) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
+| [Scimitar](../weapons/scimitar.md) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
+| [Scimitar](../weapons/scimitar.md) |  | 1d4 | Slashing | 1.35 kg<br>2.7 lb | 30 |  |
+| [Kurwin's Cauteriser](../weapons/kurwins-cauteriser.md) | +1 | 1d6 + 1<br>1d4 | Slashing<br>Fire | 1.35 kg<br>2.7 lb | 65 | [Cauteriser](../../features/passive/cauteriser.md)Deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md). On a hit, the target starts [Burning](../../conditions/burning.md) unless it succeeds a Constitution [Saving Throw](../../core-rules/saving-throws.md). |
+| [Scimitar +1](../weapons/scimitar-plus-1.md) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 40 |  |
+| [Speedy Reply](../weapons/speedy-reply.md) |  | 1d6 | Slashing | 1.35 kg<br>2.7 lb | 65 | [Nimble Attack](../../features/passive/nimble-attack.md)When the wielder hits an enemy with this weapon, they gain [Momentum](../../conditions/momentum.md) for 2 turns. |
+| [Sylvan Scimitar](../weapons/sylvan-scimitar.md) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 65 | [Melee Caster](../../features/passive/melee-caster.md)Instead of its Dexterity [Modifier](../../core-rules/abilities.md), the affected entity add its [Spellcasting Ability Modifier](../../spells/spells.md) to [Attack Rolls](../../core-rules/attacks.md). |
+| [Adamantine Scimitar](../weapons/adamantine-scimitar.md) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 190 | [Diamondsbane](../../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical.[Lethal Weapon](../../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage. |
+| [Salty Scimitar(rrr)](../weapons/salty-scimitar-rrr.md) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 190 | [Command](../../spells/level-1/command.md) (Action) Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Scimitar +2](../weapons/scimitar-plus-2.md) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 95 |  |
+| [Thorn Blade](../weapons/thorn-blade.md) | +1 | 1d6 + 1 | Slashing | 1.35 kg<br>2.7 lb | 190 | [Poisonous Synergy](../../features/passive/poisonous-synergy.md)While [concentrating](../../core-rules/concentration.md), your melee weapon attacks deal an additional 1d4 [Poison](../../core-rules/damage-types/poison.md). [Ensnaring Strike (Melee)](../../spells/level-1/ensnaring-strike-melee.md) (Action + Bonus Action) Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| [Belm](../weapons/belm.md) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 480 | [Perfectly Balanced Strike](../../features/actions/perfectly-balanced-strike.md) (Bonus Action) Send Belm snaking out with an adder's speed, the very exemplar of swiftness embodied in steel. (Recharge: Per turn.)[Whirlwind Attack](../../features/actions/whirlwind-attack-weapon-action.md) (Action) Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Justiciar's Scimitar](../weapons/justiciars-scimitar.md) | +2 | 1d6 + 2 | Slashing | 1.35 kg<br>2.7 lb | 480 | [Shadow-Blinding](../../features/passive/shadow-blinding.md)If you attack with [Advantage](../../core-rules/advantage.md), you have a chance to [Blind](../../conditions/blinded.md) your target.*[[See: Bugs](../../features/passive/shadow-blinding.md)]*[Shadow Blade](../../features/passive/shadow-blade-passive-feature.md)You have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Lightly or Heavily Obscured targets when using this blade.[Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md) (Action) Strike an enemy, adding your [proficiency bonus](../../core-rules/proficiency.md) to the damage. Moreover, if the attack hits, it deals an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md)[DRS](../../core-rules/damage-mechanics.md) damage. This attack doesn't break concealment. (Recharge: [Short rest](../../core-rules/resting.md).) |
 
 ## Legacy content
 
-- [Djinni Scimitar](https://bg3.wiki/wiki/Djinni_Scimitar) - *inaccessible*
-- [Scimitar of Cinder](https://bg3.wiki/wiki/Scimitar_of_Cinder) - *inaccessible*
-- [The Clover](https://bg3.wiki/wiki/The_Clover) - *unobtainable*
+- [Djinni Scimitar](../weapons/djinni-scimitar.md) - *inaccessible*
+- [Scimitar of Cinder](../weapons/scimitar-of-cinder.md) - *inaccessible*
+- [The Clover](../weapons/the-clover.md) - *unobtainable*
 
 ## Bugs
 

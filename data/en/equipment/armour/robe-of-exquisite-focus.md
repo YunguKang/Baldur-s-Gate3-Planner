@@ -19,7 +19,7 @@ uids:
 
 # Robe of Exquisite Focus
 
-The Robe of Exquisite Focus is a rare article of [Clothing](https://bg3.wiki/wiki/Clothing) that increases its wearer's [Spell Save DC](https://bg3.wiki/wiki/Spells#Spell_saves).
+The Robe of Exquisite Focus is a rare article of [Clothing](clothing.md) that increases its wearer's [Spell Save DC](../../spells/spells.md).
 
 This robe once belonged to one of the great wizard [Tenser's](https://forgottenrealms.fandom.com/wiki/Tenser) lecturers. While in university, Tenser used to practise spells on this robe, sometimes resulting in wonderful arcane discovery.
 
@@ -27,9 +27,9 @@ This robe once belonged to one of the great wizard [Tenser's](https://forgottenr
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -39,13 +39,13 @@ This robe once belonged to one of the great wizard [Tenser's](https://forgottenr
 
 The wearer of this item gains:
 
-- **[High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -128 Y: -193: Sold by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the main floor
-- [Lower City](https://bg3.wiki/wiki/Lower_City) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) if not acquired from her in Act Two
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -128 Y: -193: Sold by [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor
+- [Lower City](../../locations/lower-city.md) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](../../locations/crimson-draughts.md) if not acquired from her in Act Two
 
 ## Notes
 
-- Despite having less features, this robe sells for more than three times the value of [The Protecty Sparkswall](https://bg3.wiki/wiki/The_Protecty_Sparkswall).
+- Despite having less features, this robe sells for more than three times the value of [The Protecty Sparkswall](the-protecty-sparkswall.md).

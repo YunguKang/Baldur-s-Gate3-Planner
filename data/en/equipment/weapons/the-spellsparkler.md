@@ -39,20 +39,20 @@ properties:
 
 # The Spellsparkler
 
-The Spellsparkler is a rare [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that allows the wielder to generate [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) upon dealing damage with spells.
+The Spellsparkler is a rare [Quarterstaff](../other/quarterstaves.md) that allows the wielder to generate [Lightning Charges](../../conditions/lightning-charges.md) upon dealing damage with spells.
 
-[Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck intended to give the Spellsparkler to [Lenore](https://bg3.wiki/wiki/Lenore), a [cleric](https://bg3.wiki/wiki/Cleric) of [Mystra](https://bg3.wiki/wiki/Mystra) and old lover. But when the gnome returned to the cleric's [tower](https://bg3.wiki/wiki/Arcane_Tower), they found it empty - inhabited only by dust and abandoned experiments.
+[Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck intended to give the Spellsparkler to [Lenore](https://bg3.wiki/wiki/Lenore), a [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md) and old lover. But when the gnome returned to the cleric's [tower](https://bg3.wiki/wiki/Arcane_Tower), they found it empty - inhabited only by dust and abandoned experiments.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -63,22 +63,22 @@ The Spellsparkler is a rare [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) 
 
 **The holder of this item gains:**
 
-- **[Electric Veins](https://bg3.wiki/wiki/Electric_Veins)**: When the wielder deals damage with a spell or cantrip, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)).
+- **[Electric Veins](../../features/passive/electric-veins.md)**: When the wielder deals damage with a spell or cantrip, they gain 2 [Lightning Charges](../../conditions/lightning-charges.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
 
 ## Notes
 
-- The Spellsparkler is one of three possible quest rewards. The other two are [The Joltshooter](https://bg3.wiki/wiki/The_Joltshooter) and [The Sparky Points](https://bg3.wiki/wiki/The_Sparky_Points).
+- The Spellsparkler is one of three possible quest rewards. The other two are [The Joltshooter](the-joltshooter.md) and [The Sparky Points](the-sparky-points.md).
 
-*Notes included from [Electric Veins](https://bg3.wiki/wiki/Electric_Veins):*
+*Notes included from [Electric Veins](../../features/passive/electric-veins.md):*
 
-- The Electric Veins feature applies *once* per attack, meaning multi-hit spells like [Magic Missile](https://bg3.wiki/wiki/Magic_Missile), [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray), and [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) will generate Lightning Charges for each hit. Spells which hit multiple targets at one time will not generate multiple charges.
+- The Electric Veins feature applies *once* per attack, meaning multi-hit spells like [Magic Missile](../../spells/level-1/magic-missile.md), [Scorching Ray](../../spells/level-2/scorching-ray.md), and [Eldritch Blast](../../spells/level-0/eldritch-blast.md) will generate Lightning Charges for each hit. Spells which hit multiple targets at one time will not generate multiple charges.

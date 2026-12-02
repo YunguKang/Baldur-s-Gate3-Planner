@@ -21,14 +21,14 @@ uids:
 
 # Covert Cowl
 
-Covert Cowl is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) that makes the wearer's critical hits more likely when they are obscured.
+Covert Cowl is an uncommon [Helmet](../other/headwear.md) that makes the wearer's critical hits more likely when they are obscured.
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Keeping themselves and one another safe from the nasty surprises of their home, the siblings made good progress.<br><br>At the final hurdle, they were confronted by none other than Duerra herself, and her rage was great, and they felt the candles of hope in their hearts snuff out.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp
@@ -38,10 +38,10 @@ One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Covert Critical](https://bg3.wiki/wiki/Covert_Critical)**: While [obscured](https://bg3.wiki/wiki/Obscured), the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- **[Covert Critical](../../features/passive/covert-critical.md)**: While [obscured](../../core-rules/obscurity.md), the number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Where to find
 
-- [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) X: 33 Y: -697: Carried by a [Meenlock (creature)](https://bg3.wiki/wiki/Meenlock_(creature)) in the cellar of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- [Last Light Inn - Cellar](../../locations/last-light-inn.md) X: 33 Y: -697: Carried by a [Meenlock (creature)](https://bg3.wiki/wiki/Meenlock_(creature)) in the cellar of [Last Light Inn](../../locations/last-light-inn.md)

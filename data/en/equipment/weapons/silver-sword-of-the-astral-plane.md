@@ -40,21 +40,21 @@ properties:
 
 # Silver Sword of the Astral Plane
 
-> Not to be confused with [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword)
+> Not to be confused with [Voss' Silver Sword](voss-silver-sword.md)
 
-The Silver Sword of the Astral Plane is a legendary +3 [Greatsword](https://bg3.wiki/wiki/Greatswords) which grants its wielder the [Soulbreaker](https://bg3.wiki/wiki/Soulbreaker) weapon action and provides special bonuses when wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki).
+The Silver Sword of the Astral Plane is a legendary +3 [Greatsword](../other/greatswords.md) which grants its wielder the [Soulbreaker](../../features/actions/soulbreaker.md) weapon action and provides special bonuses when wielded by a [githyanki](../../races/githyanki.md).
 
-The fervour with which the githyanki express devotion to their [queen](https://bg3.wiki/wiki/Vlaakith) is admirable to some, disquieting to others. When confronted with the fallibility of the divine (since no one is wholly perfect), who knows what reactions such folk might evince.
+The fervour with which the githyanki express devotion to their [queen](../../creatures/vlaakith.md) is admirable to some, disquieting to others. When confronted with the fallibility of the divine (since no one is wholly perfect), who knows what reactions such folk might evince.
 
 ## Properties
 
-- **Damage**: 2d6 + 3 (5~15) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d6 + 3 (5~15) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Legendary
   - Enchantment: **+ 3**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 1300 gp
@@ -64,46 +64,46 @@ The fervour with which the githyanki express devotion to their [queen](https://b
 
 **The holder of this item gains:**
 
-- **[Githborn Psionic Resistance](https://bg3.wiki/wiki/Githborn_Psionic_Resistance)**: A githyanki holding this weapon has [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), [resistance](https://bg3.wiki/wiki/Resistance) to Psychic damage, and cannot be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)).
+- **[Githborn Psionic Resistance](../../features/passive/githborn-psionic-resistance.md)**: A githyanki holding this weapon has [Advantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) [Saving Throws](../../core-rules/saving-throws.md), [resistance](../../core-rules/resistances.md) to Psychic damage, and cannot be [Charmed](../../conditions/charmed.md).
 
-- **[Githborn Psionic Weapon](https://bg3.wiki/wiki/Githborn_Psionic_Weapon_(1d6))**: When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- **[Githborn Psionic Weapon](../../features/passive/githborn-psionic-weapon-1d6.md)**: When wielded by a [githyanki](../../races/githyanki.md) this weapon deals an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Soulbreaker](https://bg3.wiki/wiki/Soulbreaker) (Action)**: Rend the enemy's body and soul, dealing additional [Psychic](https://bg3.wiki/wiki/Psychic) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus), and possibly [Stun](https://bg3.wiki/wiki/Stunned_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Soulbreaker](../../features/actions/soulbreaker.md) (Action)**: Rend the enemy's body and soul, dealing additional [Psychic](../../core-rules/damage-types/psychic.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md), and possibly [Stun](../../conditions/stunned.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -70 Y: 828: Rewarded for showing the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) to (or killing) [Kith'rak Voss](https://bg3.wiki/wiki/Voss) after agreeing to meet him in the sewers within the [Undercity](https://bg3.wiki/wiki/Undercity) in [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -70 Y: 828: Rewarded for showing the [Orphic Hammer](orphic-hammer.md) to (or killing) [Kith'rak Voss](../../creatures/voss.md) after agreeing to meet him in the sewers within the [Undercity](https://bg3.wiki/wiki/Undercity) in [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-- This sword may also be obtained in [Act One](https://bg3.wiki/wiki/Act_One), by disarming Voss via [Command (Drop)](https://bg3.wiki/wiki/Command_(Drop)), [Heat Metal](https://bg3.wiki/wiki/Heat_Metal), [Fear](https://bg3.wiki/wiki/Fear), [Disarming Attack (Ranged)](https://bg3.wiki/wiki/Disarming_Attack_(Ranged)), [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws), or [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o%27_the_Wrist) before entering the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) X: -139 Y: 561.
+- This sword may also be obtained in [Act One](../../quests/acts/act-one.md), by disarming Voss via [Command (Drop)](https://bg3.wiki/wiki/Command_(Drop)), [Heat Metal](../../spells/level-2/heat-metal.md), [Fear](../../spells/level-3/fear.md), [Disarming Attack (Ranged)](https://bg3.wiki/wiki/Disarming_Attack_(Ranged)), [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws), or [Dirty Trick: Flick o' the Wrist](../../features/actions/dirty-trick-flick-o-the-wrist.md) before entering the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) X: -139 Y: 561.
   - Voss must be disarmed before beginning the encounter, as he immediately flies away when any hostile action is taken by the party or its allies, and he locks party members into dialogue when they approach close enough.
   - Due to his high stats, the chance of failing the disarm attempt against him is very high, so this method may require multiple reloads or extensive preparation. See: [Guide: Early Silver Sword](https://bg3.wiki/wiki/Guide:Early_Silver_Sword).
-  - Using [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws) while having a [divination](https://bg3.wiki/wiki/Divination_School) [wizard](https://bg3.wiki/wiki/Wizard) with a 15 or higher [portent die](https://bg3.wiki/wiki/Portent) nearby guarantees that he drops his weapon. It is possible to long rest until getting 15 or higher and then make the bear invisible. After placing a [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) on the ground, the bear companion can drink it and then approach Voss.
-  - Sometimes, Voss appears with a [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow) instead of the sword or, when dropped, it simply phases out of existence. The triggers for these anomalies are not known. If Voss appears with a crossbow instead of the sword, this [Guide](https://bg3.wiki/wiki/Guide:Early_Silver_Sword) explains how to obtain it.
-- If this sword is obtained in [Act One](https://bg3.wiki/wiki/Act_One), a second one of this will not be given as a quest reward.
-  - Otherwise, this sword can be acquired in [Act Three](https://bg3.wiki/wiki/Act_Three) before entering the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil). If the party declines or skips signing the contract with [Raphael](https://bg3.wiki/wiki/Raphael) but successfully lies to Voss, he gives the party the sword (DC 30 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check)).
+  - Using [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws) while having a [divination](../../classes/subclasses/divination-school.md) [wizard](../../classes/wizard.md) with a 15 or higher [portent die](../../features/passive/portent.md) nearby guarantees that he drops his weapon. It is possible to long rest until getting 15 or higher and then make the bear invisible. After placing a [Potion of Invisibility](../../items/consumables/potion-of-invisibility.md) on the ground, the bear companion can drink it and then approach Voss.
+  - Sometimes, Voss appears with a [Githyanki Crossbow](githyanki-crossbow.md) instead of the sword or, when dropped, it simply phases out of existence. The triggers for these anomalies are not known. If Voss appears with a crossbow instead of the sword, this [Guide](https://bg3.wiki/wiki/Guide:Early_Silver_Sword) explains how to obtain it.
+- If this sword is obtained in [Act One](../../quests/acts/act-one.md), a second one of this will not be given as a quest reward.
+  - Otherwise, this sword can be acquired in [Act Three](../../quests/acts/act-three.md) before entering the [Lower City](../../locations/lower-city.md) during [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil). If the party declines or skips signing the contract with [Raphael](https://bg3.wiki/wiki/Raphael) but successfully lies to Voss, he gives the party the sword (DC 30 [Deception](../../core-rules/skills/deception.md) [Check](../../core-rules/abilities.md)).
 
-*Notes included from [Githborn Psionic Resistance](https://bg3.wiki/wiki/Githborn_Psionic_Resistance):*
+*Notes included from [Githborn Psionic Resistance](../../features/passive/githborn-psionic-resistance.md):*
 
-- In addition to Charmed, Githborn Psionic Resistance blocks all (eighteen) conditions in the [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) status group.
+- In addition to Charmed, Githborn Psionic Resistance blocks all (eighteen) conditions in the [Charmed](../../conditions/technical/charmed-status-group.md) status group.
 
 ## Bugs
 
-*Bugs included from [Soulbreaker](https://bg3.wiki/wiki/Soulbreaker):*
+*Bugs included from [Soulbreaker](../../features/actions/soulbreaker.md):*
 
-- The additional [Psychic](https://bg3.wiki/wiki/Psychic) damage is treated as a separate [damage rider source](https://bg3.wiki/wiki/DRS) even in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode).
+- The additional [Psychic](../../core-rules/damage-types/psychic.md) damage is treated as a separate [damage rider source](https://bg3.wiki/wiki/DRS) even in [Honour Mode](../../core-rules/difficulty.md).

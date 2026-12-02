@@ -23,7 +23,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Githyanki Breastplate is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour)
+Githyanki Breastplate is a rare [Medium Armour](armour.md)
 
 Githyanki actually do have a comedy culture, and it's this: they attack anyone who makes them the butt of a joke.
 
@@ -31,10 +31,10 @@ Githyanki actually do have a comedy culture, and it's this: they attack anyone w
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 9 kg (18 lb)
 - Price: 100 gp

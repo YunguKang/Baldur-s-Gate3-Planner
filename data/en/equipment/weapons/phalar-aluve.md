@@ -45,24 +45,24 @@ properties:
 
 # Phalar Aluve
 
-Phalar Aluve is a rare +1 [Longsword](https://bg3.wiki/wiki/Longswords) that can be made to [Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing) or [Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek), granting nearby allies or enemies a bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) or damage rolls, depending on the choice.
+Phalar Aluve is a rare +1 [Longsword](../other/longswords.md) that can be made to [Sing](../../features/actions/phalar-aluve-sing.md) or [Shriek](../../features/actions/phalar-aluve-shriek.md), granting nearby allies or enemies a bonus to [Attack Rolls](../../core-rules/attacks.md) or damage rolls, depending on the choice.
 
 The Drow inscription on this blade appears to have been recently carved. It translates to;
 
-| “ | 'Though I have to leave you, I will dance forever in [Eilistraee's](https://bg3.wiki/wiki/Eilistraee) Light.' | „ |
+| “ | 'Though I have to leave you, I will dance forever in [Eilistraee's](../../creatures/eilistraee.md) Light.' | „ |
 |---|---|---|
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
@@ -74,33 +74,33 @@ The Drow inscription on this blade appears to have been recently carved. It tran
 
 **The holder of this item gains:**
 
-- [Performance](https://bg3.wiki/wiki/Performance) +1
+- [Performance](../../core-rules/skills/performance.md) +1
 
-- **[Phalar Aluve: Melody](https://bg3.wiki/wiki/Phalar_Aluve:_Melody) (Action)**: The sword hums in anticipation, ready to [Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing) or [Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek) (see bugs on their respective pages). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Phalar Aluve: Melody](../../features/actions/phalar-aluve-melody.md) (Action)**: The sword hums in anticipation, ready to [Sing](../../features/actions/phalar-aluve-sing.md) or [Shriek](../../features/actions/phalar-aluve-shriek.md) (see bugs on their respective pages). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 116 Y: -192: Embedded inside a rock
+- [Underdark](../../locations/underdark.md) X: 116 Y: -192: Embedded inside a rock
 
 ## Notes
 
 - The sword can be freed in these ways:
-  - Passing a DC 15 [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check) to yank it from the stone.
-  - Passing a DC 15 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) to learn how to release the magic holding it in place. Clerics of [Lolth](https://bg3.wiki/wiki/Lolth) have [Advantage](https://bg3.wiki/wiki/Advantage) on this check.
-  - Paladins can pass a DC 10 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) (with [Advantage](https://bg3.wiki/wiki/Advantage)) to consider what the appropriate ritual for releasing the sword is. If successful, they can perform the ritual, or use their oath to prove their worth (DC 10 [Charisma](https://bg3.wiki/wiki/Charisma) [Check](https://bg3.wiki/wiki/Ability_check)).
-  - Clerics of [Eilistraee](https://bg3.wiki/wiki/Eilistraee) can release the sword without passing an ability check.
-  - Spilling [Blood](https://bg3.wiki/wiki/Blood_(surface)) on the stone surface beneath the sword outside dialogue makes it light up, so it can be pulled out *without any ability check*. It is possible to make one party member hit another, or inflict the [Bleeding](https://bg3.wiki/wiki/Bleeding) condition (f.e., perform a [Blood Sacrifice](https://bg3.wiki/wiki/Blood_Sacrifice) with the [Ritual Dagger](https://bg3.wiki/wiki/Ritual_Dagger), or throw a [Spiked Bulb](https://bg3.wiki/wiki/Spiked_Bulb)). It is also possible to throw a dead body on the sword.
-- Longswords do not normally have the [Finesse](https://bg3.wiki/wiki/Finesse) property; Phalar Aluve is special in this regard. The only other example is [Larethian's Wrath](https://bg3.wiki/wiki/Larethian%27s_Wrath).
+  - Passing a DC 15 [Strength](../../core-rules/abilities/strength.md) [Check](../../core-rules/abilities.md) to yank it from the stone.
+  - Passing a DC 15 [Religion](../../core-rules/skills/religion.md) [Check](../../core-rules/abilities.md) to learn how to release the magic holding it in place. Clerics of [Lolth](../../creatures/lolth.md) have [Advantage](../../core-rules/advantage.md) on this check.
+  - Paladins can pass a DC 10 [Religion](../../core-rules/skills/religion.md) [Check](../../core-rules/abilities.md) (with [Advantage](../../core-rules/advantage.md)) to consider what the appropriate ritual for releasing the sword is. If successful, they can perform the ritual, or use their oath to prove their worth (DC 10 [Charisma](../../core-rules/abilities/charisma.md) [Check](../../core-rules/abilities.md)).
+  - Clerics of [Eilistraee](../../creatures/eilistraee.md) can release the sword without passing an ability check.
+  - Spilling [Blood](https://bg3.wiki/wiki/Blood_(surface)) on the stone surface beneath the sword outside dialogue makes it light up, so it can be pulled out *without any ability check*. It is possible to make one party member hit another, or inflict the [Bleeding](../../conditions/bleeding.md) condition (f.e., perform a [Blood Sacrifice](../../features/actions/blood-sacrifice.md) with the [Ritual Dagger](ritual-dagger.md), or throw a [Spiked Bulb](https://bg3.wiki/wiki/Spiked_Bulb)). It is also possible to throw a dead body on the sword.
+- Longswords do not normally have the [Finesse](../weapon-properties/finesse.md) property; Phalar Aluve is special in this regard. The only other example is [Larethian's Wrath](larethians-wrath.md).
 - *Phalar Aluve* is Drow language. Phalar means 'battle-marker' or 'grave', and Aluve means 'I/we leave you'.
-- Obtaining the sword by correctly performing the rite grants the inspiration [Last Rites of the Dark Dancer](https://bg3.wiki/wiki/Acolyte#Last_Rites_of_the_Dark_Dancer) for party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background. If the sword was freed through a Strength check, or through class-based options of a Paladin, the inspiration is not awarded.
-- Although it has a distinctive appearance during the cutscene for its retrieval, when equipped this sword has an appearance similar to that of a [Longsword +1](https://bg3.wiki/wiki/Longsword_%2B1), save for its blade, hilt and pommel, which are gold instead of polished steel.
+- Obtaining the sword by correctly performing the rite grants the inspiration [Last Rites of the Dark Dancer](../../backgrounds/acolyte.md) for party members with the [Acolyte](../../backgrounds/acolyte.md) background. If the sword was freed through a Strength check, or through class-based options of a Paladin, the inspiration is not awarded.
+- Although it has a distinctive appearance during the cutscene for its retrieval, when equipped this sword has an appearance similar to that of a [Longsword +1](longsword-plus-1.md), save for its blade, hilt and pommel, which are gold instead of polished steel.

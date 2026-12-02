@@ -36,9 +36,9 @@ There are several ways to categorize weapons:
 
 Each weapon deals a specific type of physical damage. The damage types are:
 
-- [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- [Slashing](https://bg3.wiki/wiki/Slashing)
-- [Piercing](https://bg3.wiki/wiki/Piercing)
+- [Bludgeoning](../core-rules/damage-types/bludgeoning.md)
+- [Slashing](../core-rules/damage-types/slashing.md)
+- [Piercing](../core-rules/damage-types/piercing.md)
 
 In addition, weapons can have various properties such as *Heavy*, *Finesse*, *Light*, and so on. See the main Weapons page linked above for details.
 
@@ -52,7 +52,7 @@ Clothing normally provides no protection, though magical pieces of Clothing ofte
 
 Classes without any [Armour Proficiency](armour/armour.md) such as [Sorcerer](../classes/sorcerer.md) and [Wizard](../classes/wizard.md) wear Clothing instead of Armour, so they can cast [Spells](../spells/spells.md) in and out of combat. Wearing Armour without the corresponding Proficiency typically imposes a number of [penalties](armour/armour.md).
 
-A character can gain additional Armour Proficiency by taking appropriate Feats at Level 4, such as [Lightly Armoured](https://bg3.wiki/wiki/Lightly_Armoured), [Moderately Armoured](https://bg3.wiki/wiki/Moderately_Armoured) and [Heavily Armoured](https://bg3.wiki/wiki/Heavily_Armoured). However, each level of heaviness has the previous level as a prerequisite. For example, in order to be able to pick the Heavily Armoured Feat, a character must already have Medium Armour Proficiency.
+A character can gain additional Armour Proficiency by taking appropriate Feats at Level 4, such as [Lightly Armoured](../features/passive/lightly-armoured.md), [Moderately Armoured](../features/passive/moderately-armoured.md) and [Heavily Armoured](../features/passive/heavily-armoured.md). However, each level of heaviness has the previous level as a prerequisite. For example, in order to be able to pick the Heavily Armoured Feat, a character must already have Medium Armour Proficiency.
 
 ### Armour
 
@@ -68,7 +68,7 @@ There are three types of worn armour: Light, Medium, and Heavy. Shields are also
 
 ### Shields
 
-> Main article: [Shields](https://bg3.wiki/wiki/Shields)
+> Main article: [Shields](other/shields-equipment.md)
 
 Shields provide a bonus to
 
@@ -84,7 +84,7 @@ Choosing the [Feat](../feats/feats.md) *"Moderately Armoured"* grants Proficienc
 
 > Main article: [Headwear](other/headwear.md)
 
-Headwear includes helmets, circlets, hoods, and other equipment worn on the head. They can provide bonuses to [Skills](https://bg3.wiki/wiki/Skill) or [Ability Scores](../core-rules/abilities.md), protect against [Critical Hits](../core-rules/critical-hit.md), or grant item-specific actions such as the ability to cast a certain spell.
+Headwear includes helmets, circlets, hoods, and other equipment worn on the head. They can provide bonuses to [Skills](../core-rules/abilities.md) or [Ability Scores](../core-rules/abilities.md), protect against [Critical Hits](../core-rules/critical-hit.md), or grant item-specific actions such as the ability to cast a certain spell.
 
 ### Cloaks
 
@@ -126,7 +126,7 @@ Saving Throws
 
 ### Camp Clothing
 
-> Main article: [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+> Main article: [Camp Clothing](other/camp-clothing.md)
 
 Camp Clothing are special type of Equipment each character wears while at the
 
@@ -162,5 +162,5 @@ Spells
 
 ## See Also
 
-- [List of equipment sets](https://bg3.wiki/wiki/List_of_equipment_sets)
-- [List of sources that affect Spell Save DC](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC)
+- [List of equipment sets](../lists/list-of-equipment-sets.md)
+- [List of sources that affect Spell Save DC](../lists/list-of-sources-that-affect-spell-save-dc.md)

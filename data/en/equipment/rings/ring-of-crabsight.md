@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Ring of Crabsight is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants +2 Perception.
+Ring of Crabsight is an uncommon [Ring](../other/rings.md) that grants +2 Perception.
 
 Mud cakes the tiny letters of an inscription - 'A Cursed Sight Doth Dwell Beneath'.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -38,7 +38,7 @@ Mud cakes the tiny letters of an inscription - 'A Cursed Sight Doth Dwell Beneat
 
 The wearer of this item gains:
 
-- [Perception](https://bg3.wiki/wiki/Perception) +2
+- [Perception](../../core-rules/skills/perception.md) +2
 
 ## Notes
 

@@ -20,7 +20,7 @@ uids:
 
 # Half Plate Armour +2
 
-**Half Plate Armour +2** is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that moderately reduces Piercing damage.
+**Half Plate Armour +2** is a rare [Medium Armour](armour.md) that moderately reduces Piercing damage.
 
 This breastplate is far tougher than it appears, taking blows from common weapons without suffering so much as a scratch.
 
@@ -28,10 +28,10 @@ This breastplate is far tougher than it appears, taking blows from common weapon
 
 17
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 12 kg (24 lb)
@@ -42,9 +42,9 @@ This breastplate is far tougher than it appears, taking blows from common weapon
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-2))**: You take 2 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-2.md)**: You take 2 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

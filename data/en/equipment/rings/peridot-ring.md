@@ -19,13 +19,13 @@ uids:
 
 # Peridot Ring
 
-A **Peridot Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Peridot Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Considered sacred by some gnomes and halflings, the gem set in this ring sparkles brilliantly.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -37,13 +37,13 @@ Considered sacred by some gnomes and halflings, the gem set in this ring sparkle
 
 # Variant
 
-A **Peridot Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Peridot Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Considered sacred by some gnomes and halflings, the gem set in this ring sparkles brilliantly.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp

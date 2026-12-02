@@ -22,7 +22,7 @@ uids:
 
 # Chain Shirt +1
 
-Chain Shirt +1 is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Slashing damage.
+Chain Shirt +1 is an uncommon [Medium Armour](armour.md) that reduces Slashing damage.
 
 The intricate embroidery on the linen panel of this armour indicates the nobility of its previous owner.
 
@@ -30,10 +30,10 @@ The intricate embroidery on the linen panel of this armour indicates the nobilit
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 9 kg (18 lb)
@@ -46,7 +46,7 @@ The intricate embroidery on the linen panel of this armour indicates the nobilit
 
 The wearer of this item gains:
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))**: You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-1.md)**: You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## Where to find
 

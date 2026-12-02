@@ -34,20 +34,20 @@ properties:
 
 # Sling
 
-> For the equipment type, see [Slings](https://bg3.wiki/wiki/Slings).
+> For the equipment type, see [Slings](../other/slings.md).
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Sling** is a common variant of the [Slings](https://bg3.wiki/wiki/Slings) family of weapons. It is a [simple ranged weapon](weapons.md) wielded in one hand.
+**Sling** is a common variant of the [Slings](../other/slings.md) family of weapons. It is a [simple ranged weapon](weapons.md) wielded in one hand.
 
 Big, neat stitches line the supple leather pouch of this sling
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Dexterity modifier](../../core-rules/damage.md) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Dexterity modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Slings](https://bg3.wiki/wiki/Slings)
+  - [Slings](../other/slings.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
@@ -61,10 +61,10 @@ Big, neat stitches line the supple leather pouch of this sling
 
 This weapon also grants the following:
 
-- **[Headcrack](https://bg3.wiki/wiki/Headcrack) (Action)**: Lob a small payload at the target, wounding them and possibly inflicting [Dazed](../../conditions/dazed.md). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Headcrack](../../features/actions/headcrack.md) (Action)**: Lob a small payload at the target, wounding them and possibly inflicting [Dazed](../../conditions/dazed.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 
-*Notes included from [Headcrack](https://bg3.wiki/wiki/Headcrack):*
+*Notes included from [Headcrack](../../features/actions/headcrack.md):*
 
 - The damage dealt by this attack is [non-lethal](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks).

@@ -22,15 +22,15 @@ uids:
 
 # Cloak
 
-> For a list of all availiable cloaks, see the [Cloaks](https://bg3.wiki/wiki/Cloaks) page.
+> For a list of all availiable cloaks, see the [Cloaks](cloaks.md) page.
 
-Cloak is a common [Cloak](https://bg3.wiki/wiki/Cloaks) that provides no bonuses to the wearer.
+Cloak is a common [Cloak](cloaks.md) that provides no bonuses to the wearer.
 
 Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -38,17 +38,17 @@ Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Where to find
 
-- [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) X: 57 Y: 134: Worn by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Worn by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
 
 # Variant
 
-Cloak is a common [Cloak](https://bg3.wiki/wiki/Cloaks) that provides no bonuses to the wearer.
+Cloak is a common [Cloak](cloaks.md) that provides no bonuses to the wearer.
 
 Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -56,17 +56,17 @@ Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique): Two on a shelf on opposite sides of the room
+- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique): Two on a shelf on opposite sides of the room
 
 # Variant
 
-Cloak is a common [Cloak](https://bg3.wiki/wiki/Cloaks) that provides no bonuses to the wearer.
+Cloak is a common [Cloak](cloaks.md) that provides no bonuses to the wearer.
 
 Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -74,7 +74,7 @@ Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) X: -162 Y: -29: In the backroom, on a table
+- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -162 Y: -29: In the backroom, on a table
 
 ## Notes
 

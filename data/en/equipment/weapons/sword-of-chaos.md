@@ -40,20 +40,20 @@ properties:
 
 # Sword of Chaos
 
-Sword of Chaos is a very rare +2 [greatsword](https://bg3.wiki/wiki/Greatswords) which deals additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and also restores a portion of the wielder's health on each successful hit.
+Sword of Chaos is a very rare +2 [greatsword](../other/greatswords.md) which deals additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage and also restores a portion of the wielder's health on each successful hit.
 
-The sword of Sarevok, brother of [Gorion's Ward](https://forgottenrealms.fandom.com/wiki/Gorion%27s_Ward) and child of the evil god [Bhaal](https://bg3.wiki/wiki/Bhaal). Though much of its power died with him, the sword is still formidable, and glows with a malevolent light.
+The sword of Sarevok, brother of [Gorion's Ward](https://forgottenrealms.fandom.com/wiki/Gorion%27s_Ward) and child of the evil god [Bhaal](../../creatures/bhaal.md). Though much of its power died with him, the sword is still formidable, and glows with a malevolent light.
 
 ## Properties
 
-- **Damage**: 2d6 + 2 (4~14) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d4 (1~4) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Damage**: 2d6 + 2 (4~14) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d4 (1~4) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 960 gp
@@ -63,31 +63,31 @@ The sword of Sarevok, brother of [Gorion's Ward](https://forgottenrealms.fandom.
 
 **The holder of this item gains:**
 
-- **[Chaos](https://bg3.wiki/wiki/Chaos)**: On dealing damage with this weapon, regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).*[[See Notes](https://bg3.wiki/wiki/Chaos#Notes)]*
+- **[Chaos](../../features/passive/chaos.md)**: On dealing damage with this weapon, regain 1d6 [Hit Points](../../core-rules/hit-points.md).*[[See Notes](../../features/passive/chaos.md)]*
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Carried by [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Carried by [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Notes
 
-- The Sword of Chaos is also found in [Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games). The description of the item in Baldur's Gate 3 refers to the events of the storyline of the previous game.
+- The Sword of Chaos is also found in [Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games). The description of the item in Baldur's Gate 3 refers to the events of the storyline of the previous game.
 
-*Notes included from [Chaos](https://bg3.wiki/wiki/Chaos):*
+*Notes included from [Chaos](../../features/passive/chaos.md):*
 
 - Chaos does not trigger when damaging items.
-- On-heal effects such as [Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy) do not trigger through Chaos either.
-- The wielder is healed upon *each instance* of damage. This means that in the case of attacks which deal multiple damage types, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (as well as other [Smite](https://bg3.wiki/wiki/Smite) spells), or in the case of attacks which damage multiple targets, such as [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee)), the wielder is healed multiple times.
-- The in-game description says "On a hit, regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points)."
+- On-heal effects such as [Blessed Mercy](../../features/passive/blessed-mercy.md) do not trigger through Chaos either.
+- The wielder is healed upon *each instance* of damage. This means that in the case of attacks which deal multiple damage types, such as [Booming Blade](../../spells/level-0/booming-blade.md) and [Divine Smite](../../features/actions/divine-smite.md) (as well as other [Smite](../../spells/other/smite.md) spells), or in the case of attacks which damage multiple targets, such as [Slashing Flourish (Melee)](../../features/actions/slashing-flourish-melee.md), the wielder is healed multiple times.
+- The in-game description says "On a hit, regain 1d6 [Hit Points](../../core-rules/hit-points.md)."

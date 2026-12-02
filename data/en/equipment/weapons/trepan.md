@@ -38,22 +38,22 @@ properties:
 
 # Trepan
 
-> For the lightly enchanted variant see [Trepan (+1)](https://bg3.wiki/wiki/Trepan_(%2B1))
+> For the lightly enchanted variant see [Trepan (+1)](trepan-plus-1.md)
 
-**Trepan** is a common variant of the [Shortswords](https://bg3.wiki/wiki/Shortswords) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Trepan** is a common variant of the [Shortswords](../other/shortswords.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 Though blood and age have rusted the mechanism, a good twist can still make the blades on this bloodletting device spin.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 16 gp

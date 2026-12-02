@@ -20,13 +20,13 @@ uids:
 
 # Ring of Arcane Synergy
 
-Ring of Arcane Synergy is a rare [Ring](https://bg3.wiki/wiki/Rings). It grants [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy_(condition)) when the wearer deals damage with a cantrip.
+Ring of Arcane Synergy is a rare [Ring](../other/rings.md). It grants [Arcane Synergy](../../conditions/arcane-synergy.md) when the wearer deals damage with a cantrip.
 
 The sharp silver corners of this ring almost cut into the stone set in its centre - a gem of which you've never seen the like before.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -36,8 +36,8 @@ The sharp silver corners of this ring almost cut into the stone set in its centr
 
 The wearer of this item gains:
 
-- **[Synergetic Cantrips](https://bg3.wiki/wiki/Synergetic_Cantrips)**: When you deal damage with a [Cantrip](https://bg3.wiki/wiki/Cantrip), you gain [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy_(condition)) for 2 turns.
+- **[Synergetic Cantrips](../../features/passive/synergetic-cantrips.md)**: When you deal damage with a [Cantrip](../../spells/lists/list-of-cantrips.md), you gain [Arcane Synergy](../../conditions/arcane-synergy.md) for 2 turns.
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1359 Y: -831: Worn by [Gish Far'aag](https://bg3.wiki/wiki/Far%27aag)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1359 Y: -831: Worn by [Gish Far'aag](../../creatures/faraag.md)

@@ -24,7 +24,7 @@ uids:
 
 # The Oak Father's Embrace
 
-The Oak Father's Embrace is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that deals Radiant damage to creatures violating the natural order, including the wearer.
+The Oak Father's Embrace is an uncommon [Medium Armour](armour.md) that deals Radiant damage to creatures violating the natural order, including the wearer.
 
 Embroidered with a simple maxim - ['Nature is the True State of the World'](https://bg3.wiki/wiki/Silvanus) - these hides radiate a faint divine power.
 
@@ -32,10 +32,10 @@ Embroidered with a simple maxim - ['Nature is the True State of the World'](http
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Weight: 5.4 kg (10.8 lb)
 - Price: 130 gp
@@ -46,14 +46,14 @@ Embroidered with a simple maxim - ['Nature is the True State of the World'](http
 
 The wearer of this item gains:
 
-- **[Order of Nature](https://bg3.wiki/wiki/Order_of_Nature)**: [Undead](https://bg3.wiki/wiki/Undead) creatures that hit the wearer receive 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage. [Beasts](https://bg3.wiki/wiki/Beasts) that hit the wearer deal an additional 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- **[Order of Nature](../../features/passive/order-of-nature.md)**: [Undead](../../races/undead.md) creatures that hit the wearer receive 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage. [Beasts](../../creatures/beast.md) that hit the wearer deal an additional 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Where to find
 
-- [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) X: -354 Y: -111: On a headless skeleton near the owlbear nest and egg
+- [Owlbear Nest](../../locations/owlbear-nest.md) X: -354 Y: -111: On a headless skeleton near the owlbear nest and egg
 
 ## Notes
 
-*Notes included from [Order of Nature](https://bg3.wiki/wiki/Order_of_Nature):*
+*Notes included from [Order of Nature](../../features/passive/order-of-nature.md):*
 
 - Order of Nature does not trigger on redirected damage, like from [Radiant Retort](https://bg3.wiki/wiki/Radiant_Retort_(condition)).

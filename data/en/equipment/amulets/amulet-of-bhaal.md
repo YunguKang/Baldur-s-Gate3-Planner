@@ -20,13 +20,13 @@ uids:
 
 # Amulet of Bhaal
 
-Amulet of Bhaal is a [story-related](https://bg3.wiki/wiki/Story_items) [Amulet](https://bg3.wiki/wiki/Amulets) which allows the wearer to inflict [Bleeding](https://bg3.wiki/wiki/Bleeding) when they hit targets with maximum hit points. It also grants access to the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple).*[See Notes]*
+Amulet of Bhaal is a [story-related](../../items/other/story-items.md) [Amulet](amulets.md) which allows the wearer to inflict [Bleeding](../../conditions/bleeding.md) when they hit targets with maximum hit points. It also grants access to the [Bhaal Temple](../../locations/bhaal-temple.md).*[See Notes]*
 
-A silver amulet depicting the symbol of [Bhaal](https://bg3.wiki/wiki/Bhaal).
+A silver amulet depicting the symbol of [Bhaal](../../creatures/bhaal.md).
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 120 gp
@@ -36,19 +36,19 @@ A silver amulet depicting the symbol of [Bhaal](https://bg3.wiki/wiki/Bhaal).
 
 The wearer of this item gains:
 
-- **[First Blood](https://bg3.wiki/wiki/First_Blood)**: On a hit, inflict [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) upon targets that have maximum [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+- **[First Blood](../../features/passive/first-blood.md)**: On a hit, inflict [Bleeding](../../conditions/bleeding.md) upon targets that have maximum [Hit Points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Worn by [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) or rewarded by him for completing [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
+- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Worn by [Sarevok Anchev](../../creatures/sarevok-anchev.md) or rewarded by him for completing [Impress the Murder Tribunal](../../quests/impress-the-murder-tribunal.md)
 
 ## Notes
 
-- This amulet allows access to [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) as well as the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) inside it.
-- The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) can enter the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) without the Amulet by having [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) open the door for them.
+- This amulet allows access to [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) as well as the [Bhaal Temple](../../locations/bhaal-temple.md) inside it.
+- The [Dark Urge](../../creatures/the-dark-urge-origin.md) can enter the [Bhaal Temple](../../locations/bhaal-temple.md) without the Amulet by having [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) open the door for them.
 
 ## Bugs
 
-*Bugs included from [First Blood](https://bg3.wiki/wiki/First_Blood):*
+*Bugs included from [First Blood](../../features/passive/first-blood.md):*
 
-- First Blood is non-functional in [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+- First Blood is non-functional in [Honour mode](../../core-rules/difficulty.md).

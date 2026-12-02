@@ -41,21 +41,21 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **cannot be used by party members,** but can be accessed through normal gameplay. |
 |---|---|
 
-**Shortsword (Yurgir)** is a special variant of the [Shortswords](https://bg3.wiki/wiki/Shortswords) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Shortsword (Yurgir)** is a special variant of the [Shortswords](../other/shortswords.md) family of weapons. It is a [martial melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 This dagger's handle is smooth and light, its jagged blade sharpened into a thin, cruel edge.
 
 ## Properties
 
-- **Damage**: 2d4 (2~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 2d4 (2~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 16 gp
@@ -73,4 +73,4 @@ Not usable by humanoids.
 
 ## Notes
 
-- This sword is only obtainable, if Yurgir is forced to drop his melee weapon, i.e. via [Command](https://bg3.wiki/wiki/Command) or [Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike).
+- This sword is only obtainable, if Yurgir is forced to drop his melee weapon, i.e. via [Command](../../spells/level-1/command.md) or [Disarming Strike](../../features/actions/disarming-strike.md).

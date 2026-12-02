@@ -18,13 +18,13 @@ uids:
 
 # Ring of Exalted Marrow
 
-Ring of Exalted Marrow is a rare [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer the ability to cast **Exhort the Risen** and **Ghoulish Touch**.
+Ring of Exalted Marrow is a rare [Ring](../other/rings.md) that grants the wearer the ability to cast **Exhort the Risen** and **Ghoulish Touch**.
 
 Gazing through this ring, you find that there is no other side, only a small sucking blackness that defies explanation.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -34,9 +34,9 @@ Gazing through this ring, you find that there is no other side, only a small suc
 
 The wearer of this item gains:
 
-- **[Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Exhort the Risen](../../spells/level-1/exhort-the-risen.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Ghoulish Touch](https://bg3.wiki/wiki/Ghoulish_Touch) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ghoulish Touch](../../spells/level-1/ghoulish-touch.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 

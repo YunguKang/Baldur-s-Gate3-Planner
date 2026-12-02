@@ -23,7 +23,7 @@ uids:
 
 # Scale Mail +2
 
-Scale Mail +2 is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+Scale Mail +2 is a rare [Medium Armour](armour.md).
 
 Crafted by an artist's hands, this exquisite scale shirt feels like it could turn aside any blade.
 
@@ -31,10 +31,10 @@ Crafted by an artist's hands, this exquisite scale shirt feels like it could tur
 
 16
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 12 kg (24 lb)
@@ -47,11 +47,11 @@ Crafted by an artist's hands, this exquisite scale shirt feels like it could tur
 
 The wearer of this item gains:
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))**: You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-1.md)**: You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
-- **[Ambusher](https://bg3.wiki/wiki/Ambusher_(%2B1))**: Gain a +1 bonus to [Initiative Rolls](https://bg3.wiki/wiki/Initiative).
+- **[Ambusher](../../features/passive/ambusher-plus-1.md)**: Gain a +1 bonus to [Initiative Rolls](../../core-rules/initiative.md).
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

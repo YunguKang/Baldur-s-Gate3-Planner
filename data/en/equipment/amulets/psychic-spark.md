@@ -22,13 +22,13 @@ properties:
 
 # Psychic Spark
 
-Psychic Spark is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast a stronger version of [Magic Missile](https://bg3.wiki/wiki/Magic_Missile).
+Psychic Spark is an uncommon [Amulet](amulets.md) that allows the wearer to cast a stronger version of [Magic Missile](../../spells/level-1/magic-missile.md).
 
 Every gem hanging from this necklace is warm to the touch, as if waiting to ignite.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,17 +41,17 @@ Every gem hanging from this necklace is warm to the touch, as if waiting to igni
 
 The wearer of this item gains:
 
-- **[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Magic Missile](../../spells/level-1/magic-missile.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Psychic Missiles](https://bg3.wiki/wiki/Psychic_Missiles)**: Shoot an additional dart whenever you cast [Magic Missile](https://bg3.wiki/wiki/Magic_Missile).
+- **[Psychic Missiles](../../features/passive/psychic-missiles.md)**: Shoot an additional dart whenever you cast [Magic Missile](../../spells/level-1/magic-missile.md).
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
 
 ## Notes
 
-*Notes included from [Psychic Missiles](https://bg3.wiki/wiki/Psychic_Missiles):*
+*Notes included from [Psychic Missiles](../../features/passive/psychic-missiles.md):*
 
-- Psychic Missiles applies when the wearer casts [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) via any means, not just the once-per-long-rest usage granted by the item.
+- Psychic Missiles applies when the wearer casts [Magic Missile](../../spells/level-1/magic-missile.md) via any means, not just the once-per-long-rest usage granted by the item.
 - During early access, this passive caused Magic Missile to deal an additional 1d4 Psychic damage per missile.

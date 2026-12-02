@@ -26,13 +26,13 @@ uids:
 
 # Helldusk Gloves
 
-Helldusk Gloves are a very rare pair of [Gloves](https://bg3.wiki/wiki/Gloves). They grant bonuses to spellcasting, weapon attacks, and unarmed attacks.
+Helldusk Gloves are a very rare pair of [Gloves](../other/handwear.md). They grant bonuses to spellcasting, weapon attacks, and unarmed attacks.
 
 What precisely confers eternal punishment, reward, absolution? Perhaps it's not just belief in a god. Perhaps the deciding factor is whether the gods believe in you.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 540 gp
@@ -42,17 +42,17 @@ What precisely confers eternal punishment, reward, absolution? Perhaps it's not 
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire_(Cantrip)) (Action)**: Cast as a cantrip (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rays of Fire](../../spells/level-0/rays-of-fire-cantrip.md) (Action)**: Cast as a cantrip (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Infernal Acuity](https://bg3.wiki/wiki/Infernal_Acuity)**: You gain +1 bonus to [Spell Attack Rolls](https://bg3.wiki/wiki/Spell_Attack_Roll) and [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[Infernal Acuity](../../features/passive/infernal-acuity.md)**: You gain +1 bonus to [Spell Attack Rolls](../../core-rules/attacks.md) and [Spell Save DC](../../core-rules/dice-rolls.md).
 
-- **[Infernal Touch](https://bg3.wiki/wiki/Infernal_Touch)**: Your weapon attacks deal an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage. Your unarmed attacks deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)).
+- **[Infernal Touch](../../features/passive/infernal-touch.md)**: Your weapon attacks deal an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage. Your unarmed attacks deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6478 Y: 2993: Worn by [Haarlep](https://bg3.wiki/wiki/Haarlep) in the [Boudoir](https://bg3.wiki/wiki/House_of_Hope#Boudoir)
+- [House of Hope](../../locations/house-of-hope.md) X: -6478 Y: 2993: Worn by [Haarlep](https://bg3.wiki/wiki/Haarlep) in the [Boudoir](../../locations/house-of-hope.md)
 
 ## Notes
 
@@ -60,6 +60,6 @@ The wearer of this item gains:
 
 ## Bugs
 
-*Bugs included from [Infernal Acuity](https://bg3.wiki/wiki/Infernal_Acuity):*
+*Bugs included from [Infernal Acuity](../../features/passive/infernal-acuity.md):*
 
 - The Infernal Acuity passive grants the wearer +1 *all* attack rolls.

@@ -36,19 +36,19 @@ properties:
 
 # Jorgoral's Greatsword
 
-Jorgoral's Greatsword is a rare +1 [greatsword](https://bg3.wiki/wiki/Greatswords) that grants its wielder the [Colossal Onslaught](https://bg3.wiki/wiki/Colossal_Onslaught) weapon action.
+Jorgoral's Greatsword is a rare +1 [greatsword](../other/greatswords.md) that grants its wielder the [Colossal Onslaught](../../features/actions/colossal-onslaught.md) weapon action.
 
 Strong castle-forged steel surmounts a grip of sturdy leather - this immense sword is capable of disembowelling giants in a single swipe.
 
 ## Properties
 
-- **Damage**: 2d6 + 1 (3~13) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d6 + 1 (3~13) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 380 gp
@@ -56,37 +56,37 @@ Strong castle-forged steel surmounts a grip of sturdy leather - this immense swo
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Colossal Onslaught](https://bg3.wiki/wiki/Colossal_Onslaught) (Action)**: Channel your mettlesome strength and strike all creatures in a line, dealing bonus [Slashing](https://bg3.wiki/wiki/Slashing) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Colossal Onslaught](../../features/actions/colossal-onslaught.md) (Action)**: Channel your mettlesome strength and strike all creatures in a line, dealing bonus [Slashing](../../core-rules/damage-types/slashing.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by [Corsair Greymon](https://bg3.wiki/wiki/Greymon) while the party first travel on [Gekh's](https://bg3.wiki/wiki/Gekh_Coal) raft across the lake to [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- Carried by [Corsair Greymon](https://bg3.wiki/wiki/Greymon) while the party first travel on [Gekh's](../../creatures/gekh-coal.md) raft across the lake to [Grymforge](../../locations/grymforge.md)
 - Sold by Corsair Greymon at Grymforge at X: -120 Y: -95 after the party sail there for the first time
 
 ## Notes
 
 - If he is not shoved off the party's raft, Greymon sells this item at his trader spot in the Duergar encampment. If he drowns *after* turning hostile on the raft, his body washes up on the beach near the southern pier at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), from which this weapon can be looted.
 
-*Notes included from [Colossal Onslaught](https://bg3.wiki/wiki/Colossal_Onslaught):*
+*Notes included from [Colossal Onslaught](../../features/actions/colossal-onslaught.md):*
 
-- The Colossal Onslaught attack benefits from damage riders including the +10 damage bonus from [Great Weapon Master](https://bg3.wiki/wiki/Great_Weapon_Master), and while the weapon attack damage is halved on a miss the bonus damage is not, making this a useful room-sweeper.
+- The Colossal Onslaught attack benefits from damage riders including the +10 damage bonus from [Great Weapon Master](../../feats/feats.md), and while the weapon attack damage is halved on a miss the bonus damage is not, making this a useful room-sweeper.
 
 ## Bugs
 
-- Pushing Greymon off the party's raft via the [Athletics](https://bg3.wiki/wiki/Athletics) dialogue option during the initial cutscene results in his loot being permanently lost, as his body does not wash ashore. To guarantee this item and the rest of his gear is recoverable, it is recommended to initiate combat and shove him into the water manually during the ship-to-ship battle.
+- Pushing Greymon off the party's raft via the [Athletics](../../core-rules/skills/athletics.md) dialogue option during the initial cutscene results in his loot being permanently lost, as his body does not wash ashore. To guarantee this item and the rest of his gear is recoverable, it is recommended to initiate combat and shove him into the water manually during the ship-to-ship battle.
 
-*Bugs included from [Colossal Onslaught](https://bg3.wiki/wiki/Colossal_Onslaught):*
+*Bugs included from [Colossal Onslaught](../../features/actions/colossal-onslaught.md):*
 
 - This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).

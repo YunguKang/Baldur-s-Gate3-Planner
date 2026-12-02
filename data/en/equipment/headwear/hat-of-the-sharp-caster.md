@@ -20,13 +20,13 @@ uids:
 
 # Hat of the Sharp Caster
 
-The Hat of the Sharp Caster is a rare [Helmet](https://bg3.wiki/wiki/Headwear). It rerolls the die(s) on spell damage rolls if they are a 1 or 2.
+The Hat of the Sharp Caster is a rare [Helmet](../other/headwear.md). It rerolls the die(s) on spell damage rolls if they are a 1 or 2.
 
 All you need now is a holster for your wand, tobacco to chew, and some sort of pack animal to ride, and you'll look like a complete and utter bingus.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 50 gp
@@ -36,24 +36,24 @@ All you need now is a holster for your wand, tobacco to chew, and some sort of p
 
 The wearer of this item gains:
 
-- **[Sharp Caster](https://bg3.wiki/wiki/Sharp_Caster)**: When you roll a 1 or 2 on a damage die(s) for a [Spell Attack](https://bg3.wiki/wiki/Spell_Attack), that die(s) is rerolled once.
+- **[Sharp Caster](../../features/passive/sharp-caster.md)**: When you roll a 1 or 2 on a damage die(s) for a [Spell Attack](../../core-rules/attacks.md), that die(s) is rerolled once.
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -29 Y: 6: Sold by [Tara](https://bg3.wiki/wiki/Tara) on the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -29 Y: 6: Sold by [Tara](https://bg3.wiki/wiki/Tara) on the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee)
 
 ## Notes
 
-- Tara only appears at this location after having spoken to her on the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) with [Gale](https://bg3.wiki/wiki/Gale) present after having started the [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters) quest.
-- In patch 8, [Tara](https://bg3.wiki/wiki/Tara) does not sell this item, instead it appears on top of the canopy at the entrance to [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) at X: -16 Y: -67. The hat can be obtained by casting [Telekinesis](https://bg3.wiki/wiki/Telekinesis) on it and moving it to the ground; for easier targeting, switch to tactical view.
+- Tara only appears at this location after having spoken to her on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) with [Gale](https://bg3.wiki/wiki/Gale) present after having started the [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters) quest.
+- In patch 8, [Tara](https://bg3.wiki/wiki/Tara) does not sell this item, instead it appears on top of the canopy at the entrance to [Sorcerous Sundries](../../locations/sorcerous-sundries.md) at X: -16 Y: -67. The hat can be obtained by casting [Telekinesis](../../spells/level-5/telekinesis.md) on it and moving it to the ground; for easier targeting, switch to tactical view.
   - If Tara is first spoken to without Gale in the party, Tara does not appear at the next location, and this item is *not* present on the canopy.
 
-*Notes included from [Sharp Caster](https://bg3.wiki/wiki/Sharp_Caster):*
+*Notes included from [Sharp Caster](../../features/passive/sharp-caster.md):*
 
-- Sharp Caster does not reroll the [Thunder](https://bg3.wiki/wiki/Thunder) damage from [Booming Blade](https://bg3.wiki/wiki/Booming_Blade), but rerolls the added elemental damage from the [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion) if Booming Blade is used.
+- Sharp Caster does not reroll the [Thunder](../../core-rules/damage-types/thunder.md) damage from [Booming Blade](../../spells/level-0/booming-blade.md), but rerolls the added elemental damage from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md) if Booming Blade is used.
 
 ## Bugs
 
-*Bugs included from [Sharp Caster](https://bg3.wiki/wiki/Sharp_Caster):*
+*Bugs included from [Sharp Caster](../../features/passive/sharp-caster.md):*
 
 - Sharp Caster applies to *all* spells, not just those that make a spell attack roll.

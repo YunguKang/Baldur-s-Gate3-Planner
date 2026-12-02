@@ -25,7 +25,7 @@ uids:
 
 # Armour of Landfall
 
-Armour of Landfall is a very rare [light armour](https://bg3.wiki/wiki/Armour#Light_Armour) which improves the spellcasting ability of its wearer and grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). The wearer also heals while standing in vines and can cast [Plant Growth](https://bg3.wiki/wiki/Plant_Growth).
+Armour of Landfall is a very rare [light armour](armour.md) which improves the spellcasting ability of its wearer and grants [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md). The wearer also heals while standing in vines and can cast [Plant Growth](../../spells/level-3/plant-growth.md).
 
 Smelling of long-abandoned gardens grown wild with thorny roses, moss and hibiscus, this armour was worn by a powerful druid who spent so long from people that she forgot to miss them.
 
@@ -33,10 +33,10 @@ Smelling of long-abandoned gardens grown wild with thorny roses, moss and hibisc
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Very rare
 - Weight: 4.5 kg (9 lb)
 - Price: 1700 gp
@@ -49,23 +49,23 @@ Smelling of long-abandoned gardens grown wild with thorny roses, moss and hibisc
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Plant Growth](https://bg3.wiki/wiki/Plant_Growth) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Plant Growth](../../spells/level-3/plant-growth.md) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
-- **[Green Bed Regeneration](https://bg3.wiki/wiki/Green_Bed_Regeneration)**: When starting your turn on [Plant Growth Surface](https://bg3.wiki/wiki/Overgrown_Foliage_(condition)) or [Vine Surface](https://bg3.wiki/wiki/Difficult_Terrain:_Vines_(condition)) regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Green Bed Regeneration](../../features/passive/green-bed-regeneration.md)**: When starting your turn on [Plant Growth Surface](../../conditions/overgrown-foliage.md) or [Vine Surface](../../conditions/difficult-terrain-vines.md) regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection) or [Rolan](https://bg3.wiki/wiki/Rolan) on the ground floor
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan](../../creatures/rolan.md) on the ground floor
 
 ## Notes
 
-- This armour is largely intended for a [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) [Druid](https://bg3.wiki/wiki/Druid). It is one of three light armours designed for specific Druid subclasses, the others being [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper) for [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) and [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking) for [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) and [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars).
+- This armour is largely intended for a [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) [Druid](../../classes/druid.md). It is one of three light armours designed for specific Druid subclasses, the others being [Armour of the Sporekeeper](armour-of-the-sporekeeper.md) for [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) and [Armour of Moonbasking](armour-of-moonbasking.md) for [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) and [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md).
 
-*Notes included from [Green Bed Regeneration](https://bg3.wiki/wiki/Green_Bed_Regeneration):*
+*Notes included from [Green Bed Regeneration](../../features/passive/green-bed-regeneration.md):*
 
 - Hit points can be repeatedly regained outside of combat by entering turn-based mode while standing in overgrowth or vine surfaces and repeatedly ending the turn until it is the wearer's next turn.
-- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) while keeping the healing aspect of this passive.
+- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) while keeping the healing aspect of this passive.

@@ -33,7 +33,7 @@ It is said that wearing a ruby near the heart will increase a lover's courage.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -41,8 +41,8 @@ It is said that wearing a ruby near the heart will increase a lover's courage.
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House): In Vault nº6
-- [Western Beach](https://bg3.wiki/wiki/Western_Beach) X: -233 Y: 84: In the passageway
+- [The Counting House](../../locations/the-counting-house.md): In Vault nº6
+- [Western Beach](../../locations/western-beach.md) X: -233 Y: 84: In the passageway
 - [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) X: 65 Y: 2: Sold by [Doora Thumbfoot](https://bg3.wiki/wiki/Doora_Thumbfoot)
 
 # Variant
@@ -53,7 +53,7 @@ It is said that wearing a ruby near the heart will increase a lover's courage.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -67,7 +67,7 @@ Fine strips of silver snake around the emeralds in this necklace, holding them f
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -81,7 +81,7 @@ Fine strips of silver snake around the emeralds in this necklace, holding them f
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -95,7 +95,7 @@ Heavily set with gemstones, this necklace weighs more than expected.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp
@@ -109,7 +109,7 @@ Heavily set with gemstones, this necklace weighs more than expected.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 35 gp

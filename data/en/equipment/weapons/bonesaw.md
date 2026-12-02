@@ -37,21 +37,21 @@ properties:
 
 # Bonesaw
 
-> For the lightly enchanted variant see [Bonesaw (+1)](https://bg3.wiki/wiki/Bonesaw_(%2B1))
+> For the lightly enchanted variant see [Bonesaw (+1)](bonesaw-plus-1.md)
 
-**Bonesaw** is a common variant of the [Longswords](https://bg3.wiki/wiki/Longswords) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Bonesaw** is a common variant of the [Longswords](../other/longswords.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 The saw's teeth are blunt and rusted, it's beautiful metalwork barely visible beneath a layer of black, coagulated blood.
 
 ## Properties
 
-- **One-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 40 gp
@@ -60,7 +60,7 @@ The saw's teeth are blunt and rusted, it's beautiful metalwork barely visible be
 ## Where to find
 
 - [House of Healing](https://bg3.wiki/wiki/House_of_Healing): Carried by [Sister Julia](https://bg3.wiki/wiki/Julia)
-- On the table below a performing couple tapestry near [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin)
+- On the table below a performing couple tapestry near [Sister Lidwin](../../creatures/anna-lidwin.md)
 
 ## Notes
 

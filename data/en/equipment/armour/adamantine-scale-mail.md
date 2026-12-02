@@ -24,7 +24,7 @@ properties:
 
 # Adamantine Scale Mail
 
-Adamantine Scale Mail is a very rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces all incoming damage by 1 and sends attackers [Reeling](https://bg3.wiki/wiki/Reeling_(condition)). In addition, attacks cannot land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the user.
+Adamantine Scale Mail is a very rare [Medium Armour](armour.md) that reduces all incoming damage by 1 and sends attackers [Reeling](../../conditions/reeling.md). In addition, attacks cannot land [Critical Hits](../../core-rules/critical-hit.md) on the user.
 
 The adamantine scales hug your body like a second skin - a heavy, near-impregnable skin.
 
@@ -32,10 +32,10 @@ The adamantine scales hug your body like a second skin - a heavy, near-impregnab
 
 16
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Very rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -48,13 +48,13 @@ The adamantine scales hug your body like a second skin - a heavy, near-impregnab
 
 The wearer of this item gains:
 
-- Attackers can't land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer.
+- Attackers can't land [Critical Hits](../../core-rules/critical-hit.md) on the wearer.
 
-- **[Magical Plate](https://bg3.wiki/wiki/Magical_Plate_(-1))**: All incoming damage is reduced by 1
+- **[Magical Plate](../../features/passive/magical-plate-1.md)**: All incoming damage is reduced by 1
 
-- **[Adamantine Backlash](https://bg3.wiki/wiki/Adamantine_Backlash)**: When a melee attack hits you, the attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 2 turns.
+- **[Adamantine Backlash](../../features/passive/adamantine-backlash.md)**: When a melee attack hits you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
@@ -62,12 +62,12 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Adamantine Backlash](https://bg3.wiki/wiki/Adamantine_Backlash):*
+*Notes included from [Adamantine Backlash](../../features/passive/adamantine-backlash.md):*
 
-- The [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) condition clears when the reeling creature makes any attack roll, regardless of target or success.
+- The [Reeling](../../conditions/reeling.md) condition clears when the reeling creature makes any attack roll, regardless of target or success.
 
 ## Bugs
 
-*Bugs included from [Adamantine Backlash](https://bg3.wiki/wiki/Adamantine_Backlash):*
+*Bugs included from [Adamantine Backlash](../../features/passive/adamantine-backlash.md):*
 
 - If the attacking creature is already reeling, the attack clears the condition, but it is not reapplied.

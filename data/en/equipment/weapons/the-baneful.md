@@ -39,21 +39,21 @@ properties:
 
 # The Baneful
 
-The Baneful is a rare +1 [shortsword](https://bg3.wiki/wiki/Shortswords) that applies the [Bane](https://bg3.wiki/wiki/Bane_(condition)) condition on hit. This blade's magical powers only function if it's [Bound](https://bg3.wiki/wiki/Bound_Weapon) to an Eldritch Knight or is a Warlock's [Pact Weapon](https://bg3.wiki/wiki/Pact_Weapon).
+The Baneful is a rare +1 [shortsword](../other/shortswords.md) that applies the [Bane](../../conditions/bane-condition.md) condition on hit. This blade's magical powers only function if it's [Bound](../../conditions/bound-weapon.md) to an Eldritch Knight or is a Warlock's [Pact Weapon](../../conditions/pact-weapon.md).
 
 The wizard [Otiluke](https://forgottenrealms.fandom.com/wiki/Otiluke) wrote about bound weapons and their propensity to coalesce with their wielder as the pair come together. He also wrote about their dangers, which are manifold, and their benefits, which make the danger worth it.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 190 gp / 250 gpHHonour
@@ -63,30 +63,30 @@ The wizard [Otiluke](https://forgottenrealms.fandom.com/wiki/Otiluke) wrote abou
 
 **The holder of this item gains:**
 
-- **[Favoured Weapon](https://bg3.wiki/wiki/Favoured_Weapon)**: This weapon has a +1 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- **[Favoured Weapon](../../features/passive/favoured-weapon.md)**: This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).
 
-- **[Baneful Bond](https://bg3.wiki/wiki/Baneful_Bond)**: On a hit, possibly [Bane](https://bg3.wiki/wiki/Bane_(condition)) your target.
+- **[Baneful Bond](../../features/passive/baneful-bond.md)**: On a hit, possibly [Bane](../../conditions/bane-condition.md) your target.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
 
 ## Notes
 
-- This sword's magical powers only function if it's [bound](https://bg3.wiki/wiki/Weapon_Bond) to an [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) or is a [Warlock](https://bg3.wiki/wiki/Warlock)'s [Pact](https://bg3.wiki/wiki/Bind_Pact_Weapon) or [Hexed](https://bg3.wiki/wiki/Bind_Hexed_Weapon) weapon. These effects are in addition to the weapon's +1 enchantment. Due to both the enchantment and the favoured weapon bonus stacking, this weapon is effectively a +2 weapon when bound.
+- This sword's magical powers only function if it's [bound](../../features/actions/weapon-bond.md) to an [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) or is a [Warlock](../../classes/warlock.md)'s [Pact](../../features/actions/bind-pact-weapon.md) or [Hexed](../../features/actions/bind-hexed-weapon.md) weapon. These effects are in addition to the weapon's +1 enchantment. Due to both the enchantment and the favoured weapon bonus stacking, this weapon is effectively a +2 weapon when bound.
 
-*Notes included from [Baneful Bond](https://bg3.wiki/wiki/Baneful_Bond):*
+*Notes included from [Baneful Bond](../../features/passive/baneful-bond.md):*
 
 - Baneful Bond does not display a saving throw roll in the combat log.
 
 ## Bugs
 
-- Although the description only mentions [Bound Weapon](https://bg3.wiki/wiki/Bound_Weapon_(condition)) and [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon) as enabling its **Favoured Weapon** passive, the [Hexblade's](https://bg3.wiki/wiki/Hexblade) [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon) also works.
+- Although the description only mentions [Bound Weapon](../../conditions/bound-weapon.md) and [Bind Pact Weapon](../../features/actions/bind-pact-weapon.md) as enabling its **Favoured Weapon** passive, the [Hexblade's](../../classes/subclasses/the-hexblade.md) [Bind Hexed Weapon](../../features/actions/bind-hexed-weapon.md) also works.

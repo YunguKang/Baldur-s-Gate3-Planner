@@ -24,68 +24,68 @@ properties:
 
 # Shortswords
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• Shortswords<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• Shortswords<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Shortswords are a type of one-handed martial melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most shortswords, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Shortsword](https://bg3.wiki/wiki/Shortsword). Further down below, you can find a list of all shortswords in the game.
+Shortswords are a type of one-handed martial melee [weapon](../weapons/weapons.md). The following are some base attributes common to most shortswords, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Shortsword](../weapons/shortsword.md). Further down below, you can find a list of all shortswords in the game.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
   - One-Handed
   - Melee: 1.5 m (5 ft)
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of shortswords
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Practice Sword](https://bg3.wiki/wiki/Practice_Sword) |  | 1d4 | Bludgeoning | 0.6 kg<br>1.2 lb | 1 |  |
-| [Rusty Shortsword](https://bg3.wiki/wiki/Rusty_Shortsword) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 2 |  |
-| [Shortsword](https://bg3.wiki/wiki/Shortsword) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Trepan](https://bg3.wiki/wiki/Trepan) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Chessa's Practice Sword](https://bg3.wiki/wiki/Chessa%27s_Practice_Sword) |  | 1d4 | Bludgeoning | 0.6 kg<br>1.2 lb | 1 |  |
-| [Harper Blade](https://bg3.wiki/wiki/Harper_Blade) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
-| [Kass' Practice Sword](https://bg3.wiki/wiki/Kass%27_Practice_Sword) |  | 1d4 | Bludgeoning | 0.6 kg<br>1.2 lb | 1 |  |
-| [Assassin's Shortsword](https://bg3.wiki/wiki/Assassin%27s_Shortsword) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 65 | • [Advantage](https://bg3.wiki/wiki/Advantage) on Stealth Checks. |
-| [Githyanki Shortsword (+1)](https://bg3.wiki/wiki/Githyanki_Shortsword_(%2B1)) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 40 |  |
-| [Render of Mind and Body](https://bg3.wiki/wiki/Render_of_Mind_and_Body) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 65 | [Psychic Steel Virtuoso](https://bg3.wiki/wiki/Psychic_Steel_Virtuoso)When the wielder attacks with [Advantage](https://bg3.wiki/wiki/Advantage), they deal an additional 1d8 [Psychic](https://bg3.wiki/wiki/Psychic). |
-| [Shadow Blade (weapon)](https://bg3.wiki/wiki/Shadow_Blade_(weapon)) |  | 2d8 | Psychic | 0.9 kg<br>1.8 lb | 65 | [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade_(passive_feature))You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against Lightly or Heavily Obscured targets when using this blade. |
-| [Shortsword +1](https://bg3.wiki/wiki/Shortsword_%2B1) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 40 |  |
-| [Shortsword of First Blood](https://bg3.wiki/wiki/Shortsword_of_First_Blood) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 65 | [Break the Unbroken](https://bg3.wiki/wiki/Break_the_Unbroken)Deals an additional 1d8 [Piercing](https://bg3.wiki/wiki/Piercing) to targets that still have all their [hit points](https://bg3.wiki/wiki/Hit_Points). |
-| [Steelforged Sword](https://bg3.wiki/wiki/Steelforged_Sword) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 60 |  |
-| [Trepan (+1)](https://bg3.wiki/wiki/Trepan_(%2B1)) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 16 | [Trephination](https://bg3.wiki/wiki/Trephination) (Action) Make a burr hole into an enemy's skull and possibly knock them [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Ambusher](https://bg3.wiki/wiki/Ambusher) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Sentinel Weapon](https://bg3.wiki/wiki/Sentinel_Weapon)Gain a +1 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) [Ability Checks](https://bg3.wiki/wiki/Checks).[Ambusher's Streak](https://bg3.wiki/wiki/Ambusher%27s_Streak)In combat, you deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage against creatures that haven't taken a turn yet. |
-| [Fleshrender](https://bg3.wiki/wiki/Fleshrender) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Part the Flesh](https://bg3.wiki/wiki/Part_the_Flesh) (Action) Thrust forward with diabolical precision, possibly stymying your target's ability to heal. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [Shortsword +2](https://bg3.wiki/wiki/Shortsword_%2B2) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 95 |  |
-| [Slicing Shortsword](https://bg3.wiki/wiki/Slicing_Shortsword) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Deepflesh Slice](https://bg3.wiki/wiki/Deepflesh_Slice)When the wielder attacks with [Advantage](https://bg3.wiki/wiki/Advantage), the attack inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)). |
-| [Sword of Clutching Umbra](https://bg3.wiki/wiki/Sword_of_Clutching_Umbra) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow) (Action) Strike an enemy, adding your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to the damage. Moreover, if the attack hits, it deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage. This attack doesn't break concealment. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).) |
-| [The Baneful](https://bg3.wiki/wiki/The_Baneful) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Favoured Weapon](https://bg3.wiki/wiki/Favoured_Weapon)This weapon has a +1 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).[Baneful Bond](https://bg3.wiki/wiki/Baneful_Bond)On a hit, possibly [Bane](https://bg3.wiki/wiki/Bane_(condition)) your target. |
-| [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 480 | [Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger)Reduce the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking by 1. This effect can stack. When you roll 2 damage or less, reroll the dice, taking the highest result.[Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade_(passive_feature))You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against Lightly or Heavily Obscured targets when using this blade. |
-| [Sword of Life Stealing](https://bg3.wiki/wiki/Sword_of_Life_Stealing) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 480 | [Life Stealing Critical](https://bg3.wiki/wiki/Life_Stealing_Critical)On a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), the target takes an extra 10 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage as long as it isn't a construct or an undead. You also gain 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). |
-| [Crimson Mischief](https://bg3.wiki/wiki/Crimson_Mischief) | +2 | 1d6 + 2<br>1d4 | Piercing<br>Necrotic | 0.9 kg<br>1.8 lb | 640 | [Prey Upon the Weak](https://bg3.wiki/wiki/Prey_Upon_the_Weak)This weapon deals an additional 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage against targets with 50% of their [hit points](https://bg3.wiki/wiki/Hit_Points) or fewer.Main hand only:[Redvein Savagery](https://bg3.wiki/wiki/Redvein_Savagery)When you make an attack with [Advantage](https://bg3.wiki/wiki/Advantage), the target takes an additional 7 [Piercing](https://bg3.wiki/wiki/Piercing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.Off-hand only:[Crimson Weapon](https://bg3.wiki/wiki/Crimson_Weapon)When you make an attack with your off-hand weapon, you can add your [Ability Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack. |
+| [Githyanki Shortsword](../weapons/githyanki-shortsword.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Practice Sword](../weapons/practice-sword.md) |  | 1d4 | Bludgeoning | 0.6 kg<br>1.2 lb | 1 |  |
+| [Rusty Shortsword](../weapons/rusty-shortsword.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 2 |  |
+| [Shortsword](../weapons/shortsword.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Trepan](../weapons/trepan.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Chessa's Practice Sword](../weapons/chessas-practice-sword.md) |  | 1d4 | Bludgeoning | 0.6 kg<br>1.2 lb | 1 |  |
+| [Harper Blade](../weapons/harper-blade.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 16 |  |
+| [Kass' Practice Sword](../weapons/kass-practice-sword.md) |  | 1d4 | Bludgeoning | 0.6 kg<br>1.2 lb | 1 |  |
+| [Assassin's Shortsword](../weapons/assassins-shortsword.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 65 | • [Advantage](../../core-rules/advantage.md) on Stealth Checks. |
+| [Githyanki Shortsword (+1)](../weapons/githyanki-shortsword-plus-1.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 40 |  |
+| [Render of Mind and Body](../weapons/render-of-mind-and-body.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 65 | [Psychic Steel Virtuoso](../../features/passive/psychic-steel-virtuoso.md)When the wielder attacks with [Advantage](../../core-rules/advantage.md), they deal an additional 1d8 [Psychic](../../core-rules/damage-types/psychic.md). |
+| [Shadow Blade (weapon)](../weapons/shadow-blade-weapon.md) |  | 2d8 | Psychic | 0.9 kg<br>1.8 lb | 65 | [Shadow Blade](../../features/passive/shadow-blade-passive-feature.md)You have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Lightly or Heavily Obscured targets when using this blade. |
+| [Shortsword +1](../weapons/shortsword-plus-1.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 40 |  |
+| [Shortsword of First Blood](../weapons/shortsword-of-first-blood.md) |  | 1d6 | Piercing | 0.9 kg<br>1.8 lb | 65 | [Break the Unbroken](../../features/passive/break-the-unbroken.md)Deals an additional 1d8 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md). |
+| [Steelforged Sword](../weapons/steelforged-sword.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 60 |  |
+| [Trepan (+1)](../weapons/trepan-plus-1.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 16 | [Trephination](../../features/actions/trephination.md) (Action) Make a burr hole into an enemy's skull and possibly knock them [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Ambusher](../weapons/ambusher.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Sentinel Weapon](../../features/passive/sentinel-weapon.md)Gain a +1 bonus to [Initiative](../../core-rules/initiative.md) rolls and [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Ability Checks](../../core-rules/abilities.md).[Ambusher's Streak](../../features/passive/ambushers-streak.md)In combat, you deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage against creatures that haven't taken a turn yet. |
+| [Fleshrender](../weapons/fleshrender.md) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Part the Flesh](../../features/actions/part-the-flesh.md) (Action) Thrust forward with diabolical precision, possibly stymying your target's ability to heal. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [Shortsword +2](../weapons/shortsword-plus-2.md) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 95 |  |
+| [Slicing Shortsword](../weapons/slicing-shortsword.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Deepflesh Slice](../../features/passive/deepflesh-slice.md)When the wielder attacks with [Advantage](../../core-rules/advantage.md), the attack inflicts [Bleeding](../../conditions/bleeding.md). |
+| [Sword of Clutching Umbra](../weapons/sword-of-clutching-umbra.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md) (Action) Strike an enemy, adding your [proficiency bonus](../../core-rules/proficiency.md) to the damage. Moreover, if the attack hits, it deals an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md)[DRS](../../core-rules/damage-mechanics.md) damage. This attack doesn't break concealment. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| [The Baneful](../weapons/the-baneful.md) | +1 | 1d6 + 1 | Piercing | 0.9 kg<br>1.8 lb | 190 | [Favoured Weapon](../../features/passive/favoured-weapon.md)This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).[Baneful Bond](../../features/passive/baneful-bond.md)On a hit, possibly [Bane](../../conditions/bane-condition.md) your target. |
+| [Knife of the Undermountain King](../weapons/knife-of-the-undermountain-king.md) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 480 | [Organ Rearranger](../../features/passive/organ-rearranger.md)Reduce the number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking by 1. This effect can stack. When you roll 2 damage or less, reroll the dice, taking the highest result.[Shadow Blade](../../features/passive/shadow-blade-passive-feature.md)You have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Lightly or Heavily Obscured targets when using this blade. |
+| [Sword of Life Stealing](../weapons/sword-of-life-stealing.md) | +2 | 1d6 + 2 | Piercing | 0.9 kg<br>1.8 lb | 480 | [Life Stealing Critical](../../features/passive/life-stealing-critical.md)On a [Critical Hit](../../core-rules/critical-hit.md), the target takes an extra 10 [Necrotic](../../core-rules/damage-types/necrotic.md)[DRS](../../core-rules/damage-mechanics.md) damage as long as it isn't a construct or an undead. You also gain 10 [temporary hit points](../../core-rules/hit-points.md). |
+| [Crimson Mischief](../weapons/crimson-mischief.md) | +2 | 1d6 + 2<br>1d4 | Piercing<br>Necrotic | 0.9 kg<br>1.8 lb | 640 | [Prey Upon the Weak](../../features/passive/prey-upon-the-weak.md)This weapon deals an additional 1d4 [Piercing](../../core-rules/damage-types/piercing.md) damage against targets with 50% of their [hit points](../../core-rules/hit-points.md) or fewer.Main hand only:[Redvein Savagery](../../features/passive/redvein-savagery.md)When you make an attack with [Advantage](../../core-rules/advantage.md), the target takes an additional 7 [Piercing](../../core-rules/damage-types/piercing.md)[DRS](../../core-rules/damage-mechanics.md) damage.Off-hand only:[Crimson Weapon](../../features/passive/crimson-weapon.md)When you make an attack with your off-hand weapon, you can add your [Ability Modifier](../../core-rules/abilities.md) to the damage of the attack. |
 
 ## Legacy content
 
-- [Darkblade](https://bg3.wiki/wiki/Darkblade) - *unobtainable*
-- [Executioner Sword](https://bg3.wiki/wiki/Executioner_Sword) - *unobtainable*
-- [Shortsword (Yurgir)](https://bg3.wiki/wiki/Shortsword_(Yurgir)) - *unusable*
-- [Vicious Shortsword](https://bg3.wiki/wiki/Vicious_Shortsword) - *unobtainable*
+- [Darkblade](../weapons/darkblade.md) - *unobtainable*
+- [Executioner Sword](../weapons/executioner-sword.md) - *unobtainable*
+- [Shortsword (Yurgir)](../weapons/shortsword-yurgir.md) - *unusable*
+- [Vicious Shortsword](../weapons/vicious-shortsword.md) - *unobtainable*

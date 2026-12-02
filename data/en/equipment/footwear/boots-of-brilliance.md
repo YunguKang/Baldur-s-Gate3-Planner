@@ -23,13 +23,13 @@ properties:
 
 # Boots of Brilliance
 
-Boots of Brilliance are a rare pair of [Boots](https://bg3.wiki/wiki/Boots) that allow the wearer to replenish one [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) charge once per long rest.
+Boots of Brilliance are a rare pair of [Boots](../other/footwear.md) that allow the wearer to replenish one [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md) charge once per long rest.
 
 Tiny bells are sewn into the boots' cuffs. They jingle subtly with every step.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,12 +42,12 @@ Tiny bells are sewn into the boots' cuffs. They jingle subtly with every step.
 
 The wearer of this item gains:
 
-- **[Restore Bardic Inspiration](https://bg3.wiki/wiki/Restore_Bardic_Inspiration) (Action)**: Play your instrument to restore one of your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) slots. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Restore Bardic Inspiration](../../features/actions/restore-bardic-inspiration.md) (Action)**: Play your instrument to restore one of your [Bardic Inspiration](../../features/other/bardic-inspiration-resource.md) slots. (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -632 Y: -723: In a heavy chest in the room just north of [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -632 Y: -723: In a heavy chest in the room just north of [Yurgir](https://bg3.wiki/wiki/Yurgir)
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access), these were dropped by a Mimic in [Grymforge](https://bg3.wiki/wiki/Grymforge). In the final release, that Mimic now drops [Wondrous Gloves](https://bg3.wiki/wiki/Wondrous_Gloves).
+- In [Early Access](../../meta/early-access.md), these were dropped by a Mimic in [Grymforge](../../locations/grymforge.md). In the final release, that Mimic now drops [Wondrous Gloves](../handwear/wondrous-gloves.md).

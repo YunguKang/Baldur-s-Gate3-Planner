@@ -37,19 +37,19 @@ properties:
 
 # Sword of Justice
 
-Sword of Justice is an uncommon +1 [greatsword](https://bg3.wiki/wiki/Greatswords) that grants its wielder the [Tyr's Protection](https://bg3.wiki/wiki/Tyr%27s_Protection) spell.
+Sword of Justice is an uncommon +1 [greatsword](../other/greatswords.md) that grants its wielder the [Tyr's Protection](../../spells/level-1/tyrs-protection.md) spell.
 
 The words 'Deliverance. Justice. Vengeance.' are engraved on the base of this sword. They echo in your mind.
 
 ## Properties
 
-- **Damage**: 2d6 + 1 (3~13) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d6 + 1 (3~13) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
@@ -60,18 +60,18 @@ The words 'Deliverance. Justice. Vengeance.' are engraved on the base of this sw
 
 **The holder of this item gains:**
 
-- **[Tyr's Protection](https://bg3.wiki/wiki/Tyr%27s_Protection) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Tyr's Protection](../../spells/level-1/tyrs-protection.md) (Bonus Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road_Toll_House) X: 110 Y: 560: Carried by [Anders](https://bg3.wiki/wiki/Anders), can be looted or rewarded by him for killing [Karlach](https://bg3.wiki/wiki/Karlach) in [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
+- [Risen Road Toll House](../../locations/the-risen-road.md) X: 110 Y: 560: Carried by [Anders](../../creatures/anders.md), can be looted or rewarded by him for killing [Karlach](../../creatures/karlach.md) in [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)

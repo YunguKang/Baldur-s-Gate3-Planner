@@ -19,13 +19,13 @@ uids:
 
 # Silver Necklace
 
-**Silver Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets) that is primarily sold for gold or bartered to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Necklace** is a common [Amulet](amulets.md) that is primarily sold for gold or bartered to [Traders](../../core-rules/traders.md).
 
 Sapphire necklaces are popular among Baldur's Gate's patriars as mourning garb - the heavy teardrop-shaped stones represent the weight of their loss.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 25 gp
@@ -33,13 +33,13 @@ Sapphire necklaces are popular among Baldur's Gate's patriars as mourning garb -
 
 # Variant
 
-**Silver Necklace** is a common [Amulet](https://bg3.wiki/wiki/Amulets) that is primarily sold for gold or bartered to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Necklace** is a common [Amulet](amulets.md) that is primarily sold for gold or bartered to [Traders](../../core-rules/traders.md).
 
 Sapphire necklaces are popular among Baldur's Gate's patriars as mourning garb - the heavy teardrop-shaped stones represent the weight of their loss.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 25 gp

@@ -19,7 +19,7 @@ uids:
 
 # Breastplate +2
 
-Breastplate +2 is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Piercing damage and grants a +1 bonus to Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Breastplate +2 is a rare [Medium Armour](armour.md) that reduces Piercing damage and grants a +1 bonus to Dexterity [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md).
 
 This garment's previous owner left a few minor personal effects in its inner breast pocket: a scrap of sassafrass, a short bit of thread, and half a peppermint.
 
@@ -27,10 +27,10 @@ This garment's previous owner left a few minor personal effects in its inner bre
 
 16
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 9 kg (18 lb)
@@ -41,9 +41,9 @@ This garment's previous owner left a few minor personal effects in its inner bre
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- **[Balance](https://bg3.wiki/wiki/Balance)**: Gain a +1 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- **[Balance](../../features/passive/balance.md)**: Gain a +1 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md)
 
 ## Where to find
 
@@ -51,6 +51,6 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Balance](https://bg3.wiki/wiki/Balance):*
+*Notes included from [Balance](../../features/passive/balance.md):*
 
 - The bonus to Dexterity ability checks from **Balance** does not appear on the character but is correctly added when rolled.

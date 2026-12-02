@@ -39,19 +39,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Blood-Bound Blade is a rare, lightly enchanted (+1) special variant of the [Longswords](https://bg3.wiki/wiki/Longsword) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+Blood-Bound Blade is a rare, lightly enchanted (+1) special variant of the [Longswords](longsword.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 This weapon was wielded by the lionlike eldritch knight Cypress of the Starfeller clan, who took on challenges of the heart and mind with palpable brilliance, and fought with a skill and heated intensity that was almost solar.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 250 gp
@@ -61,25 +61,25 @@ This weapon was wielded by the lionlike eldritch knight Cypress of the Starfelle
 
 **The holder of this item gains:**
 
-- This blade's magical powers only function if it is bound to an [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) or is a Warlock's [Pact Weapon](https://bg3.wiki/wiki/Pact_Weapon).
+- This blade's magical powers only function if it is bound to an [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) or is a Warlock's [Pact Weapon](../../conditions/pact-weapon.md).
 
-- **[Favoured Weapon](https://bg3.wiki/wiki/Favoured_Weapon)**: This weapon has a +1 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- **[Favoured Weapon](../../features/passive/favoured-weapon.md)**: This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).
 
-- **[Synchronicity](https://bg3.wiki/wiki/Synchronicity)**: This weapon deals additional damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+- **[Synchronicity](https://bg3.wiki/wiki/Synchronicity)**: This weapon deals additional damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 
-- This weapon gains the condition [Arcanely Honed](https://bg3.wiki/wiki/Arcanely_Honed) if it is the target of [Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond) or [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon).
+- This weapon gains the condition [Arcanely Honed](https://bg3.wiki/wiki/Arcanely_Honed) if it is the target of [Weapon Bond](../../features/actions/weapon-bond.md) or [Bind Pact Weapon](../../features/actions/bind-pact-weapon.md).
 
 ## Bugs
 

@@ -39,20 +39,20 @@ properties:
 
 # Club of Hill Giant Strength
 
-Club of Hill Giant Strength is an uncommon [club](https://bg3.wiki/wiki/Clubs) that that sets the wearer's [Strength](https://bg3.wiki/wiki/Strength) to 19.
+Club of Hill Giant Strength is an uncommon [club](../other/clubs.md) that that sets the wearer's [Strength](../../core-rules/abilities/strength.md) to 19.
 
 Though this rotting chair leg doesn't look like much, every splinter vibrates with barely-contained power.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -63,13 +63,13 @@ Though this rotting chair leg doesn't look like much, every splinter vibrates wi
 
 **The holder of this item gains:**
 
-- **[Splinters of a Giant's Might](https://bg3.wiki/wiki/Splinters_of_a_Giant%27s_Might)**: Increases [Strength](https://bg3.wiki/wiki/Strength) to 19.
+- **[Splinters of a Giant's Might](../../features/passive/splinters-of-a-giants-might.md)**: Increases [Strength](../../core-rules/abilities/strength.md) to 19.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -85,4 +85,4 @@ Though this rotting chair leg doesn't look like much, every splinter vibrates wi
 
 - According to D&D rules, this item should be named *Club of Ogre Strength*, because [Ogres](https://www.dndbeyond.com/monsters/16969-ogre) have STR = 19 while [Hill Giants](https://www.dndbeyond.com/monsters/16923-hill-giant) have STR = 21.
 - The in-game model has the word "STRENGTH" engraved on it in the [Dethek](https://forgottenrealms.fandom.com/wiki/Dethek) runic script.
-- Patch 1 changed the [Strength](https://bg3.wiki/wiki/Strength) increase from 15 to 19.
+- Patch 1 changed the [Strength](../../core-rules/abilities/strength.md) increase from 15 to 19.

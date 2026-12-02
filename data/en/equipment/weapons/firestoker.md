@@ -38,20 +38,20 @@ properties:
 
 # Firestoker
 
-The Firestoker is an uncommon [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbows) that deals additional damage to [Burning](https://bg3.wiki/wiki/Burning_(condition)) targets.
+The Firestoker is an uncommon [Hand Crossbow](../other/hand-crossbows.md) that deals additional damage to [Burning](../../conditions/burning.md) targets.
 
 Though the crossbow's bolts look burning hot, they are pleasantly warm to the touch.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
+  - [Hand Crossbows](../other/hand-crossbows.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -62,16 +62,16 @@ Though the crossbow's bolts look burning hot, they are pleasantly warm to the to
 
 **The holder of this item gains:**
 
-- **[Burned Alive](https://bg3.wiki/wiki/Burned_Alive)**: Deals an additional 1d4 [Weapon](https://bg3.wiki/wiki/Weapon) damage to [Burning](https://bg3.wiki/wiki/Burning_(condition)) targets.
+- **[Burned Alive](../../features/passive/burned-alive.md)**: Deals an additional 1d4 [Weapon](weapons.md) damage to [Burning](../../conditions/burning.md) targets.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Mobile Shot](https://bg3.wiki/wiki/Mobile_Shot) (Bonus Action)**: After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mobile Shot](../../features/actions/mobile-shot.md) (Bonus Action)**: After using [Dash](../../features/actions/dash.md) or [Disengage](../../features/actions/disengage.md) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -574 Y: 382: In an opulent chest in the Dormitory room with the [Hellsboars](https://bg3.wiki/wiki/Hellsboar_(creature))
+- [Grymforge](../../locations/grymforge.md) X: -574 Y: 382: In an opulent chest in the Dormitory room with the [Hellsboars](https://bg3.wiki/wiki/Hellsboar_(creature))

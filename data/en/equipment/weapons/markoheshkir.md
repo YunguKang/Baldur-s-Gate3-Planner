@@ -46,20 +46,20 @@ properties:
 
 # Markoheshkir
 
-Markoheshkir is a legendary +2 [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) which empowers the wielder's spells and can be tuned towards a certain element, granting extra spells and effects. It can also cast a spell for free, once per [long rest](https://bg3.wiki/wiki/Long_Rest).
+Markoheshkir is a legendary +2 [Quarterstaff](../other/quarterstaves.md) which empowers the wielder's spells and can be tuned towards a certain element, granting extra spells and effects. It can also cast a spell for free, once per [long rest](../../core-rules/resting.md).
 
 [Kereska](https://forgottenrealms.fandom.com/wiki/Kereska), draconic goddess of arcane knowledge, imbues many chromatic dragons with their magic. This includes their exquisite and terrible breath, which has wrenched giants from their tall thrones, and destroyed civilisations of smallfolk.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Legendary
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 640 gp
@@ -69,31 +69,31 @@ Markoheshkir is a legendary +2 [Quarterstaff](https://bg3.wiki/wiki/Quarterstave
 
 **The holder of this item gains:**
 
-- **[Kereska's Favour](https://bg3.wiki/wiki/Kereska%27s_Favour) (Action)**: Imbue yourself with elemental energy sourced from the draconic goddess, Kereska. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Kereska's Favour](../../spells/level-4/kereskas-favour.md) (Action)**: Imbue yourself with elemental energy sourced from the draconic goddess, Kereska. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
-- **[Arcane Battery](https://bg3.wiki/wiki/Arcane_Battery)**: Alleviate the arcane burden of spellcasting with the power of this staff. The next spell you cast doesn't cost a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- **[Arcane Battery](../../features/passive/arcane-battery.md)**: Alleviate the arcane burden of spellcasting with the power of this staff. The next spell you cast doesn't cost a [spell slot](../../spells/spells.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) X: 4970 Y: 705: in a [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability)
+- [Ramazith's Tower](../../locations/ramaziths-tower.md) X: 4970 Y: 705: in a [Globe of Invulnerability](../../spells/level-6/globe-of-invulnerability.md)
 
 ## Notes
 
-- A party member must use [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) to see the lever and then pass a DC 20 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check), which disables the globe.
+- A party member must use [See Invisibility](../../spells/level-2/see-invisibility.md) to see the lever and then pass a DC 20 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md), which disables the globe.
 - Unequipping the staff after casting Kereska's Favour removes the spell. Re-equipping the staff does not restore the buff while Kereska's Favour is still on cooldown.
 
 ## Bugs
 
-*Bugs included from [Arcane Battery](https://bg3.wiki/wiki/Arcane_Battery):*
+*Bugs included from [Arcane Battery](../../features/passive/arcane-battery.md):*
 
-- The [long rest](https://bg3.wiki/wiki/Resting#Long_rest) cooldown restriction on Arcane Battery is per *character*, rather than per *item*. As such, Arcane Battery can be used repeatedly by passing the weapon possessing this feature to different characters, activating it once on each.
+- The [long rest](../../core-rules/resting.md) cooldown restriction on Arcane Battery is per *character*, rather than per *item*. As such, Arcane Battery can be used repeatedly by passing the weapon possessing this feature to different characters, activating it once on each.
 - Arcane Battery is still consumed if active when the character casts a cantrip, despite cantrips not being highlighted in the character's cast bar.
-- Toggling Arcane Battery highlights some abilities and items that do not consume spell slots, such as [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre) and [spell scrolls](https://bg3.wiki/wiki/Scrolls); these abilities and items activate properly, but are still consumed (along with Arcane Battery) in the process.
+- Toggling Arcane Battery highlights some abilities and items that do not consume spell slots, such as [Danse Macabre](../../spells/level-5/danse-macabre.md) and [spell scrolls](../../items/consumables/scrolls.md); these abilities and items activate properly, but are still consumed (along with Arcane Battery) in the process.

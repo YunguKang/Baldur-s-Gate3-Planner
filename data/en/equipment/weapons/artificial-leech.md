@@ -38,23 +38,23 @@ properties:
 
 # Artificial Leech
 
-> For the lightly enchanted variant see [Artificial Leech (+1)](https://bg3.wiki/wiki/Artificial_Leech_(%2B1))
+> For the lightly enchanted variant see [Artificial Leech (+1)](artificial-leech-plus-1.md)
 
-**Artificial Leech** is a common variant of the [Daggers](https://bg3.wiki/wiki/Daggers) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Artificial Leech** is a common variant of the [Daggers](../other/daggers.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 Though blood and age have rusted the mechanism, a good twist can still make the blades on this bloodletting device spin.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 16 gp
@@ -63,7 +63,7 @@ Though blood and age have rusted the mechanism, a good twist can still make the 
 ## Where to find
 
 - In the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) in Act Two
-- In [Araj Oblodra's](https://bg3.wiki/wiki/Araj_Oblodra) basement at [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) in Act Three
+- In [Araj Oblodra's](../../creatures/araj-oblodra.md) basement at [Crimson Draughts](../../locations/crimson-draughts.md) in Act Three
 
 ## Bugs
 

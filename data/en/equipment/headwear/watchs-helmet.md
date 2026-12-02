@@ -20,14 +20,14 @@ uids:
 
 # Watch's Helmet
 
-**Watch's Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear) that improves the wearer's Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+**Watch's Helmet** is a common [Helmet](../other/headwear.md) that improves the wearer's Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 Any padding that once lined this helmet has long since worn away.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -37,25 +37,25 @@ Any padding that once lined this helmet has long since worn away.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: on a shelf in the Infiltration Training room
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: on a shelf in the Infiltration Training room
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Watch's Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear) that improves the wearer's Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+**Watch's Helmet** is a common [Helmet](../other/headwear.md) that improves the wearer's Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 Any padding that once lined this helmet has long since worn away.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -65,4 +65,4 @@ Any padding that once lined this helmet has long since worn away.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1

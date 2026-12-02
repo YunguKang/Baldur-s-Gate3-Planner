@@ -35,20 +35,20 @@ properties:
 
 # Rusty Handaxe
 
-**Rusty Handaxe** is a common variant of the [Handaxes](https://bg3.wiki/wiki/Handaxes) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Rusty Handaxe** is a common variant of the [Handaxes](../other/handaxes.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 This handaxe is so banjaxed, it's[sic] only possible use could be as a kind of flaky backscratcher.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Handaxes](https://bg3.wiki/wiki/Handaxes)
+  - [Handaxes](../other/handaxes.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 2 gp
@@ -56,6 +56,6 @@ This handaxe is so banjaxed, it's[sic] only possible use could be as a kind of f
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)

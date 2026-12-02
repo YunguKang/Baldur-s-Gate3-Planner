@@ -34,19 +34,19 @@ properties:
 
 # Crude Mace
 
-**Crude Mace** is a common variant of the [Maces](https://bg3.wiki/wiki/Maces) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand.
+**Crude Mace** is a common variant of the [Maces](../other/maces.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand.
 
 Rotten rags and mud are the only things keeping this mace together.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 30 gp
@@ -54,14 +54,14 @@ Rotten rags and mud are the only things keeping this mace together.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp): Sold by [Grat](https://bg3.wiki/wiki/Grat) and also found carried by goblins throughout [Act One](https://bg3.wiki/wiki/Act_One)
+- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat](https://bg3.wiki/wiki/Grat) and also found carried by goblins throughout [Act One](../../quests/acts/act-one.md)
 
 ## Notes
 
-Prior to Patch #7 this mace could be found equipped by [Shadowheart](https://bg3.wiki/wiki/Shadowheart) following the crash of the Nautiloid in [Act One](https://bg3.wiki/wiki/Act_One), if her original mace was taken from her in the [Prologue](https://bg3.wiki/wiki/Prologue) and not in her inventory.<br>Since Patch #7 Shadowheart will not be given this mace and instead will have nothing equipped if her mace is removed during the prologue.
+Prior to Patch #7 this mace could be found equipped by [Shadowheart](../../creatures/shadowheart.md) following the crash of the Nautiloid in [Act One](../../quests/acts/act-one.md), if her original mace was taken from her in the [Prologue](../../quests/escape-the-nautiloid.md) and not in her inventory.<br>Since Patch #7 Shadowheart will not be given this mace and instead will have nothing equipped if her mace is removed during the prologue.

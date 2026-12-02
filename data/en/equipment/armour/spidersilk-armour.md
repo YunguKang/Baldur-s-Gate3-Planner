@@ -20,7 +20,7 @@ uids:
 
 # Spidersilk Armour
 
-Spidersilk Armour is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that aids the wearer with [Stealth](https://bg3.wiki/wiki/Stealth) checks and [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Spidersilk Armour is a rare [Light Armour](armour.md) that aids the wearer with [Stealth](../../core-rules/skills/stealth.md) checks and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 Tracings of glossy black spider-web mark this drow-made armour. It is supple, but strong - and made to blend in with the dark caves and crevices of the Underdark.
 
@@ -28,10 +28,10 @@ Tracings of glossy black spider-web mark this drow-made armour. It is supple, bu
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Weight: 5.8 kg (11.6 lb)
 - Price: 1150 gp
@@ -41,19 +41,19 @@ Tracings of glossy black spider-web mark this drow-made armour. It is supple, bu
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)
+- [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md)
 
-- **[Stealthy](https://bg3.wiki/wiki/Stealthy)**: Gain a +1 bonus to [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+- **[Stealthy](../../features/passive/stealthy.md)**: Gain a +1 bonus to [Stealth Checks](../../core-rules/skills/stealth.md).
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum): Worn by [Minthara](https://bg3.wiki/wiki/Minthara)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md): Worn by [Minthara](../../creatures/minthara.md)
 
 ## Notes
 
-- Unlike the visually similar [Faded Drow Leather Armour](https://bg3.wiki/wiki/Faded_Drow_Leather_Armour), the chest piece on this armour is metallic so will be gold and/or silver with most [Dyes](https://bg3.wiki/wiki/Dyes), which can lead to some unusual colour combinations.
+- Unlike the visually similar [Faded Drow Leather Armour](faded-drow-leather-armour.md), the chest piece on this armour is metallic so will be gold and/or silver with most [Dyes](../../core-rules/dyes.md), which can lead to some unusual colour combinations.
 
 ## Bugs
 
 - The in-game description of this item reads as, *"Advantage on Constitution Saving Throws Checks"*, likely omitting the word *"and"*.
-- Equipping a hireling with this armor, then dismissing and re-hiring them makes the armor's [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) bonus permanently disappear.
+- Equipping a hireling with this armor, then dismissing and re-hiring them makes the armor's [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) bonus permanently disappear.

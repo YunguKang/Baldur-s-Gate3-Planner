@@ -23,13 +23,13 @@ properties:
 
 # Poisoner's Robe
 
-The Poisoner's Robe is an uncommon piece of [Clothing](https://bg3.wiki/wiki/Clothing) that makes the wearer's poison spells deal more damage.
+The Poisoner's Robe is an uncommon piece of [Clothing](clothing.md) that makes the wearer's poison spells deal more damage.
 
 Found in the Spider Queen's stomach, this robe emanates a sour smell and stings to the touch.
 
 ## Properties
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -42,8 +42,8 @@ Found in the Spider Queen's stomach, this robe emanates a sour smell and stings 
 
 The wearer of this item gains:
 
-- **[Poison Trails](https://bg3.wiki/wiki/Poison_Trails)**: When the wearer casts a spell that deals [Poison](https://bg3.wiki/wiki/Poison) damage, it deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Poison Trails](../../features/passive/poison-trails.md)**: When the wearer casts a spell that deals [Poison](../../core-rules/damage-types/poison.md) damage, it deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Where to find
 
-- [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) X: -569 Y: -359: Carried by the [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch) in her lair
+- [Whispering Depths](../../locations/whispering-depths.md) X: -569 Y: -359: Carried by the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md) in her lair

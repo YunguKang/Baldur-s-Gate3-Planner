@@ -18,13 +18,13 @@ uids:
 
 # Ring of Protection
 
-The Ring of Protection is a rare [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer a bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The Ring of Protection is a rare [Ring](../other/rings.md) that grants the wearer a bonus to [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 Elegant motifs of warding - shields, targes, bucklers, and buffers - are faintly impressed into the metal round of the ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -34,9 +34,9 @@ Elegant motifs of warding - shields, targes, bucklers, and buffers - are faintly
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
-- [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
+- [Saving Throw](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) X: 84 Y: 73: Rewarded by [Mol](https://bg3.wiki/wiki/Mol) for completing the quest [Steal the Sacred Idol](https://bg3.wiki/wiki/Steal_the_Sacred_Idol) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) X: 84 Y: 73: Rewarded by [Mol](https://bg3.wiki/wiki/Mol) for completing the quest [Steal the Sacred Idol](https://bg3.wiki/wiki/Steal_the_Sacred_Idol) in the [Emerald Grove](../../locations/emerald-grove.md)

@@ -18,17 +18,17 @@ uids:
 
 # Clothes
 
-> See [Clothing](https://bg3.wiki/wiki/Clothing) for a list of all available clothing items.
+> See [Clothing](clothing.md) for a list of all available clothing items.
 
-**Clothes** are a common piece of [Clothing](https://bg3.wiki/wiki/Clothing) that provide no benefit to the character wearing them.
+**Clothes** are a common piece of [Clothing](clothing.md) that provide no benefit to the character wearing them.
 
 ## Properties
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -36,8 +36,8 @@ uids:
 
 ## Where to find
 
-- [Lower City](https://bg3.wiki/wiki/Lower_City) X: -213 Y: -20: Near to a picnic basket on the small ruined dock behind [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home)
+- [Lower City](../../locations/lower-city.md) X: -213 Y: -20: Near to a picnic basket on the small ruined dock behind [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home)
 
 ## Notes
 
-- Despite appearing to be camp clothing, this item actually uses the armour slot like other [Clothing](https://bg3.wiki/wiki/Clothing) items.
+- Despite appearing to be camp clothing, this item actually uses the armour slot like other [Clothing](clothing.md) items.

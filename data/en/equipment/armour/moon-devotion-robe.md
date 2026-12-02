@@ -26,17 +26,17 @@ uids:
 
 # Moon Devotion Robe
 
-Moon Devotion Robe is a very rare piece of [Clothing](https://bg3.wiki/wiki/Clothing). It grants [Advantage](https://bg3.wiki/wiki/Advantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) as well as the ability to cast [Produce Flame](https://bg3.wiki/wiki/Produce_Flame) and [Lunar Bulwark](https://bg3.wiki/wiki/Mage_Armour).*[See: Bugs]*
+Moon Devotion Robe is a very rare piece of [Clothing](clothing.md). It grants [Advantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md) as well as the ability to cast [Produce Flame](../../spells/level-0/produce-flame.md) and [Lunar Bulwark](../../spells/level-1/mage-armour.md).*[See: Bugs]*
 
-A memory from her childhood: a warm bed. Through the cracked window, she could see the moonlight cupping the plums in the tree as if in silver hands. The name of the goddess [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) came to her, and never left.
+A memory from her childhood: a warm bed. Through the cracked window, she could see the moonlight cupping the plums in the tree as if in silver hands. The name of the goddess [Selûne](../../creatures/selune.md) came to her, and never left.
 
 ## Properties
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Very rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 1600 gp
@@ -48,29 +48,29 @@ A memory from her childhood: a warm bed. Through the cracked window, she could s
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Lunar Bulwark](https://bg3.wiki/wiki/Lunar_Bulwark) (Action)**: Bathe yourself in the shielding magic of [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) watchful gaze. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Lunar Bulwark](../../spells/level-1/lunar-bulwark.md) (Action)**: Bathe yourself in the shielding magic of [Selûne's](../../creatures/selune.md) watchful gaze. (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Produce Flame](https://bg3.wiki/wiki/Produce_Flame) (Action)**: A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage when thrown.
+- **[Produce Flame](../../spells/level-0/produce-flame.md) (Action)**: A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](../../core-rules/damage-types/fire.md) damage when thrown.
 
-- **[Selûne's Protection](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Protection)**: While the wearer has [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)), each successful [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) causes the source of the Saving Throw to take 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- **[Selûne's Protection](../../features/passive/selunes-protection.md)**: While the wearer has [Mage Armour](../../conditions/mage-armour-condition.md), each successful [Saving Throw](../../core-rules/saving-throws.md) causes the source of the Saving Throw to take 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -60 Y: 158: Worn by [Isobel](https://bg3.wiki/wiki/Isobel) after dealing with the [Nightsong](https://bg3.wiki/wiki/Aylin) but before completing the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 861 Y: -23: Worn by Isobel after being kidnapped by [Marcus](https://bg3.wiki/wiki/Marcus_Falgor)
-- [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower): Worn by Isobel if the Nightsong is killed or imprisoned by [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
-- [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Worn by Isobel as [Camp Follower](https://bg3.wiki/wiki/Camp_Follower)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -60 Y: 158: Worn by [Isobel](../../creatures/isobel.md) after dealing with the [Nightsong](../../creatures/aylin.md) but before completing the assault on [Moonrise Towers](../../locations/moonrise-towers.md)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 861 Y: -23: Worn by Isobel after being kidnapped by [Marcus](../../creatures/marcus-falgor.md)
+- [Ramazith's Tower](../../locations/ramaziths-tower.md): Worn by Isobel if the Nightsong is killed or imprisoned by [Lorroakan](../../creatures/lorroakan.md)
+- [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Worn by Isobel as [Camp Follower](../../characters/camp-followers.md)
 
 ## Notes
 
-- The [Produce Flame](https://bg3.wiki/wiki/Produce_Flame) cantrip granted by the robes always uses [Wisdom](https://bg3.wiki/wiki/Wisdom) as the casting ability, regardless of the class' casting ability.
+- The [Produce Flame](../../spells/level-0/produce-flame.md) cantrip granted by the robes always uses [Wisdom](../../core-rules/abilities/wisdom.md) as the casting ability, regardless of the class' casting ability.
 
 ## Bugs
 
-*Bugs included from [Selûne's Protection](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Protection):*
+*Bugs included from [Selûne's Protection](../../features/passive/selunes-protection.md):*
 
-- Selûne's Protection is not activated by [Lunar Bulwark](https://bg3.wiki/wiki/Lunar_Bulwark), despite both being granted by the Moon Devotion Robe. The wearer must instead have the regular version of [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) cast on them for the passive's Radiant damage to function.
+- Selûne's Protection is not activated by [Lunar Bulwark](../../spells/level-1/lunar-bulwark.md), despite both being granted by the Moon Devotion Robe. The wearer must instead have the regular version of [Mage Armour](../../spells/level-1/mage-armour.md) cast on them for the passive's Radiant damage to function.
 - Selûne's Protection does not work for saving throws made against non-spell effects, such as weapon actions.

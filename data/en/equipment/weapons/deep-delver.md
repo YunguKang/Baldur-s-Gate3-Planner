@@ -35,19 +35,19 @@ properties:
 
 # Deep Delver
 
-Deep Delver is an uncommon [War Pick](https://bg3.wiki/wiki/War_Picks) that inflicts the [Shattered](https://bg3.wiki/wiki/Shattered_(condition)) condition on hit.
+Deep Delver is an uncommon [War Pick](../other/war-picks.md) that inflicts the [Shattered](../../conditions/shattered.md) condition on hit.
 
-Countless hands have smoothened the haft and sharpened the blade. This is an ancestral weapon - perhaps dating back to the ancient digs that sundered the [duergar](https://bg3.wiki/wiki/Duergar) from their [dwarf-kin](https://bg3.wiki/wiki/Dwarf).
+Countless hands have smoothened the haft and sharpened the blade. This is an ancestral weapon - perhaps dating back to the ancient digs that sundered the [duergar](../../races/dwarf.md) from their [dwarf-kin](../../races/dwarf.md).
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [War Picks](https://bg3.wiki/wiki/War_Picks)
+  - [War Picks](../other/war-picks.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 100 gp
@@ -57,18 +57,18 @@ Countless hands have smoothened the haft and sharpened the blade. This is an anc
 
 **The holder of this item gains:**
 
-- **[Dig Deep](https://bg3.wiki/wiki/Dig_Deep)**: Inflicts [Shattered](https://bg3.wiki/wiki/Shattered_(condition)) on hit.
+- **[Dig Deep](../../features/passive/dig-deep.md)**: Inflicts [Shattered](../../conditions/shattered.md) on hit.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -631 Y: 326: Carried by [Elder Brithvar](https://bg3.wiki/wiki/Brithvar)
+- [Grymforge](../../locations/grymforge.md) X: -631 Y: 326: Carried by [Elder Brithvar](../../creatures/brithvar.md)

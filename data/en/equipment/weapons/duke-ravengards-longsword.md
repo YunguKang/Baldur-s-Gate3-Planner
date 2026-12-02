@@ -40,19 +40,19 @@ properties:
 
 # Duke Ravengard's Longsword
 
-Duke Ravengard's Longsword is a rare +1 [Longsword](https://bg3.wiki/wiki/Longswords) which increases the wielder's [Charisma](https://bg3.wiki/wiki/Charisma) by +2 and can also grant allies temporary hit points based on their respective Charisma modifiers.
+Duke Ravengard's Longsword is a rare +1 [Longsword](../other/longswords.md) which increases the wielder's [Charisma](../../core-rules/abilities/charisma.md) by +2 and can also grant allies temporary hit points based on their respective Charisma modifiers.
 
 Cradling his newborn son awkwardly, the Duke's face pulled into a rictus of misery. His love Francesca smiled at him, briefly, and died. He stared at her until the boy cried, and he told the boy it would be all right, though he himself did not believe it.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 250 gp
@@ -62,37 +62,37 @@ Cradling his newborn son awkwardly, the Duke's face pulled into a rictus of mise
 
 **The holder of this item gains:**
 
-- **[Charisma](https://bg3.wiki/wiki/Charisma)** +2
+- **[Charisma](../../core-rules/abilities/charisma.md)** +2
 
-- **[Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike) (Action + Bonus Action)**: Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](https://bg3.wiki/wiki/Commander%27s_Strike_(Attack)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Commander's Strike](../../features/actions/commanders-strike.md) (Action + Bonus Action)**: Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](../../features/actions/commanders-strike-attack.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Stirring Execution](https://bg3.wiki/wiki/Stirring_Execution)**: When you kill an enemy, allies within 9 m (30 ft) gain [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your*[[See: Bugs](https://bg3.wiki/wiki/Stirring_Execution#Bugs)]* Charisma [Modifier](https://bg3.wiki/wiki/Ability_Modifier) (minimum 1).
+- **[Stirring Execution](../../features/passive/stirring-execution.md)**: When you kill an enemy, allies within 9 m (30 ft) gain [temporary hit points](../../core-rules/hit-points.md) equal to your*[[See: Bugs](../../features/passive/stirring-execution.md)]* Charisma [Modifier](../../core-rules/abilities.md) (minimum 1).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress): Carried by [Duke Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) at the audience hall
-- [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Carried by [Duke Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) if he is present
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by [Duke Ulder Ravengard](../../creatures/ulder-ravengard.md) at the audience hall
+- [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Carried by [Duke Ulder Ravengard](../../creatures/ulder-ravengard.md) if he is present
 
 ## Notes
 
 - The sword can be acquired by casting [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) on Duke Ravengard.
-  - If acquired after Ravengard's rescue from the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), the spell must be cast by a character who is not considered an ally: Either by a companion that was not part of the original [rescue party](https://bg3.wiki/wiki/The_Grand_Duke#The_Iron_Throne), or by using [Disguise Self](https://bg3.wiki/wiki/Disguise_Self). [Wyll](https://bg3.wiki/wiki/Wyll) permanently leaves the party and turns hostile if the Duke notices his sword being stolen. This can be prevented by immediately leaving the camp after picking up the sword.
-  - If acquired immediately after Gortash's installation as Grand Duke, [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) is not needed, but it is advisable for both the caster and party member picking up the sword to remain [Invisible](https://bg3.wiki/wiki/Invisible).
-- The Charisma bonus from the sword is uncapped, meaning that the bonus [does not stack](https://bg3.wiki/wiki/Abilities#Priority) with other capped Charisma bonuses when Charisma is above any of those caps.
+  - If acquired after Ravengard's rescue from the [Iron Throne](../../locations/iron-throne.md), the spell must be cast by a character who is not considered an ally: Either by a companion that was not part of the original [rescue party](https://bg3.wiki/wiki/The_Grand_Duke#The_Iron_Throne), or by using [Disguise Self](../../spells/level-1/disguise-self.md). [Wyll](../../creatures/wyll.md) permanently leaves the party and turns hostile if the Duke notices his sword being stolen. This can be prevented by immediately leaving the camp after picking up the sword.
+  - If acquired immediately after Gortash's installation as Grand Duke, [Disguise Self](../../spells/level-1/disguise-self.md) is not needed, but it is advisable for both the caster and party member picking up the sword to remain [Invisible](../../conditions/invisible.md).
+- The Charisma bonus from the sword is uncapped, meaning that the bonus [does not stack](../../core-rules/abilities.md) with other capped Charisma bonuses when Charisma is above any of those caps.
 
 ## Bugs
 
-*Bugs included from [Stirring Execution](https://bg3.wiki/wiki/Stirring_Execution):*
+*Bugs included from [Stirring Execution](../../features/passive/stirring-execution.md):*
 
 - The temporary hit points are actually based on the Charisma modifiers of the characters *receiving* them, not the character delivering the killing blow with this sword. The minimum of 1 still applies.
 

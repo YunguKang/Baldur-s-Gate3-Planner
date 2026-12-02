@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Gargoyle Boots are a very rare pair of [Boots](https://bg3.wiki/wiki/Footwear) that lets the wearer cast [Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle%27s_Countenance), granting them resistance to Bludgeoning, Slashing and Piercing damage.
+Gargoyle Boots are a very rare pair of [Boots](../other/footwear.md) that lets the wearer cast [Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle's_Countenance), granting them resistance to Bludgeoning, Slashing and Piercing damage.
 
 These boots are heavy and slow to step in - perhaps due to the gargoyle spirit reportedly trapped within. While that legend's truth is debatable, the protection these boots offer against toe-stubbing is not.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Very rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 640 gp
@@ -38,6 +38,6 @@ These boots are heavy and slow to step in - perhaps due to the gargoyle spirit r
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +2
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +2
 
-- **[Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle%27s_Countenance) (Action)**: Cast as a level 4 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle's_Countenance) (Action)**: Cast as a level 4 spell (Recharge: [Short rest](../../core-rules/resting.md).)

@@ -21,13 +21,13 @@ properties:
 
 # Amulet of Elemental Torment
 
-The Amulet of Elemental Torment is an uncommon [Amulet](https://bg3.wiki/wiki/Amulet) that channels the effects of certain [Surfaces](https://bg3.wiki/wiki/Surface) into the wearer's spells.
+The Amulet of Elemental Torment is an uncommon [Amulet](https://bg3.wiki/wiki/Amulet) that channels the effects of certain [Surfaces](../../core-rules/surfaces/surfaces.md) into the wearer's spells.
 
 Each jewel gleams with the energy of the natural elements.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,22 +40,22 @@ Each jewel gleams with the energy of the natural elements.
 
 The wearer of this item gains:
 
-- **[Nature's Vengeance](https://bg3.wiki/wiki/Nature%27s_Vengeance)**: When the wearer stands on certain surfaces and casts a spell that deals damage, the target also suffers the surface's effects.
+- **[Nature's Vengeance](../../features/passive/natures-vengeance.md)**: When the wearer stands on certain surfaces and casts a spell that deals damage, the target also suffers the surface's effects.
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6477 Y: 2884: Carried by [Hope](https://bg3.wiki/wiki/Hope) while fighting [Raphael](https://bg3.wiki/wiki/Raphael) in the [Foyer](https://bg3.wiki/wiki/House_of_Hope#Foyer)
+- [House of Hope](../../locations/house-of-hope.md) X: -6477 Y: 2884: Carried by [Hope](../../creatures/hope.md) while fighting [Raphael](https://bg3.wiki/wiki/Raphael) in the [Foyer](../../locations/house-of-hope.md)
 
 ## Notes
 
-- Previously was sold by [Grat the Trader](https://bg3.wiki/wiki/Grat_the_Trader) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement), or [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum). As of Patch 3, this was moved to [Hope](https://bg3.wiki/wiki/Hope) in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- Previously was sold by [Grat the Trader](https://bg3.wiki/wiki/Grat_the_Trader) in the [Goblin Camp](../../locations/goblin-camp.md), [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Basement](../../locations/zhentarim-basement.md), or [Roah Moonglow](../../creatures/roah-moonglow.md) in [Shattered Sanctum](../../locations/shattered-sanctum.md). As of Patch 3, this was moved to [Hope](../../creatures/hope.md) in the [House of Hope](../../locations/house-of-hope.md).
 
-*Notes included from [Nature's Vengeance](https://bg3.wiki/wiki/Nature%27s_Vengeance):*
+*Notes included from [Nature's Vengeance](../../features/passive/natures-vengeance.md):*
 
 - The surface effects applied by Nature's Vengeance are:
-  - [Fire](https://bg3.wiki/wiki/Fire_(surface)): Apply [Burning](https://bg3.wiki/wiki/Burning_(condition)) for 2 turns. Deals the first tick of 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage immediately.
-  - [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine): Apply [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition)) for 2 turns. Deals the first tick of 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately.
-  - [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)): Apply [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) for 2 turns.
-  - [Acid](https://bg3.wiki/wiki/Acid_(surface)): Apply [Acid](https://bg3.wiki/wiki/Acid_(condition)) for 2 turns.
-- Nature's Vengeance does not work with any other surfaces. This includes the other basic elemental surfaces like [Ice](https://bg3.wiki/wiki/Ice_(surface)) surfaces or [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) surfaces.
-- Valid poison surfaces can be created by breaking [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin) vials or with [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb). Surfaces created by breaking stronger poisons like [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin) are different and do not work.
+  - [Fire](../../core-rules/surfaces/fire-surface.md): Apply [Burning](../../conditions/burning.md) for 2 turns. Deals the first tick of 1d4 [Fire](../../core-rules/damage-types/fire.md) damage immediately.
+  - [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine): Apply [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition)) for 2 turns. Deals the first tick of 1d4 [Acid](../../core-rules/damage-types/acid.md) damage immediately.
+  - [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)): Apply [Poisoned](../../conditions/poisoned.md) for 2 turns.
+  - [Acid](../../core-rules/surfaces/acid-surface.md): Apply [Acid](../../conditions/acid-condition.md) for 2 turns.
+- Nature's Vengeance does not work with any other surfaces. This includes the other basic elemental surfaces like [Ice](../../core-rules/surfaces/ice.md) surfaces or [Electrified Water](../../core-rules/surfaces/electrified-water.md) surfaces.
+- Valid poison surfaces can be created by breaking [Simple Toxin](../../items/consumables/simple-toxin.md) vials or with [Chromatic Orb](../../spells/level-1/chromatic-orb.md). Surfaces created by breaking stronger poisons like [Serpent Fang Toxin](../../items/consumables/serpent-fang-toxin.md) are different and do not work.

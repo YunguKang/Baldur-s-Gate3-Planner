@@ -39,21 +39,21 @@ properties:
 
 # Knife of the Undermountain King
 
-The Knife of the Undermountain King is a very rare +2 [shortsword](https://bg3.wiki/wiki/Shortswords) which increases the frequency of scoring [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) and grants [Advantage](https://bg3.wiki/wiki/Advantage) against [obscured](https://bg3.wiki/wiki/Obscurity) enemies.
+The Knife of the Undermountain King is a very rare +2 [shortsword](../other/shortswords.md) which increases the frequency of scoring [Critical Hits](../../core-rules/critical-hit.md) and grants [Advantage](../../core-rules/advantage.md) against [obscured](../../core-rules/obscurity.md) enemies.
 
-Snatched from the realm of the mad wizard [Halaster Blackcloak](https://forgottenrealms.fandom.com/wiki/Halaster_Blackcloak), this knife became a prized keepsake of a [duergar](https://bg3.wiki/wiki/Duergar) king.
+Snatched from the realm of the mad wizard [Halaster Blackcloak](https://forgottenrealms.fandom.com/wiki/Halaster_Blackcloak), this knife became a prized keepsake of a [duergar](../../races/dwarf.md) king.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 480 gp / 1200 gpHHonour
@@ -63,32 +63,32 @@ Snatched from the realm of the mad wizard [Halaster Blackcloak](https://forgotte
 
 **The holder of this item gains:**
 
-- **[Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger)**: Reduce the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking by 1. This effect can stack. When you roll 2 damage or less, reroll the dice, taking the highest result.
+- **[Organ Rearranger](../../features/passive/organ-rearranger.md)**: Reduce the number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking by 1. This effect can stack. When you roll 2 damage or less, reroll the dice, taking the highest result.
 
-- **[Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade_(passive_feature))**: You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against Lightly or Heavily Obscured targets when using this blade.
+- **[Shadow Blade](../../features/passive/shadow-blade-passive-feature.md)**: You have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Lightly or Heavily Obscured targets when using this blade.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 ## Notes
 
-*Notes included from [Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger):*
+*Notes included from [Organ Rearranger](../../features/passive/organ-rearranger.md):*
 
 - Organ Rearranger stacks with other passive effects that increase critical hit range including itself and including for ranged attacks and spell attacks.
-- Organ Rearranger's damage reroll only applies to melee weapon attacks. It does not apply to any other attack type, including [Throw](https://bg3.wiki/wiki/Throw) attacks using the Knife of the Undermountain King itself. When dual-wielding melee weapons, both weapons benefit.
+- Organ Rearranger's damage reroll only applies to melee weapon attacks. It does not apply to any other attack type, including [Throw](../../features/actions/throw.md) attacks using the Knife of the Undermountain King itself. When dual-wielding melee weapons, both weapons benefit.
 - All damage dice of an attack can be rerolled, not just the weapon's base damage die.
-- Organ Rearranger's crit reduction and damage reroll stack with itself (via a second Knife of the Undermountain King, obtained through the [King's Knife](https://bg3.wiki/wiki/King%27s_Knife) or [Invoke Duplicity](https://bg3.wiki/wiki/Invoke_Duplicity) bugs) or with [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune) when dual-wielding. The average improvement of the second reroll is smaller than the first one.
+- Organ Rearranger's crit reduction and damage reroll stack with itself (via a second Knife of the Undermountain King, obtained through the [King's Knife](kings-knife.md) or [Invoke Duplicity](../../features/actions/invoke-duplicity.md) bugs) or with [Twist of Fortune](twist-of-fortune.md) when dual-wielding. The average improvement of the second reroll is smaller than the first one.
 
-*Notes included from [Shadow Blade (passive feature)](https://bg3.wiki/wiki/Shadow_Blade_(passive_feature)):*
+*Notes included from [Shadow Blade (passive feature)](../../features/passive/shadow-blade-passive-feature.md):*
 
-- While active, Shadow Blade provides [Advantage](https://bg3.wiki/wiki/Advantage) to both mainhand and off-hand equipped melee weapons.
+- While active, Shadow Blade provides [Advantage](../../core-rules/advantage.md) to both mainhand and off-hand equipped melee weapons.
 - Prior to Patch 8 Hotfix 1, Shadow Blade granted advantage to *all* attack rolls when active. This was changed to only melee weapon attacks.

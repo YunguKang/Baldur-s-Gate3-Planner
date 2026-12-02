@@ -39,20 +39,20 @@ properties:
 
 # Wavemother's Sickle
 
-Wavemother's Sickle is a rare, **+ 2** [Sickle](https://bg3.wiki/wiki/Sickles) that grants the wielder [Advantage](https://bg3.wiki/wiki/Advantage) against targets with the [Wet](https://bg3.wiki/wiki/Wet_(condition)) condition.
+Wavemother's Sickle is a rare, **+ 2** [Sickle](../other/sickles.md) that grants the wielder [Advantage](../../core-rules/advantage.md) against targets with the [Wet](../../conditions/wet.md) condition.
 
 The curve of this sickle evokes a pitiless crescent moon over turbulent seas.
 
 ## Properties
 
-- **Damage**: 1d4 + 2 (3~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d4 (1~4) [Cold](https://bg3.wiki/wiki/Cold)
+- **Damage**: 1d4 + 2 (3~6) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d4 (1~4) [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [Sickles](https://bg3.wiki/wiki/Sickles)
+  - [Sickles](../other/sickles.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 190 gp
@@ -62,24 +62,24 @@ The curve of this sickle evokes a pitiless crescent moon over turbulent seas.
 
 **The holder of this item gains:**
 
-- **[Watery Guidance](https://bg3.wiki/wiki/Watery_Guidance)**: This weapon has [Advantage](https://bg3.wiki/wiki/Advantage) against [Wet](https://bg3.wiki/wiki/Wet_(condition)) creatures.
+- **[Watery Guidance](../../features/passive/watery-guidance.md)**: This weapon has [Advantage](../../core-rules/advantage.md) against [Wet](../../conditions/wet.md) creatures.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) X: -229 Y: -261: Carried by [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey)
+- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) X: -229 Y: -261: Carried by [Allandra Grey](../../creatures/allandra-grey.md)
 
 ## Notes
 
-- Only two enchanted Sickles exist in game, with the other being [Sussur Sickle](https://bg3.wiki/wiki/Sussur_Sickle).
+- Only two enchanted Sickles exist in game, with the other being [Sussur Sickle](sussur-sickle.md).
 
 ## Bugs
 
-*Bugs included from [Watery Guidance](https://bg3.wiki/wiki/Watery_Guidance):*
+*Bugs included from [Watery Guidance](../../features/passive/watery-guidance.md):*
 
-- Watery Guidance applies to *all* [attack rolls](https://bg3.wiki/wiki/Attack_roll) made by the wielder of this passive.
+- Watery Guidance applies to *all* [attack rolls](../../core-rules/attacks.md) made by the wielder of this passive.

@@ -17,14 +17,14 @@ uids:
 
 # Blackplume Helm
 
-Blackplume Helm is a common [Helmet](https://bg3.wiki/wiki/Helmet), it provides minimal bonuses to a character but may be worn of aesthetic reasons.
+Blackplume Helm is a common [Helmet](helmet.md), it provides minimal bonuses to a character but may be worn of aesthetic reasons.
 
 Flowing like a horsetail, black as night.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -34,8 +34,8 @@ Flowing like a horsetail, black as night.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- In the armoury below [Oskar's](https://bg3.wiki/wiki/Oskar_Fevras) painting studio in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate)
+- In the armoury below [Oskar's](../../creatures/oskar-fevras.md) painting studio in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate)

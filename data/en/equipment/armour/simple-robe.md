@@ -35,7 +35,7 @@ uids:
 
 # Simple Robe
 
-**Simple Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing).
+**Simple Robe** is a common piece of [Clothing](clothing.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -43,9 +43,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -54,12 +54,12 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Wizards](https://bg3.wiki/wiki/Wizard)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Wizards](../../classes/wizard.md)
 - Worn by many characters throughout the game
 
 # Variant
 
-**Simple Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing) unique to [Gale](https://bg3.wiki/wiki/Gale).
+**Simple Robe** is a common piece of [Clothing](clothing.md) unique to [Gale](https://bg3.wiki/wiki/Gale).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -67,9 +67,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -84,7 +84,7 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Simple Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing). This variant is found among the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist).
+**Simple Robe** is a common piece of [Clothing](clothing.md). This variant is found among the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -92,9 +92,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -105,7 +105,7 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Simple Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing). This variant is found among the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+**Simple Robe** is a common piece of [Clothing](clothing.md). This variant is found among the [Cult of the Absolute](../../unsorted/absolute.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -113,9 +113,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -126,7 +126,7 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Simple Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing). This variant uses the same model as [The Protecty Sparkswall](https://bg3.wiki/wiki/The_Protecty_Sparkswall).
+**Simple Robe** is a common piece of [Clothing](clothing.md). This variant uses the same model as [The Protecty Sparkswall](the-protecty-sparkswall.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -134,9 +134,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp

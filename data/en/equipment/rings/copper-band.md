@@ -19,13 +19,13 @@ uids:
 
 # Copper Band
 
-A **Copper Band** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Copper Band** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This chunky copper ring is embedded with dark green stones.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -37,13 +37,13 @@ This chunky copper ring is embedded with dark green stones.
 
 # Variant
 
-A **Copper Band** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Copper Band** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This chunky copper ring is embedded with dark green stones.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp

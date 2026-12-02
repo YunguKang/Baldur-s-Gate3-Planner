@@ -35,22 +35,22 @@ properties:
 
 # Hand Crossbow
 
-> For the equipment type, see [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows).
+> For the equipment type, see [Hand Crossbows](../other/hand-crossbows.md).
 
-**Hand Crossbow** is a mundane, nonmagical variant of the [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows) family of weapons. It is a [martial ranged weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Hand Crossbow** is a mundane, nonmagical variant of the [Hand Crossbows](../other/hand-crossbows.md) family of weapons. It is a [martial ranged weapon](weapons.md) wielded in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 The spring locks back with the tiniest, most satisfying click.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
+  - [Hand Crossbows](../other/hand-crossbows.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 50 gp
@@ -58,16 +58,16 @@ The spring locks back with the tiniest, most satisfying click.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Mobile Shot](https://bg3.wiki/wiki/Mobile_Shot) (Bonus Action)**: After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mobile Shot](../../features/actions/mobile-shot.md) (Bonus Action)**: After using [Dash](../../features/actions/dash.md) or [Disengage](../../features/actions/disengage.md) this turn, you can make a ranged attack as a bonus action. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Bards](https://bg3.wiki/wiki/Bard)
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Bards](../../classes/bard.md)
 - Common loot throughout the game
-- Among Act 1 merchants, for example [Dammon](https://bg3.wiki/wiki/Dammon)
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -632 Y: 325: In the boxes inside of the slavers tent
-- [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) X: 300 Y: -184: Carried by [Jarg](https://bg3.wiki/wiki/Jarg)
+- Among Act 1 merchants, for example [Dammon](../../creatures/dammon.md)
+- [Grymforge](../../locations/grymforge.md) X: -632 Y: 325: In the boxes inside of the slavers tent
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 300 Y: -184: Carried by [Jarg](https://bg3.wiki/wiki/Jarg)

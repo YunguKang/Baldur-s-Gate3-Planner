@@ -20,13 +20,13 @@ uids:
 
 # Tidy Slender Boots
 
-**Tidy Slender Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Tidy Slender Boots** are a common pair of [Boots](../other/footwear.md).
 
 These boots are well-maintained and clean, though their soles are thin from wear.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 15 gp
@@ -34,5 +34,5 @@ These boots are well-maintained and clean, though their soles are thin from wear
 
 ## Where to find
 
-- [Guildhall](https://bg3.wiki/wiki/Guildhall) X: -40 Y: 773: In a cupboard in [Nine-Fingers Keene's](https://bg3.wiki/wiki/Nine-Fingers_Keene) Office
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -32 Y: -51: In a backpack
+- [Guildhall](https://bg3.wiki/wiki/Guildhall) X: -40 Y: 773: In a cupboard in [Nine-Fingers Keene's](../../creatures/nine-fingers-keene.md) Office
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -32 Y: -51: In a backpack

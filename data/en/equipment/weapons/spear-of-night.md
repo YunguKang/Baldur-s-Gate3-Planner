@@ -36,20 +36,20 @@ properties:
 
 # Spear of Night
 
-> Not to be confused with [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night) and [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+> Not to be confused with [Selûne's Spear of Night](selunes-spear-of-night.md) and [Shar's Spear of Evening](shars-spear-of-evening.md)
 
-**Spear of Night** is a rare, lightly enchanted (+1) variant of the [Spears](https://bg3.wiki/wiki/Spears) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage. Its design lends itself well to be [thrown](https://bg3.wiki/wiki/Thrown) at enemies as a projectile.
+**Spear of Night** is a rare, lightly enchanted (+1) variant of the [Spears](../other/spears.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage. Its design lends itself well to be [thrown](../weapon-properties/thrown.md) at enemies as a projectile.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **One-handed damage**: 1d6 + 1 (2~7) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Spears](https://bg3.wiki/wiki/Spears)
+  - [Spears](../other/spears.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 190 gp
@@ -59,25 +59,25 @@ properties:
 
 **The holder of this item gains:**
 
-- **[Shar's Blessing](https://bg3.wiki/wiki/Shar%27s_Blessing_(Spear_of_Night))**: If Shar allows it, use this spear to kill Nightsong.
+- **[Shar's Blessing](../../features/passive/shars-blessing-spear-of-night.md)**: If Shar allows it, use this spear to kill Nightsong.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -820 Y: -756: On a shrine in the [Silent Library](https://bg3.wiki/wiki/Silent_Library), beyond the riddle door
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -820 Y: -756: On a shrine in the [Silent Library](https://bg3.wiki/wiki/Silent_Library), beyond the riddle door
 
 ## Notes
 
-- Acquiring the weapon grants the inspiration [Made of Shadows](https://bg3.wiki/wiki/Guild_Artisan#Made_of_Shadows) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
-- This item is critical to the quest [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar) and [Shadowheart](https://bg3.wiki/wiki/Shadowheart) turns hostile if the party attempt to enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) without it.
+- Acquiring the weapon grants the inspiration [Made of Shadows](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
+- This item is critical to the quest [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar) and [Shadowheart](../../creatures/shadowheart.md) turns hostile if the party attempt to enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) without it.
   - Depending on the choices made in the quest, this item is replaced by one of the following:
-    - [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night)
-    - [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+    - [Selûne's Spear of Night](selunes-spear-of-night.md)
+    - [Shar's Spear of Evening](shars-spear-of-evening.md)
 - This item is not tagged as a story item in the game files.
 - This item has no description flavour text.
-- If Shadowheart has lost the spear while already in the Shadowfell, [Aylin](https://bg3.wiki/wiki/Aylin) mocks her for losing the only weapon that could kill her. The story then progresses as if Shadowheart chose to spare the Nightsong.
+- If Shadowheart has lost the spear while already in the Shadowfell, [Aylin](../../creatures/aylin.md) mocks her for losing the only weapon that could kill her. The story then progresses as if Shadowheart chose to spare the Nightsong.

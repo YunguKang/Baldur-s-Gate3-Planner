@@ -21,13 +21,13 @@ uids:
 
 # Fireheart
 
-Fireheart is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that grants the wearer 2 turns of [Heat](https://bg3.wiki/wiki/Heat) when they take Fire damage.
+Fireheart is an uncommon [Amulet](amulets.md) that grants the wearer 2 turns of [Heat](../../conditions/heat.md) when they take Fire damage.
 
 The ruby's red reflections look like eerie flames dancing across your skin.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -37,7 +37,7 @@ The ruby's red reflections look like eerie flames dancing across your skin.
 
 The wearer of this item gains:
 
-- **[Fervent Flames](https://bg3.wiki/wiki/Fervent_Flames)**: Whenever you take [Fire](https://bg3.wiki/wiki/Fire) damage dealt by another creature, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
+- **[Fervent Flames](../../features/passive/fervent-flames.md)**: Whenever you take [Fire](../../core-rules/damage-types/fire.md) damage dealt by another creature, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ## Where to find
 
@@ -46,14 +46,14 @@ The wearer of this item gains:
 ## Notes
 
 - The party must break a vine or jump through a window from the outside to enter the hidden room containing this amulet. This room can also be accessed by breaking some old planks on the roof section.
-- Looting this item grants the [Confiscated Works](https://bg3.wiki/wiki/Guild_Artisan#Confiscated_Works) inspiration to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Looting this item grants the [Confiscated Works](../../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
 
-*Notes included from [Fervent Flames](https://bg3.wiki/wiki/Fervent_Flames):*
+*Notes included from [Fervent Flames](../../features/passive/fervent-flames.md):*
 
-- Damage from [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) will activate Fervant Flames for every damage source separately.
+- Damage from [Warding Bond](../../spells/level-2/warding-bond.md) will activate Fervant Flames for every damage source separately.
 
 ## Bugs
 
-*Bugs included from [Fervent Flames](https://bg3.wiki/wiki/Fervent_Flames):*
+*Bugs included from [Fervent Flames](../../features/passive/fervent-flames.md):*
 
 - The fire damage from the Heat condition applied by Fervent Flames will retrigger Fervent Flames, which will then add more turns of Heat.

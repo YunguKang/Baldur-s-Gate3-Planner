@@ -38,20 +38,20 @@ properties:
 
 # Harmonium Halberd
 
-Harmonium Halberd is a rare +1 [Halberd](https://bg3.wiki/wiki/Halberds) that grants its wielder additional [Strength](https://bg3.wiki/wiki/Strength) at the cost of some [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom).
+Harmonium Halberd is a rare +1 [Halberd](../other/halberds.md) that grants its wielder additional [Strength](../../core-rules/abilities/strength.md) at the cost of some [Intelligence](../../core-rules/abilities/intelligence.md) and [Wisdom](../../core-rules/abilities/wisdom.md).
 
 The platinum inlays of this halberd hum an otherworldy harmony in the key of C, heightening the wielder's vigour but diminishing their mental faculties. The sound it makes is pining, as if far from its rightful home.
 
 ## Properties
 
-- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Halberds](https://bg3.wiki/wiki/Halberds)
+  - [Halberds](../other/halberds.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 380 gp
@@ -61,25 +61,25 @@ The platinum inlays of this halberd hum an otherworldy harmony in the key of C, 
 
 **The holder of this item gains:**
 
-- [Strength](https://bg3.wiki/wiki/Strength) +2 (up to 23)
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) -1
-- [Wisdom](https://bg3.wiki/wiki/Wisdom) -1
+- [Strength](../../core-rules/abilities/strength.md) +2 (up to 23)
+- [Intelligence](../../core-rules/abilities/intelligence.md) -1
+- [Wisdom](../../core-rules/abilities/wisdom.md) -1
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in [Act Two](https://bg3.wiki/wiki/Act_Two)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md)
 
 ## Notes
 
 - [Harmonium Halberds](https://forgottenrealms.fandom.com/wiki/Harmonium_halberd) are enchanted polearms wielded by the members of the [Harmonium](https://forgottenrealms.fandom.com/wiki/Harmonium) faction in the planar city of [Sigil](https://forgottenrealms.fandom.com/wiki/Sigil).
-  - It also [previously appeared in *Baldur's Gate II: Shadows of Amn*](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games).
+  - It also [previously appeared in *Baldur's Gate II: Shadows of Amn*](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games).

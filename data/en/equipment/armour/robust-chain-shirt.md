@@ -25,7 +25,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Robust Chain Shirt is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that deals Piercing damage to enemies that damage the wearer with a melee attack while the wearer is greatly injured.
+The Robust Chain Shirt is an uncommon [Medium Armour](armour.md) that deals Piercing damage to enemies that damage the wearer with a melee attack while the wearer is greatly injured.
 
 A multitude of names is embroidered on the inside collar - the lives of those this shirt has saved.
 
@@ -33,10 +33,10 @@ A multitude of names is embroidered on the inside collar - the lives of those th
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -49,8 +49,8 @@ A multitude of names is embroidered on the inside collar - the lives of those th
 
 The wearer of this item gains:
 
-- **[Piercing Counter](https://bg3.wiki/wiki/Piercing_Counter)**: When the wearer has 50% [hit points](https://bg3.wiki/wiki/Hit_Points) or less and is damaged by a melee attack, they deal 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) to the attacker.
+- **[Piercing Counter](https://bg3.wiki/wiki/Piercing_Counter)**: When the wearer has 50% [hit points](../../core-rules/hit-points.md) or less and is damaged by a melee attack, they deal 1d4 [Piercing](../../core-rules/damage-types/piercing.md) to the attacker.
 
 ## Notes
 
-- Initially a reward given by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), this armour was substituted for [Armour of Uninhibited Kushigo](https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo).
+- Initially a reward given by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), this armour was substituted for [Armour of Uninhibited Kushigo](armour-of-uninhibited-kushigo.md).

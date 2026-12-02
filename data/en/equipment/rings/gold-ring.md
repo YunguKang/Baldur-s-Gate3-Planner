@@ -37,13 +37,13 @@ uids:
 
 # Gold Ring
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A date was once engraved on the inside of this ring, but most of it has long since been worn away by time.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -55,13 +55,13 @@ A date was once engraved on the inside of this ring, but most of it has long sin
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A date was once engraved on the inside of this ring, but most of it has long since been worn away by time.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -73,13 +73,13 @@ A date was once engraved on the inside of this ring, but most of it has long sin
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A mythical creature, depicted in full flight, has been delicately carved into this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -91,13 +91,13 @@ A mythical creature, depicted in full flight, has been delicately carved into th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A mythical creature, depicted in full flight, has been delicately carved into this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -109,13 +109,13 @@ A mythical creature, depicted in full flight, has been delicately carved into th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A mythical creature, depicted in full flight, has been delicately carved into this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -127,13 +127,13 @@ A mythical creature, depicted in full flight, has been delicately carved into th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A mythical creature, depicted in full flight, has been delicately carved into this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -145,13 +145,13 @@ A mythical creature, depicted in full flight, has been delicately carved into th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A mythical creature, depicted in full flight, has been delicately carved into this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -163,13 +163,13 @@ A mythical creature, depicted in full flight, has been delicately carved into th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Expertly formed and finished, this ring catches the attention of admirers and thieves alike.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -181,13 +181,13 @@ Expertly formed and finished, this ring catches the attention of admirers and th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 A mythical creature, depicted in full flight, has been delicately carved into this ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -199,13 +199,13 @@ A mythical creature, depicted in full flight, has been delicately carved into th
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Multiple amethysts fresh off the boat from Chult line this ring's band.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -217,13 +217,13 @@ Multiple amethysts fresh off the boat from Chult line this ring's band.
 
 # Variant
 
-A **Gold Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Multiple amethysts fresh off the boat from Chult line this ring's band.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

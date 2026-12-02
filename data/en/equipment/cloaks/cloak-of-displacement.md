@@ -20,13 +20,13 @@ uids:
 
 # Cloak of Displacement
 
-Cloak of Displacement is a rare [Cloak](https://bg3.wiki/wiki/Cloaks) that, every turn, subjects enemy attacks against its wearer to [Disadvantage](https://bg3.wiki/wiki/Disadvantage) until the wearer takes damage.
+Cloak of Displacement is a rare [Cloak](cloaks.md) that, every turn, subjects enemy attacks against its wearer to [Disadvantage](../../core-rules/advantage.md) until the wearer takes damage.
 
 The fur is so blue as to be almost black. When mantled across your shoulders, the patterns on the cloak seem to shift and ripple.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 190 gp / 300 gpHHonour
@@ -36,16 +36,16 @@ The fur is so blue as to be almost black. When mantled across your shoulders, th
 
 The wearer of this item gains:
 
-- **[Displacement](https://bg3.wiki/wiki/Displacement)**: At the beginning of the wearer's turn, the cloak activates, granting enemies [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) that target the wearer. This effect lasts until the wearer takes damage.
+- **[Displacement](../../features/passive/displacement.md)**: At the beginning of the wearer's turn, the cloak activates, granting enemies [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) that target the wearer. This effect lasts until the wearer takes damage.
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Bugs
 
-*Bugs included from [Displacement](https://bg3.wiki/wiki/Displacement):*
+*Bugs included from [Displacement](../../features/passive/displacement.md):*
 
 - Displaced is *not* removed by anything the game does not consider to be a hit, even if it deals damage. This includes the following:
   - A successful save against a damage dealing spell, even when the spell still deals half damage on a save.
-  - [Tenacity](https://bg3.wiki/wiki/Tenacity) damage.
+  - [Tenacity](../../features/passive/tenacity.md) damage.

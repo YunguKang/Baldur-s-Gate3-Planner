@@ -20,13 +20,13 @@ uids:
 
 # Old Floppy Hat
 
-**Old Floppy Hat** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Old Floppy Hat** is a common Non-Armour [Headwear](../other/headwear.md).
 
 Whacked around more often than a clown in a tragedy.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp

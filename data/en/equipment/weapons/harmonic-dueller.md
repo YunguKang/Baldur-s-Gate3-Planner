@@ -36,19 +36,19 @@ properties:
 
 # Harmonic Dueller
 
-Harmonic Dueller is a rare +1 [Rapier](https://bg3.wiki/wiki/Rapiers) that when activated, can grant all the wielder's melee attacks extra damage equal to their [Charisma](https://bg3.wiki/wiki/Charisma) modifier.
+Harmonic Dueller is a rare +1 [Rapier](../other/rapiers.md) that when activated, can grant all the wielder's melee attacks extra damage equal to their [Charisma](../../core-rules/abilities/charisma.md) modifier.
 
 Unsheathed, the steel of this rapier shivers and thrums mellifluously in response to nearby surfaces - the motion brings to mind an actor struck with pre-show nerves.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Rapiers](https://bg3.wiki/wiki/Rapiers)
+  - [Rapiers](../other/rapiers.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
+  - [Finesse](../weapon-properties/finesse.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 380 gp
@@ -56,29 +56,29 @@ Unsheathed, the steel of this rapier shivers and thrums mellifluously in respons
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Mellow Harmony](https://bg3.wiki/wiki/Mellow_Harmony) (Action)**: You make a DC 15 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check), success granting all your melee weapon attacks additional damage equal to your [Charisma modifier](https://bg3.wiki/wiki/Charisma) (minimum 1 additional damage). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mellow Harmony](../../features/actions/mellow-harmony.md) (Action)**: You make a DC 15 [Performance](../../core-rules/skills/performance.md) [Check](../../core-rules/abilities.md), success granting all your melee weapon attacks additional damage equal to your [Charisma modifier](../../core-rules/abilities/charisma.md) (minimum 1 additional damage). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 
-- **Mellow Harmony** can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single melee weapon attack.
+- **Mellow Harmony** can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single melee weapon attack.
 
-*Notes included from [Mellow Harmony](https://bg3.wiki/wiki/Mellow_Harmony):*
+*Notes included from [Mellow Harmony](../../features/actions/mellow-harmony.md):*
 
 - The damage bonus applies to all melee weapon attacks, not just those made with the Harmonic Dueller.
 - Unequipping Harmonic Dueller after activating Mellow Harmony ends the effect.

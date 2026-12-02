@@ -39,19 +39,19 @@ properties:
 
 # Corrosive Flail
 
-Corrosive Flail is a rare +1 [Flail](https://bg3.wiki/wiki/Flails) that grants a special weapon action, [Corrosive Strike](https://bg3.wiki/wiki/Corrosive_Strike).
+Corrosive Flail is a rare +1 [Flail](../other/flails.md) that grants a special weapon action, [Corrosive Strike](../../features/actions/corrosive-strike.md).
 
 Acid was long ago abandoned by assassins, who found poison much more reliable in spiking their target's drinks. The acid kept melting the chalices.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Flails](https://bg3.wiki/wiki/Flails)
+  - [Flails](../other/flails.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
@@ -64,42 +64,42 @@ Acid was long ago abandoned by assassins, who found poison much more reliable in
 
 *Main Hand Only*
 
-- **[Tenacity](https://bg3.wiki/wiki/Tenacity)**: When you miss a melee attack, you deal [Strength](https://bg3.wiki/wiki/Strength) [Modifier](https://bg3.wiki/wiki/Modifier) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage (minimum of 1) anyway.
+- **[Tenacity](../../features/passive/tenacity.md)**: When you miss a melee attack, you deal [Strength](../../core-rules/abilities/strength.md) [Modifier](../../core-rules/abilities.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage (minimum of 1) anyway.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Corrosive Strike](https://bg3.wiki/wiki/Corrosive_Strike) (Action)**: Deal additional [Acid](https://bg3.wiki/wiki/Acid) damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus). On a hit, create a pool of acid around the target which reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Corrosive Strike](../../features/actions/corrosive-strike.md) (Action)**: Deal additional [Acid](../../core-rules/damage-types/acid.md) damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md). On a hit, create a pool of acid around the target which reduces [Armour Class](../../core-rules/armour-class.md) by 2. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: -55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
 
 ## Notes
 
-*Notes included from [Tenacity](https://bg3.wiki/wiki/Tenacity):*
+*Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring), [weapon coatings](https://bg3.wiki/wiki/Coatings), or any infusion from the [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
-*Notes included from [Corrosive Strike](https://bg3.wiki/wiki/Corrosive_Strike):*
+*Notes included from [Corrosive Strike](../../features/actions/corrosive-strike.md):*
 
 - This action is actually an AoE attack. After striking the main target, an additional attack is made against *every* creature and object within the 1.5 m (5 ft) surface radius around that target, including allies. Additional acid pools are then spawned for each creature and object struck this way.
 
 ## Bugs
 
-- When dual-wielding a flail or morningstar with a non-Tenacity weapon using the [Dual Wielder](https://bg3.wiki/wiki/Dual_Wielder) feat, Tenacity can be triggered by missing an attack with the non-Tenacity weapon, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage regardless of the weapon used.
-  - Some non-Tenacity weapons can trigger their on-hit effects via Tenacity as well, such as the [Ritual Dagger](https://bg3.wiki/wiki/Ritual_Dagger) and [Loviatar's Scourge](https://bg3.wiki/wiki/Loviatar%27s_Scourge).
+- When dual-wielding a flail or morningstar with a non-Tenacity weapon using the [Dual Wielder](../../features/passive/dual-wielder.md) feat, Tenacity can be triggered by missing an attack with the non-Tenacity weapon, dealing [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage regardless of the weapon used.
+  - Some non-Tenacity weapons can trigger their on-hit effects via Tenacity as well, such as the [Ritual Dagger](ritual-dagger.md) and [Loviatar's Scourge](loviatars-scourge.md).
 
-*Bugs included from [Tenacity](https://bg3.wiki/wiki/Tenacity):*
+*Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
 - As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

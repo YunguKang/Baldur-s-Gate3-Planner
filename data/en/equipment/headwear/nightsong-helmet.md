@@ -21,14 +21,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-A **Nightsong Helmet** is a [Helmet](https://bg3.wiki/wiki/Headwear) only worn by [Aylin](https://bg3.wiki/wiki/Aylin).
+A **Nightsong Helmet** is a [Helmet](../other/headwear.md) only worn by [Aylin](../../creatures/aylin.md).
 
-The Dame's resentment and anger toward [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) cannot be overstated. Still, her dreams rove sweeter corners, beyond the cruel hardwood floors of vengeance, the rooms of pain and discipline. Hers is a complex house, a house of the heart.
+The Dame's resentment and anger toward [Ketheric](../../creatures/ketheric-thorm.md) cannot be overstated. Still, her dreams rove sweeter corners, beyond the cruel hardwood floors of vengeance, the rooms of pain and discipline. Hers is a complex house, a house of the heart.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -38,8 +38,8 @@ The Dame's resentment and anger toward [Ketheric](https://bg3.wiki/wiki/Ketheric
 
 The wearer of this item gains:
 
-[Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+[Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- Worn by [Aylin](https://bg3.wiki/wiki/Aylin)
+- Worn by [Aylin](../../creatures/aylin.md)

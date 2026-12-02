@@ -38,19 +38,19 @@ properties:
 
 # The Joltshooter
 
-The Joltshooter is a rare [Longbow](https://bg3.wiki/wiki/Longbows) that allows the wielder to generate [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) upon dealing damage with this weapon.
+The Joltshooter is a rare [Longbow](../other/longbows.md) that allows the wielder to generate [Lightning Charges](../../conditions/lightning-charges.md) upon dealing damage with this weapon.
 
 Sleek and lightweight, it is said that the Joltshooter was [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck's favourite weapon. They were indifferent towards bows, but the spikes jutting out of it?
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 (1~8) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Longbows](https://bg3.wiki/wiki/Longbows)
+  - [Longbows](../other/longbows.md)
   - Rarity: Rare
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
@@ -61,24 +61,24 @@ Sleek and lightweight, it is said that the Joltshooter was [Yrre](https://bg3.wi
 
 **The holder of this item gains:**
 
-- **[Electric Blood](https://bg3.wiki/wiki/Electric_Blood)**: When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)).
+- **[Electric Blood](../../features/passive/electric-blood.md)**: When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](../../conditions/lightning-charges.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Ranged)](../../features/actions/brace-ranged.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
 
 ## Notes
 
-- The Joltshooter is one of three possible quest rewards. The other two are [The Sparky Points](https://bg3.wiki/wiki/The_Sparky_Points) and [The Spellsparkler](https://bg3.wiki/wiki/The_Spellsparkler).
+- The Joltshooter is one of three possible quest rewards. The other two are [The Sparky Points](the-sparky-points.md) and [The Spellsparkler](the-spellsparkler.md).
 
-*Notes included from [Electric Blood](https://bg3.wiki/wiki/Electric_Blood):*
+*Notes included from [Electric Blood](../../features/passive/electric-blood.md):*
 
-- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged)) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.
+- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../../features/actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.

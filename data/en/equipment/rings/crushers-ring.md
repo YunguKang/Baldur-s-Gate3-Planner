@@ -18,13 +18,13 @@ uids:
 
 # Crusher's Ring
 
-Crusher's Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) which grants additional speed to the wearer.
+Crusher's Ring is an uncommon [Ring](../other/rings.md) which grants additional speed to the wearer.
 
 Though caked with mud and grime, the ring smells faintly of lavender. Remarkable, considering where it's been.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -34,15 +34,15 @@ Though caked with mud and grime, the ring smells faintly of lavender. Remarkable
 
 The wearer of this item gains:
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 3 m (10 ft).
+- [Movement Speed](../../core-rules/resources.md) increased by 3 m (10 ft).
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) X: -70 Y: 439: Worn by [Crusher](https://bg3.wiki/wiki/Crusher)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -70 Y: 439: Worn by [Crusher](../../creatures/crusher.md)
 
 ## Notes
 
-- This item cannot be stolen by normal means. However, it is possible to slip the ring off his toe when he demands to kiss his feet, or kill Crusher to loot it from his corpse. Stealing the ring through dialogue options (requires passing a [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) ability check) may grant one or both of the following inspirations:
-  - [Anything for a Profit](https://bg3.wiki/wiki/Charlatan#Anything_for_a_Profit) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
-  - [What Price Dignity?](https://bg3.wiki/wiki/Urchin#What_Price_Dignity?) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- This ring has the same effect as [Longstrider](https://bg3.wiki/wiki/Longstrider), and *the two effects can stack*.
+- This item cannot be stolen by normal means. However, it is possible to slip the ring off his toe when he demands to kiss his feet, or kill Crusher to loot it from his corpse. Stealing the ring through dialogue options (requires passing a [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) ability check) may grant one or both of the following inspirations:
+  - [Anything for a Profit](../../backgrounds/charlatan.md) ([Charlatan](../../backgrounds/charlatan.md) background)
+  - [What Price Dignity?](../../backgrounds/urchin.md) ([Urchin](../../backgrounds/urchin.md) background)
+- This ring has the same effect as [Longstrider](../../spells/level-1/longstrider.md), and *the two effects can stack*.

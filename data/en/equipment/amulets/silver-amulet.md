@@ -25,7 +25,7 @@ Chunky and a little dated, but made entirely of hammered silver.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 25 gp
@@ -33,7 +33,7 @@ Chunky and a little dated, but made entirely of hammered silver.
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House): In High Security Vault nº3
+- [The Counting House](../../locations/the-counting-house.md): In High Security Vault nº3
 
 # Variant
 
@@ -43,7 +43,7 @@ Chunky and a little dated, but made entirely of hammered silver.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 25 gp

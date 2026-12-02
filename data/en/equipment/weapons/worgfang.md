@@ -37,22 +37,22 @@ properties:
 
 # Worgfang
 
-**Worgfang** is an uncommon [dagger](https://bg3.wiki/wiki/Daggers) which grants the wielder defensive capabilities against [Goblins](https://bg3.wiki/wiki/Goblin). Any goblin attacking the wielder suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+**Worgfang** is an uncommon [dagger](../other/daggers.md) which grants the wielder defensive capabilities against [Goblins](../../races/goblin.md). Any goblin attacking the wielder suffers [Disadvantage](../../core-rules/advantage.md) on its [Attack Rolls](../../core-rules/attacks.md).
 
 ‘No goblin will strike you down’ is etched into this dagger's handle. When goblin assailants realised they couldn't kill the dagger's original owner, they gave him to the worgs, who made short work of him.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Uncommon
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 260 gp
@@ -62,13 +62,13 @@ properties:
 
 **The holder of this item gains:**
 
-- **[Goblin's Undoing](https://bg3.wiki/wiki/Goblin%27s_Undoing)**: Goblins have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the wielder.
+- **[Goblin's Undoing](../../features/passive/goblins-undoing.md)**: Goblins have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against the wielder.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

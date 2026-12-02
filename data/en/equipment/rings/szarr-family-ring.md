@@ -18,13 +18,13 @@ uids:
 
 # Szarr Family Ring
 
-Szarr Family Ring is a [story-related](https://bg3.wiki/wiki/Story_items) [Ring](https://bg3.wiki/wiki/Rings) that opens several doors in the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) and [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon).
+Szarr Family Ring is a [story-related](../../items/other/story-items.md) [Ring](../other/rings.md) that opens several doors in the [Szarr Palace](../../locations/szarr-palace.md) and [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon).
 
 This ring carries the symbol of the [Szarr family](https://forgottenrealms.fandom.com/wiki/Szarr) and has an inscription in some crusty old language.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -32,9 +32,9 @@ This ring carries the symbol of the [Szarr family](https://forgottenrealms.fando
 
 ## Where to find
 
-- Carried by [Godey](https://bg3.wiki/wiki/Godey) on the lowest floor of the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) in the [kennels](https://bg3.wiki/wiki/Szarr_Palace#The_Kennels)
-- Carried by [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- Carried by [Godey](https://bg3.wiki/wiki/Godey) on the lowest floor of the [Szarr Palace](../../locations/szarr-palace.md) in the [kennels](../../locations/szarr-palace.md)
+- Carried by [Cazador Szarr](../../creatures/cazador-szarr.md)
 
 ## Notes
 
-Obtaining this ring from Godey awards 95 exp and advances the [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace) quest.
+Obtaining this ring from Godey awards 95 exp and advances the [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador's_Palace) quest.

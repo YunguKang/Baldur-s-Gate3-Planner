@@ -19,13 +19,13 @@ properties:
 
 # Silver Pendant
 
-Silver Pendant is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Guidance](https://bg3.wiki/wiki/Guidance).
+Silver Pendant is an uncommon [Amulet](amulets.md) that allows the wearer to cast [Guidance](../../spells/level-0/guidance.md).
 
 Grime covers this necklace, but you can vaguely discern delicate engravings of a moon and harp.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -38,14 +38,14 @@ Grime covers this necklace, but you can vaguely discern delicate engravings of a
 
 The wearer of this item gains:
 
-- **[Guidance](https://bg3.wiki/wiki/Guidance) (Action)**: Cast as a cantrip at will.
+- **[Guidance](../../spells/level-0/guidance.md) (Action)**: Cast as a cantrip at will.
 
 ## Where to find
 
-- [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) X: 152 Y: 366: On a skeleton on the [Harper Outpost](https://bg3.wiki/wiki/Harper_Outpost) southwest of the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- [Ravaged Beach](../../locations/ravaged-beach.md) X: 152 Y: 366: On a skeleton on the [Harper Outpost](../../locations/ravaged-beach.md) southwest of the [Druid Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
 - To reach this area, the party must jump up two small ridges and climb a wooden ladder.
-- Passing a DC 12 [History](https://bg3.wiki/wiki/History) [Check](https://bg3.wiki/wiki/Ability_check) when picked up, reveals the mark on it being that of the [Harpers](https://bg3.wiki/wiki/Harpers).
-- Arguably one of the best amulets early in the game (though certainly useful throughout all three acts), this item can be acquired very early in [Act One](https://bg3.wiki/wiki/Act_One) and can be used by any character to provide a meaningful boost to skills.
+- Passing a DC 12 [History](../../core-rules/skills/history.md) [Check](../../core-rules/abilities.md) when picked up, reveals the mark on it being that of the [Harpers](https://bg3.wiki/wiki/Harpers).
+- Arguably one of the best amulets early in the game (though certainly useful throughout all three acts), this item can be acquired very early in [Act One](../../quests/acts/act-one.md) and can be used by any character to provide a meaningful boost to skills.

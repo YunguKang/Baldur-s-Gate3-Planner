@@ -20,13 +20,13 @@ uids:
 
 # Boots of Apparent Death
 
-Boots of Apparent Death are a rare set of [Boots](https://bg3.wiki/wiki/Boots) that grants the wearer the ability to cast [Feign Death](https://bg3.wiki/wiki/Feign_Death) once per Short Rest.
+Boots of Apparent Death are a rare set of [Boots](../other/footwear.md) that grants the wearer the ability to cast [Feign Death](../../spells/level-3/feign-death.md) once per Short Rest.
 
 Practical jokes with these boots often involve all your stuff being stolen by opportunistic cousins.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -36,7 +36,7 @@ Practical jokes with these boots often involve all your stuff being stolen by op
 
 The wearer of this item gains:
 
-- **[Feign Death](https://bg3.wiki/wiki/Feign_Death) (Action + Level 3 Spell Slot)**: Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Feign Death](../../spells/level-3/feign-death.md) (Action + Level 3 Spell Slot)**: Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 

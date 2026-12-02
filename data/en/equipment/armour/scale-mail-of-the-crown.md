@@ -21,7 +21,7 @@ uids:
 
 # Scale Mail of the Crown
 
-The **Scale Mail of the Crown** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+The **Scale Mail of the Crown** is a common [Medium Armour](armour.md).
 
 Embroidered on the tabard are the tenets of devotion: Honesty, Courage, Compassion, Honour, and Duty.
 
@@ -29,10 +29,10 @@ Embroidered on the tabard are the tenets of devotion: Honesty, Courage, Compassi
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 65 gp
@@ -43,12 +43,12 @@ Embroidered on the tabard are the tenets of devotion: Honesty, Courage, Compassi
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) [Paladins](https://bg3.wiki/wiki/Paladin)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) [Paladins](../../classes/paladin.md)
 
 ## Bugs
 
-- The quote is identical to the [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) quote, instead of being tailored to the Oath of the Crown.
+- The quote is identical to the [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) quote, instead of being tailored to the Oath of the Crown.

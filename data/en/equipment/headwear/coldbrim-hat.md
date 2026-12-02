@@ -21,13 +21,13 @@ uids:
 
 # Coldbrim Hat
 
-Coldbrim Hat is an uncommon [Hat](https://bg3.wiki/wiki/Headwear) where, once per turn, if a condition is inflicted on the target, the hat also applies 2 turns of [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost).
+Coldbrim Hat is an uncommon [Hat](../other/headwear.md) where, once per turn, if a condition is inflicted on the target, the hat also applies 2 turns of [Encrusted with Frost](../../conditions/encrusted-with-frost.md).
 
 Upturning the hat and gazing into it, you get this slightly vertiginous feeling, as if you were looking into a cold, abandoned well with no discernible end.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -37,22 +37,22 @@ Upturning the hat and gazing into it, you get this slightly vertiginous feeling,
 
 The wearer of this item gains:
 
-- **[Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill)**: Once per turn, any condition inflicted on a target, also applies 2 turns of [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost_(condition)).*[[See: Bugs](https://bg3.wiki/wiki/Coldbrim_Chill#Bugs)]*
+- **[Coldbrim Chill](../../features/passive/coldbrim-chill.md)**: Once per turn, any condition inflicted on a target, also applies 2 turns of [Encrusted with Frost](../../conditions/encrusted-with-frost.md).*[[See: Bugs](../../features/passive/coldbrim-chill.md)]*
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -155 Y: -173: In a locked chest in a hidden room behind a bookcase in [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room)
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries): On a table by the [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -155 Y: -173: In a locked chest in a hidden room behind a bookcase in [Balthazar's Chambers](../../locations/moonrise-towers.md)
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md): On a table by the [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
 
 ## Notes
 
-*Notes included from [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill):*
+*Notes included from [Coldbrim Chill](../../features/passive/coldbrim-chill.md):*
 
-- Coldbrim Chill only affects a single target per turn. This means that an area of effect spell, like [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern), only applies to the first target hit and only once that turn, not to all targets.
-  - Applying [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost_(condition)) to a target is specifically excluded from conditions that trigger this passive.
+- Coldbrim Chill only affects a single target per turn. This means that an area of effect spell, like [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md), only applies to the first target hit and only once that turn, not to all targets.
+  - Applying [Encrusted with Frost](../../conditions/encrusted-with-frost.md) to a target is specifically excluded from conditions that trigger this passive.
 
 ## Bugs
 
-*Bugs included from [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill):*
+*Bugs included from [Coldbrim Chill](../../features/passive/coldbrim-chill.md):*
 
-- Coldbrim Chill triggers under many circumstances where it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](https://bg3.wiki/wiki/Sanctuary) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+- Coldbrim Chill triggers under many circumstances where it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](../../spells/level-1/sanctuary.md) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](../../spells/level-2/see-invisibility.md).

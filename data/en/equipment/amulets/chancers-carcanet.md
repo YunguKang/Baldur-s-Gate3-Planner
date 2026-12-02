@@ -18,13 +18,13 @@ uids:
 
 # Chancer's Carcanet
 
-Chancer's Carcanet is a rare [Amulet](https://bg3.wiki/wiki/Amulets). It allows the wearer to use a [reaction](https://bg3.wiki/wiki/Reaction) to make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage), once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Chancer's Carcanet is a rare [Amulet](amulets.md). It allows the wearer to use a [reaction](../../core-rules/resources.md) to make an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md), once per [Long Rest](../../core-rules/resting.md).
 
 Imbued with a little luck after the item was pressed to the pursed lips of a saint of the goddess Tymora. Inscribed roughly and inexpertly on the underside: 'Lady Luck, don't you piss in my porridge oats!'
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp
@@ -34,7 +34,7 @@ Imbued with a little luck after the item was pressed to the pursed lips of a sai
 
 The wearer of this item gains:
 
-- **[Innate Fortitude](https://bg3.wiki/wiki/Innate_Fortitude)**: Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Innate Fortitude](../../features/passive/innate-fortitude.md)**: Once per [Long Rest](../../core-rules/resting.md), you can use a [Reaction](../../core-rules/resources.md) to make an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 
 ## Where to find
 
@@ -42,5 +42,5 @@ The wearer of this item gains:
 
 ## Notes
 
-- The party must return [Sarin's Skull](https://bg3.wiki/wiki/Sarin%27s_Skull) to her body.
+- The party must return [Sarin's Skull](https://bg3.wiki/wiki/Sarin's_Skull) to her body.
 - Prior to Patch 6 this item was called "Magic Amulet".

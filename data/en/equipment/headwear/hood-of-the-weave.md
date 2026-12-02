@@ -22,13 +22,13 @@ properties:
 
 # Hood of the Weave
 
-Hood of the Weave is a very rare [Helmet](https://bg3.wiki/wiki/Helmets) that boosts its wearer's Spell Save DC and Spell Attack rolls by 2.
+Hood of the Weave is a very rare [Helmet](../other/headwear.md) that boosts its wearer's Spell Save DC and Spell Attack rolls by 2.
 
 Worn by the [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) when he was inducted into the Circle of Eight.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,11 +41,11 @@ Worn by the [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) when he was
 
 The wearer of this item gains:
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B2))**: You gain a +2 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-2.md)**: You gain a +2 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) X: 14 Y: -160: Sold by [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Sold by [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Bugs
 

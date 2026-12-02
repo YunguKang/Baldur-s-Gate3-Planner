@@ -19,7 +19,7 @@ uids:
 
 # Splint Armour +1
 
-Splint Armour +1 is a uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces Piercing damage by 1.
+Splint Armour +1 is a uncommon [Heavy Armour](armour.md) that reduces Piercing damage by 1.
 
 Skilled hands crafted this armour, reinforcing the metal plates while sacrificing none of the flexibility.
 
@@ -27,10 +27,10 @@ Skilled hands crafted this armour, reinforcing the metal plates while sacrificin
 
 18
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 19 kg (38 lb)
@@ -41,9 +41,9 @@ Skilled hands crafted this armour, reinforcing the metal plates while sacrificin
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

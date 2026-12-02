@@ -21,9 +21,9 @@ uids:
 
 # Robe
 
-> For a list of all Robes and Clothing see [Clothing](https://bg3.wiki/wiki/Clothing).
+> For a list of all Robes and Clothing see [Clothing](clothing.md).
 
-A **Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing).
+A **Robe** is a common piece of [Clothing](clothing.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -31,9 +31,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -41,7 +41,7 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 # Variant
 
-A **Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing).
+A **Robe** is a common piece of [Clothing](clothing.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -49,9 +49,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -59,11 +59,11 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) X: -164 Y: -26: On a shelf
+- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -164 Y: -26: On a shelf
 
 # Variant
 
-A **Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing).
+A **Robe** is a common piece of [Clothing](clothing.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -71,9 +71,9 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -81,4 +81,4 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 ## Where to find
 
-- [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) X: -1240 Y: 976: In a mahogany wardrobe in the Chamberlain's Office
+- [Szarr Palace](../../locations/szarr-palace.md) X: -1240 Y: 976: In a mahogany wardrobe in the Chamberlain's Office

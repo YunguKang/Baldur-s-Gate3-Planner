@@ -40,20 +40,20 @@ properties:
 
 # Staff of a Mumbling Wizard
 
-Staff of a Mumbling Wizard is a [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that allows the user to cast a variant of [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) that has a chance to cast [Fireball](https://bg3.wiki/wiki/Fireball) instead.
+Staff of a Mumbling Wizard is a [Quarterstaff](../other/quarterstaves.md) that allows the user to cast a variant of [Fire Bolt](../../spells/level-0/fire-bolt.md) that has a chance to cast [Fireball](../../spells/level-3/fireball.md) instead.
 
 Because it was designed by a compulsive mumbler, this staff can't distinguish between its spells, and so can only cast - Fireball or Firebolt at random.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Uncommon
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 10 gp
@@ -63,18 +63,18 @@ Because it was designed by a compulsive mumbler, this staff can't distinguish be
 
 **The holder of this item gains:**
 
-- **[Firebolt?](https://bg3.wiki/wiki/Firebolt%3F)**: Cast as a cantrip at will, but has a 1/20 chance to cause a [Fireball](https://bg3.wiki/wiki/Fireball) explosion.
+- **[Firebolt?](../../spells/level-0/firebolt.md)**: Cast as a cantrip at will, but has a 1/20 chance to cause a [Fireball](../../spells/level-3/fireball.md) explosion.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Bugs
 
-- Firebolt? does not scale with level beyond 1d10 [Fire](https://bg3.wiki/wiki/Fire) damage, despite the tooltip stating it does.
+- Firebolt? does not scale with level beyond 1d10 [Fire](../../core-rules/damage-types/fire.md) damage, despite the tooltip stating it does.

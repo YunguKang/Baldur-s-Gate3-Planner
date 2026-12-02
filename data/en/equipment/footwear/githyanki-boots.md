@@ -21,14 +21,14 @@ uids:
 
 # Githyanki Boots
 
-**Githyanki Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear).
+**Githyanki Boots** are a common pair of [Boots](../other/footwear.md).
 
 Lavishly decorated boots, crafted on far-away planes from stolen metals and poached rubies.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -38,8 +38,8 @@ Lavishly decorated boots, crafted on far-away planes from stolen metals and poac
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Where to find
 
-- Worn by [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+- Worn by [Lae'zel](../../creatures/laezel.md)

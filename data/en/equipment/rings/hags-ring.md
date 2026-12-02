@@ -23,13 +23,13 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Hag's Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer access to Vicious Mockery
+Hag's Ring is an uncommon [Ring](../other/rings.md) that grants the wearer access to Vicious Mockery
 
 Grimy, discoloured, and revoltingly ugly. Auntie Ethel must have made it herself. Surprisingly, you feel no disgust. Instead it fills you with a longing, as if it's calling out for its like.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,4 +41,4 @@ Grimy, discoloured, and revoltingly ugly. Auntie Ethel must have made it herself
 
 The wearer of this item gains:
 
-- **[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) (Action)**: Cast as a cantrip at will.
+- **[Vicious Mockery](../../spells/level-0/vicious-mockery.md) (Action)**: Cast as a cantrip at will.

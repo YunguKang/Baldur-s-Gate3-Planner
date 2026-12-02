@@ -28,7 +28,7 @@ For one to wear this heavy cloak woven of errant, unused gold, one's pockets mus
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp

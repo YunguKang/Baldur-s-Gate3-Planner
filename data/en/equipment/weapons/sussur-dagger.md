@@ -40,22 +40,22 @@ properties:
 
 # Sussur Dagger
 
-The Sussur Dagger is a Rare +1 [Dagger](https://bg3.wiki/wiki/Daggers) which can [Silence](https://bg3.wiki/wiki/Silenced) the targets it strikes, making it very useful against spellcasters.
+The Sussur Dagger is a Rare +1 [Dagger](../other/daggers.md) which can [Silence](../../conditions/silenced.md) the targets it strikes, making it very useful against spellcasters.
 
 Smoke-like whorls of sussur sap darken the metal of this dagger's blade and silence its victims.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 80 gp
@@ -65,35 +65,35 @@ Smoke-like whorls of sussur sap darken the metal of this dagger's blade and sile
 
 **The holder of this item gains:**
 
-- [Silences](https://bg3.wiki/wiki/Silenced) the target on hit if it fails a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- [Silences](../../conditions/silenced.md) the target on hit if it fails a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
+- [Blighted Village](../../meta/blighted-village.md) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
 
 ## Notes
 
-- To obtain this item, a [Dagger](https://bg3.wiki/wiki/Dagger) must be [combined](https://bg3.wiki/wiki/Combining) with the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) in the [Blacksmith's Forge](https://bg3.wiki/wiki/Blighted_Village#Blacksmith's_Forge).
-- Certain non-standard daggers, (the [Polished Dagger](https://bg3.wiki/wiki/Polished_Dagger) being a known example) cannot be used to craft this weapon.
-- The [Silencing](https://bg3.wiki/wiki/Silenced) effect only works on melee hits; not when throwing the dagger.
+- To obtain this item, a [Dagger](dagger.md) must be [combined](../../core-rules/combining.md) with the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) in the [Blacksmith's Forge](../../meta/blighted-village.md).
+- Certain non-standard daggers, (the [Polished Dagger](polished-dagger.md) being a known example) cannot be used to craft this weapon.
+- The [Silencing](../../conditions/silenced.md) effect only works on melee hits; not when throwing the dagger.
 - Prior to Hotfix #33, the item description incorrectly omitted the mention of a saving throw.
-- Sussar weapons cannot be [dyed](https://bg3.wiki/wiki/Dyes).
+- Sussar weapons cannot be [dyed](../../core-rules/dyes.md).
 
 ## Bugs
 
@@ -101,5 +101,5 @@ Duration: 2 turns
 
 ## See also
 
-- [Sussur Greatsword](https://bg3.wiki/wiki/Sussur_Greatsword)
-- [Sussur Sickle](https://bg3.wiki/wiki/Sussur_Sickle)
+- [Sussur Greatsword](sussur-greatsword.md)
+- [Sussur Sickle](sussur-sickle.md)

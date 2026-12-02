@@ -25,16 +25,16 @@ uids:
 
 # Plate Armour +1
 
-Plate Armour +1 is an uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces Piercing damage.
+Plate Armour +1 is an uncommon [Heavy Armour](armour.md) that reduces Piercing damage.
 
 ## Properties
 
 19
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 20 kg (40 lb)
@@ -49,14 +49,14 @@ Plate Armour +1 is an uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
 - Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player character is between levels 8 and 10
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -95 Y: -177: Worn by [Cashguard Captain Faril](https://bg3.wiki/wiki/Faril)
+- [The Counting House](../../locations/the-counting-house.md) X: -95 Y: -177: Worn by [Cashguard Captain Faril](https://bg3.wiki/wiki/Faril)
 
 ## Notes
 

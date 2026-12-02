@@ -37,20 +37,20 @@ properties:
 
 # Belm
 
-Belm is a very rare +2 [Scimitar](https://bg3.wiki/wiki/Scimitars). It grants the [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)) and [Perfectly Balanced Strike](https://bg3.wiki/wiki/Perfectly_Balanced_Strike) weapon actions.
+Belm is a very rare +2 [Scimitar](../other/scimitars.md). It grants the [Whirlwind Attack](../../features/actions/whirlwind-attack-weapon-action.md) and [Perfectly Balanced Strike](../../features/actions/perfectly-balanced-strike.md) weapon actions.
 
 Faded but still legible, the mark of a [Kara-Turan](https://forgottenrealms.fandom.com/wiki/Kara-Tur) forgemaster adorns the pommel of this exquisite sword. Light as a robin's wing, quick as a gnomish wit, this weapon has unseamed many foes - and will continue to, in the correct hands.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 480 gp
@@ -58,34 +58,34 @@ Faded but still legible, the mark of a [Kara-Turan](https://forgottenrealms.fand
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Perfectly Balanced Strike](https://bg3.wiki/wiki/Perfectly_Balanced_Strike) (Bonus Action)**: Send Belm snaking out with an adder's speed, the very exemplar of swiftness embodied in steel. (Recharge: Per turn.)
+- **[Perfectly Balanced Strike](../../features/actions/perfectly-balanced-strike.md) (Bonus Action)**: Send Belm snaking out with an adder's speed, the very exemplar of swiftness embodied in steel. (Recharge: Per turn.)
 
-- **[Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)) (Action)**: Strike out at all nearby foes, making separate [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against each target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Whirlwind Attack](../../features/actions/whirlwind-attack-weapon-action.md) (Action)**: Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) X: -210 Y: -50: in an opulent chest in the basement
+- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home) X: -210 Y: -50: in an opulent chest in the basement
 
 ## Notes
 
-- The chest containing this weapon is in a room behind a locked (DC 18 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) bookcase.
-- This weapon was [originally found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games), and is considered one of the best weapons in that game, as it allows the wielder to make one more attack with the weapon held in the main-hand per round.
+- The chest containing this weapon is in a room behind a locked (DC 18 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) bookcase.
+- This weapon was [originally found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games), and is considered one of the best weapons in that game, as it allows the wielder to make one more attack with the weapon held in the main-hand per round.
 
-*Notes included from [Perfectly Balanced Strike](https://bg3.wiki/wiki/Perfectly_Balanced_Strike):*
+*Notes included from [Perfectly Balanced Strike](../../features/actions/perfectly-balanced-strike.md):*
 
-- Perfectly Balanced Strike is a variation of [Dueller's Enthusiasm](https://bg3.wiki/wiki/Dueller%27s_Enthusiasm), allowing the wielder to make an "offhand-like" attack with Belm while it is in their main hand. The difference is that there are no restrictions on Belm's variation – shields and offhand weapons do not disable the weapon action.
-- When Belm is equipped in the *offhand*, Perfectly Balanced Strike functions as an additional *main-hand* weapon attack. This attack uses all the stats and on-hit effects of the equipped main-hand weapon, including adding the wielder's ability modifier to the damage without the need of [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting). This effect mimics how additional attacks worked in Baldur's Gate 1 and 2 which used AD&D (i.e., 2e) rules.
+- Perfectly Balanced Strike is a variation of [Dueller's Enthusiasm](../../features/actions/duellers-enthusiasm.md), allowing the wielder to make an "offhand-like" attack with Belm while it is in their main hand. The difference is that there are no restrictions on Belm's variation – shields and offhand weapons do not disable the weapon action.
+- When Belm is equipped in the *offhand*, Perfectly Balanced Strike functions as an additional *main-hand* weapon attack. This attack uses all the stats and on-hit effects of the equipped main-hand weapon, including adding the wielder's ability modifier to the damage without the need of [Two-Weapon Fighting](../../features/passive/two-weapon-fighting.md). This effect mimics how additional attacks worked in Baldur's Gate 1 and 2 which used AD&D (i.e., 2e) rules.
 
-*Notes included from [Whirlwind Attack (Weapon Action)](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)):*
+*Notes included from [Whirlwind Attack (Weapon Action)](../../features/actions/whirlwind-attack-weapon-action.md):*
 
-- Other than the once-per-short-rest recharge time, this action is equivalent to the [Hunter version](https://bg3.wiki/wiki/Whirlwind_Attack). Refer there for more detailed notes.
+- Other than the once-per-short-rest recharge time, this action is equivalent to the [Hunter version](../../features/actions/whirlwind-attack.md). Refer there for more detailed notes.

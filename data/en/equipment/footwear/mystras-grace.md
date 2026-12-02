@@ -22,13 +22,13 @@ properties:
 
 # Mystra's Grace
 
-**Mystra's Grace** is an uncommon pair of [Boots](https://bg3.wiki/wiki/Footwear) that allow the wearer to cast the [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) spell at will.
+**Mystra's Grace** is an uncommon pair of [Boots](../other/footwear.md) that allow the wearer to cast the [Feather Fall](../../spells/level-1/feather-fall.md) spell at will.
 
 Wearing these boots is like walking on cotton clouds.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,7 +41,7 @@ Wearing these boots is like walking on cotton clouds.
 
 The wearer of this item gains:
 
-- **[Feather Fall](https://bg3.wiki/wiki/Feather_Fall) (Bonus Action)**: Cast as a level 1 spell at will.
+- **[Feather Fall](../../spells/level-1/feather-fall.md) (Bonus Action)**: Cast as a level 1 spell at will.
 
 ## Where to find
 

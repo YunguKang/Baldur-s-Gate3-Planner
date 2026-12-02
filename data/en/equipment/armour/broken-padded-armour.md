@@ -19,7 +19,7 @@ uids:
 
 # Broken Padded Armour
 
-**Broken Padded Armour** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+**Broken Padded Armour** is a common [Light Armour](armour.md).
 
 A standard gambeson of quilted cloth. Good for catching blows, but almost unbearably sweaty.
 
@@ -27,10 +27,10 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 3.6 kg (7.2 lb)
 - Price: 30 gp
@@ -38,4 +38,4 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 ## Where to find
 
-- [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road_Toll_House): On a shelf in the basement
+- [Risen Road Toll House](../../locations/the-risen-road.md): On a shelf in the basement

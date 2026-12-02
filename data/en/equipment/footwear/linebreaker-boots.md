@@ -24,13 +24,13 @@ properties:
 
 # Linebreaker Boots
 
-The Linebreaker Boots are a rare pair of [Boots](https://bg3.wiki/wiki/Footwear) that grants the wearer [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) whenever they [Dash](https://bg3.wiki/wiki/Dash).
+The Linebreaker Boots are a rare pair of [Boots](../other/footwear.md) that grants the wearer [Wrath](../../conditions/wrath.md) whenever they [Dash](../../features/actions/dash.md).
 
 Lightweight fur and leather, designed to speed the wearer's charge into battle.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -43,7 +43,7 @@ Lightweight fur and leather, designed to speed the wearer's charge into battle.
 
 The wearer of this item gains:
 
-- **[Adrenaline Rush](https://bg3.wiki/wiki/Adrenaline_Rush)**: When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 3 turns.*[[See: Bugs](https://bg3.wiki/wiki/Adrenaline_Rush#Bugs)]*
+- **[Adrenaline Rush](../../features/passive/adrenaline-rush.md)**: When you [Dash](../../features/actions/dash.md) you gain [Wrath](../../conditions/wrath.md) for 3 turns.*[[See: Bugs](../../features/passive/adrenaline-rush.md)]*
 
 ## Where to find
 
@@ -51,7 +51,7 @@ The wearer of this item gains:
 
 ## Bugs
 
-*Bugs included from [Adrenaline Rush](https://bg3.wiki/wiki/Adrenaline_Rush):*
+*Bugs included from [Adrenaline Rush](../../features/passive/adrenaline-rush.md):*
 
 - The in-game tooltip stating that Adrenaline Rush grants 2 turns of Wrath is incorrect, it actually grants 3 turns of the condition.
 - The in-game tooltip states that Adrenaline Rush is once per turn, but it is not.

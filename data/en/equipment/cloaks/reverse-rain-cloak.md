@@ -19,13 +19,13 @@ uids:
 
 # Reverse Rain Cloak
 
-Reverse Rain Cloak is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks) that grants the user the condition [Wet](https://bg3.wiki/wiki/Wet) while worn, increasing [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire), but granting [vulnerability](https://bg3.wiki/wiki/Vulnerability) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+Reverse Rain Cloak is an uncommon [Cloak](cloaks.md) that grants the user the condition [Wet](../../conditions/wet.md) while worn, increasing [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md), but granting [vulnerability](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 The wearer is perpetually just a little bit damp.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -35,21 +35,21 @@ The wearer is perpetually just a little bit damp.
 
 The wearer of this item gains:
 
-[Wet](https://bg3.wiki/wiki/Wet)
+[Wet](../../conditions/wet.md)
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 
-- [Act Three](https://bg3.wiki/wiki/Act_Three): Although referenced by the tooltip quote, the in-game tooltip omits informing that the wearer becomes (and remains) [Wet](https://bg3.wiki/wiki/Wet) while wearing this item.
-- If worn before [resting](https://bg3.wiki/wiki/Rest) the [Wet](https://bg3.wiki/wiki/Wet) condition is removed from the wearer until taken off and re-equipped.
+- [Act Three](../../quests/acts/act-three.md): Although referenced by the tooltip quote, the in-game tooltip omits informing that the wearer becomes (and remains) [Wet](../../conditions/wet.md) while wearing this item.
+- If worn before [resting](https://bg3.wiki/wiki/Rest) the [Wet](../../conditions/wet.md) condition is removed from the wearer until taken off and re-equipped.

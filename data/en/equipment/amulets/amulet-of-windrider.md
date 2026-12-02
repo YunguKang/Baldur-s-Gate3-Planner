@@ -19,13 +19,13 @@ uids:
 
 # Amulet of Windrider
 
-Amulet of Windrider is a very rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Ride the Winds](https://bg3.wiki/wiki/Ride_the_Winds) and [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind). It is one of the rewards of the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra).
+Amulet of Windrider is a very rare [Amulet](amulets.md) that allows the wearer to cast [Ride the Winds](../../spells/level-3/ride-the-winds.md) and [Gust of Wind](../../spells/level-2/gust-of-wind.md). It is one of the rewards of the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra).
 
 Heavily embossed with filigree, this necklace reflects light in all directions.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 210 gp
@@ -35,15 +35,15 @@ Heavily embossed with filigree, this necklace reflects light in all directions.
 
 The wearer of this item gains:
 
-- **[Ride the Winds](https://bg3.wiki/wiki/Ride_the_Winds) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ride the Winds](../../spells/level-3/ride-the-winds.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) (Action)**: Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Gust of Wind](../../spells/level-2/gust-of-wind.md) (Action)**: Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Lora's House](https://bg3.wiki/wiki/Lora%27s_House) X: -65 Y: -89: Reward by [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) for saving her daughter during the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Lora's House](https://bg3.wiki/wiki/Lora's_House) X: -65 Y: -89: Reward by [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) for saving her daughter during the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
 
 ## Notes
 
-- The amulet also can be pickpocketed from Lora, or looted from her corpse if the party sided with [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel).
-- Lora does *not* reward the party with the Amulet of Windrider if the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) is not picked up prior to freeing Vanra from the [Hag's Lair](https://bg3.wiki/wiki/Blushing_Mermaid); she must first be spoken with at the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) to receive this item.
+- The amulet also can be pickpocketed from Lora, or looted from her corpse if the party sided with [Auntie Ethel](../../creatures/auntie-ethel.md).
+- Lora does *not* reward the party with the Amulet of Windrider if the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) is not picked up prior to freeing Vanra from the [Hag's Lair](../../locations/the-blushing-mermaid.md); she must first be spoken with at the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) to receive this item.

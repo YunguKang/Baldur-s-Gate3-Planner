@@ -19,13 +19,13 @@ uids:
 
 # Amulet of the Harpers
 
-Amulet of the Harpers is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Shield](https://bg3.wiki/wiki/Shield_(spell)) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and grants [Advantage](https://bg3.wiki/wiki/Advantage) with [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Amulet of the Harpers is a rare [Amulet](amulets.md) that allows the wearer to cast [Shield](../../spells/level-1/shield-spell.md) once per [Long Rest](../../core-rules/resting.md) and grants [Advantage](../../core-rules/advantage.md) with [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 Nobility can be found in suffering the slings and arrows of outrageous fortune. So can dying. Best to be on guard.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -35,13 +35,13 @@ Nobility can be found in suffering the slings and arrows of outrageous fortune. 
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) with [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Advantage](../../core-rules/advantage.md) with [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Shield](../../spells/level-1/shield-spell.md) (Reaction)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
 
 ## Bugs
 

@@ -38,19 +38,19 @@ properties:
 
 # The Undead Bane
 
-The Undead Bane is an uncommon +1 [Greataxe](https://bg3.wiki/wiki/Greataxes) that deals additional Slashing damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead) and grants its wielder the [Profane Scourge](https://bg3.wiki/wiki/Profane_Scourge) weapon action.
+The Undead Bane is an uncommon +1 [Greataxe](../other/greataxes.md) that deals additional Slashing damage against [Fiends](../../races/fiend.md) and [Undead](../../races/undead.md) and grants its wielder the [Profane Scourge](../../features/actions/profane-scourge.md) weapon action.
 
 Wielded by the indomitable Ser Lexia. Although her eagerness to destroy evil in all its forms was constant, she often took time to make little gifts for her friends.
 
 ## Properties
 
-- **Damage**: 1d12 + 1 (2~13) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d12 + 1 (2~13) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greataxes](https://bg3.wiki/wiki/Greataxes)
+  - [Greataxes](../other/greataxes.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 3.15 kg (6.3 lb)
   - Price: 130 gp
@@ -60,46 +60,46 @@ Wielded by the indomitable Ser Lexia. Although her eagerness to destroy evil in 
 
 **The holder of this item gains:**
 
-- **[Slay the Wicked](https://bg3.wiki/wiki/Slay_the_Wicked_(Slashing))**: This weapon deals an additional 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead).
+- **[Slay the Wicked](../../features/passive/slay-the-wicked-slashing.md)**: This weapon deals an additional 1d6 [Slashing](../../core-rules/damage-types/slashing.md) damage against [Fiends](../../races/fiend.md) and [Undead](../../races/undead.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Prepare](https://bg3.wiki/wiki/Prepare) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prepare](../../features/actions/prepare.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md) to deal an additional Strength modifier [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Profane Scourge](https://bg3.wiki/wiki/Profane_Scourge) (Action)**: Strike with subjugating fury, adding your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to the damage roll. If you hit a [fiend](https://bg3.wiki/wiki/Fiend) or [undead](https://bg3.wiki/wiki/Undead) creature, deal an additional 2d6 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and possibly [Bane](https://bg3.wiki/wiki/Bane_(Condition)) it. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Profane Scourge](../../features/actions/profane-scourge.md) (Action)**: Strike with subjugating fury, adding your [proficiency bonus](../../core-rules/proficiency.md) to the damage roll. If you hit a [fiend](../../races/fiend.md) or [undead](../../races/undead.md) creature, deal an additional 2d6 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage and possibly [Bane](../../conditions/bane-condition.md) it. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
 - [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 100 Y: -17: Carried by [Ulma](https://bg3.wiki/wiki/Ulma)
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon) X: -1925 Y: 836: Carried by Ulma if she approaches the party after dealing with [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) X: -1925 Y: 836: Carried by Ulma if she approaches the party after dealing with [Cazador Szarr](../../creatures/cazador-szarr.md)
 
 ## Notes
 
-*Notes included from [Slay the Wicked (Slashing)](https://bg3.wiki/wiki/Slay_the_Wicked_(Slashing)):*
+*Notes included from [Slay the Wicked (Slashing)](../../features/passive/slay-the-wicked-slashing.md):*
 
 - Slay the Wicked is applied to all melee weapon attacks while having the source weapon equipped.
 
-*Notes included from [Profane Scourge](https://bg3.wiki/wiki/Profane_Scourge):*
+*Notes included from [Profane Scourge](../../features/actions/profane-scourge.md):*
 
-- Against targets other than fiends or undead, you still get the [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Slashing](https://bg3.wiki/wiki/Slashing) damage, but neither the 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage, nor the [Bane](https://bg3.wiki/wiki/Bane_(condition)) effect.
+- Against targets other than fiends or undead, you still get the [proficiency bonus](../../core-rules/proficiency.md) [Slashing](../../core-rules/damage-types/slashing.md) damage, but neither the 2d6 [Slashing](../../core-rules/damage-types/slashing.md) damage, nor the [Bane](../../conditions/bane-condition.md) effect.
 
 ## Bugs
 
-*Bugs included from [Slay the Wicked (Slashing)](https://bg3.wiki/wiki/Slay_the_Wicked_(Slashing)):*
+*Bugs included from [Slay the Wicked (Slashing)](../../features/passive/slay-the-wicked-slashing.md):*
 
 - Due to the way the bonus damage is applied to attacks against Fiends and Undead, the bonus damage can never critically hit even if the attack itself does.
 
-*Bugs included from [Profane Scourge](https://bg3.wiki/wiki/Profane_Scourge):*
+*Bugs included from [Profane Scourge](../../features/actions/profane-scourge.md):*
 
 - A saving throw roll is still made by non-fiend/non-undead creatures, but otherwise has no effect.
-  - Due to a bug in the reactions processing, [Bane](https://bg3.wiki/wiki/Bane_(Condition)) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](https://bg3.wiki/wiki/Bend_Luck), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](https://bg3.wiki/wiki/Cutting_Words), or [Portent](https://bg3.wiki/wiki/Portent) reaction.
+  - Due to a bug in the reactions processing, [Bane](../../conditions/bane-condition.md) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](../../features/actions/bend-luck.md), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](../../features/passive/cutting-words.md), or [Portent](../../features/passive/portent.md) reaction.

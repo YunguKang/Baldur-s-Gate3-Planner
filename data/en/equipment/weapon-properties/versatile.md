@@ -13,18 +13,18 @@ wiki_categories:
 
 # Versatile
 
-*For an explanation of all weapon properties, see [Weapons](https://bg3.wiki/wiki/Weapons).*
+*For an explanation of all weapon properties, see [Weapons](../weapons/weapons.md).*
 
 Versatile is a weapon property that allows a weapon to be used with one or two hands. Wielding them in both hands usually grants higher damage; see the details of each Versatile weapon for the one-handed and two-handed damage values.
 
 ## List of Versatile Weapons
 
-- [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
-- [Longswords](https://bg3.wiki/wiki/Longswords)
-- [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
-- [Spears](https://bg3.wiki/wiki/Spears)
-- [Tridents](https://bg3.wiki/wiki/Tridents)
-- [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- [Battleaxes](../other/battleaxes.md)
+- [Longswords](../other/longswords.md)
+- [Quarterstaves](../other/quarterstaves.md)
+- [Spears](../other/spears.md)
+- [Tridents](../other/tridents.md)
+- [Warhammers](../other/warhammers.md)
 
 ## Notes
 

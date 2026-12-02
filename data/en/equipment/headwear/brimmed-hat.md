@@ -19,13 +19,13 @@ uids:
 
 # Brimmed Hat
 
-**Brimmed Hat** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Brimmed Hat** is a common Non-Armour [Headwear](../other/headwear.md).
 
 This wizardly hat has a little embroidered rabbit inside its lining - the rabbit is called snowball, and once he was lost, never to be found.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp
@@ -34,4 +34,4 @@ This wizardly hat has a little embroidered rabbit inside its lining - the rabbit
 ## Where to find
 
 - Found as random loot throughout the game.
-- This item can be found in a [Backpack](https://bg3.wiki/wiki/Backpack) on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach).
+- This item can be found in a [Backpack](https://bg3.wiki/wiki/Backpack) on the [Ravaged Beach](../../locations/ravaged-beach.md).

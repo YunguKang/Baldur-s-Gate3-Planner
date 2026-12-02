@@ -18,7 +18,7 @@ uids:
 
 # Leather Armour +2
 
-Leather Armour +2 is an uncommon [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that grants a +1 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) checks as well as Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+Leather Armour +2 is an uncommon [Light Armour](armour.md) that grants a +1 bonus to [Stealth](../../core-rules/skills/stealth.md) checks as well as Dexterity [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md).
 
 This armour is stitched together with thick, metal-lined cord, reinforcing it at the seams.
 
@@ -26,10 +26,10 @@ This armour is stitched together with thick, metal-lined cord, reinforcing it at
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 4.5 kg (9 lb)
@@ -40,9 +40,9 @@ This armour is stitched together with thick, metal-lined cord, reinforcing it at
 
 The wearer of this item gains:
 
-- **[Stealthy](https://bg3.wiki/wiki/Stealthy)**: Gain a +1 bonus to [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+- **[Stealthy](../../features/passive/stealthy.md)**: Gain a +1 bonus to [Stealth Checks](../../core-rules/skills/stealth.md).
 
-- **[Balance](https://bg3.wiki/wiki/Balance)**: Gain a +1 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- **[Balance](../../features/passive/balance.md)**: Gain a +1 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md)
 
 ## Where to find
 
@@ -50,6 +50,6 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Balance](https://bg3.wiki/wiki/Balance):*
+*Notes included from [Balance](../../features/passive/balance.md):*
 
 - The bonus to Dexterity ability checks from **Balance** does not appear on the character but is correctly added when rolled.

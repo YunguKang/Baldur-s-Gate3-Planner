@@ -19,7 +19,7 @@ uids:
 
 # Studded Leather Armour +1
 
-Studded Leather Armour +1 is an uncommon [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that reduces Bludgeoning damage by 1.
+Studded Leather Armour +1 is an uncommon [Light Armour](armour.md) that reduces Bludgeoning damage by 1.
 
 This armour is strong enough to stop a dagger and light enough to escape whatever weapon follows it.
 
@@ -27,10 +27,10 @@ This armour is strong enough to stop a dagger and light enough to escape whateve
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 5.85 kg (11.7 lb)
@@ -41,7 +41,7 @@ This armour is strong enough to stop a dagger and light enough to escape whateve
 
 The wearer of this item gains:
 
-- **[Superior Padding](https://bg3.wiki/wiki/Superior_Padding_(-1))**: You take 1 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Superior Padding](../../features/passive/superior-padding-1.md)**: You take 1 less [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Where to find
 

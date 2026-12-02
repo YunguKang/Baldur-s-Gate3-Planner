@@ -22,7 +22,7 @@ uids:
 
 # Selûnite Robe
 
-**Selunite Robe** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+**Selunite Robe** is a common [Light Armour](armour.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -30,10 +30,10 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -43,6 +43,6 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -57 Y: 164: In the shabby wardrobe in [Isobel's](https://bg3.wiki/wiki/Isobel) room
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -169 Y: -200: In a bedside cabinet in Isobel's room
+- [Last Light Inn](../../locations/last-light-inn.md) X: -57 Y: 164: In the shabby wardrobe in [Isobel's](../../creatures/isobel.md) room
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -169 Y: -200: In a bedside cabinet in Isobel's room
 - [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -172 Y: 102: Buried at the gravesite outside of the Sharran Temple

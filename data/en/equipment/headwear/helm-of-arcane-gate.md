@@ -24,13 +24,13 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The **Helm of Arcane Gate** is a rare [Helmet](https://bg3.wiki/wiki/Helmets) that allows the wearer to cast Arcane Gate.
+The **Helm of Arcane Gate** is a rare [Helmet](../other/headwear.md) that allows the wearer to cast Arcane Gate.
 
 The skullcap inside the helm is embroidered with the likeness of a pair of gorgeous gateways, tethered by a cord of light.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -43,4 +43,4 @@ The skullcap inside the helm is embroidered with the likeness of a pair of gorge
 
 The wearer of this item gains:
 
-- **[Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate) (Action + Level 6 Spell Slot)**: Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Arcane Gate](../../spells/level-6/arcane-gate.md) (Action + Level 6 Spell Slot)**: Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).)

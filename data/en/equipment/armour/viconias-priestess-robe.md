@@ -20,7 +20,7 @@ uids:
 
 # Viconia's Priestess Robe
 
-Viconia's Priestess Robe is a rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants the wearer [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks while Obscured, and enhances Shield of Faith to give a +2 to all [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) as well.
+Viconia's Priestess Robe is a rare piece of [Clothing](clothing.md) that grants the wearer [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks while Obscured, and enhances Shield of Faith to give a +2 to all [Saving Throws](../../core-rules/saving-throws.md) as well.
 
 Listening to the magical hum this robe emits dulls your senses, thoughts, feelings - everything. Listen too long, and you can almost hear the screaming chitters of a thousand spiders devoured by encroaching, hungry darkness. Almost.
 
@@ -28,9 +28,9 @@ Listening to the magical hum this robe emits dulls your senses, thoughts, feelin
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 1600 gp
@@ -40,18 +40,18 @@ Listening to the magical hum this robe emits dulls your senses, thoughts, feelin
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
 
-- **[Shar's Umbrae](https://bg3.wiki/wiki/Shar%27s_Umbrae)**: While [obscured](https://bg3.wiki/wiki/Obscured), the wearer has [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+- **[Shar's Umbrae](../../features/passive/shars-umbrae.md)**: While [obscured](../../core-rules/obscurity.md), the wearer has [Advantage](../../core-rules/advantage.md) on [Stealth Checks](../../core-rules/skills/stealth.md).
 
-- **[Sharran Veil](https://bg3.wiki/wiki/Sharran_Veil)**: [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) also grants you a +2 to all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Sharran Veil](../../features/passive/sharran-veil.md)**: [Shield of Faith](../../spells/level-1/shield-of-faith.md) also grants you a +2 to all [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -400 Y: -1651: Worn by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) during the quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -400 Y: -1651: Worn by [Viconia DeVir](../../creatures/viconia-devir.md) during the quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
 
 ## Bugs
 
-*Bugs included from [Shar's Umbrae](https://bg3.wiki/wiki/Shar%27s_Umbrae):*
+*Bugs included from [Shar's Umbrae](../../features/passive/shars-umbrae.md):*
 
 - Shar's Umbrae applies its Advantage on Stealth checks without any obscurity level checks, even if in a [Clear Area](https://bg3.wiki/wiki/Clear_Area_(condition)).

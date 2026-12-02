@@ -34,21 +34,21 @@ properties:
 
 # Mace
 
-> For the equipment type, see [Maces](https://bg3.wiki/wiki/Maces).
+> For the equipment type, see [Maces](../other/maces.md).
 
-**Mace** is a common variant of the [Maces](https://bg3.wiki/wiki/Maces) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand.
+**Mace** is a common variant of the [Maces](../other/maces.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand.
 
 A simple but effective mace, cast en masse by human blacksmiths.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 30 gp
@@ -56,10 +56,10 @@ A simple but effective mace, cast en masse by human blacksmiths.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Clerics](https://bg3.wiki/wiki/Cleric)
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Clerics](../../classes/cleric.md)

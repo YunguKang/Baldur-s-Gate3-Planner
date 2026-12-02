@@ -29,7 +29,7 @@ uids:
 
 # Sorcerer Robe
 
-The **Sorcerer Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing) and the starting armour for a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) sorcerer.
+The **Sorcerer Robe** is a common piece of [Clothing](clothing.md) and the starting armour for a [Wild Magic](../../classes/subclasses/wild-magic-sorcerer-subclass.md) sorcerer.
 
 Neat leather bands keep the trailing cloth secure. Singed sleeves are a liability for any spellcaster.
 
@@ -37,9 +37,9 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -50,12 +50,12 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting clothing for [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) sorcerers
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection)
+- [Nautiloid](../../locations/nautiloid.md): Starting clothing for [Wild Magic](../../classes/subclasses/wild-magic-sorcerer-subclass.md) sorcerers
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection)
 
 # Variant
 
-The **Sorcerer Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing) and the starting armour for a [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) sorcerer.
+The **Sorcerer Robe** is a common piece of [Clothing](clothing.md) and the starting armour for a [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) sorcerer.
 
 Neat leather bands keep the trailing cloth secure. Singed sleeves are a liability for any spellcaster.
 
@@ -63,9 +63,9 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -73,11 +73,11 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting clothing for a [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) sorcerers
+- [Nautiloid](../../locations/nautiloid.md): Starting clothing for a [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) sorcerers
 
 # Variant
 
-The **Sorcerer Robe** is a common piece of [Clothing](https://bg3.wiki/wiki/Clothing) and the starting armour for a [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) sorcerer.
+The **Sorcerer Robe** is a common piece of [Clothing](clothing.md) and the starting armour for a [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) sorcerer.
 
 Neat leather bands keep the trailing cloth secure. Singed sleeves are a liability for any spellcaster.
 
@@ -85,9 +85,9 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -95,7 +95,7 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting clothing for a [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) sorcerers
+- [Nautiloid](../../locations/nautiloid.md): Starting clothing for a [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) sorcerers
 
 # Old Models
 

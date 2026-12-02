@@ -21,7 +21,7 @@ properties:
 
 # Slippery Chain Shirt
 
-The Slippery Chain Shirt is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour). It allows the wearer to move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) after healing a creature.
+The Slippery Chain Shirt is an uncommon [Medium Armour](armour.md). It allows the wearer to move without provoking [Opportunity Attacks](../../features/passive/opportunity-attack.md) after healing a creature.
 
 Scored with slime and blood, it seems this chain mail shirt couldn't save its previous owner. Although it may help the next.
 
@@ -29,10 +29,10 @@ Scored with slime and blood, it seems this chain mail shirt couldn't save its pr
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -45,15 +45,15 @@ Scored with slime and blood, it seems this chain mail shirt couldn't save its pr
 
 The wearer of this item gains:
 
-- **[Cautious Healer](https://bg3.wiki/wiki/Cautious_Healer)**: When the wearer heals a creature, it automatically [Disengages](https://bg3.wiki/wiki/Disengage) and won't trigger [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- **[Cautious Healer](../../features/passive/cautious-healer.md)**: When the wearer heals a creature, it automatically [Disengages](../../features/actions/disengage.md) and won't trigger [Opportunity Attacks](../../features/passive/opportunity-attack.md).
 
 ## Where to find
 
-- [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove) X: -400 Y: 329: in a chest hidden on a cliff above and behind the altar
+- [The Festering Cove](../../locations/the-festering-cove.md) X: -400 Y: 329: in a chest hidden on a cliff above and behind the altar
 
 ## Notes
 
-*Notes included from [Cautious Healer](https://bg3.wiki/wiki/Cautious_Healer):*
+*Notes included from [Cautious Healer](../../features/passive/cautious-healer.md):*
 
-- The wearer is the one who [Disengages](https://bg3.wiki/wiki/Disengage), after healing someone (including themselves).
-- Despite giving the wearer the [Disengage condition](https://bg3.wiki/wiki/Disengage_(condition)), it does not trigger [Cunning Brume](https://bg3.wiki/wiki/Cunning_Brume) on the [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.
+- The wearer is the one who [Disengages](../../features/actions/disengage.md), after healing someone (including themselves).
+- Despite giving the wearer the [Disengage condition](https://bg3.wiki/wiki/Disengage_(condition)), it does not trigger [Cunning Brume](../../features/passive/cunning-brume.md) on the [Cloak of Cunning Brume](../cloaks/cloak-of-cunning-brume.md), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.

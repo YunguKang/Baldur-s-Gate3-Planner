@@ -38,19 +38,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **cannot be used by party members,** but can be accessed through normal gameplay. |
 |---|---|
 
-**Brewing Ladle** is a common, variant of the [Maces](https://bg3.wiki/wiki/Maces) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand.
+**Brewing Ladle** is a common, variant of the [Maces](../other/maces.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand.
 
 A skillful smith decorated the wooden handle with a fine golden filigree.
 
 ## Properties
 
-- **Damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Common
   - Enchantment:
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 30 gp
@@ -58,16 +58,16 @@ A skillful smith decorated the wooden handle with a fine golden filigree.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon): Can only be obtained by [disarming](https://bg3.wiki/wiki/Weapon_Dropped!_(condition)) [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [The Waning Moon](../../locations/the-waning-moon.md): Can only be obtained by [disarming](https://bg3.wiki/wiki/Weapon_Dropped!_(condition)) [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- The UUID of this weapon is a light hammer that *can* be used by player characters, but *can not* be found in game. The stats entry, as called by [Thisobald Thorm's](https://bg3.wiki/wiki/Thisobald_Thorm) equipment entry, modifies it into a mace, modifies its range to 2.2 m (7 ft), removes the enchantment, and makes it exclusively wieldable by Thisobald. Both versions use the same model:
+- The UUID of this weapon is a light hammer that *can* be used by player characters, but *can not* be found in game. The stats entry, as called by [Thisobald Thorm's](../../creatures/thisobald-thorm.md) equipment entry, modifies it into a mace, modifies its range to 2.2 m (7 ft), removes the enchantment, and makes it exclusively wieldable by Thisobald. Both versions use the same model:
   - Template Generated
   - Wielded by Thisobald

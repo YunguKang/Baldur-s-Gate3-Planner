@@ -22,13 +22,13 @@ uids:
 
 # Cloak of Elemental Absorption
 
-Cloak of Elemental Absorption is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks) that allows the wearer to absorb a small amount of magical damage, and add it to their next attack.
+Cloak of Elemental Absorption is an uncommon [Cloak](cloaks.md) that allows the wearer to absorb a small amount of magical damage, and add it to their next attack.
 
 A favourite among fleet-footed gish, this cloak allows the wearer to wield a foe's elemental mastery against them.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 115 gp
@@ -38,25 +38,25 @@ A favourite among fleet-footed gish, this cloak allows the wearer to wield a foe
 
 The wearer of this item gains:
 
-- **[Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements)**: Absorb elemental damage once per [Short Rest](https://bg3.wiki/wiki/Short_Rest). Take half damage from the next elemental attack targeting you, and deal an additional 1d6 of that element type on your next attack.
+- **[Absorb Elements](../../features/passive/absorb-elements.md)**: Absorb elemental damage once per [Short Rest](../../core-rules/resting.md). Take half damage from the next elemental attack targeting you, and deal an additional 1d6 of that element type on your next attack.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -170 Y: -171: In an opulent chest in [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) chambers on the second floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -170 Y: -171: In an opulent chest in [Ketheric Thorm's](../../creatures/ketheric-thorm.md) chambers on the second floor
 
 ## Notes
 
-- Absorb Elements additional elemental damage applies only to weapon attacks, and can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single weapon attack.
+- Absorb Elements additional elemental damage applies only to weapon attacks, and can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single weapon attack.
 
-*Notes included from [Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements):*
+*Notes included from [Absorb Elements](../../features/passive/absorb-elements.md):*
 
-- This reaction halves damage by granting [resistance](https://bg3.wiki/wiki/Resistance) to the elemental damage type when triggered. Since resistances do not stack, this will not reduce the damage further if the user already has the applicable resistances.
-- Absorb Elements can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single weapon attack.
+- This reaction halves damage by granting [resistance](../../core-rules/resistances.md) to the elemental damage type when triggered. Since resistances do not stack, this will not reduce the damage further if the user already has the applicable resistances.
+- Absorb Elements can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single weapon attack.
 
 ## Bugs
 
 - Due to a coding error, Absorb Elements only functions once per Long Rest instead of once per Short Rest.
 
-*Bugs included from [Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements):*
+*Bugs included from [Absorb Elements](../../features/passive/absorb-elements.md):*
 
-- This reaction cannot be used while affected by [Starry Form](https://bg3.wiki/wiki/Starry_Form).
+- This reaction cannot be used while affected by [Starry Form](../../features/passive/starry-form.md).

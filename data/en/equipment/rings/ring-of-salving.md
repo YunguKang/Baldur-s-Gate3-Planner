@@ -22,13 +22,13 @@ properties:
 
 # Ring of Salving
 
-The Ring of Salving is an uncommon [Ring](https://bg3.wiki/wiki/Rings) which restores additional hit points every time the wearer heals another creature.
+The Ring of Salving is an uncommon [Ring](../other/rings.md) which restores additional hit points every time the wearer heals another creature.
 
-A hymn to [Eilistraee](https://bg3.wiki/wiki/Eilistraee) is inscribed along the inside of this ring, which is surprisingly heavy when worn.
+A hymn to [Eilistraee](../../creatures/eilistraee.md) is inscribed along the inside of this ring, which is surprisingly heavy when worn.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,12 +41,12 @@ A hymn to [Eilistraee](https://bg3.wiki/wiki/Eilistraee) is inscribed along the 
 
 The wearer of this item gains:
 
-- **[Saviour's Allure](https://bg3.wiki/wiki/Saviour%27s_Allure)**: You restore an additional 2 [Hit Points](https://bg3.wiki/wiki/Hit_points) every time you heal another creature.
+- **[Saviour's Allure](../../features/passive/saviours-allure.md)**: You restore an additional 2 [Hit Points](../../core-rules/hit-points.md) every time you heal another creature.
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 144 Y: 29: Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 
-- The flavor text reflects the fact that in [Early Access](https://bg3.wiki/wiki/Early_Access), the effect of Saviour's Allure was to pull creatures the wearer healed toward them. The item itself was called [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity).
+- The flavor text reflects the fact that in [Early Access](../../meta/early-access.md), the effect of Saviour's Allure was to pull creatures the wearer healed toward them. The item itself was called [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity).

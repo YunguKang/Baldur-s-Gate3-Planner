@@ -21,13 +21,13 @@ uids:
 
 # Dog Collar
 
-**Dog Collar** is a common [Amulet](https://bg3.wiki/wiki/Amulets) which belonged to [Lenore De Hurst's](https://bg3.wiki/wiki/Lenore_De_Hurst) pet dog, Myrna.
+**Dog Collar** is a common [Amulet](amulets.md) which belonged to [Lenore De Hurst's](https://bg3.wiki/wiki/Lenore_De_Hurst) pet dog, Myrna.
 
 An old, leather collar for a large dog. The name 'Myrna' is engraved on the tag, surrounded by a plethora of indecipherable runes.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -43,13 +43,13 @@ An old, leather collar for a large dog. The name 'Myrna' is engraved on the tag,
 
 # Variant
 
-**Dog Collar** is a common [Amulet](https://bg3.wiki/wiki/Amulets). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Dog Collar** is a common [Amulet](amulets.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 Smells a bit rusty, but looks stylish nonetheless.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -57,5 +57,5 @@ Smells a bit rusty, but looks stylish nonetheless.
 
 ## Where to find
 
-- On the bedside table in [Elminster's Library](https://bg3.wiki/wiki/Elminster%27s_Library) at X: 2 Y: 100
+- On the bedside table in [Elminster's Library](https://bg3.wiki/wiki/Elminster's_Library) at X: 2 Y: 100
 - On a bookshelf in the [Hidden Room](https://bg3.wiki/wiki/Hidden_Room) at X: -746 Y: 584

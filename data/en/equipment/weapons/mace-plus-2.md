@@ -34,19 +34,19 @@ properties:
 
 # Mace +2
 
-**Mace +2** is a rare, moderately enchanted (+2) variant of the [Maces](https://bg3.wiki/wiki/Maces) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand.
+**Mace +2** is a rare, moderately enchanted (+2) variant of the [Maces](../other/maces.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand.
 
 The shallow etchings along this mace's head seem to change shape, depending on the light.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d6 + 2 (3~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 95 gp
@@ -54,11 +54,11 @@ The shallow etchings along this mace's head seem to change shape, depending on t
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- In the basement of the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) in the [Lower City](https://bg3.wiki/wiki/Lower_City), standing inside a weapon rack X: 401 Y: 776
+- In the basement of the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) in the [Lower City](../../locations/lower-city.md), standing inside a weapon rack X: 401 Y: 776
 - Carried by [Black Gauntlet Melia](https://bg3.wiki/wiki/Melia) and [Black Gauntlet Stijin](https://bg3.wiki/wiki/Stijin)

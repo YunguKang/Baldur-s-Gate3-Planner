@@ -21,13 +21,13 @@ properties:
 
 # The Sparkswall
 
-The Sparkswall is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that shields the wearer from [Lightning](https://bg3.wiki/wiki/Damage_Types).
+The Sparkswall is an uncommon [Ring](../other/rings.md) that shields the wearer from [Lightning](../../core-rules/damage.md).
 
-When the inventor [Yrre](https://bg3.wiki/wiki/Yrre) met the [cleric](https://bg3.wiki/wiki/Cleric) [Lenore](https://bg3.wiki/wiki/Lenore), sparks flew. Apart, they were in a rut, but together, they inspired each other to push the boundaries of innovation and invention. This ring is just one of their many scientific triumphs.
+When the inventor [Yrre](https://bg3.wiki/wiki/Yrre) met the [cleric](../../classes/cleric.md) [Lenore](https://bg3.wiki/wiki/Lenore), sparks flew. Apart, they were in a rut, but together, they inspired each other to push the boundaries of innovation and invention. This ring is just one of their many scientific triumphs.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,9 +40,9 @@ When the inventor [Yrre](https://bg3.wiki/wiki/Yrre) met the [cleric](https://bg
 
 The wearer of this item gains:
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- [Resistance](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
-- **[Spark Blocker](https://bg3.wiki/wiki/Spark_Blocker)**: The wearer can't be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
+- **[Spark Blocker](../../features/passive/spark-blocker.md)**: The wearer can't be [Electrocuted](../../conditions/electrocuted.md).
 
 ## Where to find
 
@@ -50,6 +50,6 @@ The wearer of this item gains:
 
 ## Notes
 
-- The ring [Guiding Light](https://bg3.wiki/wiki/Guiding_Light) is required to access the basement.
+- The ring [Guiding Light](guiding-light.md) is required to access the basement.
 - [Gale](https://bg3.wiki/wiki/Gale) can absorb this item's magic, destroying it.
-- [Bernard](https://bg3.wiki/wiki/Bernard) deals [Lightning](https://bg3.wiki/wiki/Lightning) damage with every attack and his aura. The ring can be acquired before fighting him by choosing the right poem lines when speaking to him.
+- [Bernard](https://bg3.wiki/wiki/Bernard) deals [Lightning](../../core-rules/damage-types/lightning.md) damage with every attack and his aura. The ring can be acquired before fighting him by choosing the right poem lines when speaking to him.

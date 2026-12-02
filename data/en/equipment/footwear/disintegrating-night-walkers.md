@@ -26,13 +26,13 @@ properties:
 
 # Disintegrating Night Walkers
 
-The Disintegrating Night Walkers are [story-related](https://bg3.wiki/wiki/Story_items) [Boots](https://bg3.wiki/wiki/Boots) which grant their wearer immunity to various surface effects, and also allows them to cast [Misty Step](https://bg3.wiki/wiki/Misty_Step) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+The Disintegrating Night Walkers are [story-related](../../items/other/story-items.md) [Boots](../other/footwear.md) which grant their wearer immunity to various surface effects, and also allows them to cast [Misty Step](../../spells/level-2/misty-step.md) once per [Short Rest](../../core-rules/resting.md).
 
-Darker than a starless night, Night Walkers are made for secrecy in the honour of [Shar](https://bg3.wiki/wiki/Shar). This particular pair was found deep in the ruins of an [Underdark](https://bg3.wiki/wiki/Underdark) fortress. Though the leather is old and the magic is fading, the boots were recently cleaned and oiled with care.
+Darker than a starless night, Night Walkers are made for secrecy in the honour of [Shar](../../creatures/shar.md). This particular pair was found deep in the ruins of an [Underdark](../../locations/underdark.md) fortress. Though the leather is old and the magic is fading, the boots were recently cleaned and oiled with care.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Story Item
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -46,19 +46,19 @@ Darker than a starless night, Night Walkers are made for secrecy in the honour o
 
 The wearer of this item gains:
 
-- **[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)**: Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Misty Step](../../spells/level-2/misty-step.md) (Bonus Action)**: Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Night Walker](https://bg3.wiki/wiki/Night_Walker)**: The affected creature cannot be [Enwebbed](https://bg3.wiki/wiki/Enwebbed), [Entangled](https://bg3.wiki/wiki/Entangled), or [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) and cannot slip on [Grease](https://bg3.wiki/wiki/Grease_(surface)) or [Ice](https://bg3.wiki/wiki/Ice).
+- **[Night Walker](../../features/passive/night-walker.md)**: The affected creature cannot be [Enwebbed](../../conditions/enwebbed.md), [Entangled](../../conditions/entangled.md), or [Ensnared](../../conditions/ensnared-ensnaring-strike.md) and cannot slip on [Grease](../../core-rules/surfaces/grease-surface.md) or [Ice](../../core-rules/surfaces/ice.md).
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -854 Y: 780: Worn by [Nere](https://bg3.wiki/wiki/Nere)
+- [Grymforge](../../locations/grymforge.md) X: -854 Y: 780: Worn by [Nere](../../creatures/nere.md)
 
 ## Notes
 
-*Notes included from [Night Walker](https://bg3.wiki/wiki/Night_Walker):*
+*Notes included from [Night Walker](../../features/passive/night-walker.md):*
 
-- Night Walker only provides immunity to Ensnared received from [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) cast up to level two and not from levels three or higher.
+- Night Walker only provides immunity to Ensnared received from [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) cast up to level two and not from levels three or higher.
   - It also does not provide immunity to [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled) or [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)).
 
 ## Bugs

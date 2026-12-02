@@ -44,21 +44,21 @@ properties:
 
 # Sword of Life Stealing
 
-The Sword of Life Stealing is a very rare +2 [shortsword](https://bg3.wiki/wiki/Shortswords) which deals an extra 10 Necrotic damage on a [critical hit](https://bg3.wiki/wiki/Critical_hit), and heals the wielder for the same amount.
+The Sword of Life Stealing is a very rare +2 [shortsword](../other/shortswords.md) which deals an extra 10 Necrotic damage on a [critical hit](../../core-rules/critical-hit.md), and heals the wielder for the same amount.
 
 Folded into the steel of this menacing weapon is an alloy of enchanted metal. It waits like a leech in thick swamp water, awaiting a victim to taste, awaiting a chance to restore your heartiness and inflict suffering on your foes.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 480 gp / 1550 gpHHonour
@@ -68,28 +68,28 @@ Folded into the steel of this menacing weapon is an alloy of enchanted metal. It
 
 **The holder of this item gains:**
 
-- **[Life Stealing Critical](https://bg3.wiki/wiki/Life_Stealing_Critical)**: On a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), the target takes an extra 10 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage as long as it isn't a construct or an undead. You also gain 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[Life Stealing Critical](../../features/passive/life-stealing-critical.md)**: On a [Critical Hit](../../core-rules/critical-hit.md), the target takes an extra 10 [Necrotic](../../core-rules/damage-types/necrotic.md)[DRS](../../core-rules/damage-mechanics.md) damage as long as it isn't a construct or an undead. You also gain 10 [temporary hit points](../../core-rules/hit-points.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md)
 
 ## Notes
 
-*Notes included from [Life Stealing Critical](https://bg3.wiki/wiki/Life_Stealing_Critical):*
+*Notes included from [Life Stealing Critical](../../features/passive/life-stealing-critical.md):*
 
 - Despite the ambiguity of the description, only a critical hit from the Sword of Life Stealing triggers this effect; it does not trigger from attacks with other equipped weapons.
 
 ## Bugs
 
-*Bugs included from [Life Stealing Critical](https://bg3.wiki/wiki/Life_Stealing_Critical):*
+*Bugs included from [Life Stealing Critical](../../features/passive/life-stealing-critical.md):*
 
 - The temporary hit points only have a `StackPriority` of 1, and as such are overridden by any other source of temporary hit points that have a `StackPriority` of 1 or higher, even if the new source is of a lesser value.

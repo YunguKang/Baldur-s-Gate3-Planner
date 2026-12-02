@@ -40,20 +40,20 @@ properties:
 
 # Pelorsun Blade
 
-Pelorsun Blade is a very rare +1 [Rapier](https://bg3.wiki/wiki/Rapiers) that grants the wielder [Advantage](https://bg3.wiki/wiki/Advantage) against [Undead](https://bg3.wiki/wiki/Undead) targets.
+Pelorsun Blade is a very rare +1 [Rapier](../other/rapiers.md) that grants the wielder [Advantage](../../core-rules/advantage.md) against [Undead](../../races/undead.md) targets.
 
 After the blade had sliced Kas the Bloody-Handed's throat, it was chosen by [Pelor](https://forgottenrealms.fandom.com/wiki/Pelor), God of the Sun, to do righteous work against the undead.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d4 (1~4) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Damage**: 1d8 + 1 (2~9) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d4 (1~4) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Rapiers](https://bg3.wiki/wiki/Rapiers)
+  - [Rapiers](../other/rapiers.md)
   - Rarity: Very rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
+  - [Finesse](../weapon-properties/finesse.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 960 gp
@@ -63,21 +63,21 @@ After the blade had sliced Kas the Bloody-Handed's throat, it was chosen by [Pel
 
 **The holder of this item gains:**
 
-- **[Undead Bane](https://bg3.wiki/wiki/Undead_Bane)**: [Attack rolls](https://bg3.wiki/wiki/Attack_roll) with this weapon have [Advantage](https://bg3.wiki/wiki/Advantage) against Undead.*[[See: Bugs](https://bg3.wiki/wiki/Undead_Bane#Bugs)]*
+- **[Undead Bane](../../features/passive/undead-bane.md)**: [Attack rolls](../../core-rules/attacks.md) with this weapon have [Advantage](../../core-rules/advantage.md) against Undead.*[[See: Bugs](../../features/passive/undead-bane.md)]*
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon) X: -1928 Y: 852: Under a [dirt mound](https://bg3.wiki/wiki/Dirt_Mound), inside a trapped rosewood casket (the casket is only revealed after DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check))
+- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) X: -1928 Y: 852: Under a [dirt mound](https://bg3.wiki/wiki/Dirt_Mound), inside a trapped rosewood casket (the casket is only revealed after DC 15 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md))
 
 ## Notes
 
@@ -85,6 +85,6 @@ After the blade had sliced Kas the Bloody-Handed's throat, it was chosen by [Pel
 
 ## Bugs
 
-*Bugs included from [Undead Bane](https://bg3.wiki/wiki/Undead_Bane):*
+*Bugs included from [Undead Bane](../../features/passive/undead-bane.md):*
 
 - Despite the description, Undead Bane provides Advantage to *all* attacks rolls made against Undead targets.

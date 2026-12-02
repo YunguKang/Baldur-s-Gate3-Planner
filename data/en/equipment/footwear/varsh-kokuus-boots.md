@@ -21,13 +21,13 @@ uids:
 
 # Varsh Ko'kuu's Boots
 
-Varsh Ko'kuu's Boots are an uncommon pair of [Boots](https://bg3.wiki/wiki/Boots) that grant immunity to Acid surfaces and [Resistance](https://bg3.wiki/wiki/Resistance) to Acid damage.
+Varsh Ko'kuu's Boots are an uncommon pair of [Boots](../other/footwear.md) that grant immunity to Acid surfaces and [Resistance](../../core-rules/resistances.md) to Acid damage.
 
 Though the leather is slick with acid, the corrosive liquid doesn't seem to damage the boots - nor does it penetrate.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp
@@ -37,12 +37,12 @@ Though the leather is slick with acid, the corrosive liquid doesn't seem to dama
 
 The wearer of this item gains:
 
-- **[Caretaker's Care](https://bg3.wiki/wiki/Caretaker%27s_Care)**: [Acidic](https://bg3.wiki/wiki/Acid_(surface)) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Caretaker's Care](../../features/passive/caretakers-care.md)**: [Acidic](../../core-rules/surfaces/acid-surface.md) surfaces don't affect you, and you are [Resistant](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1288 Y: -759: Acquired from [Varsh Ko'kuu](https://bg3.wiki/wiki/Ko%27kuu) in the [Hatchery](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Hatchery)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1288 Y: -759: Acquired from [Varsh Ko'kuu](https://bg3.wiki/wiki/Ko'kuu) in the [Hatchery](../../locations/creche-yllek.md)
 
 ## Related Quest
 
-- [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg)
+- [Steal a Githyanki Egg](../../quests/steal-a-githyanki-egg.md)

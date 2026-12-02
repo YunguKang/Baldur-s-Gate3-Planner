@@ -19,13 +19,13 @@ uids:
 
 # Poisoner's Ring
 
-The Poisoner's Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) which allows the wearer to cast [Virulent Venom](https://bg3.wiki/wiki/Virulent_Venom).
+The Poisoner's Ring is an uncommon [Ring](../other/rings.md) which allows the wearer to cast [Virulent Venom](../../features/actions/virulent-venom.md).
 
 Strange, green fumes seep from the ring's emerald.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -35,15 +35,15 @@ Strange, green fumes seep from the ring's emerald.
 
 The wearer of this item gains:
 
-- **[Virulent Venom](https://bg3.wiki/wiki/Virulent_Venom) (Action)**: Point your ringed finger at a target to make it [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Poison](https://bg3.wiki/wiki/Poison) damage, unless it is immune to [Poison](https://bg3.wiki/wiki/Poison) damage. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Virulent Venom](../../features/actions/virulent-venom.md) (Action)**: Point your ringed finger at a target to make it [vulnerable](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage, unless it is immune to [Poison](../../core-rules/damage-types/poison.md) damage. (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -174 Y: -179: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -174 Y: -179: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) on the main floor
 
 ## Notes
 
 - Contrary to the description, Virulent Venom may be cast on up to three targets, or up to three times on the same target.
-- A target does not automatically receive [Poison](https://bg3.wiki/wiki/Poison) vulnerability. It must first fail a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-  - Targets that have [Poison](https://bg3.wiki/wiki/Poison) resistance lose the resistance (instead of becoming vulnerable).
-  - Targets that have [Poison](https://bg3.wiki/wiki/Poison) immunity will see no change, despite being able to be targeted by this effect.
+- A target does not automatically receive [Poison](../../core-rules/damage-types/poison.md) vulnerability. It must first fail a [DC](../../core-rules/dice-rolls.md) 14 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
+  - Targets that have [Poison](../../core-rules/damage-types/poison.md) resistance lose the resistance (instead of becoming vulnerable).
+  - Targets that have [Poison](../../core-rules/damage-types/poison.md) immunity will see no change, despite being able to be targeted by this effect.

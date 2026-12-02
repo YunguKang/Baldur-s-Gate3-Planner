@@ -39,20 +39,20 @@ properties:
 
 # Blackguard's Sword
 
-Blackguard's Sword is a rare +2 [Longsword](https://bg3.wiki/wiki/Longswords) that possibly [Dazes](https://bg3.wiki/wiki/Dazed) targets that have been [Smited](https://bg3.wiki/wiki/Smite) by the wielder.
+Blackguard's Sword is a rare +2 [Longsword](../other/longswords.md) that possibly [Dazes](../../conditions/dazed.md) targets that have been [Smited](../../spells/other/smite.md) by the wielder.
 
 Formerly wielded by one who forsook all ties of friendship and kindness, this sword is rife with deranged energies. It seems to transmit feelings of contentment when carving through bones.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Extra damage**: 1d4 (1~4) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Extra damage**: 1d4 (1~4) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Longswords](https://bg3.wiki/wiki/Longswords)
+  - [Longswords](../other/longswords.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 250 gp
@@ -62,17 +62,17 @@ Formerly wielded by one who forsook all ties of friendship and kindness, this sw
 
 **The holder of this item gains:**
 
-- **[Dazing Smite](https://bg3.wiki/wiki/Dazing_Smite)**: On a hit infused with one of your [Smites](https://bg3.wiki/wiki/Divine_Smite), the target must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed_(condition)).
+- **[Dazing Smite](../../features/passive/dazing-smite.md)**: On a hit infused with one of your [Smites](../../features/actions/divine-smite.md), the target must succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Dazed](../../conditions/dazed.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -80,18 +80,18 @@ Formerly wielded by one who forsook all ties of friendship and kindness, this sw
 
 ## Notes
 
-*Notes included from [Dazing Smite](https://bg3.wiki/wiki/Dazing_Smite):*
+*Notes included from [Dazing Smite](../../features/passive/dazing-smite.md):*
 
 - Dazing Smite will activate when used with the ranged variants of smites when attacking with a ranged weapon.
 - Dazing Smite requires damage to be dealt when attacking with a smite spell, and not simply for a hit to occur.
 
 ## Bugs
 
-*Bugs included from [Dazing Smite](https://bg3.wiki/wiki/Dazing_Smite):*
+*Bugs included from [Dazing Smite](../../features/passive/dazing-smite.md):*
 
 - Dazing Smite will not activate when used with the following smites:
   - [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) when cast at level 6
-  - [Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite) when cast at level 4, 5, and 6
+  - [Blinding Smite](../../spells/level-3/blinding-smite.md) when cast at level 4, 5, and 6
   - [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged)) when cast at level 4, 5, and 6
-  - [Divine Smite (reaction)](https://bg3.wiki/wiki/Divine_Smite_(reaction)) when cast as an interrupt to a non-smite attack (including the smites mentioned in this list)
-  - [Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite) when cast at level 5 and 6
+  - [Divine Smite (reaction)](../../features/actions/divine-smite-reaction.md) when cast as an interrupt to a non-smite attack (including the smites mentioned in this list)
+  - [Staggering Smite](../../spells/level-4/staggering-smite.md) when cast at level 5 and 6

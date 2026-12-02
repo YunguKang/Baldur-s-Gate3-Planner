@@ -25,7 +25,7 @@ properties:
 
 # Dark Justiciar Mail
 
-Dark Justiciar Mail is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that deals [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to creatures that hit the wearer with a melee attack while the wearer is [Obscured](https://bg3.wiki/wiki/Obscured) by shadow.
+Dark Justiciar Mail is an uncommon [Medium Armour](armour.md) that deals [Necrotic](../../core-rules/damage-types/necrotic.md) damage to creatures that hit the wearer with a melee attack while the wearer is [Obscured](../../core-rules/obscurity.md) by shadow.
 
 Though well-preserved, the armour's gleam is somewhat muted - as if half-shadowed, even in brightest day.
 
@@ -33,10 +33,10 @@ Though well-preserved, the armour's gleam is somewhat muted - as if half-shadowe
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -50,9 +50,9 @@ Though well-preserved, the armour's gleam is somewhat muted - as if half-shadowe
 
 The wearer of this item gains:
 
-- **[Nightsinger's Reply](https://bg3.wiki/wiki/Nightsinger%27s_Reply)**: While [obscured](https://bg3.wiki/wiki/Obscured) by shadow, the wearer deals 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to attackers that hit them with a melee attack.
+- **[Nightsinger's Reply](../../features/passive/nightsingers-reply.md)**: While [obscured](../../core-rules/obscurity.md) by shadow, the wearer deals 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to attackers that hit them with a melee attack.
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -655 Y: 424: On a skeleton north of the *Underdark - Grymforge* [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle)
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -609 Y: -246: On a skeleton south of the *Ancient Forge* [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle)
+- [Grymforge](../../locations/grymforge.md) X: -655 Y: 424: On a skeleton north of the *Underdark - Grymforge* [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle)
+- [Grymforge](../../locations/grymforge.md) X: -609 Y: -246: On a skeleton south of the *Ancient Forge* [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle)

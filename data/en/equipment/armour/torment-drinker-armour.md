@@ -21,7 +21,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Torment Drinker Armour is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that grants temporary hit points when the wearer scores a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) or kills a creature.
+Torment Drinker Armour is a rare [Light Armour](armour.md) that grants temporary hit points when the wearer scores a [Critical Hit](../../core-rules/critical-hit.md) or kills a creature.
 
 Timid, god-fearing Cat Burroughs was dizzyingly happy when an angel courted her one summer. But in the autumn, when he shamefacedly revealed he was not an angel but an incubus of the Hells, Cat flew into a rage, slew him, and fashioned this armour from his wings and still-warm bones.
 
@@ -29,10 +29,10 @@ Timid, god-fearing Cat Burroughs was dizzyingly happy when an angel courted her 
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Weight: 5.85 kg (11.7 lb)
 - Price: 260 gp
@@ -42,4 +42,4 @@ Timid, god-fearing Cat Burroughs was dizzyingly happy when an angel courted her 
 
 The wearer of this item gains:
 
-- **[Bolstering Critical](https://bg3.wiki/wiki/Bolstering_Critical)**: When scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) or killing a hostile creature, wearer gains 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[Bolstering Critical](https://bg3.wiki/wiki/Bolstering_Critical)**: When scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, wearer gains 15 [temporary hit points](../../core-rules/hit-points.md).

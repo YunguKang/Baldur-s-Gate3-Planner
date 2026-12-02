@@ -39,22 +39,22 @@ properties:
 
 # Murderous Cut
 
-Murderous Cut is an uncommon +1 [Dagger](https://bg3.wiki/wiki/Daggers) that deals extra Piercing damage to targets with less than half their maximum [Hit points](https://bg3.wiki/wiki/Hit_points).
+Murderous Cut is an uncommon +1 [Dagger](../other/daggers.md) that deals extra Piercing damage to targets with less than half their maximum [Hit points](../../core-rules/hit-points.md).
 
 Odd to think that dark gods like Bhaal were once mortal. One wonders if they ever thumbed a wagon ride, thought about the weather, or ate flavoured yoghurt.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 65 gp
@@ -64,25 +64,25 @@ Odd to think that dark gods like Bhaal were once mortal. One wonders if they eve
 
 **The holder of this item gains:**
 
-- **[Prey Upon the Weak](https://bg3.wiki/wiki/Prey_Upon_the_Weak)**: This weapon deals an additional 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage against targets with 50% of their [hit points](https://bg3.wiki/wiki/Hit_Points) or fewer.
+- **[Prey Upon the Weak](../../features/passive/prey-upon-the-weak.md)**: This weapon deals an additional 1d4 [Piercing](../../core-rules/damage-types/piercing.md) damage against targets with 50% of their [hit points](../../core-rules/hit-points.md) or fewer.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by several Bhaal cultists throughout [Act Three](https://bg3.wiki/wiki/Act_Three)
+- Carried by several Bhaal cultists throughout [Act Three](../../quests/acts/act-three.md)
 
 ## Bugs
 
-*Bugs included from [Prey Upon the Weak](https://bg3.wiki/wiki/Prey_Upon_the_Weak):*
+*Bugs included from [Prey Upon the Weak](../../features/passive/prey-upon-the-weak.md):*
 
-- The weapon tooltip incorrectly lists two entries of *+1d4 [Piercing](https://bg3.wiki/wiki/Piercing)*, with one also stating *(Conditional)*. This is merely a UI bug, and the weapon will correctly deal 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) additional damage.
+- The weapon tooltip incorrectly lists two entries of *+1d4 [Piercing](../../core-rules/damage-types/piercing.md)*, with one also stating *(Conditional)*. This is merely a UI bug, and the weapon will correctly deal 1d4 [Piercing](../../core-rules/damage-types/piercing.md) additional damage.
 - Prey Upon the Weak from Crimson Mischief does not function in Honour mode. However, the Murderous Cut version does work.

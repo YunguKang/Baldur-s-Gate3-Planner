@@ -35,22 +35,22 @@ properties:
 
 # Staff
 
-> For a list of all staves see [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves).
+> For a list of all staves see [Quarterstaves](../other/quarterstaves.md).
 
-**Staff** is a mundane, nonmagical variant of the [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Staff** is a mundane, nonmagical variant of the [Quarterstaves](../other/quarterstaves.md) family of weapons. It is a [simple melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 Gnarled, finger-like roots encase the gemstone at the top of this staff.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Common
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 10 gp
@@ -58,14 +58,14 @@ Gnarled, finger-like roots encase the gemstone at the top of this staff.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar): Lying on a table in the cellar.
+- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar): Lying on a table in the cellar.
 
 ## Notes
 
-The cellar can be accessed through a hatch in Golbraith's House X: -152 Y: -55, which is right next to a manhole in the [Lower City](https://bg3.wiki/wiki/Lower_City), that leads to the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+The cellar can be accessed through a hatch in Golbraith's House X: -152 Y: -55, which is right next to a manhole in the [Lower City](../../locations/lower-city.md), that leads to the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).

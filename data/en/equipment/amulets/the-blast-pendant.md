@@ -21,13 +21,13 @@ properties:
 
 # The Blast Pendant
 
-The Blast Pendant is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to focus and discharge their [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) to strengthen their next lightning spell.
+The Blast Pendant is an uncommon [Amulet](amulets.md) that allows the wearer to focus and discharge their [Lightning Charges](../../conditions/lightning-charges.md) to strengthen their next lightning spell.
 
-Though they only worked together for a short time, it is hard to overstate the influence [Lenore](https://bg3.wiki/wiki/Lenore) the [cleric](https://bg3.wiki/wiki/Cleric) of [Mystra](https://bg3.wiki/wiki/Mystra) had on [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck, who often likened harnessing lightning to manipulating the [Weave](https://bg3.wiki/wiki/Weave).
+Though they only worked together for a short time, it is hard to overstate the influence [Lenore](https://bg3.wiki/wiki/Lenore) the [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md) had on [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck, who often likened harnessing lightning to manipulating the [Weave](https://bg3.wiki/wiki/Weave).
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,8 +40,8 @@ Though they only worked together for a short time, it is hard to overstate the i
 
 The wearer of this item gains:
 
-- **[Lightning Blast](https://bg3.wiki/wiki/Lightning_Blast) (Bonus Action)**: Focus the electricity in your veins to strengthen your next spell or [cantrip](https://bg3.wiki/wiki/Cantrip). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Lightning Blast](../../features/actions/lightning-blast.md) (Bonus Action)**: Focus the electricity in your veins to strengthen your next spell or [cantrip](../../spells/lists/list-of-cantrips.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 121 Y: -245: Worn by [Dhourn](https://bg3.wiki/wiki/Dhourn), a petrified drow west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
+- [Underdark](../../locations/underdark.md) X: 121 Y: -245: Worn by [Dhourn](https://bg3.wiki/wiki/Dhourn), a petrified drow west of the [Selûnite Outpost](../../locations/selunite-outpost.md)

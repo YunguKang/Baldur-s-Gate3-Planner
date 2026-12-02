@@ -31,7 +31,7 @@ uids:
 
 # Githyanki Half Plate
 
-**Githyanki Half Plate** is a common [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) worn by [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) and other [Githyanki](https://bg3.wiki/wiki/Githyanki) throughout the game.
+**Githyanki Half Plate** is a common [Medium Armour](armour.md) worn by [Lae'zel](../../creatures/laezel.md) and other [Githyanki](../../races/githyanki.md) throughout the game.
 
 This armour was forged to Vlaakith's standards under the exacting eye of a githyanki smith.
 
@@ -39,10 +39,10 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -52,20 +52,20 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Worn by [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
-- [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road): Worn by members of the githyanki patrol
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn): Worn by [Shadow-Cursed Githyanki Warriors](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior)
+- [Nautiloid](../../locations/nautiloid.md): Worn by [Lae'zel](../../creatures/laezel.md)
+- [The Risen Road](../../locations/the-risen-road.md): Worn by members of the githyanki patrol
+- [Last Light Inn](../../locations/last-light-inn.md): Worn by [Shadow-Cursed Githyanki Warriors](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior)
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Githyanki Half Plate** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) worn by the Githyanki.
+**Githyanki Half Plate** is a common [Medium Armour](armour.md) worn by the Githyanki.
 
 This armour was forged to Vlaakith's standards under the exacting eye of a githyanki smith.
 
@@ -73,10 +73,10 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -86,14 +86,14 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Githyanki Half Plate** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) worn by the Githyanki.
+**Githyanki Half Plate** is a common [Medium Armour](armour.md) worn by the Githyanki.
 
 This armour was forged to Vlaakith's standards under the exacting eye of a githyanki smith.
 
@@ -101,10 +101,10 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -114,14 +114,14 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Githyanki Half Plate** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) worn by the Githyanki.
+**Githyanki Half Plate** is a common [Medium Armour](armour.md) worn by the Githyanki.
 
 This armour was forged to Vlaakith's standards under the exacting eye of a githyanki smith.
 
@@ -129,10 +129,10 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -142,4 +142,4 @@ This armour was forged to Vlaakith's standards under the exacting eye of a githy
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.

@@ -40,21 +40,21 @@ properties:
 
 # Adamantine Scimitar
 
-Adamantine Scimitar is a rare +1 [scimitar](https://bg3.wiki/wiki/Scimitars) that automatically critical hits objects and ignores [resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Adamantine Scimitar is a rare +1 [scimitar](../other/scimitars.md) that automatically critical hits objects and ignores [resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 Each cut of this blade shines with the wicked glint of adamantine -- a promise for a devastating blow.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
@@ -65,17 +65,17 @@ Each cut of this blade shines with the wicked glint of adamantine -- a promise f
 
 **The holder of this item gains:**
 
-- **[Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)**: If an adamantine weapon hits an object, the hit is always critical.
+- **[Diamondsbane](../../features/passive/diamondsbane.md)**: If an adamantine weapon hits an object, the hit is always critical.
 
-- **[Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing))**: This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Lethal Weapon](../../features/passive/lethal-weapon-slashing.md)**: This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -83,13 +83,13 @@ Each cut of this blade shines with the wicked glint of adamantine -- a promise f
 
 ## Notes
 
-*Notes included from [Lethal Weapon (Slashing)](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing)):*
+*Notes included from [Lethal Weapon (Slashing)](../../features/passive/lethal-weapon-slashing.md):*
 
 - Immunity to Slashing is not affected by Lethal Weapon.
-- Lethal Weapon works on another equipped slashing weapon while [dual wielding](https://bg3.wiki/wiki/Dual_Wielder).
+- Lethal Weapon works on another equipped slashing weapon while [dual wielding](../../features/passive/dual-wielder.md).
 
 ## Bugs
 
-*Bugs included from [Lethal Weapon (Slashing)](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing)):*
+*Bugs included from [Lethal Weapon (Slashing)](../../features/passive/lethal-weapon-slashing.md):*
 
-- Lethal Weapon also works on [handaxes](https://bg3.wiki/wiki/Handaxe) [Thrown](https://bg3.wiki/wiki/Thrown) from inventory while an adamantine weapon is equipped.
+- Lethal Weapon also works on [handaxes](handaxe.md) [Thrown](../weapon-properties/thrown.md) from inventory while an adamantine weapon is equipped.

@@ -22,43 +22,43 @@ properties:
 
 # Sickles
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• [Pikes](https://bg3.wiki/wiki/Pikes)<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• Sickles<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• [Pikes](pikes.md)<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• Sickles<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Sickles are a type of one-handed simple melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most sickles, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Sickle](https://bg3.wiki/wiki/Sickle). Further down below, you can find a list of all sickles in the game.
+Sickles are a type of one-handed simple melee [weapon](../weapons/weapons.md). The following are some base attributes common to most sickles, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Sickle](../weapons/sickle.md). Further down below, you can find a list of all sickles in the game.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
   - One-Handed
   - Melee: 1.5 m (5 ft)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of sickles
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Rusty Sickle](https://bg3.wiki/wiki/Rusty_Sickle) |  | 1d4 | Slashing | 0.9 kg<br>1.8 lb | 1 |  |
-| [Pactbound Sickle](https://bg3.wiki/wiki/Pactbound_Sickle) |  | 1d8 | Slashing | 0.9 kg<br>1.8 lb | 0 |  |
-| [Sickle](https://bg3.wiki/wiki/Sickle) |  | 1d4 | Slashing | 0.9 kg<br>1.8 lb | 10 |  |
-| [Sickle (Redcap)](https://bg3.wiki/wiki/Sickle_(Redcap)) |  | 2d4 | Slashing | 0.9 kg<br>1.8 lb | 10 |  |
-| [Sickle of BOOOAL](https://bg3.wiki/wiki/Sickle_of_BOOOAL) |  | 2d4 | Slashing | 0.9 kg<br>1.8 lb | 190 |  |
-| [Sussur Sickle](https://bg3.wiki/wiki/Sussur_Sickle) | +1 | 1d4 + 1 | Slashing | 0.9 kg<br>1.8 lb | 120 | • [Silences](https://bg3.wiki/wiki/Silenced_(condition)) the target on hit if it fails a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
-| [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle) | +2 | 1d4 + 2<br>1d4 | Slashing<br>Cold | 0.9 kg<br>1.8 lb | 190 | [Watery Guidance](https://bg3.wiki/wiki/Watery_Guidance)This weapon has [Advantage](https://bg3.wiki/wiki/Advantage) against [Wet](https://bg3.wiki/wiki/Wet_(condition)) creatures. |
+| [Rusty Sickle](../weapons/rusty-sickle.md) |  | 1d4 | Slashing | 0.9 kg<br>1.8 lb | 1 |  |
+| [Pactbound Sickle](../weapons/pactbound-sickle.md) |  | 1d8 | Slashing | 0.9 kg<br>1.8 lb | 0 |  |
+| [Sickle](../weapons/sickle.md) |  | 1d4 | Slashing | 0.9 kg<br>1.8 lb | 10 |  |
+| [Sickle (Redcap)](../weapons/sickle-redcap.md) |  | 2d4 | Slashing | 0.9 kg<br>1.8 lb | 10 |  |
+| [Sickle of BOOOAL](../weapons/sickle-of-boooal.md) |  | 2d4 | Slashing | 0.9 kg<br>1.8 lb | 190 |  |
+| [Sussur Sickle](../weapons/sussur-sickle.md) | +1 | 1d4 + 1 | Slashing | 0.9 kg<br>1.8 lb | 120 | • [Silences](../../conditions/silenced.md) the target on hit if it fails a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). |
+| [Wavemother's Sickle](../weapons/wavemothers-sickle.md) | +2 | 1d4 + 2<br>1d4 | Slashing<br>Cold | 0.9 kg<br>1.8 lb | 190 | [Watery Guidance](../../features/passive/watery-guidance.md)This weapon has [Advantage](../../core-rules/advantage.md) against [Wet](../../conditions/wet.md) creatures. |
 
 ## Bugs
 

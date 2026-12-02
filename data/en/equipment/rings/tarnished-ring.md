@@ -24,13 +24,13 @@ uids:
 
 # Tarnished Ring
 
-The Tarnished Ring is a common [Ring](https://bg3.wiki/wiki/Rings) belonging to [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak).
+The Tarnished Ring is a common [Ring](../other/rings.md) belonging to [Derryth Bonecloak](../../creatures/derryth-bonecloak.md).
 
 A cheap ring marred by rust and a thin patina of neglect.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -38,21 +38,21 @@ A cheap ring marred by rust and a thin patina of neglect.
 
 ## Where to find
 
-- Carried by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- Carried by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 
 ## Notes
 
-- If the party offer [Noblestalk](https://bg3.wiki/wiki/Noblestalk) to [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak), she initially claims to have no reward to offer. She can be given it regardless. A DC 10 Intimidation check results in her handing over her wedding ring which is the Tarnished Ring.
+- If the party offer [Noblestalk](../../items/other/noblestalk.md) to [Derryth Bonecloak](../../creatures/derryth-bonecloak.md), she initially claims to have no reward to offer. She can be given it regardless. A DC 10 Intimidation check results in her handing over her wedding ring which is the Tarnished Ring.
 
 # Variant
 
-The Tarnished Ring is a common [Ring](https://bg3.wiki/wiki/Rings) belonging to [Doozy the Dunce](https://bg3.wiki/wiki/Doozy_the_Dunce).
+The Tarnished Ring is a common [Ring](../other/rings.md) belonging to [Doozy the Dunce](https://bg3.wiki/wiki/Doozy_the_Dunce).
 
 A cheap ring marred by rust and a thin patina of neglect.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -68,13 +68,13 @@ A cheap ring marred by rust and a thin patina of neglect.
 
 # Variant
 
-The Tarnished Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) created by combining the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) with the [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem). It can be sold to [Traders](https://bg3.wiki/wiki/Traders) for a bit of gold.
+The Tarnished Ring is an uncommon [Ring](../other/rings.md) created by combining the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) with the [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem). It can be sold to [Traders](../../core-rules/traders.md) for a bit of gold.
 
 A cheap ring marred by rust and a thin patina of neglect.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -82,16 +82,16 @@ A cheap ring marred by rust and a thin patina of neglect.
 
 ## Where to find
 
-- [Rivington](https://bg3.wiki/wiki/Rivington): Created by [combining](https://bg3.wiki/wiki/Combining):
-  - [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) - looted from the [Refugee Corpse](https://bg3.wiki/wiki/Garrett) on the cliffs of northeastern [Rivington](https://bg3.wiki/wiki/Rivington) at X: 46 Y: 66
-  - [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem) - sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp at X: 45 Y: -98
+- [Rivington](../../locations/rivington.md): Created by [combining](../../core-rules/combining.md):
+  - [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) - looted from the [Refugee Corpse](https://bg3.wiki/wiki/Garrett) on the cliffs of northeastern [Rivington](../../locations/rivington.md) at X: 46 Y: 66
+  - [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem) - sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in the [Rivington](../../locations/rivington.md) refugee camp at X: 45 Y: -98
 
 ## Notes
 
-- This item currently serves no purpose other than to be sold to [Traders](https://bg3.wiki/wiki/Traders) for a bit of extra gold.
-- [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) may comment on the potential of the ring when both pieces are found: *"Hm - the other part of that ring. Once repaired, it could be useful."*
-- [Karlach](https://bg3.wiki/wiki/Karlach) will comment: *"Hey, I recognise this. Fits with the other part of that shattered ring. Progress!"*
-- [Astarion](https://bg3.wiki/wiki/Astarion) will mention: *"This looks familiar - the missing part from that ring. You will look lovely once you're fixed."*
+- This item currently serves no purpose other than to be sold to [Traders](../../core-rules/traders.md) for a bit of extra gold.
+- [Lae'zel](../../creatures/laezel.md) may comment on the potential of the ring when both pieces are found: *"Hm - the other part of that ring. Once repaired, it could be useful."*
+- [Karlach](../../creatures/karlach.md) will comment: *"Hey, I recognise this. Fits with the other part of that shattered ring. Progress!"*
+- [Astarion](../../creatures/astarion.md) will mention: *"This looks familiar - the missing part from that ring. You will look lovely once you're fixed."*
 
 ## Bugs
 

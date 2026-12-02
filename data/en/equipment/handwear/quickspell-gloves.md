@@ -21,13 +21,13 @@ uids:
 
 # Quickspell Gloves
 
-Quickspell Gloves are a pair of Very Rare [Gloves](https://bg3.wiki/wiki/Gloves) that grant the wearer the ability to cast a Cantrip as a Bonus Action instead of an Action, once per Short Rest.
+Quickspell Gloves are a pair of Very Rare [Gloves](../other/handwear.md) that grant the wearer the ability to cast a Cantrip as a Bonus Action instead of an Action, once per Short Rest.
 
 These gloves were worn by the wizard Bucknard, who always maintained that speed was most important in spellcasting. This, because even if you royally bugger up the spell, you've got enough time to leg it away afterward.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp / 1000 gpHHonour
@@ -37,8 +37,8 @@ These gloves were worn by the wizard Bucknard, who always maintained that speed 
 
 The wearer of this item gains:
 
-- **[Quickspell Flinger](https://bg3.wiki/wiki/Quickspell_Flinger)**: [Cantrips](https://bg3.wiki/wiki/Cantrip) that cost an [Action](https://bg3.wiki/wiki/Resources#Action) cost a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead. This effect can be used once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+- **[Quickspell Flinger](../../features/passive/quickspell-flinger.md)**: [Cantrips](../../spells/lists/list-of-cantrips.md) that cost an [Action](../../core-rules/resources.md) cost a [Bonus Action](../../core-rules/resources.md) instead. This effect can be used once per [Short Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection) or [Rolan](https://bg3.wiki/wiki/Rolan) on the ground floor
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan](../../creatures/rolan.md) on the ground floor

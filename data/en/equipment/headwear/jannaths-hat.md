@@ -23,13 +23,13 @@ uids:
 
 # Jannath's Hat
 
-Jannath's Hat is a very rare [headwear](https://bg3.wiki/wiki/Headwear) that gives advantage to persuasion and deception checks.
+Jannath's Hat is a very rare [headwear](../other/headwear.md) that gives advantage to persuasion and deception checks.
 
 The corner of modern fashion that this hat currently occupies might well be called Optimistic.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 450 gp
@@ -40,9 +40,9 @@ The corner of modern fashion that this hat currently occupies might well be call
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Persuasion](https://bg3.wiki/wiki/Persuasion) Checks.
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Deception](https://bg3.wiki/wiki/Deception) Checks.
+- [Advantage](../../core-rules/advantage.md) on [Persuasion](../../core-rules/skills/persuasion.md) Checks.
+- [Advantage](../../core-rules/advantage.md) on [Deception](../../core-rules/skills/deception.md) Checks.
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -714 Y: 863: In the [High Security Vault nº2](https://bg3.wiki/wiki/The_Counting_House#High_security_vaults)
+- [The Counting House](../../locations/the-counting-house.md) X: -714 Y: 863: In the [High Security Vault nº2](../../locations/the-counting-house.md)

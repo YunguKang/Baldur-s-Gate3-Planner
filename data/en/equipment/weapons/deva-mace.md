@@ -41,20 +41,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Deva Mace** is a common variant of the [Maces](https://bg3.wiki/wiki/Maces) family of weapons wielded by [Deva](https://bg3.wiki/wiki/Deva).
+**Deva Mace** is a common variant of the [Maces](../other/maces.md) family of weapons wielded by [Deva](../../creatures/deva.md).
 
 The golden slopes of the celestial heavens are filled with angels. Theistic scholars don't know what they do, but whatever it is, they do it holy.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 4d8 (4~32) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 4d8 (4~32) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 30 gp
@@ -62,13 +62,13 @@ The golden slopes of the celestial heavens are filled with angels. Theistic scho
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Equipped by the [Deva](https://bg3.wiki/wiki/Deva) summoned from [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva) as well as other instances of Devas in game
+- Equipped by the [Deva](../../creatures/deva.md) summoned from [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva) as well as other instances of Devas in game
 
 ## Notes
 
@@ -77,9 +77,9 @@ The golden slopes of the celestial heavens are filled with angels. Theistic scho
   - Open its inventory.
   - Click the preview icon, located below the character.
   - Click and hold the weapon. (Caution: The weapon slot only appears for a few frames.)
-  - Open the party inventory (or, for example, have the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) from camp inventory already open) and place the weapon in an empty inventory slot.
+  - Open the party inventory (or, for example, have the [Traveller's Chest](../../items/other/travellers-chest.md) from camp inventory already open) and place the weapon in an empty inventory slot.
 - As of Patch 8/Hotfix 31, this weapon can also be obtained with the following steps:[*verify*]
-  - Kill a Deva summoned by [Castigated by Divinity](https://bg3.wiki/wiki/Castigated_By_Divinity_(condition)) and pick Up its corpse.
+  - Kill a Deva summoned by [Castigated by Divinity](../../conditions/castigated-by-divinity.md) and pick Up its corpse.
   - Unequip the weapon of the character holding the corpse.
   - Select the filter at the top of the inventory and filter for Common items.
   - The mace will be displayed in the inventory, right-click and select Equip.
@@ -89,6 +89,6 @@ The golden slopes of the celestial heavens are filled with angels. Theistic scho
   - As the Deva, select the weapon and select the 'use' option. This will equip the weapon.
   - Pickpocket the mace from the Deva's inventory.
 - As of Patch 7/Hotfix 29, this weapon was obtainable using a **controller** on PC or console with the following steps:
-  - Kill a Deva summoned by [Castigated by Divinity](https://bg3.wiki/wiki/Castigated_By_Divinity_(condition)) and Pick Up its body.
+  - Kill a Deva summoned by [Castigated by Divinity](../../conditions/castigated-by-divinity.md) and Pick Up its body.
   - Open any character's inventory, press A/X on their melee main-hand equipment slot, and unequip their current weapon in the weapon list that appears.
   - Still in the weapon list, press A/X on the Deva Mace to equip it to the currently selected character.

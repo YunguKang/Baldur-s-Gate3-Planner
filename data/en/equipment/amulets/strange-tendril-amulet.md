@@ -18,13 +18,13 @@ uids:
 
 # Strange Tendril Amulet
 
-Strange Tendril Amulet is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to cast [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Strange Tendril Amulet is a rare [Amulet](amulets.md) that allows the wearer to cast [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md) once per [Long Rest](../../core-rules/resting.md).
 
 Eldritch sigils seem to coarse through the metalwork on this amulet.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp
@@ -34,7 +34,7 @@ Eldritch sigils seem to coarse through the metalwork on this amulet.
 
 The wearer of this item gains:
 
-- **[Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 

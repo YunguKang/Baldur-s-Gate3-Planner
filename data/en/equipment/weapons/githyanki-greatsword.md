@@ -35,21 +35,21 @@ properties:
 
 # Githyanki Greatsword
 
-> For the variant of this sword that deals bonus psychic damage when wielded by githyanki, see [Githyanki Greatsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic)).
+> For the variant of this sword that deals bonus psychic damage when wielded by githyanki, see [Githyanki Greatsword (Psionic)](githyanki-greatsword-psionic.md).
 
-The Githyanki Greatsword is an uncommon, lightly enchanted (+1) [greatsword](https://bg3.wiki/wiki/Greatswords).
+The Githyanki Greatsword is an uncommon, lightly enchanted (+1) [greatsword](../other/greatswords.md).
 
 Though heavily decorated and inlaid with rubies, the blade's sharp edge suggests its use isn't merely ornamental.
 
 ## Properties
 
-- **Damage**: 2d6 + 1 (3~13) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d6 + 1 (3~13) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 85 gp
@@ -57,18 +57,18 @@ Though heavily decorated and inlaid with rubies, the blade's sharp edge suggests
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by multiple [githyanki](https://bg3.wiki/wiki/Githyanki) in the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-- Carried by [Shadow-Cursed Githyanki Warriors](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- Carried by multiple [githyanki](../../races/githyanki.md) in the [Crèche Y'llek](../../locations/creche-yllek.md)
+- Carried by [Shadow-Cursed Githyanki Warriors](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior) at [Last Light Inn](../../locations/last-light-inn.md)
 
 ## Notes
 

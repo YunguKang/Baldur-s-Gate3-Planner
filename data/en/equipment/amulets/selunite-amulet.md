@@ -20,11 +20,11 @@ uids:
 
 **Selûnite Amulet** is a common [Amulet](https://bg3.wiki/wiki/Amulet). It has no enchantments.
 
-A small, silvered necklace, worn by [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) worshippers. It is adorned with seven pieces of iolite, a blue gemstone used for navigation at sea.
+A small, silvered necklace, worn by [Selûne](../../creatures/selune.md) worshippers. It is adorned with seven pieces of iolite, a blue gemstone used for navigation at sea.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -32,6 +32,6 @@ A small, silvered necklace, worn by [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn): in a cupboard in [Isobel's](https://bg3.wiki/wiki/Isobel_Thorm) room
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers): in a bedside cabinet in Isobel's room at X: -173 Y: -199
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle): next to Selûne's statue at X: 101 Y: -27
+- [Last Light Inn](../../locations/last-light-inn.md): in a cupboard in [Isobel's](../../creatures/isobel.md) room
+- [Moonrise Towers](../../locations/moonrise-towers.md): in a bedside cabinet in Isobel's room at X: -173 Y: -199
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md): next to Selûne's statue at X: 101 Y: -27

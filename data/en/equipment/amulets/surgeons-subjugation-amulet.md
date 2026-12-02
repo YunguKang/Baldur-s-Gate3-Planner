@@ -18,13 +18,13 @@ uids:
 
 # Surgeon's Subjugation Amulet
 
-The Surgeon's Subjugation Amulet is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that, once per Long Rest, paralyses a humanoid on a Critical Hit.
+The Surgeon's Subjugation Amulet is a rare [Amulet](amulets.md) that, once per Long Rest, paralyses a humanoid on a Critical Hit.
 
 A surgeon is only as reliable as her tools. And, indeed, as depraved.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -34,8 +34,8 @@ A surgeon is only as reliable as her tools. And, indeed, as depraved.
 
 The wearer of this item gains:
 
-- **[Paralysing Critical](https://bg3.wiki/wiki/Paralysing_Critical)**: Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) on a [humanoid](https://bg3.wiki/wiki/List_of_Creature_Types#Humanoid), the wearer can [Paralyse](https://bg3.wiki/wiki/Paralysed_(condition)) the target for 2 turns.
+- **[Paralysing Critical](../../features/passive/paralysing-critical.md)**: Once per [Long Rest](../../core-rules/resting.md), when scoring a [Critical Hit](../../core-rules/critical-hit.md) on a [humanoid](../../lists/list-of-creature-types.md), the wearer can [Paralyse](../../conditions/paralysed.md) the target for 2 turns.
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -201 Y: 49: Worn by [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -201 Y: 49: Worn by [Malus Thorm](../../creatures/malus-thorm.md)

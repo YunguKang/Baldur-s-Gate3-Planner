@@ -37,19 +37,19 @@ properties:
 
 # Thermodynamo Axe
 
-Thermodynamo Axe is a rare, lightly enchanted (+1) [Battleaxe](https://bg3.wiki/wiki/Battleaxes) that grants [Heat](https://bg3.wiki/wiki/Condition#Heat) whenever the wielder deals damage with this weapon.
+Thermodynamo Axe is a rare, lightly enchanted (+1) [Battleaxe](../other/battleaxes.md) that grants [Heat](../../core-rules/conditions.md) whenever the wielder deals damage with this weapon.
 
 Designed by gnomish innovation, this weapon has a dynamic core that swivels and tinkles into life whenever the axe is swung at a foe.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
+  - [Battleaxes](../other/battleaxes.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp / 460 gpHHonour
@@ -59,35 +59,35 @@ Designed by gnomish innovation, this weapon has a dynamic core that swivels and 
 
 **The holder of this item gains:**
 
-- **[Thermodynamo](https://bg3.wiki/wiki/Thermodynamo)**: Whenever you deal damage with this weapon, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
+- **[Thermodynamo](../../features/passive/thermodynamo.md)**: Whenever you deal damage with this weapon, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Condition: Heat
 
-**[Heat](https://bg3.wiki/wiki/Heat)**
+**[Heat](../../conditions/heat.md)**
 
 Duration: 2 turns
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
-- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in [Act Two](https://bg3.wiki/wiki/Act_Two)
-- [High Hall](https://bg3.wiki/wiki/High_Hall) X: 235 Y: 44: On a table of goods, owned by [Koll](https://bg3.wiki/wiki/Koll_(kobold))
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md)
+- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](https://bg3.wiki/wiki/Koll_(kobold))
 
 ## Notes
 
-*Notes included from [Thermodynamo](https://bg3.wiki/wiki/Thermodynamo):*
+*Notes included from [Thermodynamo](../../features/passive/thermodynamo.md):*
 
-- It is not listed in-game, but Thermodynamo can only activate once per attack, even when hitting multiple targets with [Cleave](https://bg3.wiki/wiki/Cleave) or similar abilities.
+- It is not listed in-game, but Thermodynamo can only activate once per attack, even when hitting multiple targets with [Cleave](../../features/actions/cleave.md) or similar abilities.

@@ -21,13 +21,13 @@ uids:
 
 # Mantle of the Holy Warrior
 
-The Mantle of the Holy Warrior is a Very Rare [Cloak](https://bg3.wiki/wiki/Cloaks) that grants the wearer the ability to cast [Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle).
+The Mantle of the Holy Warrior is a Very Rare [Cloak](cloaks.md) that grants the wearer the ability to cast [Crusader's Mantle](../../spells/level-3/crusaders-mantle.md).
 
 This garment accidentally fell into the communal steambaths during the All Saints Morning Retreat And Candlelit Guided Meditation.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 630 gp
@@ -37,8 +37,8 @@ This garment accidentally fell into the communal steambaths during the All Saint
 
 The wearer of this item gains:
 
-- **[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Crusader's Mantle](../../spells/level-3/crusaders-mantle.md) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) X: 107 Y: -22: Sold by [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes)
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) X: 107 Y: -22: Sold by [Vicar Humbletoes](../../creatures/humbletoes.md)

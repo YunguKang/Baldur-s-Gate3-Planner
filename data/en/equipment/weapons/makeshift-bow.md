@@ -42,20 +42,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Makeshift Bow** is a common variant of the [Shortbows](https://bg3.wiki/wiki/Shortbows) family of weapons. It is a [martial ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Makeshift Bow** is a common variant of the [Shortbows](../other/shortbows.md) family of weapons. It is a [martial ranged weapon](weapons.md) that's wielded with both hands.
 
 Though nothing more than a flexible twig and a string, this makeshift bow will do in a pinch.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d10 (1~10) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d10 (1~10) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 16 gp
@@ -63,9 +63,9 @@ Though nothing more than a flexible twig and a string, this makeshift bow will d
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -74,8 +74,8 @@ Though nothing more than a flexible twig and a string, this makeshift bow will d
 ## Notes
 
 - As of Patch 8/Hotfix 31, this weapon can be obtained using a mouse and keyboard on a PC, based on [this video](https://www.youtube.com/watch?v=c8JDT_DdD0s&t=38), using the following steps:
-  - Summon a [Skeleton](https://bg3.wiki/wiki/Skeleton_(Animate_Dead)) using [Animate Dead](https://bg3.wiki/wiki/Animate_Dead).
+  - Summon a [Skeleton](https://bg3.wiki/wiki/Skeleton_(Animate_Dead)) using [Animate Dead](../../spells/level-3/animate-dead.md).
   - Open its inventory.
   - Click the preview icon, located below the character.
   - Click and hold the weapon. (Caution: The weapon slot only appears for a few frames.)
-  - Open the party inventory (or, for example, have the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) from camp inventory already open) and place the weapon in an empty inventory slot.
+  - Open the party inventory (or, for example, have the [Traveller's Chest](../../items/other/travellers-chest.md) from camp inventory already open) and place the weapon in an empty inventory slot.

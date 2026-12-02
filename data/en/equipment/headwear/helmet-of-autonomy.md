@@ -20,14 +20,14 @@ properties:
 
 # Helmet of Autonomy
 
-The Helmet of Autonomy is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) that grants the wearer [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The Helmet of Autonomy is an uncommon [Helmet](../other/headwear.md) that grants the wearer [Proficiency](../../core-rules/proficiency.md) in [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 The metal bolted to the helmet's forehead is engraved with a faded script. Though the words have become unintelligible, their magic remains.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,8 +40,8 @@ The metal bolted to the helmet's forehead is engraved with a faded script. Thoug
 
 The wearer of this item gains:
 
-- [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)
+- [Proficiency](../../core-rules/proficiency.md) in [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md)
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 82 Y: -241: On a skeleton at the entrance to [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove)
+- [Underdark](../../locations/underdark.md) X: 82 Y: -241: On a skeleton at the entrance to [The Festering Cove](../../locations/the-festering-cove.md)

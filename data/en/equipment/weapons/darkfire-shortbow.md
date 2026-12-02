@@ -36,19 +36,19 @@ properties:
 
 # Darkfire Shortbow
 
-Darkfire Shortbow is a rare +2 [Shortbow](https://bg3.wiki/wiki/Shortbows) that grants [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to Fire and Cold and grants the ability to cast [Haste](https://bg3.wiki/wiki/Haste).
+Darkfire Shortbow is a rare +2 [Shortbow](../other/shortbows.md) that grants [Resistance](../../core-rules/damage.md) to Fire and Cold and grants the ability to cast [Haste](../../spells/level-3/haste.md).
 
 This length of yew was polished in a lacquer made from the mingled, cooled, and refined breath of a gold and silver dragon.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 2 (3~8) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 480 gp / 1550 gpHHonour
@@ -58,17 +58,17 @@ This length of yew was polished in a lacquer made from the mingled, cooled, and 
 
 **The holder of this item gains:**
 
-- [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Resistance](../../core-rules/damage.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Resistance](../../core-rules/damage.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
 
-- **[Haste](https://bg3.wiki/wiki/Haste) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Haste](../../spells/level-3/haste.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in [Act Two](https://bg3.wiki/wiki/Act_Two)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md)

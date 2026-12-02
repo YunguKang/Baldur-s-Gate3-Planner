@@ -22,7 +22,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Robe of Spell Resistance is a rare [Clothing](https://bg3.wiki/wiki/Clothing) that allows the wearer to resist the effects of spells.
+Robe of Spell Resistance is a rare [Clothing](clothing.md) that allows the wearer to resist the effects of spells.
 
 Handed out to all students during orientation at the arcane universities of the world. However, a bit of enchanted cloth is a meagre defence against one's classmates.
 
@@ -30,9 +30,9 @@ Handed out to all students during orientation at the arcane universities of the 
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
 - UID `MAG_OfSpellResistance_Robe` UUID `c3309d8f-8cff-4418-b064-bca8bd77700c` Stats `MAG_OfSpellResistance_Robe`
@@ -41,4 +41,4 @@ Handed out to all students during orientation at the arcane universities of the 
 
 The wearer of this item gains:
 
-- [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +2
+- [Saving Throws](../../core-rules/saving-throws.md) +2

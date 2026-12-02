@@ -20,13 +20,13 @@ uids:
 
 # Band of the Mystic Scoundrel
 
-Band of the Mystic Scoundrel is a rare [Ring](https://bg3.wiki/wiki/Rings) that grants the wearer the ability to cast illusion or enchantment spells as a bonus action after hitting a creature with a weapon attack.
+Band of the Mystic Scoundrel is a rare [Ring](../other/rings.md) that grants the wearer the ability to cast illusion or enchantment spells as a bonus action after hitting a creature with a weapon attack.
 
 What better way to disguise one's transgressions than a quickly positioned phantasm after the deed is done?
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp
@@ -36,7 +36,7 @@ What better way to disguise one's transgressions than a quickly positioned phant
 
 The wearer of this item gains:
 
-- **[Illusion Quickening](https://bg3.wiki/wiki/Illusion_Quickening)**: After hitting a creature with a weapon attack, you can cast [illusion](https://bg3.wiki/wiki/Illusion) or [enchantment](https://bg3.wiki/wiki/Enchantment_(school)) spells as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[Illusion Quickening](../../features/passive/illusion-quickening.md)**: After hitting a creature with a weapon attack, you can cast [illusion](../../lists/illusion.md) or [enchantment](../../lists/enchantment-school.md) spells as a [Bonus Action](../../core-rules/resources.md).
 
 ## Where to find
 
@@ -44,15 +44,15 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Illusion Quickening](https://bg3.wiki/wiki/Illusion_Quickening):*
+*Notes included from [Illusion Quickening](../../features/passive/illusion-quickening.md):*
 
 - A character with Quickening Incantation condition cannot cast illusion or enchantment spells that turn as an action anymore, only as a bonus action.
   - Spells from other schools of magic may still be cast using their regular costs.
 - The Quickening Incantation loses duration at the start of the turn, so an Opportunity Attack does not give a character this condition for their next turn.
-- Illusion Quickening also works for illusion or enchantment spell scrolls, including [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit) which effectively counts as a [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) scroll.
+- Illusion Quickening also works for illusion or enchantment spell scrolls, including [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit) which effectively counts as a [Disguise Self](../../spells/level-1/disguise-self.md) scroll.
 
 ## Bugs
 
-*Bugs included from [Illusion Quickening](https://bg3.wiki/wiki/Illusion_Quickening):*
+*Bugs included from [Illusion Quickening](../../features/passive/illusion-quickening.md):*
 
 - Any weapon attack triggers Illusion Quickening, even against world items.

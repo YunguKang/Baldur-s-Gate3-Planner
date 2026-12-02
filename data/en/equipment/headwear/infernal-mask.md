@@ -17,13 +17,13 @@ uids:
 
 # Infernal Mask
 
-**Infernal Mask** is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) carried by [Orpheus](https://bg3.wiki/wiki/Orpheus).
+**Infernal Mask** is an uncommon [Helmet](../other/headwear.md) carried by [Orpheus](../../creatures/orpheus.md).
 
 Power radiates from this like heat from the sun.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -31,7 +31,7 @@ Power radiates from this like heat from the sun.
 
 ## Where to find
 
-- Carried by [Orpheus](https://bg3.wiki/wiki/Orpheus) if he is freed and joins the party during the assault on the [Upper City](https://bg3.wiki/wiki/Upper_City).
+- Carried by [Orpheus](../../creatures/orpheus.md) if he is freed and joins the party during the assault on the [Upper City](https://bg3.wiki/wiki/Upper_City).
 
 ## Notes
 

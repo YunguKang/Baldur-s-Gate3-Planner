@@ -19,13 +19,13 @@ uids:
 
 # Gold Band
 
-A **Gold Band** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Band** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A weighted gold ring embellished with emeralds of varying sizes. Simple, but elegant.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -37,13 +37,13 @@ A weighted gold ring embellished with emeralds of varying sizes. Simple, but ele
 
 # Variant
 
-A **Gold Band** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Gold Band** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A weighted gold ring embellished with emeralds of varying sizes. Simple, but elegant.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

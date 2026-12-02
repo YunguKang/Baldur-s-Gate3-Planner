@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Treacleflow Amulet is a rare [Amulet](https://bg3.wiki/wiki/Amulets).
+Treacleflow Amulet is a rare [Amulet](amulets.md).
 
 The air surrounding this lavishly decorated amulet is thick - like pushing your fingers through sap or syrup.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -38,4 +38,4 @@ The air surrounding this lavishly decorated amulet is thick - like pushing your 
 
 The wearer of this item gains:
 
-- **[Rampart Aura](https://bg3.wiki/wiki/Rampart_Aura)**: Costs [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) to remain active. All entities with or in this aura have their [movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- **[Rampart Aura](https://bg3.wiki/wiki/Rampart_Aura)**: Costs [Force Conduit](../../conditions/force-conduit.md) to remain active. All entities with or in this aura have their [movement speed](../../core-rules/resources.md) halved.

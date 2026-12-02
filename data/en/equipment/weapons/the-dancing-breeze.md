@@ -38,21 +38,21 @@ properties:
 
 # The Dancing Breeze
 
-The Dancing Breeze is a very rare +2 [Glaive](https://bg3.wiki/wiki/Glaives) that grants its wielder the [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)) weapon action, which strikes all nearby targets.
+The Dancing Breeze is a very rare +2 [Glaive](../other/glaives.md) that grants its wielder the [Whirlwind Attack](../../features/actions/whirlwind-attack-weapon-action.md) weapon action, which strikes all nearby targets.
 
 Tiny specks of blood are fused into the blade, as if the glaive is feeding on them.
 
 ## Properties
 
-- **Damage**: 1d10 + 2 (3~12) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d10 + 2 (3~12) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Glaives](https://bg3.wiki/wiki/Glaives)
+  - [Glaives](../other/glaives.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 960 gp
@@ -60,32 +60,32 @@ Tiny specks of blood are fused into the blade, as if the glaive is feeding on th
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)) (Action)**: Strike out at all nearby foes, making separate [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against each target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Whirlwind Attack](../../features/actions/whirlwind-attack-weapon-action.md) (Action)**: Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-- This weapon is the only [finesse](https://bg3.wiki/wiki/Finesse) glaive in the game.
+- This weapon is the only [finesse](../weapon-properties/finesse.md) glaive in the game.
 
-*Notes included from [Whirlwind Attack (Weapon Action)](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)):*
+*Notes included from [Whirlwind Attack (Weapon Action)](../../features/actions/whirlwind-attack-weapon-action.md):*
 
-- Other than the once-per-short-rest recharge time, this action is equivalent to the [Hunter version](https://bg3.wiki/wiki/Whirlwind_Attack). Refer there for more detailed notes.
+- Other than the once-per-short-rest recharge time, this action is equivalent to the [Hunter version](../../features/actions/whirlwind-attack.md). Refer there for more detailed notes.
 
 ## Bugs
 
-- While usable with the [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) and [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee)), this weapon lacks proper animations for these attacks.
+- While usable with the [Sneak Attack (Melee)](../../features/actions/sneak-attack-melee.md) and [Rakish Sneak Attack (Melee)](../../features/actions/rakish-sneak-attack-melee.md), this weapon lacks proper animations for these attacks.

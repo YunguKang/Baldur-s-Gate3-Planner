@@ -27,7 +27,7 @@ properties:
 
 # Bloodguzzler Garb
 
-The Bloodguzzler Garb is an uncommon piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants its wearer [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) when an enemy damages the wearer.
+The Bloodguzzler Garb is an uncommon piece of [Clothing](clothing.md) that grants its wearer [Wrath](../../conditions/wrath.md) when an enemy damages the wearer.
 
 No sooner does blood speck the armour than it's absorbed, as if sustaining something within.
 
@@ -35,9 +35,9 @@ No sooner does blood speck the armour than it's absorbed, as if sustaining somet
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -53,16 +53,16 @@ No sooner does blood speck the armour than it's absorbed, as if sustaining somet
 
 The wearer of this item gains:
 
-- **[Grievous Retribution](https://bg3.wiki/wiki/Grievous_Retribution)**: When an enemy damages the wearer, the wearer gains [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 2 turns.
+- **[Grievous Retribution](../../features/passive/grievous-retribution.md)**: When an enemy damages the wearer, the wearer gains [Wrath](../../conditions/wrath.md) for 2 turns.
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark): in the [Bulette](https://bg3.wiki/wiki/Bulette_(creature))
+- [Underdark](../../locations/underdark.md): in the [Bulette](https://bg3.wiki/wiki/Bulette_(creature))
 
 ## Bugs
 
 - Switching from camp clothing to default view briefly (about 4 frames) shows the character from the waist up with no clothing.
 
-*Bugs included from [Grievous Retribution](https://bg3.wiki/wiki/Grievous_Retribution):*
+*Bugs included from [Grievous Retribution](../../features/passive/grievous-retribution.md):*
 
 - The in game tooltip incorrectly states Grievous Retribution grants 1 turn of Wrath; it actually grants 2 turns of the condition.

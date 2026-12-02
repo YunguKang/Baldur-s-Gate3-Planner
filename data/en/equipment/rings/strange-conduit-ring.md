@@ -21,13 +21,13 @@ uids:
 
 # Strange Conduit Ring
 
-The Strange Conduit Ring is a uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants additional [Psychic](https://bg3.wiki/wiki/Damage_Types) damage to the wearer's weapon while [Concentrating](https://bg3.wiki/wiki/Concentration).
+The Strange Conduit Ring is a uncommon [Ring](../other/rings.md) that grants additional [Psychic](../../core-rules/damage.md) damage to the wearer's weapon while [Concentrating](../../core-rules/concentration.md).
 
 In his speculative writing on arcane displacement, the wizard [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) notes the possibility for keenly focused minds to maintain spells, and even unlock hidden potential while doing so.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -37,14 +37,14 @@ In his speculative writing on arcane displacement, the wizard [Tenser](https://f
 
 The wearer of this item gains:
 
-- **[Strange Conduit](https://bg3.wiki/wiki/Strange_Conduit)**: When [Concentrating](https://bg3.wiki/wiki/Concentration) on a spell, the wearer's weapon attacks deal an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- **[Strange Conduit](../../features/passive/strange-conduit.md)**: When [Concentrating](../../core-rules/concentration.md) on a spell, the wearer's weapon attacks deal an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1360 Y: -657: Inside an elegant chest in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Inquisitor's_Chamber)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1360 Y: -657: Inside an elegant chest in the [Inquisitor's Chamber](../../locations/creche-yllek.md)
 
 ## Notes
 
-*Notes included from [Strange Conduit](https://bg3.wiki/wiki/Strange_Conduit):*
+*Notes included from [Strange Conduit](../../features/passive/strange-conduit.md):*
 
-- The 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage from Strange Conduit applies to all weapon attacks: [melee](https://bg3.wiki/wiki/Main_Hand_Attack), [ranged](https://bg3.wiki/wiki/Ranged_Attack) and [Thrown](https://bg3.wiki/wiki/Thrown), but not [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike).
+- The 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage from Strange Conduit applies to all weapon attacks: [melee](../../features/actions/main-hand-attack.md), [ranged](../../features/actions/ranged-attack.md) and [Thrown](../weapon-properties/thrown.md), but not [Unarmed Strike](../../features/actions/unarmed-strike.md).

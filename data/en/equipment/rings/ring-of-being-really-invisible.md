@@ -17,13 +17,13 @@ uids:
 
 # Ring of Being Really Invisible
 
-A **Ring of Being Really Invisible** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Ring of Being Really Invisible** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This ring is missing its gem - or perhaps it's just very invisible.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 2 gp
@@ -31,8 +31,8 @@ This ring is missing its gem - or perhaps it's just very invisible.
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
 
 ## Notes
 
-- This item is a reference to the tabletop D&D magic item *[Ring of invisibility](https://forgottenrealms.fandom.com/wiki/Ring_of_invisibility)* that allows the wearer to become [Invisible](https://bg3.wiki/wiki/Invisible) at will.
+- This item is a reference to the tabletop D&D magic item *[Ring of invisibility](https://forgottenrealms.fandom.com/wiki/Ring_of_invisibility)* that allows the wearer to become [Invisible](../../conditions/invisible.md) at will.

@@ -19,7 +19,7 @@ uids:
 
 # Chain Mail +2
 
-Chain Mail +2 is a rare [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces Slashing damage by 2.
+Chain Mail +2 is a rare [Heavy Armour](armour.md) that reduces Slashing damage by 2.
 
 Made from thick, strong chains loosely-fitted, this armour hangs more heavily than some but protects its wearer with an impenetrable weave of metal.
 
@@ -27,10 +27,10 @@ Made from thick, strong chains loosely-fitted, this armour hangs more heavily th
 
 18
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 18 kg (36 lb)
@@ -41,9 +41,9 @@ Made from thick, strong chains loosely-fitted, this armour hangs more heavily th
 
 The wearer of this item gains:
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-2))**: You take 2 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-2.md)**: You take 2 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

@@ -20,13 +20,13 @@ uids:
 
 # Jaheira's Boots
 
-**Jaheira’s Boots** are a common pair of [Boots](https://bg3.wiki/wiki/Footwear) worn by [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Jaheira’s Boots** are a common pair of [Boots](../other/footwear.md) worn by [Jaheira](../../creatures/jaheira.md).
 
 As well travelled as any set of boots on [Toril](https://bg3.wiki/wiki/Toril).
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 15 gp
@@ -34,4 +34,4 @@ As well travelled as any set of boots on [Toril](https://bg3.wiki/wiki/Toril).
 
 ## Where to find
 
-- Worn by [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- Worn by [Jaheira](../../creatures/jaheira.md)

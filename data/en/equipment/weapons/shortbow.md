@@ -34,21 +34,21 @@ properties:
 
 # Shortbow
 
-> For the equipment type, see [Shortbows](https://bg3.wiki/wiki/Shortbows).
+> For the equipment type, see [Shortbows](../other/shortbows.md).
 
-**Shortbow** is a mundane, nonmagical variant of the [Shortbows](https://bg3.wiki/wiki/Shortbows) family of weapons. It is a [simple ranged weapon](https://bg3.wiki/wiki/Weapons) that's wielded with both hands.
+**Shortbow** is a mundane, nonmagical variant of the [Shortbows](../other/shortbows.md) family of weapons. It is a [simple ranged weapon](weapons.md) that's wielded with both hands.
 
 This small, agile bow bears a beautiful elven string, easy to draw but tough as steel.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 (1~6) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Common
   - Enchantment: None
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 16 gp
@@ -56,10 +56,10 @@ This small, agile bow bears a beautiful elven string, easy to draw but tough as 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting equipment for [Rangers](https://bg3.wiki/wiki/Ranger)
+- [Nautiloid](../../locations/nautiloid.md): Starting equipment for [Rangers](../../classes/ranger.md)

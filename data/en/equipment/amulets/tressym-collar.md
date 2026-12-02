@@ -18,13 +18,13 @@ uids:
 
 # Tressym Collar
 
-Tressym Collar is a very rare [Amulet](https://bg3.wiki/wiki/Amulets) which allows the wearer to cast [Telekinesis](https://bg3.wiki/wiki/Telekinesis) once per Long Rest.
+Tressym Collar is a very rare [Amulet](amulets.md) which allows the wearer to cast [Telekinesis](../../spells/level-5/telekinesis.md) once per Long Rest.
 
 The gem in this collar's centre is placed as a common courtesy: it allows the tressym's summoner to be identified and complained to in the case of bereaved pet owners or pigeon-masters. This one glows with a Waterdhavian name: Gale Dekarios.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 360 gp
@@ -34,10 +34,10 @@ The gem in this collar's centre is placed as a common courtesy: it allows the tr
 
 The wearer of this item gains:
 
-- **[Telekinesis](https://bg3.wiki/wiki/Telekinesis) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Telekinesis](../../spells/level-5/telekinesis.md) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -87 Y: -7: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
-- [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) X: -27 Y: 5: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
-- [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) X: 1 Y: -36: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -87 Y: -7: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
+- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -27 Y: 5: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
+- [Highberry's Home](../../locations/highberrys-home.md) X: 1 Y: -36: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof

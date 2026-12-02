@@ -20,13 +20,13 @@ uids:
 
 # Boots of Arcane Bolstering
 
-Boots of Arcane Bolstering is a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that grants [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge_(condition)) each time the wearer [Dashes](https://bg3.wiki/wiki/Dash), adding +1 bonus to damage with spells while Threatened.
+Boots of Arcane Bolstering is a pair of rare [Boots](../other/footwear.md) that grants [Arcane Charge](../../conditions/arcane-charge.md) each time the wearer [Dashes](../../features/actions/dash.md), adding +1 bonus to damage with spells while Threatened.
 
 Fizzling barbs of enchantment magic crackle from the laces of these boots.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp / 500 gpHHonour
@@ -36,18 +36,18 @@ Fizzling barbs of enchantment magic crackle from the laces of these boots.
 
 The wearer of this item gains:
 
-- **[Rapid Caster](https://bg3.wiki/wiki/Rapid_Caster)**: Each time they [Dash](https://bg3.wiki/wiki/Dash), the wearer gains [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge_(condition)) for 2 turns.
+- **[Rapid Caster](../../features/passive/rapid-caster.md)**: Each time they [Dash](../../features/actions/dash.md), the wearer gains [Arcane Charge](../../conditions/arcane-charge.md) for 2 turns.
 
 ## Condition: Arcane Charge
 
-**[Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge)**
+**[Arcane Charge](../../conditions/arcane-charge.md)**
 
-- While damaging [Threatened](https://bg3.wiki/wiki/Threatened) entities, deal +2 bonus damage with spells.*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Charge#Bugs)]*
+- While damaging [Threatened](../../conditions/threatened.md) entities, deal +2 bonus damage with spells.*[[See: Bugs](../../conditions/arcane-charge.md)]*
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -128 Y: -193: Sold by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the main floor
-- [Lower City](https://bg3.wiki/wiki/Lower_City) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) if not acquired from her in Act Two
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -128 Y: -193: Sold by [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor
+- [Lower City](../../locations/lower-city.md) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](../../locations/crimson-draughts.md) if not acquired from her in Act Two
 
 ## Notes
 

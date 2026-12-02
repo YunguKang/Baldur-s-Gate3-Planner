@@ -19,7 +19,7 @@ uids:
 
 # Bided Time
 
-Bided Time is uncommon [Clothing](https://bg3.wiki/wiki/Clothing) that causes the wearer to gain [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge_(condition)) whenever they are hit by a melee attack.
+Bided Time is uncommon [Clothing](clothing.md) that causes the wearer to gain [Arcane Charge](../../conditions/arcane-charge.md) whenever they are hit by a melee attack.
 
 Revenge is best served. Hot or cold makes no difference.
 
@@ -27,9 +27,9 @@ Revenge is best served. Hot or cold makes no difference.
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Uncommon
 - Weight: 1.8 kg (3.6 lb)
 - Price: 250 gp
@@ -39,13 +39,13 @@ Revenge is best served. Hot or cold makes no difference.
 
 The wearer of this item gains:
 
-- **[Time Thoroughly Bided](https://bg3.wiki/wiki/Time_Thoroughly_Bided)**: The wearer gains [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge_(condition)) whenever they are hit by a melee attack.
+- **[Time Thoroughly Bided](../../features/passive/time-thoroughly-bided.md)**: The wearer gains [Arcane Charge](../../conditions/arcane-charge.md) whenever they are hit by a melee attack.
 
 ## Condition: Arcane Charge
 
-**[Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge)**
+**[Arcane Charge](../../conditions/arcane-charge.md)**
 
-- While damaging [Threatened](https://bg3.wiki/wiki/Threatened) entities, deal +2 bonus damage with spells.*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Charge#Bugs)]*
+- While damaging [Threatened](../../conditions/threatened.md) entities, deal +2 bonus damage with spells.*[[See: Bugs](../../conditions/arcane-charge.md)]*
 
 ## Where to find
 
@@ -53,7 +53,7 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Time Thoroughly Bided](https://bg3.wiki/wiki/Time_Thoroughly_Bided):*
+*Notes included from [Time Thoroughly Bided](../../features/passive/time-thoroughly-bided.md):*
 
-- The tooltip for Time Thoroughly Bided does not mention that the wearer receives 2 turns of [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge_(condition)), and any following hits merely reset its duration back to 2 turns.
-- [Blood Sacrifice](https://bg3.wiki/wiki/Blood_Sacrifice) or an attack made by a party member does not trigger Arcane Charge.
+- The tooltip for Time Thoroughly Bided does not mention that the wearer receives 2 turns of [Arcane Charge](../../conditions/arcane-charge.md), and any following hits merely reset its duration back to 2 turns.
+- [Blood Sacrifice](../../features/actions/blood-sacrifice.md) or an attack made by a party member does not trigger Arcane Charge.

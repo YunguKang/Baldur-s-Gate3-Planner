@@ -18,13 +18,13 @@ uids:
 
 # Fistbreaker Helm
 
-Fistbreaker Helm is a rare [Helmet](https://bg3.wiki/wiki/Headwear) that grants a +1 bonus to [Spell](https://bg3.wiki/wiki/Spell) Save DC and +1 to [Initiative](https://bg3.wiki/wiki/Initiative) Rolls.
+Fistbreaker Helm is a rare [Helmet](../other/headwear.md) that grants a +1 bonus to [Spell](../../spells/spells.md) Save DC and +1 to [Initiative](../../core-rules/initiative.md) Rolls.
 
 'If your foe rains down blows upon your head, turn not the other cheek, but let your pricking helm bleed the bastards dry.'
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 60 gp / 420 gpHHonour
@@ -34,10 +34,10 @@ Fistbreaker Helm is a rare [Helmet](https://bg3.wiki/wiki/Headwear) that grants 
 
 The wearer of this item gains:
 
-- **[High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
-- **[Seldom Caught Unawares](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1))**: You gain a +1 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
+- **[Seldom Caught Unawares](../../features/passive/seldom-caught-unawares-plus-1.md)**: You gain a +1 bonus to [Initiative rolls](../../core-rules/initiative.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor

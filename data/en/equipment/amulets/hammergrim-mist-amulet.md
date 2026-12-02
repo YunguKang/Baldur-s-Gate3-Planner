@@ -19,13 +19,13 @@ uids:
 
 # Hammergrim Mist Amulet
 
-The Hammergrim Mist Amulet is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that grants the wearer the ability to cast the [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) spell.
+The Hammergrim Mist Amulet is an uncommon [Amulet](amulets.md) that grants the wearer the ability to cast the [Fog Cloud](../../spells/level-1/fog-cloud.md) spell.
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Drugging the Keykeeper of Duerra's vaults, the children crept in under cover of night and plundered their mother's treasure - searching desperately for anything that would aid in their flight.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -35,12 +35,12 @@ One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- **[Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Fog Cloud](../../spells/level-1/fog-cloud.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -12 Y: -7: In a locked chest tucked away in ruined house in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), east of the tollhouse
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -12 Y: -7: In a locked chest tucked away in ruined house in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md), east of the tollhouse
 
 ## Notes
 
-- This version of [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) does not require concentration.
+- This version of [Fog Cloud](../../spells/level-1/fog-cloud.md) does not require concentration.

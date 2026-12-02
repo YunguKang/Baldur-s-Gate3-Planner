@@ -37,20 +37,20 @@ properties:
 
 # Clown Hammer
 
-Clown Hammer is a rare +2 [Warhammer](https://bg3.wiki/wiki/Warhammers) that forces both the wielder and the target to make a [Wisdom](https://bg3.wiki/wiki/Wisdom) Saving Throw on a [critical hit](https://bg3.wiki/wiki/Critical_hit), or else fall down laughing.
+Clown Hammer is a rare +2 [Warhammer](../other/warhammers.md) that forces both the wielder and the target to make a [Wisdom](../../core-rules/abilities/wisdom.md) Saving Throw on a [critical hit](../../core-rules/critical-hit.md), or else fall down laughing.
 
 This hammer has a colourful history - it doesn't honk when you squeeze it, alas.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d8 + 2 (3~10) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d10 + 2 (3~12) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 310 gp
@@ -60,27 +60,27 @@ This hammer has a colourful history - it doesn't honk when you squeeze it, alas.
 
 **The holder of this item gains:**
 
-- **[Grim Irony](https://bg3.wiki/wiki/Grim_Irony)**: Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
+- **[Grim Irony](../../features/passive/grim-irony.md)**: Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](../../conditions/hideous-laughter.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -43 Y: -35: Carried by [Dribbles](https://bg3.wiki/wiki/Dribbles) on the stage in the north-eastern corner
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -43 Y: -35: Carried by [Dribbles](../../creatures/dribbles.md) on the stage in the north-eastern corner
 
 ## Notes
 
-*Notes included from [Grim Irony](https://bg3.wiki/wiki/Grim_Irony):*
+*Notes included from [Grim Irony](../../features/passive/grim-irony.md):*
 
-- The wielder can get immunity to the [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)) condition from the critical hit effect via:
+- The wielder can get immunity to the [Hideous Laughter](../../conditions/hideous-laughter.md) condition from the critical hit effect via:
   - [Face-Painting Kit](https://bg3.wiki/wiki/Face-Painting_Kit)
-  - [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok%27s_Horned_Helmet)
-  - [Cloth of Authority](https://bg3.wiki/wiki/Cloth_of_Authority)
+  - [Sarevok's Horned Helmet](../headwear/sarevoks-horned-helmet.md)
+  - [Cloth of Authority](../armour/cloth-of-authority.md)

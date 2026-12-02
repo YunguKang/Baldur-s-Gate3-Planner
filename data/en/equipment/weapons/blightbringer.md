@@ -36,21 +36,21 @@ properties:
 
 # Blightbringer
 
-> For the passive feature, see [Blightbringer (passive feature)](https://bg3.wiki/wiki/Blightbringer_(passive_feature))
+> For the passive feature, see [Blightbringer (passive feature)](../../features/passive/blightbringer-passive-feature.md)
 
-Blightbringer is a very rare +1 [Shortbow](https://bg3.wiki/wiki/Shortbows) that grants bonuses to attack and damage rolls against [Gnomes](https://bg3.wiki/wiki/Gnome) and [Dwarves](https://bg3.wiki/wiki/Dwarf), and [Slows](https://bg3.wiki/wiki/Slowed_(condition)) on a critical hit.
+Blightbringer is a very rare +1 [Shortbow](../other/shortbows.md) that grants bonuses to attack and damage rolls against [Gnomes](../../races/gnome.md) and [Dwarves](../../races/dwarf.md), and [Slows](../../conditions/slowed.md) on a critical hit.
 
 Conducting a series of increasingly sick rituals - involving the ashes of a gnome and silkworms fed fat on the corpse of a dwarven cleric - the goblin shaman Kirruk Redrats created this deadly bow.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortbows](https://bg3.wiki/wiki/Shortbows)
+  - [Shortbows](../other/shortbows.md)
   - Rarity: Very rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 480 gp / 960 gpHHonour
@@ -60,22 +60,22 @@ Conducting a series of increasingly sick rituals - involving the ashes of a gnom
 
 **The holder of this item gains:**
 
-- **[Blightbringer](https://bg3.wiki/wiki/Blightbringer_(passive_feature))**: Attacking [Gnomes](https://bg3.wiki/wiki/Gnome) or [Dwarves](https://bg3.wiki/wiki/Dwarf) with this weapon receives a 1d4 bonus to Attack and Damage rolls.
+- **[Blightbringer](../../features/passive/blightbringer-passive-feature.md)**: Attacking [Gnomes](../../races/gnome.md) or [Dwarves](../../races/dwarf.md) with this weapon receives a 1d4 bonus to Attack and Damage rolls.
 
-- **[Prey Decelerator](https://bg3.wiki/wiki/Prey_Decelerator)**: When this weapon lands a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), it also [Slows](https://bg3.wiki/wiki/Slowed_(condition)) the target creature.
+- **[Prey Decelerator](../../features/passive/prey-decelerator.md)**: When this weapon lands a [Critical Hit](../../core-rules/critical-hit.md), it also [Slows](../../conditions/slowed.md) the target creature.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 
-*Notes included from [Prey Decelerator](https://bg3.wiki/wiki/Prey_Decelerator):*
+*Notes included from [Prey Decelerator](../../features/passive/prey-decelerator.md):*
 
 - The Slow condition is only applied on attacks made with the weapon that has the Prey Decelerator feature.

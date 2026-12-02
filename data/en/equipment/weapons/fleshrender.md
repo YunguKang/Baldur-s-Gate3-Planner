@@ -40,20 +40,20 @@ properties:
 
 # Fleshrender
 
-Fleshrender is a rare +2 [Shortsword](https://bg3.wiki/wiki/Shortswords) that allows the wielder to make a diabolical strike, possibly stymying their target's ability to heal.
+Fleshrender is a rare +2 [Shortsword](../other/shortswords.md) that allows the wielder to make a diabolical strike, possibly stymying their target's ability to heal.
 
 The previous owner was going to call this sword Barney, but he got such a bollocking from his friends that he named it Fleshrender instead, and sulked for a whole tenday afterward.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 190 gp
@@ -61,17 +61,17 @@ The previous owner was going to call this sword Barney, but he got such a bolloc
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Part the Flesh](https://bg3.wiki/wiki/Part_the_Flesh) (Action)**: Thrust forward with diabolical precision, possibly stymying your target's ability to heal. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Part the Flesh](../../features/actions/part-the-flesh.md) (Action)**: Thrust forward with diabolical precision, possibly stymying your target's ability to heal. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -79,10 +79,10 @@ This weapon also grants the following:
 
 ## Notes
 
-- The player character can only *purchase* Fleshrender from the Echo of Abazigal if they accept becoming an [Unholy Assassin](https://bg3.wiki/wiki/Bhaal#Unholy_Assassins) of [Bhaal](https://bg3.wiki/wiki/Bhaal). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
+- The player character can only *purchase* Fleshrender from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
 
 ## Bugs
 
-*Bugs included from [Part the Flesh](https://bg3.wiki/wiki/Part_the_Flesh):*
+*Bugs included from [Part the Flesh](../../features/actions/part-the-flesh.md):*
 
-- The tooltip incorrectly states that this weapon action deals proficicency bonus of both [Weapon](https://bg3.wiki/wiki/Weapon) damage, as well as [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, but it only deals the Necrotic damage.
+- The tooltip incorrectly states that this weapon action deals proficicency bonus of both [Weapon](weapons.md) damage, as well as [Necrotic](../../core-rules/damage-types/necrotic.md) damage, but it only deals the Necrotic damage.

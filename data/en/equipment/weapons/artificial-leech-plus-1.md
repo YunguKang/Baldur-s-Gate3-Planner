@@ -41,22 +41,22 @@ properties:
 
 # Artificial Leech (+1)
 
-[Artificial Leech](https://bg3.wiki/wiki/Artificial_Leech) is an uncommon +1 [Dagger](https://bg3.wiki/wiki/Daggers) which grants non player characters the [Bloodletting](https://bg3.wiki/wiki/Bloodletting) weapon action.
+[Artificial Leech](artificial-leech.md) is an uncommon +1 [Dagger](../other/daggers.md) which grants non player characters the [Bloodletting](../../features/actions/bloodletting.md) weapon action.
 
 Though blood and age have rusted the mechanism, a good twist can still make the blades on this bloodletting device spin.
 
 ## Properties
 
-- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d4 + 1 (2~5) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 65 gp
@@ -64,15 +64,15 @@ Though blood and age have rusted the mechanism, a good twist can still make the 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Bloodletting](https://bg3.wiki/wiki/Bloodletting) (Action)**: Pierce an enemy's flesh and possible make them [Bleed](https://bg3.wiki/wiki/Bleeding_(condition)). Some [undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Construct) can't suffer bleeding. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Bloodletting](../../features/actions/bloodletting.md) (Action)**: Pierce an enemy's flesh and possible make them [Bleed](../../conditions/bleeding.md). Some [undead](../../races/undead.md) and [constructs](../../creatures/construct.md) can't suffer bleeding. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -80,7 +80,7 @@ This weapon also grants the following:
 
 ## Notes
 
-- Collecting one of each of the nurses' tools grants the inspiration [Right Tool for the Job](https://bg3.wiki/wiki/Criminal#Right_Tool_for_the_Job) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+- Collecting one of each of the nurses' tools grants the inspiration [Right Tool for the Job](../../backgrounds/criminal.md) to party members with the [Criminal](../../backgrounds/criminal.md) background.
 - When wielded by any nurse, this weapon deals an additional 1d6 Necrotic damage.
 
 ## Bugs

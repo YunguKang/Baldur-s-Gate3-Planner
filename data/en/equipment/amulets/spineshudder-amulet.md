@@ -20,13 +20,13 @@ uids:
 
 # Spineshudder Amulet
 
-Spineshudder Amulet is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wearer to inflict [Reverberation](https://bg3.wiki/wiki/Reverberation_(condition)) when dealing damage with ranged spell attacks.
+Spineshudder Amulet is an uncommon [Amulet](amulets.md) that allows the wearer to inflict [Reverberation](../../conditions/reverberation.md) when dealing damage with ranged spell attacks.
 
 Quivers creep up your enemy's back - the slow, long-fingered hand of your magic.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -36,14 +36,14 @@ Quivers creep up your enemy's back - the slow, long-fingered hand of your magic.
 
 The wearer of this item gains:
 
-- **[Crackling Resonance](https://bg3.wiki/wiki/Crackling_Resonance)**: When the wearer deals damage with a ranged [Spell Attack](https://bg3.wiki/wiki/Spell_Attack), inflict 2 turns of [Reverberation](https://bg3.wiki/wiki/Reverberation_(condition)) on the target(s).
+- **[Crackling Resonance](../../features/passive/crackling-resonance.md)**: When the wearer deals damage with a ranged [Spell Attack](../../core-rules/attacks.md), inflict 2 turns of [Reverberation](../../conditions/reverberation.md) on the target(s).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -171 Y: -195: in the [Mimic](https://bg3.wiki/wiki/Mimic) in [Isobel's](https://bg3.wiki/wiki/Isobel_Thorm) bedroom on the upper floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -171 Y: -195: in the [Mimic](../../creatures/mimic.md) in [Isobel's](../../creatures/isobel.md) bedroom on the upper floor
 
 ## Notes
 
-*Notes included from [Crackling Resonance](https://bg3.wiki/wiki/Crackling_Resonance):*
+*Notes included from [Crackling Resonance](../../features/passive/crackling-resonance.md):*
 
-- There are non-obvious ways to apply spell attacks. The blasts from [Fungal Bamboozler](https://bg3.wiki/wiki/Fungal_Bamboozler), [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion), and [Noxious Spore Grenade](https://bg3.wiki/wiki/Noxious_Spore_Grenade) are examples which count as spell attacks.
+- There are non-obvious ways to apply spell attacks. The blasts from [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md), [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion), and [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md) are examples which count as spell attacks.

@@ -23,13 +23,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Shadowstep Boots are an uncommon pair of [Boots](https://bg3.wiki/wiki/Footwear) that allows the wearer to teleport to an obscured, unoccupied spot.
+Shadowstep Boots are an uncommon pair of [Boots](../other/footwear.md) that allows the wearer to teleport to an obscured, unoccupied spot.
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. A mean-minded parent, Duerra quickly earned her children's enmity. In secret, the children devised a plan to escape their mother forever.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp
@@ -39,4 +39,4 @@ One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- **[Shadow Teleportation](https://bg3.wiki/wiki/Shadow_Teleportation) (Action)**: Teleport to an unoccupied, obscured spot. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Shadow Teleportation](../../features/actions/shadow-teleportation.md) (Action)**: Teleport to an unoccupied, obscured spot. (Recharge: [Short rest](../../core-rules/resting.md).)

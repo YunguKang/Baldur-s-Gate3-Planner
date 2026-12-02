@@ -20,13 +20,13 @@ uids:
 
 # Swiresy Shoes
 
-The Swiresy Shoes are a pair of rare [Boots](https://bg3.wiki/wiki/Boots) that improve [Jumping](https://bg3.wiki/wiki/Jump) distance and [Acrobatics](https://bg3.wiki/wiki/Acrobatics) skill.
+The Swiresy Shoes are a pair of rare [Boots](../other/footwear.md) that improve [Jumping](../../features/actions/jump.md) distance and [Acrobatics](../../core-rules/skills/acrobatics.md) skill.
 
 Likely fashioned in tribute to the extremely small, high-vaulting rascal who pillaged many a hen house - [Lupperdiddle Swires](https://bg3.wiki/wiki/Lupperdiddle_Swires).
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 35 gp
@@ -36,14 +36,14 @@ Likely fashioned in tribute to the extremely small, high-vaulting rascal who pil
 
 The wearer of this item gains:
 
-- [Acrobatics](https://bg3.wiki/wiki/Acrobatics) +1
+- [Acrobatics](../../core-rules/skills/acrobatics.md) +1
 
-- **[Refined Vaulting](https://bg3.wiki/wiki/Refined_Vaulting)**: [Jump](https://bg3.wiki/wiki/Jump) distance is increased by 1.5 m (5 ft).
+- **[Refined Vaulting](../../features/passive/refined-vaulting.md)**: [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft).
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
 
 ## Notes
 
-- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting), [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil) and [Swires' Sledboard](https://bg3.wiki/wiki/Swires%27_Sledboard). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_References) to the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) books.
+- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](../../items/consumables/potion-of-glorious-vaulting.md), [Arsonist's Oil](../../items/consumables/arsonists-oil.md) and [Swires' Sledboard](https://bg3.wiki/wiki/Swires'_Sledboard). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_References) to the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) books.

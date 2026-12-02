@@ -21,14 +21,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Nightsong Boots** are a pair of [Boots](https://bg3.wiki/wiki/Footwear) only worn by [Aylin](https://bg3.wiki/wiki/Aylin).
+**Nightsong Boots** are a pair of [Boots](../other/footwear.md) only worn by [Aylin](../../creatures/aylin.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -38,8 +38,8 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-[Athletics](https://bg3.wiki/wiki/Athletics) +1
+[Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Where to find
 
-- Worn by [Aylin](https://bg3.wiki/wiki/Aylin)
+- Worn by [Aylin](../../creatures/aylin.md)

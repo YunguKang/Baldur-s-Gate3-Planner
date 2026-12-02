@@ -19,13 +19,13 @@ uids:
 
 # Rufflesome Blaggart Hat
 
-**Rufflesome Blaggart Hat** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Rufflesome Blaggart Hat** is a common Non-Armour [Headwear](../other/headwear.md).
 
 For the discerning raconteur, spinner of stories, and peacockish personality.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp

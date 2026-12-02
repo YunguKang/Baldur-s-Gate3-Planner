@@ -38,19 +38,19 @@ properties:
 
 # Balduran's Giantslayer
 
-Balduran's Giantslayer is a legendary +3 [Greatsword](https://bg3.wiki/wiki/Greatswords) that receives doubled damage bonus from [Strength](https://bg3.wiki/wiki/Strength), grants its wielder the [Giant Form](https://bg3.wiki/wiki/Giant_Form) class action and the [Topple the Big Folk](https://bg3.wiki/wiki/Topple_the_Big_Folk) weapon action, as well as [Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) against Large, Huge, and Gargantuan creatures.
+Balduran's Giantslayer is a legendary +3 [Greatsword](../other/greatswords.md) that receives doubled damage bonus from [Strength](../../core-rules/abilities/strength.md), grants its wielder the [Giant Form](../../features/actions/giant-form.md) class action and the [Topple the Big Folk](../../features/actions/topple-the-big-folk.md) weapon action, as well as [Advantage](../../core-rules/advantage.md) on [attack rolls](../../core-rules/attacks.md) against Large, Huge, and Gargantuan creatures.
 
 Wielded by [Balduran](https://bg3.wiki/wiki/Balduran), the founder of Baldur's Gate and friend to his guardian dragon, a great glittering wyrm called Ansur. Fellowship can be undone, though, as easily as you or I might unlace the strings of our shoes, and it was in a time of skullduggery and hardship that Balduran killed Ansur, carrying out the deed with this sword.
 
 ## Properties
 
-- **Damage**: 2d6 + 3 (5~15) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d6 + 3 (5~15) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greatswords](https://bg3.wiki/wiki/Greatswords)
+  - [Greatswords](../other/greatswords.md)
   - Rarity: Legendary
   - Enchantment: **+ 3**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 1300 gp
@@ -60,41 +60,41 @@ Wielded by [Balduran](https://bg3.wiki/wiki/Balduran), the founder of Baldur's G
 
 **The holder of this item gains:**
 
-- **[Giant Form](https://bg3.wiki/wiki/Giant_Form) (Action)**: Grow to a fearsome size. Your weapons deal an additional 1d6 damage and you gain 27 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Giant Form](../../features/actions/giant-form.md) (Action)**: Grow to a fearsome size. Your weapons deal an additional 1d6 damage and you gain 27 [temporary hit points](../../core-rules/hit-points.md) and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Giantslayer](https://bg3.wiki/wiki/Giantslayer)**: On a hit, double the damage from your [Strength](https://bg3.wiki/wiki/Strength) [modifier](https://bg3.wiki/wiki/Ability_scores#Ability_score_modifiers). This weapon grants you [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against Large, Huge or Gargantuan creatures.
+- **[Giantslayer](../../features/passive/giantslayer.md)**: On a hit, double the damage from your [Strength](../../core-rules/abilities/strength.md) [modifier](../../core-rules/abilities.md). This weapon grants you [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Large, Huge or Gargantuan creatures.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Pommel Strike](../../features/actions/pommel-strike.md) (Bonus Action)**: Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Topple the Big Folk](https://bg3.wiki/wiki/Topple_the_Big_Folk) (Action)**: Deal additional damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus). On a hit, Large, Huge, or Gargantuan creatures take an additional 2d6 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and must succeed a [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple the Big Folk](../../features/actions/topple-the-big-folk.md) (Action)**: Deal additional damage equal to your [proficiency bonus](../../core-rules/proficiency.md). On a hit, Large, Huge, or Gargantuan creatures take an additional 2d6 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage and must succeed a [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Dragon's Sanctum](https://bg3.wiki/wiki/The_Dragon%27s_Sanctum) X: 633 Y: -989: On the corpse of [Ansur](https://bg3.wiki/wiki/Ansur)
+- [The Dragon's Sanctum](https://bg3.wiki/wiki/The_Dragon's_Sanctum) X: 633 Y: -989: On the corpse of [Ansur](../../creatures/ansur.md)
 
 ## Notes
 
-- It is possible to grow two size categories larger than normal by combining this weapon's [Giant Form](https://bg3.wiki/wiki/Giant_Form) with [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus). However, Giant Form does not stack with the spell [Enlarge](https://bg3.wiki/wiki/Enlarge), or other effects sharing the [Stack ID](https://bg3.wiki/wiki/Conditions#Stack_ID) `SIZE`; see [Creature Size](https://bg3.wiki/wiki/Creature_Size) for more details.
+- It is possible to grow two size categories larger than normal by combining this weapon's [Giant Form](../../features/actions/giant-form.md) with [Elixir of the Colossus](../../items/consumables/elixir-of-the-colossus.md). However, Giant Form does not stack with the spell [Enlarge](../../spells/level-2/enlarge.md), or other effects sharing the [Stack ID](../../core-rules/conditions.md) `SIZE`; see [Creature Size](https://bg3.wiki/wiki/Creature_Size) for more details.
 - Interacting with Ansur's corpse ordinarily triggers a cut-scene that initiates combat with him. By looting his corpse while already in combat with another hostile creature, this weapon can be retrieved without awakening Ansur.
 - When viewed in game, the red nodules on this sword pulsate bright red as if it were were alive.
 
-*Notes included from [Giantslayer](https://bg3.wiki/wiki/Giantslayer):*
+*Notes included from [Giantslayer](../../features/passive/giantslayer.md):*
 
 - The damage component of Giantslayer functions on all targets.
-  - It does not, however, apply to [Thrown](https://bg3.wiki/wiki/Throw) attacks, even if given the [appropriate property](https://bg3.wiki/wiki/Thrown) via [Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) or [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver).
+  - It does not, however, apply to [Thrown](../../features/actions/throw.md) attacks, even if given the [appropriate property](../weapon-properties/thrown.md) via [Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) or [Elemental Cleaver](../../features/actions/elemental-cleaver.md).
 
-*Notes included from [Topple the Big Folk](https://bg3.wiki/wiki/Topple_the_Big_Folk):*
+*Notes included from [Topple the Big Folk](../../features/actions/topple-the-big-folk.md):*
 
-- Perhaps surprisingly, [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) cannot be knocked Prone as they are immune to [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)), of which Prone is categorized under.
+- Perhaps surprisingly, [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) cannot be knocked Prone as they are immune to [Unconscious](../../conditions/technical/unconscious-status-group.md), of which Prone is categorized under.

@@ -42,22 +42,22 @@ properties:
 
 # Cold Snap
 
-Cold Snap is a rare [Dagger](https://bg3.wiki/wiki/Daggers) which [chills](https://bg3.wiki/wiki/Chilled_(condition)) enemies that attack and miss the wielder; it also increases the wielder's [Armour Class](https://bg3.wiki/wiki/Armour_Class) if used in the off-hand.
+Cold Snap is a rare [Dagger](../other/daggers.md) which [chills](../../conditions/chilled.md) enemies that attack and miss the wielder; it also increases the wielder's [Armour Class](../../core-rules/armour-class.md) if used in the off-hand.
 
 In the steel, you can see small ice formations like bubbles in a bath, and even hear them pop with crickling crackles of frosted delight.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d4 (1~4) [Cold](https://bg3.wiki/wiki/Cold)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d4 (1~4) [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [Daggers](https://bg3.wiki/wiki/Daggers)
+  - [Daggers](../other/daggers.md)
   - Rarity: Rare
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Thrown](https://bg3.wiki/wiki/Thrown)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 190 gp
@@ -67,23 +67,23 @@ In the steel, you can see small ice formations like bubbles in a bath, and even 
 
 **The holder of this item gains:**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1 (Off-Hand Only)
+- [Armour Class](../../core-rules/armour-class.md) +1 (Off-Hand Only)
 
 *Off-Hand Only*
 
-- **[Chilling Counter](https://bg3.wiki/wiki/Chilling_Counter)**: When a creature misses you with an attack, it receives [Chilled](https://bg3.wiki/wiki/Chilled_(condition)) for 2 turns.*[[See: Bugs](https://bg3.wiki/wiki/Chilling_Counter#Bugs)]*
+- **[Chilling Counter](../../features/passive/chilling-counter.md)**: When a creature misses you with an attack, it receives [Chilled](../../conditions/chilled.md) for 2 turns.*[[See: Bugs](../../features/passive/chilling-counter.md)]*
 
 ## Where to find
 
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
 
 ## Notes
 
-- Cold damage from this weapon is not applied if [Thrown](https://bg3.wiki/wiki/Thrown).
-- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) does not sell any items (including this one) if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is nearby, unless she killed the [Nightsong](https://bg3.wiki/wiki/Aylin) earlier in [Act Two](https://bg3.wiki/wiki/Act_Two).
+- Cold damage from this weapon is not applied if [Thrown](../weapon-properties/thrown.md).
+- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed the [Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md).
 
 ## Bugs
 
-*Bugs included from [Chilling Counter](https://bg3.wiki/wiki/Chilling_Counter):*
+*Bugs included from [Chilling Counter](../../features/passive/chilling-counter.md):*
 
-- The in-game description for Chilling Counter says there is a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), but in fact there is no saving throw to avoid the effect; chilled is applied on every missed attack.
+- The in-game description for Chilling Counter says there is a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), but in fact there is no saving throw to avoid the effect; chilled is applied on every missed attack.

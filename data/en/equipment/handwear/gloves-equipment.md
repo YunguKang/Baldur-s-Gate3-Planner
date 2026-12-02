@@ -36,7 +36,7 @@ These padded vambraces balances light protection with a dextrous expression impo
 
 ## Where to find
 
-- In the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) area of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in a pile of discarded armour and clothing
+- In the [Morgue](../../locations/mind-flayer-colony.md) area of the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in a pile of discarded armour and clothing
 
 # Variant
 
@@ -54,5 +54,5 @@ Treated animal hide is hammered taught into these gloves, offering protection ag
 
 ## Where to find
 
-- In the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) area of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in a pile of discarded armour and clothing
-- In a crate at [Dammon's](https://bg3.wiki/wiki/Dammon) forge in the [Emerald Grove](../../locations/emerald-grove.md).
+- In the [Morgue](../../locations/mind-flayer-colony.md) area of the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in a pile of discarded armour and clothing
+- In a crate at [Dammon's](../../creatures/dammon.md) forge in the [Emerald Grove](../../locations/emerald-grove.md).

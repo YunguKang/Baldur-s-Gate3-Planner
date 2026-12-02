@@ -23,7 +23,7 @@ uids:
 
 # Yuan-Ti Scale Mail
 
-Yuan-Ti Scale Mail is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that adds the wearer's [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier to their [Armour Class](https://bg3.wiki/wiki/Armour_Class) and also grants a +1 bonus to [Initiative](https://bg3.wiki/wiki/Initiative).
+Yuan-Ti Scale Mail is a rare [Medium Armour](armour.md) that adds the wearer's [Dexterity](../../core-rules/abilities/dexterity.md) Modifier to their [Armour Class](../../core-rules/armour-class.md) and also grants a +1 bonus to [Initiative](../../core-rules/initiative.md).
 
 The Snakefolk of Chult are not known for waste, so often forge lightweight and robust armour like this from their own shed skin.
 
@@ -31,10 +31,10 @@ The Snakefolk of Chult are not known for waste, so often forge lightweight and r
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 12 kg (24 lb)
 - Price: 640 gp / 960 gpHHonour
@@ -46,17 +46,17 @@ The Snakefolk of Chult are not known for waste, so often forge lightweight and r
 
 The wearer of this item gains:
 
-- **[Exotic Material](https://bg3.wiki/wiki/Exotic_Material)**: Add your full Dexterity [Modifier](https://bg3.wiki/wiki/Ability_Modifier) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class). Additionally, this armour does not impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Stealth [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Exotic Material](../../features/passive/exotic-material.md)**: Add your full Dexterity [Modifier](../../core-rules/abilities.md) to your [Armour Class](../../core-rules/armour-class.md). Additionally, this armour does not impose [Disadvantage](../../core-rules/advantage.md) on Stealth [Ability Checks](../../core-rules/abilities.md).
 
-- **[Ambusher](https://bg3.wiki/wiki/Ambusher_(%2B1))**: Gain a +1 bonus to [Initiative Rolls](https://bg3.wiki/wiki/Initiative).
+- **[Ambusher](../../features/passive/ambusher-plus-1.md)**: Gain a +1 bonus to [Initiative Rolls](../../core-rules/initiative.md).
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
 
 ## Bugs
 
-*Bugs included from [Exotic Material](https://bg3.wiki/wiki/Exotic_Material):*
+*Bugs included from [Exotic Material](../../features/passive/exotic-material.md):*
 
-- Exotic Material does not work if [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
-- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass) does not work with [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master).
+- Exotic Material does not work if [Magic Initiate: Cleric](../../features/passive/magic-initiate-cleric.md) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
+- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](sharpened-snare-cuirass.md) does not work with [Medium Armour Master](../../features/passive/medium-armour-master.md).

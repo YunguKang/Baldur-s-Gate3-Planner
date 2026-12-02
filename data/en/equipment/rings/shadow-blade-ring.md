@@ -22,13 +22,13 @@ uids:
 
 # Shadow Blade Ring
 
-Shadow Blade Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants its wearer the ability to cast [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade). It is a reward for completing the quest [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents).
+Shadow Blade Ring is an uncommon [Ring](../other/rings.md) that grants its wearer the ability to cast [Shadow Blade](../../spells/level-2/shadow-blade.md). It is a reward for completing the quest [Find Arabella's Parents](../../quests/find-arabellas-parents.md).
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Long ago in a foreboding realm called Hammergrim, Deep Duerra, daughter of the dour god Laduguer, sired a great many heirs to her twisted corundum throne.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 105 gp
@@ -38,11 +38,11 @@ One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- **[Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade) (Bonus Action)**: Cast as a level 2 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Shadow Blade](../../spells/level-2/shadow-blade.md) (Bonus Action)**: Cast as a level 2 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Rewarded by [Arabella](https://bg3.wiki/wiki/Arabella) for completing the quest [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents)
+- [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Rewarded by [Arabella](../../creatures/arabella.md) for completing the quest [Find Arabella's Parents](../../quests/find-arabellas-parents.md)
 
 ## Notes
 
@@ -52,11 +52,11 @@ As of Patch 8:
   - As a result, the ring can produce multiple shadow blades - one per each short rest.
 - The ring can be unequipped after summoning the shadow blade.
 - The ring's shadow blade can be summoned and equipped in addition to one summoned using spell slots.
-- The ring's shadow blade can also be transferred between characters and equipped by anyone in the party, or even dropped on the ground without it de-spawning, meaning that it can have spells and other effects cast upon it, such as [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon) granted by the [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive).
+- The ring's shadow blade can also be transferred between characters and equipped by anyone in the party, or even dropped on the ground without it de-spawning, meaning that it can have spells and other effects cast upon it, such as [Draconic Elemental Weapon](../../spells/level-3/draconic-elemental-weapon.md) granted by the [Drakethroat Glaive](../weapons/drakethroat-glaive.md).
 
 ## Bugs
 
-- Unequipping this ring will break the character's current [Concentration](https://bg3.wiki/wiki/Concentration) spell so long as the shadow blade is currently summoned.
+- Unequipping this ring will break the character's current [Concentration](../../core-rules/concentration.md) spell so long as the shadow blade is currently summoned.
 - Due to a miscoded `SummonInInventory` functor:
   - The ring's shadow blade can be:
     - Transferred between characters and equipped by anyone in the party,

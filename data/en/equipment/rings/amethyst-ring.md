@@ -23,13 +23,13 @@ uids:
 
 # Amethyst Ring
 
-An Amethyst Ring is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to Traders.
+An Amethyst Ring is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to Traders.
 
 The silver band's cool undertones highlight this ring's vivid purple gemstone.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -41,13 +41,13 @@ The silver band's cool undertones highlight this ring's vivid purple gemstone.
 
 # Variant
 
-An Amethyst Ring is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to Traders.
+An Amethyst Ring is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to Traders.
 
 The silver band's cool undertones highlight this ring's vivid purple gemstone.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -59,13 +59,13 @@ The silver band's cool undertones highlight this ring's vivid purple gemstone.
 
 # Variant
 
-An Amethyst Ring is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+An Amethyst Ring is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 An unusual piece, this gold-studded amethyst caused a stir at the Wide plaza in Baldur's Gate
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -77,13 +77,13 @@ An unusual piece, this gold-studded amethyst caused a stir at the Wide plaza in 
 
 # Variant
 
-An Amethyst Ring is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+An Amethyst Ring is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 An unusual piece, this gold-studded amethyst caused a stir at the Wide plaza in Baldur's Gate
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

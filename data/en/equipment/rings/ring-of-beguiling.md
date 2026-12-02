@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Ring of Beguiling is an inaccessible rare [Ring](https://bg3.wiki/wiki/Rings) that allows the wearer to cast the [Charm Person](https://bg3.wiki/wiki/Charm_Person) spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Ring of Beguiling is an inaccessible rare [Ring](../other/rings.md) that allows the wearer to cast the [Charm Person](../../spells/level-1/charm-person.md) spell once per [Long Rest](../../core-rules/resting.md).
 
 Whispers in the Deep Speech of the Underdark insinuate themselves into the mind of whoever so much as brushes against the burnished metal of this ring
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -38,4 +38,4 @@ Whispers in the Deep Speech of the Underdark insinuate themselves into the mind 
 
 The wearer of this item gains:
 
-- **[Charm Person](https://bg3.wiki/wiki/Charm_Person) (Action + Level 1 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Charm Person](../../spells/level-1/charm-person.md) (Action + Level 1 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)

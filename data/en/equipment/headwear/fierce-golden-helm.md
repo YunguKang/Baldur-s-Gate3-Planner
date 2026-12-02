@@ -17,14 +17,14 @@ uids:
 
 # Fierce Golden Helm
 
-A **Fierce Golden Helm** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Fierce Golden Helm** is a common [Helmet](../other/headwear.md).
 
 Aureate twists in the metal give a sheen like polluted sunlight.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -34,9 +34,9 @@ Aureate twists in the metal give a sheen like polluted sunlight.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Oubliette](https://bg3.wiki/wiki/Oubliette) X: 678 Y: -68: On a table/shelf in the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue)
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -370 Y: -1674: On top of a rack inside the Armoury
+- [Oubliette](../../locations/oubliette.md) X: 678 Y: -68: On a table/shelf in the [Morgue](../../locations/mind-flayer-colony.md)
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -370 Y: -1674: On top of a rack inside the Armoury

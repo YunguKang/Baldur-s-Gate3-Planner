@@ -23,7 +23,7 @@ A finely crafted silver locket, engraved with the words 'For Papa.'
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 20 gp

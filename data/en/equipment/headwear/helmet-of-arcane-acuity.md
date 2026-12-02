@@ -21,14 +21,14 @@ uids:
 
 # Helmet of Arcane Acuity
 
-The Helmet of Arcane Acuity is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) that imparts [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity_(condition)) upon the wearer when they deal damage with a weapon attack.
+The Helmet of Arcane Acuity is an uncommon [Helmet](../other/headwear.md) that imparts [Arcane Acuity](../../conditions/arcane-acuity.md) upon the wearer when they deal damage with a weapon attack.
 
 Subtle magics are woven into the helmet's leather panes - for a powerful offence is sometimes still the best defence.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp
@@ -38,26 +38,26 @@ Subtle magics are woven into the helmet's leather panes - for a powerful offence
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Battle Acuity](https://bg3.wiki/wiki/Battle_Acuity)**: Whenever you deal damage with a weapon attack, you gain [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity_(condition)) for 2 turns.
+- **[Battle Acuity](../../features/passive/battle-acuity.md)**: Whenever you deal damage with a weapon attack, you gain [Arcane Acuity](../../conditions/arcane-acuity.md) for 2 turns.
 
 ## Where to find
 
-- [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) X: 107 Y: -758: in a locked and trapped [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) in a secret basement area
+- [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) X: 107 Y: -758: in a locked and trapped [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) in a secret basement area
 
 ## Notes
 
-- The chest can be opened with a DC 14 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), and can be perceived as trapped with a DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check), then disarmed with a DC 21 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check). If lockpicked before disarming, the trap triggers a level 4 [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) with a save DC of 15 to negate it.
+- The chest can be opened with a DC 14 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md), and can be perceived as trapped with a DC 15 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md), then disarmed with a DC 21 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md). If lockpicked before disarming, the trap triggers a level 4 [Guiding Bolt](../../spells/level-1/guiding-bolt.md) with a save DC of 15 to negate it.
 - The basement is accessed through a trapdoor in the Mason's Guild, and the secret area can be opened by lockpicking or using the [Tower-Shaped Key](https://bg3.wiki/wiki/Tower-Shaped_Key) on the *Keyholed Herald*.
-- This helmet pairs well with the (bugged) passive [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder).
+- This helmet pairs well with the (bugged) passive [Mortal Reminder](../../features/passive/mortal-reminder.md).
 
-*Notes included from [Battle Acuity](https://bg3.wiki/wiki/Battle_Acuity):*
+*Notes included from [Battle Acuity](../../features/passive/battle-acuity.md):*
 
 - Although not explicitly stated in the description, Battle Acuity triggers upon dealing weapon damage to objects as well as creatures.
 
 ## Bugs
 
-*Bugs included from [Battle Acuity](https://bg3.wiki/wiki/Battle_Acuity):*
+*Bugs included from [Battle Acuity](../../features/passive/battle-acuity.md):*
 
-- Battle Acuity triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and the various [Smite](https://bg3.wiki/wiki/Smite) spells.
+- Battle Acuity triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](../../spells/level-0/booming-blade.md) and the various [Smite](../../spells/other/smite.md) spells.

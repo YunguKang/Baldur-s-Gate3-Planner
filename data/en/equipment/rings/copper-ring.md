@@ -19,13 +19,13 @@ uids:
 
 # Copper Ring
 
-**Copper Ring** is a common [Ring](https://bg3.wiki/wiki/Ring) that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Copper Ring** is a common [Ring](../other/rings.md) that can be sold for [Gold](../../items/other/gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 Inlaid with semi precious stones, this ring looks expensive - at first glance.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -37,13 +37,13 @@ Inlaid with semi precious stones, this ring looks expensive - at first glance.
 
 # Variant
 
-**Copper Ring** is a common [Ring](https://bg3.wiki/wiki/Ring) that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Copper Ring** is a common [Ring](../other/rings.md) that can be sold for [Gold](../../items/other/gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 Inlaid with semi precious stones, this ring looks expensive - at first glance.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp

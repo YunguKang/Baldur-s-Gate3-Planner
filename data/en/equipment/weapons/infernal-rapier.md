@@ -39,20 +39,20 @@ properties:
 
 # Infernal Rapier
 
-The Infernal Rapier is a very rare +2 [rapier](https://bg3.wiki/wiki/Rapiers) and a possible reward for following [Wyll's](https://bg3.wiki/wiki/Wyll) companion quest. It raises the wielder's Spell Save DC and, unlike other rapiers, uses their [Spellcasting Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll) instead of Strength or Dexterity.
+The Infernal Rapier is a very rare +2 [rapier](../other/rapiers.md) and a possible reward for following [Wyll's](../../creatures/wyll.md) companion quest. It raises the wielder's Spell Save DC and, unlike other rapiers, uses their [Spellcasting Modifier](../../spells/spells.md) for [Attack Rolls](../../core-rules/attacks.md) and [Damage Rolls](../../core-rules/damage.md) instead of Strength or Dexterity.
 
 Imagine the soul as a blade. A good one, carefully looked after. A bad one suited for rusting in the rain. Flame-chewed and narrow, this blade is Wyll's soul summarised in steel.
 
 ## Properties
 
-- **Damage**: 1d8 + 2 (3~10) + [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 2 (3~10) + [spellcasting modifier](../../spells/spells.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Rapiers](https://bg3.wiki/wiki/Rapiers)
+  - [Rapiers](../other/rapiers.md)
   - Rarity: Very rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 960 gp
@@ -62,37 +62,37 @@ Imagine the soul as a blade. A good one, carefully looked after. A bad one suite
 
 **The holder of this item gains:**
 
-- **[Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion) (Action)**: Cast as a level 6 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Planar Ally: Cambion](../../spells/level-6/planar-ally-cambion.md) (Action)**: Cast as a level 6 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
-- **[Melee Caster](https://bg3.wiki/wiki/Melee_Caster)**: Instead of its Dexterity [Modifier](https://bg3.wiki/wiki/Ability_score_modifier), the affected entity add its [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- **[Melee Caster](../../features/passive/melee-caster.md)**: Instead of its Dexterity [Modifier](../../core-rules/abilities.md), the affected entity add its [Spellcasting Ability Modifier](../../spells/spells.md) to [Attack Rolls](../../core-rules/attacks.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 676 Y: 39: Possibly rewarded by [Mizora](https://bg3.wiki/wiki/Mizora) to [Wyll](https://bg3.wiki/wiki/Wyll) if freed during his companion quest, [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 676 Y: 39: Possibly rewarded by [Mizora](../../creatures/mizora.md) to [Wyll](../../creatures/wyll.md) if freed during his companion quest, [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
 
 ## Notes
 
-- The party must bring Wyll along when entering the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre), free Mizora, then pass a DC 14 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) check to convince her to give a reward.
-- The summoned [Cambion](https://bg3.wiki/wiki/Cambion_(Planar_Ally)) from [Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion) is immediately dismissed if the Infernal Rapier is unequipped.
+- The party must bring Wyll along when entering the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre), free Mizora, then pass a DC 14 [Persuasion](../../core-rules/skills/persuasion.md) [Check](../../core-rules/abilities.md) check to convince her to give a reward.
+- The summoned [Cambion](https://bg3.wiki/wiki/Cambion_(Planar_Ally)) from [Planar Ally: Cambion](../../spells/level-6/planar-ally-cambion.md) is immediately dismissed if the Infernal Rapier is unequipped.
 
-*Notes included from [Melee Caster](https://bg3.wiki/wiki/Melee_Caster):*
+*Notes included from [Melee Caster](../../features/passive/melee-caster.md):*
 
 - Melee Caster does not benefit other equipped weapons.
 - The spellcaster's ability modifier applies to both attack *and* damage rolls made with the weapon.
-- Like [Shillelagh](https://bg3.wiki/wiki/Shillelagh), the character's highest available spellcasting ability is used, rather than their most recent or default spellcasting ability.
+- Like [Shillelagh](../../spells/level-0/shillelagh.md), the character's highest available spellcasting ability is used, rather than their most recent or default spellcasting ability.
 
 ## Bugs
 
-- Despite not stating such anywhere, and unlike most summons, the Cambion is automatically dismissed if the summoner is [Knocked Out](https://bg3.wiki/wiki/Knocked_Out).
+- Despite not stating such anywhere, and unlike most summons, the Cambion is automatically dismissed if the summoner is [Knocked Out](../../conditions/knocked-out.md).

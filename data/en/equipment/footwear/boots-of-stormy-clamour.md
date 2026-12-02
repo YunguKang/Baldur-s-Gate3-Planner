@@ -23,13 +23,13 @@ uids:
 
 # Boots of Stormy Clamour
 
-Boots of Stormy Clamour are an uncommon pair of [Boots](https://bg3.wiki/wiki/Boots) that inflict the [Reverberation](https://bg3.wiki/wiki/Reverberation) condition on a creature when afflicting it with another [condition](https://bg3.wiki/wiki/Conditions).
+Boots of Stormy Clamour are an uncommon pair of [Boots](../other/footwear.md) that inflict the [Reverberation](../../conditions/reverberation.md) condition on a creature when afflicting it with another [condition](../../core-rules/conditions.md).
 
 Peals of thunder rumble at the back of your skull with every step taken in these boots.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp / 145 gpHHonour
@@ -39,21 +39,21 @@ Peals of thunder rumble at the back of your skull with every step taken in these
 
 The wearer of this item gains:
 
-- **[Arcane Echomalefaction](https://bg3.wiki/wiki/Arcane_Echomalefaction)**: When the wearer inflicts a condition upon a hostile creature, they also inflict 2 turns of [Reverberation](https://bg3.wiki/wiki/Reverberation_(condition)).*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Echomalefaction#Bugs)]*
+- **[Arcane Echomalefaction](../../features/passive/arcane-echomalefaction.md)**: When the wearer inflicts a condition upon a hostile creature, they also inflict 2 turns of [Reverberation](../../conditions/reverberation.md).*[[See: Bugs](../../features/passive/arcane-echomalefaction.md)]*
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 144 Y: 29: Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 
-*Notes included from [Arcane Echomalefaction](https://bg3.wiki/wiki/Arcane_Echomalefaction):*
+*Notes included from [Arcane Echomalefaction](../../features/passive/arcane-echomalefaction.md):*
 
-- Arcane Echomalefaction triggers only once for any action or effect which inflicts a condition and affects only one target per trigger. If an action applies a condition to multiple targets simultaneously or sequentially (such as the persistent [Blinded](https://bg3.wiki/wiki/Blinded_(condition)) aura from [Lathander's Light](https://bg3.wiki/wiki/Lathander%27s_Light_(condition))), the effect triggers only on the first target to receive the condition, even if additional targets become affected later in the turn.
-- Applying [Reverberation](https://bg3.wiki/wiki/Reverberation_(condition)) does not trigger this passive.
+- Arcane Echomalefaction triggers only once for any action or effect which inflicts a condition and affects only one target per trigger. If an action applies a condition to multiple targets simultaneously or sequentially (such as the persistent [Blinded](../../conditions/blinded.md) aura from [Lathander's Light](https://bg3.wiki/wiki/Lathander's_Light_(condition))), the effect triggers only on the first target to receive the condition, even if additional targets become affected later in the turn.
+- Applying [Reverberation](../../conditions/reverberation.md) does not trigger this passive.
 
 ## Bugs
 
-*Bugs included from [Arcane Echomalefaction](https://bg3.wiki/wiki/Arcane_Echomalefaction):*
+*Bugs included from [Arcane Echomalefaction](../../features/passive/arcane-echomalefaction.md):*
 
-- Arcane Echomalefaction triggers under many circumstances where it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](https://bg3.wiki/wiki/Sanctuary) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+- Arcane Echomalefaction triggers under many circumstances where it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](../../spells/level-1/sanctuary.md) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](../../spells/level-2/see-invisibility.md).

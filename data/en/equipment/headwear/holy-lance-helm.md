@@ -20,14 +20,14 @@ uids:
 
 # Holy Lance Helm
 
-A Holy Lance Helm is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) that potentially deals radiant damage to creatures that attack the wearer.
+A Holy Lance Helm is an uncommon [Helmet](../other/headwear.md) that potentially deals radiant damage to creatures that attack the wearer.
 
 Brief halos of divine light wrap your head when you don and doff this helmet.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 1 kg (2 lb)
 - Price: 115 gp
@@ -37,10 +37,10 @@ Brief halos of divine light wrap your head when you don and doff this helmet.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Smite the Graceless](https://bg3.wiki/wiki/Smite_the_Graceless)**: Creatures who miss their [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the wearer must make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- **[Smite the Graceless](../../features/passive/smite-the-graceless.md)**: Creatures who miss their [Attack Rolls](../../core-rules/attacks.md) against the wearer must make a [DC](../../core-rules/dice-rolls.md) 14 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Where to find
 
-- [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) X: 120 Y: 35: In a painted chest, accessible from the top level
+- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 120 Y: 35: In a painted chest, accessible from the top level

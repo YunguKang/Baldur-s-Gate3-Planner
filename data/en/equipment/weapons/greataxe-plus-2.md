@@ -35,19 +35,19 @@ properties:
 
 # Greataxe +2
 
-Greataxe +2 is a rare, moderately enchanted (+2) [Greataxe](https://bg3.wiki/wiki/Greataxes).
+Greataxe +2 is a rare, moderately enchanted (+2) [Greataxe](../other/greataxes.md).
 
 This heavy axe emits a barely audible hum when swung.
 
 ## Properties
 
-- **Damage**: 1d12 + 2 (3~14) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d12 + 2 (3~14) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Greataxes](https://bg3.wiki/wiki/Greataxes)
+  - [Greataxes](../other/greataxes.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 3.15 kg (6.3 lb)
   - Price: 190 gp
@@ -55,14 +55,14 @@ This heavy axe emits a barely audible hum when swung.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Prepare](https://bg3.wiki/wiki/Prepare) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prepare](../../features/actions/prepare.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md) to deal an additional Strength modifier [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- In the [Counting House Safe nº2](https://bg3.wiki/wiki/The_Counting_House#Safes) in [The Counting House](https://bg3.wiki/wiki/The_Counting_House) at X: -962 Y: 764
+- In the [Counting House Safe nº2](../../locations/the-counting-house.md) in [The Counting House](../../locations/the-counting-house.md) at X: -962 Y: 764

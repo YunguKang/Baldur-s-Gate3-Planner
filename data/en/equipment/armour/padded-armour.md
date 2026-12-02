@@ -28,7 +28,7 @@ uids:
 
 # Padded Armour
 
-**Padded Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour). It is the starter armour for [Warlocks](../../classes/warlock.md).
+**Padded Armour** is a common [Light Armour](armour.md). It is the starter armour for [Warlocks](../../classes/warlock.md).
 
 A standard gambeson of quilted cloth. Good for catching blows, but almost unbearably sweaty.
 
@@ -38,8 +38,8 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 3.6 kg (7.2 lb)
 - Price: 30 gp
@@ -48,11 +48,11 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting armour for [Warlocks](../../classes/warlock.md)
+- [Nautiloid](../../locations/nautiloid.md): Starting armour for [Warlocks](../../classes/warlock.md)
 
 # Variant
 
-**Padded Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour) unique to [Astarion](../../creatures/astarion.md).
+**Padded Armour** is a common [Light Armour](armour.md) unique to [Astarion](../../creatures/astarion.md).
 
 Despite the careful stitches, the gold embroidery on this padded doublet is slowly unraveling.
 
@@ -62,8 +62,8 @@ Despite the careful stitches, the gold embroidery on this padded doublet is slow
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 3.6 kg (7.2 lb)
 - Price: 30 gp
@@ -78,7 +78,7 @@ Despite the careful stitches, the gold embroidery on this padded doublet is slow
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Padded Armour** is a common [Light Armour](https://bg3.wiki/wiki/Light_Armour).
+**Padded Armour** is a common [Light Armour](armour.md).
 
 A standard gambeson of quilted cloth. Good for catching blows, but almost unbearably sweaty.
 
@@ -88,8 +88,8 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 [Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 3.6 kg (7.2 lb)
 - Price: 30 gp
@@ -97,4 +97,4 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 ## Notes
 
-- [The Blade's Padded Armour](https://bg3.wiki/wiki/The_Blade's_Padded_Armour), [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing) worn by [Wyll](https://bg3.wiki/wiki/Wyll) in certain endings, uses the same icon and a similar model.
+- [The Blade's Padded Armour](https://bg3.wiki/wiki/The_Blade's_Padded_Armour), [Camp Clothing](../other/camp-clothing.md) worn by [Wyll](../../creatures/wyll.md) in certain endings, uses the same icon and a similar model.

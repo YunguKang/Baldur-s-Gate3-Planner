@@ -23,7 +23,7 @@ uids:
 
 # Chain Mail +1
 
-Chain Mail +1 is an uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces Slashing damage.
+Chain Mail +1 is an uncommon [Heavy Armour](armour.md) that reduces Slashing damage.
 
 Fine fabric obscures the bulk of this chain mail, allowing its wearer to mix in polite society while protecting them from unexpected assailants.
 
@@ -31,10 +31,10 @@ Fine fabric obscures the bulk of this chain mail, allowing its wearer to mix in 
 
 17
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 18 kg (36 lb)
@@ -47,9 +47,9 @@ Fine fabric obscures the bulk of this chain mail, allowing its wearer to mix in 
 
 The wearer of this item gains:
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))**: You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-1.md)**: You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 

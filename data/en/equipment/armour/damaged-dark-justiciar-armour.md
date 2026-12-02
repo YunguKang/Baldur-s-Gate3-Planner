@@ -20,18 +20,18 @@ uids:
 
 # Damaged Dark Justiciar Armour
 
-A Medium Armour that is the degraded version of [Dark Justiciar Mail](https://bg3.wiki/wiki/Dark_Justiciar_Mail). It is part of the [Dark Justiciar Set](https://bg3.wiki/wiki/Dark_Justiciar_Set).
+A Medium Armour that is the degraded version of [Dark Justiciar Mail](dark-justiciar-mail.md). It is part of the [Dark Justiciar Set](../sets/dark-justiciar-set.md).
 
-Though time has tarnished this armour's metal and cracked its leather, the black sheen of [Shar's](https://bg3.wiki/wiki/Shar) symbol shines eternal from its chestpiece.
+Though time has tarnished this armour's metal and cracked its leather, the black sheen of [Shar's](../../creatures/shar.md) symbol shines eternal from its chestpiece.
 
 ## Properties
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 9 kg (18 lb)
 - Price: 50 gp
@@ -39,4 +39,4 @@ Though time has tarnished this armour's metal and cracked its leather, the black
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -657 Y: 425: On a pair of skeletons past the [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9)
+- [Grymforge](../../locations/grymforge.md) X: -657 Y: 425: On a pair of skeletons past the [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9)

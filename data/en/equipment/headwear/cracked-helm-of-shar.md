@@ -19,14 +19,14 @@ uids:
 
 # Cracked Helm of Shar
 
-**Cracked Helm of Shar** is a common [Helmet](https://bg3.wiki/wiki/Headwear) that improves the wearer's Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+**Cracked Helm of Shar** is a common [Helmet](../other/headwear.md) that improves the wearer's Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 Battered by age and use, this once-fine helmet feels like a ghost of a bygone time.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -36,8 +36,8 @@ Battered by age and use, this once-fine helmet feels like a ghost of a bygone ti
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- Near a ritual circle in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -707 Y: -724
+- Near a ritual circle in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -707 Y: -724

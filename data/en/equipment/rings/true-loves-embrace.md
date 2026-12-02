@@ -19,13 +19,13 @@ uids:
 
 # True Love's Embrace
 
-True Love's Embrace is one of a matching pair of [Rings](https://bg3.wiki/wiki/Rings) that lets the wearer cast [Warding Bond](https://bg3.wiki/wiki/Warding_Bond).
+True Love's Embrace is one of a matching pair of [Rings](../other/rings.md) that lets the wearer cast [Warding Bond](../../spells/level-2/warding-bond.md).
 
 The scholar of love, Joel Firris Baldidims, writes that the next time he reads about a woman compared to a flower (or any feature of geography for that matter) he's going to start knocking on poets' doors with a sledgehammer.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -35,7 +35,7 @@ The scholar of love, Joel Firris Baldidims, writes that the next time he reads a
 
 The wearer of this item gains:
 
-- **[Intimate Embrace](https://bg3.wiki/wiki/Intimate_Embrace)**: One of a magical pair of rings, this allows the wearer to cast [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) on a creature wearing the [matching ring](https://bg3.wiki/wiki/True_Love%27s_Caress).
+- **[Intimate Embrace](../../features/passive/intimate-embrace.md)**: One of a magical pair of rings, this allows the wearer to cast [Warding Bond](../../spells/level-2/warding-bond.md) once per [Long Rest](../../core-rules/resting.md) on a creature wearing the [matching ring](true-loves-caress.md).
 
 ## Where to find
 
@@ -43,9 +43,9 @@ The wearer of this item gains:
 
 ## Notes
 
-- The matching ring, [True Love's Caress](https://bg3.wiki/wiki/True_Love%27s_Caress), is on a skeleton leaning up against a large tree in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: -147 Y: 43.
-- This ring is found on the same corpse as [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband%27s_Diary), which describes a newlywed man who is taken to the House of Healing after suffering from a myriad of mysterious injuries. The husband describes how, prior to receiving these injuries, his wife went to battle against an entire troop of Harpers and defeated them without getting a single scratch.
+- The matching ring, [True Love's Caress](true-loves-caress.md), is on a skeleton leaning up against a large tree in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) at X: -147 Y: 43.
+- This ring is found on the same corpse as [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary), which describes a newlywed man who is taken to the House of Healing after suffering from a myriad of mysterious injuries. The husband describes how, prior to receiving these injuries, his wife went to battle against an entire troop of Harpers and defeated them without getting a single scratch.
 - See also:
-  - [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband%27s_Diary)
-  - [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife%27s_Diary)
-- After casting [Warding Bond](https://bg3.wiki/wiki/Warding_Bond), the condition persists even if both party members unequip their rings. It lasts until death or a Long Rest.
+  - [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary)
+  - [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife's_Diary)
+- After casting [Warding Bond](../../spells/level-2/warding-bond.md), the condition persists even if both party members unequip their rings. It lasts until death or a Long Rest.

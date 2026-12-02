@@ -20,13 +20,13 @@ uids:
 
 # Circle of Bones
 
-Circle of Bones is a rare [Circlet](https://bg3.wiki/wiki/Headwear) that grants all nearby allied undead Resistance to physical damage, and the wearer can cast [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Circle of Bones is a rare [Circlet](../other/headwear.md) that grants all nearby allied undead Resistance to physical damage, and the wearer can cast [Animate Dead](../../spells/level-3/animate-dead.md) once per [Long Rest](../../core-rules/resting.md).
 
 A coldness clings to this macabre circlet, like the chill of a grave.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -36,27 +36,27 @@ A coldness clings to this macabre circlet, like the chill of a grave.
 
 The wearer of this item gains:
 
-- **[Animate Dead](https://bg3.wiki/wiki/Animate_Dead) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Animate Dead](../../spells/level-3/animate-dead.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Undead Ward](https://bg3.wiki/wiki/Undead_Ward)**: Allied [undead](https://bg3.wiki/wiki/Undead) within 6 m (20 ft) are [Resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.*[[See: Bugs](https://bg3.wiki/wiki/Undead_Ward#Bugs)]*
+- **[Undead Ward](../../features/passive/undead-ward.md)**: Allied [undead](../../races/undead.md) within 6 m (20 ft) are [Resistant](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Slashing](../../core-rules/damage-types/slashing.md), and [Piercing](../../core-rules/damage-types/piercing.md) damage.*[[See: Bugs](../../features/passive/undead-ward.md)]*
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -845 Y: -793: Carried by [Balthazar](https://bg3.wiki/wiki/Balthazar), at his altar
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Carried by Balthazar, if he is later confronted near the [Nightsong](https://bg3.wiki/wiki/Aylin)
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 715 Y: -49: Carried by Balthazar, if he is allowed to abduct the Nightsong
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -845 Y: -793: Carried by [Balthazar](../../creatures/balthazar.md), at his altar
+- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Carried by Balthazar, if he is later confronted near the [Nightsong](../../creatures/aylin.md)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 715 Y: -49: Carried by Balthazar, if he is allowed to abduct the Nightsong
 
 ## Notes
 
-*Notes included from [Undead Ward](https://bg3.wiki/wiki/Undead_Ward):*
+*Notes included from [Undead Ward](../../features/passive/undead-ward.md):*
 
-- The Undead Ward feature does not apply to [Astarion](https://bg3.wiki/wiki/Astarion) but does apply to another [vampire](https://bg3.wiki/wiki/Vampire) if one is in the party, even though they do not have the [Undead](https://bg3.wiki/wiki/Undead) tag.
+- The Undead Ward feature does not apply to [Astarion](../../creatures/astarion.md) but does apply to another [vampire](../../races/vampire.md) if one is in the party, even though they do not have the [Undead](../../races/undead.md) tag.
 
 ## Bugs
 
 - Summoning a zombie via this item's version of Animate Dead incorrectly summons a Newborn Zombie, which begins decaying, instead of the normal [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)).
 
-*Bugs included from [Undead Ward](https://bg3.wiki/wiki/Undead_Ward):*
+*Bugs included from [Undead Ward](../../features/passive/undead-ward.md):*
 
-- Though it is not stated in the tooltip, Undead Ward applies to summoned [fiends](https://bg3.wiki/wiki/Fiend), such as [Shovel](https://bg3.wiki/wiki/Shovel_(familiar)), [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally)), and [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp).
+- Though it is not stated in the tooltip, Undead Ward applies to summoned [fiends](../../races/fiend.md), such as [Shovel](../../creatures/shovel-familiar.md), [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally)), and [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp).
 - Though Undead Ward states it has a radius of 6 m (20 ft), it actually has a radius of 9 m (30 ft).

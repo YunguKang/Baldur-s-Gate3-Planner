@@ -26,7 +26,7 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 5 gp

@@ -27,13 +27,13 @@ uids:
 
 # Garnet Ring
 
-A **Garnet Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Garnet Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 The garnet at the centerpiece of this ring is like an unblinking, malevolent eye.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -45,13 +45,13 @@ The garnet at the centerpiece of this ring is like an unblinking, malevolent eye
 
 # Variant
 
-A **Garnet Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Garnet Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 The garnet at the centrepiece of this ring is like an unblinking, malevolent eye.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -63,13 +63,13 @@ The garnet at the centrepiece of this ring is like an unblinking, malevolent eye
 
 # Variant
 
-A **Garnet Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Garnet Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 When the light catches, this ring shines like a smouldering flame.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -81,13 +81,13 @@ When the light catches, this ring shines like a smouldering flame.
 
 # Variant
 
-A **Garnet Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Garnet Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 When the light catches, this ring shines like a smouldering flame.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -99,13 +99,13 @@ When the light catches, this ring shines like a smouldering flame.
 
 # Variant
 
-A **Garnet Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Garnet Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 The garnet embedded in this tarnished ring has been lovingly polished - the band worn thin from use.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -117,13 +117,13 @@ The garnet embedded in this tarnished ring has been lovingly polished - the band
 
 # Variant
 
-A **Garnet Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for barter or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Garnet Ring** is a common type of [Ring](../other/rings.md). Primarily of use for barter or sale to [Traders](../../core-rules/traders.md).
 
 The garnet embedded in this tarnished ring has been lovingly polished - the band worn thin from use.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

@@ -37,18 +37,18 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Light Crossbow of Speed is a rare [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbows).
+Light Crossbow of Speed is a rare [Light Crossbow](../other/light-crossbows.md).
 
 Bolts slot into this crossbow with wonderful ease, as if eager to nestle against the stock, soon to fly.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+  - [Light Crossbows](../other/light-crossbows.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 18 m (60 ft)
   - Weight: 2.25 kg (4.5 lb)
   - Price: 190 gp
@@ -56,15 +56,15 @@ Bolts slot into this crossbow with wonderful ease, as if eager to nestle against
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Blink-of-an-eye Bolt](https://bg3.wiki/wiki/Blink-of-an-eye_Bolt) (Bonus Action)**: Make a ranged attack with your equipped weapon.
+- **[Blink-of-an-eye Bolt](../../features/actions/blink-of-an-eye-bolt.md) (Bonus Action)**: Make a ranged attack with your equipped weapon.
 
 ## Notes
 

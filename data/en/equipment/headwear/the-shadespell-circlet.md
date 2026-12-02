@@ -21,13 +21,13 @@ uids:
 
 # The Shadespell Circlet
 
-The Shadespell Circlet is an uncommon [Helmet](https://bg3.wiki/wiki/Headwear) that grants a bonus to Spell Save DC when the wearer is obscured in shadow.
+The Shadespell Circlet is an uncommon [Helmet](../other/headwear.md) that grants a bonus to Spell Save DC when the wearer is obscured in shadow.
 
 One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Flanked by her court, Duerra shook her head at her children. Had they really believed they could leave her?
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Uncommon / RareHHonour
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp / 310 gpHHonour
@@ -37,11 +37,11 @@ One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellio
 
 The wearer of this item gains:
 
-- **[Shadespell](https://bg3.wiki/wiki/Shadespell)**: While the wearer is [obscured](https://bg3.wiki/wiki/Obscured) in shadow, their spells gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC), making them more likely to succeed.
+- **[Shadespell](../../features/passive/shadespell.md)**: While the wearer is [obscured](../../core-rules/obscurity.md) in shadow, their spells gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md), making them more likely to succeed.
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 144 Y: 29: Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 

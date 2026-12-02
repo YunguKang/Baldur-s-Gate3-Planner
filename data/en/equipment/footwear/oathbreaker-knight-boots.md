@@ -24,14 +24,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Oathbreaker Knight Boots** are a common medium-armour footwear that grants the wearer [Athletics](https://bg3.wiki/wiki/Athletics) +1
+**Oathbreaker Knight Boots** are a common medium-armour footwear that grants the wearer [Athletics](../../core-rules/skills/athletics.md) +1
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 30 gp
@@ -41,8 +41,8 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Notes
 
-- This pair of boots is visually similar to the armor worn by [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight), but it is both visually different and does not appear in the Oathbreaker's equipment entry.
+- This pair of boots is visually similar to the armor worn by [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), but it is both visually different and does not appear in the Oathbreaker's equipment entry.

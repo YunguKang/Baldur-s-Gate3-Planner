@@ -17,14 +17,14 @@ uids:
 
 # Angelic Plume Helmet
 
-An Angelic Plume Helmet is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+An Angelic Plume Helmet is a common [Helmet](../other/headwear.md).
 
 Fanned out in two angelic-broad wings.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Common
 - Weight:.5 kg (1 lb)
 - Price: 25 gp
@@ -34,8 +34,8 @@ Fanned out in two angelic-broad wings.
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: On a shelf in the Infiltration Training room
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room

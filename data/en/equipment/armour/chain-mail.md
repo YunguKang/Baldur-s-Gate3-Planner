@@ -28,8 +28,8 @@ The tight weave of chains in this armour chimes like wind through leaves.
 
 [Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Common
 - Weight: 18 kg (36 lb)
 - Price: 130 gp
@@ -43,4 +43,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 272 Y: -31: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in [Act One](../../unsorted/act-one.md)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) in [Act One](../../unsorted/act-one.md)

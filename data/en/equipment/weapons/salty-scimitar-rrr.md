@@ -39,21 +39,21 @@ properties:
 
 # Salty Scimitar(rrr)
 
-Salty Scimitar(rrr) is a rare +2 [Scimitar](https://bg3.wiki/wiki/Scimitar) that allows the wielder to cast [Command](https://bg3.wiki/wiki/Command) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Salty Scimitar(rrr) is a rare +2 [Scimitar](scimitar.md) that allows the wielder to cast [Command](../../spells/level-1/command.md) once per [Long Rest](../../core-rules/resting.md).
 
 Shiver me timbers, this be a devilishly nasty blade.
 
 ## Properties
 
-- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 + 2 (3~8) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Rare
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 190 gp
@@ -63,20 +63,20 @@ Shiver me timbers, this be a devilishly nasty blade.
 
 **The holder of this item gains:**
 
-- **[Command](https://bg3.wiki/wiki/Command) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Command](../../spells/level-1/command.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) X: -2339 Y: -127: Carried by the real [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly) in the basement
+- [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) X: -2339 Y: -127: Carried by the real [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly) in the basement
 
 ## Bugs
 
-- The tooltip for the [Command](https://bg3.wiki/wiki/Command) spell granted by this weapon erroneously claims that it requires [concentration](https://bg3.wiki/wiki/Concentration).
+- The tooltip for the [Command](../../spells/level-1/command.md) spell granted by this weapon erroneously claims that it requires [concentration](../../core-rules/concentration.md).

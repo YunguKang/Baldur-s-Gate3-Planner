@@ -18,7 +18,7 @@ uids:
 
 # Cloak of Protection
 
-Cloak of Protection is an uncommon [Cloak](https://bg3.wiki/wiki/Cloaks) which grants the wearer +1 [Armour Class](https://bg3.wiki/wiki/Armour_Class) and +1 to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)
+Cloak of Protection is an uncommon [Cloak](cloaks.md) which grants the wearer +1 [Armour Class](../../core-rules/armour-class.md) and +1 to [Saving Throws](../../core-rules/saving-throws.md)
 
 Wizards [Otiluke](https://forgottenrealms.fandom.com/wiki/Otiluke) and [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby) may be renowned as dignified members of the Circle of Eight, but on one occasion, as younger men, Bigby bet Otiluke that he couldn't suck thirteen litres of vodka out of a protection cloak like this one.
 
@@ -26,7 +26,7 @@ Bigby won.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 200 gp / 310 gpHHonour
@@ -36,12 +36,12 @@ Bigby won.
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
-- [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Armour Class](../../core-rules/armour-class.md) +1
+- [Saving Throw](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
 
 ## Notes
 

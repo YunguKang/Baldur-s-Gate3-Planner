@@ -39,18 +39,18 @@ properties:
 
 # Gontr Mael
 
-Gontr Mael is a legendary +3 [Longbow](https://bg3.wiki/wiki/Longbows) that can possibly inflict [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)) on its target and grants the wielder the [Celestial Haste](https://bg3.wiki/wiki/Celestial_Haste) spell and [Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light) actions.
+Gontr Mael is a legendary +3 [Longbow](../other/longbows.md) that can possibly inflict [Guiding Bolt](../../conditions/guiding-bolt-condition.md) on its target and grants the wielder the [Celestial Haste](../../spells/level-3/celestial-haste.md) spell and [Bolt of Celestial Light](../../features/actions/bolt-of-celestial-light.md) actions.
 
 Gontr Mael blasted from the corpse of the Steelwatcher Titan: a bow formed from the boiling slag and weird whispering gyros inherent to the mechanical giant. It must have acted as the Titan's abdomen, exchanging muscle for immaculate steel.
 
 ## Properties
 
-- **Damage**: 1d8 + 3 (4~11) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 3 (4~11) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Longbows](https://bg3.wiki/wiki/Longbows)
+  - [Longbows](../other/longbows.md)
   - Rarity: Legendary
   - Enchantment: **+ 3**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
   - Price: 1000 gp
@@ -60,47 +60,47 @@ Gontr Mael blasted from the corpse of the Steelwatcher Titan: a bow formed from 
 
 **The holder of this item gains:**
 
-- **[Celestial Haste](https://bg3.wiki/wiki/Celestial_Haste) (Action)**: Gain [Hastened](https://bg3.wiki/wiki/Celestial_Haste_(Condition)). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Celestial Haste](../../spells/level-3/celestial-haste.md) (Action)**: Gain [Hastened](../../conditions/celestial-haste-condition.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Gontr Mael: Glowing](https://bg3.wiki/wiki/Gontr_Mael:_Glowing)**: This object shines with a glowing light in a radius of 6 m (20 ft). Toggle this to douse and rekindle the light.
+- **[Gontr Mael: Glowing](../../features/passive/gontr-mael-glowing.md)**: This object shines with a glowing light in a radius of 6 m (20 ft). Toggle this to douse and rekindle the light.
 
-- **[Promised Victory](https://bg3.wiki/wiki/Promised_Victory)**: On a hit, possibly inflict [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)) upon the target.
+- **[Promised Victory](../../features/passive/promised-victory.md)**: On a hit, possibly inflict [Guiding Bolt](../../conditions/guiding-bolt-condition.md) upon the target.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Ranged)](../../features/actions/brace-ranged.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hamstring Shot](../../features/actions/hamstring-shot.md) (Action)**: Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light) (Action)**: [Frighten](https://bg3.wiki/wiki/Frightened_(Condition)) your target with intimidating arrows. After attacking, ranged weapon attacks made by Gontr Mael deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Bolt of Celestial Light](../../features/actions/bolt-of-celestial-light.md) (Action)**: [Frighten](../../conditions/frightened.md) your target with intimidating arrows. After attacking, ranged weapon attacks made by Gontr Mael deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) X: -1952 Y: 206: Carried by the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) in the Control Centre
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -1952 Y: 206: Carried by the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) in the Control Centre
 
 ## Notes
 
-- Does not drop if the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) is killed by the [Atrophied](https://bg3.wiki/wiki/Atrophied) condition.
+- Does not drop if the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) is killed by the [Atrophied](../../conditions/atrophied.md) condition.
 
-*Notes included from [Promised Victory](https://bg3.wiki/wiki/Promised_Victory):*
+*Notes included from [Promised Victory](../../features/passive/promised-victory.md):*
 
 - Promised Victory only applies 1 turn of Guiding Bolt, differing from the spell which applies 2 turns; as such the condition is lost immediately when the wielder of Gontr Mael ends their turn.
-- [Arrows](https://bg3.wiki/wiki/Arrows) that have an area of effect can trigger Promised Victory on all creatures and objects within the area, spreading [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)) over multiple targets.
+- [Arrows](../../items/consumables/arrows.md) that have an area of effect can trigger Promised Victory on all creatures and objects within the area, spreading [Guiding Bolt](../../conditions/guiding-bolt-condition.md) over multiple targets.
 
-*Notes included from [Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light):*
+*Notes included from [Bolt of Celestial Light](../../features/actions/bolt-of-celestial-light.md):*
 
 - The 10 round buff is triggered regardless if the weapon action hits or misses.
 - This weapon action can still be used even if the wielder is not proficient with Longbows.
 
 ## Bugs
 
-*Bugs included from [Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light):*
+*Bugs included from [Bolt of Celestial Light](../../features/actions/bolt-of-celestial-light.md):*
 
 - This action does not use Superiority Dice at any time, contrary to the in-game tooltip stating "On Miss: Does not spend Superiority Dice."
-- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy).
+- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](../footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../headwear/diadem-of-arcane-synergy.md).

@@ -53,18 +53,18 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Trident of the Depths** is a common, highly enchanted (+3) variant of the [Tridents](https://bg3.wiki/wiki/Tridents) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Trident of the Depths** is a common, highly enchanted (+3) variant of the [Tridents](../other/tridents.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 ## Properties
 
-- **One-handed damage**: 1d6 + 3 (4~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Two-handed damage**: 1d8 + 3 (4~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Extra damage**: 1d6 (1~6) [Cold](https://bg3.wiki/wiki/Cold)
+- **One-handed damage**: 1d6 + 3 (4~9) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Two-handed damage**: 1d8 + 3 (4~11) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Extra damage**: 1d6 (1~6) [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [Tridents](https://bg3.wiki/wiki/Tridents)
+  - [Tridents](../other/tridents.md)
   - Rarity: Common
   - Enchantment: **+ 3**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Can't Dual Wield
   - Melee: 1.5 m (5 ft)
   - Weight: 1.6 kg (3.2 lb)
@@ -77,19 +77,19 @@ properties:
 
 This weapon also grants the following:
 
-- **[Hiemal Strike](https://bg3.wiki/wiki/Hiemal_Strike) (Action)**: Pierce a creature with your frost-rimed trident and [Chill](https://bg3.wiki/wiki/Chilled_(Condition)) it.
+- **[Hiemal Strike](../../features/actions/hiemal-strike.md) (Action)**: Pierce a creature with your frost-rimed trident and [Chill](https://bg3.wiki/wiki/Chilled_(Condition)) it.
 
 ## Where to find
 
-- Carried by [Water Myrmidons](https://bg3.wiki/wiki/Water_Myrmidon)
+- Carried by [Water Myrmidons](../../creatures/water-myrmidon.md)
 
 ## Notes
 
 - This item cannot be obtained without exploits, because Water Myrmidons are [Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed).
   - A previous exploit involving getting the myrmidon arrested has been patched out.
-- The version carried by NPC myrmidons (as opposed to a [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) or [Conjure Elemental: Water Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)) is not enchanted and does not deal extra Cold damage.
-- This item has a hidden `NoDualWield` property, which prevents it from being dual-wielded, even with the [Dual Wielder](https://bg3.wiki/wiki/Dual_Wielder) feat.
+- The version carried by NPC myrmidons (as opposed to a [Wild Shape: Water Myrmidon](../../features/actions/wild-shape-water-myrmidon.md) or [Conjure Elemental: Water Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)) is not enchanted and does not deal extra Cold damage.
+- This item has a hidden `NoDualWield` property, which prevents it from being dual-wielded, even with the [Dual Wielder](../../features/passive/dual-wielder.md) feat.
 
-*Notes included from [Hiemal Strike](https://bg3.wiki/wiki/Hiemal_Strike):*
+*Notes included from [Hiemal Strike](../../features/actions/hiemal-strike.md):*
 
 - This weapon action has no recharge time or other limitations and is strictly better than the myrmidon's standard attack.

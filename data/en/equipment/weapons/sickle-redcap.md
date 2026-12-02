@@ -35,20 +35,20 @@ properties:
 
 # Sickle (Redcap)
 
-**Sickle (Redcap)** is a mundane, nonmagical variant of the [Sickles](https://bg3.wiki/wiki/Sickles) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Sickle (Redcap)** is a mundane, nonmagical variant of the [Sickles](../other/sickles.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 A farming tool with a wicked edge, spilling blood and grain with equal ease.
 
 ## Properties
 
-- **Damage**: 2d4 (2~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 2d4 (2~8) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Sickles](https://bg3.wiki/wiki/Sickles)
+  - [Sickles](../other/sickles.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -56,14 +56,14 @@ A farming tool with a wicked edge, spilling blood and grain with equal ease.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by [Redcaps](https://bg3.wiki/wiki/Redcap)
+- Carried by [Redcaps](../../races/redcap.md)
 
 ## Bugs
 
-- This special variant of the [sickle](https://bg3.wiki/wiki/Sickle), dealing 2d4 damage rather than the regular 1d4, is *not* dropped as loot when a redcap is killed, since it's not meant to be available to players. However, it can be obtained by using [Command: Drop](https://bg3.wiki/wiki/Command) or a [disarming](https://bg3.wiki/wiki/Disarming) attack of some kind. Having extra damage, being a [simple weapon](https://bg3.wiki/wiki/Weapons), and being obtainable early in Act 1, makes this a decent early weapon for [monks](https://bg3.wiki/wiki/Monk).
+- This special variant of the [sickle](sickle.md), dealing 2d4 damage rather than the regular 1d4, is *not* dropped as loot when a redcap is killed, since it's not meant to be available to players. However, it can be obtained by using [Command: Drop](../../spells/level-1/command.md) or a [disarming](https://bg3.wiki/wiki/Disarming) attack of some kind. Having extra damage, being a [simple weapon](weapons.md), and being obtainable early in Act 1, makes this a decent early weapon for [monks](../../classes/monk.md).

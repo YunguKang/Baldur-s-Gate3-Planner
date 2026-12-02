@@ -25,7 +25,7 @@ properties:
 
 > See also: [Adamantine Shield (passive feature)](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature)).
 
-Adamantine Shield is a rare [Shield](https://bg3.wiki/wiki/Shields) that sends enemies [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) when they miss you with a melee attack.
+Adamantine Shield is a rare [Shield](../other/shields-equipment.md) that sends enemies [Reeling](../../conditions/reeling.md) when they miss you with a melee attack.
 
 The dull shine of the adamantine promises this shield could take a thousand beatings -- and still look as good as new.
 
@@ -33,10 +33,10 @@ The dull shine of the adamantine promises this shield could take a thousand beat
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -49,11 +49,11 @@ The dull shine of the adamantine promises this shield could take a thousand beat
 
 The wearer of this item gains:
 
-- Attackers cannot land [critical hits](https://bg3.wiki/wiki/Critical_hit) on the wearer.
+- Attackers cannot land [critical hits](../../core-rules/critical-hit.md) on the wearer.
 
-- **[Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature))**: When a melee attack misses you, the attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 2 turns.
+- **[Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature))**: When a melee attack misses you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns.
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
@@ -63,7 +63,7 @@ The wearer of this item gains:
 
 *Notes included from [Adamantine Shield (passive feature)](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature)):*
 
-- The [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) condition clears when the reeling creature makes any attack roll, regardless of target or success.
+- The [Reeling](../../conditions/reeling.md) condition clears when the reeling creature makes any attack roll, regardless of target or success.
 
 *Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
 

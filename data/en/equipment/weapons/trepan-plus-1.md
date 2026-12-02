@@ -40,20 +40,20 @@ properties:
 
 # Trepan (+1)
 
-[Trepan](https://bg3.wiki/wiki/Trepan) is an uncommon +1 [Shortsword](https://bg3.wiki/wiki/Shortswords) which grants the weapon action [Trephination](https://bg3.wiki/wiki/Trephination) to non player characters only.
+[Trepan](trepan.md) is an uncommon +1 [Shortsword](../other/shortswords.md) which grants the weapon action [Trephination](../../features/actions/trephination.md) to non player characters only.
 
 Though blood and age have rusted the mechanism, a good twist can still make the blades on this bloodletting device spin.
 
 ## Properties
 
-- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d6 + 1 (2~7) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 16 gp
@@ -61,17 +61,17 @@ Though blood and age have rusted the mechanism, a good twist can still make the 
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Trephination](https://bg3.wiki/wiki/Trephination) (Action)**: Make a burr hole into an enemy's skull and possibly knock them [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Trephination](../../features/actions/trephination.md) (Action)**: Make a burr hole into an enemy's skull and possibly knock them [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -79,7 +79,7 @@ This weapon also grants the following:
 
 ## Notes
 
-- Collecting one of each of the nurses' tools grants the inspiration [Right Tool for the Job](https://bg3.wiki/wiki/Criminal#Right_Tool_for_the_Job) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+- Collecting one of each of the nurses' tools grants the inspiration [Right Tool for the Job](../../backgrounds/criminal.md) to party members with the [Criminal](../../backgrounds/criminal.md) background.
 - When wielded by any nurse, this weapon deals an additional 1d6 Necrotic damage.
 
 ## Bugs

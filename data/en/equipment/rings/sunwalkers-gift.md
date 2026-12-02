@@ -21,13 +21,13 @@ properties:
 
 # Sunwalker's Gift
 
-Sunwalker's Gift is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants a creature darkvision.
+Sunwalker's Gift is an uncommon [Ring](../other/rings.md) that grants a creature darkvision.
 
 The ring's arcane jewel parts all but the darkest of shadows.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -40,14 +40,14 @@ The ring's arcane jewel parts all but the darkest of shadows.
 
 The wearer of this item gains:
 
-- **[Sunwalker's Gift](https://bg3.wiki/wiki/Sunwalker%27s_Gift_(passive_feature))**: The wearer can see in the dark up to 12 m (40 ft).
+- **[Sunwalker's Gift](../../features/passive/sunwalkers-gift-passive-feature.md)**: The wearer can see in the dark up to 12 m (40 ft).
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
 
 ## Bugs
 
-*Bugs included from [Sunwalker's Gift (passive feature)](https://bg3.wiki/wiki/Sunwalker%27s_Gift_(passive_feature)):*
+*Bugs included from [Sunwalker's Gift (passive feature)](../../features/passive/sunwalkers-gift-passive-feature.md):*
 
-- Sunwalker's Gift does not provide the cone of light that is otherwise granted by the Darkvision effect from a different source, such as the [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell)) spell, the [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision), or the [Darkvision](https://bg3.wiki/wiki/Darkvision) racial passive.
+- Sunwalker's Gift does not provide the cone of light that is otherwise granted by the Darkvision effect from a different source, such as the [Darkvision](../../spells/level-2/darkvision-spell.md) spell, the [Elixir of Darkvision](../../items/consumables/elixir-of-darkvision.md), or the [Darkvision](../../features/passive/darkvision.md) racial passive.

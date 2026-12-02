@@ -22,54 +22,54 @@ properties:
 
 # Pikes
 
-- [Weapons](https://bg3.wiki/wiki/Weapons)
+- [Weapons](../weapons/weapons.md)
 - Lists of weapons by category
-- • [Simple](https://bg3.wiki/wiki/List_of_simple_weapons)<br>• [Martial](https://bg3.wiki/wiki/List_of_martial_weapons)
+- • [Simple](../../lists/list-of-simple-weapons.md)<br>• [Martial](../../lists/list-of-martial-weapons.md)
 - Lists of weapons by range
-- • [Melee](https://bg3.wiki/wiki/List_of_melee_weapons)<br>• [Ranged](https://bg3.wiki/wiki/List_of_ranged_weapons)
+- • [Melee](../../lists/list-of-melee-weapons.md)<br>• [Ranged](../../lists/list-of-ranged-weapons.md)
 - Lists of weapons by type
-- • [Battleaxes](https://bg3.wiki/wiki/Battleaxes)<br>• [Clubs](https://bg3.wiki/wiki/Clubs)<br>• [Daggers](https://bg3.wiki/wiki/Daggers)<br>• [Darts](https://bg3.wiki/wiki/Darts)<br>• [Flails](https://bg3.wiki/wiki/Flails)<br>• [Glaives](https://bg3.wiki/wiki/Glaives)<br>• [Greataxes](https://bg3.wiki/wiki/Greataxes)<br>• [Greatclubs](https://bg3.wiki/wiki/Greatclubs)<br>• [Greatswords](https://bg3.wiki/wiki/Greatswords)<br>• [Halberds](https://bg3.wiki/wiki/Halberds)<br>• [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)<br>• [Handaxes](https://bg3.wiki/wiki/Handaxes)<br>• [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)<br>• [Javelins](https://bg3.wiki/wiki/Javelins)<br>• [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)<br>• [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)<br>• [Longbows](https://bg3.wiki/wiki/Longbows)<br>• [Longswords](https://bg3.wiki/wiki/Longswords)<br>• [Maces](https://bg3.wiki/wiki/Maces)<br>• [Mauls](https://bg3.wiki/wiki/Mauls)<br>• [Morningstars](https://bg3.wiki/wiki/Morningstars)<br>• Pikes<br>• [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)<br>• [Rapiers](https://bg3.wiki/wiki/Rapiers)<br>• [Scimitars](https://bg3.wiki/wiki/Scimitars)<br>• [Shortbows](https://bg3.wiki/wiki/Shortbows)<br>• [Shortswords](https://bg3.wiki/wiki/Shortswords)<br>• [Sickles](https://bg3.wiki/wiki/Sickles)<br>• [Slings](https://bg3.wiki/wiki/Slings)<br>• [Spears](https://bg3.wiki/wiki/Spears)<br>• [Tridents](https://bg3.wiki/wiki/Tridents)<br>• [War Picks](https://bg3.wiki/wiki/War_Picks)<br>• [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- • [Battleaxes](battleaxes.md)<br>• [Clubs](clubs.md)<br>• [Daggers](daggers.md)<br>• [Darts](darts.md)<br>• [Flails](flails.md)<br>• [Glaives](glaives.md)<br>• [Greataxes](greataxes.md)<br>• [Greatclubs](greatclubs.md)<br>• [Greatswords](greatswords.md)<br>• [Halberds](halberds.md)<br>• [Hand Crossbows](hand-crossbows.md)<br>• [Handaxes](handaxes.md)<br>• [Heavy Crossbows](heavy-crossbows.md)<br>• [Javelins](javelins.md)<br>• [Light Crossbows](light-crossbows.md)<br>• [Light Hammers](light-hammers.md)<br>• [Longbows](longbows.md)<br>• [Longswords](longswords.md)<br>• [Maces](maces.md)<br>• [Mauls](mauls.md)<br>• [Morningstars](morningstars.md)<br>• Pikes<br>• [Quarterstaves](quarterstaves.md)<br>• [Rapiers](rapiers.md)<br>• [Scimitars](scimitars.md)<br>• [Shortbows](shortbows.md)<br>• [Shortswords](shortswords.md)<br>• [Sickles](sickles.md)<br>• [Slings](slings.md)<br>• [Spears](spears.md)<br>• [Tridents](tridents.md)<br>• [War Picks](war-picks.md)<br>• [Warhammers](warhammers.md)
 - • v<br>• t<br>• e
 
-Pikes are a type of two-handed martial melee [weapon](https://bg3.wiki/wiki/Weapons). The following are some base attributes common to most pikes, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Pike](https://bg3.wiki/wiki/Pike). Further down below, you can find a list of all pikes in the game.
+Pikes are a type of two-handed martial melee [weapon](../weapons/weapons.md). The following are some base attributes common to most pikes, although special or magical variants may be significantly different. For the most common, nonmagical type of this weapon, see [Pike](../weapons/pike.md). Further down below, you can find a list of all pikes in the game.
 
 ## Properties
 
-- **Damage**: 1d10 (1~10) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d10 (1~10) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
+  - [Two-Handed](../weapon-properties/two-handed.md)
   - Range: 2.5 m (8 ft)
-  - [Extra Reach](https://bg3.wiki/wiki/Extra_Reach)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Extra Reach](../weapon-properties/extra-reach.md)
+  - [Dippable](../../features/actions/dip.md)
 
 ### Actions
 
-If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:
+If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
 
-- **[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rush Attack](../../features/actions/rush-attack.md) (Action)**: Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike.md) (Action)**: Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Brace (Melee)](../../features/actions/brace-melee.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## List of pikes
 
 | Item | Ench. | Damage | Damage<br>type | Weight | Price | Special |
 |---|---|---|---|---|---|---|
-| [Broken Pike](https://bg3.wiki/wiki/Broken_Pike) |  | 1d10 | Piercing | 8.1 kg<br>16.2 lb | 10 |  |
-| [Rusty Pike](https://bg3.wiki/wiki/Rusty_Pike) |  | 1d10 | Piercing | 8.1 kg<br>16.2 lb | 1 |  |
-| [Pike](https://bg3.wiki/wiki/Pike) |  | 1d10 | Piercing | 8.1 kg<br>16.2 lb | 20 |  |
-| [Magical Pike](https://bg3.wiki/wiki/Magical_Pike) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 40 |  |
-| [Pike +1](https://bg3.wiki/wiki/Pike_%2B1) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 40 |  |
-| [Returning Pike](https://bg3.wiki/wiki/Returning_Pike) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 65 | [Homing Weapon](https://bg3.wiki/wiki/Homing_Weapon)This weapon will return to its owner when thrown. |
-| [Breaching Pikestaff](https://bg3.wiki/wiki/Breaching_Pikestaff) | +2 | 1d10 + 2<br>1d4 | Piercing<br>Force | 8.1 kg<br>16.2 lb | 190 |  |
-| [Unseen Menace](https://bg3.wiki/wiki/Unseen_Menace) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 190 | [Invisible Weapon](https://bg3.wiki/wiki/Invisible_Weapon)This weapon is [Invisible](https://bg3.wiki/wiki/Invisible_Weapon_(condition)) while equipped. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It loses this property for 2 rounds on a missed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll). The weapon also scores a [critical hit](https://bg3.wiki/wiki/Critical_hit) when rolling a 19. |
+| [Broken Pike](../weapons/broken-pike.md) |  | 1d10 | Piercing | 8.1 kg<br>16.2 lb | 10 |  |
+| [Rusty Pike](../weapons/rusty-pike.md) |  | 1d10 | Piercing | 8.1 kg<br>16.2 lb | 1 |  |
+| [Pike](../weapons/pike.md) |  | 1d10 | Piercing | 8.1 kg<br>16.2 lb | 20 |  |
+| [Magical Pike](../weapons/magical-pike.md) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 40 |  |
+| [Pike +1](../weapons/pike-plus-1.md) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 40 |  |
+| [Returning Pike](../weapons/returning-pike.md) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 65 | [Homing Weapon](../../features/passive/homing-weapon.md)This weapon will return to its owner when thrown. |
+| [Breaching Pikestaff](../weapons/breaching-pikestaff.md) | +2 | 1d10 + 2<br>1d4 | Piercing<br>Force | 8.1 kg<br>16.2 lb | 190 |  |
+| [Unseen Menace](../weapons/unseen-menace.md) | +1 | 1d10 + 1 | Piercing | 8.1 kg<br>16.2 lb | 190 | [Invisible Weapon](../../features/passive/invisible-weapon.md)This weapon is [Invisible](../../conditions/invisible-weapon-condition.md) while equipped. It has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It loses this property for 2 rounds on a missed [Attack Roll](../../core-rules/attacks.md). The weapon also scores a [critical hit](../../core-rules/critical-hit.md) when rolling a 19. |
 
 ## Legacy content
 
-- [The Impaler](https://bg3.wiki/wiki/The_Impaler) - *unobtainable*
+- [The Impaler](../weapons/the-impaler.md) - *unobtainable*
 
 ## See also
 
-- [Javelins](https://bg3.wiki/wiki/Javelins)
-- [Spears](https://bg3.wiki/wiki/Spears)
+- [Javelins](javelins.md)
+- [Spears](spears.md)

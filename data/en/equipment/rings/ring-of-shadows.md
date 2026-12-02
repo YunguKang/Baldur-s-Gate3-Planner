@@ -19,13 +19,13 @@ uids:
 
 # Ring of Shadows
 
-The Ring of Shadows is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that grants its wearer the ability to cast [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace) once per Long Rest.
+The Ring of Shadows is an uncommon [Ring](../other/rings.md) that grants its wearer the ability to cast [Pass Without Trace](../../spells/level-2/pass-without-trace.md) once per Long Rest.
 
 For some, darkness is wielded like a black opal stud embedded in a signet ring - fashioned to a sharp and unforgiving point.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -35,7 +35,7 @@ For some, darkness is wielded like a black opal stud embedded in a signet ring -
 
 The wearer of this item gains:
 
-- **[Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace) (Action)**: Call forth a veil of shadow and silence that gives you and nearby allies a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_check). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Pass Without Trace](../../spells/level-2/pass-without-trace.md) (Action)**: Call forth a veil of shadow and silence that gives you and nearby allies a +10 bonus to [Stealth](../../core-rules/skills/stealth.md) [Checks](../../core-rules/abilities.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -43,8 +43,8 @@ The wearer of this item gains:
 
 ## Notes
 
-- This ring can also be obtained by [knocking out](https://bg3.wiki/wiki/Knocked_Out_(condition)) Oliver out or through [pick-pocketing](https://bg3.wiki/wiki/Stealing) him at the exact moment the encounter becomes a tactical turn based encounter and before he vanishes, or if invisible creatures such as he can be seen. Pick-pocketing Oliver does not change how he interacts with the party.
+- This ring can also be obtained by [knocking out](../../conditions/knocked-out.md) Oliver out or through [pick-pocketing](../../core-rules/stealing.md) him at the exact moment the encounter becomes a tactical turn based encounter and before he vanishes, or if invisible creatures such as he can be seen. Pick-pocketing Oliver does not change how he interacts with the party.
 
 ## Bugs
 
-- This item can be unequipped after casting Pass Without Trace from it; the caster will still receive the use of Pass Without Trace until [long rest](https://bg3.wiki/wiki/Long_rest) or [concentration](https://bg3.wiki/wiki/Concentration) is broken.
+- This item can be unequipped after casting Pass Without Trace from it; the caster will still receive the use of Pass Without Trace until [long rest](../../core-rules/resting.md) or [concentration](../../core-rules/concentration.md) is broken.

@@ -21,13 +21,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Minsc Cloak is a common [Cloak](https://bg3.wiki/wiki/Cloaks); it provides no bonuses to the wearer.
+Minsc Cloak is a common [Cloak](cloaks.md); it provides no bonuses to the wearer.
 
 Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp

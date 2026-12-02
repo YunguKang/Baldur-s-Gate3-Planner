@@ -18,7 +18,7 @@ uids:
 
 # Breastplate +1
 
-Breastplate +1 is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that reduces Piercing damage.
+Breastplate +1 is an uncommon [Medium Armour](armour.md) that reduces Piercing damage.
 
 This breastplate is crafted in the specialty style of a mysterious armourer in Amn known only as 'The Tailor.'
 
@@ -26,10 +26,10 @@ This breastplate is crafted in the specialty style of a mysterious armourer in A
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 9 kg (18 lb)
@@ -40,9 +40,9 @@ This breastplate is crafted in the specialty style of a mysterious armourer in A
 
 The wearer of this item gains:
 
-- **[Superior Plate](https://bg3.wiki/wiki/Superior_Plate_(-1))**: You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Superior Plate](../../features/passive/superior-plate-1.md)**: You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 177 Y: 560: On crate near [Dammon](https://bg3.wiki/wiki/Dammon) in the [The Hollow](https://bg3.wiki/wiki/The_Hollow)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 560: On crate near [Dammon](../../creatures/dammon.md) in the [The Hollow](../../locations/the-hollow.md)
 - Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player is between levels 6 and 8

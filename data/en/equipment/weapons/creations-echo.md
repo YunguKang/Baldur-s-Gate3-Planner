@@ -40,20 +40,20 @@ properties:
 
 # Creation's Echo
 
-Creation's Echo is a rare [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) that grants the wielder resistance to Acid, Fire, Lightning, Radiant, or Necrotic damage after first dealing damage of that element.
+Creation's Echo is a rare [Quarterstaff](../other/quarterstaves.md) that grants the wielder resistance to Acid, Fire, Lightning, Radiant, or Necrotic damage after first dealing damage of that element.
 
 This staff pulses with energy, swiftly attuning itself to the beat of your heart.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Rare
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
@@ -64,26 +64,26 @@ This staff pulses with energy, swiftly attuning itself to the beat of your heart
 
 **The holder of this item gains:**
 
-- **[Elemental Resonance](https://bg3.wiki/wiki/Elemental_Resonance)**: If the wielder deals [Acid](https://bg3.wiki/wiki/Acid), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), [Radiant](https://bg3.wiki/wiki/Radiant), or [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, it becomes resistant to that damage type for 2 turns.
+- **[Elemental Resonance](../../features/passive/elemental-resonance.md)**: If the wielder deals [Acid](../../core-rules/damage-types/acid.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), [Radiant](../../core-rules/damage-types/radiant.md), or [Necrotic](../../core-rules/damage-types/necrotic.md) damage, it becomes resistant to that damage type for 2 turns.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 144 Y: 29: Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 
-*Notes included from [Elemental Resonance](https://bg3.wiki/wiki/Elemental_Resonance):*
+*Notes included from [Elemental Resonance](../../features/passive/elemental-resonance.md):*
 
 - Elemental Resonance only triggers when damaging creatures, not objects, and only one resistance effect may be present on the character at a time.
 
 ## Bugs
 
-*Bugs included from [Elemental Resonance](https://bg3.wiki/wiki/Elemental_Resonance):*
+*Bugs included from [Elemental Resonance](../../features/passive/elemental-resonance.md):*
 
-- The resistance effect from Elemental Resonance overwrites and replaces any existing [elixir](https://bg3.wiki/wiki/Elixir) effect on the character due to having the same [stack ID](https://bg3.wiki/wiki/Stack_ID).
+- The resistance effect from Elemental Resonance overwrites and replaces any existing [elixir](../../items/consumables/elixirs.md) effect on the character due to having the same [stack ID](../../core-rules/conditions.md).

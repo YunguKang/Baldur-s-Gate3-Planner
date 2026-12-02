@@ -37,21 +37,21 @@ properties:
 
 # Chessa's Practice Sword
 
-**Chessa's Practice Sword** is a mundane, nonmagical variant of the [Shortswords](https://bg3.wiki/wiki/Shortswords) family of weapons. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**Chessa's Practice Sword** is a mundane, nonmagical variant of the [Shortswords](../other/shortswords.md) family of weapons. It is a [simple melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 A wooden sword coated in a thick layer of varnish. Well-loved, its handle is engraved with the name "Chessa".
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d4 (1~4) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Shortswords](https://bg3.wiki/wiki/Shortswords)
+  - [Shortswords](../other/shortswords.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.6 kg (1.2 lb)
   - Price: 1 gp
@@ -59,9 +59,9 @@ A wooden sword coated in a thick layer of varnish. Well-loved, its handle is eng
 
 ## Where to find
 
-- [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 106 Y: -29: In a wooden chest, alongside [Kass' Practice Sword](https://bg3.wiki/wiki/Kass%27_Practice_Sword)
+- [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 106 Y: -29: In a wooden chest, alongside [Kass' Practice Sword](kass-practice-sword.md)
 
 ## Notes
 
 - Presumably the property of [Chessa](https://bg3.wiki/wiki/Chessa)
-- Practice swords are the only [Finesse](https://bg3.wiki/wiki/Finesse) weapons that deals [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and the only way to deal [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage with [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (since the [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack) dice inherit the damage type of the weapon).
+- Practice swords are the only [Finesse](../weapon-properties/finesse.md) weapons that deals [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, and the only way to deal [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage with [Sneak Attack (Melee)](../../features/actions/sneak-attack-melee.md) (since the [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) dice inherit the damage type of the weapon).

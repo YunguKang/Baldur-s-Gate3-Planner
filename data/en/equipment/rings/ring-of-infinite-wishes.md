@@ -17,13 +17,13 @@ uids:
 
 # Ring of Infinite Wishes
 
-A **Ring of Infinite Wishes** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Ring of Infinite Wishes** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The exterior of this ring is roughly carved with nonsensical runes.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 4 gp
@@ -31,7 +31,7 @@ The exterior of this ring is roughly carved with nonsensical runes.
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
 
 ## Notes
 

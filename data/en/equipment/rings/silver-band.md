@@ -19,13 +19,13 @@ uids:
 
 # Silver Band
 
-**Silver Band** is a [Ring](https://bg3.wiki/wiki/Ring) that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Silver Band** is a [Ring](../other/rings.md) that can be sold for [Gold](../../items/other/gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 Calishite emeralds are embedded in this heavy silver ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 18 gp
@@ -37,13 +37,13 @@ Calishite emeralds are embedded in this heavy silver ring.
 
 # Variant
 
-**Silver Band** is a [Ring](https://bg3.wiki/wiki/Ring) that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Silver Band** is a [Ring](../other/rings.md) that can be sold for [Gold](../../items/other/gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 Calishite emeralds are embedded in this heavy silver ring.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 18 gp

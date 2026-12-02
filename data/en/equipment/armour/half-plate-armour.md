@@ -26,7 +26,7 @@ uids:
 
 # Half Plate Armour
 
-**Half Plate Armour** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Half Plate Armour** is a common [Medium Armour](armour.md).
 
 This heavy, resilient breastplate is reinforced by a padded gambeson to protect soldiers from hip to neck.
 
@@ -34,10 +34,10 @@ This heavy, resilient breastplate is reinforced by a padded gambeson to protect 
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -47,15 +47,15 @@ This heavy, resilient breastplate is reinforced by a padded gambeson to protect 
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
 
 # Variant
 
-**Half Plate Armour** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Half Plate Armour** is a common [Medium Armour](armour.md).
 
 This heavy, resilient breastplate is reinforced by a padded gambeson to protect soldiers from hip to neck.
 
@@ -63,10 +63,10 @@ This heavy, resilient breastplate is reinforced by a padded gambeson to protect 
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -76,18 +76,18 @@ This heavy, resilient breastplate is reinforced by a padded gambeson to protect 
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- Worn by [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor)
+- Worn by [Marcus Falgor](../../creatures/marcus-falgor.md)
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Half Plate Armour** is a common [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+**Half Plate Armour** is a common [Medium Armour](armour.md).
 
 This heavy, resilient breastplate is reinforced by a padded gambeson to protect soldiers from hip to neck.
 
@@ -95,10 +95,10 @@ This heavy, resilient breastplate is reinforced by a padded gambeson to protect 
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -108,8 +108,8 @@ This heavy, resilient breastplate is reinforced by a padded gambeson to protect 
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Notes
 
-- Shares an icon and possibly a model with the [Flame Enamelled Armour](https://bg3.wiki/wiki/Flame_Enamelled_Armour).
+- Shares an icon and possibly a model with the [Flame Enamelled Armour](flame-enamelled-armour.md).

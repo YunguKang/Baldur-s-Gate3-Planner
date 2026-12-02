@@ -18,13 +18,13 @@ uids:
 
 # Ring of Blink
 
-The Ring of Blink is a rare [Ring](https://bg3.wiki/wiki/Rings) that allows the wearer to cast [Blink](https://bg3.wiki/wiki/Blink) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Ring of Blink is a rare [Ring](../other/rings.md) that allows the wearer to cast [Blink](../../spells/level-3/blink.md) once per [Long Rest](../../core-rules/resting.md).
 
 Fashioned by the wizard [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby) in honour of his faithful hound Bigboy, who could use teleportation to fetch, snare errant cats, and generally harass postmen.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 190 gp
@@ -34,11 +34,11 @@ Fashioned by the wizard [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby) i
 
 The wearer of this item gains:
 
-- **[Blink](https://bg3.wiki/wiki/Blink) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Blink](../../spells/level-3/blink.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -45 Y: -5: Reward from [Tara](https://bg3.wiki/wiki/Tara), on the roof of the temple
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -45 Y: -5: Reward from [Tara](https://bg3.wiki/wiki/Tara), on the roof of the temple
 
 ## Notes
 

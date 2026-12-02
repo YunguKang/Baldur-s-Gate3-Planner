@@ -21,13 +21,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Synaptic Needle Amulet is a rare [Amulet](https://bg3.wiki/wiki/Amulets).
+Synaptic Needle Amulet is a rare [Amulet](amulets.md).
 
 Fingering this amulet sends a spike of pleasure sliding through the brain - pleasure that could be turned to pain in an enemy's addled mind.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -37,4 +37,4 @@ Fingering this amulet sends a spike of pleasure sliding through the brain - plea
 
 The wearer of this item gains:
 
-- **[Mind Tax](https://bg3.wiki/wiki/Mind_Tax) (Bonus Action)**: Cleave into a [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(Condition)) foe's brain tissue and invigorate your body. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Mind Tax](https://bg3.wiki/wiki/Mind_Tax) (Bonus Action)**: Cleave into a [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) foe's brain tissue and invigorate your body. (Recharge: [Short rest](../../core-rules/resting.md).)

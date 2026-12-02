@@ -21,13 +21,13 @@ uids:
 
 # Shadow-Cloaked Ring
 
-The Shadow-Cloaked Ring is an uncommon [Ring](https://bg3.wiki/wiki/Rings) that causes the wearer's weapon and unarmed attacks to deal an additional 1d4 damage against [Obscured](https://bg3.wiki/wiki/Obscured) or shadow creatures.
+The Shadow-Cloaked Ring is an uncommon [Ring](../other/rings.md) that causes the wearer's weapon and unarmed attacks to deal an additional 1d4 damage against [Obscured](../../core-rules/obscurity.md) or shadow creatures.
 
 Even in the brightest light, this ring never gleams, as if perpetually wrapped in shadow, hungry for the dark.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -37,22 +37,22 @@ Even in the brightest light, this ring never gleams, as if perpetually wrapped i
 
 The wearer of this item gains:
 
-- **[Shadowthief](https://bg3.wiki/wiki/Shadowthief)**: The wearer's weapon and unarmed attacks deal an additional **1d4** damage against [Lightly](https://bg3.wiki/wiki/Lightly_Obscured_(condition)) or [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured_(condition)) creatures, and creatures made of shadow.
+- **[Shadowthief](../../features/passive/shadowthief.md)**: The wearer's weapon and unarmed attacks deal an additional **1d4** damage against [Lightly](../../conditions/lightly-obscured.md) or [Heavily Obscured](../../conditions/heavily-obscured.md) creatures, and creatures made of shadow.
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -49 Y: 36: Carried by [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha) in a cursed camp north of the ruined pottery
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -49 Y: 36: Carried by [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha) in a cursed camp north of the ruined pottery
 
 ## Notes
 
 - The nearby everburning torches must be destroyed to make the Mastiff appear.
 
-*Notes included from [Shadowthief](https://bg3.wiki/wiki/Shadowthief):*
+*Notes included from [Shadowthief](../../features/passive/shadowthief.md):*
 
-- Though not mentioned in the description, Shadowthief also increases the damage of [Throw](https://bg3.wiki/wiki/Throw) attacks.
+- Though not mentioned in the description, Shadowthief also increases the damage of [Throw](../../features/actions/throw.md) attacks.
 
 ## Bugs
 
-*Bugs included from [Shadowthief](https://bg3.wiki/wiki/Shadowthief):*
+*Bugs included from [Shadowthief](../../features/passive/shadowthief.md):*
 
-- On a Throw attack with a weapon with the [Thrown](https://bg3.wiki/wiki/Thrown) property, Shadowthief activates for an additional time.
+- On a Throw attack with a weapon with the [Thrown](../weapon-properties/thrown.md) property, Shadowthief activates for an additional time.

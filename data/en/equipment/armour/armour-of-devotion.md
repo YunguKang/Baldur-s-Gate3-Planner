@@ -21,7 +21,7 @@ uids:
 
 # Armour of Devotion
 
-Armour of Devotion is a set of rare Full Plate [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that allows the wearer to cast [Eternal Devotion](https://bg3.wiki/wiki/Eternal_Devotion), restoring a charge of their [Paladin](https://bg3.wiki/wiki/Paladin) Channel Oath ability.
+Armour of Devotion is a set of rare Full Plate [Heavy Armour](armour.md) that allows the wearer to cast [Eternal Devotion](../../features/actions/eternal-devotion.md), restoring a charge of their [Paladin](../../classes/paladin.md) Channel Oath ability.
 
 The soft hum of a fervent prayer reverberates throughout the armoured plates.
 
@@ -29,10 +29,10 @@ The soft hum of a fervent prayer reverberates throughout the armoured plates.
 
 18
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Rare
 - Weight: 20 kg (40 lb)
 - Price: 3200 gp / 3800 gpHHonour
@@ -42,14 +42,14 @@ The soft hum of a fervent prayer reverberates throughout the armoured plates.
 
 The wearer of this item gains:
 
-- **[Eternal Devotion](https://bg3.wiki/wiki/Eternal_Devotion) (Action)**: Recite your Oath to regain 1 [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Eternal Devotion](../../features/actions/eternal-devotion.md) (Action)**: Recite your Oath to regain 1 [Channel Oath Charge](../../features/other/channel-oath-charge.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -174 Y: -179: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -174 Y: -179: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) on the main floor
 
 ## Bugs
 
-- Despite being a variant of [Plate Armour +1](https://bg3.wiki/wiki/Plate_Armour_%2B1), the world item model for the Armour of Devotion is similar in appearance to the [Nightsong's Armour](https://bg3.wiki/wiki/Nightsong%27s_Armour) worn by [Dame Aylin](https://bg3.wiki/wiki/Aylin). This is due to an unused paladin armour type being set as the `VisualTemplate` instead of the plate armour type.
+- Despite being a variant of [Plate Armour +1](plate-armour-plus-1.md), the world item model for the Armour of Devotion is similar in appearance to the [Nightsong's Armour](nightsongs-armour.md) worn by [Dame Aylin](../../creatures/aylin.md). This is due to an unused paladin armour type being set as the `VisualTemplate` instead of the plate armour type.

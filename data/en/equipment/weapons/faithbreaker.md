@@ -39,22 +39,22 @@ properties:
 
 # Faithbreaker
 
-> Not to be confused with [Foebreaker](https://bg3.wiki/wiki/Foebreaker)
+> Not to be confused with [Foebreaker](foebreaker.md)
 
-Faithbreaker is an uncommon +1 [Warhammer](https://bg3.wiki/wiki/Warhammers) that grants the [Absolute Power](https://bg3.wiki/wiki/Absolute_Power) weapon action.
+Faithbreaker is an uncommon +1 [Warhammer](../other/warhammers.md) that grants the [Absolute Power](../../features/actions/absolute-power.md) weapon action.
 
-A hand-like brand stamped into the leather handle obscures the notches that would normally signify a [hobgoblin's](https://bg3.wiki/wiki/Hobgoblin) rank.
+A hand-like brand stamped into the leather handle obscures the notches that would normally signify a [hobgoblin's](../../races/hobgoblin.md) rank.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Warhammers](https://bg3.wiki/wiki/Warhammers)
+  - [Warhammers](../other/warhammers.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Versatile](../weapon-properties/versatile.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 300 gp
@@ -62,24 +62,24 @@ A hand-like brand stamped into the leather handle obscures the notches that woul
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Weakening Strike](../../features/actions/weakening-strike.md) (Action)**: Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ### Special weapon actions
 
 This weapon also grants the following:
 
-- **[Absolute Power](https://bg3.wiki/wiki/Absolute_Power) (Action)**: A surge of Divine energy accompanies your swing. It deals an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage and possibly pushes your target back 5 m (17 ft). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Absolute Power](../../features/actions/absolute-power.md) (Action)**: A surge of Divine energy accompanies your swing. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and possibly pushes your target back 5 m (17 ft). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 297 Y: 40: Carried by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 297 Y: 40: Carried by [Dror Ragzlin](../../creatures/dror-ragzlin.md)
 
 ## Notes
 
-- The [Absolute Power](https://bg3.wiki/wiki/Absolute_Power) weapon action granted by this weapon also adds your strength modifier to its damage a second time.
+- The [Absolute Power](../../features/actions/absolute-power.md) weapon action granted by this weapon also adds your strength modifier to its damage a second time.

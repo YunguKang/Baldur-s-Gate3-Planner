@@ -21,14 +21,14 @@ uids:
 
 # Flaming Fist Helmet
 
-A **Flaming Fist Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Flaming Fist Helmet** is a common [Helmet](../other/headwear.md).
 
 Unadorned yet intimidating for that factor, this helm speaks to the quiet nobility and equally quiet dread the Fist inspire.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -38,23 +38,23 @@ Unadorned yet intimidating for that factor, this helm speaks to the quiet nobili
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
 - Carried by members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: On a shelf in the Infiltration Training room
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room
 
 # Variant
 
-A **Flaming Fist Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Flaming Fist Helmet** is a common [Helmet](../other/headwear.md).
 
 Unadorned yet intimidating for that factor, this helm speaks to the quiet nobility and equally quiet dread the Fist inspire.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -64,7 +64,7 @@ Unadorned yet intimidating for that factor, this helm speaks to the quiet nobili
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
@@ -72,14 +72,14 @@ The wearer of this item gains:
 
 # Variant
 
-A **Flaming Fist Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Flaming Fist Helmet** is a common [Helmet](../other/headwear.md).
 
 The brutish thuggery of the Enforcer's position is summarised in this helmet's design.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -89,7 +89,7 @@ The brutish thuggery of the Enforcer's position is summarised in this helmet's d
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 

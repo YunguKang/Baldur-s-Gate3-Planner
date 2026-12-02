@@ -20,13 +20,13 @@ uids:
 
 # Bycocket
 
-**Bycocket** is a common Non-Armour [Headwear](https://bg3.wiki/wiki/Headwear#Non-Armour).
+**Bycocket** is a common Non-Armour [Headwear](../other/headwear.md).
 
 This wizardly hat has a little embroidered rabbit inside its lining - the rabbit is called snowball, and once he was lost, never to be found.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 5 gp
@@ -35,4 +35,4 @@ This wizardly hat has a little embroidered rabbit inside its lining - the rabbit
 ## Where to find
 
 - Can be found on a table behind [Gloomy Fentonson](https://bg3.wiki/wiki/Gloomy_Fentonson) in Baldur's Gate.
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: On a shelf in the Infiltration Training room.
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room.

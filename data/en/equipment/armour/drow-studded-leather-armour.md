@@ -22,7 +22,7 @@ uids:
 
 # Drow Studded Leather Armour
 
-Drow Studded Leather Armour is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that aids the wearer with [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+Drow Studded Leather Armour is a rare [Light Armour](armour.md) that aids the wearer with [Stealth](../../core-rules/skills/stealth.md) checks.
 
 Tracings of glossy black spider-web mark this drow-made armour. Its supple, but strong - and made to blend in with the dark caves and crevices of the Underdark.
 
@@ -30,10 +30,10 @@ Tracings of glossy black spider-web mark this drow-made armour. Its supple, but 
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Weight: 5.85 kg (11.7 lb)
 - Price: 1000 gp
@@ -43,18 +43,18 @@ Tracings of glossy black spider-web mark this drow-made armour. Its supple, but 
 
 The wearer of this item gains:
 
-- [Stealth](https://bg3.wiki/wiki/Stealth) +1
+- [Stealth](../../core-rules/skills/stealth.md) +1
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark) X: 71 Y: -220: in a heavy chest at a Lolth's Cultist's cache near the entrance of the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove)
+- [Underdark](../../locations/underdark.md) X: 71 Y: -220: in a heavy chest at a Lolth's Cultist's cache near the entrance of the [Festering Cove](../../locations/the-festering-cove.md)
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Drow Studded Leather Armour is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that aids the wearer with [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+Drow Studded Leather Armour is a rare [Light Armour](armour.md) that aids the wearer with [Stealth](../../core-rules/skills/stealth.md) checks.
 
 Tracings of glossy black spider-web mark this drown-made armour. Its supple, but strong - and made to blend in with the dark caves and crevices of the Underdark.
 
@@ -62,10 +62,10 @@ Tracings of glossy black spider-web mark this drown-made armour. Its supple, but
 
 12
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Weight: 5.85 kg (11.7 lb)
 - Price: 1000 gp
@@ -75,8 +75,8 @@ Tracings of glossy black spider-web mark this drown-made armour. Its supple, but
 
 The wearer of this item gains:
 
-- [Stealth](https://bg3.wiki/wiki/Stealth) +1
+- [Stealth](../../core-rules/skills/stealth.md) +1
 
 ## Notes
 
-- This item looks very similar to [Spidersilk Armour](https://bg3.wiki/wiki/Spidersilk_Armour).
+- This item looks very similar to [Spidersilk Armour](spidersilk-armour.md).

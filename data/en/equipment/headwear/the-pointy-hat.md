@@ -20,13 +20,13 @@ uids:
 
 # The Pointy Hat
 
-The Pointy Hat is a rare [hat](https://bg3.wiki/wiki/Helmets) that gives the wearer a bonus to their persuasion checks equal to their Intelligence modifier.
+The Pointy Hat is a rare [hat](../other/headwear.md) that gives the wearer a bonus to their persuasion checks equal to their Intelligence modifier.
 
 Sages over the course of ages have dealt very constructive and useful advice - however, none so sagacious as that of the wizard [Otiluke](https://forgottenrealms.fandom.com/wiki/Otiluke), who once advised one of his students thusly: 'Never cast Speak with Dead on a loved one if there's unresolved tension there. It's never worth it. Trust me.'
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 35 gp
@@ -36,11 +36,11 @@ Sages over the course of ages have dealt very constructive and useful advice - h
 
 The wearer of this item gains:
 
-- **[Glorious Pointy Hat](https://bg3.wiki/wiki/Glorious_Pointy_Hat)**: You gain a bonus to your [Persuasion](https://bg3.wiki/wiki/Persuasion) [Checks](https://bg3.wiki/wiki/Ability_check) equal to your [Intelligence](https://bg3.wiki/wiki/Intelligence) Modifier.
+- **[Glorious Pointy Hat](../../features/passive/glorious-pointy-hat.md)**: You gain a bonus to your [Persuasion](../../core-rules/skills/persuasion.md) [Checks](../../core-rules/abilities.md) equal to your [Intelligence](../../core-rules/abilities/intelligence.md) Modifier.
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -85 Y: -24: in a chest behind [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -85 Y: -24: in a chest behind [Lucretious](https://bg3.wiki/wiki/Lucretious)
 
 ## Notes
 

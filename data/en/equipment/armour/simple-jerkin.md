@@ -22,7 +22,7 @@ uids:
 
 # Simple Jerkin
 
-**Simple Jerkin** is a common [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+**Simple Jerkin** is a common [Light Armour](armour.md).
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -30,10 +30,10 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 11
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Common
 - Weight: 4.5 kg (9 lb)
 - Price: 40 gp
@@ -43,4 +43,4 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting clothing for [Bards](https://bg3.wiki/wiki/Bard)
+- [Nautiloid](../../locations/nautiloid.md): Starting clothing for [Bards](../../classes/bard.md)

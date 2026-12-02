@@ -18,16 +18,16 @@ uids:
 
 # Ring Mail Armour +1
 
-Ring Mail Armour +1 is a uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that grants a +1 bonus to Strength [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+Ring Mail Armour +1 is a uncommon [Heavy Armour](armour.md) that grants a +1 bonus to Strength [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Properties
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 17 kg (34 lb)
@@ -38,9 +38,9 @@ Ring Mail Armour +1 is a uncommon [Heavy Armour](https://bg3.wiki/wiki/Armour#He
 
 The wearer of this item gains:
 
-- **[Body Aid](https://bg3.wiki/wiki/Body_Aid)**: Gain a +1 bonus to [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Body Aid](../../features/passive/body-aid.md)**: Gain a +1 bonus to [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md).
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
@@ -50,6 +50,6 @@ The wearer of this item gains:
 
 - Ring Mail Armour has no in-game item description.
 
-*Notes included from [Body Aid](https://bg3.wiki/wiki/Body_Aid):*
+*Notes included from [Body Aid](../../features/passive/body-aid.md):*
 
 - The bonus to Strength ability checks from **Body Aid** does not appear on the character, but is correctly added when rolled.

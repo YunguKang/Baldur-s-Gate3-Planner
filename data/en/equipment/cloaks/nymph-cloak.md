@@ -23,13 +23,13 @@ uids:
 
 # Nymph Cloak
 
-Nymph Cloak is a very rare [Cloak](https://bg3.wiki/wiki/Cloaks) that allows the wearer to cast [Dominate Person](https://bg3.wiki/wiki/Dominate_Person) once per Long Rest.
+Nymph Cloak is a very rare [Cloak](cloaks.md) that allows the wearer to cast [Dominate Person](../../spells/level-5/dominate-person.md) once per Long Rest.
 
 The charmers, seducers, philanderers, flirts, gallants, beguilers, ravishers, rogues, tempters, and tantalisers of the [Feywild](https://forgottenrealms.fandom.com/wiki/Feywild) all share one common trait: they make you feel as if you are the only diamond among the drift.
 
 ## Properties
 
-- [Cloaks](https://bg3.wiki/wiki/Cloaks)
+- [Cloaks](cloaks.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 360 gp
@@ -40,14 +40,14 @@ The charmers, seducers, philanderers, flirts, gallants, beguilers, ravishers, ro
 
 The wearer of this item gains:
 
-- **[Dominate Person](https://bg3.wiki/wiki/Dominate_Person) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Dominate Person](../../spells/level-5/dominate-person.md) (Action)**: Cast as a level 5 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -711 Y: 864: In the [High Security Vault nº1](https://bg3.wiki/wiki/The_Counting_House#High_security_vaults)
-- [Rivington](https://bg3.wiki/wiki/Rivington) X: 44 Y: -97: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [The Counting House](../../locations/the-counting-house.md) X: -711 Y: 864: In the [High Security Vault nº1](../../locations/the-counting-house.md)
+- [Rivington](../../locations/rivington.md) X: 44 Y: -97: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
 
 ## Notes
 
-- The cloak is part of Ferg Drogher's special stock, which requires a [Persuasion](https://bg3.wiki/wiki/Persuasion) check to be accessed. He does not sell any items (including this one) if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is nearby, unless she killed [The Nightsong](https://bg3.wiki/wiki/Aylin) earlier in [Act Two](https://bg3.wiki/wiki/Act_Two), in which case no persuasion check is needed.
-- This type of cloak was [also available in Baldur's Gate 1 & 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games). It did not allow for direct control of other characters, but unlike most charms would not result in hostilities after the effect wears off and could be used on many creatures that were otherwise unaffected by charms like undead.
+- The cloak is part of Ferg Drogher's special stock, which requires a [Persuasion](../../core-rules/skills/persuasion.md) check to be accessed. He does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md), in which case no persuasion check is needed.
+- This type of cloak was [also available in Baldur's Gate 1 & 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games). It did not allow for direct control of other characters, but unlike most charms would not result in hostilities after the effect wears off and could be used on many creatures that were otherwise unaffected by charms like undead.

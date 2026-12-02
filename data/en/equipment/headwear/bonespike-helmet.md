@@ -22,13 +22,13 @@ uids:
 
 # Bonespike Helmet
 
-Bonespike Helmet is a very rare [Helmet](https://bg3.wiki/wiki/Helmets). If the wearer rages, the helmet forces all hostile creatures within a 3m radius to roll a wisdom saving throw. Those failing this roll take 2-8 Psychic damage; a successful roll halves this.
+Bonespike Helmet is a very rare [Helmet](../other/headwear.md). If the wearer rages, the helmet forces all hostile creatures within a 3m radius to roll a wisdom saving throw. Those failing this roll take 2-8 Psychic damage; a successful roll halves this.
 
 The tibia of a [storm giant](https://forgottenrealms.fandom.com/wiki/storm_giant) was ground and chiselled and reworked till it became this helm. The wearer can actually smell summer tempest clouds like maroon-dark dread while wearing the helm.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 450 gp
@@ -38,11 +38,11 @@ The tibia of a [storm giant](https://forgottenrealms.fandom.com/wiki/storm_giant
 
 The wearer of this item gains:
 
-- [Intimidation](https://bg3.wiki/wiki/Intimidation) +2
+- [Intimidation](../../core-rules/skills/intimidation.md) +2
 
-- **[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Bonespike_Helmet)) (Action)**: Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move. (Recharge: Per turn.)
+- **[Menacing Attack (Melee)](../../features/actions/menacing-attack-bonespike-helmet.md) (Action)**: Possibly [Frighten](../../conditions/frightened.md) your target. They'll have [Disadvantage](../../core-rules/advantage.md) on [ability checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md) and be unable to move. (Recharge: Per turn.)
 
-- **[Fury In The Marrow](https://bg3.wiki/wiki/Fury_In_The_Marrow)**: When you [Rage](https://bg3.wiki/wiki/Rage), hostile creatures in a 3 m (10 ft) radius must succeed a [Weapon Action DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage. The targets receive half damage on a save.*[[See: Bugs](https://bg3.wiki/wiki/Fury_In_The_Marrow#Bugs)]*
+- **[Fury In The Marrow](../../features/passive/fury-in-the-marrow.md)**: When you [Rage](../../features/actions/rage.md), hostile creatures in a 3 m (10 ft) radius must succeed a [Weapon Action DC](../../core-rules/dice-rolls.md) [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) or take 2d4 [Psychic](../../core-rules/damage-types/psychic.md) damage. The targets receive half damage on a save.*[[See: Bugs](../../features/passive/fury-in-the-marrow.md)]*
 
 ## Where to find
 
@@ -50,19 +50,19 @@ The wearer of this item gains:
 
 ## Notes
 
-- For the version of [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Bonespike_Helmet)) granted by this item:
-  - The DC is determined by the same method as other [manoeuvres](https://bg3.wiki/wiki/Manoeuvres).
-  - The bonus damage is not equal to a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die), as would be the case for a regular Menacing Attack; it is instead equal to the wearer's [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
-  - Unlike any of the manoeuvres granted by the [Battle Master](https://bg3.wiki/wiki/Battle_Master) subclass, the Menacing Attack granted by this helmet recharges *per turn*.
-  - As with other manoeuvres, it uses a weapon attack roll which qualifies for [Extra Attack](https://bg3.wiki/wiki/Extra_Attack). This makes it an attractive option for use at the beginning of every combat round for melee combatants with Extra Attack and level 11+ fighters in particular.
+- For the version of [Menacing Attack (Melee)](../../features/actions/menacing-attack-bonespike-helmet.md) granted by this item:
+  - The DC is determined by the same method as other [manoeuvres](../../features/other/manoeuvres.md).
+  - The bonus damage is not equal to a [Superiority Die](../../features/other/superiority-die.md), as would be the case for a regular Menacing Attack; it is instead equal to the wearer's [proficiency bonus](../../core-rules/proficiency.md).
+  - Unlike any of the manoeuvres granted by the [Battle Master](../../classes/subclasses/battle-master.md) subclass, the Menacing Attack granted by this helmet recharges *per turn*.
+  - As with other manoeuvres, it uses a weapon attack roll which qualifies for [Extra Attack](../../features/passive/extra-attack.md). This makes it an attractive option for use at the beginning of every combat round for melee combatants with Extra Attack and level 11+ fighters in particular.
 - This weapon action is usable even if the wielder is not proficient with their equipped melee weapon.
 
-*Notes included from [Fury In The Marrow](https://bg3.wiki/wiki/Fury_In_The_Marrow):*
+*Notes included from [Fury In The Marrow](../../features/passive/fury-in-the-marrow.md):*
 
 - The 2-8 Psychic damage mentioned in the in-game tooltip of Fury in the Marrow is, specifically, 2d4 Psychic damage.
 
 ## Bugs
 
-*Bugs included from [Fury In The Marrow](https://bg3.wiki/wiki/Fury_In_The_Marrow):*
+*Bugs included from [Fury In The Marrow](../../features/passive/fury-in-the-marrow.md):*
 
 - Hostile creatures that succeed on a Wisdom saving throw against Fury In The Marrow receive no damage instead of half damage.

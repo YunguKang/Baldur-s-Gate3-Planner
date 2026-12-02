@@ -17,14 +17,14 @@ uids:
 
 # Adjustable Steel Helm
 
-Adjustable Steel Helm is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+Adjustable Steel Helm is a common [Helmet](../other/headwear.md).
 
 Grated and fixable, so the wearer might gulp cool air during a fight.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 40 gp
@@ -34,9 +34,9 @@ Grated and fixable, so the wearer might gulp cool air during a fight.
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Oubliette](https://bg3.wiki/wiki/Oubliette) X: 678 Y: -68: On a table/shelf in the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue)
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -332 Y: -1606: On a shelf in the Infiltration Training room
+- [Oubliette](../../locations/oubliette.md) X: 678 Y: -68: On a table/shelf in the [Morgue](../../locations/mind-flayer-colony.md)
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room

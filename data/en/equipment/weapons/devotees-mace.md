@@ -41,20 +41,20 @@ properties:
 
 # Devotee's Mace
 
-The Devotee's Mace is a legendary +3 [Mace](https://bg3.wiki/wiki/Maces) that deals extra Radiant damage on hit, and can create a healing aura which heals the wielder and nearby allies.
+The Devotee's Mace is a legendary +3 [Mace](../other/maces.md) that deals extra Radiant damage on hit, and can create a healing aura which heals the wielder and nearby allies.
 
 This weapon is favoured by celestial devas, the vanguards of the divine ranks of paradise.
 
 ## Properties
 
-- **Damage**: 1d6 + 3 (4~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d8 (1~8) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Damage**: 1d6 + 3 (4~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d8 (1~8) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Maces](https://bg3.wiki/wiki/Maces)
+  - [Maces](../other/maces.md)
   - Rarity: Legendary
   - Enchantment: **+ 3**
   - One-Handed
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 640 gp
@@ -66,16 +66,16 @@ This weapon is favoured by celestial devas, the vanguards of the divine ranks of
 
 Main Hand Only
 
-- **[Healing Incense Aura](https://bg3.wiki/wiki/Healing_Incense_Aura) (Bonus Action)**: Emanating a soothing aura, You and nearby allies regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of your turn (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Healing Incense Aura](../../features/actions/healing-incense-aura.md) (Bonus Action)**: Emanating a soothing aura, You and nearby allies regain 1d4 [Hit Points](../../core-rules/hit-points.md) at the start of your turn (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Obtained from casting the [Arm Thy Servant](https://bg3.wiki/wiki/Divine_Intervention:_Arm_Thy_Servant) variant of [Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention). Once the party is level 10+, they can [hire](https://bg3.wiki/wiki/Hirelings) a cleric, have them cast Arm Thy Servant, then trade this weapon to another party member.
+- Obtained from casting the [Arm Thy Servant](../../features/actions/divine-intervention-arm-thy-servant.md) variant of [Divine Intervention](../../features/actions/divine-intervention.md). Once the party is level 10+, they can [hire](../../core-rules/hirelings.md) a cleric, have them cast Arm Thy Servant, then trade this weapon to another party member.

@@ -22,13 +22,13 @@ uids:
 
 # Circlet of Hunting
 
-The Circlet of Hunting is a very rare [circlet](https://bg3.wiki/wiki/Helmets) which grants a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against marked creatures.
+The Circlet of Hunting is a very rare [circlet](../other/headwear.md) which grants a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) against marked creatures.
 
 Huntresses prowling in the least hospitable woods of [Toril](https://bg3.wiki/wiki/Toril) hold one rule as cardinal: kill quickly. This is not about suffering. It's about sound, and its necessary absence.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 230 gp
@@ -38,21 +38,21 @@ Huntresses prowling in the least hospitable woods of [Toril](https://bg3.wiki/wi
 
 The wearer of this item gains:
 
-- **[Hunter's Eye](https://bg3.wiki/wiki/Hunter%27s_Eye)**: You gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against creatures marked by [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark_Quarry_(condition)), [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)), [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)), or [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)).
+- **[Hunter's Eye](../../features/passive/hunters-eye.md)**: You gain a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) against creatures marked by [Hunter's Mark](../../conditions/hunters-mark-quarry.md), [True Strike](../../conditions/true-strike-condition.md), [Faerie Fire](../../conditions/faerie-fire-condition.md), or [Guiding Bolt](../../conditions/guiding-bolt-condition.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -128 Y: -193: Sold by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the main floor
-- [Lower City](https://bg3.wiki/wiki/Lower_City) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) if not acquired from her in [Act Two](https://bg3.wiki/wiki/Act_Two)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -128 Y: -193: Sold by [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor
+- [Lower City](../../locations/lower-city.md) X: -92 Y: -78: Sold by Araj Oblodra in [Crimson Draughts](../../locations/crimson-draughts.md) if not acquired from her in [Act Two](../../quests/acts/act-two.md)
 
 ## Notes
 
-*Notes included from [Hunter's Eye](https://bg3.wiki/wiki/Hunter%27s_Eye):*
+*Notes included from [Hunter's Eye](../../features/passive/hunters-eye.md):*
 
-- Though not stated in the description, Hunter's Eye also functions with [Hex](https://bg3.wiki/wiki/Hex).
+- Though not stated in the description, Hunter's Eye also functions with [Hex](../../spells/level-1/hex.md).
 
 ## Bugs
 
-*Bugs included from [Hunter's Eye](https://bg3.wiki/wiki/Hunter%27s_Eye):*
+*Bugs included from [Hunter's Eye](../../features/passive/hunters-eye.md):*
 
 - Hunter's Eye requires the wearer to be the *source* of the mentioned conditions on the target; it does not provide an attack roll bonus if another character is the source of the conditions.

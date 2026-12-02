@@ -39,20 +39,20 @@ properties:
 
 # Rat Bat
 
-The **Rat Bat** is a rare [Greatclub](https://bg3.wiki/wiki/Greatclubs) that grants the wielder [Advantage](https://bg3.wiki/wiki/Advantage) on their [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [beasts](https://bg3.wiki/wiki/List_of_Creature_Types#Beast).
+The **Rat Bat** is a rare [Greatclub](../other/greatclubs.md) that grants the wielder [Advantage](../../core-rules/advantage.md) on their [Attack Rolls](../../core-rules/attacks.md) against [beasts](../../lists/list-of-creature-types.md).
 
 A club with nails hammered through it. Classic.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d6 (1~6) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d6 (1~6) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Greatclubs](https://bg3.wiki/wiki/Greatclubs)
+  - [Greatclubs](../other/greatclubs.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 4.5 kg (9 lb)
   - Price: 190 gp
@@ -62,23 +62,23 @@ A club with nails hammered through it. Classic.
 
 **The holder of this item gains:**
 
-- **[Rat Catcher](https://bg3.wiki/wiki/Rat_Catcher)**: [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [beasts](https://bg3.wiki/wiki/List_of_Creature_Types#Beast) have [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Rat Catcher](../../features/passive/rat-catcher.md)**: [Attack Rolls](../../core-rules/attacks.md) against [beasts](../../lists/list-of-creature-types.md) have [Advantage](../../core-rules/advantage.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) X: -224 Y: -78: Leaning against a wall, near [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [The Waning Moon](../../locations/the-waning-moon.md) X: -224 Y: -78: Leaning against a wall, near [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Notes
 
-- Unlike other [greatclubs](https://bg3.wiki/wiki/Greatclubs), this weapon does not have the [Tenacity](https://bg3.wiki/wiki/Tenacity_(passive_feature)) feature.
+- Unlike other [greatclubs](../other/greatclubs.md), this weapon does not have the [Tenacity](https://bg3.wiki/wiki/Tenacity_(passive_feature)) feature.
 - This weapon is a possible reference to the American sitcom *It's Always Sunny in Philadelphia*, where in episode 10 of season 6, "Charlie's Surprise Party", one of the characters, Charlie, is gifted a bat covered with chains and nails, dubbed the "Rat Stick".
 
 ## Bugs
 
-- It is not listed anywhere in-game, but the Rat Bat deals an extra 1d6 [Piercing](https://bg3.wiki/wiki/Piercing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (non-magical).
+- It is not listed anywhere in-game, but the Rat Bat deals an extra 1d6 [Piercing](../../core-rules/damage-types/piercing.md)[DRS](../../core-rules/damage-mechanics.md) damage (non-magical).

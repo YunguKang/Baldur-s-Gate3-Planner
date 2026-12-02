@@ -23,7 +23,7 @@ uids:
 
 # Vest of Soul Rejuvenation
 
-Vest of Soul Rejuvenation is a very rare piece of [Clothing](https://bg3.wiki/wiki/Clothing). It heals the wearer on a successful saving throw against a spell and allows them to use a [Reaction](https://bg3.wiki/wiki/Reaction) to make an Unarmed Attack against any attacker that misses.
+Vest of Soul Rejuvenation is a very rare piece of [Clothing](clothing.md). It heals the wearer on a successful saving throw against a spell and allows them to use a [Reaction](../../core-rules/resources.md) to make an Unarmed Attack against any attacker that misses.
 
 A garment worn by one of three monks who fought together against [Headless Serpent, Secret Venom](https://forgottenrealms.fandom.com/wiki/Headless_Serpent,_Secret_Venom), a gang in the port city of [Nyanzaru](https://forgottenrealms.fandom.com/wiki/Port_Nyanzaru). This was worn by [Strigga Morkoscavich](https://forgottenrealms.fandom.com/wiki/Strigga_Morkoscavich), whose stances moved fluidly, flawlessly, and who defanged the Serpent one blustery night.
 
@@ -31,9 +31,9 @@ A garment worn by one of three monks who fought together against [Headless Serpe
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Very rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 4160 gp
@@ -43,29 +43,29 @@ A garment worn by one of three monks who fought together against [Headless Serpe
 
 The wearer of this item gains:
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +2
+- [Armour Class](../../core-rules/armour-class.md) +2
 
-- **[Defier's Rejuvenation](https://bg3.wiki/wiki/Defier%27s_Rejuvenation)**: Whenever the wearer succeeds on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a [Spell](https://bg3.wiki/wiki/Spells), they regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Defier's Rejuvenation](../../features/passive/defiers-rejuvenation.md)**: Whenever the wearer succeeds on a [Saving Throw](../../core-rules/saving-throws.md) against a [Spell](../../spells/spells.md), they regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
-- **[Greater Kushigo Counter](https://bg3.wiki/wiki/Greater_Kushigo_Counter)**: The wearer can use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make an [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) against any attacker that misses.
+- **[Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md)**: The wearer can use a [Reaction](../../core-rules/resources.md) to make an [Unarmed Strike](../../features/actions/unarmed-strike.md) against any attacker that misses.
 
 ## Where to find
 
-- Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection) in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) if [Rolan](https://bg3.wiki/wiki/Rolan) is dead
-- Sold by [Rolan](https://bg3.wiki/wiki/Rolan) in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) if Rolan and Lorroakan are both alive
-- Sold by Rolan via trade option on the bottom left during the dialogue in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) if Rolan is alive but Lorroakan is dead
+- Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md) if [Rolan](../../creatures/rolan.md) is dead
+- Sold by [Rolan](../../creatures/rolan.md) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md) if Rolan and Lorroakan are both alive
+- Sold by Rolan via trade option on the bottom left during the dialogue in [Ramazith's Tower](../../locations/ramaziths-tower.md) if Rolan is alive but Lorroakan is dead
 
 ## Notes
 
-*Notes included from [Greater Kushigo Counter](https://bg3.wiki/wiki/Greater_Kushigo_Counter):*
+*Notes included from [Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md):*
 
-- **Greater Kushigo Counter** triggers [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), if used during a player character's turn.
+- **Greater Kushigo Counter** triggers [Extra Attack](../../features/passive/extra-attack.md), if used during a player character's turn.
   - If this attack is done while Extra Attack (from a normal attack) is activated, both Extra Attacks (from normal attack and Greater Kushigo Counter) are lost.
     - Sentinel: Vengeance attack from an enemy can trigger Greater Kushigo Counter at the wrong moment and cause the loss of both Extra Attacks.
-  - On Honour mode, monks with an extra [Action](https://bg3.wiki/wiki/Resources#Action) (at least from [Haste](https://bg3.wiki/wiki/Haste) and [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust)) can get Extra Attack only once per turn, while characters without extra actions get Extra Attack for both the normal attack and the Greater Kushigo Counter. Thus, both a hasted and a non-hasted monk can get 4 attacks per turn using Greater Kushigo Counter.
+  - On Honour mode, monks with an extra [Action](../../core-rules/resources.md) (at least from [Haste](../../spells/level-3/haste.md) and [Elixir of Bloodlust](../../items/consumables/elixir-of-bloodlust.md)) can get Extra Attack only once per turn, while characters without extra actions get Extra Attack for both the normal attack and the Greater Kushigo Counter. Thus, both a hasted and a non-hasted monk can get 4 attacks per turn using Greater Kushigo Counter.
 
 ## Bugs
 
-*Bugs included from [Greater Kushigo Counter](https://bg3.wiki/wiki/Greater_Kushigo_Counter):*
+*Bugs included from [Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md):*
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](../../features/passive/wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

@@ -39,19 +39,19 @@ properties:
 
 # Punch-Drunk Bastard
 
-Punch-Drunk Bastard is a rare +1 [Greatclub](https://bg3.wiki/wiki/Greatclubs). While the wielder is [drunk](https://bg3.wiki/wiki/Alcohol_(condition)) it grants them [Advantage](https://bg3.wiki/wiki/Advantage) on weapon attacks*[See: Bugs]* and also creates a [Thunder](https://bg3.wiki/wiki/Thunder) blast on each melee hit.
+Punch-Drunk Bastard is a rare +1 [Greatclub](../other/greatclubs.md). While the wielder is [drunk](../../conditions/alcohol-condition.md) it grants them [Advantage](../../core-rules/advantage.md) on weapon attacks*[See: Bugs]* and also creates a [Thunder](../../core-rules/damage-types/thunder.md) blast on each melee hit.
 
 You see... *hic* the thing... the really, really important thing *hic*... about this item is *belches copiously*... oh sod it, it's a club. Enjoy.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Greatclubs](https://bg3.wiki/wiki/Greatclubs)
+  - [Greatclubs](../other/greatclubs.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 4.5 kg (9 lb)
   - Price: 190 gp
@@ -61,45 +61,45 @@ You see... *hic* the thing... the really, really important thing *hic*... about 
 
 **The holder of this item gains:**
 
-- **[Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage)**: While you are [Drunk](https://bg3.wiki/wiki/Drunk_(condition)), you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself.
+- **[Tippler's Rage](../../features/passive/tipplers-rage.md)**: While you are [Drunk](../../conditions/drunk.md), you have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself.
 
 *Main Hand Only*
 
-- **[Tenacity](https://bg3.wiki/wiki/Tenacity)**: When you miss a melee attack, you deal [Strength](https://bg3.wiki/wiki/Strength) [Modifier](https://bg3.wiki/wiki/Modifier) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage (minimum of 1) anyway.
+- **[Tenacity](../../features/passive/tenacity.md)**: When you miss a melee attack, you deal [Strength](../../core-rules/abilities/strength.md) [Modifier](../../core-rules/abilities.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage (minimum of 1) anyway.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Backbreaker](https://bg3.wiki/wiki/Backbreaker) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) X: -259 Y: -92: in a chest in the back area to the west, next to a trapped cage door
+- [The Waning Moon](../../locations/the-waning-moon.md) X: -259 Y: -92: in a chest in the back area to the west, next to a trapped cage door
 
 ## Notes
 
-*Notes included from [Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage):*
+*Notes included from [Tippler's Rage](../../features/passive/tipplers-rage.md):*
 
-- When the in-game description of Tippler's Rage mentions being drunk, it is referring to the [Drunk](https://bg3.wiki/wiki/Drunk_(condition)), [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)_(condition)), and [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) conditions.
-- Although not specified with the in-game description, the [Thunder](https://bg3.wiki/wiki/Thunder) damage from Tippler's Rage only triggers on melee weapon attacks.
+- When the in-game description of Tippler's Rage mentions being drunk, it is referring to the [Drunk](../../conditions/drunk.md), [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)_(condition)), and [Alcohol](../../conditions/alcohol-condition.md) conditions.
+- Although not specified with the in-game description, the [Thunder](../../core-rules/damage-types/thunder.md) damage from Tippler's Rage only triggers on melee weapon attacks.
 
-*Notes included from [Tenacity](https://bg3.wiki/wiki/Tenacity):*
+*Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring), [weapon coatings](https://bg3.wiki/wiki/Coatings), or any infusion from the [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
 ## Bugs
 
-*Bugs included from [Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage):*
+*Bugs included from [Tippler's Rage](../../features/passive/tipplers-rage.md):*
 
-- While 'drunk', [Advantage](https://bg3.wiki/wiki/Advantage) from Tippler's Rage applies to *any* attack roll made by the wielder – including [throw](https://bg3.wiki/wiki/Throw), and spell attack rolls.
-- Attacks which deal multiple instances of damage (e.g., the various [Smite](https://bg3.wiki/wiki/Smite) spells or [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)) will also trigger multiple instances of Tippler's Rage.
+- While 'drunk', [Advantage](../../core-rules/advantage.md) from Tippler's Rage applies to *any* attack roll made by the wielder – including [throw](../../features/actions/throw.md), and spell attack rolls.
+- Attacks which deal multiple instances of damage (e.g., the various [Smite](../../spells/other/smite.md) spells or [Booming Blade](../../spells/level-0/booming-blade.md)) will also trigger multiple instances of Tippler's Rage.
 
-*Bugs included from [Tenacity](https://bg3.wiki/wiki/Tenacity):*
+*Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
 - As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

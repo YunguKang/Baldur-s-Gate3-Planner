@@ -22,13 +22,13 @@ uids:
 
 # Bonespike Boots
 
-Bonespike Boots are a Very rare pair of [Boots](https://bg3.wiki/wiki/Footwear) that enhances jump distance and gives the character access to the [Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) ability.
+Bonespike Boots are a Very rare pair of [Boots](../other/footwear.md) that enhances jump distance and gives the character access to the [Brutal Leap](../../features/actions/brutal-leap.md) ability.
 
 Armour designed for the aerodynamic leaping and striking and general screaming of your standard barbarian.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Very rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp
@@ -38,22 +38,22 @@ Armour designed for the aerodynamic leaping and striking and general screaming o
 
 The wearer of this item gains:
 
-- **[Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) (Bonus Action + Movement Speed)**: Leap at a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: Per turn.)
+- **[Brutal Leap](../../features/actions/brutal-leap.md) (Bonus Action + Movement Speed)**: Leap at a target and possibly knock it [Prone](../../conditions/prone.md). (Recharge: Per turn.)
 
-- **[Evasive Instinct](https://bg3.wiki/wiki/Evasive_Instinct)**: You have a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) as long as you are not wearing [armour](https://bg3.wiki/wiki/Armour) or holding a [shield](https://bg3.wiki/wiki/Shields).
+- **[Evasive Instinct](../../features/passive/evasive-instinct.md)**: You have a +1 bonus to [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) as long as you are not wearing [armour](../armour/armour.md) or holding a [shield](../other/shields-equipment.md).
 
-- **[Refined Vaulting](https://bg3.wiki/wiki/Refined_Vaulting)**: [Jump](https://bg3.wiki/wiki/Jump) distance is increased by 1.5 m (5 ft).
+- **[Refined Vaulting](../../features/passive/refined-vaulting.md)**: [Jump](../../features/actions/jump.md) distance is increased by 1.5 m (5 ft).
 
 ## Where to find
 
-- [Western Beach](https://bg3.wiki/wiki/Western_Beach) X: -233 Y: 84: In wooden chest, in a secluded passageway, at the far end of the western trail leading away from the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington), at X: -1340 Y: -857
+- [Western Beach](../../locations/western-beach.md) X: -233 Y: 84: In wooden chest, in a secluded passageway, at the far end of the western trail leading away from the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](../../locations/rivington.md), at X: -1340 Y: -857
 
 ## Notes
 
-- Brutal Leap uses the [item spellcasting ability](https://bg3.wiki/wiki/Item_spellcasting_ability) of the wearer to determine the saving throw DC to avoid being knocked [Prone](https://bg3.wiki/wiki/Prone).
+- Brutal Leap uses the [item spellcasting ability](https://bg3.wiki/wiki/Item_spellcasting_ability) of the wearer to determine the saving throw DC to avoid being knocked [Prone](../../conditions/prone.md).
 
 ## Bugs
 
-*Bugs included from [Evasive Instinct](https://bg3.wiki/wiki/Evasive_Instinct):*
+*Bugs included from [Evasive Instinct](../../features/passive/evasive-instinct.md):*
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour) and [Elven Chain](https://bg3.wiki/wiki/Elven_Chain) lack an [armour proficiency](https://bg3.wiki/wiki/Armour_proficiency) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Evasive Instinct and can therefore be used in combination with it.
+- [Helldusk Armour](../armour/helldusk-armour.md) and [Elven Chain](../armour/elven-chain.md) lack an [armour proficiency](../../core-rules/proficiency.md) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Evasive Instinct and can therefore be used in combination with it.

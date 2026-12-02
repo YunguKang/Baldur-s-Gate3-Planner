@@ -25,7 +25,7 @@ uids:
 
 # Bonespike Garb
 
-Bonespike Garb is a very rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants temporary hit points when using [Rage](https://bg3.wiki/wiki/Rage), and reduces incoming damage by 2. Attackers receive Piercing damage when the wearer is struck.
+Bonespike Garb is a very rare piece of [Clothing](clothing.md) that grants temporary hit points when using [Rage](../../features/actions/rage.md), and reduces incoming damage by 2. Attackers receive Piercing damage when the wearer is struck.
 
 Sharp juts and knobbly nodules of bone stud this armour, as if something ancient sank its teeth deep into the leather and they got stuck there.
 
@@ -33,9 +33,9 @@ Sharp juts and knobbly nodules of bone stud this armour, as if something ancient
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Very rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 1600 gp
@@ -45,16 +45,16 @@ Sharp juts and knobbly nodules of bone stud this armour, as if something ancient
 
 The wearer of this item gains:
 
-- **[Slabjaw Determination](https://bg3.wiki/wiki/Slabjaw_Determination)**: You gain 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) whenever you [Rage](https://bg3.wiki/wiki/Rage).
+- **[Slabjaw Determination](../../features/passive/slabjaw-determination.md)**: You gain 15 [temporary hit points](../../core-rules/hit-points.md) whenever you [Rage](../../features/actions/rage.md).
 
-- **[Exoskeletal Endurance](https://bg3.wiki/wiki/Exoskeletal_Endurance)**: Reduce all incoming damage by **2**. When the wearer is struck by a melee attack, the attacker takes [Constitution modifier](https://bg3.wiki/wiki/Constitution) [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Exoskeletal Endurance](../../features/passive/exoskeletal-endurance.md)**: Reduce all incoming damage by **2**. When the wearer is struck by a melee attack, the attacker takes [Constitution modifier](../../core-rules/abilities/constitution.md) [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Where to find
 
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Bugs
 
-*Bugs included from [Slabjaw Determination](https://bg3.wiki/wiki/Slabjaw_Determination):*
+*Bugs included from [Slabjaw Determination](../../features/passive/slabjaw-determination.md):*
 
 - The temporary hit points only have a `StackPriority` of 1, and as such are overridden by any other source of temporary hit points that have a `StackPriority` of 1 or higher, even if the new source is of a lesser value.

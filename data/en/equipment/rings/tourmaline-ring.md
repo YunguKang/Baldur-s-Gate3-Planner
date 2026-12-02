@@ -23,13 +23,13 @@ uids:
 
 # Tourmaline Ring
 
-A **Tourmaline Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Tourmaline Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A slim-fitting silver band, decorated with a mint green gemstone.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -41,13 +41,13 @@ A slim-fitting silver band, decorated with a mint green gemstone.
 
 # Variant
 
-A **Tourmaline Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Tourmaline Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A slim-fitting silver band, decorated with a mint green gemstone.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -59,13 +59,13 @@ A slim-fitting silver band, decorated with a mint green gemstone.
 
 # Variant
 
-A **Tourmaline Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Tourmaline Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The warm tones of the gold band pair beautifully with this mint-green tourmaline.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -77,13 +77,13 @@ The warm tones of the gold band pair beautifully with this mint-green tourmaline
 
 # Variant
 
-A **Tourmaline Ring** is a common type of [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+A **Tourmaline Ring** is a common type of [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The warm tones of the gold band pair beautifully with this mint-green tourmaline.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp

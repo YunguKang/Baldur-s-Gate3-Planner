@@ -18,7 +18,7 @@ uids:
 
 # Sentinel Shield
 
-Sentinel Shield is a rare [Shield](https://bg3.wiki/wiki/Shields) that provides the user +3 to [Initiative](https://bg3.wiki/wiki/Initiative) rolls and advantage on [Perception](https://bg3.wiki/wiki/Perception) checks
+Sentinel Shield is a rare [Shield](../other/shields-equipment.md) that provides the user +3 to [Initiative](../../core-rules/initiative.md) rolls and advantage on [Perception](../../core-rules/skills/perception.md) checks
 
 Clever enchantments dance between the grooves of this shield, which emanates a magic of heightened awareness.
 
@@ -26,9 +26,9 @@ Clever enchantments dance between the grooves of this shield, which emanates a m
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Weight: 2.7 kg (5.4 lb)
 - Price: 580 gp / 790 gpHHonour
@@ -38,10 +38,10 @@ Clever enchantments dance between the grooves of this shield, which emanates a m
 
 The wearer of this item gains:
 
-- **[Shield Blow](https://bg3.wiki/wiki/Shield_Blow) (Reaction)**: When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Shield Blow](https://bg3.wiki/wiki/Shield_Blow) (Reaction)**: When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md).
 
-- **[Heightened Awareness](https://bg3.wiki/wiki/Heightened_Awareness)**: Gain a +3 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Ability_check).
+- **[Heightened Awareness](../../features/passive/heightened-awareness.md)**: Gain a +3 bonus to [Initiative](../../core-rules/initiative.md) rolls and [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor

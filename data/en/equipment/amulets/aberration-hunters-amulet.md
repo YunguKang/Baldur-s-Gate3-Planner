@@ -22,13 +22,13 @@ properties:
 
 # Aberration Hunters' Amulet
 
-The Aberration Hunters' Amulet is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets). It grants [Githyanki](https://bg3.wiki/wiki/Githyanki) wearing it [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and aberrations have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against them. The wielder can gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against Aberrations for 3 turns, once per Short Rest.*[See: Bugs]*
+The Aberration Hunters' Amulet is an uncommon [Amulet](amulets.md). It grants [Githyanki](../../races/githyanki.md) wearing it [Advantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throws](../../core-rules/saving-throws.md) and aberrations have [Disadvantage](../../core-rules/advantage.md) on attacks against them. The wielder can gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Aberrations for 3 turns, once per Short Rest.*[See: Bugs]*
 
 Many a Githyanki hunter has worn this amulet before you. The strange stones set in swirling silver reverberate with echoes of their magic.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -41,22 +41,22 @@ Many a Githyanki hunter has worn this amulet before you. The strange stones set 
 
 The wearer of this item gains:
 
-- **[Ancient Grudges](https://bg3.wiki/wiki/Ancient_Grudges) (Bonus Action)**: Touch your amulet to subsume a sliver of the knowledge of the gith. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against [aberrations](https://bg3.wiki/wiki/List_of_Creature_Types#Aberration). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ancient Grudges](../../features/actions/ancient-grudges.md) (Bonus Action)**: Touch your amulet to subsume a sliver of the knowledge of the gith. You gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against [aberrations](../../lists/list-of-creature-types.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Aberration Hunter](https://bg3.wiki/wiki/Aberration_Hunter)**: A [githyanki](https://bg3.wiki/wiki/Githyanki) wearing this amulet has [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). [Aberrations](https://bg3.wiki/wiki/Aberration) also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them.*[[See: Bugs](https://bg3.wiki/wiki/Aberration_Hunter#Bugs)]*
+- **[Aberration Hunter](../../features/passive/aberration-hunter.md)**: A [githyanki](../../races/githyanki.md) wearing this amulet has [Advantage](../../core-rules/advantage.md) on Intelligence [Saving Throws](../../core-rules/saving-throws.md). [Aberrations](../../races/aberration.md) also have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against them.*[[See: Bugs](../../features/passive/aberration-hunter.md)]*
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1285 Y: -801: Carried by [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) in the Doctor's Office, west of the Infirmary
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1285 Y: -801: Carried by [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) in the Doctor's Office, west of the Infirmary
 
 ## Notes
 
-*Notes included from [Aberration Hunter](https://bg3.wiki/wiki/Aberration_Hunter):*
+*Notes included from [Aberration Hunter](../../features/passive/aberration-hunter.md):*
 
-- Aberration Hunter also activates if equipped by a non-Githyanki character using [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) or a similar effect to appear as a Githyanki.
+- Aberration Hunter also activates if equipped by a non-Githyanki character using [Disguise Self](../../spells/level-1/disguise-self.md) or a similar effect to appear as a Githyanki.
 
 ## Bugs
 
-*Bugs included from [Aberration Hunter](https://bg3.wiki/wiki/Aberration_Hunter):*
+*Bugs included from [Aberration Hunter](../../features/passive/aberration-hunter.md):*
 
 - Due to a coding error, Aberration Hunter does not impose disadvantage on aberrations attacking the wearer.

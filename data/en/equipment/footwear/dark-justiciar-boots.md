@@ -21,14 +21,14 @@ uids:
 
 # Dark Justiciar Boots
 
-The Dark Justiciar Boots are a rare pair of [Boots](https://bg3.wiki/wiki/Footwear) that grants the wearer better Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and the ability to cast [Shadow Teleportation](https://bg3.wiki/wiki/Shadow_Teleportation) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+The Dark Justiciar Boots are a rare pair of [Boots](../other/footwear.md) that grants the wearer better Dexterity [Saving Throws](../../core-rules/saving-throws.md) and the ability to cast [Shadow Teleportation](../../features/actions/shadow-teleportation.md) once per [Short Rest](../../core-rules/resting.md).
 
 Scratched in places, scorched in others, and worn thin at the heel, these boots bear the indelible marks of experience.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 2 kg (4 lb)
 - Price: 240 gp
@@ -38,10 +38,10 @@ Scratched in places, scorched in others, and worn thin at the heel, these boots 
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Shadow Teleportation](https://bg3.wiki/wiki/Shadow_Teleportation) (Action)**: Teleport to an unoccupied, obscured spot. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Shadow Teleportation](../../features/actions/shadow-teleportation.md) (Action)**: Teleport to an unoccupied, obscured spot. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Rewarded to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) for killing the [Nightsong](https://bg3.wiki/wiki/Aylin)
+- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Rewarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)

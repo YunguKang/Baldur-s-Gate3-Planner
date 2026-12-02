@@ -27,7 +27,7 @@ properties:
 
 # The Jolty Vest
 
-The Jolty Vest is a Rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that shocks enemies who land attacks on the wearer while they have [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+The Jolty Vest is a Rare [Medium Armour](armour.md) that shocks enemies who land attacks on the wearer while they have [Lightning Charges](../../conditions/lightning-charges.md).
 
 [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck got their nickname for both their obsession with lightning and the inventions they created, which had the habit of electrocuting both Yrre and any poor observers that got too close.
 
@@ -35,10 +35,10 @@ The Jolty Vest is a Rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Arm
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -53,16 +53,16 @@ The Jolty Vest is a Rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Arm
 
 The wearer of this item gains:
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))**: You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-1.md)**: You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
-- **[Countershock](https://bg3.wiki/wiki/Countershock)**: When the wearer takes damage while having [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)), the attacker must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Shocked](https://bg3.wiki/wiki/Shocked_(condition)).
+- **[Countershock](../../features/passive/countershock.md)**: When the wearer takes damage while having [Lightning Charges](../../conditions/lightning-charges.md), the attacker must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Shocked](../../conditions/shocked.md).
 
 ## Where to find
 
-- [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
 
 ## Bugs
 
-*Bugs included from [Countershock](https://bg3.wiki/wiki/Countershock):*
+*Bugs included from [Countershock](../../features/passive/countershock.md):*
 
-- **Countershock** displays a saving throw in the combat log even when the wearer is without Lightning Charges, but [Shocked](https://bg3.wiki/wiki/Shocked_(condition)) is not applied in this case.
+- **Countershock** displays a saving throw in the combat log even when the wearer is without Lightning Charges, but [Shocked](../../conditions/shocked.md) is not applied in this case.

@@ -18,14 +18,14 @@ uids:
 
 # Leather Helmet
 
-A **Leather Helmet** is a common [Helmet](https://bg3.wiki/wiki/Headwear).
+A **Leather Helmet** is a common [Helmet](../other/headwear.md).
 
 Layers of leather were boiled and moulded to create this rugged cap. It still smells a bit of tannins.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 25 gp
@@ -35,12 +35,12 @@ Layers of leather were boiled and moulded to create this rugged cap. It still sm
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) X: 195 Y: 252: In a locked wooden trunk
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon)
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 272 Y: -31: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow)
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- [Ravaged Beach](../../locations/ravaged-beach.md) X: 195 Y: 252: In a locked wooden trunk
+- [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 - Worn by several characters throughout the game

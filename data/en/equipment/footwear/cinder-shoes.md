@@ -22,13 +22,13 @@ uids:
 
 # Cinder Shoes
 
-Cinder Shoes is a pair of uncommon [Boots](https://bg3.wiki/wiki/Boots) that grants [Heat](https://bg3.wiki/wiki/Heat_(condition)) whenever the wearer [Burns](https://bg3.wiki/wiki/Burning_(condition)) an enemy.
+Cinder Shoes is a pair of uncommon [Boots](../other/footwear.md) that grants [Heat](../../conditions/heat.md) whenever the wearer [Burns](../../conditions/burning.md) an enemy.
 
 Despite the many scorch marks, these leather boots are somehow still supple and intact.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp
@@ -38,14 +38,14 @@ Despite the many scorch marks, these leather boots are somehow still supple and 
 
 The wearer of this item gains:
 
-- **[Cinders](https://bg3.wiki/wiki/Cinders)**: Whenever you [Burn](https://bg3.wiki/wiki/Burning_(condition)) an enemy, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
+- **[Cinders](../../features/passive/cinders.md)**: Whenever you [Burn](../../conditions/burning.md) an enemy, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 111 Y: -89: Sold by [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
 
 ## Notes
 
-*Notes included from [Cinders](https://bg3.wiki/wiki/Cinders):*
+*Notes included from [Cinders](../../features/passive/cinders.md):*
 
-- Applying [Burn](https://bg3.wiki/wiki/Burning_(condition)) to multiple enemies with a single action (such as throwing [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) at a group of enemies) only grants 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
+- Applying [Burn](../../conditions/burning.md) to multiple enemies with a single action (such as throwing [Alchemist's Fire](../../items/consumables/alchemists-fire.md) at a group of enemies) only grants 2 turns of [Heat](../../conditions/heat.md).

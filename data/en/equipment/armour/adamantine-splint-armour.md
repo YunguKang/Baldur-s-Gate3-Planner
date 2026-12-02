@@ -24,7 +24,7 @@ properties:
 
 # Adamantine Splint Armour
 
-Adamantine Splint Armour is a very rare [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) that reduces all incoming damage by 2 and sends attackers [Reeling](https://bg3.wiki/wiki/Reeling_(condition)). In addition, attacks cannot land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer.
+Adamantine Splint Armour is a very rare [Heavy Armour](armour.md) that reduces all incoming damage by 2 and sends attackers [Reeling](../../conditions/reeling.md). In addition, attacks cannot land [Critical Hits](../../core-rules/critical-hit.md) on the wearer.
 
 The adamantine plates lock and slide together perfectly - offering protection against even the deadliest of blades.
 
@@ -32,10 +32,10 @@ The adamantine plates lock and slide together perfectly - offering protection ag
 
 18
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
-- Required Proficiency: [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour)
+- [Heavy Armour](armour.md)
+- Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Very rare
 
 - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
@@ -48,13 +48,13 @@ The adamantine plates lock and slide together perfectly - offering protection ag
 
 The wearer of this item gains:
 
-- Attackers cannot land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer.
+- Attackers cannot land [Critical Hits](../../core-rules/critical-hit.md) on the wearer.
 
-- **[Magical Plate](https://bg3.wiki/wiki/Magical_Plate_(-2))**: All incoming damage is reduced by 2.
+- **[Magical Plate](../../features/passive/magical-plate-2.md)**: All incoming damage is reduced by 2.
 
-- **[Intense Adamantine Backlash](https://bg3.wiki/wiki/Intense_Adamantine_Backlash)**: When a melee attack hits you, the Attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 3 turns.
+- **[Intense Adamantine Backlash](../../features/passive/intense-adamantine-backlash.md)**: When a melee attack hits you, the Attacker is sent [Reeling](../../conditions/reeling.md) for 3 turns.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
@@ -62,12 +62,12 @@ The wearer of this item gains:
 
 ## Notes
 
-*Notes included from [Intense Adamantine Backlash](https://bg3.wiki/wiki/Intense_Adamantine_Backlash):*
+*Notes included from [Intense Adamantine Backlash](../../features/passive/intense-adamantine-backlash.md):*
 
-- The [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) condition clears when the reeling creature makes any attack roll, regardless of target or success.
+- The [Reeling](../../conditions/reeling.md) condition clears when the reeling creature makes any attack roll, regardless of target or success.
 
 ## Bugs
 
-*Bugs included from [Intense Adamantine Backlash](https://bg3.wiki/wiki/Intense_Adamantine_Backlash):*
+*Bugs included from [Intense Adamantine Backlash](../../features/passive/intense-adamantine-backlash.md):*
 
 - If the attacking creature is already reeling, the attack clears the condition, but it is not reapplied.

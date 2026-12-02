@@ -23,7 +23,7 @@ uids:
 
 # Padded Armour +2
 
-Padded Armour +2 is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour) that reduces Bludgeoning damage by 2.
+Padded Armour +2 is a rare [Light Armour](armour.md) that reduces Bludgeoning damage by 2.
 
 A standard gambeson of quilted cloth. Good for catching blows, but almost unbearably sweaty.
 
@@ -31,10 +31,10 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 3.6 kg (7.2 lb)
@@ -45,7 +45,7 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 The wearer of this item gains:
 
-- **[Superior Padding](https://bg3.wiki/wiki/Superior_Padding_(-2))**: You take 2 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Superior Padding](../../features/passive/superior-padding-2.md)**: You take 2 less [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Where to find
 
@@ -56,7 +56,7 @@ The wearer of this item gains:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Padded Armour +2 is a rare [Light Armour](https://bg3.wiki/wiki/Armour#Light_Armour).
+Padded Armour +2 is a rare [Light Armour](armour.md).
 
 A standard gambeson of quilted cloth. Good for catching blows, but almost unbearably sweaty.
 
@@ -64,10 +64,10 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 13
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- Required Proficiency: [Light Armour](https://bg3.wiki/wiki/Light_Armour)
+- [Light Armour](armour.md)
+- Required Proficiency: [Light Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 3.6 kg (7.2 lb)
@@ -78,4 +78,4 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 The wearer of this item gains:
 
-- **[Superior Padding](https://bg3.wiki/wiki/Superior_Padding_(-2))**: You take 2 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Superior Padding](../../features/passive/superior-padding-2.md)**: You take 2 less [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.

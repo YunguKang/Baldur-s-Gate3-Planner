@@ -38,19 +38,19 @@ properties:
 
 # Incandescent Staff
 
-Incandescent Staff is a very rare [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves) which grants the wielder a bonus to ranged spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and resistance to Fire damage. It also grants the ability to cast the [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) and [Fireball](https://bg3.wiki/wiki/Fireball) spells.
+Incandescent Staff is a very rare [Quarterstaff](../other/quarterstaves.md) which grants the wielder a bonus to ranged spell [Attack Rolls](../../core-rules/attacks.md) and resistance to Fire damage. It also grants the ability to cast the [Fire Bolt](../../spells/level-0/fire-bolt.md) and [Fireball](../../spells/level-3/fireball.md) spells.
 
 Etchings course red-hot through the length of this staff, the script of primordial fire writ in flame.
 
 ## Properties
 
-- **One-handed damage**: 1d6 (1~6) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **One-handed damage**: 1d6 (1~6) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Two-handed damage**: 1d8 (1~8) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
+  - [Quarterstaves](../other/quarterstaves.md)
   - Rarity: Very rare
   - Enchantment: None
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 770 gp / 1450 gpHHonour
@@ -60,19 +60,19 @@ Etchings course red-hot through the length of this staff, the script of primordi
 
 **The holder of this item gains:**
 
-- Ranged [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) +1
-- Resistance to [Fire](https://bg3.wiki/wiki/Fire) damage
+- Ranged [Spell Attack](../../core-rules/attacks.md) +1
+- Resistance to [Fire](../../core-rules/damage-types/fire.md) damage
 
-- **[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)**: Cast as a cantrip at will.
+- **[Fire Bolt](../../spells/level-0/fire-bolt.md) (Action)**: Cast as a cantrip at will.
 
-- **[Fireball](https://bg3.wiki/wiki/Fireball) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Fireball](../../spells/level-3/fireball.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Topple](https://bg3.wiki/wiki/Topple) (Action)**: Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Topple](../../features/actions/topple.md) (Action)**: Swipe at a creature to knock it [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint

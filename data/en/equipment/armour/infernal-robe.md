@@ -21,13 +21,13 @@ uids:
 
 # Infernal Robe
 
-Infernal Robe is a very rare piece of [Clothing](https://bg3.wiki/wiki/Clothing) that grants its wearer [resistance](https://bg3.wiki/wiki/Resistance) to Fire damage as well as the ability to cast [Fire Shield (Warm)](https://bg3.wiki/wiki/Fire_Shield_(Warm)), once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Infernal Robe is a very rare piece of [Clothing](clothing.md) that grants its wearer [resistance](../../core-rules/resistances.md) to Fire damage as well as the ability to cast [Fire Shield (Warm)](https://bg3.wiki/wiki/Fire_Shield_(Warm)), once per [Long Rest](../../core-rules/resting.md).
 
 Presumably Mizora was not always a sensuous and manipulative benefactor of troubled souls like Wyll. Negotiating the hierarchies of hell result in changes of form - but was she ever less beautiful, less erudite, less willful?
 
 ## Properties
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Very rare
 - Weight: 1.8 kg (3.6 lb)
 - Price: 1600 gp
@@ -37,16 +37,16 @@ Presumably Mizora was not always a sensuous and manipulative benefactor of troub
 
 The wearer of this item gains:
 
-- Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1
+- Grants [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Armour Class](../../core-rules/armour-class.md) +1
 
-- **[Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm) (Bonus Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Fire Shield: Warm](../../spells/level-4/fire-shield-warm.md) (Bonus Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Rewarded by [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Rewarded by [Mizora](../../creatures/mizora.md)
 
 ## Notes
 
-- After recruiting [Wyll](https://bg3.wiki/wiki/Wyll), the party must find and kill [Karlach](https://bg3.wiki/wiki/Karlach). [Mizora](https://bg3.wiki/wiki/Mizora) then rewards Wyll with this robe when taking a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
-- This robe shares a model with the [Selûnite Robe](https://bg3.wiki/wiki/Sel%C3%BBnite_Robe); the only visual difference is the colouring.
+- After recruiting [Wyll](../../creatures/wyll.md), the party must find and kill [Karlach](../../creatures/karlach.md). [Mizora](../../creatures/mizora.md) then rewards Wyll with this robe when taking a [Long Rest](../../core-rules/resting.md).
+- This robe shares a model with the [Selûnite Robe](selunite-robe.md); the only visual difference is the colouring.

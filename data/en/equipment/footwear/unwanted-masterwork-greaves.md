@@ -21,14 +21,14 @@ uids:
 
 # Unwanted Masterwork Greaves
 
-Unwanted Masterwork Greaves are a rare pair of [Boots](https://bg3.wiki/wiki/Boots) that provide a bonus to [Athletics](https://bg3.wiki/wiki/Athletics). It is part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
+Unwanted Masterwork Greaves are a rare pair of [Boots](../other/footwear.md) that provide a bonus to [Athletics](../../core-rules/skills/athletics.md). It is part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
 
 These boots are stamped with the marks of a cancelled commission. Despite their discarded fate, they still hum with complex infernal arcana.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 2 kg (4 lb)
 - Price: 240 gp
@@ -38,7 +38,7 @@ These boots are stamped with the marks of a cancelled commission. Despite their 
 
 The wearer of this item gains:
 
-- [Athletics](https://bg3.wiki/wiki/Athletics) +1
+- [Athletics](../../core-rules/skills/athletics.md) +1
 
 ## Where to find
 
@@ -46,4 +46,4 @@ The wearer of this item gains:
 
 ## Notes
 
-- These boots share the stats of [Metallic Boots](https://bg3.wiki/wiki/Metallic_Boots), offering no additional benefit.
+- These boots share the stats of [Metallic Boots](metallic-boots.md), offering no additional benefit.

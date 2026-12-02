@@ -18,7 +18,7 @@ uids:
 
 # Dreamwalker Plate
 
-**Dreamwalker Plate** is a set of [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) worn by the guardian who appears in your dreams.
+**Dreamwalker Plate** is a set of [Medium Armour](armour.md) worn by the guardian who appears in your dreams.
 
 A battle-burnished armour tempered with otherworldly steel.
 
@@ -26,10 +26,10 @@ A battle-burnished armour tempered with otherworldly steel.
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Common
 - Weight: 12 kg (24 lb)
 - Price: 180 gp
@@ -39,8 +39,8 @@ A battle-burnished armour tempered with otherworldly steel.
 
 The wearer of this item gains:
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Where to find
 
-- Worn by the [Dream Guardians](https://bg3.wiki/wiki/Dream_Guardian) in the final fight scenario
+- Worn by the [Dream Guardians](../../creatures/dream-guardian.md) in the final fight scenario

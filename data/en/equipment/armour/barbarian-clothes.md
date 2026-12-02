@@ -24,7 +24,7 @@ uids:
 
 # Barbarian Clothes
 
-**Barbarian Clothes** are a common piece of [Clothing](https://bg3.wiki/wiki/Clothing).
+**Barbarian Clothes** are a common piece of [Clothing](clothing.md).
 
 A rough combination of furs, leathers, and supple fabrics, made for a life outside civilisation.
 
@@ -32,9 +32,9 @@ A rough combination of furs, leathers, and supple fabrics, made for a life outsi
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -43,11 +43,11 @@ A rough combination of furs, leathers, and supple fabrics, made for a life outsi
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): Starting clothing for a [Barbarians](https://bg3.wiki/wiki/Barbarian)
+- [Nautiloid](../../locations/nautiloid.md): Starting clothing for a [Barbarians](../../classes/barbarian.md)
 
 # Variant
 
-**Barbarian Clothes** are a common piece of [Clothing](https://bg3.wiki/wiki/Clothing) unique to [Karlach](https://bg3.wiki/wiki/Karlach)
+**Barbarian Clothes** are a common piece of [Clothing](clothing.md) unique to [Karlach](../../creatures/karlach.md)
 
 A rough combination of furs, leathers, and supple fabrics, made for a life outside civilisation.
 
@@ -55,9 +55,9 @@ A rough combination of furs, leathers, and supple fabrics, made for a life outsi
 
 10
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart)
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md)
 
-- [Clothing](https://bg3.wiki/wiki/Clothing)
+- [Clothing](clothing.md)
 - Rarity: Common
 - Weight: 1.8 kg (3.6 lb)
 - Price: 11 gp
@@ -65,8 +65,8 @@ A rough combination of furs, leathers, and supple fabrics, made for a life outsi
 
 ## Where to find
 
-- Worn by [Karlach](https://bg3.wiki/wiki/Karlach)
+- Worn by [Karlach](../../creatures/karlach.md)
 
 ## Notes
 
-- Originally Karlach wore [Unwanted Masterwork Scalemail](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail) and early concept art depicts her in it (see the armour's page)
+- Originally Karlach wore [Unwanted Masterwork Scalemail](unwanted-masterwork-scalemail.md) and early concept art depicts her in it (see the armour's page)

@@ -21,14 +21,14 @@ uids:
 
 # Boots of Persistence
 
-Boots of Persistence is a pair of [Boots](https://bg3.wiki/wiki/Boots) that grant their wearer permanent [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) and [Longstrider](https://bg3.wiki/wiki/Longstrider) effects.
+Boots of Persistence is a pair of [Boots](../other/footwear.md) that grant their wearer permanent [Freedom of Movement](../../spells/level-4/freedom-of-movement.md) and [Longstrider](../../spells/level-1/longstrider.md) effects.
 
-'If I had a copper for all the adventurin folk I seen gutted or cut up, or clawed like they was made of wet paper, just cause they couldn't move quick enough when speed might have saved em... well, I'd be suckin good brandy from crystal rather than this fuckin swill.' - Overheard in a tavern in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+'If I had a copper for all the adventurin folk I seen gutted or cut up, or clawed like they was made of wet paper, just cause they couldn't move quick enough when speed might have saved em... well, I'd be suckin good brandy from crystal rather than this fuckin swill.' - Overheard in a tavern in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Boots](../other/footwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 2 kg (4 lb)
 - Price: 1300 gp
@@ -38,27 +38,27 @@ Boots of Persistence is a pair of [Boots](https://bg3.wiki/wiki/Boots) that gran
 
 The wearer of this item gains:
 
-- [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Legendary Mobility](https://bg3.wiki/wiki/Legendary_Mobility)**: You gain [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)) and [Longstrider](https://bg3.wiki/wiki/Longstrider_(condition)).
+- **[Legendary Mobility](../../features/passive/legendary-mobility.md)**: You gain [Freedom of Movement](../../conditions/freedom-of-movement-condition.md) and [Longstrider](../../conditions/longstrider-condition.md).
 
 ## Condition: Freedom of Movement
 
-**[Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))**
+**[Freedom of Movement](../../conditions/freedom-of-movement-condition.md)**
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)), spells or magical effects.
-- The affected creature cannot be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- The affected creature's [Movement Speed](../../core-rules/resources.md) cannot be reduced by [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md), spells or magical effects.
+- The affected creature cannot be [Paralyzed](../../conditions/technical/paralyzed-status-group.md) or [Restrained](../../conditions/technical/restrained-status-group.md).
 
 ## Condition: Longstrider
 
-**[Longstrider](https://bg3.wiki/wiki/Longstrider_(condition))**
+**[Longstrider](../../conditions/longstrider-condition.md)**
 
-- Increase a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+- Increase a creature's [Movement Speed](../../core-rules/resources.md) by 3 m (10 ft).
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md) in the [Lower City](../../locations/lower-city.md)
 
 ## Bugs
 
-- Only body type 2 humanoids ('slim male') use a 3D model matching the icon when worn. Other body types use the 3D model of [The Speedy Lightfeet](https://bg3.wiki/wiki/The_Speedy_Lightfeet) instead.
+- Only body type 2 humanoids ('slim male') use a 3D model matching the icon when worn. Other body types use the 3D model of [The Speedy Lightfeet](the-speedy-lightfeet.md) instead.

@@ -19,13 +19,13 @@ uids:
 
 # Bronze Ring
 
-A **Bronze Ring** describes a variety of common [Ring](https://bg3.wiki/wiki/Rings), primarily of value for use in trading or bartering with vendors.
+A **Bronze Ring** describes a variety of common [Ring](../other/rings.md), primarily of value for use in trading or bartering with vendors.
 
 A purple gemstone set in bronze, this ring has been crafted by a steady and practised hand.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -37,13 +37,13 @@ A purple gemstone set in bronze, this ring has been crafted by a steady and prac
 
 # Variant
 
-A **Bronze Ring** describes a variety of common [Ring](https://bg3.wiki/wiki/Rings), primarily of value for use in trading or bartering with vendors.
+A **Bronze Ring** describes a variety of common [Ring](../other/rings.md), primarily of value for use in trading or bartering with vendors.
 
 A cheap ring, decorated only with a sizeable green agate.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp

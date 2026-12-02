@@ -18,13 +18,13 @@ uids:
 
 # Pearl of Power Amulet
 
-The Pearl of Power Amulet is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) that allows the wielder to restore a spell slot of 3rd level or lower once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Pearl of Power Amulet is an uncommon [Amulet](amulets.md) that allows the wielder to restore a spell slot of 3rd level or lower once per [Long Rest](../../core-rules/resting.md).
 
 There are no molluscs of power, alas.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon / RareHHonour
 - Weight: 0.05 kg (0.1 lb)
 - Price: 45 gp / 155 gpHHonour
@@ -34,8 +34,8 @@ There are no molluscs of power, alas.
 
 The wearer of this item gains:
 
-- **[Pearlescent Restoration](https://bg3.wiki/wiki/Pearlescent_Restoration) (Action)**: You can replenish expended [spell slots](https://bg3.wiki/wiki/Spell_Slot) of your choice up to third level. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Pearlescent Restoration](../../features/actions/pearlescent-restoration.md) (Action)**: You can replenish expended [spell slots](../../spells/spells.md) of your choice up to third level. (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 144 Y: 29: Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)
+- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)

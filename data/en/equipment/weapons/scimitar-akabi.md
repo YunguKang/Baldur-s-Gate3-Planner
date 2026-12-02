@@ -37,21 +37,21 @@ properties:
 
 # Scimitar (Akabi)
 
-**Scimitar** is a one-handed martial melee weapon. It is functionally identical to the common [Scimitar](https://bg3.wiki/wiki/Scimitar), but is visually identical to the [Djinni Scimitar](https://bg3.wiki/wiki/Djinni_Scimitar).
+**Scimitar** is a one-handed martial melee weapon. It is functionally identical to the common [Scimitar](scimitar.md), but is visually identical to the [Djinni Scimitar](djinni-scimitar.md).
 
-This human-made scimitar falls far short of replicating the quality of the [drow](https://bg3.wiki/wiki/Drow) style it clearly imitates.
+This human-made scimitar falls far short of replicating the quality of the [drow](../../races/drow.md) style it clearly imitates.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 30 gp
@@ -59,15 +59,15 @@ This human-made scimitar falls far short of replicating the quality of the [drow
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -67 Y: -74: Carried by [Akabi](https://bg3.wiki/wiki/Akabi)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -67 Y: -74: Carried by [Akabi](https://bg3.wiki/wiki/Akabi)
 
 ## Notes
 

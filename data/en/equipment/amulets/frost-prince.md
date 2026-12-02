@@ -19,13 +19,13 @@ uids:
 
 # Frost Prince
 
-Frost Prince is an uncommon [Amulet](https://bg3.wiki/wiki/Amulets) which grants the wearer the ability to cast the [Ice Knife](https://bg3.wiki/wiki/Ice_Knife) spell.
+Frost Prince is an uncommon [Amulet](amulets.md) which grants the wearer the ability to cast the [Ice Knife](../../spells/level-1/ice-knife.md) spell.
 
 Each sapphire feels like a tiny shard of sharpened ice.
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -35,11 +35,11 @@ Each sapphire feels like a tiny shard of sharpened ice.
 
 The wearer of this item gains:
 
-- **[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ice Knife](../../spells/level-1/ice-knife.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 80 Y: -96: In gilded chest in the southeast, near an ambush of [Shadow-Cursed Needle Blights](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight) and [Shadow-Cursed Vine Blights](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 80 Y: -96: In gilded chest in the southeast, near an ambush of [Shadow-Cursed Needle Blights](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight) and [Shadow-Cursed Vine Blights](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
 
 ## Notes
 

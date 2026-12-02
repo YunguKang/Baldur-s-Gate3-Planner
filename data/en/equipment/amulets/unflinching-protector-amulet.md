@@ -25,7 +25,7 @@ Touching this amulet's centrepiece, you are imbued with a vision of woven strand
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 210 gp
@@ -35,7 +35,7 @@ Touching this amulet's centrepiece, you are imbued with a vision of woven strand
 
 The wearer of this item gains:
 
-- **[Unflinching Protection](https://bg3.wiki/wiki/Unflinching_Protection)**: When a nearby ally is targeted by an attack of any kind, you can use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make that attack automatically miss. This effect can only be used once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).*[[See: Bugs](https://bg3.wiki/wiki/Unflinching_Protection#Bugs)]*
+- **[Unflinching Protection](../../features/passive/unflinching-protection.md)**: When a nearby ally is targeted by an attack of any kind, you can use your [Reaction](../../core-rules/resources.md) to make that attack automatically miss. This effect can only be used once per [Long Rest](../../core-rules/resting.md).*[[See: Bugs](../../features/passive/unflinching-protection.md)]*
 
 ## Where to find
 
@@ -43,11 +43,11 @@ The wearer of this item gains:
 
 ## Notes
 
-- This item is only accessible if the quest [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg) was completed by giving the egg to [Lady Esther](https://bg3.wiki/wiki/Esther).
+- This item is only accessible if the quest [Steal a Githyanki Egg](../../quests/steal-a-githyanki-egg.md) was completed by giving the egg to [Lady Esther](../../creatures/esther.md).
 
 ## Bugs
 
-*Bugs included from [Unflinching Protection](https://bg3.wiki/wiki/Unflinching_Protection):*
+*Bugs included from [Unflinching Protection](../../features/passive/unflinching-protection.md):*
 
 - This reaction still triggers on an attack that is already a miss, wasting the effect.
 - Due to a coding error, this reaction only functions once per Long Rest instead of once per Short Rest, and requires the amulet to be unequipped and reequipped to reactivate.

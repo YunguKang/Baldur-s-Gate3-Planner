@@ -35,19 +35,19 @@ properties:
 
 # Sharran Crossbow
 
-Sharran Crossbow is an uncommon +1 [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbows), identical to a [Light Crossbow +1](https://bg3.wiki/wiki/Light_Crossbow_%2B1) aside from the flavour text.
+Sharran Crossbow is an uncommon +1 [Light Crossbow](../other/light-crossbows.md), identical to a [Light Crossbow +1](light-crossbow-plus-1.md) aside from the flavour text.
 
 A sleek, well-made crossbow that is plain but for the symbol of Shar on the handle.
 
 ## Properties
 
-- **Damage**: 1d8 + 1 (2~9) + [Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Damage**: 1d8 + 1 (2~9) + [Dexterity modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+  - [Light Crossbows](../other/light-crossbows.md)
   - Rarity: Uncommon
   - Enchantment: **+ 1**
-  - [Two-Handed](https://bg3.wiki/wiki/Two-Handed)
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Two-Handed](../weapon-properties/two-handed.md)
+  - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 2.25 kg (4.5 lb)
   - Price: 65 gp
@@ -55,14 +55,14 @@ A sleek, well-made crossbow that is plain but for the symbol of Shar on the hand
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -677 Y: 398: in a locked chest behind 2 archery targets
+- [Grymforge](../../locations/grymforge.md) X: -677 Y: 398: in a locked chest behind 2 archery targets
 
 ## Notes
 
-- If a party member picks this up from the chest, they must succeed a passive [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 10 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) ([History](https://bg3.wiki/wiki/History)) to notice it is actually a *[Sharran](https://bg3.wiki/wiki/Shar) Crossbow*.
+- If a party member picks this up from the chest, they must succeed a passive [DC](../../core-rules/dice-rolls.md) 10 [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md) ([History](../../core-rules/skills/history.md)) to notice it is actually a *[Sharran](../../creatures/shar.md) Crossbow*.

@@ -39,21 +39,21 @@ properties:
 
 # Lantern
 
-A **Lantern** can be used as a Light Source and doubles as improvised weapon of the [Clubs](https://bg3.wiki/wiki/Clubs) family. It is a [simple melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. It's a works exactly like a [Torch](https://bg3.wiki/wiki/Torch) in utility and combat functions.
+A **Lantern** can be used as a Light Source and doubles as improvised weapon of the [Clubs](../other/clubs.md) family. It is a [simple melee weapon](weapons.md) wielded in one hand. It's a works exactly like a [Torch](torch.md) in utility and combat functions.
 
 A deep oily smell wafts from this crude tree branch.
 
 ## Properties
 
-- **Damage**: 1d4 (1~4) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
-- **Extra damage**: 1d4 (1~4) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 1d4 (1~4) + [Strength modifier](../../core-rules/damage.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
+- **Extra damage**: 1d4 (1~4) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Clubs](https://bg3.wiki/wiki/Clubs)
+  - [Clubs](../other/clubs.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 10 gp
@@ -61,10 +61,10 @@ A deep oily smell wafts from this crude tree branch.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) them. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash.md) (Action)**: Hit an enemy with all your might to deal damage and possibly [Daze](../../conditions/dazed.md) them. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Carried by various [Absolute](https://bg3.wiki/wiki/Absolute) Cultists throughout the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Carried by various [Absolute](../../unsorted/absolute.md) Cultists throughout the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)

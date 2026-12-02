@@ -25,7 +25,7 @@ When on the wrong side of a few sherries, the powerful wizards [Bigby](https://f
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -35,15 +35,15 @@ When on the wrong side of a few sherries, the powerful wizards [Bigby](https://f
 
 The wearer of this item gains:
 
-- **[Spell Amplification](https://bg3.wiki/wiki/Spell_Amplification)**: You gain an additional [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- **[Spell Amplification](../../features/passive/spell-amplification.md)**: You gain an additional [Level 2 Spell Slot](../../spells/spells.md).
 
 ## Where to find
 
-- In High Security Vault nº1 in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- In High Security Vault nº1 in [The Counting House](../../locations/the-counting-house.md)
 
 ## Bugs
 
-*Bugs included from [Spell Amplification](https://bg3.wiki/wiki/Spell_Amplification):*
+*Bugs included from [Spell Amplification](../../features/passive/spell-amplification.md):*
 
 - Spell Amplification can grant an extra spell slot once *per character* per long rest, despite the Spell Slot Depleted condition on the item.
 - A level 1 spell upcast to consume a level 2 spell slot does not "deplete" this passive, allowing it to be unequipped and re-equipped for a new free level 2 spell slot repeatedly.

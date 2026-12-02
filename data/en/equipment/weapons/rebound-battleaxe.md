@@ -39,19 +39,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Rebound Battleaxe** is a rare, lightly enchanted (+1) special variant of the [Battleaxes](https://bg3.wiki/wiki/Battleaxes) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) that can be wielded in one hand, or with both hands for extra damage.
+**Rebound Battleaxe** is a rare, lightly enchanted (+1) special variant of the [Battleaxes](../other/battleaxes.md) family of weapons. It is a [martial melee weapon](weapons.md) that can be wielded in one hand, or with both hands for extra damage.
 
 This axe is so loyal, it will sometimes return to wielders it favours.
 
 ## Properties
 
-- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
-- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **One-handed damage**: 1d8 + 1 (2~9) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
+- **Two-handed damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
+  - [Battleaxes](../other/battleaxes.md)
   - Rarity: Rare
   - Enchantment: **+ 1**
-  - [Versatile](https://bg3.wiki/wiki/Versatile)
+  - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -61,21 +61,21 @@ This axe is so loyal, it will sometimes return to wielders it favours.
 
 **The holder of this item gains:**
 
-- This blade's magical powers only function if it's Bound to an [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) or is a [Warlocks](https://bg3.wiki/wiki/Warlock)'s Pact Weapon.
+- This blade's magical powers only function if it's Bound to an [Eldritch Knight](../../classes/subclasses/eldritch-knight.md) or is a [Warlocks](../../classes/warlock.md)'s Pact Weapon.
 
-- **[Favoured Weapon](https://bg3.wiki/wiki/Favoured_Weapon)**: This weapon has a +1 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- **[Favoured Weapon](../../features/passive/favoured-weapon.md)**: This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).
 
-- **[It's All In The Wrists](https://bg3.wiki/wiki/It%27s_All_In_The_Wrists)**: This weapon has the [Thrown](https://bg3.wiki/wiki/Thrown) property and deals an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage when thrown.
+- **[It's All In The Wrists](https://bg3.wiki/wiki/It's_All_In_The_Wrists)**: This weapon has the [Thrown](../weapon-properties/thrown.md) property and deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage when thrown.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Cleave](https://bg3.wiki/wiki/Cleave) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cleave](../../features/actions/cleave.md) (Action)**: Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Bugs
 

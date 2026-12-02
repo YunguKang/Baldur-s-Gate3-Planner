@@ -41,19 +41,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**The Clover** is a legendary, moderately enchanted (+2) special variant of the [Scimitars](https://bg3.wiki/wiki/Scimitars) family of weapons. It is a [martial melee weapon](https://bg3.wiki/wiki/Weapons) wielded in one hand. As a [finesse](https://bg3.wiki/wiki/Finesse) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](https://bg3.wiki/wiki/Light_(weapon_property)) weapon that anyone can dual-wield without special training.
+**The Clover** is a legendary, moderately enchanted (+2) special variant of the [Scimitars](../other/scimitars.md) family of weapons. It is a [martial melee weapon](weapons.md) wielded in one hand. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength. It is a [light](../weapon-properties/light-weapon-property.md) weapon that anyone can dual-wield without special training.
 
 ## Properties
 
-- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Damage_Roll#Modifiers) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Damage**: 1d6 (1~6) + [Strength or Dexterity modifier](../../core-rules/damage.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Legendary
   - Enchantment: **+ 2**
   - One-Handed
-  - [Finesse](https://bg3.wiki/wiki/Finesse)
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
-  - [Dippable](https://bg3.wiki/wiki/Dip)
+  - [Finesse](../weapon-properties/finesse.md)
+  - [Light](../weapon-properties/light-weapon-property.md)
+  - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: gp
@@ -63,43 +63,43 @@ properties:
 
 **The holder of this item gains:**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +1 (Off-Hand Only)
+- [Armour Class](../../core-rules/armour-class.md) +1 (Off-Hand Only)
 
-- **[True Strike](https://bg3.wiki/wiki/True_Strike) (Action)**: Cast as a cantrip (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[True Strike](../../spells/level-0/true-strike.md) (Action)**: Cast as a cantrip (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger)**: Reduce the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking by 1. This effect can stack. When you roll 2 damage or less, reroll the dice, taking the highest result.
+- **[Organ Rearranger](../../features/passive/organ-rearranger.md)**: Reduce the number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking by 1. This effect can stack. When you roll 2 damage or less, reroll the dice, taking the highest result.
 
 *Main Hand Only*
 
-- **[Exploit Weakness](https://bg3.wiki/wiki/Exploit_Weakness)**: Creatures hit with this weapon receive [Vulnerability](https://bg3.wiki/wiki/Vulnerability) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Exploit Weakness](../../features/passive/exploit-weakness.md)**: Creatures hit with this weapon receive [Vulnerability](../../core-rules/resistances.md) to [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 *Off-Hand Only*
 
-- **[True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte)**: When a creature misses you with a melee attack, you may retaliate and gain [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)).
+- **[True Strike Riposte](../../features/passive/true-strike-riposte.md)**: When a creature misses you with a melee attack, you may retaliate and gain [True Strike](../../conditions/true-strike-condition.md).
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Notes
 
-This weapon appears to be an earlier version of [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst).
+This weapon appears to be an earlier version of [Bloodthirst](bloodthirst.md).
 
-*Notes included from [Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger):*
+*Notes included from [Organ Rearranger](../../features/passive/organ-rearranger.md):*
 
 - Organ Rearranger stacks with other passive effects that increase critical hit range including itself and including for ranged attacks and spell attacks.
-- Organ Rearranger's damage reroll only applies to melee weapon attacks. It does not apply to any other attack type, including [Throw](https://bg3.wiki/wiki/Throw) attacks using the Knife of the Undermountain King itself. When dual-wielding melee weapons, both weapons benefit.
+- Organ Rearranger's damage reroll only applies to melee weapon attacks. It does not apply to any other attack type, including [Throw](../../features/actions/throw.md) attacks using the Knife of the Undermountain King itself. When dual-wielding melee weapons, both weapons benefit.
 - All damage dice of an attack can be rerolled, not just the weapon's base damage die.
-- Organ Rearranger's crit reduction and damage reroll stack with itself (via a second [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King), obtained through the [King's Knife](https://bg3.wiki/wiki/King%27s_Knife) or [Invoke Duplicity](https://bg3.wiki/wiki/Invoke_Duplicity) bugs) or with [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune) when dual-wielding. The average improvement of the second reroll is smaller than the first one.
+- Organ Rearranger's crit reduction and damage reroll stack with itself (via a second [Knife of the Undermountain King](knife-of-the-undermountain-king.md), obtained through the [King's Knife](kings-knife.md) or [Invoke Duplicity](../../features/actions/invoke-duplicity.md) bugs) or with [Twist of Fortune](twist-of-fortune.md) when dual-wielding. The average improvement of the second reroll is smaller than the first one.
 
-*Notes included from [Exploit Weakness](https://bg3.wiki/wiki/Exploit_Weakness):*
+*Notes included from [Exploit Weakness](../../features/passive/exploit-weakness.md):*
 
-- Exploit Weakness is only applied by [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) and only when used in melee combat; [throwing](https://bg3.wiki/wiki/Throw) this weapon does not apply the passive.
+- Exploit Weakness is only applied by [Bloodthirst](bloodthirst.md) and only when used in melee combat; [throwing](../../features/actions/throw.md) this weapon does not apply the passive.
 
-*Notes included from [True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte):*
+*Notes included from [True Strike Riposte](../../features/passive/true-strike-riposte.md):*
 
-- The retaliatory attack granted by True Strike Riposte uses the main hand weapon and expends a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource.
+- The retaliatory attack granted by True Strike Riposte uses the main hand weapon and expends a [Reaction](../../core-rules/resources.md) resource.

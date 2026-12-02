@@ -51,13 +51,13 @@ An ethereal scimitar made of living fire.
 
 ## Properties
 
-- **Damage**: 3d6 (3~18) [Fire](https://bg3.wiki/wiki/Fire)
+- **Damage**: 3d6 (3~18) [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Scimitars](https://bg3.wiki/wiki/Scimitars)
+  - [Scimitars](../other/scimitars.md)
   - Rarity: Common
   - Enchantment: None
   - One-Handed
-  - [Light](https://bg3.wiki/wiki/Light_(weapon_property))
+  - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.5 kg (1 lb)
   - Price: 30 gp
@@ -67,15 +67,15 @@ An ethereal scimitar made of living fire.
 
 ### Weapon actions
 
-*If you have [proficiency](https://bg3.wiki/wiki/Proficiency), equip in **main hand** to gain:*
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
-- **[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Flourish](../../features/actions/flourish.md) (Bonus Action)**: Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)**: Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Conjured by the [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) spell
+- Conjured by the [Flame Blade](../../spells/level-2/flame-blade.md) spell
 
 ## Notes
 
@@ -83,4 +83,4 @@ An ethereal scimitar made of living fire.
 
 ## Bugs
 
-- A permanent version of this weapon can be obtained by having a druid [hireling](https://bg3.wiki/wiki/Hirelings) such as [Danton](https://bg3.wiki/wiki/Danton) cast [Flame Blade](https://bg3.wiki/wiki/Flame_Blade), immediately recalling their soul, and hiring them again. A blade created in this way can be wielded by any other party member, performs up to (5d6 + Strength modifier) [Fire](https://bg3.wiki/wiki/Fire) damage, and is the only [Scimitar](https://bg3.wiki/wiki/Scimitars) without the [Finesse](https://bg3.wiki/wiki/Finesse) property.
+- A permanent version of this weapon can be obtained by having a druid [hireling](../../core-rules/hirelings.md) such as [Danton](../../creatures/danton.md) cast [Flame Blade](../../spells/level-2/flame-blade.md), immediately recalling their soul, and hiring them again. A blade created in this way can be wielded by any other party member, performs up to (5d6 + Strength modifier) [Fire](../../core-rules/damage-types/fire.md) damage, and is the only [Scimitar](../other/scimitars.md) without the [Finesse](../weapon-properties/finesse.md) property.

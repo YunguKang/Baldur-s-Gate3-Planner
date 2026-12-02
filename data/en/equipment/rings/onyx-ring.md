@@ -19,13 +19,13 @@ uids:
 
 # Onyx Ring
 
-**Onyx Ring** is a [Ring](https://bg3.wiki/wiki/Ring) that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Onyx Ring** is a [Ring](../other/rings.md) that can be sold for [Gold](../../items/other/gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 This silver band is inlaid with onyx and tempered to a sharpened point. Beautiful, but dangerous.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 18 gp
@@ -37,13 +37,13 @@ This silver band is inlaid with onyx and tempered to a sharpened point. Beautifu
 
 # Variant
 
-**Onyx Ring** is a [Ring](https://bg3.wiki/wiki/Ring) that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Onyx Ring** is a [Ring](../other/rings.md) that can be sold for [Gold](../../items/other/gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 This silver band is inlaid with onyx and tempered to a sharpened point. Beautiful, but dangerous.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp

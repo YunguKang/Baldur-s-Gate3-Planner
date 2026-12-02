@@ -13,15 +13,15 @@ wiki_categories:
 
 # Camp Clothing
 
-**Camp Clothing** is a special type of [Equipment](https://bg3.wiki/wiki/Equipment) each character wears by default while at the [Campsite](https://bg3.wiki/wiki/Campsite).
+**Camp Clothing** is a special type of [Equipment](../equipment.md) each character wears by default while at the [Campsite](../../locations/campsite.md).
 
 ## Overview
 
-Each [Companion](https://bg3.wiki/wiki/Companion) starts in the game with one or more elements of unique camp clothing, though these can be subsequently equipped to any character. Camp clothing has no effect on [Armour Class](https://bg3.wiki/wiki/Armour_Class) and has extra slots dedicated to it.
+Each [Companion](../../characters/companions.md) starts in the game with one or more elements of unique camp clothing, though these can be subsequently equipped to any character. Camp clothing has no effect on [Armour Class](../../core-rules/armour-class.md) and has extra slots dedicated to it.
 
 Each character has three pieces of camp clothing: clothes, shoes, and underwear.
 
-A character's default clothed appearance while outside of camp can be changed to reflect their worn [Equipment](https://bg3.wiki/wiki/Equipment) or camp clothing via the equipment menu. This change is purely visual; the character still retains all of the effects and Armour Class of all of their worn equipment, even while visually appearing in their camp clothing.
+A character's default clothed appearance while outside of camp can be changed to reflect their worn [Equipment](../equipment.md) or camp clothing via the equipment menu. This change is purely visual; the character still retains all of the effects and Armour Class of all of their worn equipment, even while visually appearing in their camp clothing.
 
 ## List of Camp Clothing
 
@@ -117,7 +117,7 @@ These articles of clothing are not uniquely connected to any character.
 - [Absolute Outfit](https://bg3.wiki/wiki/Absolute_Outfit)
 - [Angelic Scion Outfit](https://bg3.wiki/wiki/Angelic_Scion_Outfit)
 - [Circus Ensemble](https://bg3.wiki/wiki/Circus_Ensemble)
-- [Debtor's Attire](https://bg3.wiki/wiki/Debtor%27s_Attire)
+- [Debtor's Attire](https://bg3.wiki/wiki/Debtor's_Attire)
 - [Drow Outfit](https://bg3.wiki/wiki/Drow_Outfit)
 - [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe)
 - [Mesmerising Circus Outfit](https://bg3.wiki/wiki/Mesmerising_Circus_Outfit)
@@ -138,15 +138,15 @@ These articles of clothing are not uniquely connected to any character.
 - [Pristine Meshtoe Sandals](https://bg3.wiki/wiki/Pristine_Meshtoe_Sandals)
 - [Reliably Built Boots](https://bg3.wiki/wiki/Reliably_Built_Boots)
 - [Slashstrip Sandals](https://bg3.wiki/wiki/Slashstrip_Sandals)
-- [Tanner's Delight](https://bg3.wiki/wiki/Tanner%27s_Delight)
+- [Tanner's Delight](https://bg3.wiki/wiki/Tanner's_Delight)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 - [Worn Slashstrip Sandals](https://bg3.wiki/wiki/Worn_Slashstrip_Sandals)
 
 ### Underwear
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](../../items/other/underwear.md)
 
-- [Klagga's Pants](https://bg3.wiki/wiki/Klagga%27s_Pants)
+- [Klagga's Pants](https://bg3.wiki/wiki/Klagga's_Pants)
 
 ## Character specific
 
@@ -154,71 +154,71 @@ These articles of clothing are not uniquely connected to any character.
 
 Most items listed below are unique to the characters who start the game wearing them, with boots being a common exception.
 
-#### [Astarion](https://bg3.wiki/wiki/Astarion)
+#### [Astarion](../../creatures/astarion.md)
 
-- [Astarion's Eccentric Clothing](https://bg3.wiki/wiki/Astarion%27s_Eccentric_Clothing)
-- [Astarion's Underwear](https://bg3.wiki/wiki/Astarion%27s_Underwear)
+- [Astarion's Eccentric Clothing](https://bg3.wiki/wiki/Astarion's_Eccentric_Clothing)
+- [Astarion's Underwear](https://bg3.wiki/wiki/Astarion's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
 #### [Gale](https://bg3.wiki/wiki/Gale)
 
-- [Gale's Austere Clothes](https://bg3.wiki/wiki/Gale%27s_Austere_Clothes)
+- [Gale's Austere Clothes](https://bg3.wiki/wiki/Gale's_Austere_Clothes)
 - [Netherese Briefs](https://bg3.wiki/wiki/Netherese_Briefs)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Halsin](https://bg3.wiki/wiki/Halsin)
+#### [Halsin](../../creatures/halsin.md)
 
-- [Halsin's Grove Garments](https://bg3.wiki/wiki/Halsin%27s_Grove_Garments)
-- [Halsin's Underwear](https://bg3.wiki/wiki/Halsin%27s_Underwear)
+- [Halsin's Grove Garments](https://bg3.wiki/wiki/Halsin's_Grove_Garments)
+- [Halsin's Underwear](https://bg3.wiki/wiki/Halsin's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Jaheira](https://bg3.wiki/wiki/Jaheira)
+#### [Jaheira](../../creatures/jaheira.md)
 
-- [Jaheira's Respectable Clothes](https://bg3.wiki/wiki/Jaheira%27s_Respectable_Clothes)
-- [Jaheira's Underwear](https://bg3.wiki/wiki/Jaheira%27s_Underwear)
+- [Jaheira's Respectable Clothes](https://bg3.wiki/wiki/Jaheira's_Respectable_Clothes)
+- [Jaheira's Underwear](https://bg3.wiki/wiki/Jaheira's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+#### [Lae'zel](../../creatures/laezel.md)
 
-- [Lae'zel's Clothes](https://bg3.wiki/wiki/Lae%27zel%27s_Clothes)
-- [Lae'zel's Underwear](https://bg3.wiki/wiki/Lae%27zel%27s_Underwear)
+- [Lae'zel's Clothes](https://bg3.wiki/wiki/Lae'zel's_Clothes)
+- [Lae'zel's Underwear](https://bg3.wiki/wiki/Lae'zel's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Minsc](https://bg3.wiki/wiki/Minsc)
+#### [Minsc](../../creatures/minsc.md)
 
-- [Minsc's Fantastical Relaxation Garb](https://bg3.wiki/wiki/Minsc%27s_Fantastical_Relaxation_Garb)
-- [Minsc's Underwear](https://bg3.wiki/wiki/Minsc%27s_Underwear)
+- [Minsc's Fantastical Relaxation Garb](https://bg3.wiki/wiki/Minsc's_Fantastical_Relaxation_Garb)
+- [Minsc's Underwear](https://bg3.wiki/wiki/Minsc's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Minthara](https://bg3.wiki/wiki/Minthara)
+#### [Minthara](../../creatures/minthara.md)
 
-- [Minthara's At-Ease Clothes](https://bg3.wiki/wiki/Minthara%27s_At-Ease_Clothes)
-- [Minthara's Underwear](https://bg3.wiki/wiki/Minthara%27s_Underwear)
+- [Minthara's At-Ease Clothes](https://bg3.wiki/wiki/Minthara's_At-Ease_Clothes)
+- [Minthara's Underwear](https://bg3.wiki/wiki/Minthara's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Karlach](https://bg3.wiki/wiki/Karlach)
+#### [Karlach](../../creatures/karlach.md)
 
-- [Karlach's Infernal Trousers](https://bg3.wiki/wiki/Karlach%27s_Infernal_Trousers)
-- [Karlach's Underwear](https://bg3.wiki/wiki/Karlach%27s_Underwear)
+- [Karlach's Infernal Trousers](https://bg3.wiki/wiki/Karlach's_Infernal_Trousers)
+- [Karlach's Underwear](https://bg3.wiki/wiki/Karlach's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+#### [Shadowheart](../../creatures/shadowheart.md)
 
-- [Shadowheart's Clothes](https://bg3.wiki/wiki/Shadowheart%27s_Clothes)
-- [Shadowheart's Underwear](https://bg3.wiki/wiki/Shadowheart%27s_Underwear)
+- [Shadowheart's Clothes](https://bg3.wiki/wiki/Shadowheart's_Clothes)
+- [Shadowheart's Underwear](https://bg3.wiki/wiki/Shadowheart's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
-#### [Wyll](https://bg3.wiki/wiki/Wyll)
+#### [Wyll](../../creatures/wyll.md)
 
-- [Wyll's Earthy Garb](https://bg3.wiki/wiki/Wyll%27s_Earthy_Garb)
-- [Wyll's Underwear](https://bg3.wiki/wiki/Wyll%27s_Underwear)
+- [Wyll's Earthy Garb](https://bg3.wiki/wiki/Wyll's_Earthy_Garb)
+- [Wyll's Underwear](https://bg3.wiki/wiki/Wyll's_Underwear)
 - [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
 
 ### Epilogue clothing
 
 #### Astarion
 
-- [Dandy's Dream Ensemble](https://bg3.wiki/wiki/Dandy%27s_Dream_Ensemble)
+- [Dandy's Dream Ensemble](https://bg3.wiki/wiki/Dandy's_Dream_Ensemble)
 - [Decadent Ensemble](https://bg3.wiki/wiki/Decadent_Ensemble)
 - [Decadent Slippers](https://bg3.wiki/wiki/Decadent_Slippers)
 - [Worn Shoes](https://bg3.wiki/wiki/Worn_Shoes)
@@ -248,10 +248,10 @@ Most items listed below are unique to the characters who start the game wearing 
 
 #### Lae'zel
 
-- [Nomad's Garb](https://bg3.wiki/wiki/Nomad%27s_Garb)
-- [Senja'si Finery](https://bg3.wiki/wiki/Senja%27si_Finery)
-- [Nomad's Sandals](https://bg3.wiki/wiki/Nomad%27s_Sandals)
-- [Senja'si Boots](https://bg3.wiki/wiki/Senja%27si_Boots)
+- [Nomad's Garb](https://bg3.wiki/wiki/Nomad's_Garb)
+- [Senja'si Finery](https://bg3.wiki/wiki/Senja'si_Finery)
+- [Nomad's Sandals](https://bg3.wiki/wiki/Nomad's_Sandals)
+- [Senja'si Boots](https://bg3.wiki/wiki/Senja'si_Boots)
 
 #### Minsc
 
@@ -275,9 +275,9 @@ Most items listed below are unique to the characters who start the game wearing 
 
 #### Wyll
 
-- [Duke's Magnificent Raiments](https://bg3.wiki/wiki/Duke%27s_Magnificent_Raiments)
-- [The Blade's Padded Armour](https://bg3.wiki/wiki/The_Blade%27s_Padded_Armour)
-- [Duke's Formal Footwear](https://bg3.wiki/wiki/Duke%27s_Formal_Footwear)
+- [Duke's Magnificent Raiments](https://bg3.wiki/wiki/Duke's_Magnificent_Raiments)
+- [The Blade's Padded Armour](https://bg3.wiki/wiki/The_Blade's_Padded_Armour)
+- [Duke's Formal Footwear](https://bg3.wiki/wiki/Duke's_Formal_Footwear)
 - [Well-Cobbled Boots](https://bg3.wiki/wiki/Well-Cobbled_Boots)
 
 #### The Dark Urge
@@ -299,7 +299,7 @@ Most items listed below are unique to the characters who start the game wearing 
 
 ## Digital Deluxe Exclusive / Twitch Drops
 
-- [Channeler's Trunks](https://bg3.wiki/wiki/Channeler%27s_Trunks)
-- [Chatterbox's Tabard](https://bg3.wiki/wiki/Chatterbox%27s_Tabard)
+- [Channeler's Trunks](https://bg3.wiki/wiki/Channeler's_Trunks)
+- [Chatterbox's Tabard](https://bg3.wiki/wiki/Chatterbox's_Tabard)
 - [Periwinkle Undergarments](https://bg3.wiki/wiki/Periwinkle_Undergarments)
 - [Streamhopper Loafers](https://bg3.wiki/wiki/Streamhopper_Loafers)

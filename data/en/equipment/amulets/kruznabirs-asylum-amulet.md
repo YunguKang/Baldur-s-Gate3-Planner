@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Kruznabir's Asylum Amulet is a rare [Amulet](https://bg3.wiki/wiki/Amulets) that lets the user cause their targets to go mad.
+Kruznabir's Asylum Amulet is a rare [Amulet](amulets.md) that lets the user cause their targets to go mad.
 
 The bauble is emblazoned with fiendish words that, when translated, mean, 'May your throat be educated in new screams.'
 
 ## Properties
 
-- [Amulets](https://bg3.wiki/wiki/Amulets)
+- [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -38,4 +38,4 @@ The bauble is emblazoned with fiendish words that, when translated, mean, 'May y
 
 The wearer of this item gains:
 
-- **[Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness) (Action + Level 2 Spell Slot)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Crown of Madness](../../spells/level-2/crown-of-madness.md) (Action + Level 2 Spell Slot)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)

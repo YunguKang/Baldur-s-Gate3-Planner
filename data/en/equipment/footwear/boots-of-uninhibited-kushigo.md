@@ -19,13 +19,13 @@ uids:
 
 # Boots of Uninhibited Kushigo
 
-The Boots of Uninhibited Kushigo are a rare pair of [Boots](https://bg3.wiki/wiki/Boots) that add the wearer's Wisdom modifier to their [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) damage.
+The Boots of Uninhibited Kushigo are a rare pair of [Boots](../other/footwear.md) that add the wearer's Wisdom modifier to their [Unarmed Strike](../../features/actions/unarmed-strike.md) damage.
 
 During a hilltop battle that soaked the slopes in gore, [Kushigo's](https://bg3.wiki/wiki/Kushigo) best friend Irishi was scalped before he could help her.<br>The enemy held up the bloody wig, and Kushigo fell upon one, and then another, until he had killed so many that they hung from his antlered shoulders like skewered effigies.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -35,8 +35,8 @@ During a hilltop battle that soaked the slopes in gore, [Kushigo's](https://bg3.
 
 The wearer of this item gains:
 
-- **[Experienced And Deadly](https://bg3.wiki/wiki/Experienced_And_Deadly)**: The wearer deals additional damage equal to their [Wisdom](https://bg3.wiki/wiki/Wisdom) Modifier with unarmed strikes.
+- **[Experienced And Deadly](../../features/passive/experienced-and-deadly.md)**: The wearer deals additional damage equal to their [Wisdom](../../core-rules/abilities/wisdom.md) Modifier with unarmed strikes.
 
 ## Where to find
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: -163 Y: -1158: Carried by [Prelate Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c), as entering [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: -163 Y: -1158: Carried by [Prelate Lir'i'c](../../creatures/liric.md), as entering [Act Three](../../quests/acts/act-three.md)

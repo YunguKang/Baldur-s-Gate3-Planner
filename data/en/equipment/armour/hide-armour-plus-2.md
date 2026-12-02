@@ -19,7 +19,7 @@ uids:
 
 # Hide Armour +2
 
-**Hide Armour +2** is a rare [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour) that grants a +1 bonus to Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), as well as [Initiative](https://bg3.wiki/wiki/Initiative).
+**Hide Armour +2** is a rare [Medium Armour](armour.md) that grants a +1 bonus to Dexterity [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md), as well as [Initiative](../../core-rules/initiative.md).
 
 This hide armour, soft to the touch but hard as a zaratan's hide, is stitched together of narrow panels allowing for the wearer's ease of movement and comfort.
 
@@ -27,10 +27,10 @@ This hide armour, soft to the touch but hard as a zaratan's hide, is stitched to
 
 14
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Enchantment: **+ 2**
 - Weight: 5.4 kg (10.8 lb)
@@ -41,19 +41,19 @@ This hide armour, soft to the touch but hard as a zaratan's hide, is stitched to
 
 The wearer of this item gains:
 
-- **[Balance](https://bg3.wiki/wiki/Balance)**: Gain a +1 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- **[Balance](../../features/passive/balance.md)**: Gain a +1 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md)
 
-- **[Ambusher](https://bg3.wiki/wiki/Ambusher_(%2B1))**: Gain a +1 bonus to [Initiative Rolls](https://bg3.wiki/wiki/Initiative).
+- **[Ambusher](../../features/passive/ambusher-plus-1.md)**: Gain a +1 bonus to [Initiative Rolls](../../core-rules/initiative.md).
 
 ## Where to find
 
 - Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player character is level 5 or above
-- Sold by [Grat](https://bg3.wiki/wiki/Grat) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) regardless of level
+- Sold by [Grat](https://bg3.wiki/wiki/Grat) in the [Goblin Camp](../../locations/goblin-camp.md) regardless of level
 
 ## Notes
 
-- Aside from [Elixirs of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance), this is one of the earlier items available in quantity that can boost initiative for those with [medium armour](https://bg3.wiki/wiki/Armour#List_of_medium_armour) proficiency.
+- Aside from [Elixirs of Vigilance](../../items/consumables/elixir-of-vigilance.md), this is one of the earlier items available in quantity that can boost initiative for those with [medium armour](armour.md) proficiency.
 
-*Notes included from [Balance](https://bg3.wiki/wiki/Balance):*
+*Notes included from [Balance](../../features/passive/balance.md):*
 
 - The bonus to Dexterity ability checks from **Balance** does not appear on the character but is correctly added when rolled.

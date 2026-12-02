@@ -23,13 +23,13 @@ uids:
 
 # Helldusk Boots
 
-The Helldusk Boots are a very rare pair of [Boots](https://bg3.wiki/wiki/Boots) that allows the wearer to ignore [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and to use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). It also grants the [Hellcrawler](https://bg3.wiki/wiki/Hellcrawler) bonus action.
+The Helldusk Boots are a very rare pair of [Boots](../other/footwear.md) that allows the wearer to ignore [Difficult Terrain](../../conditions/difficult-terrain.md), and to use a [Reaction](../../core-rules/resources.md) to succeed on a [Saving Throw](../../core-rules/saving-throws.md). It also grants the [Hellcrawler](../../features/actions/hellcrawler.md) bonus action.
 
-No ore takes better to being forged than the infernal iron of [Avernus](https://bg3.wiki/wiki/Avernus), where the archdevil [Zariel](https://bg3.wiki/wiki/Zariel) presides.
+No ore takes better to being forged than the infernal iron of [Avernus](https://bg3.wiki/wiki/Avernus), where the archdevil [Zariel](../../creatures/zariel.md) presides.
 
 ## Properties
 
-- [Boots](https://bg3.wiki/wiki/Boots)
+- [Boots](../other/footwear.md)
 - Rarity: Very rare
 - Weight: 2 kg (4 lb)
 - Price: 450 gp
@@ -39,48 +39,48 @@ No ore takes better to being forged than the infernal iron of [Avernus](https://
 
 The wearer of this item gains:
 
-- **[Hellcrawler](https://bg3.wiki/wiki/Hellcrawler) (Bonus Action)**: Teleport to an area and deal 2d8[Fire](https://bg3.wiki/wiki/Fire) damage where you land. The impact blast spreads in a 3 m / 10 ft zone. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hellcrawler](../../features/actions/hellcrawler.md) (Bonus Action)**: Teleport to an area and deal 2d8[Fire](../../core-rules/damage-types/fire.md) damage where you land. The impact blast spreads in a 3 m / 10 ft zone. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Steadfast](https://bg3.wiki/wiki/Steadfast)**: You cannot be forcibly moved by a foe's spells or actions, and you ignore the effects of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)).
+- **[Steadfast](../../features/passive/steadfast.md)**: You cannot be forcibly moved by a foe's spells or actions, and you ignore the effects of [Difficult Terrain](../../conditions/difficult-terrain.md).
 
-- **[Infernal Evasion](https://bg3.wiki/wiki/Infernal_Evasion)**: When you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you may use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to succeed instead.
+- **[Infernal Evasion](../../features/passive/infernal-evasion.md)**: When you fail a [Saving Throw](../../core-rules/saving-throws.md), you may use your [Reaction](../../core-rules/resources.md) to succeed instead.
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) X: -32 Y: 219: in a locked Gilded Chest on the top floor
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -32 Y: 219: in a locked Gilded Chest on the top floor
 
 ## Notes
 
-- Taking this item *after* [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) coronation makes Gortash and all Steel Watchers on this floor permanently hostile.
+- Taking this item *after* [Gortash's](../../creatures/enver-gortash.md) coronation makes Gortash and all Steel Watchers on this floor permanently hostile.
   - Taking this item *before* the coronation or before Gortash leaves the throne room does not turn them hostile.
-  - If Gortash's deal is taken and [Orin](https://bg3.wiki/wiki/Orin) is killed, taking this item does not make them hostile.
+  - If Gortash's deal is taken and [Orin](../../creatures/orin.md) is killed, taking this item does not make them hostile.
 - Along with the rest of the Helldusk Set, these boots are said to have been made by [Carixim](https://bg3.wiki/wiki/Carixim).
 
-*Notes included from [Steadfast](https://bg3.wiki/wiki/Steadfast):*
+*Notes included from [Steadfast](../../features/passive/steadfast.md):*
 
 Steadfast prevents the following conditions from applying:
 
-- All conditions in the [Prone](https://bg3.wiki/wiki/Prone_(status_group)) status group
-- [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition))
+- All conditions in the [Prone](../../conditions/technical/prone-status-group.md) status group
+- [Difficult Terrain](../../conditions/difficult-terrain.md)
 - [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava_(condition)) from [Lava](https://bg3.wiki/wiki/Lava) surfaces
 - [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud_(condition)) from [Mud](https://bg3.wiki/wiki/Mud) surfaces
-- [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines_(condition)) from [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) surfaces
-- [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) from [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) from the [Plant Growth](https://bg3.wiki/wiki/Plant_Growth) spell
+- [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) from [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) surfaces
+- [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) from [Web](../../core-rules/surfaces/web-surface.md) surfaces
+- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) from the [Plant Growth](../../spells/level-3/plant-growth.md) spell
 
-*Notes included from [Infernal Evasion](https://bg3.wiki/wiki/Infernal_Evasion):*
+*Notes included from [Infernal Evasion](../../features/passive/infernal-evasion.md):*
 
 - This reaction works internally by adjusting the roll to add +99 to the result.
 
 ## Bugs
 
-*Bugs included from [Steadfast](https://bg3.wiki/wiki/Steadfast):*
+*Bugs included from [Steadfast](../../features/passive/steadfast.md):*
 
 - Steadfast doesn't prevent [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water_(condition)) from [Deep Water](https://bg3.wiki/wiki/Deep_Water) surfaces.
 - While the description of Steadfast specifies the wearer cannot be moved by a *foe's* spells or actions, this also includes allies.
 
-*Bugs included from [Infernal Evasion](https://bg3.wiki/wiki/Infernal_Evasion):*
+*Bugs included from [Infernal Evasion](../../features/passive/infernal-evasion.md):*
 
 - The description in-game states the reaction can only be used once per Long Rest, when it is set to once per any rest.
-- On spells that have both an attack roll and a saving throw roll, such as [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike), the +99 is added to the attacker's attack roll instead of the defender's saving throw.
+- On spells that have both an attack roll and a saving throw roll, such as [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md), the +99 is added to the attacker's attack roll instead of the defender's saving throw.
 - This reaction still triggers on saving throws that are already successful, wasting the effect.

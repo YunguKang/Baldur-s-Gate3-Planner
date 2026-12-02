@@ -23,13 +23,13 @@ uids:
 
 # Ruby Ring
 
-**Ruby Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ruby Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The setting around the ruby is chipped and scratched, as if somebody had tried to lever the gem free.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -41,13 +41,13 @@ The setting around the ruby is chipped and scratched, as if somebody had tried t
 
 # Variant
 
-**Ruby Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ruby Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The setting around the ruby is chipped and scratched, as if somebody had tried to lever the gem free.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -59,13 +59,13 @@ The setting around the ruby is chipped and scratched, as if somebody had tried t
 
 # Variant
 
-**Ruby Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ruby Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The setting around the ruby is chipped and scratched, as if somebody had tried to lever the gem free.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp
@@ -77,13 +77,13 @@ The setting around the ruby is chipped and scratched, as if somebody had tried t
 
 # Variant
 
-**Ruby Ring** is a common [Ring](https://bg3.wiki/wiki/Rings). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ruby Ring** is a common [Ring](../other/rings.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The setting around the ruby is chipped and scratched, as if somebody had tried to lever the gem free.
 
 ## Properties
 
-- [Rings](https://bg3.wiki/wiki/Rings)
+- [Rings](../other/rings.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 18 gp

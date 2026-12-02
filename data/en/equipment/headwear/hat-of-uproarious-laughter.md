@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Hat Of Uproarious Laughter is a rare [hat](https://bg3.wiki/wiki/Helmets) that tries to make targetted creatures fall on the floor laughting.
+Hat Of Uproarious Laughter is a rare [hat](../other/headwear.md) that tries to make targetted creatures fall on the floor laughting.
 
 The insides of this hat have clasps, not for gloves or cards, but rather for a portable custard pie gag.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
+- [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 35 gp
@@ -38,4 +38,4 @@ The insides of this hat have clasps, not for gloves or cards, but rather for a p
 
 The wearer of this item gains:
 
-- **[Slippery Slapsticky](https://bg3.wiki/wiki/Slippery_Slapsticky)**: When knocked [Prone](https://bg3.wiki/wiki/Prone_(condition)), a hostile creature with an [Intelligence](https://bg3.wiki/wiki/Intelligence) of 5 or more within 9 m (30 ft) of user must succeed a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become stricken with [Laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
+- **[Slippery Slapsticky](https://bg3.wiki/wiki/Slippery_Slapsticky)**: When knocked [Prone](../../conditions/prone.md), a hostile creature with an [Intelligence](../../core-rules/abilities/intelligence.md) of 5 or more within 9 m (30 ft) of user must succeed a Wisdom [Saving Throw](../../core-rules/saving-throws.md) or become stricken with [Laughter](../../conditions/hideous-laughter.md).

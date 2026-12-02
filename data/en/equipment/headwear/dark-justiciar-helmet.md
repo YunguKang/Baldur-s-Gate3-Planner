@@ -20,14 +20,14 @@ uids:
 
 # Dark Justiciar Helmet
 
-The Dark Justiciar Helmet is a very rare [Helmet](https://bg3.wiki/wiki/Headwear) that improves the wearer's [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Spells](https://bg3.wiki/wiki/Spells) and makes Critical Hits more likely while the wearer is obscured by darkness.
+The Dark Justiciar Helmet is a very rare [Helmet](../other/headwear.md) that improves the wearer's [Saving Throws](../../core-rules/saving-throws.md) against [Spells](../../spells/spells.md) and makes Critical Hits more likely while the wearer is obscured by darkness.
 
-Adorned in a fanned coronet of speartip points, its mask fixed with stiff-lipped intent, this helmet evokes a frightful, almost alien aspect that gestures to [Shar](https://bg3.wiki/wiki/Shar). For she is strange and terrible indeed.
+Adorned in a fanned coronet of speartip points, its mask fixed with stiff-lipped intent, this helmet evokes a frightful, almost alien aspect that gestures to [Shar](../../creatures/shar.md). For she is strange and terrible indeed.
 
 ## Properties
 
-- [Helmets](https://bg3.wiki/wiki/Helmets)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Helmets](../other/headwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 1 kg (2 lb)
 - Price: 1600 gp
@@ -37,12 +37,12 @@ Adorned in a fanned coronet of speartip points, its mask fixed with stiff-lipped
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Magical Durability](https://bg3.wiki/wiki/Magical_Durability_(%2B1))**: The wielder has a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+- **[Magical Durability](../../features/passive/magical-durability-plus-1.md)**: The wielder has a +1 bonus to [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
-- **[Covert Critical](https://bg3.wiki/wiki/Covert_Critical)**: While [obscured](https://bg3.wiki/wiki/Obscured), the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- **[Covert Critical](../../features/passive/covert-critical.md)**: While [obscured](../../core-rules/obscurity.md), the number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -822 Y: -753: inside a Gilded Chest behind the altar and beyond the riddle door in the [Silent Library](https://bg3.wiki/wiki/Silent_Library)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -822 Y: -753: inside a Gilded Chest behind the altar and beyond the riddle door in the [Silent Library](https://bg3.wiki/wiki/Silent_Library)
