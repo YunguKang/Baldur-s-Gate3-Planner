@@ -1,0 +1,308 @@
+---
+id: helag
+title_en: Helag
+section: creatures
+source_url: https://bg3.wiki/wiki/Helag
+source_revision: 426737
+source_lastmod: '2026-11-28T04:30:03Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Creature pages with no model
+- Githyanki
+- Humanoids
+- Characters
+- Characters in the Rosymorn Monastery
+- Characters in Act One
+- Fighters
+---
+
+# Helag
+
+## Raider Helag
+
+- In-game
+- Portrait
+
+### Faction
+
+[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+
+## Stats
+
+### Size
+
+Medium
+
+### Type
+
+[Humanoid](https://bg3.wiki/wiki/Humanoid)
+
+### Race
+
+[Githyanki](https://bg3.wiki/wiki/Githyanki)
+
+### Archetype
+
+[Raider](https://bg3.wiki/wiki/Raider)
+
+- Balanced
+- Explorer
+- Tactician
+
+## Balanced Difficulty Stats
+
+### Level
+
+5
+
+### HP
+
+32
+
+### AC
+
+15
+
+### Initiative
+
++3
+
+### Proficiency
+
++3
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+0 m (0 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 10<br>(0) | 17<br>(+3) | 14<br>(+2) | 10<br>(0) | 12<br>(+1) | 10<br>(0) |
+
+| **STR** | DEX | **CON** | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+3** | +3 | **+5** | 0 | +1 | 0 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 0 | 3 | 1 |
+
+## Additional Resources
+
+- Superiority Die 4
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+
+## Explorer Difficulty Stats
+
+### Level
+
+5
+
+### HP
+
+22
+
+### AC
+
+15
+
+### Initiative
+
++3
+
+### Proficiency
+
++5
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+0 m (0 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 10<br>(0) | 17<br>(+3) | 14<br>(+2) | 10<br>(0) | 12<br>(+1) | 10<br>(0) |
+
+| **STR** | DEX | **CON** | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+5** | +3 | **+7** | 0 | +1 | 0 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 0 | 3 | 1 |
+
+## Additional Resources
+
+- Superiority Die 4
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+
+## Tactician Difficulty Stats
+
+### Level
+
+5
+
+### HP
+
+41
+
+### AC
+
+15
+
+### Initiative
+
++3
+
+### Proficiency
+
++3
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+0 m (0 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 10<br>(0) | 17<br>(+3) | 14<br>(+2) | 10<br>(0) | 12<br>(+1) | 10<br>(0) |
+
+| **STR** | DEX | **CON** | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+3** | +3 | **+5** | 0 | +1 | 0 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 0 | 3 | 1 |
+
+## Additional Resources
+
+- Superiority Die 4
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
+
+## Technical
+
+### UID
+
+`S_CRE_CaptainOfficeSquad05`
+
+### UUID
+
+`4fe3950a-f1c5-4d66-a974-97aa026b95b7`
+
+### Stats
+
+`Githyanki_Raider`
+
+### Eqp.
+
+`EQP_HeavyCrossbow_StuddedLeather_Gith`
+
+### Trs.
+
+`CRE_Gith_Generic`
+
+**Raider Helag** is a [githyanki](https://bg3.wiki/wiki/Githyanki) [raider](https://bg3.wiki/wiki/Raider) in Crèche Y’llek in [Act One](https://bg3.wiki/wiki/Act_One).
+
+## Involvement
+
+### Act One
+
+She is a member of a squad sent by [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn) to search for the ‘weapon’ wanted by [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz), soon after the party approach the [Captain’s Quarters](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Captain's_Quarters).
+
+Helag cannot be spoken with. As soon as the cutscene ends, she runs down the corridor towards the Trade Post and disappears.
+
+## Combat
+
+### Attacks and actions
+
+[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+
+Surrounded by silver mist, you teleport to an unoccupied space you can see.
+
+- Range: 18 m (60 ft)
+- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+
+[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+
+Make a ranged attack with your equipped weapon.
+
+- Range: 18 m (60 ft)
+
+#### Manoeuvres
+
+Helag can spend up to four [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) on [manoeuvres](https://bg3.wiki/wiki/Manoeuvres):
+
+[Rally](https://bg3.wiki/wiki/Rally) (Bonus Action + Superiority Die)
+
+Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+
+- Range: 18 m (60 ft)
+
+[Trip Attack (Ranged)](https://bg3.wiki/wiki/Trip_Attack_(Ranged)) (Action + Superiority Die) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+
+A powerful shot that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+
+- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- Range: Normal weapon range
+- Recharge: Per turn
+
+### Loot
+
+- [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)

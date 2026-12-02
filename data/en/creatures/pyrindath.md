@@ -1,0 +1,259 @@
+---
+id: pyrindath
+title_en: Pyrindath
+section: creatures
+source_url: https://bg3.wiki/wiki/Pyrindath
+source_revision: 427363
+source_lastmod: '2026-11-28T04:30:03Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Creature pages with no model
+- Humanoids
+- Githyanki
+- Characters
+- Characters in Act One
+- Characters in the Rosymorn Monastery
+---
+
+# Pyrindath
+
+## Youth Pyrindath
+
+- In-game
+- Portrait
+
+### Identity
+
+Female
+
+### Voice / Actor
+
+- [Nneka Okoye](https://www.imdb.com/name/nm6143542)
+
+### Faction
+
+[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+
+## Stats
+
+### Size
+
+[Medium](https://bg3.wiki/wiki/Medium)
+
+### Type
+
+[Humanoid](https://bg3.wiki/wiki/Humanoid)
+
+### Race
+
+[Githyanki](https://bg3.wiki/wiki/Githyanki)
+
+### Archetype
+
+[Youth](https://bg3.wiki/wiki/Youth)
+
+- Balanced
+- Explorer
+- Tactician
+
+## Balanced Difficulty Stats
+
+### Level
+
+3
+
+### HP
+
+22
+
+### AC
+
+11
+
+### Initiative
+
++1
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+0 m (0 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 14<br>(+2) | 12<br>(+1) | 12<br>(+1) | 10<br>(0) | 8<br>(-1) | 8<br>(-1) |
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +2 | +1 | +1 | 0 | -1 | -1 |
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+
+## Explorer Difficulty Stats
+
+### Level
+
+3
+
+### HP
+
+15
+
+### AC
+
+11
+
+### Initiative
+
++1
+
+### Proficiency
+
++4
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+0 m (0 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 14<br>(+2) | 12<br>(+1) | 12<br>(+1) | 10<br>(0) | 8<br>(-1) | 8<br>(-1) |
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +2 | +1 | +1 | 0 | -1 | -1 |
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+
+## Tactician Difficulty Stats
+
+### Level
+
+3
+
+### HP
+
+28
+
+### AC
+
+11
+
+### Initiative
+
++1
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+0 m (0 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 14<br>(+2) | 12<br>(+1) | 12<br>(+1) | 10<br>(0) | 8<br>(-1) | 8<br>(-1) |
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +2 | +1 | +1 | 0 | -1 | -1 |
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+
+## Technical
+
+### UID
+
+`S_CRE_InfirmaryAmbushGuard04`
+
+### UUID
+
+`3efd4f36-05d3-4a30-80e8-59fd14215fd5`
+
+### Stats
+
+`Githyanki_Teenager`
+
+### Eqp.
+
+`EQP_Longsword_StuddedLeather`
+
+### Trs.
+
+`CRE_Gith_Generic`
+
+**Youth Pyrindath** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+
+> “ So far not one patrol has found the device. But so far not one patrol has had me in it. „
+
+— Pyrindath
+
+## Involvement
+
+### Act One
+
+Pyrindath is in the [Crèche Infirmary](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Infirmary_and_Dormitory), kneeling to the right from the entrance, watching two kids honing their [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) skill.
+
+If spoken to, she anxiously mentions that if she is seen talking to an *istik*, the [captain](https://bg3.wiki/wiki/Therezzyn) will not allow her to join the patrol. If the interacting party member is githyanki, Pyrindath bitterly comments that the mysterious weapon has not been found because she has not yet taken part in the search, and hopes the captain will send her next time.
+
+## Combat
+
+### Attacks and actions
+
+[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+
+Make a melee attack with your equipped weapon.
+
+- Melee: 1.5 m (5 ft)
+
+### Loot
+
+- [Longsword](https://bg3.wiki/wiki/Longsword)
+- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)

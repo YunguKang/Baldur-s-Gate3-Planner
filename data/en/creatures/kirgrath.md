@@ -1,0 +1,335 @@
+---
+id: kirgrath
+title_en: Kirgrath
+section: creatures
+source_url: https://bg3.wiki/wiki/Kirgrath
+source_revision: 445157
+source_lastmod: '2026-11-28T04:32:12Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Creature pages with no model
+- Creatures Resistant to all Poison
+- Transcripts
+- Humanoids
+- Dwarves
+- Duergar
+- Characters
+- Characters in Act One
+- Characters in Grymforge
+- Members of Clan Flameshade
+- Rangers
+- Replacement characters
+---
+
+# Kirgrath
+
+## Kirgrath
+
+- In-game
+- Portrait
+
+### Identity
+
+Male
+
+### Voice / Actor
+
+- [Peter Hannah](https://www.imdb.com/name/nm0360307)
+
+### Faction
+
+[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+
+## Stats
+
+### Size
+
+[Medium](https://bg3.wiki/wiki/Medium)
+
+### Type
+
+[Humanoid](https://bg3.wiki/wiki/Humanoid)
+
+### Race
+
+[Dwarf](https://bg3.wiki/wiki/Dwarf)
+
+### Subrace
+
+[Duergar](https://bg3.wiki/wiki/Duergar)
+
+### Class
+
+[Ranger](https://bg3.wiki/wiki/Ranger)
+
+- Balanced
+- Explorer
+- Tactician
+
+## Balanced Difficulty Stats
+
+### Level
+
+5
+
+### HP
+
+44
+
+### AC
+
+14
+
+### Initiative
+
++2
+
+### Proficiency
+
++3
+
+### Movement
+
+7.5 m (25 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+24 m (80 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 12<br>(+1) | 15<br>(+2) | 12<br>(+1) | 10<br>(0) | 12<br>(+1) | 12<br>(+1) |
+
+| **STR** | **DEX** | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+4** | **+5** | +1 | 0 | +1 | +1 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 1 | 2 | 1 |
+
+## Features
+
+- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
+- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+
+## Explorer Difficulty Stats
+
+### Level
+
+5
+
+### HP
+
+30
+
+### AC
+
+14
+
+### Initiative
+
++2
+
+### Proficiency
+
++5
+
+### Movement
+
+7.5 m (25 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+24 m (80 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 12<br>(+1) | 15<br>(+2) | 12<br>(+1) | 10<br>(0) | 12<br>(+1) | 12<br>(+1) |
+
+| **STR** | **DEX** | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+6** | **+7** | +1 | 0 | +1 | +1 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 1 | 2 | 1 |
+
+## Features
+
+- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
+- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+
+## Tactician Difficulty Stats
+
+### Level
+
+5
+
+### HP
+
+57
+
+### AC
+
+14
+
+### Initiative
+
++2
+
+### Proficiency
+
++3
+
+### Movement
+
+7.5 m (25 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+24 m (80 ft)
+
+### XP reward
+
+75
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 12<br>(+1) | 15<br>(+2) | 12<br>(+1) | 10<br>(0) | 12<br>(+1) | 12<br>(+1) |
+
+| **STR** | **DEX** | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+4** | **+5** | +1 | 0 | +1 | +1 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 1 | 2 | 1 |
+
+## Features
+
+- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
+- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+
+## Technical
+
+### UID
+
+`S_UND_DuergarRebelFrantic`
+
+### UUID
+
+`93529dbc-a5b5-4e77-a0b7-bcb8204173b2`
+
+### Stats
+
+`UND_KC_Kirgrath`
+
+### Eqp.
+
+`EQP_Duergar_Crossbow_Dagger_StuddedLeather`
+
+### Trs.
+
+`UND_Duergar_Generic`
+
+**Kirgrath** is a special replacement character in the [Grymforge](https://bg3.wiki/wiki/Grymforge) who takes control of the [gnome](https://bg3.wiki/wiki/Gnome) slaves. Kirgrath appears if [Brithvar](https://bg3.wiki/wiki/Brithvar) dies during the mutiny against [Nere](https://bg3.wiki/wiki/Nere).
+
+> “ Get a *drugnin'* move on. „
+
+— Kirgrath
+
+## Involvement
+
+### Act One
+
+Kirgrath only appears if both Nere and Brithvar are dead. He takes over for [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade), and must be convinced to free the gnome slaves:
+
+[1]
+
+- [INTIMIDATION] Set them free, or I will thrash you like I thrashed Nere. (DC 10) *(if not a Barbarian)*
+- [BERSERKER] [INTIMIDATION] RELEASE THEM, **NOW!** (DC 10)
+- [BARBARIAN] [INTIMIDATION] You sure they're worth **dying over?** (DC 10)
+- [PERSUASION] Let the gnomes go. They'll just slow you down. (DC 10)
+
+## Combat
+
+### Attacks and actions
+
+[Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Action)
+
+Become Invisible.
+
+- Range: Self
+- Recharge: Per combat
+
+[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+
+Make a melee attack with your equipped weapon.
+
+- Melee: 1.5 m (5 ft)
+
+[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+
+Make a ranged attack with your equipped weapon.
+
+- Range: 18 m (60 ft)
+
+### Tactician only
+
+[Shove](https://bg3.wiki/wiki/Shove) (Bonus Action)
+
+Try to push your target away. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+
+The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+
+- Range: 1.5 m (5 ft)
+- Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance)
+
+### Loot
+
+- [Dagger](https://bg3.wiki/wiki/Dagger)
+- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+
+## Related quests
+
+- [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
+- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+
+## Notes and references
+
+1. ↑ Dialogue file: [Act1/Underdark/UND_DuergarCamp_RebelsExtort](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_DuergarCamp_RebelsExtort.html)

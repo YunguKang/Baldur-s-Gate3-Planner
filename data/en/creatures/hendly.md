@@ -1,0 +1,274 @@
+---
+id: hendly
+title_en: Hendly
+section: creatures
+source_url: https://bg3.wiki/wiki/Hendly
+source_revision: 427201
+source_lastmod: '2026-11-28T04:29:06Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Creature pages with no in-game
+- Creature pages with no quote
+- Followers of Shar
+- Characters
+- Characters in the Cloister of Sombre Embrace
+- Characters in Act Three
+- Humans
+- Humanoids
+---
+
+# Hendly
+
+## Sharran Sentry Hendly
+
+- Model
+- Portrait
+
+### Voice / Actor
+
+- [Peter Hannah](https://www.imdb.com/name/nm0360307)
+
+### Faction
+
+[Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
+
+## Stats
+
+### Size
+
+Medium
+
+### Type
+
+[Humanoid](https://bg3.wiki/wiki/Humanoid)
+
+### Race
+
+[Human](https://bg3.wiki/wiki/Human)
+
+### Archetype
+
+[Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry)
+
+### Class
+
+[Fighter](https://bg3.wiki/wiki/Fighter)
+
+- Balanced
+- Explorer
+- Tactician
+
+## Balanced Difficulty Stats
+
+### Level
+
+4
+
+### HP
+
+48
+
+### AC
+
+16
+
+### Initiative
+
++1
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+24 m (80 ft)
+
+### XP reward
+
+320
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 18<br>(+4) | 12<br>(+1) | 14<br>(+2) | 12<br>(+1) | 12<br>(+1) | 14<br>(+2) |
+
+| **STR** | DEX | **CON** | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+6** | +1 | **+4** | +1 | +1 | +2 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 4 | 1 | 1 |
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+
+## Explorer Difficulty Stats
+
+### Level
+
+4
+
+### HP
+
+33
+
+### AC
+
+16
+
+### Initiative
+
++1
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+24 m (80 ft)
+
+### XP reward
+
+320
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 18<br>(+4) | 12<br>(+1) | 14<br>(+2) | 12<br>(+1) | 12<br>(+1) | 14<br>(+2) |
+
+| **STR** | DEX | **CON** | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+6** | +1 | **+4** | +1 | +1 | +2 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 4 | 1 | 1 |
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+
+## Tactician Difficulty Stats
+
+### Level
+
+4
+
+### HP
+
+62
+
+### AC
+
+16
+
+### Initiative
+
++1
+
+### Proficiency
+
++2
+
+### Movement
+
+9 m (30 ft)
+
+### Weight
+
+75 kg (150 lb)
+
+### Darkvision
+
+24 m (80 ft)
+
+### XP reward
+
+320
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 18<br>(+4) | 12<br>(+1) | 14<br>(+2) | 12<br>(+1) | 12<br>(+1) | 14<br>(+2) |
+
+| **STR** | DEX | **CON** | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| **+6** | +1 | **+4** | +1 | +1 | +2 |
+
+| Athletics | Acrobatics | Perception |
+|---|---|---|
+| 4 | 1 | 1 |
+
+## Features
+
+- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+
+## Technical
+
+### UID
+
+`S_LOW_GrottoCheckpointGuard_002`
+
+### UUID
+
+`4ed10e2c-72d0-47cd-aee3-ecd531205ac8`
+
+### Stats
+
+`LOW_HouseOfGrief_Cultist_Sentry`
+
+### Eqp.
+
+`EQP_LOW_HouseOfGrief_Sentry`
+
+### Trs.
+
+`LOW_Grotto_Sharran`
+
+**Hendly** is a [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+
+## Involvement
+
+Hendley guards the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -375 Y: -1663.
+
+If Shadowheart remains loyal to [Shar](https://bg3.wiki/wiki/Shar) in [Act Two](https://bg3.wiki/wiki/Act_Two), she has an option to expose [Viconia DeVir's](https://bg3.wiki/wiki/Viconia_DeVir) disobedience to their goddess. The followers of Shar inside the cloister then turn on Viconia, except for Hendly, who – together with [Baxta](https://bg3.wiki/wiki/Baxta), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Hyrald](https://bg3.wiki/wiki/Hyrald), [Lamona](https://bg3.wiki/wiki/Lamona) and [Imwise](https://bg3.wiki/wiki/Imwise) – remain loyal to her.
+
+## Combat
+
+### Attacks and actions
+
+[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
+
+Make a melee attack with your equipped weapon.
+
+- Melee: 1.5 m (5 ft)
+
+### Loot
+
+- [Iron-Banded Shield](https://bg3.wiki/wiki/Iron-Banded_Shield)
+- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
+- [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
