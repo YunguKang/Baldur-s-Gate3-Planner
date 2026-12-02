@@ -60,7 +60,7 @@ wiki_categories:
 
 ### 면역을 주는 것
 
-- [깃털 낙하](https://bg3.wiki/wiki/Feather_Fall_(condition)): [깃털 낙하](https://bg3.wiki/wiki/Feather_Fall), [깃털 낙하 물약](https://bg3.wiki/wiki/Potion_of_Feather_Fall), [깃털 낙하 주문서](https://bg3.wiki/wiki/Scroll_of_Feather_Fall), [까마귀 징표](https://bg3.wiki/wiki/Corvid_Token)가 부여하는 상태.
+- [깃털 낙하](https://bg3.wiki/wiki/Feather_Fall_(condition)): [깃털 낙하](https://bg3.wiki/wiki/Feather_Fall), [깃털 낙하 물약](https://bg3.wiki/wiki/Potion_of_Feather_Fall), [깃털 낙하 두루마리](https://bg3.wiki/wiki/Scroll_of_Feather_Fall), [까마귀 징표](https://bg3.wiki/wiki/Corvid_Token)가 부여하는 상태.
 - [거미줄](https://bg3.wiki/wiki/Web): 이 주문이 만든 [거미줄](surfaces/web-surface.md) 표면에 착지하면 높이에 관계없이 모든 낙하 피해가 무효화된다.
 - [바람의 장막](https://bg3.wiki/wiki/Veil_of_the_Wind): [니룰나](https://bg3.wiki/wiki/Nyrulna)가 부여하는 지속 효과 특성.
 - [아스트랄 중력](https://bg3.wiki/wiki/Astral_Gravity): [아스트랄계](https://bg3.wiki/wiki/Astral_Plane)와 [섀도펠](https://bg3.wiki/wiki/Shadowfell)에서 부여되는 상태.

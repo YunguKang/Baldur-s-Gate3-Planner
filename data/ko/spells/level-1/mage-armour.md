@@ -81,7 +81,7 @@ UID
 그 밖의 습득 방법:
 
 - 2레벨 이상에서 [섬뜩한 영창](../../features/other/eldritch-invocation.md) [그림자 갑옷](../../features/passive/armour-of-shadows.md)을 선택한 [워락](../../classes/warlock.md)에게도 부여된다. 이 버전의 주문은 시전자만 대상으로 하며 [주문 슬롯](../spells.md)을 소모하지 않는다.
-- [위저드](../../classes/wizard.md)는 [마법사의 갑옷 주문서](https://bg3.wiki/wiki/Scroll_of_Mage_Armour)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있다.
+- [위저드](../../classes/wizard.md)는 [마법사의 갑옷 두루마리](https://bg3.wiki/wiki/Scroll_of_Mage_Armour)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있다.
 
 ## 비고
 

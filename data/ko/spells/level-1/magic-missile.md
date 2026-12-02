@@ -75,7 +75,7 @@ UID
 
 그 밖의 습득 방법:
 
-- [위저드](../../classes/wizard.md)는 [마법 화살 주문서](https://bg3.wiki/wiki/Scroll_of_Magic_Missile)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있다.
+- [위저드](../../classes/wizard.md)는 [마법 화살 두루마리](https://bg3.wiki/wiki/Scroll_of_Magic_Missile)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있다.
 
 ## 비고
 

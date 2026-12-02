@@ -83,7 +83,7 @@ UID
 그 밖의 습득 방법:
 
 - 9레벨 이상에서 [섬뜩한 영창](../../features/other/eldritch-invocation.md) [무덤의 속삭임](../../features/passive/whispers-of-the-grave.md)을 선택한 [워락](../../classes/warlock.md)에게도 부여된다.
-- [위저드](../../classes/wizard.md)는 [망자와 대화 주문서](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 *없다*.
+- [위저드](../../classes/wizard.md)는 [망자와 대화 두루마리](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 *없다*.
 
 ## 비고
 

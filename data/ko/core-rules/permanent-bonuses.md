@@ -75,7 +75,7 @@ wiki_categories:
 
 #### 획득 방법
 
-[황폐한 마을](https://bg3.wiki/wiki/Blighted_Village) 아래 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar)의 숨겨진 구역에 있는 관 중 하나에서 고유한 [쿼짓 소환 주문서](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit)를 찾는다. 위저드는 이 주문을 [필사](transcribing-scrolls.md)할 수 있고, 다른 주문 시전 클래스(소서러, 위저드, 워락)는 올바른 [대화 선택지](https://bg3.wiki/wiki/Shovel_(familiar)#Permanently_acquiring_Shovel)를 통해 그녀를 소환하는 능력을 얻을 수 있다.
+[황폐한 마을](https://bg3.wiki/wiki/Blighted_Village) 아래 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar)의 숨겨진 구역에 있는 관 중 하나에서 고유한 [쿼짓 소환 두루마리](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit)를 찾는다. 위저드는 이 주문을 [필사](transcribing-scrolls.md)할 수 있고, 다른 주문 시전 클래스(소서러, 위저드, 워락)는 올바른 [대화 선택지](https://bg3.wiki/wiki/Shovel_(familiar)#Permanently_acquiring_Shovel)를 통해 그녀를 소환하는 능력을 얻을 수 있다.
 
 ### 악기 숙련
 

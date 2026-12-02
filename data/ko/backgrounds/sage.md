@@ -30,7 +30,7 @@ wiki_categories:
 
 | 일반 | 일반 | 일반 | 일반 |
 |---|---|---|---|
-| 어디서나/여러 지역 | 20 | **소생술사** | **[게일의](https://bg3.wiki/wiki/Gale) 지시를 정확히 따라 그를 부활시킨다.** • 게일을 오리진으로 플레이하면 [진정한 부활 주문서](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)를 받는 즉시 이 고양감을 얻는다. 게일이 동료라면 파티에 다른 현자 캐릭터가 있어야 한다.<br>• [열린 주머니에서 나온 두루마리](https://bg3.wiki/wiki/Scroll_(Gale's_Pouch))를 [그림포지](../locations/grymforge.md)의 용암 줄기에 던져 넣으면 쪽지와 메핏과의 대화를 건너뛸 수 있다. |
+| 어디서나/여러 지역 | 20 | **소생술사** | **[게일의](https://bg3.wiki/wiki/Gale) 지시를 정확히 따라 그를 부활시킨다.** • 게일을 오리진으로 플레이하면 [진정한 부활 두루마리](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)를 받는 즉시 이 고양감을 얻는다. 게일이 동료라면 파티에 다른 현자 캐릭터가 있어야 한다.<br>• [열린 주머니에서 나온 두루마리](https://bg3.wiki/wiki/Scroll_(Gale's_Pouch))를 [그림포지](../locations/grymforge.md)의 용암 줄기에 던져 넣으면 쪽지와 메핏과의 대화를 건너뛸 수 있다. |
 | 어디서나/여러 지역 | 26 | **무덤에서 온 속삭임** | **[망자와 대화](../spells/level-3/speak-with-dead.md)하여 지혜를 얻는다.** • 주문의 출처와 상관없이, 한 플레이에서 파티원이 망자와 대화를 처음 사용할 때 주어진다.<br>• 파티에 현자 캐릭터가 없는 상태에서 시체를 처음 심문했다면 더는 얻을 수 없다. |
 | 어디서나/여러 지역 | 30 | **금지된 비전**[1] | **일리시드 마법에 관한 [오멜룸의](../creatures/omeluum.md) [기록](https://bg3.wiki/wiki/On_Illithids,_Volume_XXVI)을 읽는다.** • 이 책은 실제로 다음 장소에서 구할 수 있다. • *1막:* 오멜룸의 버섯 퀘스트를 완료한 뒤 오멜룸에게서 직접 구입한다.<br>• *3막:* [하부 도시](../locations/lower-city.md)의 [난시 그레타](https://bg3.wiki/wiki/Nansi_Gretta)에게서 구입한다. |
 | 1막 | 1막 | 1막 | 1막 |

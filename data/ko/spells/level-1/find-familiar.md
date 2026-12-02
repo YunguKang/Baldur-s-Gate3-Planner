@@ -71,7 +71,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 그 밖의 습득 방법:
 
-- [위저드](../../classes/wizard.md)가 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있는 두루마리는 없다. [패밀리어 찾기 주문서](https://bg3.wiki/wiki/Scroll_of_Find_Familiar)는 서드파티 도구 없이는 얻을 수 없다.
+- [위저드](../../classes/wizard.md)가 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있는 두루마리는 없다. [패밀리어 찾기 두루마리](https://bg3.wiki/wiki/Scroll_of_Find_Familiar)는 서드파티 도구 없이는 얻을 수 없다.
 
 ## 비고
 

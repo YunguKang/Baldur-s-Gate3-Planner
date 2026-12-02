@@ -150,7 +150,7 @@ wiki_categories:
 
 - **주문 내성 난이도**: 내성 굴림이 가능한 주문의 난이도는 다음 공식으로 정해진다. 8 + 숙련 보너스 + 주문 시전 능력치 수정치
 
-- 파이터와 로그를 제외한 각 클래스에는 주문 시전 능력치가 있으며, 이는 클래스 특성(주문서에서 해당 클래스 탭 아래에 나오는 특성)과 주문 시전 능력치 수정치를 요구하는 주문에 쓰인다. 일부 비클래스 특성도 이 주문 시전 능력치를 사용하는데, 아이템([두루마리](https://bg3.wiki/wiki/Scrolls) 포함)으로 시전하는 주문, 재시전 가능한 주문의 무료 재시전(출처와 무관), [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) 등이 그렇다. 멀티클래스 캐릭터는 비클래스 특성에 가장 새로운 클래스(가장 최근에 레벨 1에 도달한 클래스)의 주문 시전 능력치를 사용한다. 일부 클래스 특성은 버그로 인해 가장 새로운 클래스의 주문 시전 능력치를 잘못 사용하며, 이는 해당 특성의 문서에 적혀 있다.
+- 파이터와 로그를 제외한 각 클래스에는 주문 시전 능력치가 있으며, 이는 클래스 특성(두루마리에서 해당 클래스 탭 아래에 나오는 특성)과 주문 시전 능력치 수정치를 요구하는 주문에 쓰인다. 일부 비클래스 특성도 이 주문 시전 능력치를 사용하는데, 아이템([두루마리](https://bg3.wiki/wiki/Scrolls) 포함)으로 시전하는 주문, 재시전 가능한 주문의 무료 재시전(출처와 무관), [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) 등이 그렇다. 멀티클래스 캐릭터는 비클래스 특성에 가장 새로운 클래스(가장 최근에 레벨 1에 도달한 클래스)의 주문 시전 능력치를 사용한다. 일부 클래스 특성은 버그로 인해 가장 새로운 클래스의 주문 시전 능력치를 잘못 사용하며, 이는 해당 특성의 문서에 적혀 있다.
 
 - 파이터와 로그는 주문 시전 능력치가 제대로 정의되어 있지 않아 시전자의 기본 주문 시전 능력치를 사용한다. 기본 주문 시전 능력치는 사용자 지정 캐릭터와 오리진 캐릭터 [아스타리온](https://bg3.wiki/wiki/Astarion), [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), [게일](https://bg3.wiki/wiki/Gale), [카를라크](https://bg3.wiki/wiki/Karlach), [레이젤](https://bg3.wiki/wiki/Lae'zel)의 경우 지능이고, [할신](https://bg3.wiki/wiki/Halsin), [자헤이라](https://bg3.wiki/wiki/Jaheira), [민스크](https://bg3.wiki/wiki/Minsc), [민타라](https://bg3.wiki/wiki/Minthara), [섀도하트](https://bg3.wiki/wiki/Shadowheart)는 지혜를 사용하며, 마지막으로 [윌](https://bg3.wiki/wiki/Wyll)은 매력을 사용한다. 단일 클래스 캐릭터라면 예상대로 작동하지만, 멀티클래스이고 가장 최근에 고른 클래스가 파이터나 로그라면 그다음으로 최근인 클래스의 주문 시전 능력치가 대신 쓰인다.
 
@@ -159,7 +159,7 @@ wiki_categories:
 - 주문 시전 능력치 [지능](abilities/intelligence.md) [지혜](abilities/wisdom.md) [매력](abilities/charisma.md) [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster)<br> [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight)<br> [위저드](../classes/wizard.md) [클레릭](../classes/cleric.md)<br> [드루이드](../classes/druid.md)<br> [몽크](https://bg3.wiki/wiki/Monk)<br> [레인저](https://bg3.wiki/wiki/Ranger) [바바리안](https://bg3.wiki/wiki/Barbarian)<br> [바드](https://bg3.wiki/wiki/Bard)<br> [팔라딘](https://bg3.wiki/wiki/Paladin)<br> [소서러](../classes/sorcerer.md)<br> [워락](../classes/warlock.md)
 
 - 시전자가 가진 특정 [상태와 장비](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC)도 주문 내성 난이도에 영향을 줄 수 있다.
-- 주문 시전 클래스는 주문서(단축키 "K")에서 자신의 주문 내성 난이도를 확인할 수 있다. 대상의 내성 굴림은 대상을 살펴보면(단축키 "T") 확인할 수 있다.
+- 주문 시전 클래스는 두루마리(단축키 "K")에서 자신의 주문 내성 난이도를 확인할 수 있다. 대상의 내성 굴림은 대상을 살펴보면(단축키 "T") 확인할 수 있다.
 
 - **무기 행동 난이도**
   - 대부분의 무기는 숙련된 사용자가 특수한 "[무기 행동](https://bg3.wiki/wiki/Weapon_actions)"을 할 수 있게 해 주며, 보통 짧은 휴식당 한 번으로 제한된다(예: [척추 꺾기](https://bg3.wiki/wiki/Backbreaker)). 이런 행동에는 대상에게 상태를 걸 기회가 포함된 경우가 많고, 대상은 그 상태를 피하려면 내성 굴림을 시도해야 한다. 각 무기 행동은 어디에도 표시되지 않는 고유한 난이도 보너스를 줄 수 있으며, 흔히 +2이다. 무기 행동에 대한 내성 굴림의 난이도는 다음과 같이 계산된다. 무기 행동 난이도 = 8 + 숙련 보너스 + [근력](abilities/strength.md) 또는 [민첩](abilities/dexterity.md) 수정치(더 높은 쪽) + 무기 행동 고유 난이도 보너스

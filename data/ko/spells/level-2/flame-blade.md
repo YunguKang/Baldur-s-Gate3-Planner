@@ -85,7 +85,7 @@ UID
 
 그 밖의 습득 방법:
 
-- [위저드](../../classes/wizard.md)는 [화염 검 주문서](https://bg3.wiki/wiki/Scroll_of_Flame_Blade)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 *없다*.
+- [위저드](../../classes/wizard.md)는 [화염 검 두루마리](https://bg3.wiki/wiki/Scroll_of_Flame_Blade)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 *없다*.
 
 ## 비고
 

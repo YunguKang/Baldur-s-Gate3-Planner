@@ -49,6 +49,6 @@ wiki_categories:
 [사망](https://bg3.wiki/wiki/Dead)한 크리처는 일반적인 방법으로는 치유할 수 없지만, 사망한 플레이어 캐릭터와 동료는 다음과 같은 강력한 마법으로 부활시킬 수 있다.
 
 - [소생](https://bg3.wiki/wiki/Revivify)
-- [소생 주문서](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- [진정한 부활 주문서](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
+- [소생 두루마리](https://bg3.wiki/wiki/Scroll_of_Revivify)
+- [진정한 부활 두루마리](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
 - 금화 200으로 [위더스](https://bg3.wiki/wiki/Withers)의 서비스를 통한 부활

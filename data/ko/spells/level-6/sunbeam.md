@@ -97,7 +97,7 @@ UID
 
 그 밖의 습득 방법:
 
-- [6레벨 주문 슬롯](../spells.md)이 있는 [위저드](../../classes/wizard.md)는 [태양 광선 주문서](https://bg3.wiki/wiki/Scroll_of_Sunbeam)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있다.
+- [6레벨 주문 슬롯](../spells.md)이 있는 [위저드](../../classes/wizard.md)는 [태양 광선 두루마리](https://bg3.wiki/wiki/Scroll_of_Sunbeam)를 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있다.
 
 ## 비고
 

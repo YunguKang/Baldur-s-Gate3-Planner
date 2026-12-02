@@ -31,7 +31,7 @@ wiki_categories:
 ### 멀티클래스
 
 - [멀티클래스](https://bg3.wiki/wiki/Classes#Multiclassing) 캐릭터는 필사한 위저드 주문을 자신의 어떤 주문 슬롯으로든 사용할 수 있다. 그러나 필사한 주문은 위저드 주문으로 준비해야 하므로, 사용 가능한 위저드 주문 준비 슬롯 수에 제한된다. 이 슬롯의 수는 캐릭터의 위저드 레벨과 지능 수정치의 합으로 정해진다.[2]
-  - 위저드가 레벨이 너무 높은 위저드 주문의 두루마리를 필사하려 하면 "주문 배우기"가 회색으로 표시되고 "위저드 레벨이 너무 낮음"이라고 나오지만, 이는 반드시 사실은 아니다. 실제로는 더 높은 레벨의 주문서를 필사하려면 그 캐릭터의 주문 시전 클래스들의 [유효 주문시전자 레벨](https://bg3.wiki/wiki/Spells)이 그 주문을 시전할 수 있을 만큼 높아야 한다. 두루마리에 담긴 어떤 위저드 주문이든 필사하는 데는 위저드 레벨이 하나만 있으면 된다.[3] 예를 들어 *위저드 1/바드 2* 캐릭터는 2레벨 주문 슬롯이 있으므로 2레벨 위저드 주문인 [생각 탐지](https://bg3.wiki/wiki/Detect_Thoughts)를 필사할 수 있다. 다만 이 경우 레벨 업 때는 두 클래스 어느 쪽에서도 2레벨 주문을 배울 수 없다.
+  - 위저드가 레벨이 너무 높은 위저드 주문의 두루마리를 필사하려 하면 "주문 배우기"가 회색으로 표시되고 "위저드 레벨이 너무 낮음"이라고 나오지만, 이는 반드시 사실은 아니다. 실제로는 더 높은 레벨의 두루마리를 필사하려면 그 캐릭터의 주문 시전 클래스들의 [유효 주문시전자 레벨](https://bg3.wiki/wiki/Spells)이 그 주문을 시전할 수 있을 만큼 높아야 한다. 두루마리에 담긴 어떤 위저드 주문이든 필사하는 데는 위저드 레벨이 하나만 있으면 된다.[3] 예를 들어 *위저드 1/바드 2* 캐릭터는 2레벨 주문 슬롯이 있으므로 2레벨 위저드 주문인 [생각 탐지](https://bg3.wiki/wiki/Detect_Thoughts)를 필사할 수 있다. 다만 이 경우 레벨 업 때는 두 클래스 어느 쪽에서도 2레벨 주문을 배울 수 없다.
   - 캐릭터의 유효 주문시전자 레벨은 그 캐릭터의 [주문시전자](https://bg3.wiki/wiki/Spells#Spellcasters) 클래스 중 어느 것이 완전 시전자, 절반 시전자, 3분의 1 시전자인지에 크게 좌우된다.
 - [클래스 변경](https://bg3.wiki/wiki/Withers#Services)으로 캐릭터가 더 이상 위저드가 아니게 되면 필사한 주문을 쓸 수 없게 된다. 그러나 같은 캐릭터가 나중에 위저드 레벨을 1 이상 얻으면 이전에 필사한 주문을 다시 준비할 수 있다.
 
@@ -85,13 +85,13 @@ wiki_categories:
 
 [위저드](../classes/wizard.md)는 [드루이드](../classes/druid.md), [클레릭](../classes/cleric.md), [팔라딘](https://bg3.wiki/wiki/Paladin), [레인저](https://bg3.wiki/wiki/Ranger) 전용 주문처럼 자기 클래스에 속하지 않는 주문이 담긴 두루마리를 필사할 수 없다. 드물게 파티가 다른 클래스 전용 주문이 담긴 두루마리를 찾은 경우, 위저드는 그 주문을 시전할 수는 있지만 나중에 쓰려고 주문책에 필사할 수는 없다. 아래는 위저드 클래스의 것이 아닌 두루마리 목록이다.
 
-- [원조 주문서](https://bg3.wiki/wiki/Scroll_of_Aid)
-- [동물 친화 주문서](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)
-- [화염 검 주문서](https://bg3.wiki/wiki/Scroll_of_Flame_Blade)
-- [마법 열매 주문서](https://bg3.wiki/wiki/Scroll_of_Goodberry)
-- [소생 주문서](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- [망자와 대화 주문서](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)
-- [진정한 부활 주문서](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
+- [원조 두루마리](https://bg3.wiki/wiki/Scroll_of_Aid)
+- [동물 친화 두루마리](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)
+- [화염 검 두루마리](https://bg3.wiki/wiki/Scroll_of_Flame_Blade)
+- [마법 열매 두루마리](https://bg3.wiki/wiki/Scroll_of_Goodberry)
+- [소생 두루마리](https://bg3.wiki/wiki/Scroll_of_Revivify)
+- [망자와 대화 두루마리](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)
+- [진정한 부활 두루마리](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
 - [서명된 무역 허가증](https://bg3.wiki/wiki/Signed_Trade_Visa)
 
 ## 얻을 수 없는 두루마리
@@ -100,15 +100,15 @@ wiki_categories:
 
 게임에서 얻을 수 없지만 서드파티 도구로 생성할 수는 있는 두루마리다.
 
-- [비전 눈 주문서](https://bg3.wiki/wiki/Scroll_of_Arcane_Eye)
-- [주문 반격 주문서](https://bg3.wiki/wiki/Scroll_of_Counterspell)
-- [마법 무효화 주문서](https://bg3.wiki/wiki/Scroll_of_Dispel_Magic)
-- [패밀리어 찾기 주문서](https://bg3.wiki/wiki/Scroll_of_Find_Familiar)
-- [화염 방패: 냉기 주문서](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)
-- [도약 주문서](https://bg3.wiki/wiki/Scroll_of_Jump)
-- [성큼걸음 주문서](https://bg3.wiki/wiki/Scroll_of_Longstrider)
-- [오틸루크의 탄력 구체 주문서](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Resilient_Sphere)
-- [환영의 힘 주문서](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force)
+- [비전 눈 두루마리](https://bg3.wiki/wiki/Scroll_of_Arcane_Eye)
+- [주문 반격 두루마리](https://bg3.wiki/wiki/Scroll_of_Counterspell)
+- [마법 무효화 두루마리](https://bg3.wiki/wiki/Scroll_of_Dispel_Magic)
+- [패밀리어 찾기 두루마리](https://bg3.wiki/wiki/Scroll_of_Find_Familiar)
+- [화염 방패: 냉기 두루마리](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)
+- [도약 두루마리](https://bg3.wiki/wiki/Scroll_of_Jump)
+- [성큼걸음 두루마리](https://bg3.wiki/wiki/Scroll_of_Longstrider)
+- [오틸루크의 탄력 구체 두루마리](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Resilient_Sphere)
+- [환영의 힘 두루마리](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force)
 
 ## 같이 보기
 

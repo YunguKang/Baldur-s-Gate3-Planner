@@ -86,7 +86,7 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 그 밖의 습득 방법:
 
-- [위저드](../../classes/wizard.md)가 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있는 두루마리는 없다. [달빛 광선 주문서](https://bg3.wiki/wiki/Scroll_of_Moonbeam)는 게임에서 완전히 삭제되었다.
+- [위저드](../../classes/wizard.md)가 주문책에 [필사](../../core-rules/transcribing-scrolls.md)할 수 있는 두루마리는 없다. [달빛 광선 두루마리](https://bg3.wiki/wiki/Scroll_of_Moonbeam)는 게임에서 완전히 삭제되었다.
 
 ## 비고
 

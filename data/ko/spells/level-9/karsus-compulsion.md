@@ -82,5 +82,5 @@ UID
 - 발더스 게이트 3에 등장하는 9레벨 주문은 네 개뿐이며, 이 주문은 그중 하나다. 나머지 셋은 다음과 같다.
   - **소원**: 파티가 [블라키스](../../creatures/vlaakith.md)의 힘을 의심하면 [크레쉬 일렉](https://bg3.wiki/wiki/Creche_Y'llek)의 마지막에 블라키스가 시전한다.
   - [권능어: 죽음](power-word-kill.md): [어둠의 충동](../../creatures/the-dark-urge-origin.md)이 오린을 죽이고 [바알](../../creatures/bhaal.md)의 선물을 받아들이면 배운다. [지하 도시 폐허](https://bg3.wiki/wiki/Undercity_Ruins)에서 [바알의 원거리 학살자 기슬레프](https://bg3.wiki/wiki/Ghislev)가 특수 변형을 시전한다.
-  - [완전 부활](../../creatures/withers.md): 쓰러진 동료를 되돌려 달라고 요청하면 [위더스](../../creatures/withers.md)가 시전하며, [진정한 부활 주문서](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)로도 시전할 수 있다.
+  - [완전 부활](../../creatures/withers.md): 쓰러진 동료를 되돌려 달라고 요청하면 [위더스](../../creatures/withers.md)가 시전하며, [진정한 부활 두루마리](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)로도 시전할 수 있다.
 - **소원**, 권능어: 죽음, 완전 부활과 달리 **카서스의 강제**는 발더스 게이트 3를 위해 따로 만들어진 주문이다.

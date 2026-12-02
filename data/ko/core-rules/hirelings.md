@@ -41,7 +41,7 @@ wiki_categories:
 
 용병은 일반 전투원으로 쓰는 것 외에도 다른 용도로 쓸 수 있다.
 
-- 용병은 모두 [소생 주문서](https://bg3.wiki/wiki/Scroll_of_Revivify)를 하나씩 가지고 시작한다. 위더스가 누군가를 직접 부활시키는 데는 200 금화를 받지만 용병 영입에는 100 금화만 받으므로, 이를 이용해 부활 12회분의 돈을 아낄 수 있다.
+- 용병은 모두 [소생 두루마리](https://bg3.wiki/wiki/Scroll_of_Revivify)를 하나씩 가지고 시작한다. 위더스가 누군가를 직접 부활시키는 데는 200 금화를 받지만 용병 영입에는 100 금화만 받으므로, 이를 이용해 부활 12회분의 돈을 아낄 수 있다.
 - 용병을 야영지에 남겨 두고 [원조](https://bg3.wiki/wiki/Aid), [죽음 방비](https://bg3.wiki/wiki/Death_Ward), [이동의 자유](https://bg3.wiki/wiki/Freedom_of_Movement), [영웅들의 연회](https://bg3.wiki/wiki/Heroes'_Feast), [마법사의 갑옷](https://bg3.wiki/wiki/Mage_Armour), [수호의 유대](https://bg3.wiki/wiki/Warding_Bond)처럼 긴 휴식까지 지속되는 이로운 주문을 시전하게 하면, 주력 파티원의 주문 슬롯을 소모하지 않아도 된다.
 - 마찬가지로, 용병 [바드](https://bg3.wiki/wiki/Bard)를 야영지에 남겨 두고 [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))을 나눠 주게 할 수 있다.
 - [변환술 학파](https://bg3.wiki/wiki/Transmutation_School)의 용병 [위저드](../classes/wizard.md)를 야영지에 남겨 두면 [실험적 연금술](https://bg3.wiki/wiki/Experimental_Alchemy) 특성으로 [연금술](alchemy.md)을 더 효과적으로 할 수 있다. 또한 [로그](https://bg3.wiki/wiki/Rogue)나 바드로 멀티클래스를 해서 이 특성에 쓰이는 [의학](skills/medicine.md) 판정에 [전문화](https://bg3.wiki/wiki/Expertise_(passive_feature))를 얻을 수도 있다. 바드 4/위저드 5(또는 그 반대)는 판정에 +13(전문화 8 + 지혜 수정치 5)을 받을 수 있고, 여기에 자신에게 [올빼미의 지혜](https://bg3.wiki/wiki/Owl's_Wisdom)를 시전하면 실패 확률이 1/400(1/20 x 1/20)에 그친다.
