@@ -69,13 +69,13 @@ wiki_categories:
 
 상호작용하는 파티원의 냄새를 스크래치에게 맡게 해 야영지로 오게 한다. 나중에 스크래치가 공을 내밀면 던져서 물어오기 놀이를 한다. 파티원의 소지품에 [스크래치의 공](https://bg3.wiki/wiki/Scratch's_Ball)이 있으면 [패밀리어 찾기: 스크래치](https://bg3.wiki/wiki/Find_Familiar:_Scratch)를 사용할 수 있다.
 
-### 패밀리어 찾기: 건방진 콰짓
+### 패밀리어 찾기: 건방진 쿼짓
 
-[패밀리어 찾기: 건방진 콰짓](https://bg3.wiki/wiki/Find_Familiar:_Cheeky_Quasit) - 건방진 콰짓인 [셔블](https://bg3.wiki/wiki/Shovel_(familiar))(또는 바스켓, 포크)을 소환한다.
+[패밀리어 찾기: 건방진 쿼짓](https://bg3.wiki/wiki/Find_Familiar:_Cheeky_Quasit) - 건방진 쿼짓인 [셔블](https://bg3.wiki/wiki/Shovel_(familiar))(또는 바스켓, 포크)을 소환한다.
 
 #### 획득 방법
 
-[황폐한 마을](https://bg3.wiki/wiki/Blighted_Village) 아래 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar)의 숨겨진 구역에 있는 관 중 하나에서 고유한 [콰짓 소환 주문서](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit)를 찾는다. 위저드는 이 주문을 [필사](transcribing-scrolls.md)할 수 있고, 다른 주문 시전 클래스(소서러, 위저드, 워락)는 올바른 [대화 선택지](https://bg3.wiki/wiki/Shovel_(familiar)#Permanently_acquiring_Shovel)를 통해 그녀를 소환하는 능력을 얻을 수 있다.
+[황폐한 마을](https://bg3.wiki/wiki/Blighted_Village) 아래 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar)의 숨겨진 구역에 있는 관 중 하나에서 고유한 [쿼짓 소환 주문서](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit)를 찾는다. 위저드는 이 주문을 [필사](transcribing-scrolls.md)할 수 있고, 다른 주문 시전 클래스(소서러, 위저드, 워락)는 올바른 [대화 선택지](https://bg3.wiki/wiki/Shovel_(familiar)#Permanently_acquiring_Shovel)를 통해 그녀를 소환하는 능력을 얻을 수 있다.
 
 ### 악기 숙련
 

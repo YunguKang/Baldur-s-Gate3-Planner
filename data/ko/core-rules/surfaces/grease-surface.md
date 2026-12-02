@@ -70,4 +70,4 @@ wiki_categories:
 ## 비고
 
 - 캐릭터를 이 지면 효과 위로 던져도 민첩 내성 굴림을 불리점으로 굴리게 되지 않는다. 전투 기록에 따르면 [넘어짐](https://bg3.wiki/wiki/Prone)이 민첩 내성 굴림보다 먼저 적용되는데도 그렇다.
-- [기름칠 정령](https://bg3.wiki/wiki/Grease_Elemental), [기름칠 메피트](https://bg3.wiki/wiki/Grease_Mephit), [기름덩이](https://bg3.wiki/wiki/Greaseball)의 이동 흔적이나 능력으로 생성된다.
+- [기름칠 정령](https://bg3.wiki/wiki/Grease_Elemental), [기름칠 메핏](https://bg3.wiki/wiki/Grease_Mephit), [기름덩이](https://bg3.wiki/wiki/Greaseball)의 이동 흔적이나 능력으로 생성된다.

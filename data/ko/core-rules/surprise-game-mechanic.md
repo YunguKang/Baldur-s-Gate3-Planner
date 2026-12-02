@@ -64,7 +64,7 @@ wiki_categories:
 - [언더다크](https://bg3.wiki/wiki/Underdark)에서 [석화된 전장](https://bg3.wiki/wiki/Underdark#Petrified_Battlefield)에 다가가면 [스펙테이터](https://bg3.wiki/wiki/Spectator)와 전투가 시작되며, 컷신이 발생해 파티원들이 기습당한다.
 - [언더다크 해변](https://bg3.wiki/wiki/Underdark#Beach)에 다가가면 두에르가와의 대화가 발생한다. 즉시 공격하면 해변의 모든 두에르가가 기습당한다. [게크 콜](https://bg3.wiki/wiki/Gekh_Coal)이 불려 와 적대적으로 변하면 대신 파티원들이 기습당한다.
 - [그림포지](https://bg3.wiki/wiki/Grymforge)에서 [미믹](https://bg3.wiki/wiki/Mimic) 세 마리는 변장한 형태일 때 상호작용하면 항상 파티원들을 기습한다. 원거리에서 공격하면 기습당하지 않고 전투가 시작된다.
-- [아다만틴 대장간](https://bg3.wiki/wiki/Adamantine_Forge_(location))에서 가장 가까운 미스릴 광맥에 다가가면 [마그마 메피트](https://bg3.wiki/wiki/Magma_Mephit)가 파티원들을 기습한다.
+- [아다만틴 대장간](https://bg3.wiki/wiki/Adamantine_Forge_(location))에서 가장 가까운 미스릴 광맥에 다가가면 [마그마 메핏](https://bg3.wiki/wiki/Magma_Mephit)이 파티원들을 기습한다.
 
 ### 2막
 
