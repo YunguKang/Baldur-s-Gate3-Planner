@@ -15,7 +15,7 @@ wiki_categories:
 
 # Confront the Elder Brain
 
-**Confront the Elder Brain** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3.
+**Confront the Elder Brain** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3.
 
 ## Objectives
 
@@ -89,33 +89,33 @@ Quest Complete
 
 > “ Hope is a luxury for those who have a choice. „
 
-— [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian), challenging the player character's lack of hope about their odds of success in confronting an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) empowered by the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus)
+— [Dream Guardian](../creatures/dream-guardian.md), challenging the player character's lack of hope about their odds of success in confronting an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) empowered by the [Crown of Karsus](../items/other/crown-of-karsus.md)
 
 ### Allies in the Final Fight
 
-For a list of possible allies and details on how to recruit them for the final fight, see the quest [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+For a list of possible allies and details on how to recruit them for the final fight, see the quest [Gather Your Allies](gather-your-allies-quest.md).
 
 ### Confronting the Elder Brain
 
-The quest to confront the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) is acquired at the end of [Act Two](https://bg3.wiki/wiki/Act_Two), after the Chosen Three are revealed to be controlling the Elder Brain as part of their plot to take over Baldur's Gate. However, the quest cannot be meaningfully progressed until the quests [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash%27s_Netherstone) and [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone) are completed. [Orin the Red](https://bg3.wiki/wiki/Orin) must be defeated, and [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) must either be defeated or bargained with as part of the subquest [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash%27s_Bargain). Defeating both Orin and Gortash causes a vision of the Elder Brain in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) beneath the city. If Gortash is allied with, then he reveals the Elder Brain's location and tells the party to use the boat under the city to meet him there.
+The quest to confront the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) is acquired at the end of [Act Two](acts/act-two.md), after the Chosen Three are revealed to be controlling the Elder Brain as part of their plot to take over Baldur's Gate. However, the quest cannot be meaningfully progressed until the quests [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone) and [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone) are completed. [Orin the Red](../creatures/orin.md) must be defeated, and [Enver Gortash](../creatures/enver-gortash.md) must either be defeated or bargained with as part of the subquest [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash's_Bargain). Defeating both Orin and Gortash causes a vision of the Elder Brain in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) beneath the city. If Gortash is allied with, then he reveals the Elder Brain's location and tells the party to use the boat under the city to meet him there.
 
 ### The Morphic Pool
 
 The Morphic Pool Dock is north of the Temple of Bhaal waypoint. Approaching the dock before obtaining all three Netherstones results in a swarm of [Cranium Rats](https://bg3.wiki/wiki/Cranium_Rat) attacking.
 
-|  | Entering the Morphic Pool serves as a **[point of no return](https://bg3.wiki/wiki/Time-sensitive_activities)** for [Act Three](https://bg3.wiki/wiki/Act_Three); once the party enters it cannot turn back or go to camp (to [rest](https://bg3.wiki/wiki/Rest),[1] access stored [equipment](https://bg3.wiki/wiki/Equipment) or [weapons](https://bg3.wiki/wiki/Weapon),[2] swap out existing party members,[3] or respec with [Withers](https://bg3.wiki/wiki/Withers)). |
+|  | Entering the Morphic Pool serves as a **[point of no return](../unsorted/time-sensitive-activities.md)** for [Act Three](acts/act-three.md); once the party enters it cannot turn back or go to camp (to [rest](https://bg3.wiki/wiki/Rest),[1] access stored [equipment](../equipment/equipment.md) or [weapons](../equipment/weapons/weapons.md),[2] swap out existing party members,[3] or respec with [Withers](../creatures/withers.md)). |
 |---|---|
 
 - Certain items can still be purchased from [Koll](https://bg3.wiki/wiki/Koll_(kobold)).
-- Companions left at camp still have their dockside interactions after defeating the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain).
-- [Astarion](https://bg3.wiki/wiki/Astarion), [Halsin](https://bg3.wiki/wiki/Halsin), [Jaheira](https://bg3.wiki/wiki/Jaheira), and [Shadowheart](https://bg3.wiki/wiki/Shadowheart) may appear at [High Hall](https://bg3.wiki/wiki/High_Hall) as part of the quest [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies), but they cannot be added to the active party at this point, as they are no longer treated as companions.
-- Hirelings can be obtained from [Withers](https://bg3.wiki/wiki/Withers) in the High Hall, but only if there is empty space in the party.
+- Companions left at camp still have their dockside interactions after defeating the [Netherbrain](../creatures/the-netherbrain.md).
+- [Astarion](../creatures/astarion.md), [Halsin](../creatures/halsin.md), [Jaheira](../creatures/jaheira.md), and [Shadowheart](../creatures/shadowheart.md) may appear at [High Hall](../locations/high-hall.md) as part of the quest [Gather Your Allies](gather-your-allies-quest.md), but they cannot be added to the active party at this point, as they are no longer treated as companions.
+- Hirelings can be obtained from [Withers](../creatures/withers.md) in the High Hall, but only if there is empty space in the party.
 
-Arriving at the Morphic Pool, the party members are repeatedly [Mindbroken](https://bg3.wiki/wiki/Mindbroken) by the Elder Brain and must make several [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 20 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) to not be [Stunned](https://bg3.wiki/wiki/Stunned) as well, as the Elder Brain speaks into their minds, demanding obedience. As the party moves further north, a DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) reveals an ambush near a cluster of brine pools, which can be avoided by sneaking through the area. The ambush consists of several [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer) and [Intellect Gluttons](https://bg3.wiki/wiki/Intellect_Glutton), and the [Emperor](https://bg3.wiki/wiki/The_Emperor) remarks that something is corrupting the creatures.
+Arriving at the Morphic Pool, the party members are repeatedly [Mindbroken](https://bg3.wiki/wiki/Mindbroken) by the Elder Brain and must make several [DC](../core-rules/dice-rolls.md) 20 [Constitution](../core-rules/abilities/constitution.md) [Saving Throws](../core-rules/saving-throws.md) to not be [Stunned](../conditions/stunned.md) as well, as the Elder Brain speaks into their minds, demanding obedience. As the party moves further north, a DC 20 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) reveals an ambush near a cluster of brine pools, which can be avoided by sneaking through the area. The ambush consists of several [Intellect Devourers](../creatures/intellect-devourer.md) and [Intellect Gluttons](https://bg3.wiki/wiki/Intellect_Glutton), and the [Emperor](../creatures/the-emperor.md) remarks that something is corrupting the creatures.
 
 After the ambush, if Gortash was allied with, he is in the next area, ready to assist the party with his Netherstone. The party can choose to strike Gortash twice. The first time, he issues a warning and kicks the player character if they react with sarcasm to his complaint. The second time, he turns hostile.
 
-Once the Morphic Pool's waters are reached, the player character (and Gortash, if present) takes control of the Netherstones to confront what has now become a [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain), with a number of difficult checks:
+Once the Morphic Pool's waters are reached, the player character (and Gortash, if present) takes control of the Netherstones to confront what has now become a [Netherbrain](../creatures/the-netherbrain.md), with a number of difficult checks:
 
 [4]
 
@@ -133,7 +133,7 @@ The brain continues to taunt the party (and Gortash, if present). It says that t
 - [CHARISMA] *Nothing is immune to influence - **determine** to master the brain.* (DC 25)
 - *Bow before the glory of the Netherbrain. Submit to domination.*
 
-The Netherbrain tells the party that it was the one who informed the Chosen of the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact) and planted fear of what [Orpheus](https://bg3.wiki/wiki/Orpheus) could do to their plan. It was the one who let the Emperor slip its leash so that it could retrieve the prism and loosen the Netherstones from the grasps of the Chosen Three.
+The Netherbrain tells the party that it was the one who informed the Chosen of the [Astral Prism](../items/other/mysterious-artefact.md) and planted fear of what [Orpheus](../creatures/orpheus.md) could do to their plan. It was the one who let the Emperor slip its leash so that it could retrieve the prism and loosen the Netherstones from the grasps of the Chosen Three.
 
 Panicking, Gortash, if present, swipes the Netherstones from the party, attempting to dominate the Netherbrain himself. The Netherbrain easily resists him and issues a final command to Gortash: *"die"*, which he does.
 
@@ -168,15 +168,15 @@ The active party awakens in the [Astral Plane](https://bg3.wiki/wiki/Astral_Plan
 
 #### Siding with the Emperor
 
-Talking to the Emperor reveals that only a mind flayer can hope to take down the Netherbrain in its current form, and that this illithid must consume the power of [Prince Orpheus](https://bg3.wiki/wiki/Orpheus) to succeed. As a mind flayer, the Emperor says it can do this and asks that the Netherstones be relinquished to him.
+Talking to the Emperor reveals that only a mind flayer can hope to take down the Netherbrain in its current form, and that this illithid must consume the power of [Prince Orpheus](../creatures/orpheus.md) to succeed. As a mind flayer, the Emperor says it can do this and asks that the Netherstones be relinquished to him.
 
-If the party agrees to the proposal, the Netherstones can be given to the Emperor, who then assimilates Orpheus by devouring his brain. If [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) is in the party and loyal to Orpheus, she is furious at the death of her prince and turns hostile unless pacified by a DC 30 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check).
+If the party agrees to the proposal, the Netherstones can be given to the Emperor, who then assimilates Orpheus by devouring his brain. If [Lae'zel](../creatures/laezel.md) is in the party and loyal to Orpheus, she is furious at the death of her prince and turns hostile unless pacified by a DC 30 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).
 
-The Emperor then joins the party as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower), and they must travel together through a recently opened portal to [High Hall](https://bg3.wiki/wiki/High_Hall).
+The Emperor then joins the party as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower), and they must travel together through a recently opened portal to [High Hall](../locations/high-hall.md).
 
 #### Freeing Orpheus
 
-If the party rejects the Emperor's proposition, he states he has no other choice but to reassimilate with the Netherbrain and leaves the party in the Astral Plane. This occurs when *"I don't believe a word you just said"* is selected, followed by *"I will never trust you"*, by asserting the intent to free Orpheus (if the party has the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer)), by attacking him, or by using the Orphic Hammer to attack the crystals binding Orpheus, regardless of any dialogue. After the Emperor departs, the Orphic Hammer must be equipped by a party member (if not already done), and both binding crystals must be destroyed with it to free Orpheus and advance the quest.
+If the party rejects the Emperor's proposition, he states he has no other choice but to reassimilate with the Netherbrain and leaves the party in the Astral Plane. This occurs when *"I don't believe a word you just said"* is selected, followed by *"I will never trust you"*, by asserting the intent to free Orpheus (if the party has the [Orphic Hammer](../equipment/weapons/orphic-hammer.md)), by attacking him, or by using the Orphic Hammer to attack the crystals binding Orpheus, regardless of any dialogue. After the Emperor departs, the Orphic Hammer must be equipped by a party member (if not already done), and both binding crystals must be destroyed with it to free Orpheus and advance the quest.
 
 It is possible to spurn the Emperor even if the party does not possess the Hammer. In this case, what happens next depends on previous interactions with [Raphael](https://bg3.wiki/wiki/Raphael):
 
@@ -184,21 +184,21 @@ It is possible to spurn the Emperor even if the party does not possess the Hamme
 - If the party made a deal with Raphael and forgot to bring the Orphic Hammer, he appears and delivers the world-saving relic they so negligently misplaced.
 - If Raphael is dead and no party member is carrying the Orphic Hammer upon entering the prism, it cannot be retrieved, and a game over ensues: the party members are overcome by the Netherbrain, transformed into mind flayers, and assimilated.
 
-Once Orpheus is freed, he confronts the party on their choices, saying the party should have let his honour guard kill them, so that this whole situation could have been avoided. He also confronts the player character if they romanced the Emperor or took the [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) in the quest [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg). However, he still agrees to stand down and work with the party. He states that the Emperor was correct and the help of a mind flayer is necessary to take down the Netherbrain. Either the player character or Karlach, if present, can make this sacrifice. Only whoever transforms into a mind flayer can wield the netherstones. If no party member makes this sacrifice, Orpheus himself transforms into a mind flayer and joins the party as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower). Otherwise, he does not transform but still joins the party, which must now travel through a recently opened portal to the [High Hall](https://bg3.wiki/wiki/High_Hall).
+Once Orpheus is freed, he confronts the party on their choices, saying the party should have let his honour guard kill them, so that this whole situation could have been avoided. He also confronts the player character if they romanced the Emperor or took the [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) in the quest [Steal a Githyanki Egg](steal-a-githyanki-egg.md). However, he still agrees to stand down and work with the party. He states that the Emperor was correct and the help of a mind flayer is necessary to take down the Netherbrain. Either the player character or Karlach, if present, can make this sacrifice. Only whoever transforms into a mind flayer can wield the netherstones. If no party member makes this sacrifice, Orpheus himself transforms into a mind flayer and joins the party as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower). Otherwise, he does not transform but still joins the party, which must now travel through a recently opened portal to the [High Hall](../locations/high-hall.md).
 
 ### Upper City
 
 When the party arrive in the [Upper City](https://bg3.wiki/wiki/Upper_City) of Baldur's Gate, it is in shambles, as the entire city is a now a battlefield between several Nautiloids and an army of Red Dragons.
 
-[Kith'rak Voss](https://bg3.wiki/wiki/Voss) teleports in with a group of githyanki to confront the party. If Orpheus was liberated, Voss offers his aid freely. If the Emperor or a party member consumed Orpheus, Voss is furious, but a DC 30 [Persuasion](https://bg3.wiki/wiki/Persuasion) or [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) makes him stand down and begrudgingly lend his aid; otherwise, he attacks.
+[Kith'rak Voss](../creatures/voss.md) teleports in with a group of githyanki to confront the party. If Orpheus was liberated, Voss offers his aid freely. If the Emperor or a party member consumed Orpheus, Voss is furious, but a DC 30 [Persuasion](../core-rules/skills/persuasion.md) or [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) makes him stand down and begrudgingly lend his aid; otherwise, he attacks.
 
-Moving forward, there is building where all of the party's allies are gathered, along with a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) named [Beorn Wunterbrood](https://bg3.wiki/wiki/Beorn_Wunterbrood). The characters who appear are based on which factions were successfully recruited as part of the quest [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies). These allies grant a new action – Call Forth Allies – that can summon reinforcements, grant useful buffs, or create powerful AoE attacks.
+Moving forward, there is building where all of the party's allies are gathered, along with a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) named [Beorn Wunterbrood](../creatures/beorn-wunterbrood.md). The characters who appear are based on which factions were successfully recruited as part of the quest [Gather Your Allies](gather-your-allies-quest.md). These allies grant a new action – Call Forth Allies – that can summon reinforcements, grant useful buffs, or create powerful AoE attacks.
 
 #### Courtyard
 
-Upon approaching the courtyard, the party come across the Watchmen [Gyordi](https://bg3.wiki/wiki/Gyordi), [Goodge](https://bg3.wiki/wiki/Goodge), [Fry](https://bg3.wiki/wiki/Fry), and [Ebber](https://bg3.wiki/wiki/Ebber) running away. A passive DC 20 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) followed by a Dopt with a DC 20 [Persuasion](https://bg3.wiki/wiki/Persuasion), [Intimidation](https://bg3.wiki/wiki/Intimidation), [Deception](https://bg3.wiki/wiki/Deception), or [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check) convinces them to stand and fight, joining the party as allies for the courtyard battle only. On Explorer and Balanced difficulties, there is also a single-use [restoration](https://bg3.wiki/wiki/Restoration) pod that bestows the benefits of a long rest.
+Upon approaching the courtyard, the party come across the Watchmen [Gyordi](https://bg3.wiki/wiki/Gyordi), [Goodge](https://bg3.wiki/wiki/Goodge), [Fry](https://bg3.wiki/wiki/Fry), and [Ebber](https://bg3.wiki/wiki/Ebber) running away. A passive DC 20 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) followed by a Dopt with a DC 20 [Persuasion](../core-rules/skills/persuasion.md), [Intimidation](../core-rules/skills/intimidation.md), [Deception](../core-rules/skills/deception.md), or [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md) convinces them to stand and fight, joining the party as allies for the courtyard battle only. On Explorer and Balanced difficulties, there is also a single-use [restoration](../world/restoration.md) pod that bestows the benefits of a long rest.
 
-Entering the courtyard leads to an all-out battle against various [cultists of the Absolute](https://bg3.wiki/wiki/Absolute#Soldiers), [Goblins](https://bg3.wiki/wiki/Vermit), [Mind Flayer (creature)s](https://bg3.wiki/wiki/Mind_Flayer_(creature)), [Illithid Arcanists](https://bg3.wiki/wiki/Illithid_Arcanist), [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror), [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer), an [Ogre](https://bg3.wiki/wiki/Ogre_(creature)), and a [Spectator](https://bg3.wiki/wiki/Spectator).
+Entering the courtyard leads to an all-out battle against various [cultists of the Absolute](../unsorted/absolute.md), [Goblins](https://bg3.wiki/wiki/Vermit), [Mind Flayer (creature)s](https://bg3.wiki/wiki/Mind_Flayer_(creature)), [Illithid Arcanists](https://bg3.wiki/wiki/Illithid_Arcanist), [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror), [Intellect Devourers](../creatures/intellect-devourer.md), an [Ogre](../creatures/ogre-creature.md), and a [Spectator](../creatures/spectator.md).
 
 It is possible to bypass this battle by avoiding the main entrance and instead approaching the High Hall through the northern or southern routes with stealth and invisibility.
 
@@ -210,9 +210,9 @@ Instead of the courtyard, the party can take a hidden route through the [Upper C
 
 After fighting or sneaking their way through the courtyard or the sewers, the party enters the High Hall proper.
 
-The hall contains intellect devourers and mind flayers, as well as Banite and Bhaalist cultists. A [Nautiloid](https://bg3.wiki/wiki/Nautiloid_(Creature)) arrives and bombards areas while summoning mind flayers, intellect devourers, and [intellect gluttons](https://bg3.wiki/wiki/Intellect_Glutton) every turn.
+The hall contains intellect devourers and mind flayers, as well as Banite and Bhaalist cultists. A [Nautiloid](../creatures/nautiloid-creature.md) arrives and bombards areas while summoning mind flayers, intellect devourers, and [intellect gluttons](https://bg3.wiki/wiki/Intellect_Glutton) every turn.
 
-There are two paths to the top. The left path has a [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness) door that must be broken down, lockpicked, or unlocked with the corresponding key. The right path has a high wall that most characters cannot jump up, but a nearby statue can be pushed over (with a [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check)) to provide a foothold.
+There are two paths to the top. The left path has a [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness) door that must be broken down, lockpicked, or unlocked with the corresponding key. The right path has a high wall that most characters cannot jump up, but a nearby statue can be pushed over (with a [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md)) to provide a foothold.
 
 At the top of both paths is a door to the stem of the Netherbrain. Approaching the brainstem *with any character* causes a cutscene in which the bombarding Nautiloid is destroyed. It also ends the fight and teleports the entire party to the brainstem. On Explorer and Balanced difficulties, there is another restoration pod here. The party can proceed by climbing the brainstem up to the top of the Netherbrain.
 
@@ -222,19 +222,19 @@ Depending on the choices made before crossing the "point of no return", and if [
 
 ### Atop the Netherbrain
 
-The Netherbrain is guarded by four [Illithid Arcanists](https://bg3.wiki/wiki/Illithid_Arcanist) and a [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon). There are also 16 [Tentacle](https://bg3.wiki/wiki/Tentacle) enemies hidden under the brain's surface that appear if an allied character travels within 3m / 10ft of them.
+The Netherbrain is guarded by four [Illithid Arcanists](https://bg3.wiki/wiki/Illithid_Arcanist) and a [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon). There are also 16 [Tentacle](../creatures/tentacle.md) enemies hidden under the brain's surface that appear if an allied character travels within 3m / 10ft of them.
 
 The party also faces additional enemies that vary depending on whether the party chose to side with Orpheus or the Emperor:
 
-- If Orpheus was sided with, the Emperor appears on top of the Netherbrain to stop the party. The Emperor conjures four [Dream Guardians](https://bg3.wiki/wiki/Dream_Guardian) to fight alongside him, stating that he knows the party's every weakness.
+- If Orpheus was sided with, the Emperor appears on top of the Netherbrain to stop the party. The Emperor conjures four [Dream Guardians](../creatures/dream-guardian.md) to fight alongside him, stating that he knows the party's every weakness.
 
-- If the Emperor was sided with, the Netherbrain itself spawns four [Countermeasures](https://bg3.wiki/wiki/Countermeasure), powerful Aberrations that are designed to counter specific classes. The Countermeasures summoned depend on the class makeup of the active party members.
+- If the Emperor was sided with, the Netherbrain itself spawns four [Countermeasures](../creatures/countermeasure.md), powerful Aberrations that are designed to counter specific classes. The Countermeasures summoned depend on the class makeup of the active party members.
 
-Staying on the two ridges on either side of the brain prevents [Tentacle](https://bg3.wiki/wiki/Tentacle) enemies from appearing and attacking the party.
+Staying on the two ridges on either side of the brain prevents [Tentacle](../creatures/tentacle.md) enemies from appearing and attacking the party.
 
-At the start of the fight, a 4-turn counter begins, after which a [Nautiloid](https://bg3.wiki/wiki/Nautiloid_(Creature)) ship arrives and begins using the same bombardment attacks seen during the party's ascent of High Hall.
+At the start of the fight, a 4-turn counter begins, after which a [Nautiloid](../creatures/nautiloid-creature.md) ship arrives and begins using the same bombardment attacks seen during the party's ascent of High Hall.
 
-Only an illithid character holding the Netherstones can cast [Karsus' Compulsion](https://bg3.wiki/wiki/Karsus%27_Compulsion). To do this, the illithid must move within range of the Crown of Karsus and then channel Karsus' Compulsion until their next turn. The party member can be attacked, interrupted, and even killed while attempting to cast this spell. As no other party member can cast the spell in their place, a killed illithid party member must be revived to cast Karsus' Compulsion.
+Only an illithid character holding the Netherstones can cast [Karsus' Compulsion](../spells/level-9/karsus-compulsion.md). To do this, the illithid must move within range of the Crown of Karsus and then channel Karsus' Compulsion until their next turn. The party member can be attacked, interrupted, and even killed while attempting to cast this spell. As no other party member can cast the spell in their place, a killed illithid party member must be revived to cast Karsus' Compulsion.
 
 Successfully casting Karsus' Compulsion opens up a portal to the mind of the Netherbrain, where the actual Netherbrain can be attacked.
 
@@ -244,7 +244,7 @@ This area contains several loosely connected floating platforms which are *break
 
 After channelling the spell, the illithid character passes through the portal, and the Netherbrain enters initiative order.[7]
 
-To reach the mind of the Netherbrain, *each individual party member* must interact with the portal to be brought through. Summoned creatures cannot enter the portal unless they are able to interact with objects (e.g., [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)).
+To reach the mind of the Netherbrain, *each individual party member* must interact with the portal to be brought through. Summoned creatures cannot enter the portal unless they are able to interact with objects (e.g., [Mage Hand](../spells/level-0/mage-hand.md)).
 
 Upon interacting with the portal, a party member appears on one of the platforms, beginning in the ring farthest away from the Netherbrain, with the last one appearing on the ring below. Once all party members are inside the mind of the Netherbrain (or those remaining outside have been killed), the creatures outside the mind of the Netherbrain are removed from combat, including summons.
 
@@ -256,7 +256,7 @@ If the final DC 99 check at the Morphic Pool to *"DOMINATE THE BRAIN"* was passe
 
 At the start of each of the Netherbrain's turns, it may attempt to use [Orb of Negation](https://bg3.wiki/wiki/Orb_of_Negation), which summons multiple entities of the same name and adds each orb to the initiative order. When an orb's turn arrives, any platforms within the orb's aura are destroyed, and any creatures on the platforms are killed.
 
-The first time each round that the Netherbrain takes damage, it may attempt to use [Retributive Brainquake](https://bg3.wiki/wiki/Retributive_Brainquake), which deals 10d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage (or half if an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) is passed) to all creatures within 12 m (40 ft) of the attacking character.
+The first time each round that the Netherbrain takes damage, it may attempt to use [Retributive Brainquake](https://bg3.wiki/wiki/Retributive_Brainquake), which deals 10d6 [Psychic](../core-rules/damage-types/psychic.md) damage (or half if an [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throw](../core-rules/saving-throws.md) is passed) to all creatures within 12 m (40 ft) of the attacking character.
 
 When the Netherbrain reaches 0 HP, it is defeated and a dialogue triggers, allowing the player character to choose what to do with the defeated Netherbrain.
 
@@ -286,10 +286,10 @@ Either option leads to the ending of the game, followed by the [Epilogue](https:
 
 ## Notes and references
 
-1. ↑ Though there is one forced pseudo-long rest, as described in #The Astral Prism. Additionally, several [Potions of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber) can be found throughout High Hall. Two [Restoration Pods](https://bg3.wiki/wiki/Restoration) are also available, except in Honour Mode.
-2. ↑ If the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) is left in camp and [Raphael](https://bg3.wiki/wiki/Raphael) is dead, [Orpheus](https://bg3.wiki/wiki/Orpheus) cannot be freed, and siding against the [Emperor](https://bg3.wiki/wiki/The_Emperor) results in a game over.
+1. ↑ Though there is one forced pseudo-long rest, as described in #The Astral Prism. Additionally, several [Potions of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md) can be found throughout High Hall. Two [Restoration Pods](../world/restoration.md) are also available, except in Honour Mode.
+2. ↑ If the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) is left in camp and [Raphael](https://bg3.wiki/wiki/Raphael) is dead, [Orpheus](../creatures/orpheus.md) cannot be freed, and siding against the [Emperor](../creatures/the-emperor.md) results in a game over.
 3. ↑ It is not possible to leave an active party member back in camp when boarding the boat.
 4. ↑ 4.0 4.1 4.2 4.3 Dialogue file: [Act3/EndGame/END_MorphicPool_NetherbrainConfrontation](https://dialog.moxifer.com/dialog/Act3/EndGame/END_MorphicPool_NetherbrainConfrontation.html)
 5. ↑ The check can technically be passed [without a natural 20](https://bg3.wiki/wiki/Guide:Guaranteeing_a_99_Roll_Against_the_Netherbrain).
-6. ↑ Expended item actions which normally refresh on a long rest will still be on cooldown. Examples include [Spellcrux Amulet's](https://bg3.wiki/wiki/Spellcrux_Amulet) Spell Slot Restoration and [Drakethroat Glaive's](https://bg3.wiki/wiki/Drakethroat_Glaive) Draconic Elemental Weapon. This behavior has been verified as of Patch 8 and is believed to be a bug.
+6. ↑ Expended item actions which normally refresh on a long rest will still be on cooldown. Examples include [Spellcrux Amulet's](../equipment/amulets/spellcrux-amulet.md) Spell Slot Restoration and [Drakethroat Glaive's](../equipment/weapons/drakethroat-glaive.md) Draconic Elemental Weapon. This behavior has been verified as of Patch 8 and is believed to be a bug.
 7. ↑ If examined, the full name of the Netherbrain's entity is revealed to be *"The Unbreakable Will of the Netherbrain"*, but in the Combat Log and Initiative Order, it is still labelled as *"The Netherbrain"*.

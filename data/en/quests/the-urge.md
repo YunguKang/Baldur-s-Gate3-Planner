@@ -17,11 +17,11 @@ wiki_categories:
 |  | This article is a stub and in need of expansion. See the editing manual for how to contribute or the style manual for guidelines. |
 |---|---|
 
-**The Urge** is the [Dark Urge's](https://bg3.wiki/wiki/Dark_Urge) personal quest and is available only by selecting the Dark Urge as [Origin](https://bg3.wiki/wiki/Origins).
+**The Urge** is the [Dark Urge's](../creatures/the-dark-urge-origin.md) personal quest and is available only by selecting the Dark Urge as [Origin](../character-creation/origins.md).
 
 > “ What is my greatest fear? Myself. „
 
-— [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge), as a possible answer to their own question when asked of them in turn while on a [date night](https://bg3.wiki/wiki/Karlach/Romance#Act_Three) with [Karlach](https://bg3.wiki/wiki/Karlach)
+— [The Dark Urge](../creatures/the-dark-urge-origin.md), as a possible answer to their own question when asked of them in turn while on a [date night](https://bg3.wiki/wiki/Karlach/Romance#Act_Three) with [Karlach](../creatures/karlach.md)
 
 D
 
@@ -105,11 +105,11 @@ Who am I? I can choose...
 
 After breaking free from the [Mind Flayer Pod](https://bg3.wiki/wiki/Mind_Flayer_Pod) the character realizes they are suffering from a severe loss of memory. Soon they also realize that for an unknown reason they have violent urges.
 
-Right after [escaping](https://bg3.wiki/wiki/Escape_the_Nautiloid) the [nautiloid](https://bg3.wiki/wiki/Nautiloid), inspecting the corpse of the Mangled Fisher at the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) makes the Dark Urge smile and passing a DC 7 [Intelligence](https://bg3.wiki/wiki/Intelligence) check reveals memory flashes of a thousand different dead.
+Right after [escaping](escape-the-nautiloid.md) the [nautiloid](../locations/nautiloid.md), inspecting the corpse of the Mangled Fisher at the [Ravaged Beach](../locations/ravaged-beach.md) makes the Dark Urge smile and passing a DC 7 [Intelligence](../core-rules/abilities/intelligence.md) check reveals memory flashes of a thousand different dead.
 
 ### Act One
 
-Upon the first [Long Rest](https://bg3.wiki/wiki/Long_Rest) after crossing the bridge between the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and [Moonhaven](https://bg3.wiki/wiki/Blighted_Village), a [Tiefling](https://bg3.wiki/wiki/Tiefling) [Bard](https://bg3.wiki/wiki/Bard) named [Alfira](https://bg3.wiki/wiki/Alfira) joins the camp at night and expresses interest in joining them as a camp follower. Whether the Dark Urge agrees with her request or forces her to leave, it matters little; they wake up during the night over Alfira's corpse, the Dark Urge's hands dripping in blood.
+Upon the first [Long Rest](../core-rules/resting.md) after crossing the bridge between the [Emerald Grove](../locations/emerald-grove.md) and [Moonhaven](../meta/blighted-village.md), a [Tiefling](../races/tiefling.md) [Bard](../classes/bard.md) named [Alfira](../creatures/alfira.md) joins the camp at night and expresses interest in joining them as a camp follower. Whether the Dark Urge agrees with her request or forces her to leave, it matters little; they wake up during the night over Alfira's corpse, the Dark Urge's hands dripping in blood.
 
 [1]
 
@@ -129,7 +129,7 @@ It is recommended to do the Intelligence check first since selecting the Investi
 
 If passed there is no confrontation the next day. Failing the roll leads to the same result as choosing **Option 2**.
 
-[Lihala's Lute](https://bg3.wiki/wiki/Lihala%27s_Lute) is automatically added to the Dark Urge's inventory after waking up, if Alfira had not given it to them previously.
+[Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute) is automatically added to the Dark Urge's inventory after waking up, if Alfira had not given it to them previously.
 
 #### Option 2: Go back to sleep
 
@@ -141,7 +141,7 @@ If passed there is no confrontation the next day. Failing the roll leads to the 
 
 The next day the party confronts the Dark Urge, who can admit that they are responsible, say they saw nothing, or blame a wild animal.
 
-- Admitting they killed her: +1 -1 They can afterwards make a DC 18 [Deception](https://bg3.wiki/wiki/Deception) roll to claim that Alfira had attacked the Urge. If believed, the matter is dropped. However if the Deception roll is failed it causes: -1 -1 -1
+- Admitting they killed her: +1 -1 They can afterwards make a DC 18 [Deception](../core-rules/skills/deception.md) roll to claim that Alfira had attacked the Urge. If believed, the matter is dropped. However if the Deception roll is failed it causes: -1 -1 -1
 - Saying that they saw nothing requires no check, but because of the blood on them, the party does not believe the Dark Urge.
 - Blaming a wild animal requires a DC 7 Deception roll to be passed. Failing it causes: -1 -1 -1
 
@@ -151,15 +151,15 @@ The next day the party confronts the Dark Urge, who can admit that they are resp
 
 - *Seek out the nearest water to wash the blood away.*
 
-This causes a passive [Perception](https://bg3.wiki/wiki/Perception) check to be rolled. Passing it makes the Dark Urge realize that washing the blood away makes them unhappy. Failing the roll causes them to lose their composure, thinking that they still have blood on their hands and it cannot be washed away; they may even briefly consider that Alfira's blood is magical. Regardless, they are clean the next day when the party confronts them about Alfira's death.
+This causes a passive [Perception](../core-rules/skills/perception.md) check to be rolled. Passing it makes the Dark Urge realize that washing the blood away makes them unhappy. Failing the roll causes them to lose their composure, thinking that they still have blood on their hands and it cannot be washed away; they may even briefly consider that Alfira's blood is magical. Regardless, they are clean the next day when the party confronts them about Alfira's death.
 
 The dialogue options are similar to **Option 2** with the notable exceptions that the party believes the Dark Urge if they claim they saw nothing and the option to use Deception has a DC 15 instead of 7. This is likely a developer mistake and the two numbers should had been reversed (DC 15 for Option 2 and DC 7 for Option 3). Failing the deception check causes: -1 -1 -1
 
-If the Dark Urge is held responsible for Alfira's murder, most companions in private conversations will be wary of the Dark Urge and vow to keep a closer eye on them, with the exception of [Astarion](https://bg3.wiki/wiki/Astarion) who does not disapprove of their actions. Most companions will also blame the [tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole) for the erratic behavior. Regardless of which path is taken, Astarion knows what really happened and his greeting accordingly changes calling the Dark Urge 'dagger-happy friend', among other remarks. Alfira's death also earns the [Snipping the Chords](https://bg3.wiki/wiki/Haunted_One#Snipping_the_Chords) inspiration to the Dark Urge.
+If the Dark Urge is held responsible for Alfira's murder, most companions in private conversations will be wary of the Dark Urge and vow to keep a closer eye on them, with the exception of [Astarion](../creatures/astarion.md) who does not disapprove of their actions. Most companions will also blame the [tadpole](../creatures/mind-flayer-tadpole.md) for the erratic behavior. Regardless of which path is taken, Astarion knows what really happened and his greeting accordingly changes calling the Dark Urge 'dagger-happy friend', among other remarks. Alfira's death also earns the [Snipping the Chords](../backgrounds/haunted-one.md) inspiration to the Dark Urge.
 
 #### Quill Grootslang
 
-If Alfira is killed or [knocked out](https://bg3.wiki/wiki/Knocked_Out) prior to starting this Long Rest, [Quil Grootslang](https://bg3.wiki/wiki/Quil_Grootslang) shows up instead. The scene is otherwise identical. Alternatively, if the Dark Urge is killed after Alfira or Quil appears but before ending the night, the above cutscenes will not play; the Urge may then be resurrected the next day. In this scenario the bard is **still** revealed as having been ritually sacrificed at dawn, but when [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears he admits to managing the Urge's affairs in their absence. In this case, the player character receives neither the earlier Inspiration point nor [The Deathstalker Mantle](https://bg3.wiki/wiki/The_Deathstalker_Mantle).
+If Alfira is killed or [knocked out](../conditions/knocked-out.md) prior to starting this Long Rest, [Quil Grootslang](../creatures/quil-grootslang.md) shows up instead. The scene is otherwise identical. Alternatively, if the Dark Urge is killed after Alfira or Quil appears but before ending the night, the above cutscenes will not play; the Urge may then be resurrected the next day. In this scenario the bard is **still** revealed as having been ritually sacrificed at dawn, but when [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears he admits to managing the Urge's affairs in their absence. In this case, the player character receives neither the earlier Inspiration point nor [The Deathstalker Mantle](../equipment/cloaks/the-deathstalker-mantle.md).
 
 ## Quotes
 
@@ -169,7 +169,7 @@ If Alfira is killed or [knocked out](https://bg3.wiki/wiki/Knocked_Out) prior to
 
 > “ Not as much as I hate myself. „
 
-— [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge), in possible answer to the White Raven
+— [The Dark Urge](../creatures/the-dark-urge-origin.md), in possible answer to the White Raven
 
 > “ Good. You should hate yourself - you're vicious and hateful and cruel. Everyone who loves you will suffer and die!
 > Slitting your own throat would be a kindness. HAH! „

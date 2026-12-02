@@ -23,13 +23,13 @@ Baldur's Gate 3
 
 ## Prologue
 
-[Escape the Nautiloid](https://bg3.wiki/wiki/Escape_the_Nautiloid)<br>We've been abducted by mind flayers and infected with some kind of parasite. We need to find a way off this ship.
+[Escape the Nautiloid](escape-the-nautiloid.md)<br>We've been abducted by mind flayers and infected with some kind of parasite. We need to find a way off this ship.
 
 [Rescue the Illithids' Captive](https://bg3.wiki/wiki/Rescue_the_Illithids'_Captive)<br>We encountered a survivor, trapped inside one of the pods aboard the nautiloid. Perhaps we can find a way to free her.
 
 ## Multi-act main quests
 
-[Find a Cure](https://bg3.wiki/wiki/Find_a_Cure),<br>Main quest. Subquests:<br>[Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help)<br>[Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)<br>[Get Help from Auntie Ethel](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel)<br>[Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie)<br>[Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)<br>[Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin)
+[Find a Cure](https://bg3.wiki/wiki/Find_a_Cure),<br>Main quest. Subquests:<br>[Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help)<br>[Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)<br>[Get Help from Auntie Ethel](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel)<br>[Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie)<br>[Help Omeluum Investigate the Parasite](help-omeluum-investigate-the-parasite.md)<br>[Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin)
 
 [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong),,<br>A wizard will pay anyone to track down an ancient relic, the Nightsong and bring it to him. The Nightsong is in some kind of temple.
 
@@ -49,7 +49,7 @@ Baldur's Gate 3
 
 [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior),,<br>Lae'zel promised we could be cleansed of our parasites at a Githyanki Crèche. We should be on the lookout for signs of githyanki presence during our travels.
 
-[The High Harper](https://bg3.wiki/wiki/The_High_Harper)<br>Jaheira asked us to go to Danthelon's Dancing Axe in Wyrm's Crossing, where her Harper contacts are waiting to report.
+[The High Harper](the-high-harper.md)<br>Jaheira asked us to go to Danthelon's Dancing Axe in Wyrm's Crossing, where her Harper contacts are waiting to report.
 
 [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf),,<br>We met a strange elf who had also been infected with a parasite. He was hostile at first, but agreed to join us when he learned we were infected too.
 
@@ -75,11 +75,11 @@ Baldur's Gate 3
 
 [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)<br>We spoke with Mamzell Amira on the ground floor of Sharess' Caress, and she mentioned that the devil Raphael has taken a room on the top floor. What's he doing here? We should pay Raphael a visit and find out.<br>Subquests:<br>[Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal)<br>[Fulfill the Deal](https://bg3.wiki/wiki/Fulfill_the_Deal)
 
-[Discover the Artefact's Secrets](https://bg3.wiki/wiki/Discover_the_Artefact's_Secrets),<br>Shadowheart carries a strange artefact. It seemed to protect us from a horrible voice. She stubbornly avoids the subject. We should find out more about it.
+[Discover the Artefact's Secrets](discover-the-artefacts-secrets.md),<br>Shadowheart carries a strange artefact. It seemed to protect us from a horrible voice. She stubbornly avoids the subject. We should find out more about it.
 
 [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus),<br>There may be a way to decipher these books. We should keep an eye out for something that might aid us.
 
-[Embrace Your Potential](https://bg3.wiki/wiki/Embrace_Your_Potential),,<br>We were visited in our dreams by a mysterious figure, who told us that our illithid parasites are special and the source of great potential.
+[Embrace Your Potential](embrace-your-potential.md),,<br>We were visited in our dreams by a mysterious figure, who told us that our illithid parasites are special and the source of great potential.
 
 [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal)<br>We signed Raphael's deal but are having second thoughts about giving the ultra-powerful Crown of Karsus to a devil. Raphael is smart, but perhaps he can be outsmarted.
 
@@ -103,7 +103,7 @@ Baldur's Gate 3
 
 [The Prince of the Comet](https://bg3.wiki/wiki/The_Prince_of_the_Comet_(Quest)),<br>*Lae'zel Origin Subquest.* Gith's son, the Prince of the Comet, is the rightful heir to the Githyanki Empire.
 
-[The Urge](https://bg3.wiki/wiki/The_Urge),,<br>*The Dark Urge Origin Quest.* These vile things you do... Don't you wonder why you're doing them? You want to know, don't you?<br>Subquest: [Open Your Scars](https://bg3.wiki/wiki/Open_Your_Scars)
+[The Urge](the-urge.md),,<br>*The Dark Urge Origin Quest.* These vile things you do... Don't you wonder why you're doing them? You want to know, don't you?<br>Subquest: [Open Your Scars](https://bg3.wiki/wiki/Open_Your_Scars)
 
 [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep_(Origin)),,<br>*Gale Origin Quest.* I was an archmage - powerful, proud, full of potential - until my failed attempt to impress my lover, the goddess Mystra...
 
@@ -111,7 +111,7 @@ Baldur's Gate 3
 
 ## Act One
 
-Quests that occur during [Act One](../unsorted/act-one.md), taking place in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and the [Underdark](https://bg3.wiki/wiki/Underdark).
+Quests that occur during [Act One](../unsorted/act-one.md), taking place in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and the [Underdark](../locations/underdark.md).
 
 ### Ravaged Beach
 
@@ -133,7 +133,7 @@ Quests that occur during [Act One](../unsorted/act-one.md), taking place in the 
 
 [Kill Kagha](https://bg3.wiki/wiki/Kill_Kagha)<br>The tieflings and druids are at an impasse. Killing Kagha might tip the balance.
 
-[Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)<br>Minthara is preparing to attack the grove and told us to wait for next light. We should get some rest.
+[Raid the Emerald Grove](raid-the-emerald-grove.md)<br>Minthara is preparing to attack the grove and told us to wait for next light. We should get some rest.
 
 [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket)<br>We met an adventurer called Barth who accused a tiefling child of stealing his locket. We suspected the child but couldn't get the locket back.
 
@@ -149,21 +149,21 @@ Quests that occur during [Act One](../unsorted/act-one.md), taking place in the 
 
 ### Blighted Village
 
-[Destroy the Ancient Tome](https://bg3.wiki/wiki/Destroy_the_Ancient_Tome),,<br>Evil is inscribed on every page of this book. But all evil has a weakness - there must be a way to destroy it.
+[Destroy the Ancient Tome](destroy-the-ancient-tome.md),,<br>Evil is inscribed on every page of this book. But all evil has a weakness - there must be a way to destroy it.
 
 [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)<br>We found blueprints for masterwork weapons. All we need to forge one is some bark from a Sussur Tree.
 
 [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome)<br>We spotted a deep gnome tied to the blades of a windmill. He's being tormented by a group of goblins.
 
-[Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar),,<br>We found a journal that mentioned a cellar - along with some powerful items. This sounds promising and, more importantly, valuable.<br>Subquests: [Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome)<br>[Destroy the Ancient Tome](https://bg3.wiki/wiki/Destroy_the_Ancient_Tome)
+[Search the Cellar](search-the-cellar.md),,<br>We found a journal that mentioned a cellar - along with some powerful items. This sounds promising and, more importantly, valuable.<br>Subquests: [Unlock the Ancient Tome](unlock-the-ancient-tome.md)<br>[Destroy the Ancient Tome](destroy-the-ancient-tome.md)
 
-[Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome),,<br>This book is locked tight, and the mechanism isn't shaped for a key. Maybe some kind of stone would work?
+[Unlock the Ancient Tome](unlock-the-ancient-tome.md),,<br>This book is locked tight, and the mechanism isn't shaped for a key. Maybe some kind of stone would work?
 
 ### Sunlit Wetlands
 
 [Get Help from Auntie Ethel](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel)<br>We met an eccentric old lady in the Emerald Grove. She's confident she can remove our parasites and invited us to her teahouse.
 
-[Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)<br>Two brothers said that their sister Mayrina is being held against her will at Ethel's house - something the old woman denied.
+[Save Mayrina](save-mayrina.md)<br>Two brothers said that their sister Mayrina is being held against her will at Ethel's house - something the old woman denied.
 
 ### Risen Road
 
@@ -199,9 +199,9 @@ Quests that occur during [Act One](../unsorted/act-one.md), taking place in the 
 
 [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)<br>We offered to help a duergar to track down a runaway slave. The slave escaped with a pair of boots belonging to the duergar's sergeant.
 
-[Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)<br>Derryth told us about her husband Baelen. He's lost somewhere in the Underdark.
+[Find the Mushroom Picker](find-the-mushroom-picker.md)<br>Derryth told us about her husband Baelen. He's lost somewhere in the Underdark.
 
-[Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite)<br>We mentioned the parasite to Blurg, a hobgoblin. His colleague, a mind flayer named Omeluum, offered to examine it. Perhaps it can cure us?
+[Help Omeluum Investigate the Parasite](help-omeluum-investigate-the-parasite.md)<br>We mentioned the parasite to Blurg, a hobgoblin. His colleague, a mind flayer named Omeluum, offered to examine it. Perhaps it can cure us?
 
 [Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark)<br>We learned that the best way to get to Moonrise Towers is through the Underdark. Tunnels beneath the temple of Selûne will lead us there.
 
@@ -211,11 +211,11 @@ Quests that occur during [Act One](../unsorted/act-one.md), taking place in the 
 
 [Find Explosives](https://bg3.wiki/wiki/Find_Explosives)<br>Brithvar mentioned that a deep gnome fled with some smokepowder. Her crew should know more.
 
-[Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)<br>Sergeant Thrinn said the True-Soul leading them is trapped behind the cave-in. She wants us to clear it.
+[Free True Soul Nere](free-true-soul-nere.md)<br>Sergeant Thrinn said the True-Soul leading them is trapped behind the cave-in. She wants us to clear it.
 
 [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)<br>We found a passage buried in rubble that leads to the Adamantine Forge. We should clear it.
 
-[Help the Spirit of the Amulet](https://bg3.wiki/wiki/Help_the_Spirit_of_the_Amulet),<br>We read the journal of a Dark Justiciar. He mentioned an amulet of great power that also made the wearer laugh. It was cast into the lava.
+[Help the Spirit of the Amulet](help-the-spirit-of-the-amulet.md),<br>We read the journal of a Dark Justiciar. He mentioned an amulet of great power that also made the wearer laugh. It was cast into the lava.
 
 [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)<br>Thulla, a gnome of the Ironhand clan, asked us to help her kin. Duergar are holding them captive.
 
@@ -223,25 +223,25 @@ Quests that occur during [Act One](../unsorted/act-one.md), taking place in the 
 
 ### Rosymorn Monastery Trail
 
-[Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)<br>We learned that a powerful holy relic, the Blood of Lathander, could be somewhere nearby. We should keep an eye out for it as we explore the monastery.
+[Find the Blood of Lathander](find-the-blood-of-lathander.md)<br>We learned that a powerful holy relic, the Blood of Lathander, could be somewhere nearby. We should keep an eye out for it as we explore the monastery.
 
 [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)<br>Lae'zel told us that the githyanki should be able to cure us, if we can find one of their crèches.
 
 [Reclaim the Blue Jay's Nest](https://bg3.wiki/wiki/Reclaim_the_Blue_Jay's_Nest)<br>We met a blue jay who asked us to kill the eagles on the monastery roof. He claimed they stole his nest.
 
-[Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg)<br>Lady Esther has asked that we steal an egg from the githyanki. The Society of Brilliance want to incubate it, raise it, and soothe its so-called violent nature.
+[Steal a Githyanki Egg](steal-a-githyanki-egg.md)<br>Lady Esther has asked that we steal an egg from the githyanki. The Society of Brilliance want to incubate it, raise it, and soothe its so-called violent nature.
 
 [Travel through the Mountain Pass](https://bg3.wiki/wiki/Travel_through_the_Mountain_Pass)<br>We decided to take the mountain pass. This road should lead us to Moonrise Towers.
 
 ## Act Two
 
-Quests that occur during [Act Two](https://bg3.wiki/wiki/Act_Two), taking place in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+Quests that occur during [Act Two](acts/act-two.md), taking place in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Moonrise Towers](../locations/moonrise-towers.md).
 
 ### Shadow-Cursed Lands
 
 [Break Yurgir's Contract](https://bg3.wiki/wiki/Break_Yurgir's_Contract)<br>The orthon is bound by Raphael's contract and seeks a way to free himself from it.
 
-[Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella's_Parents)<br>We met Arabella, a tiefling child from the grove, in the shadow-cursed lands. She was looking for her parents. We offered to search for them, and invited her to our camp.
+[Find Arabella's Parents](find-arabellas-parents.md)<br>We met Arabella, a tiefling child from the grove, in the shadow-cursed lands. She was looking for her parents. We offered to search for them, and invited her to our camp.
 
 [Find Rolan in the Shadows](https://bg3.wiki/wiki/Find_Rolan_in_the_Shadows)<br>Rolan has disappeared into the darkness. He left a message for his siblings to wait for him at Last Light. He's out in the shadow curse alone. We should look for him.
 
@@ -253,17 +253,17 @@ Quests that occur during [Act Two](https://bg3.wiki/wiki/Act_Two), taking place 
 
 [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked)<br>He Who Was wants to bring justice to the victims of a murderer - to do so, he needs a ledger belonging to the killer. It is hidden in The Waning Moon.
 
-[Wake Art Cullagh](https://bg3.wiki/wiki/Wake_Art_Cullagh)<br>We met Art Cullagh, a mysterious man lying unconscious in Last Light Inn. He's being cared for by a Flaming Fist. He may have knowledge about the shadow curse. We should see if we can wake him somehow.
+[Wake Art Cullagh](wake-art-cullagh.md)<br>We met Art Cullagh, a mysterious man lying unconscious in Last Light Inn. He's being cared for by a Flaming Fist. He may have knowledge about the shadow curse. We should see if we can wake him somehow.
 
 ### Moonrise Towers
 
-[Capture Isobel the Selûnite Cleric](https://bg3.wiki/wiki/Capture_Isobel_the_Sel%C3%BBnite_Cleric)<br>Z'rell, Ketheric's enforcer, told us to kidnap Isobel from Last Light and bring her to Moonrise Towers. If we do this, Last Light will no longer be protected from the shadow curse.
+[Capture Isobel the Selûnite Cleric](capture-isobel-the-selunite-cleric.md)<br>Z'rell, Ketheric's enforcer, told us to kidnap Isobel from Last Light and bring her to Moonrise Towers. If we do this, Last Light will no longer be protected from the shadow curse.
 
 [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)<br>Nightwarden Minthara has been condemned to death. We ought to visit her while we can.
 
 [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm)<br>We battled Ketheric Thorm. Before we could finish him, he fled somewhere below the tower. We need to follow him.
 
-[Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm's_Relic)<br>Minthara told us that the necromancer Balthazar might know more about Ketheric's invulnerability. She suspects the answers we seek lie in Balthazar's chambers on the upper floor.
+[Find Ketheric Thorm's Relic](find-ketheric-thorms-relic.md)<br>Minthara told us that the necromancer Balthazar might know more about Ketheric's invulnerability. She suspects the answers we seek lie in Balthazar's chambers on the upper floor.
 
 [Find Mol](https://bg3.wiki/wiki/Find_Mol)<br>We found out that Mol, the leader of the young tiefling pickpockets, has vanished. We should help them find her.
 
@@ -283,13 +283,13 @@ Quests that occur during [Act Two](https://bg3.wiki/wiki/Act_Two), taking place 
 
 ## Act Three
 
-Quests that occur during [Act Three](https://bg3.wiki/wiki/Act_Three), taking place in [Rivington](https://bg3.wiki/wiki/Rivington) and [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate).
+Quests that occur during [Act Three](acts/act-three.md), taking place in [Rivington](../locations/rivington.md) and [Baldur's Gate](../locations/baldurs-gate.md).
 
 ### Rivington
 
 [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)<br>We agreed to help Manip Falcäo track down and kill the gnomes attacking their checkpoint. He promised to reward us if we bring him the head of their leader. We should find the gnomes' hideout.
 
-[Feed the Mind Flayer](https://bg3.wiki/wiki/Feed_the_Mind_Flayer)<br>A ravenous mind flayer asked us to bring it a humanoid to feast on.
+[Feed the Mind Flayer](feed-the-mind-flayer.md)<br>A ravenous mind flayer asked us to bring it a humanoid to feast on.
 
 [Find a Way into Wyrm's Rock Fortress](https://bg3.wiki/wiki/Find_a_Way_into_Wyrm's_Rock_Fortress)<br>Wyrm's Rock is closed due to the ordination of Gortash - who is about to become Archduke of Baldur's Gate. There must be someone, or something, in Wyrm's Crossing that could help us gain entry.
 
@@ -353,7 +353,7 @@ Quests that occur during [Act Three](https://bg3.wiki/wiki/Act_Three), taking pl
 
 ### Finale
 
-[Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)<br>We can thwart the Chosen of the Dead Three by taking control of the elder brain - but will we use that control to liberate or to conquer? Whatever the answer, it lies in Baldur's Gate.
+[Confront the Elder Brain](confront-the-elder-brain.md)<br>We can thwart the Chosen of the Dead Three by taking control of the elder brain - but will we use that control to liberate or to conquer? Whatever the answer, it lies in Baldur's Gate.
 
 [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash's_Bargain)<br>Gortash proposed a pact of allegiance with us. If we kill Orin and take her Netherstone, he will let us rule the city alongside him with the elder brain at our command.
 
@@ -365,9 +365,9 @@ Quests that occur during [Act Three](https://bg3.wiki/wiki/Act_Three), taking pl
 
 [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone)<br>We discovered that Gortash is in Wyrm's Rock Fortress, where he will be sworn in as Archduke of Baldur's Gate. We need to make our way there.<br>Subquests: [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash's_Bargain)<br>[Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
 
-[Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)<br>Orin, the Lash of Bhaal, is hiding somewhere in Baldur's Gate with a Netherstone. We must find her and take it.<br>Subquests: [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim)<br>[Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)<br>[Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
+[Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)<br>Orin, the Lash of Bhaal, is hiding somewhere in Baldur's Gate with a Netherstone. We must find her and take it.<br>Subquests: [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim)<br>[Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)<br>[Impress the Murder Tribunal](impress-the-murder-tribunal.md)
 
-[Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)<br>An unnerving stranger gave us a list of people and asked us to kill from it. If we do so, and bring a severed hand as proof, we can stand before the Murder Tribunal and enter the Temple of Bhaal.
+[Impress the Murder Tribunal](impress-the-murder-tribunal.md)<br>An unnerving stranger gave us a list of people and asked us to kill from it. If we do so, and bring a severed hand as proof, we can stand before the Murder Tribunal and enter the Temple of Bhaal.
 
 [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)<br>Duke Stelmane was ritualistically killed at the Elfsong Tavern shortly before our arrival into the city. We should investigate - it may help us find the Lord of Murder's Chosen.
 

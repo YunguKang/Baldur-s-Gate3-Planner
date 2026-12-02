@@ -15,7 +15,7 @@ wiki_categories:
 
 # Embrace Your Potential
 
-**Embrace Your Potential** is a [Quest](https://bg3.wiki/wiki/Quest) spanning all acts of the game. It is first started by finding a Mindflayer Parasite Specimen after the [Dream Visitor](https://bg3.wiki/wiki/Dream_Visitor) has appeared to the party.
+**Embrace Your Potential** is a [Quest](quests.md) spanning all acts of the game. It is first started by finding a Mindflayer Parasite Specimen after the [Dream Visitor](https://bg3.wiki/wiki/Dream_Visitor) has appeared to the party.
 
 ## Objectives
 
@@ -44,21 +44,21 @@ Quest Complete
 
 ## Walkthrough
 
-Embrace Your Potential occurs once a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) has been discovered. It unlocks the use of the Illithid skill tree.
+Embrace Your Potential occurs once a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md) has been discovered. It unlocks the use of the Illithid skill tree.
 
-The next step in the quest occurs after [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector). Now revealed as the [the Emperor](https://bg3.wiki/wiki/The_Emperor), an illithid, it implores party members to embrace their potential as illithids. It grants an [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole) which evolves its user into a [Partial-illithid](https://bg3.wiki/wiki/Partial-illithid). The tadpole's immense knowledge can be used on all [companions](https://bg3.wiki/wiki/Companion) in the party, but not [Hirelings](https://bg3.wiki/wiki/Hirelings).
+The next step in the quest occurs after [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector). Now revealed as the [the Emperor](../creatures/the-emperor.md), an illithid, it implores party members to embrace their potential as illithids. It grants an [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) which evolves its user into a [Partial-illithid](../races/partial-illithid.md). The tadpole's immense knowledge can be used on all [companions](../characters/companions.md) in the party, but not [Hirelings](../core-rules/hirelings.md).
 
-The player character can commune with the Astral-Touched Tadpole immediately upon receiving it from the Emperor, or try to refuse - though if they have used any parasite specimens already, they must pass a DC 21 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) check to decline doing so. A successful refusal still results in the player character receiving the Astral-Touched Tadpole as an inventory item.
+The player character can commune with the Astral-Touched Tadpole immediately upon receiving it from the Emperor, or try to refuse - though if they have used any parasite specimens already, they must pass a DC 21 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) check to decline doing so. A successful refusal still results in the player character receiving the Astral-Touched Tadpole as an inventory item.
 
 The Astral-Touched Tadpole can be used at any time with the player character; doing so gives options to consume the tadpole, commune with it (if that has not already happened) or destroy it. Destroying the tadpole ends the quest.
 
-While the player character can use the tadpole at will, most companions must be convinced, with vary degrees of difficulty. If the companion requires convincing, this can be accomplished with skill checks and an appropriate approval rating. The Astral-Touched Tadpole can only be used by party members already infected with a tadpole; [Halsin](https://bg3.wiki/wiki/Halsin), [Jaheira](https://bg3.wiki/wiki/Jaheira), and [hirelings](https://bg3.wiki/wiki/Hirelings) are not eligible.
+While the player character can use the tadpole at will, most companions must be convinced, with vary degrees of difficulty. If the companion requires convincing, this can be accomplished with skill checks and an appropriate approval rating. The Astral-Touched Tadpole can only be used by party members already infected with a tadpole; [Halsin](../creatures/halsin.md), [Jaheira](../creatures/jaheira.md), and [hirelings](../core-rules/hirelings.md) are not eligible.
 
 In any case, convincing the companion to use a tadpole results in a brief cutscene with choices. There is always a brief window where the companion can back out of using the tadpole.
 
 ### Astarion
 
-[Astarion](https://bg3.wiki/wiki/Astarion) is extremely reluctant to take the tadpole, as he recalls the pain of his vampiric transformation. However, he can be convinced.
+[Astarion](../creatures/astarion.md) is extremely reluctant to take the tadpole, as he recalls the pain of his vampiric transformation. However, he can be convinced.
 
 [1]
 
@@ -101,7 +101,7 @@ If the player character breaks into his mind, one of the following options can c
 
 ### Karlach
 
-[Karlach](https://bg3.wiki/wiki/Karlach) can be persuaded to use the tadpole as it offers an advantage to facing off against the Chosen Three.
+[Karlach](../creatures/karlach.md) can be persuaded to use the tadpole as it offers an advantage to facing off against the Chosen Three.
 
 [3]
 
@@ -118,7 +118,7 @@ Karlach hesitates again, asking if ten years in Avernus was not enough. However,
 
 ### Lae'zel
 
-[Lae'zel](https://bg3.wiki/wiki/Lae%27zel) can be convinced using her desire for power to protect the Githyanki people.
+[Lae'zel](../creatures/laezel.md) can be convinced using her desire for power to protect the Githyanki people.
 
 [4]
 
@@ -130,7 +130,7 @@ Karlach hesitates again, asking if ten years in Avernus was not enough. However,
 
 ### Minsc
 
-[Minsc](https://bg3.wiki/wiki/Minsc) can be persuaded by assuring him it makes a huge difference in defeating the Cult of the Absolute:
+[Minsc](../creatures/minsc.md) can be persuaded by assuring him it makes a huge difference in defeating the Cult of the Absolute:
 
 [5]
 
@@ -141,7 +141,7 @@ Karlach hesitates again, asking if ten years in Avernus was not enough. However,
 
 ### Minthara
 
-[Minthara](https://bg3.wiki/wiki/Minthara) does not require convining and, if offered, accepts the Astral-Touched Tadpole:
+[Minthara](../creatures/minthara.md) does not require convining and, if offered, accepts the Astral-Touched Tadpole:
 
 [6]
 
@@ -150,7 +150,7 @@ Karlach hesitates again, asking if ten years in Avernus was not enough. However,
 
 ### Shadowheart
 
-[Shadowheart](https://bg3.wiki/wiki/Shadowheart) can be convinced by mentioning the powers the tadpole provides:
+[Shadowheart](../creatures/shadowheart.md) can be convinced by mentioning the powers the tadpole provides:
 
 [7]
 
@@ -160,7 +160,7 @@ Karlach hesitates again, asking if ten years in Avernus was not enough. However,
 
 ### Wyll
 
-[Wyll](https://bg3.wiki/wiki/Wyll) can be persuaded to take the tadpole by appealing to his desire to protect the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast).
+[Wyll](../creatures/wyll.md) can be persuaded to take the tadpole by appealing to his desire to protect the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast).
 
 [8]
 
@@ -171,7 +171,7 @@ Karlach hesitates again, asking if ten years in Avernus was not enough. However,
 
 ## Quest rewards
 
-- Unlocking [Illithid Powers](https://bg3.wiki/wiki/Illithid_Powers)
+- Unlocking [Illithid Powers](../features/illithid-powers/illithid-powers.md)
 - Half-Illithid form
 
 ## Achievements

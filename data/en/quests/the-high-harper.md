@@ -14,12 +14,12 @@ wiki_categories:
 
 # The High Harper
 
-**The High Harper** is the [Companion](https://bg3.wiki/wiki/Companion) [quest](https://bg3.wiki/wiki/Quest) for [Jaheira](https://bg3.wiki/wiki/Jaheira). It is added to the journal if Jaheira joins the party towards the end of [Act Two](https://bg3.wiki/wiki/Act_Two) and the player character speaks to her once they arrive at [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**The High Harper** is the [Companion](../characters/companions.md) [quest](quests.md) for [Jaheira](../creatures/jaheira.md). It is added to the journal if Jaheira joins the party towards the end of [Act Two](acts/act-two.md) and the player character speaks to her once they arrive at [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](acts/act-three.md).
 
 > “ It is every Harper's hope to be a light that drives out darkness. But I've lived long enough to see so many of those lights burn out, while the shadows cling stubbornly on.
 > Knowing that - isn't it our duty to burn on if we can? To fight for as long as we are able? „
 
-— [Jaheira](https://bg3.wiki/wiki/Jaheira), on a Harper's duty to protect and serve others
+— [Jaheira](../creatures/jaheira.md), on a Harper's duty to protect and serve others
 
 ## Objectives
 
@@ -107,13 +107,13 @@ Quest Complete
 
 ### Meeting the Harpers
 
-After Jaheira is recruited at the end of Act Two, she informs the party of a Harper safehouse in Wyrm's Crossing, in a shop called [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -6 Y: 133. As the party enters the outer city and passes the shop, party chatter points out the shop, which is on the west end of Wyrm's Crossing, across from [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms). Upon entering the shop and speaking to the shopkeeper, [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) greets the party, although Jaheira tells him to skip the pleasantries if she is in the party. With Jaheira in the party, Entharl gives the key to a secret room at X: -18 Y: 138 and the Harpers are waiting down the iron ladder. If Jaheira is not in the party, then selecting *"Jaheira sent me. I'm to meet some Harpers here"* and choosing either subsequent choice has Entharl relinquish the key. This interaction must occur prior to entering the [Lower City](https://bg3.wiki/wiki/Lower_City) or Jaheira informs Danthelon that the Harpers have been infiltrated by Doppelgangers entry to the basement is not possible anymore.
+After Jaheira is recruited at the end of Act Two, she informs the party of a Harper safehouse in Wyrm's Crossing, in a shop called [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) X: -6 Y: 133. As the party enters the outer city and passes the shop, party chatter points out the shop, which is on the west end of Wyrm's Crossing, across from [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms). Upon entering the shop and speaking to the shopkeeper, [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) greets the party, although Jaheira tells him to skip the pleasantries if she is in the party. With Jaheira in the party, Entharl gives the key to a secret room at X: -18 Y: 138 and the Harpers are waiting down the iron ladder. If Jaheira is not in the party, then selecting *"Jaheira sent me. I'm to meet some Harpers here"* and choosing either subsequent choice has Entharl relinquish the key. This interaction must occur prior to entering the [Lower City](../locations/lower-city.md) or Jaheira informs Danthelon that the Harpers have been infiltrated by Doppelgangers entry to the basement is not possible anymore.
 
-Once down below, Harper [Geraldus](https://bg3.wiki/wiki/Geraldus) greets the party with a strange greeting - *"May Selûne's Tears shine on this meeting."* He again emphasizes Selûne's Tears a few moments later. A successful Insight check reveals that Geraldus is not nervous, but terrified, and is using Selune's Tears as some sort of code. Jaheira mentions that the Harpers remind her of [Marcus](https://bg3.wiki/wiki/Marcus_Falgor), implying that they are traitors laying a trap. Choosing to strike while Jaheira has them distracted makes the enemies [Surprised](https://bg3.wiki/wiki/Surprised).
+Once down below, Harper [Geraldus](../creatures/geraldus.md) greets the party with a strange greeting - *"May Selûne's Tears shine on this meeting."* He again emphasizes Selûne's Tears a few moments later. A successful Insight check reveals that Geraldus is not nervous, but terrified, and is using Selune's Tears as some sort of code. Jaheira mentions that the Harpers remind her of [Marcus](../creatures/marcus-falgor.md), implying that they are traitors laying a trap. Choosing to strike while Jaheira has them distracted makes the enemies [Surprised](../conditions/surprised.md).
 
-After the Harpers are defeated, they transform into [doppelgangers](https://bg3.wiki/wiki/Doppelganger) and Geraldus explains the rest of the Harpers were murdered or dragged away, while he was only kept alive to lay a trap for Jaheira. Jaheira suggests that the life of a Harper might be unsuited for Geraldus, as he endangered Entharl and others by going along with the doppelganger's plans, but she can be persuaded to think otherwise. Either way, Geraldus leaves and Jaheira explains the main reason she sought out the Harpers was for more information on [Minsc of Rashemen](https://bg3.wiki/wiki/Minsc), who she had sent them after. Previously, Minsc and Jaheira had been investigating the cult together, but were separated and Jaheira had to leave him behind so that she could spread word of the cult to others.
+After the Harpers are defeated, they transform into [doppelgangers](../races/doppelganger.md) and Geraldus explains the rest of the Harpers were murdered or dragged away, while he was only kept alive to lay a trap for Jaheira. Jaheira suggests that the life of a Harper might be unsuited for Geraldus, as he endangered Entharl and others by going along with the doppelganger's plans, but she can be persuaded to think otherwise. Either way, Geraldus leaves and Jaheira explains the main reason she sought out the Harpers was for more information on [Minsc of Rashemen](../creatures/minsc.md), who she had sent them after. Previously, Minsc and Jaheira had been investigating the cult together, but were separated and Jaheira had to leave him behind so that she could spread word of the cult to others.
 
-With the Harpers gone, Jaheira needs a moment to think. She tells the party she has some ideas on how to proceed, but wants to consider whether this is truly her last resort. After arriving in the [Lower City](https://bg3.wiki/wiki/Lower_City), she explains her plan is to enlist the help of the Guild and [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene).
+With the Harpers gone, Jaheira needs a moment to think. She tells the party she has some ideas on how to proceed, but wants to consider whether this is truly her last resort. After arriving in the [Lower City](../locations/lower-city.md), she explains her plan is to enlist the help of the Guild and [Nine-Fingers Keene](../creatures/nine-fingers-keene.md).
 
 ### Entering the Guildhall
 
@@ -127,7 +127,7 @@ Keene is in her office, well aware of the Harper's entrance into her territory. 
 - [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog) X: -14 Y: 740 drunkenly gives away the information, if Jaheira is in the party or if his companion is properly persuaded. [The Professor](https://bg3.wiki/wiki/The_Professor) points the party toward Tut when asked about the plan
 - A note X: -37 Y: 763, [From the Desk of Rakath Glitterbeard, Head Banker](https://bg3.wiki/wiki/From_the_Desk_of_Rakath_Glitterbeard,_Head_Banker), in Keene's room can be read which gives away her plans.
 
-The Guild intends to ambush Minsc at the [Counting House](https://bg3.wiki/wiki/Counting_House).
+The Guild intends to ambush Minsc at the [Counting House](../locations/the-counting-house.md).
 
 ### Entering the Counting House
 
@@ -147,7 +147,7 @@ Minsc can be found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Ci
 
 - Belowground, the party must traverse the pipes above the caustic water X: -186 Y: 883 and defeat the Bhaalists guarding the area. To the north is an area with a Sluice Valve, which is stuck. It can be unstuck and opened with a successful Athletics check. Otherwise, the party must interact with the temperature valve and the water level valve, timing them properly to open the door. Hitting the water level valve first and then waiting five seconds before hitting the temperature valve should successfully open the door. Then, after a walk through the sluice tunnel, the party can find Minsc.
 
-- Aboveground is a garden area north of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) with a door that simply says "Keep Out". There are two pressure plates on the north and south walls of the room. Moving a party member or one of the crates in the room on each of them at the same time opens the door to a secret area. In this area is an ornate hatch which leads to the area where Minsc is.
+- Aboveground is a garden area north of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) with a door that simply says "Keep Out". There are two pressure plates on the north and south walls of the room. Moving a party member or one of the crates in the room on each of them at the same time opens the door to a secret area. In this area is an ornate hatch which leads to the area where Minsc is.
 
 ### Facing Minsc
 

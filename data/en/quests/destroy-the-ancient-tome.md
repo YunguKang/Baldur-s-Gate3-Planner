@@ -13,7 +13,7 @@ wiki_categories:
 
 # Destroy the Ancient Tome
 
-**Destroy the Ancient Tome** is a [sub-quest](https://bg3.wiki/wiki/Quest) of [Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It is initiated upon finding the book [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay) in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+**Destroy the Ancient Tome** is a [sub-quest](quests.md) of [Search the Cellar](search-the-cellar.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It is initiated upon finding the book [Necromancy of Thay](../items/books/necromancy-of-thay.md) in the [Blighted Village](../meta/blighted-village.md).
 
 ## Objectives
 
@@ -32,8 +32,8 @@ Quest Complete
 
 ## Walkthrough
 
-The Necromancy of Thay is obtained during [Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar) in the apothecary's secret laboratory, accessible past the [Ornate Mirror](https://bg3.wiki/wiki/Ornate_Mirror). Removing the book from its trapped room initiates a quest to either [Unlock the Necromancy of Thay's secrets](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome) or destroy it forever.
+The Necromancy of Thay is obtained during [Search the Cellar](search-the-cellar.md) in the apothecary's secret laboratory, accessible past the [Ornate Mirror](https://bg3.wiki/wiki/Ornate_Mirror). Removing the book from its trapped room initiates a quest to either [Unlock the Necromancy of Thay's secrets](unlock-the-ancient-tome.md) or destroy it forever.
 
-The book can only be destroyed by dropping it on the ground and attacking it with [Radiant](https://bg3.wiki/wiki/Radiant) damage, like [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt). Three hostile [Shadows](https://bg3.wiki/wiki/Shadow) are spawned upon its destruction. Throwing a bottle of [Holy Water](https://bg3.wiki/wiki/Holy_Water) at the book doesn't work. Throwing the book into a chasm causes it to bounce back to the thrower.
+The book can only be destroyed by dropping it on the ground and attacking it with [Radiant](../core-rules/damage-types/radiant.md) damage, like [Guiding Bolt](../spells/level-1/guiding-bolt.md). Three hostile [Shadows](../races/shadow.md) are spawned upon its destruction. Throwing a bottle of [Holy Water](https://bg3.wiki/wiki/Holy_Water) at the book doesn't work. Throwing the book into a chasm causes it to bounce back to the thrower.
 
-Destroying the book nets disapproval from [Astarion](https://bg3.wiki/wiki/Astarion), but approval from [Karlach](https://bg3.wiki/wiki/Karlach), [Lae'zel](https://bg3.wiki/wiki/Lae%27zel), and [Wyll](https://bg3.wiki/wiki/Wyll).[*verify*]
+Destroying the book nets disapproval from [Astarion](../creatures/astarion.md), but approval from [Karlach](../creatures/karlach.md), [Lae'zel](../creatures/laezel.md), and [Wyll](../creatures/wyll.md).[*verify*]

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Find the Mushroom Picker
 
-**Find the Mushroom Picker** is a [quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be started by talking to [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto).
+**Find the Mushroom Picker** is a [quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by talking to [Derryth Bonecloak](../creatures/derryth-bonecloak.md) in [Ebonlake Grotto](../unsorted/ebonlake-grotto.md).
 
 ## Objectives
 
@@ -55,7 +55,7 @@ Quest Complete
 
 ### Act One
 
-Derryth Bonecloak is in Ebonlake Grotto at X: 51 Y: -96, west of the [Guardian Gate](https://bg3.wiki/wiki/Guardian_Gate) that is opened by [Sovereign Spaw](https://bg3.wiki/wiki/Spaw) after completing [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders). She asks if the party have seen a dwarf on their travels. If asked why, Derryth explains she and her husband, [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak), seek the [Noblestalk](https://bg3.wiki/wiki/Noblestalk) - a valuable rare mushroom with powerful curative properties. If asked what Baelen is worth to her, she says not to bother ransoming him, as she will not pay them and they will be stuck with a useless person.
+Derryth Bonecloak is in Ebonlake Grotto at X: 51 Y: -96, west of the [Guardian Gate](https://bg3.wiki/wiki/Guardian_Gate) that is opened by [Sovereign Spaw](https://bg3.wiki/wiki/Spaw) after completing [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders). She asks if the party have seen a dwarf on their travels. If asked why, Derryth explains she and her husband, [Baelen Bonecloak](../creatures/baelen-bonecloak.md), seek the [Noblestalk](../items/other/noblestalk.md) - a valuable rare mushroom with powerful curative properties. If asked what Baelen is worth to her, she says not to bother ransoming him, as she will not pay them and they will be stuck with a useless person.
 
 Baelen can be found by exiting Ebonlake Grotto from the southwest exit, then following the path north. Eventually, the party come across a [Bibberbang](https://bg3.wiki/wiki/Bibberbang) field at X: 22 Y: -82 - green mushrooms that erupt into flammable spores on proximity. If the party get too close, Baelen calls out to them not to come any closer because he is trapped within the Bibberbang and will be caught in the flames. There also is a flaming torch which causes an explosion if a party member gets too close. If an ice arrow is shot on the ground near the flaming torch, it can be put out.
 
@@ -71,7 +71,7 @@ Baelen implores the party to get him his bag so he can use a scroll to escape:
   - I've changed my mind. I'll fetch your bag instead.
   - Scrolls don't come cheap, you know. +1
   - *Keep the scroll for yourself.*
-- *Hold up his bag.* *(if the party already have [Baelen's Pack](https://bg3.wiki/wiki/Baelen%27s_Pack))*
+- *Hold up his bag.* *(if the party already have [Baelen's Pack](https://bg3.wiki/wiki/Baelen's_Pack))*
   - [DARK URGE] *Throw the bag into the midst of the spores.*
   - [DARK URGE] *Deny yourself the firework show. Give him the bag.* *(if close enough)*
   - [DARK URGE] [STRENGTH] *Throw the bag to him. **Not** into the spores. **Definitely not** into the spores. (DC 10)*
@@ -81,16 +81,16 @@ Baelen implores the party to get him his bag so he can use a scroll to escape:
 
 Other possible ways to free Baelen are:
 
-- [Jump](https://bg3.wiki/wiki/Jump) up onto a cliff to the left of the Bibberbang field and from there jump down to the backpack safely.
+- [Jump](../features/actions/jump.md) up onto a cliff to the left of the Bibberbang field and from there jump down to the backpack safely.
 
 - If [Sovereign Glut](https://bg3.wiki/wiki/Glut) is an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower), he does not trigger the mushroom traps. He can be controlled directly, using the move action with the backpack to transport it back to the party.
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step), [Fly](https://bg3.wiki/wiki/Fly), or Jump can help the party travel safely. Baelen's bag has two [Scrolls of Misty Step](https://bg3.wiki/wiki/Scroll_of_Misty_Step). It is possible to Misty Step to his bag and then throw the bag to him.
-- A [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) can throw the backpack to Baelen without triggering the Bibberbang.
-- If [Sovereign Spaw](https://bg3.wiki/wiki/Spaw) is defeated, it drops [The Sovereign's Key](https://bg3.wiki/wiki/The_Sovereign%27s_Key). This key prevents mushroom traps from activating, trivialising the quest.
+- [Misty Step](../spells/level-2/misty-step.md), [Fly](../disambiguation/fly.md), or Jump can help the party travel safely. Baelen's bag has two [Scrolls of Misty Step](https://bg3.wiki/wiki/Scroll_of_Misty_Step). It is possible to Misty Step to his bag and then throw the bag to him.
+- A [Mage Hand](../spells/level-0/mage-hand.md) can throw the backpack to Baelen without triggering the Bibberbang.
+- If [Sovereign Spaw](https://bg3.wiki/wiki/Spaw) is defeated, it drops [The Sovereign's Key](https://bg3.wiki/wiki/The_Sovereign's_Key). This key prevents mushroom traps from activating, trivialising the quest.
 - Successfully pickpocketing Baelen then waiting for him to notice causes him to flee the Bibberbang field at high speed, without causing any of the Bibberbang to explode.
-- In turn-based mode, the traps only trigger on the Environment turn; a character with a high movement speed (such as a [Thief](https://bg3.wiki/wiki/Thief) using multiple [Dash](https://bg3.wiki/wiki/Dash) actions in one turn) can move between the safe areas each turn.
+- In turn-based mode, the traps only trigger on the Environment turn; a character with a high movement speed (such as a [Thief](../classes/subclasses/thief.md) using multiple [Dash](../features/actions/dash.md) actions in one turn) can move between the safe areas each turn.
 
-Saving Baelen grants the inspiration [A Lethal Endeavour](https://bg3.wiki/wiki/Folk_Hero#A_Lethal_Endeavour) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background).
+Saving Baelen grants the inspiration [A Lethal Endeavour](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background).
 
 #### Acquiring the Noblestalk
 
@@ -99,20 +99,20 @@ After saving Baelen, the party can procure the Noblestalk as a bonus objective. 
 Acquiring the Noblestalk is not a required objective of the quest. However, if retrieved, it can be used for one of several purposes:
 
 - If given to Baelen, he gains his mind back and a more disrespectful tone to his wife. He tells her it will be like the "good old times" again, while Derryth is visibly shaken.
-- If offered to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) and the player character passes a DC 12 [Persuasion](https://bg3.wiki/wiki/Persuasion) or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), she remembers a tiefling from her childhood named [Rennald](https://bg3.wiki/wiki/Nocturne).
-- If consumed by the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge), they remember a vivisection they performed in the past, alongside [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel). The butler was not lying about his service.
-- If offered to Derryth, she initially claims to have no reward to offer. She can be given the Noblestalk regardless. Passing a DC 10 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) incentivizes her to hand over her [wedding ring](https://bg3.wiki/wiki/Tarnished_Ring), though it holds little value. The party can either accept the exchange, or pocket both the ring and the Noblestalk, much to her displeasure.
+- If offered to [Shadowheart](../creatures/shadowheart.md) and the player character passes a DC 12 [Persuasion](../core-rules/skills/persuasion.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), she remembers a tiefling from her childhood named [Rennald](https://bg3.wiki/wiki/Nocturne).
+- If consumed by the [Dark Urge](../creatures/the-dark-urge-origin.md), they remember a vivisection they performed in the past, alongside [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel). The butler was not lying about his service.
+- If offered to Derryth, she initially claims to have no reward to offer. She can be given the Noblestalk regardless. Passing a DC 10 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) incentivizes her to hand over her [wedding ring](../equipment/rings/tarnished-ring.md), though it holds little value. The party can either accept the exchange, or pocket both the ring and the Noblestalk, much to her displeasure.
 - It can kept and consumed like a normal single-use item to fully restore a character's health and remove all negative conditions affecting them.
 
 ### Act Three
 
-If Derryth was given the [Noblestalk](https://bg3.wiki/wiki/Noblestalk), then she sells 2-3 Noblestalk in her shop each long rest, but they cannot be used to restore memories. Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, he moves to the store alone and does not sell any Noblestalk. Derryth can then be found in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), where she thanks the party for healing Baelen since it caused her to finally leave him for good. She comments that she does not have much to her name now but the freedom and peace of mind are worth it.
+If Derryth was given the [Noblestalk](../items/other/noblestalk.md), then she sells 2-3 Noblestalk in her shop each long rest, but they cannot be used to restore memories. Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, he moves to the store alone and does not sell any Noblestalk. Derryth can then be found in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), where she thanks the party for healing Baelen since it caused her to finally leave him for good. She comments that she does not have much to her name now but the freedom and peace of mind are worth it.
 
 ## Quest rewards
 
 - [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo) - given by Derryth for rescuing Baelen
 - [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility) - given by Baelen for rescuing him
-- [Tarnished Ring](https://bg3.wiki/wiki/Tarnished_Ring) - from an Intimidation check against Derryth when handing over the Noblestalk
+- [Tarnished Ring](../equipment/rings/tarnished-ring.md) - from an Intimidation check against Derryth when handing over the Noblestalk
 
 ## Notes and references
 

@@ -14,7 +14,7 @@ wiki_categories:
 
 # Wake Art Cullagh
 
-**Wake Up Art Cullagh** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3. It can be started by speaking with [Fist J'ehlar](https://bg3.wiki/wiki/J%27ehlar) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) or by talking to Art.
+**Wake Up Art Cullagh** is a [Quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with [Fist J'ehlar](https://bg3.wiki/wiki/J'ehlar) at the [Last Light Inn](../locations/last-light-inn.md) or by talking to Art.
 
 ## Objectives
 
@@ -52,7 +52,7 @@ Quest Complete
 
 ### Meeting Art Cullagh
 
-[Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) is in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), in a bed on the ground floor in a room to the north. If the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) was completed, a group of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) are in the room, as well as [Counsellor Florrick](https://bg3.wiki/wiki/Florrick)[1] and [J'ehlar](https://bg3.wiki/wiki/J%27ehlar). Florrick explains that when [Isobel](https://bg3.wiki/wiki/Isobel) cleansed the Inn, Art suddenly appeared. All attempts to talk to him thus far have failed, but he does have on his person his original writ of duty, signed by [Eltan](https://forgottenrealms.fandom.com/wiki/Eltan), the founder of the Flaming Fists. Cullagh is looked after by Fist [J'ehlar](https://bg3.wiki/wiki/J%27ehlar), who explains that he has been completely unresponsive, but the party are welcome to try and speak with him. If the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) has not been completed, they can talk to Art directly to begin the quest.[2]
+[Art Cullagh](../creatures/art-cullagh.md) is in the [Last Light Inn](../locations/last-light-inn.md), in a bed on the ground floor in a room to the north. If the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) was completed, a group of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) are in the room, as well as [Counsellor Florrick](../creatures/florrick.md)[1] and [J'ehlar](https://bg3.wiki/wiki/J'ehlar). Florrick explains that when [Isobel](../creatures/isobel.md) cleansed the Inn, Art suddenly appeared. All attempts to talk to him thus far have failed, but he does have on his person his original writ of duty, signed by [Eltan](https://forgottenrealms.fandom.com/wiki/Eltan), the founder of the Flaming Fists. Cullagh is looked after by Fist [J'ehlar](https://bg3.wiki/wiki/J'ehlar), who explains that he has been completely unresponsive, but the party are welcome to try and speak with him. If the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) has not been completed, they can talk to Art directly to begin the quest.[2]
 
 Cullagh repeats the same song:
 
@@ -63,7 +63,7 @@ Cullagh repeats the same song:
 >  We are fearsome, black and red. We are living, they are dead. 
 >  Two of us safe 'til the end." „
 
-— [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh)
+— [Art Cullagh](../creatures/art-cullagh.md)
 
 Party members can try and observe him with several checks, each offering clues as to what happened to him:
 
@@ -93,13 +93,13 @@ J'ehlar also produces a Worn Letter recovered from his pocket. It indicates Cull
 
 ### Halsin's aid
 
-There is one person who is intimately familiar with the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands): [Halsin](https://bg3.wiki/wiki/Halsin). If the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) was protected during [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), Halsin follows the party in their camp and, as one of the few living people who was around the area before the curse, admits to knowing much about the land. If a party member speaks to Halsin and asks him about Thaniel, he says he knows the name well and immediately sets off to examine the unconscious Fist. He tells the party member to meet with him at the Inn. Once there, Halsin says there is no way Cullagh could know Thaniel's name without having met him and that it is imperative he is woken up. He suggests finding something to trigger his consciousness, such as a memory or an item.
+There is one person who is intimately familiar with the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md): [Halsin](../creatures/halsin.md). If the [Druid Grove](../locations/emerald-grove.md) was protected during [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), Halsin follows the party in their camp and, as one of the few living people who was around the area before the curse, admits to knowing much about the land. If a party member speaks to Halsin and asks him about Thaniel, he says he knows the name well and immediately sets off to examine the unconscious Fist. He tells the party member to meet with him at the Inn. Once there, Halsin says there is no way Cullagh could know Thaniel's name without having met him and that it is imperative he is woken up. He suggests finding something to trigger his consciousness, such as a memory or an item.
 
 ### The House of Healing
 
-Cullagh's writ of duty references the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), making it the first stop in finding a way to awaken him. If the party enter through the front door, they are stopped by [Sister Sinda](https://bg3.wiki/wiki/Sinda), who says they must wait in line until the doctor is available. The party can persuade, intimidate, or use performance to convince Sinda that they need to see the doctor immediately. The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) origin and [Astarion](https://bg3.wiki/wiki/Astarion) (if he is chosen to talk as a companion, or is an origin as well) have unique dialogue options to be admitted, which results with Sinda admitting the party without any checks. Sinda can also be bypassed by entering the hospital building from multiple other points of entrance, and moving to the operating room. Once they reach it, this line of dialogue with her is not activated anymore.
+Cullagh's writ of duty references the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), making it the first stop in finding a way to awaken him. If the party enter through the front door, they are stopped by [Sister Sinda](https://bg3.wiki/wiki/Sinda), who says they must wait in line until the doctor is available. The party can persuade, intimidate, or use performance to convince Sinda that they need to see the doctor immediately. The [Dark Urge](../creatures/the-dark-urge-origin.md) origin and [Astarion](../creatures/astarion.md) (if he is chosen to talk as a companion, or is an origin as well) have unique dialogue options to be admitted, which results with Sinda admitting the party without any checks. Sinda can also be bypassed by entering the hospital building from multiple other points of entrance, and moving to the operating room. Once they reach it, this line of dialogue with her is not activated anymore.
 
-Once inside the House of Healing at X: -199 Y: -16, the party must move north to the operating room. Here, [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) is operating on a distressed *"patient"*[4] by torturing them. He pauses to tell the party they are welcome to learn from him.[5]
+Once inside the House of Healing at X: -199 Y: -16, the party must move north to the operating room. Here, [Malus Thorm](../creatures/malus-thorm.md) is operating on a distressed *"patient"*[4] by torturing them. He pauses to tell the party they are welcome to learn from him.[5]
 
 [6]
 
@@ -113,7 +113,7 @@ Once inside the House of Healing at X: -199 Y: -16, the party must move north to
 - [WIZARD] I am a scholar, this is true - just not in the study of torture.
 - *Attack.*
 
-If the party attack Malus outright, he is joined by Sisters [Hunna](https://bg3.wiki/wiki/Hunna), [Vanessa](https://bg3.wiki/wiki/Vanessa), [Anya](https://bg3.wiki/wiki/Anya), and [Geanne](https://bg3.wiki/wiki/Geanne). Otherwise, Malus explains they have nearly cured the 'patient.' He states that absence is the heart of [Shar's](https://bg3.wiki/wiki/Shar) teachings, and asks *"What is the light of eyes but the cancer that causes one to witness the laceration of being?"* With this pronouncement, he slashes his patient's eyes, completing the 'cure.' He then asks the party if they are ready to be cured as well.
+If the party attack Malus outright, he is joined by Sisters [Hunna](https://bg3.wiki/wiki/Hunna), [Vanessa](https://bg3.wiki/wiki/Vanessa), [Anya](https://bg3.wiki/wiki/Anya), and [Geanne](https://bg3.wiki/wiki/Geanne). Otherwise, Malus explains they have nearly cured the 'patient.' He states that absence is the heart of [Shar's](../creatures/shar.md) teachings, and asks *"What is the light of eyes but the cancer that causes one to witness the laceration of being?"* With this pronouncement, he slashes his patient's eyes, completing the 'cure.' He then asks the party if they are ready to be cured as well.
 
 [6]
 
@@ -124,7 +124,7 @@ If the party attack Malus outright, he is joined by Sisters [Hunna](https://bg3.
 - [PERSUASION] The sisters aren’t ready. They’ll make me sick instead of curing me. (DC 16)
 - [PALADIN] You are the cause of the only suffering here - I am duty bound to end you.
 
-A successful Investigation check reveals that the sisters' blades are bloodied and dull, and only the most measured hand could make a clean incision. Passing a [Religion](https://bg3.wiki/wiki/Religion) check lets the party recall a Sharran maxim: *"Go forth and sow doubt, but do not compel it - for only the willing may know the Lady's embrace."* With the former, the party can suggest that the sisters practice on each other. With the latter, the party can suggest the sisters practice on Malus himself. A unique option is made available if the party sneaks behind Malus before the cutscene and moves to the room to the north. Inside is the book [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran%27s_Primer) at X: -199 Y: 77 which explains Malus has a "final lesson" of loss.
+A successful Investigation check reveals that the sisters' blades are bloodied and dull, and only the most measured hand could make a clean incision. Passing a [Religion](../core-rules/skills/religion.md) check lets the party recall a Sharran maxim: *"Go forth and sow doubt, but do not compel it - for only the willing may know the Lady's embrace."* With the former, the party can suggest that the sisters practice on each other. With the latter, the party can suggest the sisters practice on Malus himself. A unique option is made available if the party sneaks behind Malus before the cutscene and moves to the room to the north. Inside is the book [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer) at X: -199 Y: 77 which explains Malus has a "final lesson" of loss.
 
 [7]
 
@@ -141,9 +141,9 @@ A successful Investigation check reveals that the sisters' blades are bloodied a
 
 Once Malus is dealt with, the [Battered Lute](https://bg3.wiki/wiki/Battered_Lute) can be looted from his corpse. This special lute *with the initials AC meticulously carved into the body* must be played at Art Cullagh's bed in Last Light Inn to wake him up and grant one or more of the following inspirations:[8]
 
-- [Favour for a Favour](https://bg3.wiki/wiki/Noble#Favour_for_a_Favour) ([Noble](https://bg3.wiki/wiki/Noble) background)
-- [Strings of Fate](https://bg3.wiki/wiki/Entertainer#Strings_of_Fate) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
-- [Waking the Sleeper](https://bg3.wiki/wiki/Sage#Waking_the_Sleeper) ([Sage](https://bg3.wiki/wiki/Sage) background)
+- [Favour for a Favour](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
+- [Strings of Fate](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
+- [Waking the Sleeper](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 
 He immediately asks for Thaniel, and says Thaniel said to find Halsin.
 
@@ -159,11 +159,11 @@ If Halsin is still alive he is eager to track down Thaniel, progressing [Lift th
 
 ## Notes and references
 
-1. ↑ If the party visit [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) before first entering the Last Light Inn, Florrick is not present, and a note is left in her absence.
-2. ↑ If Art Cullagh dies due to Isobel being killed or kidnapped during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), it is possible to commune with him using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) to find out more about Thaniel. This can also be used to proceed with [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse).
+1. ↑ If the party visit [Moonrise Towers](../locations/moonrise-towers.md) before first entering the Last Light Inn, Florrick is not present, and a note is left in her absence.
+2. ↑ If Art Cullagh dies due to Isobel being killed or kidnapped during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), it is possible to commune with him using [Speak with Dead](../spells/level-3/speak-with-dead.md) to find out more about Thaniel. This can also be used to proceed with [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse).
 3. ↑ 3.0 3.1 Dialogue file: [Act2/Haven/HAV_CursedFist](https://dialog.moxifer.com/dialog/Act2/Haven/HAV_CursedFist.html)
-4. ↑ If the Distressed Patient is not killed in the conversation with [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) and survives the ensuing battle, he can be freed from his restraints. He then groans in pain and flees in terror.
-5. ↑ As a Cleric of [Shar](https://bg3.wiki/wiki/Shar), [Shadowheart](https://bg3.wiki/wiki/Shadowheart) has unique dialogue if she speaks with Malus.
+4. ↑ If the Distressed Patient is not killed in the conversation with [Malus Thorm](../creatures/malus-thorm.md) and survives the ensuing battle, he can be freed from his restraints. He then groans in pain and flees in terror.
+5. ↑ As a Cleric of [Shar](../creatures/shar.md), [Shadowheart](../creatures/shadowheart.md) has unique dialogue if she speaks with Malus.
 6. ↑ 6.0 6.1 Dialogue file: [Act2/Town/TWN_Hospital_Surgeon](https://dialog.moxifer.com/dialog/Act2/Town/TWN_Hospital_Surgeon.html)
 7. ↑ Dialogue file: [Act2/Town/TWN_Hospital_Surgeon#node-85](https://dialog.moxifer.com/dialog/Act2/Town/TWN_Hospital_Surgeon#node-85.html)
 8. ↑ If the party does not acquire the Battered Lute after dealing with Malus, playing any lute is sufficient to wake Cullagh and grant one or more of the mentioned inspirations. Additionally, J'ehlar must be present and conscious during this interaction or the option to play a lute to awaken Art will not appear.
