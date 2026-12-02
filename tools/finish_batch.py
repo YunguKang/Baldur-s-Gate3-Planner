@@ -36,7 +36,8 @@ def main(argv: list[str]) -> int:
         for line in pairs.read_text(encoding="utf-8").splitlines():
             old, _, new = line.partition("\t")
             if old and new:
-                run("tools/termfix.py", "replace", old, new, "--apply", str(KO))
+                run("tools/termfix.py", "replace", old, new, "--apply", str(KO),
+                    *[str(STAGING / r) for r in rels if (STAGING / r).exists()])
     staged = [str(STAGING / r) for r in rels if (STAGING / r).exists()]
     in_ko = [str(KO / r) for r in rels if (KO / r).exists() and not (STAGING / r).exists()]
     targets = staged + in_ko
