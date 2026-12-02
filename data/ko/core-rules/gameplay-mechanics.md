@@ -96,7 +96,7 @@ wiki_categories:
 
 > 주 문서: [공격](attacks.md)
 
-공격은 [크리처](creatures.md)가 보통 [무기](https://bg3.wiki/wiki/Weapon)나 [주문](../spells/spells.md)으로 대상을 맞히려는 시도다. 시도한 공격의 결과는 대상의 [방어력](armour-class.md)을 상대로 *명중 굴림*을 하여 정한다. 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 부여할 수 있으며, 둘 다일 수도 있다.
+공격은 [크리처](creatures.md)가 보통 [무기](https://bg3.wiki/wiki/Weapon)나 [주문](../spells/spells.md)으로 대상을 맞히려는 시도다. 시도한 공격의 결과는 대상의 [방어도](armour-class.md)를 상대로 *명중 굴림*을 하여 정한다. 성공하면 공격은 [피해](damage.md)를 주거나 [상태](conditions.md)를 부여할 수 있으며, 둘 다일 수도 있다.
 
 **결과 = d20 + 능력치 수정치 + 숙련 보너스**
 
@@ -188,7 +188,7 @@ NPC는 플레이어가 조종하지 않는 캐릭터다. 미리 정해진 행동
 
 > 주 문서: [상태](conditions.md)
 
-상태는 캐릭터의 상황에 생기는 변화로, 이로운 것도 있고 해로운 것도 있다. 상태는 특정 [주문](../spells/spells.md), 클래스 특성, [표면](https://bg3.wiki/wiki/Surface) 및 기타 환경 위험 요소로 부여될 수 있다. 많은 상태는 일시적이며, 일부는 알맞은 주문이나 물약으로 제거할 수도 있다.
+상태는 캐릭터의 상황에 생기는 변화로, 이로운 것도 있고 해로운 것도 있다. 상태는 특정 [주문](../spells/spells.md), 클래스 특성, [지면 효과](https://bg3.wiki/wiki/Surface) 및 기타 환경 위험 요소로 부여될 수 있다. 많은 상태는 일시적이며, 일부는 알맞은 주문이나 물약으로 제거할 수도 있다.
 
 ## 장비
 
