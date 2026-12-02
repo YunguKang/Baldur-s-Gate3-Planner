@@ -17,7 +17,7 @@ uids:
 
 # Ki-Rin Hair
 
-**Ki-Rin Hair** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Ki-Rin Hair](https://bg3.wiki/wiki/Sublimate_of_Ki-Rin_Hair), which can be used to make a [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing).
+**Ki-Rin Hair** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Ki-Rin Hair](sublimate-of-ki-rin-hair.md), which can be used to make a [Potion of Supreme Healing](../consumables/potion-of-supreme-healing.md).
 
 Many view [ki-rin](https://forgottenrealms.fandom.com/wiki/Ki-rin) as heralds of good fortune, and for good reason - even the tiniest strand of their hair holds a wealth of benevolent magic.
 
@@ -31,4 +31,4 @@ Many view [ki-rin](https://forgottenrealms.fandom.com/wiki/Ki-rin) as heralds of
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Trader) later in the game, such as [Blurg](https://bg3.wiki/wiki/Blurg) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark), after reaching Level 6
+- Sold by various [merchants](../../core-rules/traders.md) later in the game, such as [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md), after reaching Level 6

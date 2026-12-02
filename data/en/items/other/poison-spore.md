@@ -17,9 +17,9 @@ uids:
 
 # Poison Spore
 
-**Poison Spore** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy) which can be refined into [Sublimate of Poison Spores](https://bg3.wiki/wiki/Sublimate_of_Poison_Spores) and combined to create a [Noxious Spore Grenade](https://bg3.wiki/wiki/Noxious_Spore_Grenade).
+**Poison Spore** is an [Alchemical Ingredient](../../core-rules/alchemy.md) which can be refined into [Sublimate of Poison Spores](sublimate-of-poison-spores.md) and combined to create a [Noxious Spore Grenade](../consumables/noxious-spore-grenade.md).
 
-Although they abhor violence, [myconids](https://forgottenrealms.fandom.com/wiki/Myconid) boast both poisonous gas pockets and pulverizing limbs - a clear indicator that the harsh reality of the [Underdark](https://bg3.wiki/wiki/Underdark) has equipped them with defensive capabilities, should that abhorrence slacken.
+Although they abhor violence, [myconids](https://forgottenrealms.fandom.com/wiki/Myconid) boast both poisonous gas pockets and pulverizing limbs - a clear indicator that the harsh reality of the [Underdark](../../locations/underdark.md) has equipped them with defensive capabilities, should that abhorrence slacken.
 
 ## Properties
 
@@ -32,5 +32,5 @@ Although they abhor violence, [myconids](https://forgottenrealms.fandom.com/wiki
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- On a dead [Myconid](https://bg3.wiki/wiki/Myconid) at X: 104 Y: -146
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- On a dead [Myconid](../../races/myconid.md) at X: 104 Y: -146

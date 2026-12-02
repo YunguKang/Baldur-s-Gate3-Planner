@@ -17,13 +17,13 @@ uids:
 
 # Salts of Copper Shavings
 
-**Salts of Copper Shavings** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Lightning Resistance](https://bg3.wiki/wiki/Elixir_of_Lightning_Resistance).
+**Salts of Copper Shavings** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Elixir of Lightning Resistance](../consumables/elixir-of-lightning-resistance.md).
 
 These tiny slivers of copper glisten when illuminated - almost like miniature bolts of lightning.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ These tiny slivers of copper glisten when illuminated - almost like miniature bo
 
 ## Where to find
 
-- Crafted by combining 3 [Broken Machineries](https://bg3.wiki/wiki/Broken_Machinery)
+- Crafted by combining 3 [Broken Machineries](broken-machinery.md)

@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Wyvern Stinger
 
-**Ashes of Wyvern Stinger** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin).
+**Ashes of Wyvern Stinger** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Wyvern Toxin](../consumables/wyvern-toxin.md).
 
 Far more bestial than their draconic cousins, [Wyverns](https://forgottenrealms.fandom.com/wiki/Wyvern) fill the sky with shrieks like some nightmarish airborne choir, their stingers adrip with beats of poison.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Far more bestial than their draconic cousins, [Wyverns](https://forgottenrealms.
 
 ## Where to find
 
-- Crafted by combining 3 [Wyvern Stingers](https://bg3.wiki/wiki/Wyvern_Stinger)
+- Crafted by combining 3 [Wyvern Stingers](wyvern-stinger.md)

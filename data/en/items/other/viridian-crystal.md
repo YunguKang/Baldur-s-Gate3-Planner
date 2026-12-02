@@ -17,7 +17,7 @@ uids:
 
 # Viridian Crystal
 
-**Viridian Crystal** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Viridian Crystal](https://bg3.wiki/wiki/Salts_of_Viridian_Crystal), which is used to make [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness).
+**Viridian Crystal** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Viridian Crystal](salts-of-viridian-crystal.md), which is used to make [Diluted Oil of Sharpness](../consumables/diluted-oil-of-sharpness.md).
 
 Known as 'Fool's Emerald', [Viridian Crystal](https://forgottenrealms.fandom.com/wiki/Viridian_Crystal) is a brittle, sharp crystal that is difficult to craft but has some uses in alchemy.
 
@@ -31,5 +31,5 @@ Known as 'Fool's Emerald', [Viridian Crystal](https://forgottenrealms.fandom.com
 
 ## Where to find
 
-- Can be found in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark).
+- Can be found in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md).

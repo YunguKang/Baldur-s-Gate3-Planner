@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Imp Patagium
 
-**Ashes of Imp Patagium** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility).
+**Ashes of Imp Patagium** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Essence](../../core-rules/alchemy.md) to create [Potion of Invisibility](../consumables/potion-of-invisibility.md).
 
-Native to the [Nine Hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells), [imps](https://bg3.wiki/wiki/Imp) barely burn, but once they have perished, their wings turn to ash surprisingly easily.
+Native to the [Nine Hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells), [imps](../../races/imp.md) barely burn, but once they have perished, their wings turn to ash surprisingly easily.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Native to the [Nine Hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells), 
 
 ## Where to find
 
-- Crafted by combining 3 [Imp Patagium](https://bg3.wiki/wiki/Imp_Patagium)
+- Crafted by combining 3 [Imp Patagium](imp-patagium.md)

@@ -17,13 +17,13 @@ uids:
 
 # Scratch's Ball
 
-**Scratch's Ball** can be used to play fetch with [Scratch](https://bg3.wiki/wiki/Scratch). Having it in a party member's inventory allows them to summon Scratch as a familiar outside of camp. It is a unique, specially-named variation of the common [Ball](https://bg3.wiki/wiki/Ball).
+**Scratch's Ball** can be used to play fetch with [Scratch](../../creatures/scratch.md). Having it in a party member's inventory allows them to summon Scratch as a familiar outside of camp. It is a unique, specially-named variation of the common [Ball](https://bg3.wiki/wiki/Ball).
 
 The exterior of this toy ball is rough with tooth marks.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.15 kg (0.3 lb)
 - Price: 1 gp
@@ -31,25 +31,25 @@ The exterior of this toy ball is rough with tooth marks.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) the ball.
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) the ball.
 
-- • Range: 18 m (60 ft)<br>• If the ball is thrown in camp, or while [Scratch](https://bg3.wiki/wiki/Scratch) is summoned and can reach it, he picks it up and returns it.<br>• Otherwise [Find Familiar: Scratch](https://bg3.wiki/wiki/Find_Familiar:_Scratch) is automatically cast, if available.
+- • Range: 18 m (60 ft)<br>• If the ball is thrown in camp, or while [Scratch](../../creatures/scratch.md) is summoned and can reach it, he picks it up and returns it.<br>• Otherwise [Find Familiar: Scratch](../../spells/level-1/find-familiar-scratch.md) is automatically cast, if available.
 
 ### Special
 
 The wearer of this item gains:
 
-- **[Find Familiar: Scratch](https://bg3.wiki/wiki/Find_Familiar:_Scratch) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Find Familiar: Scratch](../../spells/level-1/find-familiar-scratch.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Obtained from [Scratch](https://bg3.wiki/wiki/Scratch) in camp
+- Obtained from [Scratch](../../creatures/scratch.md) in camp
 
 ## Notes
 
 - Scratch must be convinced to give the ball to the player character. There are several options to do this:
-  - Passing a [Strength](https://bg3.wiki/wiki/Strength), [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand), or [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) check to retrieve the ball
-  - Using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) and simply asking him to hand it over
+  - Passing a [Strength](../../core-rules/abilities/strength.md), [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md), or [Animal Handling](../../core-rules/skills/animal-handling.md) check to retrieve the ball
+  - Using [Speak with Animals](../../spells/level-1/speak-with-animals.md) and simply asking him to hand it over
 - If Scratch's Ball is lost, it is possible to go see him at the camp and he might give it back.
 - The ball makes a distinctive 'squeaky toy' sound when picked up or interacted with.
 - The ball must be directly in the character's inventory. If it is inside a container in the inventory, the action appears in the hotbar but is unusable.

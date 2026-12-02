@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Daggerroot
 
-**Ashes of Daggerroot** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy).
+**Ashes of Daggerroot** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Oil of Accuracy](../consumables/oil-of-accuracy.md).
 
 Often fed with the blood of the fallen, [daggerroot](https://forgottenrealms.fandom.com/wiki/daggerroot) is said to help create new victims - a property that only intensifies once the plant has been dried and burned.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Often fed with the blood of the fallen, [daggerroot](https://forgottenrealms.fan
 
 ## Where to find
 
-- Crafted by combining 3 [Daggerrouts](https://bg3.wiki/wiki/Daggerroot).
+- Crafted by combining 3 [Daggerrouts](daggerroot.md).

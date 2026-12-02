@@ -20,15 +20,15 @@ uids:
 
 # Potion of Healing
 
-> See also: [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing), [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing) and [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing)
+> See also: [Potion of Greater Healing](potion-of-greater-healing.md), [Potion of Superior Healing](potion-of-superior-healing.md) and [Potion of Supreme Healing](potion-of-supreme-healing.md)
 
-**Potion of Healing** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It restores [Hit Points](https://bg3.wiki/wiki/Hit_Points) when consumed or applied.
+**Potion of Healing** is a [Consumable](consumables.md) ([Potion](potions.md)). It restores [Hit Points](../../core-rules/hit-points.md) when consumed or applied.
 
 A draught for curing minor cuts and bruises.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -37,26 +37,26 @@ A draught for curing minor cuts and bruises.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion
-  - Restore 2d4+2 [Hit Points](https://bg3.wiki/wiki/Hit_points)
-  - Remove [Burning](https://bg3.wiki/wiki/Burning)
+  - Restore 2d4+2 [Hit Points](../../core-rules/hit-points.md)
+  - Remove [Burning](../../conditions/burning.md)
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion.
+- [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
   - Creates area: Potion of Healing
 
 ## Area: Potion of Healing
 
-**[Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 2d4+2 [Hit Points](https://bg3.wiki/wiki/Hit_points) and stop [Burning](https://bg3.wiki/wiki/Burning_(condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+**[Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 2d4+2 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
 - Obtainable from various merchants, enemies, and locations throughout the game
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Rogue's Morsel](https://bg3.wiki/wiki/Salts_of_Rogue%27s_Morsel) (procured from [Rogue's Morsel](https://bg3.wiki/wiki/Rogue%27s_Morsel)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Rogue's Morsel](../other/salts-of-rogues-morsel.md) (procured from [Rogue's Morsel](../other/rogues-morsel.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 

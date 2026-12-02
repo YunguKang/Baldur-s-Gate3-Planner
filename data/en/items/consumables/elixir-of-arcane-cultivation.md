@@ -21,13 +21,13 @@ uids:
 
 > See also: [Arcane Cultivation (disambiguation)](https://bg3.wiki/wiki/Arcane_Cultivation_(disambiguation))
 
-**Elixir of Arcane Cultivation** is an uncommon [elixir](https://bg3.wiki/wiki/Elixir) that grants an additional level 1 spell slot when consumed.
+**Elixir of Arcane Cultivation** is an uncommon [elixir](elixirs.md) that grants an additional level 1 spell slot when consumed.
 
 A small bottle, filled to the brim with arcane energy.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -36,24 +36,24 @@ A small bottle, filled to the brim with arcane energy.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume to grant an additional [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- Consume to grant an additional [Level 1 Spell Slot](../../spells/spells.md).
 - Replaces effects of other elixirs when drunk.
 
 ## Condition: Elixir of Arcane Cultivation
 
 **[Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has an additional [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk.
+- Has an additional [Level 1 Spell Slot](../../spells/spells.md). Replaces effects from other elixirs when drunk.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Weavemoss](https://bg3.wiki/wiki/Vitriol_of_Weavemoss) (procured from [Weavemoss](https://bg3.wiki/wiki/Weavemoss)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions).
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Weavemoss](../other/vitriol-of-weavemoss.md) (procured from [Weavemoss](../other/weavemoss.md)) and any [Sublimate](../../core-rules/alchemy.md).
 
 ## Notes
 
 - When the effect of this elixir is removed (i.e. when drinking a different elixir), the affected character loses a level 1 spell slot, prioritizing an already expended slot. If having expended at least one level 1 spell slot, there is no harm in replacing this elixir (or benefit in keeping it).
-- A [warlock](https://bg3.wiki/wiki/Warlock) still gets a spell slot of the elixir's level and can cast spells up to that level using the elixir's slot instead of a Pact Magic slot.
+- A [warlock](../../classes/warlock.md) still gets a spell slot of the elixir's level and can cast spells up to that level using the elixir's slot instead of a Pact Magic slot.

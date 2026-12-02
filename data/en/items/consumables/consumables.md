@@ -21,13 +21,13 @@ wiki_categories:
 
 > Main article: [Arrows](arrows.md)
 
-**Arrows** are consumables that are fired from ranged weapons to deal extra damage, create [Surfaces](https://bg3.wiki/wiki/Surface), inflict [Conditions](../../core-rules/conditions.md) or produce other effects.
+**Arrows** are consumables that are fired from ranged weapons to deal extra damage, create [Surfaces](../../core-rules/surfaces/surfaces.md), inflict [Conditions](../../core-rules/conditions.md) or produce other effects.
 
 ## Camp Supplies
 
 > Main article: [Camp Supplies](camp-supplies.md)
 
-**Camp Supplies** are consumables such as [Food](camp-supplies.md) and [Drinks](camp-supplies.md) which allow characters to perform a [Long Rest](https://bg3.wiki/wiki/Long_Rest), restoring all [Hit Points](https://bg3.wiki/wiki/Hit_Points) and expended [Spell Slots](../../spells/spells.md).
+**Camp Supplies** are consumables such as [Food](camp-supplies.md) and [Drinks](camp-supplies.md) which allow characters to perform a [Long Rest](../../core-rules/resting.md), restoring all [Hit Points](../../core-rules/hit-points.md) and expended [Spell Slots](../../spells/spells.md).
 
 ## Coatings
 
@@ -51,13 +51,13 @@ wiki_categories:
 
 > Main article: [Grenades](grenades.md)
 
-[Grenades](grenades.md) are consumables that can be used with the [Throw](../../features/actions/throw.md) action to create [Surfaces](https://bg3.wiki/wiki/Surface), inflict [Conditions](../../core-rules/conditions.md), or deal damage.
+[Grenades](grenades.md) are consumables that can be used with the [Throw](../../features/actions/throw.md) action to create [Surfaces](../../core-rules/surfaces/surfaces.md), inflict [Conditions](../../core-rules/conditions.md), or deal damage.
 
 ## Potions
 
 > Main article: [Potions](potions.md)
 
-**Potions** are consumables that can be used to restore [Hit Points](https://bg3.wiki/wiki/Hit_Points) or grant other [Effects](../../core-rules/conditions.md) when consumed. Some of them can also be thrown for an area effect.
+**Potions** are consumables that can be used to restore [Hit Points](../../core-rules/hit-points.md) or grant other [Effects](../../core-rules/conditions.md) when consumed. Some of them can also be thrown for an area effect.
 
 ## Scrolls
 

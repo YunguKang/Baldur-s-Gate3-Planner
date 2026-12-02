@@ -19,13 +19,13 @@ uids:
 
 # Noxious Spore Grenade
 
-Noxious Spore Grenade is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw) to create [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes).
+Noxious Spore Grenade is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to create [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes).
 
 A rank, roiling stench emanates from this alchemical concoction.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.3 kg (0.6 lb)
@@ -34,7 +34,7 @@ A rank, roiling stench emanates from this alchemical concoction.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Explodes into a virulent cloud which can inflict Noxious Fumes Condition upon creatures within.
   - Range: 18 m (60 ft)
@@ -42,14 +42,14 @@ A rank, roiling stench emanates from this alchemical concoction.
 
 ## Area: Noxious Fumes
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) each turn. It must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take an additional 2d4 [Poison](https://bg3.wiki/wiki/Poison), taking half damage in a success.
+**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](../../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../../core-rules/damage-types/poison.md), taking half damage in a success.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Poison Spores](https://bg3.wiki/wiki/Sublimate_of_Poison_Spores) (procured from [Poison Spore](https://bg3.wiki/wiki/Poison_Spore)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Poison Spores](../other/sublimate-of-poison-spores.md) (procured from [Poison Spore](../other/poison-spore.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes
 
-- The 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage is not applied in the first turn.
-- The 2d4 [Poison](https://bg3.wiki/wiki/Poison) damage is applied every turn. Its DC is 15, and it can be applied multiple times if a creature moves in the fumes.
-- When the grenade explodes, the blast can do 2d4 + 1 [Poison](https://bg3.wiki/wiki/Poison) damage; this is a spell attack.
+- The 1d4 [Poison](../../core-rules/damage-types/poison.md) damage is not applied in the first turn.
+- The 2d4 [Poison](../../core-rules/damage-types/poison.md) damage is applied every turn. Its DC is 15, and it can be applied multiple times if a creature moves in the fumes.
+- When the grenade explodes, the blast can do 2d4 + 1 [Poison](../../core-rules/damage-types/poison.md) damage; this is a spell attack.

@@ -18,13 +18,13 @@ uids:
 
 # Potion of Everlasting Vigour
 
-**Potion of Everlasting Vigour** is a unique [Potion](https://bg3.wiki/wiki/Potions) that permanently increases the imbiber's [Strength](https://bg3.wiki/wiki/Strength) score by +2 when consumed.
+**Potion of Everlasting Vigour** is a unique [Potion](potions.md) that permanently increases the imbiber's [Strength](../../core-rules/abilities/strength.md) score by +2 when consumed.
 
 A reward received from biting Araj Oblodra. Vampirism has sometimes been called The Dark Gift, or the [Dark Kiss](https://forgottenrealms.fandom.com/wiki/Crypt_of_the_Dark_Kiss), perhaps as an allusion to their forbidden relationship to sunshine. It does provide gifts in abundance; such is the case with this potion.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,22 +33,22 @@ A reward received from biting Araj Oblodra. Vampirism has sometimes been called 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Permanently increase your [Strength](https://bg3.wiki/wiki/Strength) by 2.
+- Permanently increase your [Strength](../../core-rules/abilities/strength.md) by 2.
 
 ## Where to find
 
-- Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Notes
 
-- [Astarion](https://bg3.wiki/wiki/Astarion) must be convinced to bite Araj in Moonrise Towers to obtain this item.
-- Consuming this potion grants the recipient a permanent +2 bonus applied on top of their base [Strength](https://bg3.wiki/wiki/Strength) and can raise it above 20. More specifically, it:
-  - Remains after [death](https://bg3.wiki/wiki/Dead)
-  - Remains after changing the character's class with [Withers](https://bg3.wiki/wiki/Withers), even if modifying their base Strength score
-  - Is always applied *after* any [Ability Score Improvements](https://bg3.wiki/wiki/Feats), but *before* any capped bonuses, such as from [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth)
-  - Will always apply, regardless of how high a character's Strength score is, but does not affect modifiers that set Strength to a fixed score, such as an [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) or the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
+- [Astarion](../../creatures/astarion.md) must be convinced to bite Araj in Moonrise Towers to obtain this item.
+- Consuming this potion grants the recipient a permanent +2 bonus applied on top of their base [Strength](../../core-rules/abilities/strength.md) and can raise it above 20. More specifically, it:
+  - Remains after [death](../../conditions/dead.md)
+  - Remains after changing the character's class with [Withers](../../creatures/withers.md), even if modifying their base Strength score
+  - Is always applied *after* any [Ability Score Improvements](../../feats/feats.md), but *before* any capped bonuses, such as from [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md)
+  - Will always apply, regardless of how high a character's Strength score is, but does not affect modifiers that set Strength to a fixed score, such as an [Elixir of Hill Giant Strength](elixir-of-hill-giant-strength.md) or the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
 
 ### Related
 

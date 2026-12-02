@@ -17,7 +17,7 @@ uids:
 
 # Nothic Eye
 
-**Nothic Eye** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Nothic Eye](https://bg3.wiki/wiki/Suspension_of_Nothic_Eye), which is used to make [Elixir of See Invisibility](https://bg3.wiki/wiki/Elixir_of_See_Invisibility).
+**Nothic Eye** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Nothic Eye](suspension-of-nothic-eye.md), which is used to make [Elixir of See Invisibility](../consumables/elixir-of-see-invisibility.md).
 
 Gazing glassily up at you, bereft of humanity, this bulbous eye evokes the gruesome curse of the [nothics](https://forgottenrealms.fandom.com/wiki/Nothic). For they were not always monsters, but wizards who groped too greedily for power.
 
@@ -31,4 +31,4 @@ Gazing glassily up at you, bereft of humanity, this bulbous eye evokes the grues
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

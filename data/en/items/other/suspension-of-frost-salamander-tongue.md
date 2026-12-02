@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Frost Salamander Tongue
 
-**Suspension of Frost Salamander Tongue** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to make [Oil of Freezing](https://bg3.wiki/wiki/Oil_of_Freezing).
+**Suspension of Frost Salamander Tongue** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to make [Oil of Freezing](../consumables/oil-of-freezing.md).
 
 The gelid texture of this substance is a reflection of the [frost giants](https://forgottenrealms.fandom.com/wiki/Frost_Giant) who tame equally [icy salamanders](https://forgottenrealms.fandom.com/wiki/Frost_salamander) at the intersection between [Planes of Air and Water](https://forgottenrealms.fandom.com/wiki/Cosmology).
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The gelid texture of this substance is a reflection of the [frost giants](https:
 
 ## Where to find
 
-- Crafted by combining 3 [Frost Salamander Tongues](https://bg3.wiki/wiki/Frost_Salamander_Tongue)
+- Crafted by combining 3 [Frost Salamander Tongues](frost-salamander-tongue.md)

@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Bonecap
 
-**Vitriol of Bonecap** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Basic Poison](https://bg3.wiki/wiki/Basic_Poison).
+**Vitriol of Bonecap** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Basic Poison](../consumables/basic-poison.md).
 
 Bonecaps are found growing upon burial grounds; their alchemical properties are flavored with proximal death.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Bonecaps are found growing upon burial grounds; their alchemical properties are 
 
 ## Where to find
 
-- Crafted by combining 3 [Bonecaps](https://bg3.wiki/wiki/Bonecap)
+- Crafted by combining 3 [Bonecaps](bonecap.md)

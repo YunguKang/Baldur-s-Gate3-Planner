@@ -17,7 +17,7 @@ uids:
 
 # Pegasus Feather
 
-**Pegasus Feather** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Pegasus Feathers](https://bg3.wiki/wiki/Sublimate_of_Pegasus_Feathers), which is used to make [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism).
+**Pegasus Feather** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Pegasus Feathers](sublimate-of-pegasus-feathers.md), which is used to make [Elixir of Heroism](../consumables/elixir-of-heroism.md).
 
 This feather would make the softest duck down feel like hedgehog quills.
 
@@ -31,4 +31,4 @@ This feather would make the softest duck down feel like hedgehog quills.
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Trader) once the party has sufficiently progressed in [level](https://bg3.wiki/wiki/Character_level) in the game, including [Blurg](https://bg3.wiki/wiki/Blurg) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by various [merchants](../../core-rules/traders.md) once the party has sufficiently progressed in [level](../../core-rules/character-level.md) in the game, including [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

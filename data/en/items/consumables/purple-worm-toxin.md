@@ -21,13 +21,13 @@ uids:
 
 # Purple Worm Toxin
 
-Purple Worm Toxin is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+Purple Worm Toxin is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.
 
 If the poison is [potent enough](https://forgottenrealms.fandom.com/wiki/Purple_worm_toxin), even the smallest pinprick can fugue the brain and turn the capillaries to shrivelled tubes.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.2 kg (0.4 lb)
@@ -36,13 +36,13 @@ If the poison is [potent enough](https://forgottenrealms.fandom.com/wiki/Purple_
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon with Purple Worm Toxin.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the poison
+- [Throw](../../features/actions/throw.md) the poison
   - Range: 18 m (60 ft)
   - Creates area: Purple Worm Poison
 
@@ -52,20 +52,20 @@ If the poison is [potent enough](https://forgottenrealms.fandom.com/wiki/Purple_
 
 Duration: 10 turns
 
-- Targets take 1d10 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of their next turn, unless they succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 19 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Targets take 1d10 [Poison](../../core-rules/damage-types/poison.md) damage at the end of their next turn, unless they succeed a [DC](../../core-rules/dice-rolls.md) 19 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Area: Purple Worm Poison
 
-**[Purple Worm Poison](https://bg3.wiki/wiki/Purple_Worm_Poison)**AoE: 1 m (3 ft) Radius Deals Poisoned damage. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Purple Worm Toxin **[Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 19) • Affected entity takes 1d10 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+**[Purple Worm Poison](https://bg3.wiki/wiki/Purple_Worm_Poison)**AoE: 1 m (3 ft) Radius Deals Poisoned damage. Type: [Surface](../../core-rules/areas.md) Condition: Purple Worm Toxin **[Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition))**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 19) • Affected entity takes 1d10 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## Where to find
 
 - Sold by:
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-  - [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in [Rivington](https://bg3.wiki/wiki/Rivington)
-  - [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
-  - [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the main floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-- Crafted by combining [Suspension of Purple Worm Slime](https://bg3.wiki/wiki/Suspension_of_Purple_Worm_Slime) procured from [Purple Worm Gullet](https://bg3.wiki/wiki/Purple_Worm_Gullet) and any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in [Rivington](../../locations/rivington.md)
+  - [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+  - [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
+- Crafted by combining [Suspension of Purple Worm Slime](../other/suspension-of-purple-worm-slime.md) procured from [Purple Worm Gullet](../other/purple-worm-gullet.md) and any [Vitriol](../../core-rules/alchemy.md)
 
 ## Notes
 
@@ -73,5 +73,5 @@ Duration: 10 turns
 
 ## Bugs
 
-- Due to an incorrect line of code, [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned), such as from [Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience), [Strongheart Resilience](https://bg3.wiki/wiki/Strongheart_Resilience) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
+- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
 - On damaging a target with a weapon coated by this toxin, the description of a hidden technical passive states in the combat log that the affected entity takes half damage if it succeeds a Constitution saving throw. This is not true; on a successful throw, it does not receive the damage-applying condition at all.

@@ -17,7 +17,7 @@ uids:
 
 # Wispweed
 
-**Wispweed** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Wispweed](https://bg3.wiki/wiki/Sublimate_of_Wispweed), which is used to make [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting).
+**Wispweed** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Wispweed](sublimate-of-wispweed.md), which is used to make [Potion of Glorious Vaulting](../consumables/potion-of-glorious-vaulting.md).
 
 Spurned by unrequited loves, young men often get drunk and wander into the swamps like [Silverwisp](https://forgottenrealms.fandom.com/wiki/Silverwisp_Swamp) along the Sword Coast. Some vanish. This plant is rumoured to be strands of hair from their drowned scalps.
 
@@ -31,5 +31,5 @@ Spurned by unrequited loves, young men often get drunk and wander into the swamp
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - Random loot throughout the game

@@ -17,13 +17,13 @@ uids:
 
 # Essence of Crystalline Lens
 
-**Essence of Crystalline Lens** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision).
+**Essence of Crystalline Lens** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Elixir of Darkvision](../consumables/elixir-of-darkvision.md).
 
 Catching the eye, a few quartzy grains of crystal linger.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Catching the eye, a few quartzy grains of crystal linger.
 
 ## Where to find
 
-- Crafted by combining 3 [Crystalline Lenses](https://bg3.wiki/wiki/Crystalline_Lens)
+- Crafted by combining 3 [Crystalline Lenses](crystalline-lens.md)

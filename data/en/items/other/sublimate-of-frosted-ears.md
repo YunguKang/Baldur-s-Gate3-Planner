@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Frosted Ears
 
-**Sublimate of Frosted Ears** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil).
+**Sublimate of Frosted Ears** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Arsonist's Oil](../consumables/arsonists-oil.md).
 
 Ice mephit ears boast the alchemical property of nullifying fire resistance. Though completely useless to the mephits itself, they seem to revel in the thought of imparting their own vulnerabilities onto others.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Ice mephit ears boast the alchemical property of nullifying fire resistance. Tho
 
 ## Where to find
 
-- Crafted by combining 3 [Frosted Ears](https://bg3.wiki/wiki/Frosted_Ear)
+- Crafted by combining 3 [Frosted Ears](frosted-ear.md)

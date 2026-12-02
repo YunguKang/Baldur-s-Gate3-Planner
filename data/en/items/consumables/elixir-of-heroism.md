@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Heroism
 
-Elixir of Heroism is an uncommon [elixir](https://bg3.wiki/wiki/Elixir) that grants 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and a **1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until the next long rest.
+Elixir of Heroism is an uncommon [elixir](elixirs.md) that grants 10 [temporary hit points](../../core-rules/hit-points.md) and a **1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) until the next long rest.
 
 Flasks filled with this potion are often passed around by soldiers at first light on the dawn of battle.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -34,35 +34,35 @@ Flasks filled with this potion are often passed around by soldiers at first ligh
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Gain 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and a **1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until the next long rest.
+- Gain 10 [temporary hit points](../../core-rules/hit-points.md) and a **1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) until the next long rest.
 
 ## Condition: Heroic
 
 **[Heroic](https://bg3.wiki/wiki/Heroic)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has gained 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Affected entity has gained 10 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Condition: Elixir of Heroism
 
 **[Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity is granted a **1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until the next long rest.
+- Affected entity is granted a **1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) until the next long rest.
 
 ## Where to find
 
 - Sold by various merchants throughout the game
 - Some examples of merchants selling this item include:
   - [Mol](https://bg3.wiki/wiki/Mol) in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) courtyard
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Pegasus Feathers](https://bg3.wiki/wiki/Sublimate_of_Pegasus_Feathers) (procured from [Pegasus Feather](https://bg3.wiki/wiki/Pegasus_Feather)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) in the [Last Light Inn](../../locations/last-light-inn.md) courtyard
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Pegasus Feathers](../other/sublimate-of-pegasus-feathers.md) (procured from [Pegasus Feather](../other/pegasus-feather.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes
 
-- The in-game tooltip states incorrectly that this elixir grants [Bless](https://bg3.wiki/wiki/Bless_(condition)); however, the affected character does not gain the Bless condition, but instead a similar condition with the same effects. Because of this, the attack and saving throw bonuses stack with Bless.
-- When imbibing another elixir after this one, the 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) granted by this elixir are not removed, but the bonus to attacks and saving throws is removed.
+- The in-game tooltip states incorrectly that this elixir grants [Bless](../../conditions/bless-condition.md); however, the affected character does not gain the Bless condition, but instead a similar condition with the same effects. Because of this, the attack and saving throw bonuses stack with Bless.
+- When imbibing another elixir after this one, the 10 [temporary hit points](../../core-rules/hit-points.md) granted by this elixir are not removed, but the bonus to attacks and saving throws is removed.

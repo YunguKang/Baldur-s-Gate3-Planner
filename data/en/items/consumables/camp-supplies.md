@@ -15,14 +15,14 @@ wiki_categories:
 
 # Camp Supplies
 
-**Camp Supplies** are [Consumables](consumables.md) such as Food or Drinks which allow characters to perform a [Long Rest](https://bg3.wiki/wiki/Long_Rest), restoring all [Hit Points](https://bg3.wiki/wiki/Hit_Points) and expended [Spell Slots](../../spells/spells.md).
+**Camp Supplies** are [Consumables](consumables.md) such as Food or Drinks which allow characters to perform a [Long Rest](../../core-rules/resting.md), restoring all [Hit Points](../../core-rules/hit-points.md) and expended [Spell Slots](../../spells/spells.md).
 
 ## Overview
 
 - Every Food and Drink has an inherent Camp Supplies value ranging from 1 to 80.
-- At least 40 camp supplies (80 for tactician difficulty, 120 max for custom difficulty) worth of food and / or drinks need to be consumed in order to take a [Long Rest](https://bg3.wiki/wiki/Long_Rest). More supplies can be used during a [Long Rest](https://bg3.wiki/wiki/Long_Rest), but doing so does not provide additional benefits. If the supplies requirement is not reached and a rest is still taken, only the benefits of a [Partial Rest](../../core-rules/resting.md) are received by the party instead. Among other limitations, no [Short Rest](https://bg3.wiki/wiki/Short_Rest) slots are recovered and party members regain only half of their hit points and spell slots.
-- [Alcoholic](https://bg3.wiki/wiki/Alcohol) beverages can also be consumed with a [Bonus Action](../../core-rules/resources.md), granting [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) condition to the character.
-- [Salami](https://bg3.wiki/wiki/Salami) can be also used as a melee weapon.
+- At least 40 camp supplies (80 for tactician difficulty, 120 max for custom difficulty) worth of food and / or drinks need to be consumed in order to take a [Long Rest](../../core-rules/resting.md). More supplies can be used during a [Long Rest](../../core-rules/resting.md), but doing so does not provide additional benefits. If the supplies requirement is not reached and a rest is still taken, only the benefits of a [Partial Rest](../../core-rules/resting.md) are received by the party instead. Among other limitations, no [Short Rest](../../core-rules/resting.md) slots are recovered and party members regain only half of their hit points and spell slots.
+- [Alcoholic](https://bg3.wiki/wiki/Alcohol) beverages can also be consumed with a [Bonus Action](../../core-rules/resources.md), granting [Alcohol](../../conditions/alcohol-condition.md) condition to the character.
+- [Salami](../../equipment/weapons/salami.md) can be also used as a melee weapon.
 - Some supplies can also be used for [healing](../../core-rules/healing.md) instead:
   - [Gruel](https://bg3.wiki/wiki/Gruel) (3d4 [Hit Points](../../core-rules/hit-points.md))
   - [Milk bowl](https://bg3.wiki/wiki/Milk_bowl) (1d4 [Hit Points](../../core-rules/hit-points.md))
@@ -269,7 +269,7 @@ wiki_categories:
 
 ### Weapons
 
-- [Salami](https://bg3.wiki/wiki/Salami) (6)
+- [Salami](../../equipment/weapons/salami.md) (6)
 
 ## List of Camp Supplies by cost efficiency
 

@@ -25,13 +25,13 @@ uids:
 
 # Elixir of Poison Resistance
 
-Elixir of Poison Resistance is an uncommon [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Poison](https://bg3.wiki/wiki/Poison) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Poison Resistance is an uncommon [Elixir](elixirs.md) that grants [Poison](../../core-rules/damage-types/poison.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 Popular among politicians and adventurers alike.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -41,30 +41,30 @@ Popular among politicians and adventurers alike.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- You gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage and immunity to [Poisoned](https://bg3.wiki/wiki/Poisoned).
+- You gain [Resistance](../../core-rules/damage.md) to [Poison](../../core-rules/damage-types/poison.md) damage and immunity to [Poisoned](../../conditions/poisoned.md).
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage and immunity to [Poisoned](https://bg3.wiki/wiki/Poisoned) for all creatures in a small radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [Resistance](../../core-rules/damage.md) to [Poison](../../core-rules/damage-types/poison.md) damage and immunity to [Poisoned](../../conditions/poisoned.md) for all creatures in a small radius.
   - AoE: 1 m (3 ft) Radius
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Poison Resistance
 
 **[Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Poison](https://bg3.wiki/wiki/Poison) damage. Can no longer be [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)).
+- [Resistant](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage. Can no longer be [Poisoned](../../conditions/technical/poisoned-status-group.md).
 
 ## Where to find
 
-- Sold by [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Suspension of Muddy Goo](https://bg3.wiki/wiki/Suspension_of_Muddy_Goo) (procured from [Mud Mephit Wing](https://bg3.wiki/wiki/Mud_Mephit_Wing)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Sold by [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](../../locations/emerald-grove.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Muddy Goo](../other/suspension-of-muddy-goo.md) (procured from [Mud Mephit Wing](../other/mud-mephit-wing.md)) and any [Sublimate](../../core-rules/alchemy.md)
 
 ## Notes
 
-- This elixir grants immunity to all conditions in [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) group, including poison coatings (and their cloud variations), and [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) and [Cloudkill](https://bg3.wiki/wiki/Cloudkill) spells.
+- This elixir grants immunity to all conditions in [Poisoned](../../conditions/technical/poisoned-status-group.md) group, including poison coatings (and their cloud variations), and [Stinking Cloud](../../spells/level-3/stinking-cloud.md) and [Cloudkill](../../spells/level-5/cloudkill.md) spells.
 - The name of the ingredient needed for alchemy creation differs from the extract created.

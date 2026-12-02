@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Bullywug Trumpet
 
-**Suspension of Bullywug Trumpet** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin).
+**Suspension of Bullywug Trumpet** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can combined with any [Sublimate](../../core-rules/alchemy.md) to create [Simple Toxin](../consumables/simple-toxin.md).
 
 Even the slightest sniff of this acrid tincture makes your eyes sting.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Even the slightest sniff of this acrid tincture makes your eyes sting.
 
 ## Where to find
 
-- Crafted by combining 3 [Bullywug Trumpets](https://bg3.wiki/wiki/Bullywug_Trumpet)
+- Crafted by combining 3 [Bullywug Trumpets](bullywug-trumpet.md)

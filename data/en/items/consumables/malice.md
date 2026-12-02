@@ -21,13 +21,13 @@ uids:
 
 > See also: [Malice (cloud)](https://bg3.wiki/wiki/Malice_(cloud))
 
-Malice is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+Malice is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.
 
 This vial contains a fine powder that resembles smoke when shaken - or tossed into an enemy's eyes.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.2 kg (0.4 lb)
@@ -36,13 +36,13 @@ This vial contains a fine powder that resembles smoke when shaken - or tossed in
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Applies [Coated in Malice](https://bg3.wiki/wiki/Coated_in_Malice) to your active weapon
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion.
+- [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
   - Creates area: [Malice](https://bg3.wiki/wiki/Malice_(cloud))
 
@@ -52,27 +52,27 @@ This vial contains a fine powder that resembles smoke when shaken - or tossed in
 
 Duration: 10 turns
 
-- Targets must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Blinded](https://bg3.wiki/wiki/Blinded) and [Poisoned](https://bg3.wiki/wiki/Poisoned).
+- Targets must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Blinded](../../conditions/blinded.md) and [Poisoned](../../conditions/poisoned.md).
 - Targets that succeed the saving throw are granted the [Inoculated: Malice](https://bg3.wiki/wiki/Inoculated:_Malice) condition for 2 turns.
 
 ## Condition: Stricken with Malice
 
 **[Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice)**
 
-Duration: Until successful [saving throw](https://bg3.wiki/wiki/Saving_throw)
+Duration: Until successful [saving throw](../../core-rules/saving-throws.md)
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
 - Affected entity is Blinded and Poisoned.
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and its range of attacks and spells is reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md).
 
 ## Area: Malice
 
-**[Malice](https://bg3.wiki/wiki/Malice_(cloud))**Duration: 1 turnAoE: 1 m (3 ft) Radius [Poisons](https://bg3.wiki/wiki/Poisoned_(condition)) and [Blinds](https://bg3.wiki/wiki/Blinded_(condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Stricken with Malice **[Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice)**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10) • Affected entity is Blinded and Poisoned.<br>• Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and its range of attacks and spells is reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Checks).
+**[Malice](https://bg3.wiki/wiki/Malice_(cloud))**Duration: 1 turnAoE: 1 m (3 ft) Radius [Poisons](../../conditions/poisoned.md) and [Blinds](../../conditions/blinded.md). Type: [Cloud](../../core-rules/areas.md) Condition: Stricken with Malice **[Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity is Blinded and Poisoned.<br>• Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).<br>• Suffers [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- Sold by [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Lolth's Candle](https://bg3.wiki/wiki/Vitriol_of_Lolth%27s_Candle) (procured from [Lolth's Candle](https://bg3.wiki/wiki/Lolth%27s_Candle)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Sold by [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Lolth's Candle](../other/vitriol-of-lolths-candle.md) (procured from [Lolth's Candle](../other/lolths-candle.md)) and any [Ashes](../../core-rules/alchemy.md)

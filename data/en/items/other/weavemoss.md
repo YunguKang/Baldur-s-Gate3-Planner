@@ -17,7 +17,7 @@ uids:
 
 # Weavemoss
 
-**Weavemoss** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create [Vitriol of Weavemoss](https://bg3.wiki/wiki/Vitriol_of_Weavemoss), which is used to make [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation).
+**Weavemoss** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create [Vitriol of Weavemoss](vitriol-of-weavemoss.md), which is used to make [Elixir of Arcane Cultivation](../consumables/elixir-of-arcane-cultivation.md).
 
 Colloquially known as Wizard's Beard, this lichen can grow wherever the Weave is strong.
 
@@ -31,5 +31,5 @@ Colloquially known as Wizard's Beard, this lichen can grow wherever the Weave is
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Trader) throughout the game, such as [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - Random loot throughout the game

@@ -24,13 +24,13 @@ uids:
 
 # Wizardsbane Oil
 
-Wizardsbane Oil is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+Wizardsbane Oil is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.
 
 Symbols for the eight schools of magic fluctuate in this oil - one by one appearing and dissolving in the oil, as if devoured.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -40,7 +40,7 @@ Symbols for the eight schools of magic fluctuate in this oil - one by one appear
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Coat your weapon with Wizardsbane Oil.
+[Bonus Action](../../core-rules/resources.md) Coat your weapon with Wizardsbane Oil.
 
 ## Condition: Coated in Wizardsbane Oil
 
@@ -49,7 +49,7 @@ Symbols for the eight schools of magic fluctuate in this oil - one by one appear
 Duration: 10 turns
 
 - Severely dampens the power of any spellcaster struck with this weapon.
-- Targets receive a -3 penalty to spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC), and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) for maintaining [Concentration](https://bg3.wiki/wiki/Concentration) for 2 turns.
+- Targets receive a -3 penalty to spell [Attack Rolls](../../core-rules/attacks.md) and [Spell Save DC](../../core-rules/dice-rolls.md), and [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) for maintaining [Concentration](../../core-rules/concentration.md) for 2 turns.
 
 ## Condition: Wizardsbane Oil
 
@@ -57,13 +57,13 @@ Duration: 10 turns
 
 Duration: 2 turns
 
-- Affected entity has -3 penalty to Spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Spell Save DC](https://bg3.wiki/wiki/Saving_Throw)
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Concentration](https://bg3.wiki/wiki/Concentration) Saving Throws
+- Affected entity has -3 penalty to Spell [Attack Rolls](../../core-rules/attacks.md) and [Spell Save DC](../../core-rules/saving-throws.md)
+- [Disadvantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) Saving Throws
 
 ## Where to find
 
-- Sold by various merchants throughout the game once the party has reached sufficient level, such as [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Gremishka Tail](https://bg3.wiki/wiki/Essence_of_Gremishka_Tail) (procured from [Gremishka Tail](https://bg3.wiki/wiki/Gremishka_Tail)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Sold by various merchants throughout the game once the party has reached sufficient level, such as [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Basement](../../locations/zhentarim-basement.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Gremishka Tail](../other/essence-of-gremishka-tail.md) (procured from [Gremishka Tail](../other/gremishka-tail.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 

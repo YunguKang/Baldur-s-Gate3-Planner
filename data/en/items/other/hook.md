@@ -19,7 +19,7 @@ uids:
 
 > For the Hook class action, see [Hook (class action)](https://bg3.wiki/wiki/Hook_(class_action)).
 
-**Hook** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 to create a [Sublimate of Bloodstained Hook](https://bg3.wiki/wiki/Sublimate_of_Bloodstained_Hook), which is used to make [Elixir of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance).
+**Hook** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 to create a [Sublimate of Bloodstained Hook](sublimate-of-bloodstained-hook.md), which is used to make [Elixir of Vigilance](../consumables/elixir-of-vigilance.md).
 
 A bone hook splattered with blood. It is cold and sharp, like a whetted blade.
 

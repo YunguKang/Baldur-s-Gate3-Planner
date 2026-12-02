@@ -25,15 +25,15 @@ uids:
 
 # Arrow of Lightning
 
-> Not to be confused with [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow)
+> Not to be confused with [Lightning Arrow](../../spells/level-3/lightning-arrow.md)
 
-**Arrow of Lightning** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+**Arrow of Lightning** is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Thread-like bolts of electricity arc across the arrowhead the moment this arrow is nocked.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -43,19 +43,19 @@ Thread-like bolts of electricity arc across the arrowhead the moment this arrow 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deals Weapon Damage and explodes in a bolt of lightning. dealing an additional 2d4 [Lightning](https://bg3.wiki/wiki/Lightning)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- Deals Weapon Damage and explodes in a bolt of lightning. dealing an additional 2d4 [Lightning](../../core-rules/damage-types/lightning.md)[DRS](../../core-rules/damage-mechanics.md) damage.
   - Range: 18 m (60 ft)
   - AoE: 2 m (7 ft) Radius
-  - [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw): [DC](https://bg3.wiki/wiki/Difficulty_Class) 12 to negate the lightning damage.
+  - [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md): [DC](../../core-rules/dice-rolls.md) 12 to negate the lightning damage.
 
 ## Where to find
 
-- Sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-  - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House)
-  - [Dammon](https://bg3.wiki/wiki/Dammon) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and on the Main Floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](../../locations/emerald-grove.md)
+  - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+  - [Dammon](../../creatures/dammon.md) in the [Emerald Grove](../../locations/emerald-grove.md) and at the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) and on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
 - Occasionally carried by enemies who use ranged weapons

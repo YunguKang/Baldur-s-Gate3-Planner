@@ -17,13 +17,13 @@ uids:
 
 # Salts of Mugwort
 
-**Salts of Mugwort** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Antidote](https://bg3.wiki/wiki/Antidote).
+**Salts of Mugwort** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Antidote](../consumables/antidote.md).
 
 The roots of the common [mugwort](https://forgottenrealms.fandom.com/wiki/mugwort) weed can be dried and crushed to create a powder that looks unassuming, but is full of potential.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The roots of the common [mugwort](https://forgottenrealms.fandom.com/wiki/mugwor
 
 ## Where to find
 
-- Crafted by combining 3 [Mugworts](https://bg3.wiki/wiki/Mugwort)
+- Crafted by combining 3 [Mugworts](mugwort.md)

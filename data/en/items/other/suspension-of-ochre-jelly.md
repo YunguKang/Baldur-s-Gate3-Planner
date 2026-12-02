@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Ochre Jelly
 
-**Suspension of Ochre Jelly** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement).
+**Suspension of Ochre Jelly** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Guileful Movement](../consumables/elixir-of-guileful-movement.md).
 
 If Iggwilv's [Demonomicon](https://forgottenrealms.fandom.com/wiki/Demonomicon_of_Iggwilv) has the right of it, all oozes are the spawn of the Faceless Lord, the demon tyrant Juiblex - it also cites the useful motion-based alchemical properties of the substance.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ If Iggwilv's [Demonomicon](https://forgottenrealms.fandom.com/wiki/Demonomicon_o
 
 ## Where to find
 
-- Crafted by combining 3 [Ochre Jelly Slimes](https://bg3.wiki/wiki/Ochre_Jelly_Slime)
+- Crafted by combining 3 [Ochre Jelly Slimes](ochre-jelly-slime.md)

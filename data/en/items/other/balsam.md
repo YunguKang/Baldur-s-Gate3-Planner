@@ -17,7 +17,7 @@ uids:
 
 # Balsam
 
-**Balsam** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Balsam](https://bg3.wiki/wiki/Ashes_of_Balsam), which is used to make [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing).
+**Balsam** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Balsam](ashes-of-balsam.md), which is used to make [Potion of Greater Healing](../consumables/potion-of-greater-healing.md).
 
 Since balsam thrives on high mountaintops, the petals of this spindly flower can be carried for miles on a strong wind.
 
@@ -32,12 +32,12 @@ Since balsam thrives on high mountaintops, the petals of this spindly flower can
 ## Where to find
 
 - Growing in the wild
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 
 ## Related literature
 
-- [Healer's Log](https://bg3.wiki/wiki/Healer%27s_Log)
+- [Healer's Log](https://bg3.wiki/wiki/Healer's_Log)
 
 ## Related quests
 
-- [Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar)
+- [Search the Cellar](../../quests/search-the-cellar.md)

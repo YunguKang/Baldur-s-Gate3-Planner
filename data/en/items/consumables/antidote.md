@@ -25,13 +25,13 @@ uids:
 
 # Antidote
 
-**Antidote** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Antidote** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 This concoction appears rather chewable, thick as it is with herbs and roots.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -41,14 +41,14 @@ This concoction appears rather chewable, thick as it is with herbs and roots.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion
   - Neutralize all poisons
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion.
+- [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
   - Neutralize all poisons
     - AoE: 1 m (3 ft) Radius
@@ -56,4 +56,4 @@ This concoction appears rather chewable, thick as it is with herbs and roots.
 ## Where to find
 
 - Obtainable from various merchants, enemies, and locations throughout the game
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Mugwort](https://bg3.wiki/wiki/Salts_of_Mugwort) (procured from [Mugwort](https://bg3.wiki/wiki/Mugwort)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Mugwort](../other/salts-of-mugwort.md) (procured from [Mugwort](../other/mugwort.md)) and any [Suspension](../../core-rules/alchemy.md)

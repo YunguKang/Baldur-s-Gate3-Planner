@@ -17,7 +17,7 @@ uids:
 
 # Eagle Feather
 
-**Eagle Feather** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Eagle Feathers](https://bg3.wiki/wiki/Sublimate_of_Eagle_Feathers), which is used to make [Potion of Flying](https://bg3.wiki/wiki/Potion_of_Flying).
+**Eagle Feather** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Eagle Feathers](sublimate-of-eagle-feathers.md), which is used to make [Potion of Flying](../consumables/potion-of-flying.md).
 
 One of thousands of feathers adorning a giant eagle, you can only hope this graced an elegant part of the bird, such as the wing, and not an indignant part, such as the left armpit.
 

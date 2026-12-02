@@ -17,7 +17,7 @@ uids:
 
 # Daggerroot
 
-**Daggerroot** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Daggerroot](https://bg3.wiki/wiki/Ashes_of_Daggerroot), which is used to make [Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy).
+**Daggerroot** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Daggerroot](ashes-of-daggerroot.md), which is used to make [Oil of Accuracy](../consumables/oil-of-accuracy.md).
 
 Known as 'the [executioner's garnish](https://forgottenrealms.fandom.com/wiki/Daggerroot)', this herb flourishes in blood-fed soil and has flavoured countless final meals.
 
@@ -31,5 +31,5 @@ Known as 'the [executioner's garnish](https://forgottenrealms.fandom.com/wiki/Da
 
 ## Where to find
 
-- Found growing in the wild on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach), among various other locations.
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark) and various other [merchants](https://bg3.wiki/wiki/Trader) later throughout the game
+- Found growing in the wild on the [Ravaged Beach](../../locations/ravaged-beach.md), among various other locations.
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) and various other [merchants](../../core-rules/traders.md) later throughout the game

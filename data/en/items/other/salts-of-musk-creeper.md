@@ -17,13 +17,13 @@ uids:
 
 # Salts of Musk Creeper
 
-**Salts of Musk Creeper** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing).
+**Salts of Musk Creeper** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Potion of Superior Healing](../consumables/potion-of-superior-healing.md).
 
-While alive, [yellow musk creepers](https://forgottenrealms.fandom.com/wiki/yellow_musk_creeper) feed on humanoid corpses, turning them into [zombies](https://bg3.wiki/wiki/Zombie), but in the hands of a skilled alchemist, their petals can be used for good.
+While alive, [yellow musk creepers](https://forgottenrealms.fandom.com/wiki/yellow_musk_creeper) feed on humanoid corpses, turning them into [zombies](../../races/zombie.md), but in the hands of a skilled alchemist, their petals can be used for good.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ While alive, [yellow musk creepers](https://forgottenrealms.fandom.com/wiki/yell
 
 ## Where to find
 
-- Crafted by combining 3 [Yellow Musk Creeper Petals](https://bg3.wiki/wiki/Yellow_Musk_Creeper_Petals)
+- Crafted by combining 3 [Yellow Musk Creeper Petals](yellow-musk-creeper-petals.md)

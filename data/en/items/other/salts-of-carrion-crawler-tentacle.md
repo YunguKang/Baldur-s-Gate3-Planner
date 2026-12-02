@@ -17,13 +17,13 @@ uids:
 
 # Salts of Carrion Crawler Tentacle
 
-**Salts of Carrion Crawler Tentacte** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus).
+**Salts of Carrion Crawler Tentacte** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Crawler Mucus](../consumables/crawler-mucus.md).
 
 While crows rend gobbets of flesh from battlefield dead, [carrion crawlers](https://forgottenrealms.fandom.com/wiki/Carrion_crawler) prefer the seclusion of sewers and cemeteries for their feasting.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ While crows rend gobbets of flesh from battlefield dead, [carrion crawlers](http
 
 ## Where to find
 
-- Crafted by combining 3 [Carrion Crawler Tentacles](https://bg3.wiki/wiki/Carrion_Crawler_Tentacle)
+- Crafted by combining 3 [Carrion Crawler Tentacles](carrion-crawler-tentacle.md)

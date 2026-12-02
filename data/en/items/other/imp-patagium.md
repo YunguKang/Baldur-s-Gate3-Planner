@@ -17,7 +17,7 @@ uids:
 
 # Imp Patagium
 
-**Imp Patagium** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Imp Patagium](https://bg3.wiki/wiki/Ashes_of_Imp_Patagium), which can be used used to make a [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility).
+**Imp Patagium** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Imp Patagium](ashes-of-imp-patagium.md), which can be used used to make a [Potion of Invisibility](../consumables/potion-of-invisibility.md).
 
 A red membrance that once spanned an imp's wings. Up close, you can see tiny black veins that once supplied the fiend with blood and power.
 
@@ -38,4 +38,4 @@ Sold by:[1]
 
 ## Notes and references
 
-1. ↑ Stock randomly renews for these vendors over [long rests](https://bg3.wiki/wiki/Resting).
+1. ↑ Stock randomly renews for these vendors over [long rests](../../core-rules/resting.md).

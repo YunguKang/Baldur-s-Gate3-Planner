@@ -18,7 +18,7 @@ uids:
 
 # Rogue's Morsel
 
-**Rogue's Morsel** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Rogue's Morsel](https://bg3.wiki/wiki/Salts_of_Rogue%27s_Morsel), which is used to make [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing).
+**Rogue's Morsel** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Rogue's Morsel](salts-of-rogues-morsel.md), which is used to make [Potion of Healing](../consumables/potion-of-healing.md).
 
 Frequently referenced in tales of roguish adventures, this mushroom can be quite the boon for those who know how to use it.
 
@@ -32,5 +32,5 @@ Frequently referenced in tales of roguish adventures, this mushroom can be quite
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - In alchemy labs and in the wilderness

@@ -19,13 +19,13 @@ uids:
 
 # Elixir of the Colossus
 
-Elixir of the Colossus is an uncommon Elixir that when drunk, increases your size. Weapons deal an additional 1d4 damage. You gain Advantage on [Strength](https://bg3.wiki/wiki/Strength) Checks and saves. Replaces effects from other elixirs when drunk.
+Elixir of the Colossus is an uncommon Elixir that when drunk, increases your size. Weapons deal an additional 1d4 damage. You gain Advantage on [Strength](../../core-rules/abilities/strength.md) Checks and saves. Replaces effects from other elixirs when drunk.
 
 Instantly upon inhaling this elixir, your abdomen seems to swell, and the muscles in your back feel like sheets of hammer-beaten steel.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -34,18 +34,18 @@ Instantly upon inhaling this elixir, your abdomen seems to swell, and the muscle
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Drink to increase your size. Weapons deal an additional 1d4 damage. You gain Advantage on [Strength](https://bg3.wiki/wiki/Strength) Checks and saves.
+[Bonus Action](../../core-rules/resources.md) Drink to increase your size. Weapons deal an additional 1d4 damage. You gain Advantage on [Strength](../../core-rules/abilities/strength.md) Checks and saves.
 
 ## Condition: Elixir of The Colossus
 
 **[Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - [Size](https://bg3.wiki/wiki/Creature_Size) is increased
-- Weapons deal an additional **1d4** damage, and the affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Carrying capacity](https://bg3.wiki/wiki/Carrying_Capacity) is also increased by 25%.
+- Weapons deal an additional **1d4** damage, and the affected entity has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
+- [Carrying capacity](../../core-rules/carrying-capacity.md) is also increased by 25%.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Chasm Creeper](https://bg3.wiki/wiki/Salts_of_Chasm_Creeper) (procured from [Chasm Creeper](https://bg3.wiki/wiki/Chasm_Creeper)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions).
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Chasm Creeper](../other/salts-of-chasm-creeper.md) (procured from [Chasm Creeper](../other/chasm-creeper.md)) and any [Suspension](../../core-rules/alchemy.md).

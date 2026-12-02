@@ -21,13 +21,13 @@ uids:
 
 # Serpent Fang Toxin
 
-Serpent Fang Toxin is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+Serpent Fang Toxin is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.
 
 From political assassinations to marital dysfunction, [poison's](https://forgottenrealms.fandom.com/wiki/Poison) got you covered.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -36,13 +36,13 @@ From political assassinations to marital dysfunction, [poison's](https://forgott
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon with Serpent Venom Toxin.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the toxin.
+- [Throw](../../features/actions/throw.md) the toxin.
   - Range: 18 m (60 ft)
   - Creates area: Serpent Venom
 
@@ -52,15 +52,15 @@ From political assassinations to marital dysfunction, [poison's](https://forgott
 
 Duration: 10 turns
 
-- Targets take 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of their next turn, unless they succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Targets take 1d6 [Poison](../../core-rules/damage-types/poison.md) damage at the end of their next turn, unless they succeed a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Area: Serpent Venom
 
-**[Serpent Venom](https://bg3.wiki/wiki/Serpent_Venom)**AoE: 1 m (3 ft) Radius Deals poison damage. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Serpent Fang Toxin **[Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13) • Affected entity takes 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+**[Serpent Venom](https://bg3.wiki/wiki/Serpent_Venom)**AoE: 1 m (3 ft) Radius Deals poison damage. Type: [Surface](../../core-rules/areas.md) Condition: Serpent Fang Toxin **[Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition))**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) • Affected entity takes 1d6 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## Where to find
 
-- Crafted by combining [Suspension of Snake Venom](https://bg3.wiki/wiki/Suspension_of_Snake_Venom) (procured from [Venomous Fang](https://bg3.wiki/wiki/Venomous_Fang)) and any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted by combining [Suspension of Snake Venom](../other/suspension-of-snake-venom.md) (procured from [Venomous Fang](../other/venomous-fang.md)) and any [Vitriol](../../core-rules/alchemy.md)
 
 ## Notes
 
@@ -68,5 +68,5 @@ Duration: 10 turns
 
 ## Bugs
 
-- Due to an incorrect line of code, [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned), such as from [Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience), [Strongheart Resilience](https://bg3.wiki/wiki/Strongheart_Resilience) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
+- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
 - On damaging a target with a weapon coated by this toxin, the description of a hidden technical passive states in the combat log that the affected entity takes half damage if it succeeds a Constitution saving throw. This is not true; on a successful throw, it does not receive the damage-applying condition at all.

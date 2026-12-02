@@ -18,13 +18,13 @@ uids:
 
 # Summon Us
 
-This item, accessible near the end of [Act Two](https://bg3.wiki/wiki/Act_Two), allows the party to summon [Us](https://bg3.wiki/wiki/Us) as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower).
+This item, accessible near the end of [Act Two](../../quests/acts/act-two.md), allows the party to summon [Us](../../creatures/us.md) as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower).
 
 This sticky, greying mass exudes a slightly sweet, putrid odor.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -34,13 +34,13 @@ This sticky, greying mass exudes a slightly sweet, putrid odor.
 
 The wearer of this item gains:
 
-- **[Conjure Us](https://bg3.wiki/wiki/Conjure_Us) (Action)**: Conjure [Us](https://bg3.wiki/wiki/Us) to fight by your side. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Conjure Us](https://bg3.wiki/wiki/Conjure_Us) (Action)**: Conjure [Us](../../creatures/us.md) to fight by your side. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- Obtained by freeing [Us](https://bg3.wiki/wiki/Us) in the Morgue of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) at X: 663 Y: -74
+- Obtained by freeing [Us](../../creatures/us.md) in the Morgue of the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) at X: 663 Y: -74
 
 ## Notes
 
-- If freed during the [Prologue](https://bg3.wiki/wiki/Prologue), Us can be found locked in a cage by [Chop](https://bg3.wiki/wiki/Chop), in the Mind Flayer Colony. If freed from the cage, this item is spawned into the inventory of the interacting party member.
-- This item can only be used once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+- If freed during the [Prologue](../../quests/escape-the-nautiloid.md), Us can be found locked in a cage by [Chop](https://bg3.wiki/wiki/Chop), in the Mind Flayer Colony. If freed from the cage, this item is spawned into the inventory of the interacting party member.
+- This item can only be used once per [Short Rest](../../core-rules/resting.md).

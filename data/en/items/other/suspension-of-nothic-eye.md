@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Nothic Eye
 
-**Suspension of Nothic Eye** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of See Invisibility](https://bg3.wiki/wiki/Elixir_of_See_Invisibility).
+**Suspension of Nothic Eye** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Elixir of See Invisibility](../consumables/elixir-of-see-invisibility.md).
 
 The origin of the nothic curse is one-eyed Vecna, the undead lich and master of secrets.<br><br>Nothics themselves do not remember their former livers as wizards - but their eyes can still be distilled for the benefit of spellcasters.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The origin of the nothic curse is one-eyed Vecna, the undead lich and master of 
 
 ## Where to find
 
-- Crafted by combining 3 [Nothic Eyes](https://bg3.wiki/wiki/Nothic_Eye)
+- Crafted by combining 3 [Nothic Eyes](nothic-eye.md)

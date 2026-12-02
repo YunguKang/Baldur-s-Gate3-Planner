@@ -18,7 +18,7 @@ uids:
 
 # Trap Disarm Toolkit
 
-**Trap Disarm Toolkit** is a common [Consumable](consumables.md) item that can be used to disarm [traps](https://bg3.wiki/wiki/Traps).
+**Trap Disarm Toolkit** is a common [Consumable](consumables.md) item that can be used to disarm [traps](../../core-rules/trap.md).
 
 A collection of hooks, blades, shears, and everything else needed to deal with potentially deadly traps.
 

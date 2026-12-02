@@ -17,7 +17,7 @@ uids:
 
 # Crystalline Lens
 
-Crystalline Lens is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract their [Essence of Crystalline Lens](https://bg3.wiki/wiki/Essence_of_Crystalline_Lens), which is used to make [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision).
+Crystalline Lens is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract their [Essence of Crystalline Lens](essence-of-crystalline-lens.md), which is used to make [Elixir of Darkvision](../consumables/elixir-of-darkvision.md).
 
 When Held up to moonlight the lens seems to shift, as if its glass core reacts to the scant light of evening.
 
@@ -33,4 +33,4 @@ When Held up to moonlight the lens seems to shift, as if its glass core reacts t
 
 - Carried by [Scrying Eyes](https://bg3.wiki/wiki/Scrying_Eye_(creature))
 - At several points in the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
-- Sold by some [merchants](https://bg3.wiki/wiki/Traders) in [Act Three](https://bg3.wiki/wiki/Act_Three)
+- Sold by some [merchants](../../core-rules/traders.md) in [Act Three](../../quests/acts/act-three.md)

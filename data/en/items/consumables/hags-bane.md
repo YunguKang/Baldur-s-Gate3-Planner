@@ -18,15 +18,15 @@ uids:
 
 # Hag's Bane
 
-**Hag's Bane** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw).
+**Hag's Bane** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md).
 
 In the land of [Prismeer](https://forgottenrealms.fandom.com/wiki/Prismeer), where fair [Zybilna](https://forgottenrealms.fandom.com/wiki/Iggwilv) reigns, they had their share of hag trouble, oh yes. They had it in spades.
 
-[Hags](https://bg3.wiki/wiki/Hag) have a special predilection for children and the power inherent to innocence - disrupting one in the consumption of that power could be cataclysmic for the hag.
+[Hags](../../races/hag.md) have a special predilection for children and the power inherent to innocence - disrupting one in the consumption of that power could be cataclysmic for the hag.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -35,7 +35,7 @@ In the land of [Prismeer](https://forgottenrealms.fandom.com/wiki/Prismeer), whe
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) the potion at a hag
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) the potion at a hag
 
 - • Range: 18 m (60 ft)<br>• Forces a hag that has consumed a child to disgorge it instantly<br>• Inflicts [Nauseous](https://bg3.wiki/wiki/Nauseous)
 
@@ -45,8 +45,8 @@ In the land of [Prismeer](https://forgottenrealms.fandom.com/wiki/Prismeer), whe
 
 Duration: 3 turns
 
-- Can't take [Actions](https://bg3.wiki/wiki/Action)
+- Can't take [Actions](../../core-rules/resources.md)
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Ashes of Dried Fey Flower](https://bg3.wiki/wiki/Ashes_of_Dried_Fey_Flower) and any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions); the Ashes are unique in-game and so, therefore, is this grenade (except when created by a transmutation wizard).
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Dried Fey Flower](../other/ashes-of-dried-fey-flower.md) and any [Essence](../../core-rules/alchemy.md); the Ashes are unique in-game and so, therefore, is this grenade (except when created by a transmutation wizard).

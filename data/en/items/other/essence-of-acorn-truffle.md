@@ -17,13 +17,13 @@ uids:
 
 # Essence of Acorn Truffle
 
-**Essence of Acorn Truffle** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking).
+**Essence of Acorn Truffle** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Potion of Animal Speaking](../consumables/potion-of-animal-speaking.md).
 
 Like the truffle it is extracted from, this spirit's vibrant colour and smell seem to entice all kinds of critters.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Like the truffle it is extracted from, this spirit's vibrant colour and smell se
 
 ## Where to find
 
-- Crafted by combining 3 [Acorn Truffles](https://bg3.wiki/wiki/Acorn_Truffle)
+- Crafted by combining 3 [Acorn Truffles](acorn-truffle.md)

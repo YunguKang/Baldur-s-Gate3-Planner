@@ -17,7 +17,7 @@ uids:
 
 # Frosted Ear
 
-**Frosted Ear** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a Sublimate. Used to make [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil).
+**Frosted Ear** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a Sublimate. Used to make [Arsonist's Oil](../consumables/arsonists-oil.md).
 
 Were it not for its determination not to melt and distinguishable (almost human) earlobe, this might well be a normal chunk of ice.
 
@@ -31,4 +31,4 @@ Were it not for its determination not to melt and distinguishable (almost human)
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Traders)
+- Sold by various [merchants](../../core-rules/traders.md)

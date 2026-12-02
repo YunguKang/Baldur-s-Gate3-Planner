@@ -19,15 +19,15 @@ uids:
 
 # Plate
 
-> This article is about the common item used as set dressing or loot. For the heavy armour, see [Plate Armour](https://bg3.wiki/wiki/Plate_Armour).
+> This article is about the common item used as set dressing or loot. For the heavy armour, see [Plate Armour](../../equipment/armour/plate-armour.md).
 
-**Plate** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders). While they can come in varying designs and sizes, they all have the same weight and sell value.
+**Plate** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md). While they can come in varying designs and sizes, they all have the same weight and sell value.
 
 A simple earthen plate, sparsely decorated with a few strokes of gold paint.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp
@@ -35,13 +35,13 @@ A simple earthen plate, sparsely decorated with a few strokes of gold paint.
 
 # Variant
 
-**Plate** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders). While they can come in varying designs and sizes, they all have the same weight and sell value.
+**Plate** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md). While they can come in varying designs and sizes, they all have the same weight and sell value.
 
 Stained by an untold number of meals.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp

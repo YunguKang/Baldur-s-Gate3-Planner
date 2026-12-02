@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Gauth Eye
 
-**Suspension of Gauth Eye** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power).
+**Suspension of Gauth Eye** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Battlemage's Power](../consumables/elixir-of-battlemages-power.md).
 
 Once used to wet a [Gauth's](https://forgottenrealms.fandom.com/wiki/Gauth) eye, this slime had mostly dried up before you could extract it. Still, its power remains.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Once used to wet a [Gauth's](https://forgottenrealms.fandom.com/wiki/Gauth) eye,
 
 ## Where to find
 
-- Crafted by combining 3 [Gauth Eyestalks](https://bg3.wiki/wiki/Gauth_Eyestalk)
+- Crafted by combining 3 [Gauth Eyestalks](gauth-eyestalk.md)

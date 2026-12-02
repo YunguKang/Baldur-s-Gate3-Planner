@@ -17,7 +17,7 @@ uids:
 
 # Fire Amber
 
-**Fire Amber** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Fire Amber](https://bg3.wiki/wiki/Ashes_of_Fire_Amber), which is used to make [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire).
+**Fire Amber** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Fire Amber](ashes-of-fire-amber.md), which is used to make [Alchemist's Fire](../consumables/alchemists-fire.md).
 
 Lambent from within, these [crystals](https://forgottenrealms.fandom.com/wiki/Fire_Amber) are the very progenitors of flame.
 
@@ -31,5 +31,5 @@ Lambent from within, these [crystals](https://forgottenrealms.fandom.com/wiki/Fi
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Trader) after the party has sufficiently progressed throughout the game, such as [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- In the basement and third floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks)
+- Sold by various [merchants](../../core-rules/traders.md) after the party has sufficiently progressed throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- In the basement and third floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks)

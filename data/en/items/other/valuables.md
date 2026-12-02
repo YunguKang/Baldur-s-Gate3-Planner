@@ -14,17 +14,17 @@ wiki_categories:
 
 # Valuables
 
-**Valuables** are [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous), with a [Weight](https://bg3.wiki/wiki/Weight) to [Gold](https://bg3.wiki/wiki/Gold) ratio that makes them particularly appealing for looting. They can be used for bartering, or selling to [Traders](https://bg3.wiki/wiki/Traders) who can be found in various [Locations](https://bg3.wiki/wiki/List_of_Locations) throughout the world.
+**Valuables** are [Miscellaneous Items](miscellaneous.md), with a [Weight](../../disambiguation/weight.md) to [Gold](gold.md) ratio that makes them particularly appealing for looting. They can be used for bartering, or selling to [Traders](../../core-rules/traders.md) who can be found in various [Locations](../../lists/list-of-locations.md) throughout the world.
 
 ### Currency
 
-Gold coins are the main currency of the game. Despite the existence of a [bartering](https://bg3.wiki/wiki/Trading_and_item_pricing) system, coins are still valuable items due to being able to be used in dialogues and their extremely low weight (0,001kg/0,002lb per gold piece) which allows the the player character and their companions to carry a great sum without being overburdened by its weight.
+Gold coins are the main currency of the game. Despite the existence of a [bartering](../../core-rules/trading-and-item-pricing.md) system, coins are still valuable items due to being able to be used in dialogues and their extremely low weight (0,001kg/0,002lb per gold piece) which allows the the player character and their companions to carry a great sum without being overburdened by its weight.
 
-- [Gold](https://bg3.wiki/wiki/Gold)
+- [Gold](gold.md)
 
 ### Ingots
 
-**Ingots** are a type of **Valuable** that can be found in various locations in the game. Due to the lack of a crafting system in game, these items are only useful for [bartering](https://bg3.wiki/wiki/Trading_and_item_pricing) or selling to [Traders](https://bg3.wiki/wiki/Traders).
+**Ingots** are a type of **Valuable** that can be found in various locations in the game. Due to the lack of a crafting system in game, these items are only useful for [bartering](../../core-rules/trading-and-item-pricing.md) or selling to [Traders](../../core-rules/traders.md).
 
 - [Bronze Ingot](https://bg3.wiki/wiki/Bronze_Ingot)
 - [Gold Ingot](https://bg3.wiki/wiki/Gold_Ingot)
@@ -33,7 +33,7 @@ Gold coins are the main currency of the game. Despite the existence of a [barter
 
 ### Gemstones
 
-**Gemstones** are a type of **Valuable** that can be found in various locations in the game. They have negligible weight while also being worth considerable gold and are useful for [bartering](https://bg3.wiki/wiki/Trading_and_item_pricing) or selling to [Traders](https://bg3.wiki/wiki/Traders).
+**Gemstones** are a type of **Valuable** that can be found in various locations in the game. They have negligible weight while also being worth considerable gold and are useful for [bartering](../../core-rules/trading-and-item-pricing.md) or selling to [Traders](../../core-rules/traders.md).
 
 - [Agate](https://bg3.wiki/wiki/Agate)
 - [Amethyst](https://bg3.wiki/wiki/Amethyst)
@@ -112,7 +112,7 @@ Often quite **Valuable**, and relatively lightweight. They have an implied aesth
 - [Sinister Painting](https://bg3.wiki/wiki/Sinister_Painting)
 - [Sororal Dance](https://bg3.wiki/wiki/Sororal_Dance)
 - [Staunch Tiefling Before Work](https://bg3.wiki/wiki/Staunch_Tiefling_Before_Work)
-- [Stelmane's Portrait](https://bg3.wiki/wiki/Stelmane%27s_Portrait)
+- [Stelmane's Portrait](https://bg3.wiki/wiki/Stelmane's_Portrait)
 - [Struck Match](https://bg3.wiki/wiki/Struck_Match)
 - [Stump under Autumn Tree](https://bg3.wiki/wiki/Stump_under_Autumn_Tree)
 - [Sybil Hullhollyn](https://bg3.wiki/wiki/Sybil_Hullhollyn)
@@ -126,10 +126,10 @@ Often quite **Valuable**, and relatively lightweight. They have an implied aesth
 
 ### Valuable Clutter
 
-**Miscellaneous Valuables**. They have an implied aesthetic function, and are of no practical use to the player. Their value, despite being more modest than other **Valuables** still makes them useful for bartering or selling to [Traders](https://bg3.wiki/wiki/Traders).
+**Miscellaneous Valuables**. They have an implied aesthetic function, and are of no practical use to the player. Their value, despite being more modest than other **Valuables** still makes them useful for bartering or selling to [Traders](../../core-rules/traders.md).
 
 - [Arrow of Sparrow Slaying](https://bg3.wiki/wiki/Arrow_of_Sparrow_Slaying)
-- [Baldur's Gate Stone](https://bg3.wiki/wiki/Baldur%27s_Gate_Stone)
+- [Baldur's Gate Stone](https://bg3.wiki/wiki/Baldur's_Gate_Stone)
 - [Bone (Uncommon)](https://bg3.wiki/wiki/Bone_(Uncommon))
 - [Bowl](https://bg3.wiki/wiki/Bowl)
 - [Broken Lute](https://bg3.wiki/wiki/Broken_Lute)
@@ -151,8 +151,8 @@ Often quite **Valuable**, and relatively lightweight. They have an implied aesth
 - [Incense](https://bg3.wiki/wiki/Incense)
 - [Incense Stick](https://bg3.wiki/wiki/Incense_Stick)
 - [Knife](https://bg3.wiki/wiki/Knife)
-- [Plate](https://bg3.wiki/wiki/Plate)
-- [Poisoner's Kit](https://bg3.wiki/wiki/Poisoner%27s_Kit)
+- [Plate](plate.md)
+- [Poisoner's Kit](https://bg3.wiki/wiki/Poisoner's_Kit)
 - [Round Flask](https://bg3.wiki/wiki/Round_Flask)
 - [Sekolah Goblet](https://bg3.wiki/wiki/Sekolah_Goblet)
 - [Sending Shell](https://bg3.wiki/wiki/Sending_Shell)

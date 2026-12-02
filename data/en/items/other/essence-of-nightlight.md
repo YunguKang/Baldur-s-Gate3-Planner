@@ -17,13 +17,13 @@ uids:
 
 # Essence of Nightlight
 
-**Essence of Nightlight** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create a [Hearthlight Bomb](https://bg3.wiki/wiki/Hearthlight_Bomb).
+**Essence of Nightlight** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create a [Hearthlight Bomb](../consumables/hearthlight-bomb.md).
 
-In his troubled [Underdark](https://bg3.wiki/wiki/Underdark) days, the drow with the heart of gold, [Drizzt Do'Urden](https://bg3.wiki/wiki/Drizzt_Do%27Urden), often purified nightlight to draw out its luminance. By its light his face was pensive, thoughtful, and too-wise.
+In his troubled [Underdark](../../locations/underdark.md) days, the drow with the heart of gold, [Drizzt Do'Urden](https://bg3.wiki/wiki/Drizzt_Do'Urden), often purified nightlight to draw out its luminance. By its light his face was pensive, thoughtful, and too-wise.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ In his troubled [Underdark](https://bg3.wiki/wiki/Underdark) days, the drow with
 
 ## Where to find
 
-Crafted by combining 3 [Nightlight Fronds](https://bg3.wiki/wiki/Nightlight_Frond)
+Crafted by combining 3 [Nightlight Fronds](nightlight-frond.md)

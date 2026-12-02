@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Poison Spores
 
-**Sublimate of Poison Spores** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create a [Noxious Spore Grenade](https://bg3.wiki/wiki/Noxious_Spore_Grenade).
+**Sublimate of Poison Spores** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create a [Noxious Spore Grenade](../consumables/noxious-spore-grenade.md).
 
 One whiff of this sickly-sweet smelling vapour makes the sinuses shrink.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ One whiff of this sickly-sweet smelling vapour makes the sinuses shrink.
 
 ## Where to find
 
-- Crafted by combining 3 [Poison Spores](https://bg3.wiki/wiki/Poison_Spore)
+- Crafted by combining 3 [Poison Spores](poison-spore.md)

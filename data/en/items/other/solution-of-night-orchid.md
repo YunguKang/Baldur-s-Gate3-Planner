@@ -17,13 +17,13 @@ uids:
 
 # Solution of Night Orchid
 
-**Solution of Night Orchid** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation).
+**Solution of Night Orchid** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Superior Elixir of Arcane Cultivation](../consumables/superior-elixir-of-arcane-cultivation.md).
 
 This liquid solution has the colour of evening.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,7 +32,7 @@ This liquid solution has the colour of evening.
 
 ## Where to find
 
-- Crafted by combining 3 [Night Orchids](https://bg3.wiki/wiki/Night_Orchid)
+- Crafted by combining 3 [Night Orchids](night-orchid.md)
 
 ## Notes
 

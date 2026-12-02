@@ -30,41 +30,41 @@ Coatings can be looted, bought from vendors, or crafted with the [Alchemy](../..
 - While all coatings can be thrown using the [Throw](../../features/actions/throw.md) action, only some are able to inflict the coatings effect on multiple creatures, other coatings simply have no effect if used in such a manner. Using coatings as grenades reduces the effectiveness of the coating, with the effects sometimes having lower resistance checks and both the area created and the effect itself lasting for a far shorter time, usually only 1 turn.
 - [Dipping](../../features/actions/dip.md), which also uses a Bonus Action, applies an effect which is for all intents and purposes a coating, and is mutually exclusive with other coatings. Dipping can be considered a "free" coating, as it does not require a consumable.
 - Coatings do not add flat damage increases to weapon damage. They instead inflict status effects, which deal damage at the end of the afflicted characters turn. Thus multiple applications of the same coating have no additional effect.
-  - However, the coating applied by [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother's_Revenge) (and the [Dipped in Poison](../../conditions/dipped-in-poison.md) condition applied by dipping your weapon) results in a flat Poison damage increase; this increase takes effect on hit, and not at the end of the turn as the below poisons do.
+  - However, the coating applied by [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md) (and the [Dipped in Poison](../../conditions/dipped-in-poison.md) condition applied by dipping your weapon) results in a flat Poison damage increase; this increase takes effect on hit, and not at the end of the turn as the below poisons do.
 - Poison damage from toxins can be applied multiple times to same creature within the same turn, while the poison damage from Thisobald's Brewed-Up Bellyglummer cannot.
-- Most creatures immune to [Poison](https://bg3.wiki/wiki/Poison) are also immune to following coatings which do not do Poison damage: Basic Poison, Drow Poison, Crawler Mucus, Karabasan's Poison, and Malice. However, there are exceptions (bugs?). For example, Ketheric Thorm is not immune to Crawler Mucus, despite his Poison immunity.
+- Most creatures immune to [Poison](../../core-rules/damage-types/poison.md) are also immune to following coatings which do not do Poison damage: Basic Poison, Drow Poison, Crawler Mucus, Karabasan's Poison, and Malice. However, there are exceptions (bugs?). For example, Ketheric Thorm is not immune to Crawler Mucus, despite his Poison immunity.
 
 ## List of coatings
 
 | Name | Condition | Duration | DC | Value | Trade Level[1] | Throwable | Ingredient |
 |---|---|---|---|---|---|---|---|
-| [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist's_Oil) | [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist's_Oil_(condition)) | 2 | - | 25 | 1 | No | [Frosted Ear](https://bg3.wiki/wiki/Frosted_Ear) |
-| [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) | [Poisoned](https://bg3.wiki/wiki/Poisoned_(Basic_Poison)) | 3 | 11 (CON) | 20 | 1 | Yes | [Bonecap](https://bg3.wiki/wiki/Bonecap) |
-| [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus) | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until save | 13 (CON) | 50 | 9 | Yes | [Carrion Crawler Tentacle](https://bg3.wiki/wiki/Carrion_Crawler_Tentacle) |
-| [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness) | - | - | - | 25 | 1 | No | [Viridian Crystal](https://bg3.wiki/wiki/Viridian_Crystal) |
-| [Drow Poison](https://bg3.wiki/wiki/Drow_Poison) | [Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) | Until save | 13 (CON) | 30 | 6 | Yes | [Swarming Toadstool](https://bg3.wiki/wiki/Swarming_Toadstool) |
+| [Arsonist's Oil](arsonists-oil.md) | [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist's_Oil_(condition)) | 2 | - | 25 | 1 | No | [Frosted Ear](../other/frosted-ear.md) |
+| [Basic Poison](basic-poison.md) | [Poisoned](https://bg3.wiki/wiki/Poisoned_(Basic_Poison)) | 3 | 11 (CON) | 20 | 1 | Yes | [Bonecap](../other/bonecap.md) |
+| [Crawler Mucus](crawler-mucus.md) | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until save | 13 (CON) | 50 | 9 | Yes | [Carrion Crawler Tentacle](../other/carrion-crawler-tentacle.md) |
+| [Diluted Oil of Sharpness](diluted-oil-of-sharpness.md) | - | - | - | 25 | 1 | No | [Viridian Crystal](../other/viridian-crystal.md) |
+| [Drow Poison](drow-poison.md) | [Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) | Until save | 13 (CON) | 30 | 6 | Yes | [Swarming Toadstool](../other/swarming-toadstool.md) |
 | [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan's_Poison) | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until save | 13 (CON) | 50 | 1[2] | Yes | (Not craftable) |
-| [Malice](https://bg3.wiki/wiki/Malice) | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | Until save | 15 (CON) | 90 | 9 | Yes | [Lolth's Candle](https://bg3.wiki/wiki/Lolth's_Candle) |
-| [Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy) | - | - | - | 20 | 1 | No | [Daggerroot](https://bg3.wiki/wiki/Daggerroot) |
-| [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane) | [Bane](../../conditions/bane-condition.md) | 2 | 11 (CHA) | 40 | 6 | No | [Putrefied Tumour](https://bg3.wiki/wiki/Putrefied_Tumour) |
-| [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion) | [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion_(condition)) | 2 | - | 30 | 6 | No | [Heart-Shaped Rock](https://bg3.wiki/wiki/Heart-Shaped_Rock) |
-| [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution) | [Reduced](https://bg3.wiki/wiki/Reduced) | 2 | 11 (CON) | 30 | 1 | No | [Sylvan Stone](https://bg3.wiki/wiki/Sylvan_Stone) |
-| [Oil of Freezing](https://bg3.wiki/wiki/Oil_of_Freezing) | [Encrusted with Frost](../../conditions/encrusted-with-frost.md) | 2 | - | 50 | –[3] | No | [Frost Salamander Tongue](https://bg3.wiki/wiki/Frost_Salamander_Tongue) |
-| [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin) | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | 19 (CON) | 160 | 6 | Yes | [Purple Worm Gullet](https://bg3.wiki/wiki/Purple_Worm_Gullet) |
-| [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin) | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | 13 (CON) | 40 | 6 | Yes | [Venomous Fang](https://bg3.wiki/wiki/Venomous_Fang) |
-| [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin) | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | 11 (CON) | 25 | 1 | Yes | [Bullywug Trumpet](https://bg3.wiki/wiki/Bullywug_Trumpet) |
-| [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald's_Brewed-Up_Bellyglummer) | [Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer) | Until save | 17 (CON) | 65 | –[3] | No | [Corpse Rose](https://bg3.wiki/wiki/Corpse_Rose) |
-| [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil) | [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil_(condition)) | 2 | - | 40 | 1 | Yes | [Gremishka Tail](https://bg3.wiki/wiki/Gremishka_Tail) |
-| [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin) | [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) | 1 | 15 (CON) | 65 | 6 | Yes | [Wyvern Stinger](https://bg3.wiki/wiki/Wyvern_Stinger) |
+| [Malice](malice.md) | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | Until save | 15 (CON) | 90 | 9 | Yes | [Lolth's Candle](../other/lolths-candle.md) |
+| [Oil of Accuracy](oil-of-accuracy.md) | - | - | - | 20 | 1 | No | [Daggerroot](../other/daggerroot.md) |
+| [Oil of Bane](oil-of-bane.md) | [Bane](../../conditions/bane-condition.md) | 2 | 11 (CHA) | 40 | 6 | No | [Putrefied Tumour](../other/putrefied-tumour.md) |
+| [Oil of Combustion](oil-of-combustion.md) | [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion_(condition)) | 2 | - | 30 | 6 | No | [Heart-Shaped Rock](../other/heart-shaped-rock.md) |
+| [Oil of Diminution](oil-of-diminution.md) | [Reduced](https://bg3.wiki/wiki/Reduced) | 2 | 11 (CON) | 30 | 1 | No | [Sylvan Stone](../other/sylvan-stone.md) |
+| [Oil of Freezing](oil-of-freezing.md) | [Encrusted with Frost](../../conditions/encrusted-with-frost.md) | 2 | - | 50 | –[3] | No | [Frost Salamander Tongue](../other/frost-salamander-tongue.md) |
+| [Purple Worm Toxin](purple-worm-toxin.md) | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | 19 (CON) | 160 | 6 | Yes | [Purple Worm Gullet](../other/purple-worm-gullet.md) |
+| [Serpent Fang Toxin](serpent-fang-toxin.md) | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | 13 (CON) | 40 | 6 | Yes | [Venomous Fang](../other/venomous-fang.md) |
+| [Simple Toxin](simple-toxin.md) | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | 11 (CON) | 25 | 1 | Yes | [Bullywug Trumpet](../other/bullywug-trumpet.md) |
+| [Thisobald's Brewed-Up Bellyglummer](thisobalds-brewed-up-bellyglummer.md) | [Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer) | Until save | 17 (CON) | 65 | –[3] | No | [Corpse Rose](../other/corpse-rose.md) |
+| [Wizardsbane Oil](wizardsbane-oil.md) | [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil_(condition)) | 2 | - | 40 | 1 | Yes | [Gremishka Tail](../other/gremishka-tail.md) |
+| [Wyvern Toxin](wyvern-toxin.md) | [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) | 1 | 15 (CON) | 65 | 6 | Yes | [Wyvern Stinger](../other/wyvern-stinger.md) |
 
 1. ↑ Trade level means here the level requirement for buying the consumable item.
-2. ↑ This item is only sold by [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin). There are 4 of them availabe, and they do not replenish.
+2. ↑ This item is only sold by [Sister Lidwin](../../creatures/anna-lidwin.md). There are 4 of them availabe, and they do not replenish.
 3. ↑ 3.0 3.1 This item is not sold by any trader.
 
 ## How poisons and toxins work as grenades
 
 - When poison or toxin potions are thrown they create a blast of 1.2[*verify*] m radius, which may apply the same condition as a weapon with the corresponding coating.
-- In addition to their normal effects, thrown toxins *also* create a permanent surface of 1.0 m radius. This surface usually applies the exact same condition as the blast. Similarly, most poisons, in addition to their normal effects, also create a cloud of 1.0 m radius. This cloud usually applies the same condition as the blast (possibly with different specifications). The only exception is [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald's_Brewed-Up_Bellyglummer) which creates neither a cloud nor a surface, just a blast.
+- In addition to their normal effects, thrown toxins *also* create a permanent surface of 1.0 m radius. This surface usually applies the exact same condition as the blast. Similarly, most poisons, in addition to their normal effects, also create a cloud of 1.0 m radius. This cloud usually applies the same condition as the blast (possibly with different specifications). The only exception is [Thisobald's Brewed-Up Bellyglummer](thisobalds-brewed-up-bellyglummer.md) which creates neither a cloud nor a surface, just a blast.
 - To sum up, each thrown toxin may apply twice the same condition, for example [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)), and most thrown poisons may apply two slightly different versions of the corresponding condition.
 - The specifications of the surfaces and conditions are listed in the table below.
 - If a character fails the save against both conditions, they may receive them both or only one version of them. The one that overwrites the other is listed in the table below in the Primality column.
@@ -72,25 +72,25 @@ Coatings can be looted, bought from vendors, or crafted with the [Alchemy](../..
 
 | Name | Effect | Effect Duration | DC | Condition | Condition Duration | Save | Primality |
 |---|---|---|---|---|---|---|---|
-| [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) | Blast | Instant | 11 | [Poisoned](https://bg3.wiki/wiki/Poisoned) | Until Long Rest | End of turn | Both |
-| [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) | Cloud | 1 turn | 11 | [Poisoned](https://bg3.wiki/wiki/Poisoned) | 1 | Start of turn | Both |
-| [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus) | Blast | Instant | 13 | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until Long Rest | End of turn | - |
-| [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus) | Cloud | 1 turn | 11 | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | 1 | End of turn | Primary |
-| [Drow Poison](https://bg3.wiki/wiki/Drow_Poison) | Blast | Instant | 13 | [Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) | Until Long Rest | End of turn | - |
-| [Drow Poison](https://bg3.wiki/wiki/Drow_Poison) | Cloud | 1 turn | 13 | [Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) | 1 | Start of turn | Primary |
+| [Basic Poison](basic-poison.md) | Blast | Instant | 11 | [Poisoned](../../conditions/poisoned.md) | Until Long Rest | End of turn | Both |
+| [Basic Poison](basic-poison.md) | Cloud | 1 turn | 11 | [Poisoned](../../conditions/poisoned.md) | 1 | Start of turn | Both |
+| [Crawler Mucus](crawler-mucus.md) | Blast | Instant | 13 | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until Long Rest | End of turn | - |
+| [Crawler Mucus](crawler-mucus.md) | Cloud | 1 turn | 11 | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | 1 | End of turn | Primary |
+| [Drow Poison](drow-poison.md) | Blast | Instant | 13 | [Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) | Until Long Rest | End of turn | - |
+| [Drow Poison](drow-poison.md) | Cloud | 1 turn | 13 | [Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) | 1 | Start of turn | Primary |
 | [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan's_Poison) | Blast | Instant | 13 | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | Until Long Rest | End of turn | - |
 | [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan's_Poison) | Cloud | 1 turn | 11 | [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | 1 | End of turn | Primary |
-| [Malice](https://bg3.wiki/wiki/Malice) | Blast | Instant | 15 | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | Until Long Rest | End of turn | - |
-| [Malice](https://bg3.wiki/wiki/Malice) | Cloud | 1 turn | 10 | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | 1 | End of turn | Primary |
-| [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin) | Blast | Instant | 19 | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | - | Both |
-| [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin) | Surface | Permanent | 19 | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | - | Both |
-| [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin) | Blast | Instant | 13 | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | - | Both |
-| [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin) | Surface | Permanent | 13 | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | - | Both |
-| [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin) | Blast | Instant | 11 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | - | Both |
-| [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin) | Surface | Permanent | 11 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | - | Both |
-| [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald's_Brewed-Up_Bellyglummer) | Blast | Instant | 17 | [Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer) | Until Long Rest | End of turn | - |
-| [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin) | Blast | Instant | 15 | [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) | 1 | - | Both |
-| [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin) | Surface | Permanent | 15 | [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) | 1 | - | Both |
+| [Malice](malice.md) | Blast | Instant | 15 | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | Until Long Rest | End of turn | - |
+| [Malice](malice.md) | Cloud | 1 turn | 10 | [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | 1 | End of turn | Primary |
+| [Purple Worm Toxin](purple-worm-toxin.md) | Blast | Instant | 19 | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | - | Both |
+| [Purple Worm Toxin](purple-worm-toxin.md) | Surface | Permanent | 19 | [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) | 1 | - | Both |
+| [Serpent Fang Toxin](serpent-fang-toxin.md) | Blast | Instant | 13 | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | - | Both |
+| [Serpent Fang Toxin](serpent-fang-toxin.md) | Surface | Permanent | 13 | [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) | 1 | - | Both |
+| [Simple Toxin](simple-toxin.md) | Blast | Instant | 11 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | - | Both |
+| [Simple Toxin](simple-toxin.md) | Surface | Permanent | 11 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) | 1 | - | Both |
+| [Thisobald's Brewed-Up Bellyglummer](thisobalds-brewed-up-bellyglummer.md) | Blast | Instant | 17 | [Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer) | Until Long Rest | End of turn | - |
+| [Wyvern Toxin](wyvern-toxin.md) | Blast | Instant | 15 | [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) | 1 | - | Both |
+| [Wyvern Toxin](wyvern-toxin.md) | Surface | Permanent | 15 | [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) | 1 | - | Both |
 
 ## Unavailable coatings
 

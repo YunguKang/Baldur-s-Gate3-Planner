@@ -25,13 +25,13 @@ uids:
 
 # Elixir of Fire Resistance
 
-Elixir of Fire Resistance is an uncommon [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Fire](https://bg3.wiki/wiki/Fire) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Fire Resistance is an uncommon [Elixir](elixirs.md) that grants [Fire](../../core-rules/damage-types/fire.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 Pleasantly cool to the touch. A layer of frost coats the inside of the bottle.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -41,25 +41,25 @@ Pleasantly cool to the touch. A layer of frost coats the inside of the bottle.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage and immunity to [Burning](https://bg3.wiki/wiki/Conditions#Burning).
+- Consume the potion to gain [Resistance](../../core-rules/damage.md) to [Fire](../../core-rules/damage-types/fire.md) damage and immunity to [Burning](../../core-rules/conditions.md).
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage and immunity to [Burning](https://bg3.wiki/wiki/Burning) for all creatures in a small radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [Resistance](../../core-rules/damage.md) to [Fire](../../core-rules/damage-types/fire.md) damage and immunity to [Burning](../../conditions/burning.md) for all creatures in a small radius.
   - AoE: 1 m (3 ft) Radius
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Fire Resistance
 
 **[Fire Resistance](https://bg3.wiki/wiki/Fire_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- You gain [Resistance](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage, and can no longer [Burn](https://bg3.wiki/wiki/Burning).
+- You gain [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage, and can no longer [Burn](../../conditions/burning.md).
 
 ## Where to find
 
-- Sold by [Arron](https://bg3.wiki/wiki/Arron) and [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Ashes of Dragon Egg Mushroom](https://bg3.wiki/wiki/Ashes_of_Dragon_Egg_Mushroom) (procured from [Dragon Egg Mushroom](https://bg3.wiki/wiki/Dragon_Egg_Mushroom)) and any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Sold by [Arron](https://bg3.wiki/wiki/Arron) and [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Emerald Grove](../../locations/emerald-grove.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Dragon Egg Mushroom](../other/ashes-of-dragon-egg-mushroom.md) (procured from [Dragon Egg Mushroom](../other/dragon-egg-mushroom.md)) and any [Salt](../../core-rules/alchemy.md)

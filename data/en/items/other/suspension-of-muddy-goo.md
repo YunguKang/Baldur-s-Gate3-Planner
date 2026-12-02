@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Muddy Goo
 
-**Suspension of Muddy Goo** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Poison Resistance](https://bg3.wiki/wiki/Elixir_of_Poison_Resistance).
+**Suspension of Muddy Goo** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Poison Resistance](../consumables/elixir-of-poison-resistance.md).
 
 Nothing but a watery sludge remains of what was once a mephit's wing. Still, its elemental magic lingers.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,7 +32,7 @@ Nothing but a watery sludge remains of what was once a mephit's wing. Still, its
 
 ## Where to find
 
-- Crafted by combining 3 [Mud Mephit Wings](https://bg3.wiki/wiki/Mud_Mephit_Wing)
+- Crafted by combining 3 [Mud Mephit Wings](mud-mephit-wing.md)
 
 ## Notes
 

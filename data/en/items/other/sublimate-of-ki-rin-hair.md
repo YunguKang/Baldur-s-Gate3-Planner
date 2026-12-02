@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Ki-Rin Hair
 
-**Sublimate of Ki-Rin Hair** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing).
+**Sublimate of Ki-Rin Hair** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Potion of Supreme Healing](../consumables/potion-of-supreme-healing.md).
 
 The smoke coming from [ki-rin](https://forgottenrealms.fandom.com/wiki/Ki-rin) hair releases a soothing scent, as well as the bulk of its heavenly magic.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The smoke coming from [ki-rin](https://forgottenrealms.fandom.com/wiki/Ki-rin) h
 
 ## Where to find
 
-- Crafted by combining 3 [Ki-Rin Hair](https://bg3.wiki/wiki/Ki-Rin_Hair)
+- Crafted by combining 3 [Ki-Rin Hair](ki-rin-hair.md)

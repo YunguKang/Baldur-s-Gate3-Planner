@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Wispweed
 
-**Sublimate of Wispweed** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combine with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting).
+**Sublimate of Wispweed** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combine with any [Ash](../../core-rules/alchemy.md) to create [Potion of Glorious Vaulting](../consumables/potion-of-glorious-vaulting.md).
 
 Get the strands wet and you can almost hear the lovelorn sobs.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Get the strands wet and you can almost hear the lovelorn sobs.
 
 ## Where to find
 
-- Crafted by combining 3 [Wispweeds](https://bg3.wiki/wiki/Wispweed)
+- Crafted by combining 3 [Wispweeds](wispweed.md)

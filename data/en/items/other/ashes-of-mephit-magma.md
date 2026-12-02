@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Mephit Magma
 
-**Ashes of Mephit Magma** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion).
+**Ashes of Mephit Magma** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Oil of Combustion](../consumables/oil-of-combustion.md).
 
 The oil refined from these ashes will act as a catalyst for the prettiest bursts of furnace-hot flame.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The oil refined from these ashes will act as a catalyst for the prettiest bursts
 
 ## Where to find
 
-- Crafted by combining 3 [Heart Shaped Rocks](https://bg3.wiki/wiki/Heart-Shaped_Rock)
+- Crafted by combining 3 [Heart Shaped Rocks](heart-shaped-rock.md)

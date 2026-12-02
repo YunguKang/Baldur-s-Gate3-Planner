@@ -18,7 +18,7 @@ uids:
 
 # Bullywug Trumpet
 
-**Bullywug Trumpet** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Bullywug Trumpet](https://bg3.wiki/wiki/Suspension_of_Bullywug_Trumpet), which is used to make [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin).
+**Bullywug Trumpet** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Bullywug Trumpet](suspension-of-bullywug-trumpet.md), which is used to make [Simple Toxin](../consumables/simple-toxin.md).
 
 A sour, unappetising mushroom, the Bullywug Trumpet is found anywhere dark and dank.
 
@@ -32,6 +32,6 @@ A sour, unappetising mushroom, the Bullywug Trumpet is found anywhere dark and d
 
 ## Where to find
 
-- Commonly in the underground and [Underdark](https://bg3.wiki/wiki/Underdark)
-- In the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library)
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Commonly in the underground and [Underdark](../../locations/underdark.md)
+- In the [Enclave Library](../../locations/inner-sanctum.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

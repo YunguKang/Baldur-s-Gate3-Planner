@@ -24,13 +24,13 @@ uids:
 
 # Basic Poison
 
-**Basic Poison** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or thrown as a [Grenade](https://bg3.wiki/wiki/Grenades) to apply its effects in an area.
+**Basic Poison** is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or thrown as a [Grenade](grenades.md) to apply its effects in an area.
 
 Even when closed, a choking acrid smell emanates from this bottle.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -40,15 +40,15 @@ Even when closed, a choking acrid smell emanates from this bottle.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Applies [Coated in Basic Poison](https://bg3.wiki/wiki/Coated_in_Basic_Poison) to your active weapon.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the poison.
+- [Throw](../../features/actions/throw.md) the poison.
   - Range: 18 m (60 ft)
-  - Creates area: [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud)
+  - Creates area: [Poison Cloud](../../core-rules/surfaces/poison-cloud.md)
 
 ## Condition: Coated in Basic Poison
 
@@ -56,21 +56,21 @@ Even when closed, a choking acrid smell emanates from this bottle.
 
 Duration: 10 turns
 
-- Targets must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 11 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Poisoned](https://bg3.wiki/wiki/Poisoned).
+- Targets must succeed a [DC](../../core-rules/dice-rolls.md) 11 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md).
 - On a successful save, target receives [Inoculated: Basic Poison](https://bg3.wiki/wiki/Inoculated:_Basic_Poison) for 2 turns.
 
 ## Area: Poison Cloud
 
-**[Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud)**Duration: 1 turnAoE: 1 m (3 ft) Radius Chance to set Poisoned. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Poisoned **[Poisoned](https://bg3.wiki/wiki/Poisoned)**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11) • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+**[Poison Cloud](../../core-rules/surfaces/poison-cloud.md)**Duration: 1 turnAoE: 1 m (3 ft) Radius Chance to set Poisoned. Type: [Cloud](../../core-rules/areas.md) Condition: Poisoned **[Poisoned](../../conditions/poisoned.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11) • Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
 - Obtainable from various merchants, enemies, and locations throughout the game
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Bonecap](https://bg3.wiki/wiki/Vitriol_of_Bonecap) (procured from [Bonecap](https://bg3.wiki/wiki/Bonecap)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Bonecap](../other/vitriol-of-bonecap.md) (procured from [Bonecap](../other/bonecap.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes
 
-- If the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition is applied using a coated weapon, the condition has the following properties:
+- If the [Poisoned](../../conditions/poisoned.md) condition is applied using a coated weapon, the condition has the following properties:
   - In addition to the original save upon application, an additional save is made at the end of each turn.
   - The condition lasts until a successful (DC 11) save is made.
 - Throwing this potion can cause two different kinds of Poisoned conditions:

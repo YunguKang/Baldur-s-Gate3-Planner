@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Psychic Resistance
 
-Elixir of Psychic Resistance is a very rare [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Psychic](https://bg3.wiki/wiki/Psychic) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Psychic Resistance is a very rare [Elixir](elixirs.md) that grants [Psychic](../../core-rules/damage-types/psychic.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 This potion, reminiscent of whiskey in taste but not effect, is known to cause temporary ringing in the ears.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.2 kg (0.4 lb)
@@ -34,28 +34,28 @@ This potion, reminiscent of whiskey in taste but not effect, is known to cause t
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- Consume the potion to gain [Resistance](../../core-rules/damage.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage for all creatures in a small radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [Resistance](../../core-rules/damage.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage for all creatures in a small radius.
   - AoE: 1 m (3 ft) Radius
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Psychic Resistance
 
 **[Psychic Resistance](https://bg3.wiki/wiki/Psychic_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [Resistant](../../core-rules/resistances.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Where to find
 
 - Sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 9*
 - Sold by:
-  - [Omeluum](https://bg3.wiki/wiki/Omeluum) in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto).
-  - [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes) at [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle).
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Suspension of Cerebrospinal Fluid](https://bg3.wiki/wiki/Suspension_of_Cerebrospinal_Fluid) (procured from [Intellect Devourer Cerebellum](https://bg3.wiki/wiki/Intellect_Devourer_Cerebellum)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Omeluum](../../creatures/omeluum.md) in the [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md).
+  - [Vicar Humbletoes](../../creatures/humbletoes.md) at [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md).
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Cerebrospinal Fluid](../other/suspension-of-cerebrospinal-fluid.md) (procured from [Intellect Devourer Cerebellum](../other/intellect-devourer-cerebellum.md)) and any [Sublimate](../../core-rules/alchemy.md)

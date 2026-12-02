@@ -24,23 +24,23 @@ The following comprise the different types of miscellaneous items which can be f
 
 ## Story items
 
-> Main article: [Story items](https://bg3.wiki/wiki/Story_items)
+> Main article: [Story items](story-items.md)
 
-**Story items** are Miscellaneous items which are [quest](https://bg3.wiki/wiki/Quest) specific.
+**Story items** are Miscellaneous items which are [quest](../../quests/quests.md) specific.
 
 Normally these items further the plot of the story, allow to progress quests, or reveal important new information.
 
 ## Valuables
 
-> Main article: [Valuables](https://bg3.wiki/wiki/Valuables)
+> Main article: [Valuables](valuables.md)
 
-**Valuables** are Miscellaneous items with a weight to [gold](https://bg3.wiki/wiki/Gold) ratio that makes them particularly appealing for looting. They can be used for bartering, or selling to [traders](../../core-rules/traders.md) who are found in various [locations](https://bg3.wiki/wiki/List_of_Locations) throughout the game.
+**Valuables** are Miscellaneous items with a weight to [gold](gold.md) ratio that makes them particularly appealing for looting. They can be used for bartering, or selling to [traders](../../core-rules/traders.md) who are found in various [locations](../../lists/list-of-locations.md) throughout the game.
 
 Valuable items generally appear in the form of precious gems, valuable metals, paintings, or high-quality kitchenware.
 
 ## Books
 
-> Main article: [Books](https://bg3.wiki/wiki/Books)
+> Main article: [Books](../../lore/books.md)
 
 **Books** are Miscellaneous items in the form of properly bound books that can be read by the party.
 
@@ -48,7 +48,7 @@ Although Books sometimes contain information that aids in certain quests or help
 
 ## Notes
 
-> Main article: [Notes](https://bg3.wiki/wiki/Notes)
+> Main article: [Notes](../../lore/notes.md)
 
 **Notes** are Miscellaneous items in the form of loose paper or scrolls that can be read by the party.
 
@@ -68,7 +68,7 @@ Containers often serve as sources of loot scattered throughout the game and can 
 
 ### Interactive
 
-Items which are not tagged as story items, but have an external effect, such as altering the environment, triggering dialogue choices, or being used in [crafting](https://bg3.wiki/wiki/Combining).
+Items which are not tagged as story items, but have an external effect, such as altering the environment, triggering dialogue choices, or being used in [crafting](../../core-rules/combining.md).
 
 - [Butchered Mind](https://bg3.wiki/wiki/Butchered_Mind)
 - [Candle](https://bg3.wiki/wiki/Candle)
@@ -89,14 +89,14 @@ Items which are not tagged as story items, but have an external effect, such as 
 - [Idol of Shar](https://bg3.wiki/wiki/Idol_of_Shar)
 - [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus)
 - [Infernal Alloy](https://bg3.wiki/wiki/Infernal_Alloy)
-- [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron)
+- [Infernal Iron](infernal-iron.md)
 - [Infernal Metal](https://bg3.wiki/wiki/Infernal_Metal)
 - [Lever Handle](https://bg3.wiki/wiki/Lever_Handle)
 - [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
 - [Mol's Eyepatch](https://bg3.wiki/wiki/Mol's_Eyepatch)
 - [Mother Dearest](https://bg3.wiki/wiki/Mother_Dearest)
 - [Music Box](https://bg3.wiki/wiki/Music_Box)
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone)
+- [Resonance Stone](../../unsorted/resonance-stone.md)
 - [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear)
 - [Shovel](https://bg3.wiki/wiki/Shovel_(item))
 - [Slave Mind](https://bg3.wiki/wiki/Slave_Mind)
@@ -104,7 +104,7 @@ Items which are not tagged as story items, but have an external effect, such as 
 - [Soap Bar](https://bg3.wiki/wiki/Soap_Bar)
 - [Sponge Tray](https://bg3.wiki/wiki/Sponge_Tray)
 - [True Mind](https://bg3.wiki/wiki/True_Mind)
-- [Waking Mind](https://bg3.wiki/wiki/Waking_Mind)
+- [Waking Mind](waking-mind.md)
 - [Water](https://bg3.wiki/wiki/Water)
 - [Willing Mind](https://bg3.wiki/wiki/Willing_Mind)
 
@@ -244,8 +244,8 @@ The following items have no practical use or are of little to no value.
 - [Oil Lamp](https://bg3.wiki/wiki/Oil_Lamp)
 - [Pan](https://bg3.wiki/wiki/Pan)
 - [Pile of Stained Towels](https://bg3.wiki/wiki/Pile_of_Stained_Towels)
-- [Plate (Valuable)](https://bg3.wiki/wiki/Plate_(Valuable))
-- [Plate (Valuable)](https://bg3.wiki/wiki/Plate_(Valuable))
+- [Plate (Valuable)](plate.md)
+- [Plate (Valuable)](plate.md)
 - [Potion Bottle](https://bg3.wiki/wiki/Potion_Bottle)
 - [Potion of Misty Step](https://bg3.wiki/wiki/Potion_of_Misty_Step)
 - [Pot Lid](https://bg3.wiki/wiki/Pot_Lid)
@@ -284,7 +284,7 @@ The following items have no practical use or are of little to no value.
 - [Stuffed Bear (Faded)](https://bg3.wiki/wiki/Stuffed_Bear_(Faded))
 - [Stuffed Owlbear Toy](https://bg3.wiki/wiki/Stuffed_Owlbear_Toy)
 - [Surgery kit](https://bg3.wiki/wiki/Surgery_kit)
-- [Tin cup](https://bg3.wiki/wiki/Tin_cup)
+- [Tin cup](tin-cup.md)
 - [Tin Plate](https://bg3.wiki/wiki/Tin_Plate)
 - [Toad Teapot](https://bg3.wiki/wiki/Toad_Teapot)
 - [Tongs](https://bg3.wiki/wiki/Tongs)

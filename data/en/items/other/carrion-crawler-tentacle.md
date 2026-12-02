@@ -17,7 +17,7 @@ uids:
 
 # Carrion Crawler Tentacle
 
-**Carrion Crawler Tentacle** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Carrion Crawler Tentacle](https://bg3.wiki/wiki/Salts_of_Carrion_Crawler_Tentacle), which is used to make [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus).
+**Carrion Crawler Tentacle** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Carrion Crawler Tentacle](salts-of-carrion-crawler-tentacle.md), which is used to make [Crawler Mucus](../consumables/crawler-mucus.md).
 
 Waxy-white slime excretes from the pores of this prehensile tentacle.
 
@@ -31,6 +31,6 @@ Waxy-white slime excretes from the pores of this prehensile tentacle.
 
 ## Where to find
 
-- In [Balthazar's Outpost](https://bg3.wiki/wiki/Gauntlet_of_Shar#Balthazar's_Outpost_and_the_Vault) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
-- Sold by [merchants](https://bg3.wiki/wiki/Traders) in [Act Three](https://bg3.wiki/wiki/Act_Three) (rarely)
-- Dead [Crabs](https://bg3.wiki/wiki/Crab) on the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)
+- In [Balthazar's Outpost](../../locations/gauntlet-of-shar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
+- Sold by [merchants](../../core-rules/traders.md) in [Act Three](../../quests/acts/act-three.md) (rarely)
+- Dead [Crabs](../../races/crab.md) on the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)

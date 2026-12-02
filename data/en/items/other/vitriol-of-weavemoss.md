@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Weavemoss
 
-**Vitriol of Weavemoss** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation).
+**Vitriol of Weavemoss** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Arcane Cultivation](../consumables/elixir-of-arcane-cultivation.md).
 
 Small parts of Weave stick to this foul-smelling paste, imperceptible to any but the most attuned spellcasters.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Small parts of Weave stick to this foul-smelling paste, imperceptible to any but
 
 ## Where to find
 
-- Crafted by combining 3 [Weavemoss](https://bg3.wiki/wiki/Weavemoss)
+- Crafted by combining 3 [Weavemoss](weavemoss.md)

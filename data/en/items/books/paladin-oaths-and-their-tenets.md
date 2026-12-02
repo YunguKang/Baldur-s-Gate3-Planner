@@ -17,13 +17,13 @@ uids:
 
 # Paladin Oaths and their Tenets
 
-**Paladin Oaths and their Tenets** describes the different Oaths a [Paladin](https://bg3.wiki/wiki/Paladin) can swear to.
+**Paladin Oaths and their Tenets** describes the different Oaths a [Paladin](../../classes/paladin.md) can swear to.
 
 A book, setting out in terms as solid as concrete the many Oaths and tenets Paladins hold.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A book, setting out in terms as solid as concrete the many Oaths and tenets Pala
 
 ## Where to find
 
-- Starting equipment for [Paladins](https://bg3.wiki/wiki/Paladin)
+- Starting equipment for [Paladins](../../classes/paladin.md)
 
 ## Text
 

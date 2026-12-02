@@ -24,7 +24,7 @@ You can't shake the feeling that darkness seeps out of this heavy, orb-like ston
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.01 kg (0.02 lb)
 - Price: 55 gp
@@ -32,9 +32,9 @@ You can't shake the feeling that darkness seeps out of this heavy, orb-like ston
 
 ## Where to find
 
-- On the ground in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) beneath the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), at X: -565 Y: -355 (near the [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch))
-- On a desk at X: -1504 Y: -125 in the basement of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in Act Three (if missed in the Whispering Depths)
+- On the ground in the [Whispering Depths](../../locations/whispering-depths.md) beneath the [Blighted Village](../../meta/blighted-village.md), at X: -565 Y: -355 (near the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md))
+- On a desk at X: -1504 Y: -125 in the basement of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) in Act Three (if missed in the Whispering Depths)
 
 ## Usage
 
-- This item can be used to unlock the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay). Using the book with the Dark Amethyst grants an option to insert it into the oval recess as part of the quest [Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome).
+- This item can be used to unlock the [Necromancy of Thay](../books/necromancy-of-thay.md). Using the book with the Dark Amethyst grants an option to insert it into the oval recess as part of the quest [Unlock the Ancient Tome](../../quests/unlock-the-ancient-tome.md).

@@ -19,13 +19,13 @@ uids:
 
 # Web Grenade
 
-**Web Grenade** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be [thrown](https://bg3.wiki/wiki/Throw).
+**Web Grenade** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item that can be [thrown](../../features/actions/throw.md).
 
 This tangle of webs pulses with expectant magic, eager to unfurl at a moment's notice.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -34,7 +34,7 @@ This tangle of webs pulses with expectant magic, eager to unfurl at a moment's n
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Once thrown explodes into a tangly mess that enwebs creatures within
   - Range: 18 m (60 ft)
@@ -42,11 +42,11 @@ This tangle of webs pulses with expectant magic, eager to unfurl at a moment's n
 
 ## Area: Web
 
-**[Web](https://bg3.wiki/wiki/Web_(surface))**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Can Enweb creatures. Prevents Falling damage. Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Enwebbed **[Enwebbed](https://bg3.wiki/wiki/Enwebbed)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Cannot move.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are rolled with [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Condition: Difficult Terrain: Web **[Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Web](../../core-rules/surfaces/web-surface.md)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Difficult terrain - [Movement Speed](../../core-rules/resources.md) is halved. Can Enweb creatures. Prevents Falling damage. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Enwebbed **[Enwebbed](../../conditions/enwebbed.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are rolled with [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Web **[Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Suspension of Spider Silk](https://bg3.wiki/wiki/Suspension_of_Spider_Silk) (procured from [Silk Gland](https://bg3.wiki/wiki/Silk_Gland)) and any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Spider Silk](../other/suspension-of-spider-silk.md) (procured from [Silk Gland](../other/silk-gland.md)) and any [Vitriol](../../core-rules/alchemy.md)
 
 ## Bugs
 

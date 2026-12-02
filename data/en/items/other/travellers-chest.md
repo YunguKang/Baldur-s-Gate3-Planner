@@ -38,7 +38,7 @@ At the [Campsite](../../locations/campsite.md)
   - Gold can be used from the trading and bartering menu, and in dialog. *This feature was mentioned in patch notes, but is not functional on consoles as of Patch 7/Hotfix 29.*
   - Certain quest-related items can be accessed on the spot, see Hotfix #16: *"You will now be able to access certain quest-related items on the spot, even if they are currently in the camp chest or in the inventory of a companion who is waiting at camp."*
 - In Multiplayer each player character gets one uniquely colored chest determined by the order joined that the other players characters can not access. The host of the session always gets a yellow chest. The second player gets a green, the third a pink and the fourth a blue one.[*verify*]
-- A Traveller's Chest with the same icon as the one in camp that is usable as a regular container can be acquired from the [Crèche Y'llek Infirmary](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek#Infirmary_and_Dormitory) by unlocking and freeing the trapped Gremishka from the Githyanki children tossing it around.
+- A Traveller's Chest with the same icon as the one in camp that is usable as a regular container can be acquired from the [Crèche Y'llek Infirmary](../../locations/creche-yllek.md) by unlocking and freeing the trapped Gremishka from the Githyanki children tossing it around.
 - It is possible to unlock additional chests in a singleplayer playthrough by deleting the 'profile8.lsf' file in the save folder, likely due to a new profile UID being generated. This also occurs if cross-save is enabled and the player loads a cross-save on a new device for the first time.
 
 ## Contents
@@ -50,23 +50,23 @@ These items can be found in the Traveller's Chest if being logged in to the Lari
 These items can be found in the Traveller's Chest if owning the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade) and in case of Multiplayer being the host of the session:
 
 - [Bewildering Adventurer's Pack](https://bg3.wiki/wiki/Bewildering_Adventurer's_Pack)
-  - [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength)
+  - [Elixir of Hill Giant Strength](../consumables/elixir-of-hill-giant-strength.md)
   - [Frites](https://bg3.wiki/wiki/Frites)
   - [Haggis](https://bg3.wiki/wiki/Haggis)
   - [Mixed Coffee](https://bg3.wiki/wiki/Mixed_Coffee)
-  - [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking)
-  - [Potion of Flying](https://bg3.wiki/wiki/Potion_of_Flying)
-  - [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading)
-  - [Potion of Feather Fall](https://bg3.wiki/wiki/Potion_of_Feather_Fall)
+  - [Potion of Animal Speaking](../consumables/potion-of-animal-speaking.md)
+  - [Potion of Flying](../consumables/potion-of-flying.md)
+  - [Potion of Mind Reading](../consumables/potion-of-mind-reading.md)
+  - [Potion of Feather Fall](../consumables/potion-of-feather-fall.md)
   - [Poutine](https://bg3.wiki/wiki/Poutine)
   - [Stout Stew](https://bg3.wiki/wiki/Stout_Stew)
   - [Sun-Dappled Paella](https://bg3.wiki/wiki/Sun-Dappled_Paella)
-- [Mask of the Shapeshifter](https://bg3.wiki/wiki/Mask_of_the_Shapeshifter)
+- [Mask of the Shapeshifter](../../equipment/headwear/mask-of-the-shapeshifter.md)
 - [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest)
-  - [Bicorne of the Sea Beast](https://bg3.wiki/wiki/Bicorne_of_the_Sea_Beast)
-  - [Cape of the Red Prince](https://bg3.wiki/wiki/Cape_of_the_Red_Prince)
+  - [Bicorne of the Sea Beast](../../equipment/headwear/bicorne-of-the-sea-beast.md)
+  - [Cape of the Red Prince](../../equipment/cloaks/cape-of-the-red-prince.md)
   - [Lute of the Merryweather Bard](https://bg3.wiki/wiki/Lute_of_the_Merryweather_Bard)
-  - [Needle of the Outlaw Rogue](https://bg3.wiki/wiki/Needle_of_the_Outlaw_Rogue)
+  - [Needle of the Outlaw Rogue](../../equipment/weapons/needle-of-the-outlaw-rogue.md)
 
 These items can be found in the Traveller's Chest if having claimed them as Twitch drops:
 

@@ -17,7 +17,7 @@ uids:
 
 # Beholder Iris
 
-**Beholder Iris** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Essence of Beholder Eye](https://bg3.wiki/wiki/Essence_of_Beholder_Eye), which is used to make [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation).
+**Beholder Iris** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Essence of Beholder Eye](essence-of-beholder-eye.md), which is used to make [Supreme Elixir of Arcane Cultivation](../consumables/supreme-elixir-of-arcane-cultivation.md).
 
 Even glazed over in death, the eye's colour is vibrant and menacing.
 
@@ -33,6 +33,6 @@ Even glazed over in death, the eye's colour is vibrant and menacing.
 ## Where to find
 
 - Sold by:
-  - [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+  - [Mystic Carrion](../../creatures/mystic-carrion.md)
   - [Popper](https://bg3.wiki/wiki/Popper)
-  - [Stylin' Horst](https://bg3.wiki/wiki/Horst)
+  - [Stylin' Horst](../../creatures/horst.md)

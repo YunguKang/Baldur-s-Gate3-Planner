@@ -17,7 +17,7 @@ uids:
 
 # Sylvan Stone
 
-**Sylvan Stone** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract their [Essence of Sylvan Stone](https://bg3.wiki/wiki/Essence_of_Sylvan_Stone), which is used to make [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution).
+**Sylvan Stone** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract their [Essence of Sylvan Stone](essence-of-sylvan-stone.md), which is used to make [Oil of Diminution](../consumables/oil-of-diminution.md).
 
 Found where the Feywild touches the Material Plane, these [crystals](https://forgottenrealms.fandom.com/wiki/Sylvan_stone) are warm to the touch, as if they've been basking in the Feywild's ever-setting sun.
 
@@ -31,5 +31,5 @@ Found where the Feywild touches the Material Plane, these [crystals](https://for
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) and [Blurg](https://bg3.wiki/wiki/Blurg) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), the hag's lair; many of them can be found near the Mushroom Circle, which teleports its users to the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- [Overgrown Tunnel](../../locations/overgrown-tunnel.md), the hag's lair; many of them can be found near the Mushroom Circle, which teleports its users to the [Underdark](../../locations/underdark.md)

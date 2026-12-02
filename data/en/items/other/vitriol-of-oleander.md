@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Oleander
 
-**Vitriol of Oleander** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance).
+**Vitriol of Oleander** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Necrotic Resistance](../consumables/elixir-of-necrotic-resistance.md).
 
 The sap's dark colour, viscous consistency, and cloying sweetness belie its beneficial potential.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The sap's dark colour, viscous consistency, and cloying sweetness belie its bene
 
 ## Where to find
 
-- Crafted by combining 3 [Black Oleanders](https://bg3.wiki/wiki/Black_Oleander)
+- Crafted by combining 3 [Black Oleanders](black-oleander.md)

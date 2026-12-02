@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Autumn Crocus
 
-**Sublimate of Autumn Crocus** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Feather Fall](https://bg3.wiki/wiki/Potion_of_Feather_Fall).
+**Sublimate of Autumn Crocus** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Essence](../../core-rules/alchemy.md) to create [Potion of Feather Fall](../consumables/potion-of-feather-fall.md).
 
 The airily sweet mist makes you light-headed, feeling like you could reach for the sun.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The airily sweet mist makes you light-headed, feeling like you could reach for t
 
 ## Where to find
 
-- Crafted by combining 3 [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus)
+- Crafted by combining 3 [Autumncrocus](autumncrocus.md)

@@ -17,7 +17,7 @@ uids:
 
 # Wood Bark
 
-**Wood Bark** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Tree Bark](https://bg3.wiki/wiki/Salts_of_Tree_Bark), which is used to make [Elixir of Barkskin](https://bg3.wiki/wiki/Elixir_of_Barkskin).
+**Wood Bark** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Tree Bark](salts-of-tree-bark.md), which is used to make [Elixir of Barkskin](../consumables/elixir-of-barkskin.md).
 
 Twisted and knobbled in nodes of hardened sap, the grain of this bark manages to be both rough and smooth to the touch.
 
@@ -32,9 +32,9 @@ Twisted and knobbled in nodes of hardened sap, the grain of this bark manages to
 ## Where to find
 
 - Sold by:
-  - [Blurg](https://bg3.wiki/wiki/Blurg) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-  - Other [merchants](https://bg3.wiki/wiki/Trader) throughout the game
+  - [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - Other [merchants](../../core-rules/traders.md) throughout the game
 - Carried by:
-  - [Blights](https://bg3.wiki/wiki/Blight)
+  - [Blights](../../spells/level-4/blight.md)
   - [Shambling Mounds](https://bg3.wiki/wiki/Shambling_Mound)
-  - [Wood Woads](https://bg3.wiki/wiki/Wood_Woad)
+  - [Wood Woads](../../creatures/wood-woad.md)

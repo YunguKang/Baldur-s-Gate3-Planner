@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Putrefied Tumour
 
-**Vitriol of Putrefied Tumour** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane).
+**Vitriol of Putrefied Tumour** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Oil of Bane](../consumables/oil-of-bane.md).
 
 The stench of this rotten flesh has only worsened during its journey through the [alchemical](https://forgottenrealms.fandom.com/wiki/Alchemist) process.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The stench of this rotten flesh has only worsened during its journey through the
 
 ## Where to find
 
-- Crafted by combining 3 [Putrefied Tumours](https://bg3.wiki/wiki/Putrefied_Tumour)
+- Crafted by combining 3 [Putrefied Tumours](putrefied-tumour.md)

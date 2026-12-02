@@ -17,13 +17,13 @@ uids:
 
 # Essence of Planetar Feather
 
-**Essence of Planetar Feather** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with a [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber).
+**Essence of Planetar Feather** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with a [Suspension](../../core-rules/alchemy.md) to create [Potion of Angelic Slumber](../consumables/potion-of-angelic-slumber.md).
 
 Ivory with the slightest hint of emerald - and thrumming with magic.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Ivory with the slightest hint of emerald - and thrumming with magic.
 
 ## Where to find
 
-- Crafted by combining 3 [Planetar Feathers](https://bg3.wiki/wiki/Planetar_Feather)
+- Crafted by combining 3 [Planetar Feathers](planetar-feather.md)

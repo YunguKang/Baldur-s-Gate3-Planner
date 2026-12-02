@@ -24,7 +24,7 @@ This sticky, greying mass exudes a slightly sweet, putrid odour.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Story Item
 - Weight: 0.2 kg (0.4 lb)
@@ -35,15 +35,15 @@ This sticky, greying mass exudes a slightly sweet, putrid odour.
 **[Devouring Brain](https://bg3.wiki/wiki/Devouring_Brain)**
 
 - The starving illithid is fully focused on eating its first brain in an age.
-- Consuming the brain provides the equivalent of one [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen).
+- Consuming the brain provides the equivalent of one [Mind Flayer Parasite Specimen](mind-flayer-parasite-specimen.md).
 
 ## Where to find
 
-- Part of the newborn [Mind Flayer](https://bg3.wiki/wiki/Mind_flayer_(windmill)) in the [Windmill Basement](https://bg3.wiki/wiki/Windmill_Basement)
+- Part of the newborn [Mind Flayer](../../creatures/mind-flayer-windmill.md) in the [Windmill Basement](https://bg3.wiki/wiki/Windmill_Basement)
 
 ## Notes
 
-- Consuming this has the same effect as consuming a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) in granting the ability to choose a new power from [Illithid powers](https://bg3.wiki/wiki/Illithid_powers). However, consuming it after having fed the newborn mind flayer does not grant the bonus, triggering the message: *"It's no good - it won't be any use now. It's overripend thanks to your feeding."*
+- Consuming this has the same effect as consuming a [Mind Flayer Parasite Specimen](mind-flayer-parasite-specimen.md) in granting the ability to choose a new power from [Illithid powers](../../features/illithid-powers/illithid-powers.md). However, consuming it after having fed the newborn mind flayer does not grant the bonus, triggering the message: *"It's no good - it won't be any use now. It's overripend thanks to your feeding."*
 - Despite the action of consuming carrying the name of the character actually eating the brain, the effect is to add one point to the communal powers pool and so anyone in the party can use the point, not just the consumer.
 
 ## Bugs

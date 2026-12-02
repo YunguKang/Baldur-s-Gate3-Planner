@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Behir Scales
 
-**Sublimate of Behir Scales** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create a [Flashblinder](https://bg3.wiki/wiki/Flashblinder).
+**Sublimate of Behir Scales** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create a [Flashblinder](../consumables/flashblinder.md).
 
 Ironically, the blinding property of [behir](https://forgottenrealms.fandom.com/wiki/behir) scales mirrors the short-sightedness of the [storm giants](https://forgottenrealms.fandom.com/wiki/Storm_giant) who created the first behirs - fashioned from serpentine lightning, they did not remain subordinate to their giant masters for long.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Ironically, the blinding property of [behir](https://forgottenrealms.fandom.com/
 
 ## Where to find
 
-- Crafted by combining 3 [Behir Scales](https://bg3.wiki/wiki/Behir_Scales)
+- Crafted by combining 3 [Behir Scales](behir-scales.md)

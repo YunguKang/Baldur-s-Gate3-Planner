@@ -17,13 +17,13 @@ uids:
 
 # Salts of Viridian Crystal
 
-**Salts of Viridian Crystal** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness).
+**Salts of Viridian Crystal** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Diluted Oil of Sharpness](../consumables/diluted-oil-of-sharpness.md).
 
 Inchoate arcane symbols form and dissolve in the salt grains.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Inchoate arcane symbols form and dissolve in the salt grains.
 
 ## Where to find
 
-- Crafted by combining 3 [Viridian Crystals](https://bg3.wiki/wiki/Viridian_Crystal)
+- Crafted by combining 3 [Viridian Crystals](viridian-crystal.md)

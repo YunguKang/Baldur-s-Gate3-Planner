@@ -17,7 +17,7 @@ uids:
 
 # Silk Gland
 
-**Silk Gland** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy) which can be refined into [Suspension of Spider Silk](https://bg3.wiki/wiki/Suspension_of_Spider_Silk) and combined to create a [Web Grenade](https://bg3.wiki/wiki/Web_Grenade).
+**Silk Gland** is an [Alchemical Ingredient](../../core-rules/alchemy.md) which can be refined into [Suspension of Spider Silk](suspension-of-spider-silk.md) and combined to create a [Web Grenade](../consumables/web-grenade.md).
 
 Thick and bloodied, this fleshy sack is plump and fresh.
 
@@ -32,5 +32,5 @@ Thick and bloodied, this fleshy sack is plump and fresh.
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- Carried by [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) and the [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Carried by [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) and the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md)

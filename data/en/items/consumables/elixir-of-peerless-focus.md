@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Peerless Focus
 
-Elixir of Peerless Focus is an uncommon Utility Potion that helps maintain [Concentration](https://bg3.wiki/wiki/Concentration) and resist being [Charmed](https://bg3.wiki/wiki/Conditions#Charmed).
+Elixir of Peerless Focus is an uncommon Utility Potion that helps maintain [Concentration](../../core-rules/concentration.md) and resist being [Charmed](../../core-rules/conditions.md).
 
 A spellcaster who cannot maintain their spells is about as useful as a chocolate kettle.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -34,19 +34,19 @@ A spellcaster who cannot maintain their spells is about as useful as a chocolate
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Consume to gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) checks and saving throws against [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) conditions as well immunity to [Sleeping](https://bg3.wiki/wiki/Sleeping)
+[Bonus Action](../../core-rules/resources.md) Consume to gain [Advantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) checks and saving throws against [charmed](../../conditions/technical/charmed-status-group.md) conditions as well immunity to [Sleeping](../../conditions/sleeping.md)
 
 ## Condition: Elixir of Peerless Focus
 
 **[Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Affected entity's ability to maintain its spells has increased.
-- It has [Advantage](https://bg3.wiki/wiki/Advantage) to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) and for maintaining [Concentration](https://bg3.wiki/wiki/Concentration).
+- It has [Advantage](../../core-rules/advantage.md) to [Saving Throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/technical/charmed-status-group.md) and for maintaining [Concentration](../../core-rules/concentration.md).
 - Replaces effects from other elixirs when drunk.
-- Can't be put to [Sleep](https://bg3.wiki/wiki/Sleeping).
+- Can't be put to [Sleep](../../conditions/sleeping.md).
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Belladonna](https://bg3.wiki/wiki/Sublimate_of_Belladonna) (procured from [Belladonna](https://bg3.wiki/wiki/Belladonna)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions).
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Belladonna](../other/sublimate-of-belladonna.md) (procured from [Belladonna](../other/belladonna.md)) and any [Ashes](../../core-rules/alchemy.md).

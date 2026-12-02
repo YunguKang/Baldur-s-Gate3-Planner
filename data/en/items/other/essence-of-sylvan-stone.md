@@ -17,13 +17,13 @@ uids:
 
 # Essence of Sylvan Stone
 
-**Essence of Sylvan Stone** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution).
+**Essence of Sylvan Stone** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Oil of Diminution](../consumables/oil-of-diminution.md).
 
 The belief that the [Feywild](https://forgottenrealms.fandom.com/wiki/Feywild) is a dreamy plane of whimsical adventure is folly. The occasional rainbow-coloured glint from this substance could easily evoke a treacherous oil slick.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The belief that the [Feywild](https://forgottenrealms.fandom.com/wiki/Feywild) i
 
 ## Where to find
 
-- Crafted by combining 3 [Sylvan Stones](https://bg3.wiki/wiki/Sylvan_Stone)
+- Crafted by combining 3 [Sylvan Stones](sylvan-stone.md)

@@ -17,7 +17,7 @@ uids:
 
 # Shadowroot Sac
 
-**Shadowroot Sac** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create [Vitriol of Shadowroot Sac](https://bg3.wiki/wiki/Vitriol_of_Shadowroot_Sac), which is used to make [Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness).
+**Shadowroot Sac** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create [Vitriol of Shadowroot Sac](vitriol-of-shadowroot-sac.md), which is used to make [Elixir of Viciousness](../consumables/elixir-of-viciousness.md).
 
 A small sac harvested from a faintly glowing mushroom. It smells incomprehensibly vile.
 
@@ -31,4 +31,4 @@ A small sac harvested from a faintly glowing mushroom. It smells incomprehensibl
 
 ## Where to find
 
-Can be found throughout the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+Can be found throughout the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)

@@ -17,7 +17,7 @@ uids:
 
 # Swarming Toadstool
 
-**Swarming Toadstool** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract their [Essence of Swarming Toadstool](https://bg3.wiki/wiki/Essence_of_Swarming_Toadstool), which is used to make [Drow Poison](https://bg3.wiki/wiki/Drow_Poison).
+**Swarming Toadstool** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract their [Essence of Swarming Toadstool](essence-of-swarming-toadstool.md), which is used to make [Drow Poison](../consumables/drow-poison.md).
 
 Often found swarming around larger fungi, the [Swarming Toadstool](https://forgottenrealms.fandom.com/wiki/Swarming_Toadstool) can grow anywhere it can find some company.
 
@@ -31,6 +31,6 @@ Often found swarming around larger fungi, the [Swarming Toadstool](https://forgo
 
 ## Where to find
 
-- Throughout the game, most commonly in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark).
+- Throughout the game, most commonly in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md).
 - In the Brewer's Alchemist stash in a [dirt mound](https://bg3.wiki/wiki/Dirt_Mound) in a patch underneath a house between the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and the road to Baldur's Gate entrance to the south of [Reithwin](https://bg3.wiki/wiki/Reithwin)

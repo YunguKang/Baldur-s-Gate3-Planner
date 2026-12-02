@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Guileful Movement
 
-Elixir of Guileful Movement gives the effects of [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)) until a long rest.
+Elixir of Guileful Movement gives the effects of [Freedom of Movement](../../conditions/freedom-of-movement-condition.md) until a long rest.
 
 Though textured like half-frozen honey, this liquid flows as effortlessly as mercury.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,19 +34,19 @@ Though textured like half-frozen honey, this liquid flows as effortlessly as mer
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Your [movement speed](https://bg3.wiki/wiki/Movement_speed) can't be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) or spells. Can't be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained). Replaces effects from other elixirs when drunk.
+[Bonus Action](../../core-rules/resources.md) Your [movement speed](../../core-rules/resources.md) can't be reduced by [Difficult Terrain](../../conditions/difficult-terrain.md) or spells. Can't be [Paralysed](../../conditions/paralysed.md) or [Restrained](../../conditions/restrained.md). Replaces effects from other elixirs when drunk.
 
 ## Condition: Elixir of Guileful Movement
 
 **[Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells, or magical effects.
-- Can't be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+- [Movement Speed](../../core-rules/resources.md) cannot be reduced by [Difficult Terrain](../../conditions/difficult-terrain.md), spells, or magical effects.
+- Can't be [Paralysed](../../conditions/paralysed.md) or [Restrained](../../conditions/restrained.md).
 - Replaces effects from other elixirs when drunk.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Suspension of Ochre Jelly](https://bg3.wiki/wiki/Suspension_of_Ochre_Jelly) (procured from [Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions).
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Ochre Jelly](../other/suspension-of-ochre-jelly.md) (procured from [Ochre Jelly Slime](../other/ochre-jelly-slime.md)) and any [Sublimate](../../core-rules/alchemy.md).
 - Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.

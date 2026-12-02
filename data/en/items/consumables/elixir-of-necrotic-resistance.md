@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Necrotic Resistance
 
-Elixir of Necrotic Resistance is a rare [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Necrotic](https://bg3.wiki/wiki/Necrotic) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Necrotic Resistance is a rare [Elixir](elixirs.md) that grants [Necrotic](../../core-rules/damage-types/necrotic.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 Smells of fresh herbs and berries. Some say flowers placed within will bloom indefinitely.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,17 +34,17 @@ Smells of fresh herbs and berries. Some say flowers placed within will bloom ind
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Grants resistance to necrotic damage that last until a long rest.
+[Bonus Action](../../core-rules/resources.md) Grants resistance to necrotic damage that last until a long rest.
 
 ## Condition: Necrotic Resistance
 
 **[Necrotic Resistance](https://bg3.wiki/wiki/Necrotic_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- [Resistant](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Oleander](https://bg3.wiki/wiki/Vitriol_of_Oleander) (procured from [Black Oleander](https://bg3.wiki/wiki/Black_Oleander)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Oleander](../other/vitriol-of-oleander.md) (procured from [Black Oleander](../other/black-oleander.md)) and any [Sublimate](../../core-rules/alchemy.md)
 - Sold by any merchant who has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*

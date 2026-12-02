@@ -17,7 +17,7 @@ uids:
 
 # Mugwort
 
-**Mugwort** is an [Alchemy Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Mugwort](https://bg3.wiki/wiki/Salts_of_Mugwort), which is used to make [Antidote](https://bg3.wiki/wiki/Antidote).
+**Mugwort** is an [Alchemy Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Mugwort](salts-of-mugwort.md), which is used to make [Antidote](../consumables/antidote.md).
 
 A bane of farmers and gardeners, this quick-growing weed reappears mere days after being cut.
 
@@ -31,5 +31,5 @@ A bane of farmers and gardeners, this quick-growing weed reappears mere days aft
 
 ## Where to find
 
-- In alchemy labs and abandoned homes, such as [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- In alchemy labs and abandoned homes, such as [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) in the [Lower City](../../locations/lower-city.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Lolth's Candle
 
-**Vitriol of Lolth's Candle** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Malice](https://bg3.wiki/wiki/Malice).
+**Vitriol of Lolth's Candle** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Malice](../consumables/malice.md).
 
-No surprise that Lolth's candle lead travellers in the [Underdark](https://bg3.wiki/wiki/Underdark), given that their [namesake](https://bg3.wiki/wiki/Lolth) is a goddess of deceit as well as [spiders](https://bg3.wiki/wiki/Spider) and [shadows](https://bg3.wiki/wiki/Shadow). Worse, distilled, they even blind and poison the unwary.
+No surprise that Lolth's candle lead travellers in the [Underdark](../../locations/underdark.md), given that their [namesake](../../creatures/lolth.md) is a goddess of deceit as well as [spiders](../../races/spider.md) and [shadows](../../races/shadow.md). Worse, distilled, they even blind and poison the unwary.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ No surprise that Lolth's candle lead travellers in the [Underdark](https://bg3.w
 
 ## Where to find
 
-- Crafted by combining 3 [Lolth's Candles](https://bg3.wiki/wiki/Lolth%27s_Candle)
+- Crafted by combining 3 [Lolth's Candles](lolths-candle.md)

@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Lightning Resistance
 
-Elixir of Lightning Resistance is an uncommon [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Lightning](https://bg3.wiki/wiki/Lightning) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Lightning Resistance is an uncommon [Elixir](elixirs.md) that grants [Lightning](../../core-rules/damage-types/lightning.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 This potion causes a tingling sensation in the extremities when consumed.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -34,26 +34,26 @@ This potion causes a tingling sensation in the extremities when consumed.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- You gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage and can no longer be [Shocked](https://bg3.wiki/wiki/Shocked_(condition)), [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)), [Jolted](https://bg3.wiki/wiki/Jolted_(condition)), or otherwise affected by lightning.
+- You gain [Resistance](../../core-rules/damage.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage and can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](https://bg3.wiki/wiki/Jolted_(condition)), or otherwise affected by lightning.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage for all creatures in a small radius. Affected creatures can no longer be [Shocked](https://bg3.wiki/wiki/Shocked), [Electrocuted](https://bg3.wiki/wiki/Electrocuted), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning AoE: 1 m (3 ft) Radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [Resistance](../../core-rules/damage.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage for all creatures in a small radius. Affected creatures can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning AoE: 1 m (3 ft) Radius.
 
 ## Condition: Lightning Resistance
 
 **[Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Lightning](https://bg3.wiki/wiki/Lightning) damage. Can no longer be [Shocked](https://bg3.wiki/wiki/Shocked), [Electrocuted](https://bg3.wiki/wiki/Electrocuted), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning.
+- [Resistant](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage. Can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning.
 
 ## Where to find
 
-- Sold by [Arron](https://bg3.wiki/wiki/Arron) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Copper Shavings](https://bg3.wiki/wiki/Salts_of_Copper_Shavings) (procured from [Broken Machinery](https://bg3.wiki/wiki/Broken_Machinery)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Sold by [Arron](https://bg3.wiki/wiki/Arron) in the [Druid Grove](../../locations/emerald-grove.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Copper Shavings](../other/salts-of-copper-shavings.md) (procured from [Broken Machinery](../other/broken-machinery.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 

@@ -18,13 +18,13 @@ uids:
 
 # Flashblinder
 
-Flashblinder is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw) to disable [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+Flashblinder is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to disable [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
 
 Gyroscopic whispers emanate from the device - gnomish machinery speaks with a metal tongue.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.3 kg (0.6 lb)
@@ -33,20 +33,20 @@ Gyroscopic whispers emanate from the device - gnomish machinery speaks with a me
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a bomb that explodes on impact.
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a bomb that explodes on impact.
 
-- • Range: 18 m (60 ft)<br>• AoE: 6 m (20 ft) Radius<br>• Inflicts [Blinded](https://bg3.wiki/wiki/Blinded)<br>• If a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is hit: • Inflicts [Malfunctioning](https://bg3.wiki/wiki/Malfunctioning)<br>• Inflicts [Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics)
+- • Range: 18 m (60 ft)<br>• AoE: 6 m (20 ft) Radius<br>• Inflicts [Blinded](../../conditions/blinded.md)<br>• If a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is hit: • Inflicts [Malfunctioning](https://bg3.wiki/wiki/Malfunctioning)<br>• Inflicts [Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## Condition: Malfunctioning
 
@@ -54,20 +54,20 @@ Duration: 10 turns
 
 Duration: 2 turns
 
-- The [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is [Stunned](https://bg3.wiki/wiki/Stunned)
+- The [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is [Stunned](../../conditions/stunned.md)
 
 ## Condition: Burned Out Optics
 
 **[Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics)**
 
-- Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+- Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](../../core-rules/attacks.md).
 
 ## Where to find
 
-- Sold by [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar)
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Behir Scales](https://bg3.wiki/wiki/Sublimate_of_Behir_Scales) (procured from [Behir Scales](https://bg3.wiki/wiki/Behir_Scales)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
-- Carried by the [Death's Head of Bhaals](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal) at the top of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+- Sold by [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) in [Angleiron's Cellar](../../locations/rivington-general.md)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Behir Scales](../other/sublimate-of-behir-scales.md) (procured from [Behir Scales](../other/behir-scales.md)) and any [Ashes](../../core-rules/alchemy.md)
+- Carried by the [Death's Head of Bhaals](https://bg3.wiki/wiki/Death's_Head_of_Bhaal) at the top of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
 
 ## Notes
 
-- This grenade is exceedingly effective against all Steel Watchers, particularly the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan). Any type of Steel Watcher is guaranteed to be stunned for 2 turns (1 turn in [Honour mode](https://bg3.wiki/wiki/Honour_mode)) when hit by this grenade. Furthermore, it instantly deactivates the Steel Watcher Titan's [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)).
+- This grenade is exceedingly effective against all Steel Watchers, particularly the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan). Any type of Steel Watcher is guaranteed to be stunned for 2 turns (1 turn in [Honour mode](../../core-rules/difficulty.md)) when hit by this grenade. Furthermore, it instantly deactivates the Steel Watcher Titan's [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)).

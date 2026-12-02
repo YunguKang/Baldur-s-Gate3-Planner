@@ -17,13 +17,13 @@ uids:
 
 # Essence of Swarming Toadstool
 
-**Essence of Swarming Toadstool** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Drow Poison](https://bg3.wiki/wiki/Drow_Poison).
+**Essence of Swarming Toadstool** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Drow Poison](../consumables/drow-poison.md).
 
 Cheerfully dancing motes of bioluminescence, reduced to their fundamental matter.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Cheerfully dancing motes of bioluminescence, reduced to their fundamental matter
 
 ## Where to find
 
-- Crafted by combining 3 [Swarming Toadstools](https://bg3.wiki/wiki/Swarming_Toadstool)
+- Crafted by combining 3 [Swarming Toadstools](swarming-toadstool.md)

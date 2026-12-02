@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Haste Spores
 
-**Sublimate of Haste Spores** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions) to create a [Haste Spore Grenade](https://bg3.wiki/wiki/Haste_Spore_Grenade).
+**Sublimate of Haste Spores** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Essence](../../core-rules/alchemy.md) to create a [Haste Spore Grenade](../consumables/haste-spore-grenade.md).
 
 A frenzy of tiny mushroom-shaped clouds fizzle and pop on the surface of this sublimate.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ A frenzy of tiny mushroom-shaped clouds fizzle and pop on the surface of this su
 
 ## Where to find
 
-- Crafted by combining 3 [Hastening Spores](https://bg3.wiki/wiki/Hastening_Spores)
+- Crafted by combining 3 [Hastening Spores](hastening-spores.md)

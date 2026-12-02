@@ -20,15 +20,15 @@ uids:
 
 # Potion of Supreme Healing
 
-> See also: [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing), [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) and [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing)
+> See also: [Potion of Healing](potion-of-healing.md), [Potion of Greater Healing](potion-of-greater-healing.md) and [Potion of Superior Healing](potion-of-superior-healing.md)
 
-Potion of Supreme Healing is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It restores [Hit Points](https://bg3.wiki/wiki/Hit_Points) when consumed.
+Potion of Supreme Healing is a [Consumable](consumables.md) ([Potion](potions.md)). It restores [Hit Points](../../core-rules/hit-points.md) when consumed.
 
 A draught for healing life-threatening injuries.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -37,32 +37,32 @@ A draught for healing life-threatening injuries.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion
-  - Restore 10d4+20 [Hit Points](https://bg3.wiki/wiki/Hit_points)
-  - Remove [Burning](https://bg3.wiki/wiki/Burning)
+  - Restore 10d4+20 [Hit Points](../../core-rules/hit-points.md)
+  - Remove [Burning](../../conditions/burning.md)
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion.
+- [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
   - Creates area: Potion of Supreme Healing
 
 ## Area: Potion of Supreme Healing
 
-**[Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 10d4+20 [Hit Points](https://bg3.wiki/wiki/Hit_points) and stop [Burning](https://bg3.wiki/wiki/Burning_(condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+**[Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 10d4+20 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
 - Obtainable from various merchants (usually not until characters have progressed to level 10+)
   - Examples of merchants typically offering this item include:
-  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-  - [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
-  - [Helsik](https://bg3.wiki/wiki/Helsik) in [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
-  - [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco) in [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Ki-Rin Hair](https://bg3.wiki/wiki/Sublimate_of_Ki-Rin_Hair) (procured from [Ki-Rin Hair](https://bg3.wiki/wiki/Ki-Rin_Hair)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - [Araj Oblodra](../../creatures/araj-oblodra.md) in [Crimson Draughts](../../locations/crimson-draughts.md), [Baldur's Gate](../../locations/baldurs-gate.md)
+  - [Helsik](../../creatures/helsik.md) in [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee), [Baldur's Gate](../../locations/baldurs-gate.md)
+  - [Oliver Tefoco](../../creatures/oliver-tefoco.md) in [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods), [Baldur's Gate](../../locations/baldurs-gate.md)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Ki-Rin Hair](../other/sublimate-of-ki-rin-hair.md) (procured from [Ki-Rin Hair](../other/ki-rin-hair.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes
 
-- Crafting this item can be more expensive than buying it from traders, especially without [Experimental Alchemy](https://bg3.wiki/wiki/Experimental_Alchemy).
+- Crafting this item can be more expensive than buying it from traders, especially without [Experimental Alchemy](../../features/passive/experimental-alchemy.md).

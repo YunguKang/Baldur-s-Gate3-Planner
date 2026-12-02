@@ -17,13 +17,13 @@ uids:
 
 # Essence of Timmask Spores
 
-**Essence of Timmask Spores** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create a [Fungal Bamboozler](https://bg3.wiki/wiki/Fungal_Bamboozler).
+**Essence of Timmask Spores** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create a [Fungal Bamboozler](../consumables/fungal-bamboozler.md).
 
-The chaotic fugue of [Timmask](https://forgottenrealms.fandom.com/wiki/Timmask)-induced confusion is in many ways the exact opposite of [Myconid](https://bg3.wiki/wiki/Myconid) meditation, which is calm, spiritual, and does not involve even a little bit of puzzled drooling.
+The chaotic fugue of [Timmask](https://forgottenrealms.fandom.com/wiki/Timmask)-induced confusion is in many ways the exact opposite of [Myconid](../../races/myconid.md) meditation, which is calm, spiritual, and does not involve even a little bit of puzzled drooling.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The chaotic fugue of [Timmask](https://forgottenrealms.fandom.com/wiki/Timmask)-
 
 ## Where to find
 
-- Crafted by combining 3 [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(ingredient))
+- Crafted by combining 3 [Timmask Spores](timmask-spores-ingredient.md)

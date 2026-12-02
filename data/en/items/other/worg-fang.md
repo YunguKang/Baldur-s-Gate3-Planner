@@ -17,7 +17,7 @@ uids:
 
 # Worg Fang
 
-**Worg Fang** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Worg Fang](https://bg3.wiki/wiki/Ashes_of_Worg_Fang), which is used to make [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust).
+**Worg Fang** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Worg Fang](ashes-of-worg-fang.md), which is used to make [Elixir of Bloodlust](../consumables/elixir-of-bloodlust.md).
 
 This fang stinks of rotting flesh and death - the remnants of this [worg's](https://forgottenrealms.fandom.com/wiki/Worg) many hunts.
 
@@ -31,6 +31,6 @@ This fang stinks of rotting flesh and death - the remnants of this [worg's](http
 
 ## Where to find
 
-- Carried by [Worgs](https://bg3.wiki/wiki/Worg)
-- Sold by certain traders, such as [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- Always restocked by [Olak](https://bg3.wiki/wiki/Olak), [Puce](https://bg3.wiki/wiki/Puce), [Rindle](https://bg3.wiki/wiki/Rindle), and [Bal](https://bg3.wiki/wiki/Bal) who are guarding the entrance to the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+- Carried by [Worgs](../../creatures/worg.md)
+- Sold by certain traders, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Always restocked by [Olak](https://bg3.wiki/wiki/Olak), [Puce](https://bg3.wiki/wiki/Puce), [Rindle](https://bg3.wiki/wiki/Rindle), and [Bal](https://bg3.wiki/wiki/Bal) who are guarding the entrance to the [Goblin Camp](../../locations/goblin-camp.md)

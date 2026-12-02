@@ -17,7 +17,7 @@ uids:
 
 # Hyena Ear
 
-**Hyena Ear** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Hyena Ear](https://bg3.wiki/wiki/Ashes_of_Hyena_Ear), which can be used to make a [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed).
+**Hyena Ear** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Hyena Ear](ashes-of-hyena-ear.md), which can be used to make a [Potion of Speed](../consumables/potion-of-speed.md).
 
 Soft, patchy and ragged, the ears are one of the most appealing parts of a [hyena's](https://forgottenrealms.fandom.com/wiki/Hyena) corpse.
 
@@ -32,5 +32,5 @@ Soft, patchy and ragged, the ears are one of the most appealing parts of a [hyen
 ## Where to find
 
 - In alchemy labs
-- Carried by [hyenas](https://bg3.wiki/wiki/Hyena_(creature)) and [gnolls](https://bg3.wiki/wiki/Gnoll)
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Carried by [hyenas](https://bg3.wiki/wiki/Hyena_(creature)) and [gnolls](../../races/gnoll.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

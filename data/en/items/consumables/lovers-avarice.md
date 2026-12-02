@@ -17,13 +17,13 @@ uids:
 
 # Lover's Avarice
 
-**Lover's Avarice** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Lover's Avarice** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 A rotten pungency undercuts this potion's otherwise pleasant aroma of roses and honey.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,21 +32,21 @@ A rotten pungency undercuts this potion's otherwise pleasant aroma of roses and 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Consume the potion to inflict [Lover's Avarice](https://bg3.wiki/wiki/Lover%27s_Avarice_(condition)).
+[Bonus Action](../../core-rules/resources.md) Consume the potion to inflict [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition)).
 
 ## Condition: Lover's Avarice
 
-**[Lover's Avarice](https://bg3.wiki/wiki/Lover%27s_Avarice_(condition))**
+**[Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Wisdom](https://bg3.wiki/wiki/Wisdom) is indefinitely reduced by 1.
+- [Wisdom](../../core-rules/abilities/wisdom.md) is indefinitely reduced by 1.
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop[*verify*]
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop[*verify*]
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
-- Throwing the potion at an enemy does not inflict [Lover's Avarice](https://bg3.wiki/wiki/Lover%27s_Avarice_(condition)).
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
+- Throwing the potion at an enemy does not inflict [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition)).

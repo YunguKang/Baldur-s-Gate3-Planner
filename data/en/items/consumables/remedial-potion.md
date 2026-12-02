@@ -19,13 +19,13 @@ uids:
 
 # Remedial Potion
 
-Remedial Potion is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+Remedial Potion is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 A coveted restorative for the adventurer on their last legs.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -34,23 +34,23 @@ A coveted restorative for the adventurer on their last legs.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to cure [Blinded](https://bg3.wiki/wiki/Blinded), [Silenced](https://bg3.wiki/wiki/Silenced), [Paralysed](https://bg3.wiki/wiki/Paralysed), and [Poisoned](https://bg3.wiki/wiki/Poisoned) conditions from yourself
+- Consume the potion to cure [Blinded](../../conditions/blinded.md), [Silenced](../../conditions/silenced.md), [Paralysed](../../conditions/paralysed.md), and [Poisoned](../../conditions/poisoned.md) conditions from yourself
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to cure [Blinded](https://bg3.wiki/wiki/Blinded), [Silenced](https://bg3.wiki/wiki/Silenced), [Paralysed](https://bg3.wiki/wiki/Paralysed), and [Poisoned](https://bg3.wiki/wiki/Poisoned) conditions from all creatures in a small radius
+- [Throw](../../features/actions/throw.md) the potion to cure [Blinded](../../conditions/blinded.md), [Silenced](../../conditions/silenced.md), [Paralysed](../../conditions/paralysed.md), and [Poisoned](../../conditions/poisoned.md) conditions from all creatures in a small radius
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
 
 ## Where to find
 
 - Sold by various merchants throughout the game
-  - An example of a merchant selling this item is [Lady Esther](https://bg3.wiki/wiki/Esther)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Xorn Scales](https://bg3.wiki/wiki/Salts_of_Xorn_Scales) (procured from [Xorn Scales](https://bg3.wiki/wiki/Xorn_Scales)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - An example of a merchant selling this item is [Lady Esther](../../creatures/esther.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Xorn Scales](../other/salts-of-xorn-scales.md) (procured from [Xorn Scales](../other/xorn-scales.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 
 - If the affected creature is in an area which causes one of the relevant conditions, the condition will be removed but then immediately re-applied, even in turn-based mode.
-- This potion removes any condition within the [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)), [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) status groups as well as [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)).
+- This potion removes any condition within the [Blinded](../../conditions/technical/blinded-status-group.md), [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Paralyzed](../../conditions/technical/paralyzed-status-group.md) status groups as well as [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)).

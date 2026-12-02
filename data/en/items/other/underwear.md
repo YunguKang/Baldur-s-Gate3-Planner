@@ -15,7 +15,7 @@ wiki_categories:
 
 # Underwear
 
-**Underwear** is a common pair of [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Underwear** is a common pair of [Underwear](../../equipment/other/camp-clothing.md).
 
 ## Properties
 
@@ -30,5 +30,5 @@ wiki_categories:
 
 ## Notes
 
-- The appearance of the underwear differs depending on the character's [race](https://bg3.wiki/wiki/Race).
+- The appearance of the underwear differs depending on the character's [race](../../races/races.md).
 - Underwear cannot be looted regularly. A party member must pick up a character's corpse to loot its underwear.

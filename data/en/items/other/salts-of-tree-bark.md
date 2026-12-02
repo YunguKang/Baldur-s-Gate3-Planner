@@ -17,13 +17,13 @@ uids:
 
 # Salts of Tree Bark
 
-**Salts of Tree Bark** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extraction) to create [Elixir of Barkskin](https://bg3.wiki/wiki/Elixir_of_Barkskin).
+**Salts of Tree Bark** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Elixir of Barkskin](../consumables/elixir-of-barkskin.md).
 
-Unlike malignant [blights](https://bg3.wiki/wiki/Blight_(race)), [wood woads](https://bg3.wiki/wiki/Wood_Woad) are created to fulfil a specific purpose. Considering the brutality of the ceremony by which they are made, the derived elixir will doubtless make one hardy and staunch as bark.
+Unlike malignant [blights](../../creatures/blight-race.md), [wood woads](../../creatures/wood-woad.md) are created to fulfil a specific purpose. Considering the brutality of the ceremony by which they are made, the derived elixir will doubtless make one hardy and staunch as bark.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Unlike malignant [blights](https://bg3.wiki/wiki/Blight_(race)), [wood woads](ht
 
 ## Where to find
 
-- Crafted by combining 3 [Wood Bark](https://bg3.wiki/wiki/Wood_Bark)
+- Crafted by combining 3 [Wood Bark](wood-bark.md)

@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Hyena Ear
 
-**Ashes of Hyena Ear** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed).
+**Ashes of Hyena Ear** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Potion of Speed](../consumables/potion-of-speed.md).
 
 Molten earwax clings to the ashes, turning the whole into a sticky goo.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Molten earwax clings to the ashes, turning the whole into a sticky goo.
 
 ## Where to find
 
-- Crafted by combining 3 [Hyena Ears](https://bg3.wiki/wiki/Hyena_Ear)
+- Crafted by combining 3 [Hyena Ears](hyena-ear.md)

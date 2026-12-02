@@ -20,15 +20,15 @@ uids:
 
 # Potion of Superior Healing
 
-> See also: [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing), [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) and [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing)
+> See also: [Potion of Healing](potion-of-healing.md), [Potion of Greater Healing](potion-of-greater-healing.md) and [Potion of Supreme Healing](potion-of-supreme-healing.md)
 
-**Potion of Superior Healing** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It restores [Hit Points](https://bg3.wiki/wiki/Hit_Points) when consumed.
+**Potion of Superior Healing** is a [Consumable](consumables.md) ([Potion](potions.md)). It restores [Hit Points](../../core-rules/hit-points.md) when consumed.
 
 A draught for curing serious injuries.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -37,25 +37,25 @@ A draught for curing serious injuries.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion
-  - Restore 8d4+8 [Hit Points](https://bg3.wiki/wiki/Hit_points)
-  - Remove [Burning](https://bg3.wiki/wiki/Burning)
+  - Restore 8d4+8 [Hit Points](../../core-rules/hit-points.md)
+  - Remove [Burning](../../conditions/burning.md)
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion.
+- [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
   - Creates area: Potion of Superior Healing
 
 ## Area: Potion of Superior Healing
 
-**[Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 8d4+8 [Hit Points](https://bg3.wiki/wiki/Hit_points) and stop [Burning](https://bg3.wiki/wiki/Burning_(condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+**[Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 8d4+8 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
 - Obtainable from various merchants, enemies, and locations throughout the game (will be included randomly at vendors starting at level 8)
-  - Examples of merchants typically offering this item include [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Musk Creeper](https://bg3.wiki/wiki/Salts_of_Musk_Creeper) (procured from [Yellow Musk Creeper Petals](https://bg3.wiki/wiki/Yellow_Musk_Creeper_Petals)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - Examples of merchants typically offering this item include [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](../../locations/creche-yllek.md)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Musk Creeper](../other/salts-of-musk-creeper.md) (procured from [Yellow Musk Creeper Petals](../other/yellow-musk-creeper-petals.md)) and any [Suspension](../../core-rules/alchemy.md)
 - Under most circumstances, purchasing the ingredients will be substantially more expensive than purchasing the potion directly from a merchant

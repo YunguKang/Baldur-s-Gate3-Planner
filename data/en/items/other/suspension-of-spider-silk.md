@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Spider Silk
 
-**Suspension of Spider Silk** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create a [Web Grenade](https://bg3.wiki/wiki/Web_Grenade).
+**Suspension of Spider Silk** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create a [Web Grenade](../consumables/web-grenade.md).
 
-Once, there were songs of [Ettercap (creature)s](https://bg3.wiki/wiki/Ettercap_(creature)) and [spiders](https://bg3.wiki/wiki/Spider) that warded children away from dangerous woods - but songs are forgotten, children wander, and when the silken threads turn out to be stickier than first presumed, their small noises of surprise are abruptly silenced.
+Once, there were songs of [Ettercap (creature)s](https://bg3.wiki/wiki/Ettercap_(creature)) and [spiders](../../races/spider.md) that warded children away from dangerous woods - but songs are forgotten, children wander, and when the silken threads turn out to be stickier than first presumed, their small noises of surprise are abruptly silenced.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,7 +32,7 @@ Once, there were songs of [Ettercap (creature)s](https://bg3.wiki/wiki/Ettercap_
 
 ## Where to find
 
-- Crafted by combining 3 [Silk Glands](https://bg3.wiki/wiki/Silk_Gland)
+- Crafted by combining 3 [Silk Glands](silk-gland.md)
 
 ## Notes
 

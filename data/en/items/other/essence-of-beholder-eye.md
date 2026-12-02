@@ -17,13 +17,13 @@ uids:
 
 # Essence of Beholder Eye
 
-**Essence of Beholder Eye** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation).
+**Essence of Beholder Eye** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Supreme Elixir of Arcane Cultivation](../consumables/supreme-elixir-of-arcane-cultivation.md).
 
 This vivid resin gleams with the promise of power.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ This vivid resin gleams with the promise of power.
 
 ## Where to find
 
-- Crafted by combining 3 [Beholder Irises](https://bg3.wiki/wiki/Beholder_Iris)
+- Crafted by combining 3 [Beholder Irises](beholder-iris.md)

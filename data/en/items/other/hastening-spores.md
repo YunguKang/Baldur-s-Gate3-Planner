@@ -17,7 +17,7 @@ uids:
 
 # Hastening Spores
 
-**Hastening Spores** are an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Haste Spores](https://bg3.wiki/wiki/Sublimate_of_Haste_Spores), which is used to make a [Haste Spore Grenade](https://bg3.wiki/wiki/Haste_Spore_Grenade).
+**Hastening Spores** are an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Haste Spores](sublimate-of-haste-spores.md), which is used to make a [Haste Spore Grenade](../consumables/haste-spore-grenade.md).
 
 These spores sprint about in lively cyclic patterns, tiny runners on a fungal track.
 
@@ -33,7 +33,7 @@ These spores sprint about in lively cyclic patterns, tiny runners on a fungal tr
 
 Sold by:
 
-- [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) and [Blurg](https://bg3.wiki/wiki/Blurg) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark) upon reaching Level 6
-- [Horst](https://bg3.wiki/wiki/Horst) at [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) and [Thrumbo](https://bg3.wiki/wiki/Thrumbo) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) upon reaching Level 6
+- [Horst](../../creatures/horst.md) at [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+- [Mystic Carrion](../../creatures/mystic-carrion.md) and [Thrumbo](https://bg3.wiki/wiki/Thrumbo) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) in the [Lower City](../../locations/lower-city.md)
 - [Sticky Dondo](https://bg3.wiki/wiki/Sticky_Dondo) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Undercity](https://bg3.wiki/wiki/Undercity)

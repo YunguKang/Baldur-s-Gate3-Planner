@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Hill Giant Strength
 
-Elixir of Hill Giant Strength is an uncommon [elixir](https://bg3.wiki/wiki/Elixir). It increases [Strength](https://bg3.wiki/wiki/Strength) when consumed.
+Elixir of Hill Giant Strength is an uncommon [elixir](elixirs.md). It increases [Strength](../../core-rules/abilities/strength.md) when consumed.
 
 A sliver of a hill giant's fingernail is suspended in this potion, and the foul stench renders it unpleasant to swallow.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -34,14 +34,14 @@ A sliver of a hill giant's fingernail is suspended in this potion, and the foul 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to increase your [Strength](https://bg3.wiki/wiki/Strength) to 21.
+- Consume the elixir to increase your [Strength](../../core-rules/abilities/strength.md) to 21.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the elixir to increase the [Strength](https://bg3.wiki/wiki/Strength) of all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the elixir to increase the [Strength](../../core-rules/abilities/strength.md) of all creatures in a small 1 m (3 ft) radius.
   - Replaces effects of other elixirs when applied this way as well.
   - The effect lasts only 10 turns when applied this way.
 
@@ -49,32 +49,32 @@ A sliver of a hill giant's fingernail is suspended in this potion, and the foul 
 
 **[Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Strength](https://bg3.wiki/wiki/Strength) increased to 21.
+- [Strength](../../core-rules/abilities/strength.md) increased to 21.
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) or the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) is unique in that she always sells a stack of 3 per [Long Rest](https://bg3.wiki/wiki/Long_Rest) or level-up
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) (uncommonly, she may sell up to 2 per [Long Rest](https://bg3.wiki/wiki/Long_Rest) or level-up)
-  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) at [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe)
-  - [Esther](https://bg3.wiki/wiki/Esther) at [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
-  - [Mattis](https://bg3.wiki/wiki/Mattis) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco) at [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Hill Giant Fingernails](https://bg3.wiki/wiki/Salts_of_Hill_Giant_Fingernails) (procured from [Hill Giant Finger](https://bg3.wiki/wiki/Hill_Giant_Finger)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [Araj Oblodra](../../creatures/araj-oblodra.md) at [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Druid Grove](../../locations/emerald-grove.md) or the [Riverside Teahouse](../../locations/sunlit-wetlands.md) is unique in that she always sells a stack of 3 per [Long Rest](../../core-rules/resting.md) or level-up
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) (uncommonly, she may sell up to 2 per [Long Rest](../../core-rules/resting.md) or level-up)
+  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) at [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
+  - [Esther](../../creatures/esther.md) at [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+  - [Mattis](https://bg3.wiki/wiki/Mattis) at the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Oliver Tefoco](../../creatures/oliver-tefoco.md) at [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
+  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](../../locations/last-light-inn.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Hill Giant Fingernails](../other/salts-of-hill-giant-fingernails.md) (procured from [Hill Giant Finger](../other/hill-giant-finger.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 - Found in several locations throughout the game, including:
-  - On display at [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) shop in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
-  - On the second floor of the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) at [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) at X: -13 Y: 55
+  - On display at [Auntie Ethel's](../../creatures/auntie-ethel.md) shop in the [Druid Grove](../../locations/emerald-grove.md)
+  - On the second floor of the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) at [Wyrm's Crossing](../../locations/wyrms-crossing.md) at X: -13 Y: 55
 
 ## Notes
 
 - Its effects do not stack with other elixirs. Consuming another elixir overwrites this effect.
 - If higher, this elixir does not lower a character's strength.
-- The alchemy recipe for this potion can be learned by manually extracting 3 [Hill Giant Fingers](https://bg3.wiki/wiki/Hill_Giant_Finger).
-- As the 21 strength provided by this elixir lasts until long rest, it is arguably one of the more useful in the game for fighter types until the [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength) becomes available. Upon acquiring sufficient quantities of this elixir, characters can be safely respecced with 8 Strength and have ability score points and feats which might be used on strength allocated elsewhere. For example:
-  - Stat points may be reallocated to [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), or [Intelligence](https://bg3.wiki/wiki/Intelligence)
-  - [Ability score improvement](https://bg3.wiki/wiki/Feats#Ability_Improvement) feats may instead be used on [Alert](https://bg3.wiki/wiki/Alert_(feat)), [Lucky](https://bg3.wiki/wiki/Lucky_(feat)) or [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler_(feat))
+- The alchemy recipe for this potion can be learned by manually extracting 3 [Hill Giant Fingers](../other/hill-giant-finger.md).
+- As the 21 strength provided by this elixir lasts until long rest, it is arguably one of the more useful in the game for fighter types until the [Elixir of Cloud Giant Strength](elixir-of-cloud-giant-strength.md) becomes available. Upon acquiring sufficient quantities of this elixir, characters can be safely respecced with 8 Strength and have ability score points and feats which might be used on strength allocated elsewhere. For example:
+  - Stat points may be reallocated to [Dexterity](../../core-rules/abilities/dexterity.md), [Constitution](../../core-rules/abilities/constitution.md), or [Intelligence](../../core-rules/abilities/intelligence.md)
+  - [Ability score improvement](../../feats/feats.md) feats may instead be used on [Alert](../../feats/feats.md), [Lucky](https://bg3.wiki/wiki/Lucky_(feat)) or [Tavern Brawler](../../feats/feats.md)

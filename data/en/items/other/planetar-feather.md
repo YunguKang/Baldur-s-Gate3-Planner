@@ -16,7 +16,7 @@ uids:
 
 # Planetar Feather
 
-**Planetar Feather** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract [Essence of Planetar Feather](https://bg3.wiki/wiki/Essence_of_Planetar_Feather), which is used to make [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber).
+**Planetar Feather** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract [Essence of Planetar Feather](essence-of-planetar-feather.md), which is used to make [Potion of Angelic Slumber](../consumables/potion-of-angelic-slumber.md).
 
 This ivory quill could be mistaken for a plain eagle feather, if not for the power pulsating off it in waves.
 

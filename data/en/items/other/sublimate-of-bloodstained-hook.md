@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Bloodstained Hook
 
-**Sublimate of Bloodstained Hook** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance).
+**Sublimate of Bloodstained Hook** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Elixir of Vigilance](../consumables/elixir-of-vigilance.md).
 
 Few Sounds in the vast Underdark are as eerie as the clacking, echoing chatter of Hook Horrors - made even worse by the fact that they are usually a warning of even greater danger to come.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Few Sounds in the vast Underdark are as eerie as the clacking, echoing chatter o
 
 ## Where to find
 
-- Crafted by combining 3 [Hooks](https://bg3.wiki/wiki/Hook)
+- Crafted by combining 3 [Hooks](hook.md)

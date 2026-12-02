@@ -25,15 +25,15 @@ uids:
 
 # Potion of Animal Speaking
 
-> "Animal Speaking" redirects here. For the spell, see [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
+> "Animal Speaking" redirects here. For the spell, see [Speak with Animals](../../spells/level-1/speak-with-animals.md). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
 
-**Potion of Animal Speaking** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Potion of Animal Speaking** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 A heady aroma of hay, musk, and manure greets your nose upon opening the bottle.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -43,23 +43,23 @@ A heady aroma of hay, musk, and manure greets your nose upon opening the bottle.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Grants [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))
+[Bonus Action](../../core-rules/resources.md) Grants [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))
 
 ## Condition: Speak with Animals
 
 **[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts).
+- Can comprehend and communicate with [beasts](../../creatures/beast.md).
 
 ## Where to find
 
 - Sold by various merchants throughout the game, including:
-  - [Arron](https://bg3.wiki/wiki/Arron) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony)
-  - [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
-  - [Volo](https://bg3.wiki/wiki/Volo) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) (first encounter only) or anytime he is in camp
-- On the ground near the Selûnite chest in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest)
-- At the [Campsite](https://bg3.wiki/wiki/Campsite) if the Digital Deluxe Upgrade is installed
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Acorn Truffle](https://bg3.wiki/wiki/Essence_of_Acorn_Truffle) (procured from [Acorn Truffle](https://bg3.wiki/wiki/Acorn_Truffle)) and any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Arron](https://bg3.wiki/wiki/Arron) in the [Druid Grove](../../locations/emerald-grove.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+  - [Volo](../../creatures/volo.md) in the [Druid Grove](../../locations/emerald-grove.md) (first encounter only) or anytime he is in camp
+- On the ground near the Selûnite chest in the [Owlbear Nest](../../locations/owlbear-nest.md)
+- At the [Campsite](../../locations/campsite.md) if the Digital Deluxe Upgrade is installed
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Acorn Truffle](../other/essence-of-acorn-truffle.md) (procured from [Acorn Truffle](../other/acorn-truffle.md)) and any [Salt](../../core-rules/alchemy.md)

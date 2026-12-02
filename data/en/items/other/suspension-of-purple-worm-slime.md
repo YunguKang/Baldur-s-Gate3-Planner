@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Purple Worm Slime
 
-**Suspension of Purple Worm Slime** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin).
+**Suspension of Purple Worm Slime** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Purple Worm Toxin](../consumables/purple-worm-toxin.md).
 
 [Purple Worms](https://forgottenrealms.fandom.com/wiki/Purple_worm) are attracted by sonic vibrations. [Drow](https://forgottenrealms.fandom.com/wiki/Drow) and [duergar](https://forgottenrealms.fandom.com/wiki/duergar) settlements erect special arcane barriers to deter the incursion of these frightful monsters.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ uids:
 
 ## Where to find
 
-Crafted by combining 3 [Purple Worm Gullets](https://bg3.wiki/wiki/Purple_Worm_Gullet)
+Crafted by combining 3 [Purple Worm Gullets](purple-worm-gullet.md)

@@ -18,7 +18,7 @@ uids:
 
 # Dragon Egg Mushroom
 
-A **Dragon Egg Mushroom** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Dragon Egg Mushroom](https://bg3.wiki/wiki/Ashes_of_Dragon_Egg_Mushroom), which are used to make [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance).
+A **Dragon Egg Mushroom** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Dragon Egg Mushroom](ashes-of-dragon-egg-mushroom.md), which are used to make [Elixir of Fire Resistance](../consumables/elixir-of-fire-resistance.md).
 
 It's unclear whether the beautiful patterns on these mushrooms are the result of magic or nature, but the fungus is often sought out by smiths, who mix it into a paste to prevent burns.
 
@@ -33,4 +33,4 @@ It's unclear whether the beautiful patterns on these mushrooms are the result of
 ## Where to find
 
 - Found throughout the game
-- Sold by various [merchants](https://bg3.wiki/wiki/Traders) throughout the game including, [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game including, [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

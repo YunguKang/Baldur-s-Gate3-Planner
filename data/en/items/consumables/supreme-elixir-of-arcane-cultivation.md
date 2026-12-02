@@ -27,7 +27,7 @@ It is said that the glimmer in this elixir is the reflection of light on the Wea
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.1 kg (0.2 lb)
@@ -36,21 +36,21 @@ It is said that the glimmer in this elixir is the reflection of light on the Wea
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Grants [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+[Bonus Action](../../core-rules/resources.md) Grants [Level 4 Spell Slot](../../spells/spells.md)
 
 ## Condition: Supreme Elixir of Arcane Cultivation
 
 **[Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has an additional [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk.
+- Has an additional [Level 4 Spell Slot](../../spells/spells.md). Replaces effects from other elixirs when drunk.
 
 ## Where to find
 
-- Crafted via [alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Beholder Eye](https://bg3.wiki/wiki/Essence_of_Beholder_Eye) (procured from [Beholder Iris](https://bg3.wiki/wiki/Beholder_Iris)) and any [suspension](https://bg3.wiki/wiki/Alchemy#Extractions).
+- Crafted via [alchemy](../../core-rules/alchemy.md) by combining [Essence of Beholder Eye](../other/essence-of-beholder-eye.md) (procured from [Beholder Iris](../other/beholder-iris.md)) and any [suspension](../../core-rules/alchemy.md).
 - Sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 9*; as stock is semi-random, merchants may have anywhere from 0 to 2.
-- Possibly obtained by using [Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention) when choosing "Golden Generosity".
+- Possibly obtained by using [Divine Intervention](../../features/actions/divine-intervention.md) when choosing "Golden Generosity".
 
 ## Notes
 

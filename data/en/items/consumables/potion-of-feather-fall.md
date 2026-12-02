@@ -25,13 +25,13 @@ uids:
 
 # Potion of Feather Fall
 
-**Potion of Feather Fall** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Potion of Feather Fall** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 Tossing this vial from hand to hand, it seems to glide, suspended in motion, before coming to rest gently in your palm.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -41,25 +41,25 @@ Tossing this vial from hand to hand, it seems to glide, suspended in motion, bef
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to grant yourself [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))
+- Consume the potion to grant yourself [Feather Fall](../../conditions/feather-fall-condition.md)
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition)) to all creatures in an area
+- [Throw](../../features/actions/throw.md) the potion to grant [Feather Fall](../../conditions/feather-fall-condition.md) to all creatures in an area
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
 
 ## Condition: Feather Fall
 
-**[Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))**
+**[Feather Fall](../../conditions/feather-fall-condition.md)**
 
 Duration: 10 turns
 
-- Rate of falling is slowed, granting [Immunity](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- Rate of falling is slowed, granting [Immunity](../../core-rules/damage.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## Where to find
 
 - Obtainable from various merchants, enemies, and locations throughout the game
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Autumn Crocus](https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus) (procured from [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus)) and any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Autumn Crocus](../other/sublimate-of-autumn-crocus.md) (procured from [Autumncrocus](../other/autumncrocus.md)) and any [Essence](../../core-rules/alchemy.md)

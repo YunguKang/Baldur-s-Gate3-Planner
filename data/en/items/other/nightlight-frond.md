@@ -18,7 +18,7 @@ uids:
 
 # Nightlight Frond
 
-**Nightlight** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract their [Essence of Nightlight](https://bg3.wiki/wiki/Essence_of_Nightlight), which is used to make a [Hearthlight Bomb](https://bg3.wiki/wiki/Hearthlight_Bomb).
+**Nightlight** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract their [Essence of Nightlight](essence-of-nightlight.md), which is used to make a [Hearthlight Bomb](../consumables/hearthlight-bomb.md).
 
 A mere remnant of a living light source.
 
@@ -32,6 +32,6 @@ A mere remnant of a living light source.
 
 ## Where to find
 
-- Harvested from Nightlight mushrooms in the [Underdark](https://bg3.wiki/wiki/Underdark) with DC 12 [Nature](https://bg3.wiki/wiki/Nature) [Check](https://bg3.wiki/wiki/Ability_check)
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- On a dead [Myconid](https://bg3.wiki/wiki/Myconid) at X: 104 Y: -146
+- Harvested from Nightlight mushrooms in the [Underdark](../../locations/underdark.md) with DC 12 [Nature](../../core-rules/skills/nature.md) [Check](../../core-rules/abilities.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- On a dead [Myconid](../../races/myconid.md) at X: 104 Y: -146

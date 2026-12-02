@@ -26,15 +26,15 @@ uids:
 
 # Potion of Greater Healing
 
-> See also: [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing), [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing) and [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing)
+> See also: [Potion of Healing](potion-of-healing.md), [Potion of Superior Healing](potion-of-superior-healing.md) and [Potion of Supreme Healing](potion-of-supreme-healing.md)
 
-**Potion of Greater Healing** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It restores [Hit Points](https://bg3.wiki/wiki/Hit_Points) when consumed.
+**Potion of Greater Healing** is a [Consumable](consumables.md) ([Potion](potions.md)). It restores [Hit Points](../../core-rules/hit-points.md) when consumed.
 
 A draught for curing moderate injuries.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -44,27 +44,27 @@ A draught for curing moderate injuries.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion
-  - Restore 4d4+4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
-  - Remove [Burning](https://bg3.wiki/wiki/Burning)
+  - Restore 4d4+4 [Hit Points](../../core-rules/hit-points.md)
+  - Remove [Burning](../../conditions/burning.md)
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion.
+- [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
   - Creates area: Potion of Greater Healing
 
 ## Area: Potion of Greater Healing
 
-**[Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 4d4+4 [Hit Points](https://bg3.wiki/wiki/Hit_points) and stop [Burning](https://bg3.wiki/wiki/Burning_(condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+**[Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 4d4+4 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
-- Obtainable from various [merchants](https://bg3.wiki/wiki/Trader), enemies, and locations throughout the game (usually not at lowest character levels)
-  - An example of a merchant selling this item is [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Ashes of Balsam](https://bg3.wiki/wiki/Ashes_of_Balsam) (procured from [Balsam](https://bg3.wiki/wiki/Balsam)) and any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Obtainable from various [merchants](../../core-rules/traders.md), enemies, and locations throughout the game (usually not at lowest character levels)
+  - An example of a merchant selling this item is [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Balsam](../other/ashes-of-balsam.md) (procured from [Balsam](../other/balsam.md)) and any [Salt](../../core-rules/alchemy.md)
 
 ## Notes
 

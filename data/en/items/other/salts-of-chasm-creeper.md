@@ -17,13 +17,13 @@ uids:
 
 # Salts of Chasm Creeper
 
-**Salts of Chasm Creeper** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus).
+**Salts of Chasm Creeper** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Elixir of the Colossus](../consumables/elixir-of-the-colossus.md).
 
 The lonely tenacity of the Chasm Creeper might go some way to explaining its alchemical properties - strength like that could be useful when harnessed.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The lonely tenacity of the Chasm Creeper might go some way to explaining its alc
 
 ## Where to find
 
-- Crafted by combining 3 [Chasm Creepers](https://bg3.wiki/wiki/Chasm_Creeper)
+- Crafted by combining 3 [Chasm Creepers](chasm-creeper.md)

@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Fire Amber
 
-**Ashes of Fire Ember** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire).
+**Ashes of Fire Ember** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Alchemist's Fire](../consumables/alchemists-fire.md).
 
 Crackling, stinging sparks leap from these cinder when you stir them with a finger - but the ashes themselves remain almost unnaturally cold.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Crackling, stinging sparks leap from these cinder when you stir them with a fing
 
 ## Where to find
 
-- Crafted by combining 3 [Fire Ambers](https://bg3.wiki/wiki/Fire_Amber)
+- Crafted by combining 3 [Fire Ambers](fire-amber.md)

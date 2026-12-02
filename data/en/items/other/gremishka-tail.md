@@ -17,7 +17,7 @@ uids:
 
 # Gremishka Tail
 
-**Gremsihka Tail** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract their [Essence of Gremishka Tail](https://bg3.wiki/wiki/Essence_of_Gremishka_Tail), which is used to make [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil).
+**Gremsihka Tail** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract their [Essence of Gremishka Tail](essence-of-gremishka-tail.md), which is used to make [Wizardsbane Oil](../consumables/wizardsbane-oil.md).
 
 When a feckless spellcaster attempts to create life and bungles it, the result is a [gremishka](https://forgottenrealms.fandom.com/wiki/Gremishka). Spiteful and malformed, gremishkas hold a particular loathing for practitioners of the arcane arts, a dark reflection of typical parental love.
 
@@ -32,4 +32,4 @@ When a feckless spellcaster attempts to create life and bungles it, the result i
 ## Where to find
 
 - Carried by [Gremishka (creature)](https://bg3.wiki/wiki/Gremishka_(creature))
-- Sold by [merchants](https://bg3.wiki/wiki/Traders) later in the game
+- Sold by [merchants](../../core-rules/traders.md) later in the game

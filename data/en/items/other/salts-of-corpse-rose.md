@@ -17,13 +17,13 @@ uids:
 
 # Salts of Corpse Rose
 
-**Salts of Corpse Rose** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald%27s_Brewed-Up_Bellyglummer).
+**Salts of Corpse Rose** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Thisobald's Brewed-Up Bellyglummer](../consumables/thisobalds-brewed-up-bellyglummer.md).
 
 Once plucked from the chest cavity of a recent corpse, this flower was dried and mixed with rare salts to enhance its alchemical properties.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Once plucked from the chest cavity of a recent corpse, this flower was dried and
 
 ## Where to find
 
-- Crafted by combining 3 [Corpse Roses](https://bg3.wiki/wiki/Corpse_Rose)
+- Crafted by combining 3 [Corpse Roses](corpse-rose.md)

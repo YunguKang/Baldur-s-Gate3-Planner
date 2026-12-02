@@ -17,7 +17,7 @@ uids:
 
 # Xorn Scales
 
-**Xorn Scales** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into Salts. Used to make [Remedial Potion](https://bg3.wiki/wiki/Remedial_Potion).
+**Xorn Scales** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into Salts. Used to make [Remedial Potion](../consumables/remedial-potion.md).
 
 Though consisting mostly of plain rock, these thick scales have a crystalline shine no stone on the Material Plane possesses.
 
@@ -31,4 +31,4 @@ Though consisting mostly of plain rock, these thick scales have a crystalline sh
 
 ## Where to find
 
-- Various [merchants](https://bg3.wiki/wiki/Trader)
+- Various [merchants](../../core-rules/traders.md)

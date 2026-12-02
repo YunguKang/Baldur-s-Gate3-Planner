@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Worg Fang
 
-**Ashes of Worg Fang** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust).
+**Ashes of Worg Fang** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Elixir of Bloodlust](../consumables/elixir-of-bloodlust.md).
 
 [Worgs](https://forgottenrealms.fandom.com/wiki/Worg), unlike phoenixes, do not rise from the ashes - but their savagery does.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ uids:
 
 ## Where to find
 
-- Crafted by combining 3 [Worg Fangs](https://bg3.wiki/wiki/Worg_Fang)
+- Crafted by combining 3 [Worg Fangs](worg-fang.md)

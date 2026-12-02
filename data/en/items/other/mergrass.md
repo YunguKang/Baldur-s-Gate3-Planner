@@ -17,7 +17,7 @@ uids:
 
 # Mergrass
 
-**Mergrass** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Mergrass](https://bg3.wiki/wiki/Suspension_of_Mergrass), which is used to make a [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading).
+**Mergrass** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Mergrass](suspension-of-mergrass.md), which is used to make a [Potion of Mind Reading](../consumables/potion-of-mind-reading.md).
 
 This tough, inflexible reed grows in waterside clusters and makes for a fine building material.
 
@@ -31,5 +31,5 @@ This tough, inflexible reed grows in waterside clusters and makes for a fine bui
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- On the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- On the [Ravaged Beach](../../locations/ravaged-beach.md)

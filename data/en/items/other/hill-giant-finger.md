@@ -17,7 +17,7 @@ uids:
 
 # Hill Giant Finger
 
-**Hill Giant Finger** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Hill Giant Fingernails](https://bg3.wiki/wiki/Salts_of_Hill_Giant_Fingernails), which is used to make [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength).
+**Hill Giant Finger** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Hill Giant Fingernails](salts-of-hill-giant-fingernails.md), which is used to make [Elixir of Hill Giant Strength](../consumables/elixir-of-hill-giant-strength.md).
 
 Thanks to the finger's vast size, each spot of fungus, mud, and flesh stuck beneath its fingernail is agonisingly clear.
 
@@ -31,4 +31,4 @@ Thanks to the finger's vast size, each spot of fungus, mud, and flesh stuck bene
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Trader) throughout the game, including (but not limited to) [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) and [Blurg](https://bg3.wiki/wiki/Blurg) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, including (but not limited to) [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

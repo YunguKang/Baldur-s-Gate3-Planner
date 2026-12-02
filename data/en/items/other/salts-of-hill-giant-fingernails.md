@@ -17,13 +17,13 @@ uids:
 
 # Salts of Hill Giant Fingernails
 
-**Salts of Hill Giant Fingernails** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength).
+**Salts of Hill Giant Fingernails** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Elixir of Hill Giant Strength](../consumables/elixir-of-hill-giant-strength.md).
 
 These salts have a surprisingly vast colour palette - the yellows of fungus, greens of moss, and blacks and browns of old blood.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ These salts have a surprisingly vast colour palette - the yellows of fungus, gre
 
 ## Where to find
 
-- Crafted by combining 3 [Hill Giant Fingers](https://bg3.wiki/wiki/Hill_Giant_Finger)
+- Crafted by combining 3 [Hill Giant Fingers](hill-giant-finger.md)

@@ -21,7 +21,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Unicorn Horn** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Three are needed to extract [Essence of Unicorn Horn](https://bg3.wiki/wiki/Essence_of_Unicorn_Horn), which is used to make [Potion of Angelic Reprieve](https://bg3.wiki/wiki/Potion_of_Angelic_Reprieve).
+**Unicorn Horn** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Three are needed to extract [Essence of Unicorn Horn](essence-of-unicorn-horn.md), which is used to make [Potion of Angelic Reprieve](../consumables/potion-of-angelic-reprieve.md).
 
 The unicorn's blood is dried to the ivory base, defiling the holy magic of the beast's horn.
 
@@ -36,4 +36,4 @@ The unicorn's blood is dried to the ivory base, defiling the holy magic of the b
 
 ### Effect
 
-Using [Alchemy](https://bg3.wiki/wiki/Alchemy) to combine three of these to extract [Essence of Unicorn Horn](https://bg3.wiki/wiki/Essence_of_Unicorn_Horn)
+Using [Alchemy](../../core-rules/alchemy.md) to combine three of these to extract [Essence of Unicorn Horn](essence-of-unicorn-horn.md)

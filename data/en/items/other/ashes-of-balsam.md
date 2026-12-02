@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Balsam
 
-**Ashes of Balsam** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing).
+**Ashes of Balsam** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Potion of Greater Healing](../consumables/potion-of-greater-healing.md).
 
 These partially burned [balsam](https://forgottenrealms.fandom.com/wiki/balsam) leaves exude a smoky, sweet fragrance.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ These partially burned [balsam](https://forgottenrealms.fandom.com/wiki/balsam) 
 
 ## Where to find
 
-- Crafted by combining 3 [Balsam](https://bg3.wiki/wiki/Balsam)
+- Crafted by combining 3 [Balsam](balsam.md)

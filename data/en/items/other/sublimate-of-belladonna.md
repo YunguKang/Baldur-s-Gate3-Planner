@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Belladonna
 
-**Sublimate of Belladonna** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus).
+**Sublimate of Belladonna** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Elixir of Peerless Focus](../consumables/elixir-of-peerless-focus.md).
 
 In this transmogrified state, [Belladonna](https://forgottenrealms.fandom.com/wiki/Belladonna) loses its toxic properties, gaining instead an engrossing, perception-enhancing characteristic.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ In this transmogrified state, [Belladonna](https://forgottenrealms.fandom.com/wi
 
 ## Where to find
 
-- Crafted by combining 3 [Belladonna](https://bg3.wiki/wiki/Belladonna)
+- Crafted by combining 3 [Belladonna](belladonna.md)

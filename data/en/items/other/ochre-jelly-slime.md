@@ -20,7 +20,7 @@ uids:
 
 > Not to be confused with [Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb)
 
-**Ochre Jelly Slime** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy) and a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)). It can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
+**Ochre Jelly Slime** is an [Alchemical Ingredient](../../core-rules/alchemy.md) and a [Consumable](../consumables/consumables.md) ([Grenade](../consumables/grenades.md)). It can be [thrown](../../features/actions/throw.md) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
 
 Undulations throb through this ooze, giving it the look of a larval sack imbued with hideous animation.
 
@@ -35,7 +35,7 @@ Undulations throb through this ooze, giving it the look of a larval sack imbued 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a slime-covered bulb that explodes on impact
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a slime-covered bulb that explodes on impact
 
 ## When thrown
 
@@ -46,9 +46,9 @@ Undulations throb through this ooze, giving it the look of a larval sack imbued 
 
 ## Where to find
 
-- Carried by [Ochre Jellies](https://bg3.wiki/wiki/Ochre_Jelly)
-- Sold by some [merchants](https://bg3.wiki/wiki/Trader) later in the game
+- Carried by [Ochre Jellies](../../creatures/ochre-jelly.md)
+- Sold by some [merchants](../../core-rules/traders.md) later in the game
 
 ## Notes
 
-- Combine 3 of these to create a [Suspension of Ochre Jelly](https://bg3.wiki/wiki/Suspension_of_Ochre_Jelly), which is used to make [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement).
+- Combine 3 of these to create a [Suspension of Ochre Jelly](suspension-of-ochre-jelly.md), which is used to make [Elixir of Guileful Movement](../consumables/elixir-of-guileful-movement.md).

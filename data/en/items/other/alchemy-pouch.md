@@ -23,7 +23,7 @@ A patina of puce alchemical matter coats this pouch - hopefully not the former o
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -32,7 +32,7 @@ A patina of puce alchemical matter coats this pouch - hopefully not the former o
 ## Where to find
 
 - Starting equipment for player characters
-- In the inventory of characters recruited as [companions](https://bg3.wiki/wiki/Companions)
+- In the inventory of characters recruited as [companions](../../characters/companions.md)
 - Next to the Wooden Chest in the storage room of [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at X: -13 Y: 155
 
 ## Notes

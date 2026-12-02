@@ -18,7 +18,7 @@ uids:
 
 # Acorn Truffle
 
-**Acorn Truffle** is an [alchemical ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to extract their [Essence of Acorn Truffle](https://bg3.wiki/wiki/Essence_of_Acorn_Truffle), which is used to make [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking).
+**Acorn Truffle** is an [alchemical ingredient](../../core-rules/alchemy.md). Combine 3 of these to extract their [Essence of Acorn Truffle](essence-of-acorn-truffle.md), which is used to make [Potion of Animal Speaking](../consumables/potion-of-animal-speaking.md).
 
 A favourite food of many forest animals, this hardy truffle is prized by druids and rangers.
 
@@ -32,5 +32,5 @@ A favourite food of many forest animals, this hardy truffle is prized by druids 
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- In (some) barrels in the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) in Act 1
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- In (some) barrels in the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) in Act 1

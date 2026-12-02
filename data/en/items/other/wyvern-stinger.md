@@ -17,7 +17,7 @@ uids:
 
 # Wyvern Stinger
 
-**Wyvern Stinger** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to calcinate them into [Ashes of Wyvern Stinger](https://bg3.wiki/wiki/Ashes_of_Wyvern_Stinger), which is used to make [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin).
+**Wyvern Stinger** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to calcinate them into [Ashes of Wyvern Stinger](ashes-of-wyvern-stinger.md), which is used to make [Wyvern Toxin](../consumables/wyvern-toxin.md).
 
 Strings of dry gristly sinew cling to the attenuated stump of this stinger.
 

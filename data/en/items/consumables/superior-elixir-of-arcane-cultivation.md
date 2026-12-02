@@ -27,7 +27,7 @@ Even through the thick glass, the arcane energy contained within this bottle mak
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -36,17 +36,17 @@ Even through the thick glass, the arcane energy contained within this bottle mak
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Grants [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+[Bonus Action](../../core-rules/resources.md) Grants [Level 3 Spell Slot](../../spells/spells.md)
 
 ## Condition: Superior Elixir of Arcane Cultivation
 
 **[Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has an additional [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk.
+- Has an additional [Level 3 Spell Slot](../../spells/spells.md). Replaces effects from other elixirs when drunk.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Solution of Night Orchid](https://bg3.wiki/wiki/Solution_of_Night_Orchid) (procured from [Night Orchid](https://bg3.wiki/wiki/Night_Orchid)) and any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Solution of Night Orchid](../other/solution-of-night-orchid.md) (procured from [Night Orchid](../other/night-orchid.md)) and any [Vitriol](../../core-rules/alchemy.md)
 - Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.

@@ -19,13 +19,13 @@ uids:
 
 # Oil of Diminution
 
-Oil of Diminution is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns.
+Oil of Diminution is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns.
 
 Gazing through the glass bottle, everything seems shrunken and contracted - almost gaunt.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -34,7 +34,7 @@ Gazing through the glass bottle, everything seems shrunken and contracted - almo
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Coat your active weapon in Oil of Diminution, giving it a -1 Weapon Enchantment.
+[Bonus Action](../../core-rules/resources.md) Coat your active weapon in Oil of Diminution, giving it a -1 Weapon Enchantment.
 
 ## Condition: Coated in Oil of Diminution
 
@@ -42,7 +42,7 @@ Gazing through the glass bottle, everything seems shrunken and contracted - almo
 
 Duration: 10 turns
 
-- Targets must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 11 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_check) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), as well as a -1d4 penalty to damage on melee attacks for 2 turns.
+- Targets must succeed a [DC](../../core-rules/dice-rolls.md) 11 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or receive [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md), as well as a -1d4 penalty to damage on melee attacks for 2 turns.
 
 ## Condition: Reduced
 
@@ -50,16 +50,16 @@ Duration: 10 turns
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
 
-- [Size](https://bg3.wiki/wiki/Size) is reduced.
-- Weapon attacks deal **1d4** less damage, and the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is also reduced by 25%.
+- [Size](../../core-rules/creature-size.md) is reduced.
+- Weapon attacks deal **1d4** less damage, and the affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
+- [Carrying capacity](../../core-rules/carrying-capacity.md) is also reduced by 25%.
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Sylvan Stone](https://bg3.wiki/wiki/Essence_of_Sylvan_Stone) (procured from [Sylvan Stone](https://bg3.wiki/wiki/Sylvan_Stone)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Sylvan Stone](../other/essence-of-sylvan-stone.md) (procured from [Sylvan Stone](../other/sylvan-stone.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 
-- This item *cannot* be [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+- This item *cannot* be [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.

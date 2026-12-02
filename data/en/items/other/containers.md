@@ -132,7 +132,7 @@ Unusual or unique containers.
 
 These are default containers new characters start with and have special properties relating to looting and storage.
 
-- [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch)
+- [Alchemy Pouch](alchemy-pouch.md)
 - [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
 - [Keychain](https://bg3.wiki/wiki/Keychain)
 
@@ -148,6 +148,6 @@ These are objects which resemble containers, but do not function as such.
   - Subdivided into their respective container types and analogues, this player determined there are 12,568 crates, 1,145 chests, and 3,699 barrels. These numbers include containers that only appear under certain circumstances or after certain conditions are met, and even boxes present in areas only visible during cutscenes. While it appears these numbers were carefully obtained, they could potentially be subject to change. For example, if a change is made in a subsequent patch, omissions are found, or the methodology or tools used evolve over time.
   - Of these, 39% (6808) are interactable, and 61% (10604) are decorative and non-interactable.
     - Out of the 10604 decorative boxes, 6% (658) are placed in the world already destroyed.
-    - There being 6808 interactable boxes is somewhat misleading, as this number counts the amount of boxes visually appearing as part of an interactive element, meaning the actual number of interactive elements is lower, only 6021. For example, the Treasure Crates container behind [Ragzlin's throne](https://bg3.wiki/wiki/Shattered_Sanctum#Ragzlin's_throne) within the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) is made up of multiple boxes that are each counted separately as interactable boxes.
-      - 31% (1893) of all interactive box containers (not visual boxes) may contain [Loot](https://bg3.wiki/wiki/Loot), while the remaining 69% (4128) will always be empty. It is possible for a box marked with randomly-generated loot to be empty in a particular playthrough due to Baldur's Gate 3's loot table randomisation. Some boxes are scripted to always have particular loot, while others only contain loot conditionally, depending on specific events or actions.
+    - There being 6808 interactable boxes is somewhat misleading, as this number counts the amount of boxes visually appearing as part of an interactive element, meaning the actual number of interactive elements is lower, only 6021. For example, the Treasure Crates container behind [Ragzlin's throne](../../locations/shattered-sanctum.md) within the [Shattered Sanctum](../../locations/shattered-sanctum.md) is made up of multiple boxes that are each counted separately as interactable boxes.
+      - 31% (1893) of all interactive box containers (not visual boxes) may contain [Loot](../items.md), while the remaining 69% (4128) will always be empty. It is possible for a box marked with randomly-generated loot to be empty in a particular playthrough due to Baldur's Gate 3's loot table randomisation. Some boxes are scripted to always have particular loot, while others only contain loot conditionally, depending on specific events or actions.
       - 64% (561) of chests, 29% (556) of barrels, and 24% (776) of crates have the potential to contain loot.

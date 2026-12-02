@@ -17,7 +17,7 @@ uids:
 
 # Mud Mephit Wing
 
-**Mud Mephit Wing** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Muddy Goo](https://bg3.wiki/wiki/Suspension_of_Muddy_Goo), which is used to make [Elixir of Poison Resistance](https://bg3.wiki/wiki/Elixir_of_Poison_Resistance).
+**Mud Mephit Wing** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Muddy Goo](suspension-of-muddy-goo.md), which is used to make [Elixir of Poison Resistance](../consumables/elixir-of-poison-resistance.md).
 
 Formed out of soft clay and mud, this wing is already starting to fall apart.
 
@@ -31,8 +31,8 @@ Formed out of soft clay and mud, this wing is already starting to fall apart.
 
 ## Where to find
 
-- Sold by various merchants throughout the game, including [Blurg](https://bg3.wiki/wiki/Blurg) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- Dropped by [Mud Mephits](https://bg3.wiki/wiki/Mud_Mephit)
+- Sold by various merchants throughout the game, including [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Dropped by [Mud Mephits](../../creatures/mud-mephit.md)
 
 ## Notes
 

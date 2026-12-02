@@ -17,7 +17,7 @@ uids:
 
 # Heart-Shaped Rock
 
-**Heart-Shaped Rock** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy) which can be calcinated into [Ashes of Mephit Magma](https://bg3.wiki/wiki/Ashes_of_Mephit_Magma) and combined to create [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion).
+**Heart-Shaped Rock** is an [Alchemical Ingredient](../../core-rules/alchemy.md) which can be calcinated into [Ashes of Mephit Magma](ashes-of-mephit-magma.md) and combined to create [Oil of Combustion](../consumables/oil-of-combustion.md).
 
 Upon death, a magma mephit's cardiac system floods with sulphur, cooling and hardening it into a vulcanised geode aglitter with scarlet stone.
 
@@ -31,5 +31,5 @@ Upon death, a magma mephit's cardiac system floods with sulphur, cooling and har
 
 ## Where to find
 
-- Carried by [Magma Mephits](https://bg3.wiki/wiki/Magma_Mephit)
+- Carried by [Magma Mephits](../../creatures/magma-mephit.md)
 - Carried by the [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))

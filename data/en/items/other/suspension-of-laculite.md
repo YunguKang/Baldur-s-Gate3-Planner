@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Laculite
 
-**Suspension of Laculite** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Greater Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Greater_Elixir_of_Arcane_Cultivation).
+**Suspension of Laculite** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Greater Elixir of Arcane Cultivation](../consumables/greater-elixir-of-arcane-cultivation.md).
 
-Crushed [Laculite](https://forgottenrealms.fandom.com/wiki/Laculite) floats at the bottom of this tincture, infusing the water with the [Underdark's](https://bg3.wiki/wiki/Underdark) mysterious powers.
+Crushed [Laculite](https://forgottenrealms.fandom.com/wiki/Laculite) floats at the bottom of this tincture, infusing the water with the [Underdark's](../../locations/underdark.md) mysterious powers.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Crushed [Laculite](https://forgottenrealms.fandom.com/wiki/Laculite) floats at t
 
 ## Where to find
 
-- Crafted by combining 3 [Laculites](https://bg3.wiki/wiki/Laculite)
+- Crafted by combining 3 [Laculites](laculite.md)

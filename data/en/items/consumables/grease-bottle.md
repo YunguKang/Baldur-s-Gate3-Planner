@@ -24,15 +24,15 @@ uids:
 
 # Grease Bottle
 
-> See also: [Grease](https://bg3.wiki/wiki/Grease) and [Grease (surface)](https://bg3.wiki/wiki/Grease_(surface))
+> See also: [Grease](../../spells/level-1/grease.md) and [Grease (surface)](../../core-rules/surfaces/grease-surface.md)
 
-**Grease Bottle** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw) to create a [Grease](https://bg3.wiki/wiki/Grease_(surface)) surface.
+**Grease Bottle** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to create a [Grease](../../core-rules/surfaces/grease-surface.md) surface.
 
 The pale sludge within this bottle doesn't pour easily, oozing out in fatty clumps instead.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -42,23 +42,23 @@ The pale sludge within this bottle doesn't pour easily, oozing out in fatty clum
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) this bottle to create a flammable grease surface.
+- [Throw](../../features/actions/throw.md) this bottle to create a flammable grease surface.
   - Range: 18 m (60 ft)
   - Creates area: Grease
 
 ## Area: Grease
 
-**[Grease](https://bg3.wiki/wiki/Grease_(surface))**AoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Prone **[Prone](https://bg3.wiki/wiki/Prone)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) • Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.<br>• Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Grease](../../core-rules/surfaces/grease-surface.md)**AoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## Where to find
 
-- Starting equipment for [Rogues](https://bg3.wiki/wiki/Rogue)
+- Starting equipment for [Rogues](../../classes/rogue.md)
 - Obtainable from various merchants, enemies, and locations throughout the game
 
 ## Notes
 
-- This item cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- This item cannot be crafted via [Alchemy](../../core-rules/alchemy.md).
 - Unlike the spell Grease, which lasts for 10 turns, the grease from a grease bottle appears to be unlimited in duration.
-- When destroyed by [Fire](https://bg3.wiki/wiki/Fire) damage, or thrown onto a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface, a grease bottle appears to explode, and the combat log lists *Grease surface turned into Explosion*. In actuality, the created grease surface is instantly converted into a fire surface; there is no true [explosion](https://bg3.wiki/wiki/Explosives).
+- When destroyed by [Fire](../../core-rules/damage-types/fire.md) damage, or thrown onto a [Fire](../../core-rules/surfaces/fire-surface.md) surface, a grease bottle appears to explode, and the combat log lists *Grease surface turned into Explosion*. In actuality, the created grease surface is instantly converted into a fire surface; there is no true [explosion](https://bg3.wiki/wiki/Explosives).

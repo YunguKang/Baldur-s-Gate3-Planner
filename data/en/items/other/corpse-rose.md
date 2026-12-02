@@ -17,7 +17,7 @@ uids:
 
 # Corpse Rose
 
-Corpse Rose is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Corpse Rose](https://bg3.wiki/wiki/Salts_of_Corpse_Rose), which is used to make [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald%27s_Brewed-Up_Bellyglummer).
+Corpse Rose is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Corpse Rose](salts-of-corpse-rose.md), which is used to make [Thisobald's Brewed-Up Bellyglummer](../consumables/thisobalds-brewed-up-bellyglummer.md).
 
 Missing its bottom jaw. And its body.
 
@@ -34,16 +34,16 @@ Missing its bottom jaw. And its body.
 
 - In the Brewer's Alchemist stash (4x)
 - Near a grave at X: -142 Y: 57 in Act Two
-- Carried by [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
+- Carried by [Balthazar](../../creatures/balthazar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
 - At the [Graveyard (Lower City)](https://bg3.wiki/wiki/Graveyard_(Lower_City))
 - Sold by:
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark) (starting at Level 9)[*verify*]
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
-  - [Stylin' Horst](https://bg3.wiki/wiki/Horst) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
-  - [Zethino](https://bg3.wiki/wiki/Zethino) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) (starting at Level 9)[*verify*]
+  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
+  - [Stylin' Horst](../../creatures/horst.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+  - [Zethino](https://bg3.wiki/wiki/Zethino) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 
-- The exact location (X: -246 Y: -8) of the Brewer's Alchemist stash is divulged in [Research Notes (Waning Moon)](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)), if the interacting party member passed an Investigation check while reading it. If none of party members succeeded, the stash can be revealed as a regular dirt mound via a DC 21 [Survival](https://bg3.wiki/wiki/Survival) [Check](https://bg3.wiki/wiki/Ability_check).
+- The exact location (X: -246 Y: -8) of the Brewer's Alchemist stash is divulged in [Research Notes (Waning Moon)](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)), if the interacting party member passed an Investigation check while reading it. If none of party members succeeded, the stash can be revealed as a regular dirt mound via a DC 21 [Survival](../../core-rules/skills/survival.md) [Check](../../core-rules/abilities.md).
 
-- It is buried inside a small open barn, behind three stacked barrels. The barn is about halfway between [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) and road to Baldur's Gate landmark to the south.
+- It is buried inside a small open barn, behind three stacked barrels. The barn is about halfway between [The Waning Moon](../../locations/the-waning-moon.md) and road to Baldur's Gate landmark to the south.

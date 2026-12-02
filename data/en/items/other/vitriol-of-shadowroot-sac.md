@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Shadowroot Sac
 
-**Vitriol of Shadowroot Sac** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness).
+**Vitriol of Shadowroot Sac** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Elixir of Viciousness](../consumables/elixir-of-viciousness.md).
 
 A cloying sweetness rises from the secretion. It simultaneously sharpens your senses and makes bile rise in your throat.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ A cloying sweetness rises from the secretion. It simultaneously sharpens your se
 
 ## Where to find
 
-- Crafted by combining 3 [Shadowroot Sacs](https://bg3.wiki/wiki/Shadowroot_Sac)
+- Crafted by combining 3 [Shadowroot Sacs](shadowroot-sac.md)

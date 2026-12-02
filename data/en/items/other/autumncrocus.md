@@ -17,9 +17,9 @@ uids:
 
 # Autumncrocus
 
-**Autumncrocus** is an [alchemical ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Autumn Crocus](https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus), which is used to make [Potion of Feather Fall](https://bg3.wiki/wiki/Potion_of_Feather_Fall).
+**Autumncrocus** is an [alchemical ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Autumn Crocus](sublimate-of-autumn-crocus.md), which is used to make [Potion of Feather Fall](../consumables/potion-of-feather-fall.md).
 
-Legend says the first crocus was created by [Lathander](https://bg3.wiki/wiki/Lathander), the Morninglord, which is why this delicate flower is always found stretching its petals towards the sun.
+Legend says the first crocus was created by [Lathander](../../creatures/lathander.md), the Morninglord, which is why this delicate flower is always found stretching its petals towards the sun.
 
 ## Properties
 
@@ -31,5 +31,5 @@ Legend says the first crocus was created by [Lathander](https://bg3.wiki/wiki/La
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - Random loot throughout the game

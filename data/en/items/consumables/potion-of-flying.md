@@ -19,13 +19,13 @@ uids:
 
 # Potion of Flying
 
-Potion of Flying is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+Potion of Flying is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 This potion is so light, you feel that if you tossed it high, it might float like a lilypad on the pond of the air.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,7 +34,7 @@ This potion is so light, you feel that if you tossed it high, it might float lik
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Consume the potion to grant yourself [Flight](https://bg3.wiki/wiki/Flight)
+[Bonus Action](../../core-rules/resources.md) Consume the potion to grant yourself [Flight](https://bg3.wiki/wiki/Flight)
 
 ## Condition: Flight
 
@@ -42,16 +42,16 @@ This potion is so light, you feel that if you tossed it high, it might float lik
 
 Duration: 10 turns
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## Where to find
 
 - Sold by various merchants throughout the game (provided the player character is of high enough level, often 9+)
 - Some examples of merchants selling this item include:
-  - [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) or the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse)
-  - [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout)
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), prior to the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) on the main floor [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), after [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Eagle Feathers](https://bg3.wiki/wiki/Sublimate_of_Eagle_Feathers) (procured from [Eagle Feather](https://bg3.wiki/wiki/Eagle_Feather)) and any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Druid Grove](../../locations/emerald-grove.md) or the [Riverside Teahouse](../../locations/sunlit-wetlands.md)
+  - [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
+  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](../../locations/last-light-inn.md), prior to the assault on [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) on the main floor [Moonrise Towers](../../locations/moonrise-towers.md), after [Ketheric Thorm](../../creatures/ketheric-thorm.md) is defeated
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Eagle Feathers](../other/sublimate-of-eagle-feathers.md) (procured from [Eagle Feather](../other/eagle-feather.md)) and any [Essence](../../core-rules/alchemy.md)

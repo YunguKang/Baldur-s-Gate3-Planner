@@ -19,13 +19,13 @@ uids:
 
 # Waking Mind
 
-The **Waking Mind** is a unique item found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Waking Mind** is a unique item found in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Act Two](../../quests/acts/act-two.md).
 
 A humanoid brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,18 +33,18 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Where to find
 
-- In the [Necrotic Laboratory](https://bg3.wiki/wiki/Mind_Flayer_Colony#Necrotic_Laboratory) inside the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) after solving the brain mapping puzzle
+- In the [Necrotic Laboratory](../../locations/mind-flayer-colony.md) inside the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) after solving the brain mapping puzzle
 
 ## Usage
 
-- Speaking to the head can grant the permanent buff [Githzerai Mind Barrier](https://bg3.wiki/wiki/Githzerai_Mind_Barrier). The player character must choose either [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) dialogue option (consume / purge her mind) to receive this buff.
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks:
+- Speaking to the head can grant the permanent buff [Githzerai Mind Barrier](../../conditions/githzerai-mind-barrier.md). The player character must choose either [Illithid Persuasion](../../features/illithid-powers/illithid-persuasion.md) dialogue option (consume / purge her mind) to receive this buff.
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks:
 
 - • HmmMM... fine bones... sharp jaw... some variety of elf?<br>• Pretty enough for a flesh-prison - if not the noble githzerai features I was born with.<br>• I'd guess you're no willing guest of the *ghaik* either. Perhaps we might aid one another.
 
 ---
 
-- • [History](https://bg3.wiki/wiki/History) [Check](https://bg3.wiki/wiki/Ability_check): *The monk-like githzerai, sibling-race to the warrior githyanki. Their contempt for one another is eclipsed only by their shared hatred of the illithids.*<br>• Reply: How did you end up in that vault? Githzerai are supposed to be ultimate warriors. • Warriors of the *mind*. Oh, there's some physical prowess involved, but the battlefield on which we truly fight the *ghaik* is their own.
+- • [History](../../core-rules/skills/history.md) [Check](../../core-rules/abilities.md): *The monk-like githzerai, sibling-race to the warrior githyanki. Their contempt for one another is eclipsed only by their shared hatred of the illithids.*<br>• Reply: How did you end up in that vault? Githzerai are supposed to be ultimate warriors. • Warriors of the *mind*. Oh, there's some physical prowess involved, but the battlefield on which we truly fight the *ghaik* is their own.
 
 ---
 
@@ -72,11 +72,11 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ---
 
-- • DC 18 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check): *You catch the lie - the monk isn't telling everything.*
+- • DC 18 [Insight](../../core-rules/skills/insight.md) [Check](../../core-rules/abilities.md): *You catch the lie - the monk isn't telling everything.*
 
 ---
 
-- • [Warlocks](https://bg3.wiki/wiki/Warlock) feel the monk's lie without a check with the help of their patron: **A prickling flame runs across the back of your mind and the edge of your soul.[1] Your patron bids you caution before agreeing to this pact. The monk isn't telling you everything.**<br>• Reply: If you want my help, then tell me the truth. •...All right. I... the *ghaik* did not find my monastery. *I led them there.*<br>• They promised me immortality. And they gave it - I have been their rotting trophy for *centuries*.<br>• *As her agitation swells, so does her latent psionic power. To your tadpole, that guilt and terror are almost... *fragrant*.*<br>• *You realise the illithids locked her away not as a trophy, but as a fine vintage.*<br>• *Please* - touch my mind, and purge it. The moment you do, my knowledge will be yours.
+- • [Warlocks](../../classes/warlock.md) feel the monk's lie without a check with the help of their patron: **A prickling flame runs across the back of your mind and the edge of your soul.[1] Your patron bids you caution before agreeing to this pact. The monk isn't telling you everything.**<br>• Reply: If you want my help, then tell me the truth. •...All right. I... the *ghaik* did not find my monastery. *I led them there.*<br>• They promised me immortality. And they gave it - I have been their rotting trophy for *centuries*.<br>• *As her agitation swells, so does her latent psionic power. To your tadpole, that guilt and terror are almost... *fragrant*.*<br>• *You realise the illithids locked her away not as a trophy, but as a fine vintage.*<br>• *Please* - touch my mind, and purge it. The moment you do, my knowledge will be yours.
 
 ---
 

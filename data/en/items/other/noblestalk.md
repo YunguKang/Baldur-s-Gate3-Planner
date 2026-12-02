@@ -21,13 +21,13 @@ uids:
 
 # Noblestalk
 
-Noblestalk is a [Story Item](https://bg3.wiki/wiki/Story_Item) related to the quest [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker). It has powerful healing abilities, and can be consumed by a number of characters
+Noblestalk is a [Story Item](https://bg3.wiki/wiki/Story_Item) related to the quest [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md). It has powerful healing abilities, and can be consumed by a number of characters
 
 When broken, this mushroom's typically odourless fronds emit a strongly medicinal aroma.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Story Item
 - Weight: 0 kg (0 lb)
@@ -37,7 +37,7 @@ When broken, this mushroom's typically odourless fronds emit a strongly medicina
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) Restores a creature to full health and removes all [conditions](https://bg3.wiki/wiki/Conditions) that negatively affect it when consumed.
+[Action](../../core-rules/resources.md) Restores a creature to full health and removes all [conditions](../../core-rules/conditions.md) that negatively affect it when consumed.
 
 ## Where to find
 
@@ -46,16 +46,16 @@ When broken, this mushroom's typically odourless fronds emit a strongly medicina
 ## Usage
 
 - The Noblestalk found in the Underdark can be given to several different characters with different outcomes:
-  - If given to [Baelen](https://bg3.wiki/wiki/Baelen_Bonecloak), it restores his mental faculties, revealing the person he once was.
-  - If consumed by the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), it restores a memory which depends on whether or not the player character has encountered [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) yet.
-  - If given to [Derryth](https://bg3.wiki/wiki/Derryth_Bonecloak) in the Underdark, she will have three Noblestalk for sale her shop [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in the [Lower City](https://bg3.wiki/wiki/Lower_City) that refresh daily, but those can not be used to restore memories.
-  - If given to [Shadowheart](https://bg3.wiki/wiki/Shadowheart), she initially refuses to consume the Noblestalk, which unlocks a new dialogue branch where the player character can attempt to convince her to eat it. If successfully persuaded via dialogue into consuming it, this triggers [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face). An origin Shadowheart can simply choose to eat it or not, without any dialogue or persuasion.
+  - If given to [Baelen](../../creatures/baelen-bonecloak.md), it restores his mental faculties, revealing the person he once was.
+  - If consumed by the [Dark Urge](../../creatures/the-dark-urge-origin.md), it restores a memory which depends on whether or not the player character has encountered [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) yet.
+  - If given to [Derryth](../../creatures/derryth-bonecloak.md) in the Underdark, she will have three Noblestalk for sale her shop [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) in the [Lower City](../../locations/lower-city.md) that refresh daily, but those can not be used to restore memories.
+  - If given to [Shadowheart](../../creatures/shadowheart.md), she initially refuses to consume the Noblestalk, which unlocks a new dialogue branch where the player character can attempt to convince her to eat it. If successfully persuaded via dialogue into consuming it, this triggers [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face). An origin Shadowheart can simply choose to eat it or not, without any dialogue or persuasion.
   - If given to [Thulla](https://bg3.wiki/wiki/Thulla) she is cured of the Duergar Poison. - This can be accomplished by **significantly** less rare consumables
-- Successfully using a Noblestalk to recover a memory grants the [A Noble Endeavour](https://bg3.wiki/wiki/Outlander#A_Noble_Endeavour) inspiration to party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+- Successfully using a Noblestalk to recover a memory grants the [A Noble Endeavour](../../backgrounds/outlander.md) inspiration to party members with the [Outlander](../../backgrounds/outlander.md) background.
 
 ## Notes
 
-- An alternate version called [Noblestalk Piece](https://bg3.wiki/wiki/Noblestalk_Piece) can be found in Act 3 in the basement of the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique). This version provides the same healing effects, but does not restore memories.
+- An alternate version called [Noblestalk Piece](https://bg3.wiki/wiki/Noblestalk_Piece) can be found in Act 3 in the basement of the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique). This version provides the same healing effects, but does not restore memories.
 - If detonating the Bibberbang, the Noblestalk is destroyed. This only happens if the spore clouds are lit on fire. Putting out the torch and then triggering the Bibberbang (including by destroying the mushrooms) does not damage the Noblestalk.
 - If thrown too far with Mage Hand, it takes damage and is destroyed.
 - Drag-and-dropping it around with a Mage Hand is a safe way of moving it away from the Bibberbang.
@@ -65,4 +65,4 @@ When broken, this mushroom's typically odourless fronds emit a strongly medicina
 
 ## Footnotes and references
 
-1. ↑ Once the player character has the Noblestalk in their inventory, they can talk to Shadowheart and convince her to eat it. Before doing so, have one companion outside of the conversation range; the party can then get her to consume the Noblestalk while still saving it for Derryth. Once in conversation with her and the options to convince her (by [persuasion](https://bg3.wiki/wiki/Persuasion) or [intimidation](https://bg3.wiki/wiki/Intimidation)) are presented, before choosing, swap out of the conversation to the companion standing at a distance, tab to bring up all 4 companions and move the Noblestalk from the player character to the companion standing away. Close the 4 tabs and go the companion now carrying the Noblestalk; have them drop it on the ground. Go back to the player character. The conversation can proceed as normal with Shadowheart (as if she has consumed the Noblestalk) and the extra quest line with Shadowheart is unlocked while preserving the Noblestalk for Derryth.
+1. ↑ Once the player character has the Noblestalk in their inventory, they can talk to Shadowheart and convince her to eat it. Before doing so, have one companion outside of the conversation range; the party can then get her to consume the Noblestalk while still saving it for Derryth. Once in conversation with her and the options to convince her (by [persuasion](../../core-rules/skills/persuasion.md) or [intimidation](../../core-rules/skills/intimidation.md)) are presented, before choosing, swap out of the conversation to the companion standing at a distance, tab to bring up all 4 companions and move the Noblestalk from the player character to the companion standing away. Close the 4 tabs and go the companion now carrying the Noblestalk; have them drop it on the ground. Go back to the player character. The conversation can proceed as normal with Shadowheart (as if she has consumed the Noblestalk) and the extra quest line with Shadowheart is unlocked while preserving the Noblestalk for Derryth.

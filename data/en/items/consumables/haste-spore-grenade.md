@@ -18,13 +18,13 @@ uids:
 
 # Haste Spore Grenade
 
-Haste Spore Grenade is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw).
+Haste Spore Grenade is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md).
 
 An alchemical concoction practically buzzing with potential energy.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.3 kg (0.6 lb)
@@ -33,7 +33,7 @@ An alchemical concoction practically buzzing with potential energy.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Explodes in a cloud of invigorating energy
   - Range: 18 m (60 ft)
@@ -41,16 +41,16 @@ An alchemical concoction practically buzzing with potential energy.
 
 ## Area: Haste Spores
 
-**[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud))**Duration: 3 turnsAoE: 2 m (7 ft) Radius Creatures have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), their [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled, and they can take one additional [action](https://bg3.wiki/wiki/Action) per turn. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Haste Spores **[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition))**Duration: 1 turn • Affected entity has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Haste_Spores_(condition)#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
+**[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud))**Duration: 3 turnsAoE: 2 m (7 ft) Radius Creatures have a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md), their [movement speed](../../core-rules/resources.md) is doubled, and they can take one additional [action](../../core-rules/resources.md) per turn. Type: [Cloud](../../core-rules/areas.md) Condition: Haste Spores **[Haste Spores](../../conditions/haste-spores-condition.md)**Duration: 1 turn • Affected entity has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/haste-spores-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Haste Spores](https://bg3.wiki/wiki/Sublimate_of_Haste_Spores) (procured from [Hastening Spores](https://bg3.wiki/wiki/Hastening_Spores)) and any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Haste Spores](../other/sublimate-of-haste-spores.md) (procured from [Hastening Spores](../other/hastening-spores.md)) and any [Essence](../../core-rules/alchemy.md)
 - Given by [Spaw](https://bg3.wiki/wiki/Spaw)
 
 ## Notes
 
-- Although the [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud)) area created by throwing this grenade lasts three turns, the [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)) condition created by walking through it lasts just 1 turn[*verify*] unless renewed by leaving and re-entering the area again before it dissipates.
-  - Although functionally similar to [Haste](https://bg3.wiki/wiki/Haste), when the [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)) condition from this item expires, users are not left [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- Although the [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud)) area created by throwing this grenade lasts three turns, the [Haste Spores](../../conditions/haste-spores-condition.md) condition created by walking through it lasts just 1 turn[*verify*] unless renewed by leaving and re-entering the area again before it dissipates.
+  - Although functionally similar to [Haste](../../spells/level-3/haste.md), when the [Haste Spores](../../conditions/haste-spores-condition.md) condition from this item expires, users are not left [Lethargic](../../conditions/lethargic.md).
   - The price of a Haste Spore Grenade is 5 higher than that a Potion of Speed.
 - To obtain this item from Spaw, the party must agree to help kill the duergar invaders the first time they speak with him by selecting, *"Sure, I can handle those duergar nearby."*, as the flag `UND_MyconidCircle_SovereignOfferedSpores` is only set for this line of dialogue. Asking Spaw about animating corpses (*"What in the hells did you do to that corpse?"*), going back to the previous dialogue tree (*"Let's talk about something else."*), and then agreeing to help (*"I'll cleanse the rot. Those duergar near the lake will die."*) does not award the grenades since it does not set the flag.

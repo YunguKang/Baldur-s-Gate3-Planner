@@ -17,7 +17,7 @@ uids:
 
 # Chasm Creeper
 
-**Chasm Creeper** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Chasm Creeper](https://bg3.wiki/wiki/Salts_of_Chasm_Creeper), which is used to make [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus).
+**Chasm Creeper** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Chasm Creeper](salts-of-chasm-creeper.md), which is used to make [Elixir of the Colossus](../consumables/elixir-of-the-colossus.md).
 
 These rare crystals can only be found at the edges of expansive chasms, where they cling stubbornly to vertical stone.
 
@@ -31,4 +31,4 @@ These rare crystals can only be found at the edges of expansive chasms, where th
 
 ## Where to find
 
-Can be found around the paths of the [Underdark](https://bg3.wiki/wiki/Underdark), and are easily recognised as they emit a purple glow
+Can be found around the paths of the [Underdark](../../locations/underdark.md), and are easily recognised as they emit a purple glow

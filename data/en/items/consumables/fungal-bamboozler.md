@@ -18,13 +18,13 @@ uids:
 
 # Fungal Bamboozler
 
-Fungal Bamboozler is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Thrown) to disperse [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud)).
+Fungal Bamboozler is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../equipment/weapon-properties/thrown.md) to disperse [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud)).
 
 Inhaling the wrong spores can dissolve even the sharpest intellect into fizzling confusion.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.3 kg (0.6 lb)
@@ -33,7 +33,7 @@ Inhaling the wrong spores can dissolve even the sharpest intellect into fizzling
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Lob this vaporous decoction to Befuddle nearby foes
   - Range: 18 m (60 ft)
@@ -41,15 +41,15 @@ Inhaling the wrong spores can dissolve even the sharpest intellect into fizzling
 
 ## Area: Timmask Spores
 
-**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Befuddled (Timmask Spores) **[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10) • Affected entity can't control its actions and wanders around without direction.
+**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity can't control its actions and wanders around without direction.
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Timmask Spores](https://bg3.wiki/wiki/Essence_of_Timmask_Spores) (procured from [Timmask Spores (ingredient)](https://bg3.wiki/wiki/Timmask_Spores_(ingredient))) and any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Timmask Spores](../other/essence-of-timmask-spores.md) (procured from [Timmask Spores (ingredient)](../other/timmask-spores-ingredient.md)) and any [Salt](../../core-rules/alchemy.md)
 
 ## Notes
 
-- The tooltip information can be confusing, making it appear as if the duration of [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) is 2 turns; the *Timmask Spore cloud* has a duration of 2 turns, while *Befuddled* lasts only until the end of the afflicted character's turn.
-- When the grenade explodes, there is also a blast which can deal 2d4 + 1 [Poison](https://bg3.wiki/wiki/Poison) damage. This is a spell attack.
+- The tooltip information can be confusing, making it appear as if the duration of [Befuddled](../../conditions/befuddled-timmask-spores.md) is 2 turns; the *Timmask Spore cloud* has a duration of 2 turns, while *Befuddled* lasts only until the end of the afflicted character's turn.
+- When the grenade explodes, there is also a blast which can deal 2d4 + 1 [Poison](../../core-rules/damage-types/poison.md) damage. This is a spell attack.
 - Characters already in a Timmask Spore cloud are not affected by Befuddled from another grenade, although the blast damage still affects them. However, if they move away from the cloud, they can be affected by Befuddled from another grenade.
 - A save is made both at the end and at the beginning of the turn; either roll can cause Befuddled.

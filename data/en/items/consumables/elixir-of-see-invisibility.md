@@ -25,7 +25,7 @@ Beneath its vial of glass the liquid floods with colour, goes translucent, and b
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,18 +34,18 @@ Beneath its vial of glass the liquid floods with colour, goes translucent, and b
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Grants [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition,_elixir)) until next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+[Bonus Action](../../core-rules/resources.md) Grants [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition,_elixir)) until next [Long Rest](../../core-rules/resting.md).
 
 ## Condition: See Invisibility (condition, elixir)
 
 **[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition,_elixir))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Suspension of Nothic Eye](https://bg3.wiki/wiki/Suspension_of_Nothic_Eye) (procured from [Nothic Eye](https://bg3.wiki/wiki/Nothic_Eye)) and any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Nothic Eye](../other/suspension-of-nothic-eye.md) (procured from [Nothic Eye](../other/nothic-eye.md)) and any [Vitriol](../../core-rules/alchemy.md)
 - Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.

@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Tongue of Madness
 
-**Sublimate of Tongue of Madness** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Tadpole Elixir](https://bg3.wiki/wiki/Tadpole_Elixir).
+**Sublimate of Tongue of Madness** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Essence](../../core-rules/alchemy.md) to create [Tadpole Elixir](../consumables/tadpole-elixir.md).
 
 The suffusion of psionics through the nervous system is generally a slow, perhaps even generational process, as the gith and duergar might well attest to.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ The suffusion of psionics through the nervous system is generally a slow, perhap
 
 ## Where to find
 
-- Crafted by combining 3 [Tongues of Madness](https://bg3.wiki/wiki/Tongue_of_Madness)
+- Crafted by combining 3 [Tongues of Madness](tongue-of-madness.md)

@@ -18,7 +18,7 @@ uids:
 
 # Tongue of Madness
 
-**Tongue of Madness** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Sublimate of Tongue of Madness](https://bg3.wiki/wiki/Sublimate_of_Tongue_of_Madness), which is used to make [Tadpole Elixir](https://bg3.wiki/wiki/Tadpole_Elixir).
+**Tongue of Madness** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Sublimate of Tongue of Madness](sublimate-of-tongue-of-madness.md), which is used to make [Tadpole Elixir](../consumables/tadpole-elixir.md).
 
 This long, slender mushroom is named both for its resemblance to an oversized human tongue and the effect it has on that organ when consumed.
 
@@ -33,8 +33,8 @@ This long, slender mushroom is named both for its resemblance to an oversized hu
 ## Where to find
 
 - Sold by the following merchants at higher character levels:
-  - [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) at the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) in the [Wilderness](https://bg3.wiki/wiki/Wilderness)
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-  - [Omeluum](https://bg3.wiki/wiki/Omeluum) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington)
-- On the First floor (Greenhouse) and in the basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+  - [Auntie Ethel](../../creatures/auntie-ethel.md) at the [Riverside Teahouse](../../locations/sunlit-wetlands.md) in the [Wilderness](https://bg3.wiki/wiki/Wilderness)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Omeluum](../../creatures/omeluum.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
+- On the First floor (Greenhouse) and in the basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](../../locations/underdark.md)

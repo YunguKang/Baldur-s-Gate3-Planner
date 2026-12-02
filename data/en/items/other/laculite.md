@@ -17,9 +17,9 @@ uids:
 
 # Laculite
 
-**Laculite** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Laculite](https://bg3.wiki/wiki/Suspension_of_Laculite), which is used to make [Greater Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Greater_Elixir_of_Arcane_Cultivation).
+**Laculite** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Laculite](suspension-of-laculite.md), which is used to make [Greater Elixir of Arcane Cultivation](../consumables/greater-elixir-of-arcane-cultivation.md).
 
-This crystal was formed in the twisting, murky waters within the [Underdark](https://bg3.wiki/wiki/Underdark). Often mined by [Deep Gnomes](https://bg3.wiki/wiki/Deep_Gnome), though considered less valuable than their preferred rubies.
+This crystal was formed in the twisting, murky waters within the [Underdark](../../locations/underdark.md). Often mined by [Deep Gnomes](../../races/gnome.md), though considered less valuable than their preferred rubies.
 
 ## Properties
 
@@ -31,4 +31,4 @@ This crystal was formed in the twisting, murky waters within the [Underdark](htt
 
 ## Where to find
 
-- On the beach at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- On the beach at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](../../locations/underdark.md)

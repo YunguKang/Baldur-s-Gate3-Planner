@@ -18,7 +18,7 @@ uids:
 
 # Intellect Devourer Cerebellum
 
-**Intellect Devourer Cerebellum** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Cerebrospinal Fluid](https://bg3.wiki/wiki/Suspension_of_Cerebrospinal_Fluid), which is used to make [Elixir of Psychic Resistance](https://bg3.wiki/wiki/Elixir_of_Psychic_Resistance).
+**Intellect Devourer Cerebellum** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Cerebrospinal Fluid](suspension-of-cerebrospinal-fluid.md), which is used to make [Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md).
 
 Intellect Devourers are born of the brains of humanoid mind flayer thralls. So what is it, exactly, that you are holding in your hands?
 
@@ -32,5 +32,5 @@ Intellect Devourers are born of the brains of humanoid mind flayer thralls. So w
 
 ## Where to find
 
-- Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark)
-- On [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer) and [Intellect Gluttons](https://bg3.wiki/wiki/Intellect_Glutton)
+- Sold by [Omeluum](../../creatures/omeluum.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- On [Intellect Devourers](../../creatures/intellect-devourer.md) and [Intellect Gluttons](https://bg3.wiki/wiki/Intellect_Glutton)

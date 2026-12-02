@@ -18,13 +18,13 @@ uids:
 
 # Arsonist's Oil
 
-Arsonist's Oil is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns.
+Arsonist's Oil is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns.
 
-'It was then that [Swires](https://bg3.wiki/wiki/Lupperdiddle_Swires) tossed the oil. It splattered the [cambion](https://bg3.wiki/wiki/Cambion), and all at once its skin of brilliant carmine dulled to dark, a red like cheap wine, and the fiend vented this sound of anguish I almost pitied, for its very affinity to fire was now undone.'
+'It was then that [Swires](https://bg3.wiki/wiki/Lupperdiddle_Swires) tossed the oil. It splattered the [cambion](../../races/cambion.md), and all at once its skin of brilliant carmine dulled to dark, a red like cheap wine, and the fiend vented this sound of anguish I almost pitied, for its very affinity to fire was now undone.'
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -33,33 +33,33 @@ Arsonist's Oil is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](h
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon in Arsonist's Oil.
 
 ## Condition: Coated in Arsonist's Oil
 
-**[Coated in Arsonist's Oil](https://bg3.wiki/wiki/Coated_in_Arsonist%27s_Oil)**
+**[Coated in Arsonist's Oil](https://bg3.wiki/wiki/Coated_in_Arsonist's_Oil)**
 
 Duration: 10 turns
 
-- Coated in an oil that strips targets that are [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage of their Resistance.
-- Targets that are [Immune](https://bg3.wiki/wiki/Immune) to Fire damage are unaffected.
+- Coated in an oil that strips targets that are [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage of their Resistance.
+- Targets that are [Immune](../../core-rules/resistances.md) to Fire damage are unaffected.
 
 ## Condition: Arsonist's Oil
 
-**[Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil_(condition))**
+**[Arsonist's Oil](https://bg3.wiki/wiki/Arsonist's_Oil_(condition))**
 
 Duration: 2 turns
 
-- Affected entity has been stripped of its [Fire Resistance](https://bg3.wiki/wiki/Resistant).
+- Affected entity has been stripped of its [Fire Resistance](../../core-rules/resistances.md).
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Frosted Ears](https://bg3.wiki/wiki/Sublimate_of_Frosted_Ears) (procured from [Frosted Ear](https://bg3.wiki/wiki/Frosted_Ear)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Frosted Ears](../other/sublimate-of-frosted-ears.md) (procured from [Frosted Ear](../other/frosted-ear.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes
 
-- Fire vulnerability against a target can still be achieved by first making it fire resistant, then applying Arsonist's Oil and then removing its fire resistance. This can be done by first throwing a [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance), and then some other elixir at it (thus overwriting the prior elixir's effects) or by applying Arsonist's oil on a target which has 1 turn of [Wet](https://bg3.wiki/wiki/Wet) left and no native fire resistance.
-- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting), the [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes) and [Swires' Sledboard](https://bg3.wiki/wiki/Swires%27_Sledboard). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_References) to the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) books.
+- Fire vulnerability against a target can still be achieved by first making it fire resistant, then applying Arsonist's Oil and then removing its fire resistance. This can be done by first throwing a [Elixir of Fire Resistance](elixir-of-fire-resistance.md), and then some other elixir at it (thus overwriting the prior elixir's effects) or by applying Arsonist's oil on a target which has 1 turn of [Wet](../../conditions/wet.md) left and no native fire resistance.
+- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](potion-of-glorious-vaulting.md), the [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md) and [Swires' Sledboard](https://bg3.wiki/wiki/Swires'_Sledboard). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_References) to the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) books.
 - This coating can be used by wild shapes but it does nothing on attack.

@@ -17,13 +17,13 @@ uids:
 
 # Vitriol of Divine Miasma
 
-**Vitriol of Divine Miasma** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Universal Resistance](https://bg3.wiki/wiki/Elixir_of_Universal_Resistance).
+**Vitriol of Divine Miasma** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Universal Resistance](../consumables/elixir-of-universal-resistance.md).
 
 A thick miasma exuded by the bone shards of a dead god. For some inexplicable reason, it makes you feel safe.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ A thick miasma exuded by the bone shards of a dead god. For some inexplicable re
 
 ## Where to find
 
-- Crafted by combining 3 [Divine Bone Shards](https://bg3.wiki/wiki/Divine_Bone_Shard)
+- Crafted by combining 3 [Divine Bone Shards](divine-bone-shard.md)

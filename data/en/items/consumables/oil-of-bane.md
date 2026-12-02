@@ -19,13 +19,13 @@ uids:
 
 # Oil of Bane
 
-Oil of Bane is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns.
+Oil of Bane is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns.
 
 The cloying scent of this oil makes one feel foolish, ill-prepared, not quite worthy.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,7 +34,7 @@ The cloying scent of this oil makes one feel foolish, ill-prepared, not quite wo
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon in Oil of Bane.
 
@@ -44,12 +44,12 @@ The cloying scent of this oil makes one feel foolish, ill-prepared, not quite wo
 
 Duration: 10 turns
 
-- Targets become [Baned](https://bg3.wiki/wiki/Bane_(condition)) for 2 turns unless they succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 11 [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Targets become [Baned](../../conditions/bane-condition.md) for 2 turns unless they succeed a [DC](../../core-rules/dice-rolls.md) 11 [Charisma](../../core-rules/abilities/charisma.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Putrefied Tumour](https://bg3.wiki/wiki/Vitriol_of_Putrefied_Tumour) (procured from [Putrefied Tumour](https://bg3.wiki/wiki/Putrefied_Tumour)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Putrefied Tumour](../other/vitriol-of-putrefied-tumour.md) (procured from [Putrefied Tumour](../other/putrefied-tumour.md)) and any [Sublimate](../../core-rules/alchemy.md)
 
 ## Notes
 
-- This item *cannot* be [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+- This item *cannot* be [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.

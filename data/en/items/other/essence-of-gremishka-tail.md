@@ -17,13 +17,13 @@ uids:
 
 # Essence of Gremishka Tail
 
-**Essence of Gremishka Tail** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil).
+**Essence of Gremishka Tail** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Wizardsbane Oil](../consumables/wizardsbane-oil.md).
 
-Discorporated from its shape, the tail essence gestures to the futility and endurance of conflict between spellcasters and their [more sentient failures](https://bg3.wiki/wiki/Gremishka).
+Discorporated from its shape, the tail essence gestures to the futility and endurance of conflict between spellcasters and their [more sentient failures](../../races/gremishka.md).
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Discorporated from its shape, the tail essence gestures to the futility and endu
 
 ## Where to find
 
-- Crafted by combining 3 [Gremishka Tails](https://bg3.wiki/wiki/Gremishka_Tail)
+- Crafted by combining 3 [Gremishka Tails](gremishka-tail.md)

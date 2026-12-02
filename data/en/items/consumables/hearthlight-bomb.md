@@ -18,13 +18,13 @@ uids:
 
 # Hearthlight Bomb
 
-**Hearthlight Bomb** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw).
+**Hearthlight Bomb** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md).
 
 Now and again, a small ball of light flickers in the dark liquid, like the reflection of some alien yet sweet star on the darkest ocean.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,7 +33,7 @@ Now and again, a small ball of light flickers in the dark liquid, like the refle
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Hurl a flask that bathes an area in light
   - Range: 18 m (60 ft)
@@ -41,12 +41,12 @@ Now and again, a small ball of light flickers in the dark liquid, like the refle
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Nightlight](https://bg3.wiki/wiki/Essence_of_Nightlight) (procured from [Nightlight Frond](https://bg3.wiki/wiki/Nightlight_Frond)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Nightlight](../other/essence-of-nightlight.md) (procured from [Nightlight Frond](../other/nightlight-frond.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 
-- Throwing the Hearthlight Bomb has the same effect as casting the [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) spell.
+- Throwing the Hearthlight Bomb has the same effect as casting the [Dancing Lights](../../spells/level-0/dancing-lights.md) spell.

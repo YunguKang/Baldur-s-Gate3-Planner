@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Eagle Feathers
 
-**Sublimate of Eagle Feathers** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Flying](https://bg3.wiki/wiki/Potion_of_Flying).
+**Sublimate of Eagle Feathers** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Essence](../../core-rules/alchemy.md) to create [Potion of Flying](../consumables/potion-of-flying.md).
 
 Eagles have been known to kill tortoises by gripping them by the shell, taking flight, and dropping them from a great height. No one knows why they do this, because there isn't particularly good eating on a tortoise.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Eagles have been known to kill tortoises by gripping them by the shell, taking f
 
 ## Where to find
 
-- Crafted by combining 3 [Eagle Feathers](https://bg3.wiki/wiki/Eagle_Feather)
+- Crafted by combining 3 [Eagle Feathers](eagle-feather.md)

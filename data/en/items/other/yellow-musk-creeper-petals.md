@@ -17,7 +17,7 @@ uids:
 
 # Yellow Musk Creeper Petals
 
-**Yellow Musk Creeper Petals** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Musk Creeper](https://bg3.wiki/wiki/Salts_of_Musk_Creeper), which is used to make a [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing).
+**Yellow Musk Creeper Petals** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Musk Creeper](salts-of-musk-creeper.md), which is used to make a [Potion of Superior Healing](../consumables/potion-of-superior-healing.md).
 
 Don't be fooled by the attractive musky scent these petals produce - these [flowers](https://forgottenrealms.fandom.com/wiki/Yellow_musk_creeper) feast on humanoid corpses.
 

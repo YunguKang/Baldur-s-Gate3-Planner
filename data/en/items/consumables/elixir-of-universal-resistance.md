@@ -20,13 +20,13 @@ uids:
 
 # Elixir of Universal Resistance
 
-Elixir of Universal Resistance is a very rare [Elixir](https://bg3.wiki/wiki/Elixirs) that grants resistance to all damage for 10 rounds.
+Elixir of Universal Resistance is a very rare [Elixir](elixirs.md) that grants resistance to all damage for 10 rounds.
 
 Thick as molten iron with a taste to match. Coats you from your throat to your fingertips.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.1 kg (0.2 lb)
@@ -35,7 +35,7 @@ Thick as molten iron with a taste to match. Coats you from your throat to your f
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Gain [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage for 10 rounds.
+[Bonus Action](../../core-rules/resources.md) Gain [Resistance](../../core-rules/damage.md) to all damage for 10 rounds.
 
 ## Condition: Invulnerability
 
@@ -43,14 +43,14 @@ Thick as molten iron with a taste to match. Coats you from your throat to your f
 
 Duration: 10 turns
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to all damage.
+- [Resistant](../../core-rules/resistances.md) to all damage.
 
 ## Where to find
 
 - Sold by the following merchants:
   - [Skittle](https://bg3.wiki/wiki/Skittle) in [Heapside Prison](https://bg3.wiki/wiki/Heapside_Prison)
-  - [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes) at [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Divine Miasma](https://bg3.wiki/wiki/Vitriol_of_Divine_Miasma) (procured from [Divine Bone Shard](https://bg3.wiki/wiki/Divine_Bone_Shard)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Vicar Humbletoes](../../creatures/humbletoes.md) at [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Divine Miasma](../other/vitriol-of-divine-miasma.md) (procured from [Divine Bone Shard](../other/divine-bone-shard.md)) and any [Sublimate](../../core-rules/alchemy.md)
 
 ## Notes
 

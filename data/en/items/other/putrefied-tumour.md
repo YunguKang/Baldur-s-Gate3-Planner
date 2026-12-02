@@ -17,7 +17,7 @@ uids:
 
 # Putrefied Tumour
 
-**Putrefied Tumour** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create [Vitriol of Putrefied Tumour](https://bg3.wiki/wiki/Vitriol_of_Putrefied_Tumour), which is used to make [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane).
+**Putrefied Tumour** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create [Vitriol of Putrefied Tumour](vitriol-of-putrefied-tumour.md), which is used to make [Oil of Bane](../consumables/oil-of-bane.md).
 
 Whatever corpse this fetid cancer was once attached to has long rotted away, leaving only its affliction behind.
 
@@ -31,4 +31,4 @@ Whatever corpse this fetid cancer was once attached to has long rotted away, lea
 
 ## Where to find
 
-- Carried by various creatures in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Carried by various creatures in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)

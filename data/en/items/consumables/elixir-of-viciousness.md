@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Viciousness
 
-Elixir of Viciousness is a rare [Elixir](https://bg3.wiki/wiki/Elixir) which reduces the number needed to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) by 1.
+Elixir of Viciousness is a rare [Elixir](elixirs.md) which reduces the number needed to roll a [Critical Hit](../../core-rules/critical-hit.md) by 1.
 
 The syrupy liquid languidly swirling inside this bottle somehow reminds you of a predator lying in wait.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,21 +34,21 @@ The syrupy liquid languidly swirling inside this bottle somehow reminds you of a
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- The number you need to roll to land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) is reduced by 1.
-  - Some class features reduce the [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) number; this elixir's effect is additive
+- The number you need to roll to land a [Critical Hit](../../core-rules/critical-hit.md) is reduced by 1.
+  - Some class features reduce the [Critical Hit](../../core-rules/critical-hit.md) number; this elixir's effect is additive
 - Replaces effects from other elixirs when drunk.
 
 ## Condition: Elixir of Viciousness
 
 **[Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack. Replaces effects from other elixirs when drunk.
+- The number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack. Replaces effects from other elixirs when drunk.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Vitriol of Shadowroot Sac](https://bg3.wiki/wiki/Vitriol_of_Shadowroot_Sac) (procured from [Shadowroot Sac](https://bg3.wiki/wiki/Shadowroot_Sac)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Shadowroot Sac](../other/vitriol-of-shadowroot-sac.md) (procured from [Shadowroot Sac](../other/shadowroot-sac.md)) and any [Ashes](../../core-rules/alchemy.md)
 - Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*; as stock is semi-random, merchants may have anywhere from 0 to 2

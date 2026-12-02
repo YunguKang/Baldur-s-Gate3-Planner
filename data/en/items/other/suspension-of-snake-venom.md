@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Snake Venom
 
-**Suspension of Snake Venom** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Vitriol](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin).
+**Suspension of Snake Venom** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create [Serpent Fang Toxin](../consumables/serpent-fang-toxin.md).
 
 [Poison](https://forgottenrealms.fandom.com/wiki/Poison) is believed to be the coward's tool, but the soldier who works with so-called honest steel might reconsider this opinion if her sword reared up and bit her on the eyeball.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ uids:
 
 ## Where to find
 
-- Crafted by combining 3 [Venomous Fangs](https://bg3.wiki/wiki/Venomous_Fang)
+- Crafted by combining 3 [Venomous Fangs](venomous-fang.md)

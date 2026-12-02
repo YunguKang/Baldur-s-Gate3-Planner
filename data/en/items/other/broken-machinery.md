@@ -19,7 +19,7 @@ uids:
 
 # Broken Machinery
 
-Broken Machinery is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Copper Shavings](https://bg3.wiki/wiki/Salts_of_Copper_Shavings), which is used to make [Elixir of Lightning Resistance](https://bg3.wiki/wiki/Elixir_of_Lightning_Resistance).
+Broken Machinery is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Copper Shavings](salts-of-copper-shavings.md), which is used to make [Elixir of Lightning Resistance](../consumables/elixir-of-lightning-resistance.md).
 
 The cogs of this metal contraption are bent out of shape, the steel sheeting dented and cracked. Still, you can make out two sets of initials embossed into the copper: [LDH](https://bg3.wiki/wiki/Lenore_De_Hurst) and [YTS](https://bg3.wiki/wiki/Yrre).
 
@@ -33,6 +33,6 @@ The cogs of this metal contraption are bent out of shape, the steel sheeting den
 
 ## Where to find
 
-- In the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- In the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](../../locations/underdark.md)
   - Five are out on the top floor of the tower
   - The rest are in containers on the entry floor (including a container on the south balcony)

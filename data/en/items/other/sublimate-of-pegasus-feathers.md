@@ -17,13 +17,13 @@ uids:
 
 # Sublimate of Pegasus Feathers
 
-**Sublimate of Pegasus Feathers** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Ash](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism).
+**Sublimate of Pegasus Feathers** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Ash](../../core-rules/alchemy.md) to create [Elixir of Heroism](../consumables/elixir-of-heroism.md).
 
 Pegasi hail from [Arborea](https://forgottenrealms.fandom.com/wiki/Arborea). There they serve elven gods, their wings spread like broad fans over lush gardens, and their feathers bright with blessings and powers of vitality.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Pegasi hail from [Arborea](https://forgottenrealms.fandom.com/wiki/Arborea). The
 
 ## Where to find
 
-- Crafted by combining 3 [Pegasus Feathers](https://bg3.wiki/wiki/Pegasus_Feather)
+- Crafted by combining 3 [Pegasus Feathers](pegasus-feather.md)

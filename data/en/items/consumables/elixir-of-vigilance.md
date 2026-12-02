@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Vigilance
 
-Elixir of Vigilance is an elixir that when consumed, grants a +5 bonus to Initiative. In addition, you can't be [Surprised](https://bg3.wiki/wiki/Surprised). Replaces effects from other elixirs when drunk.
+Elixir of Vigilance is an elixir that when consumed, grants a +5 bonus to Initiative. In addition, you can't be [Surprised](../../conditions/surprised.md). Replaces effects from other elixirs when drunk.
 
 An acrid, coppery aroma wafts from this liquid, clearing the senses and honing awareness.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.4 kg (0.8 lb)
@@ -34,7 +34,7 @@ An acrid, coppery aroma wafts from this liquid, clearing the senses and honing a
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Drink to gain a +5 bonus to Initiative. In addition, you can't be Surprised. Replaces effects from other elixirs when drunk.
 
@@ -42,14 +42,14 @@ An acrid, coppery aroma wafts from this liquid, clearing the senses and honing a
 
 **[Elixir of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has a +5 bonus to initiative and can't be [Surprised](https://bg3.wiki/wiki/Surprised). Replaces effects from other elixirs when drunk.
+- Affected entity has a +5 bonus to initiative and can't be [Surprised](../../conditions/surprised.md). Replaces effects from other elixirs when drunk.
 
 ## Where to find
 
 - Sold by a variety of merchants, including (but not limited to) the following:
-  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe)
-  - [Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](https://bg3.wiki/wiki/Grymforge)
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Bloodstained Hook](https://bg3.wiki/wiki/Sublimate_of_Bloodstained_Hook) (procured from [Hook](https://bg3.wiki/wiki/Hook)) and any [Ashes](https://bg3.wiki/wiki/Alchemy#Extractions)
+  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
+  - [Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](../../locations/grymforge.md)
+  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Bloodstained Hook](../other/sublimate-of-bloodstained-hook.md) (procured from [Hook](../other/hook.md)) and any [Ashes](../../core-rules/alchemy.md)

@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Dragon Egg Mushroom
 
-**Ashes of Dragon Egg Mushroom** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance).
+**Ashes of Dragon Egg Mushroom** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Salt](../../core-rules/alchemy.md) to create [Elixir of Fire Resistance](../consumables/elixir-of-fire-resistance.md).
 
 It is one of life's small ironies that the first step in creating an Elixir of Fire Resistance includes burning its main ingredient.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ It is one of life's small ironies that the first step in creating an Elixir of F
 
 ## Where to find
 
-- Crafted by combining 3 [Dragon Egg Mushrooms](https://bg3.wiki/wiki/Dragon_Egg_Mushroom)
+- Crafted by combining 3 [Dragon Egg Mushrooms](dragon-egg-mushroom.md)

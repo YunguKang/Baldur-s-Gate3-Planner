@@ -17,13 +17,13 @@ uids:
 
 # Gold
 
-Per-weight, gold is almost certainly the most [Valuable Item](https://bg3.wiki/wiki/Valuables) that can be easily acquired. Universally accepted by [Traders](https://bg3.wiki/wiki/Traders).
+Per-weight, gold is almost certainly the most [Valuable Item](valuables.md) that can be easily acquired. Universally accepted by [Traders](../../core-rules/traders.md).
 
 You can find a dozen different currencies in [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), but everyone accepts gold.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.001 kg (0.002 lb)
 - Price: 1 gp
@@ -37,5 +37,5 @@ You can find a dozen different currencies in [Faerûn](https://bg3.wiki/wiki/Fae
 
 - Traders often possess large quantities of this item.
 - One of the few items with an icon that changes depending on stack size
-- If the carried [Weight](https://bg3.wiki/wiki/Weight) of a party member is higher than expected, even after selling the loot, it is recommended to check how much gold the party member is carrying around.
+- If the carried [Weight](../../disambiguation/weight.md) of a party member is higher than expected, even after selling the loot, it is recommended to check how much gold the party member is carrying around.
 - As an individual item, gold is one of the lightest items in the game that is not actually weightless. It is necessary to carry ten pieces of gold before any weight is even reported.

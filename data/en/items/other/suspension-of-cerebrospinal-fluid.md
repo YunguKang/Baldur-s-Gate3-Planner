@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Cerebrospinal Fluid
 
-**Suspension of Cerebrospinal Fluid** is an [Alchemical Extract](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Psychic Resistance](https://bg3.wiki/wiki/Elixir_of_Psychic_Resistance).
+**Suspension of Cerebrospinal Fluid** is an [Alchemical Extract](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md).
 
-This fluid, harvested from a humanoid brain enthralled and experimented on by [mind flayers](https://bg3.wiki/wiki/Mind_flayer) until it gained a life of its own, is the perfect ingredient for psychic potions.
+This fluid, harvested from a humanoid brain enthralled and experimented on by [mind flayers](../../races/mind-flayer.md) until it gained a life of its own, is the perfect ingredient for psychic potions.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 80 gp
@@ -31,4 +31,4 @@ This fluid, harvested from a humanoid brain enthralled and experimented on by [m
 
 ## Where to find
 
-- Crafted by combining 3 [Intellect Devourer Cerebellums](https://bg3.wiki/wiki/Intellect_Devourer_Cerebellum)
+- Crafted by combining 3 [Intellect Devourer Cerebellums](intellect-devourer-cerebellum.md)

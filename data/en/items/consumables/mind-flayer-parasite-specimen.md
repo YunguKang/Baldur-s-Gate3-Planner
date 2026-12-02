@@ -20,7 +20,7 @@ uids:
 
 # Mind Flayer Parasite Specimen
 
-> See also: [Illithid Powers](https://bg3.wiki/wiki/Illithid_Powers) and [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole)
+> See also: [Illithid Powers](../../features/illithid-powers/illithid-powers.md) and [Astral-Touched Tadpole](../other/astral-touched-tadpole.md)
 
 The Mind Flayer Parasite Specimen is a story item in Baldur's Gate 3.
 
@@ -28,7 +28,7 @@ Hanging suspended in murky slime, the living tadpole looks like some hideous cou
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Story Item
 - Weight: 0.2 kg (0.4 lb)
@@ -37,16 +37,16 @@ Hanging suspended in murky slime, the living tadpole looks like some hideous cou
 
 ### Effect
 
-Consuming a Mind Flayer Parasite Specimen unlocks an [Illithid Power](https://bg3.wiki/wiki/Illithid_powers).
+Consuming a Mind Flayer Parasite Specimen unlocks an [Illithid Power](../../features/illithid-powers/illithid-powers.md).
 
 ## Where to find
 
-- See [Mind Flayer Parasite Locations](https://bg3.wiki/wiki/Illithid_Powers#Mind_flayer_parasite_locations)
+- See [Mind Flayer Parasite Locations](../../features/illithid-powers/illithid-powers.md)
 
 ## Usage
 
-- A tadpole remains in a party member's inventory only until the [Illithid Power](https://bg3.wiki/wiki/Illithid_powers) skill tree is automatically unlocked, when the quest [Embrace Your Potential](https://bg3.wiki/wiki/Embrace_Your_Potential) is started. After this, obtained tadples do not get in the inventory anymore but are added directly to the Illithid Power skill tree interface, where they can be used to unlock illithid powers.
-- The Illithid Power skill tree is also unlocked after recruiting [Minthara](https://bg3.wiki/wiki/Minthara), because she already makes use of illithid powers.
+- A tadpole remains in a party member's inventory only until the [Illithid Power](../../features/illithid-powers/illithid-powers.md) skill tree is automatically unlocked, when the quest [Embrace Your Potential](../../quests/embrace-your-potential.md) is started. After this, obtained tadples do not get in the inventory anymore but are added directly to the Illithid Power skill tree interface, where they can be used to unlock illithid powers.
+- The Illithid Power skill tree is also unlocked after recruiting [Minthara](../../creatures/minthara.md), because she already makes use of illithid powers.
 
 ## Notes
 

@@ -17,7 +17,7 @@ uids:
 
 # Gauth Eyestalk
 
-**Gauth Eyestalk** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Gauth Eye](https://bg3.wiki/wiki/Suspension_of_Gauth_Eye), which is used to make [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power).
+**Gauth Eyestalk** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Gauth Eye](suspension-of-gauth-eye.md), which is used to make [Elixir of Battlemage's Power](../consumables/elixir-of-battlemages-power.md).
 
 Though noticeably smaller than a beholder's, [gauth's](https://forgottenrealms.fandom.com/wiki/Gauth) eyestalks can likewise shoot terrifying rays. Luckily this one has long perished.
 
@@ -31,9 +31,9 @@ Though noticeably smaller than a beholder's, [gauth's](https://forgottenrealms.f
 
 ## Where to find
 
-- Sold by [merchants](https://bg3.wiki/wiki/Trader) later in the game, including:
-  - [Blurg](https://bg3.wiki/wiki/Blurg) in The Lodge of the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Sold by [merchants](../../core-rules/traders.md) later in the game, including:
+  - [Blurg](../../creatures/blurg.md) in The Lodge of the [Lower City](../../locations/lower-city.md)
   - [Popper](https://bg3.wiki/wiki/Popper) the kobold in Rivington
-  - [Stylin' Horst](https://bg3.wiki/wiki/Horst) in Rivington
-- One is located in Balthazar's room in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
-- One is located in a room north of [Stylin' Horst's Potion](https://bg3.wiki/wiki/The_Velveteen_Elixir) Shop in [Rivington](https://bg3.wiki/wiki/Rivington)
+  - [Stylin' Horst](../../creatures/horst.md) in Rivington
+- One is located in Balthazar's room in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
+- One is located in a room north of [Stylin' Horst's Potion](https://bg3.wiki/wiki/The_Velveteen_Elixir) Shop in [Rivington](../../locations/rivington.md)

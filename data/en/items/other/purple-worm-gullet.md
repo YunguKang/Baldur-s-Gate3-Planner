@@ -17,7 +17,7 @@ uids:
 
 # Purple Worm Gullet
 
-**Purple Worm Gullet** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Suspension of Purple Worm Slime](https://bg3.wiki/wiki/Suspension_of_Purple_Worm_Slime), which is used to make [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin).
+**Purple Worm Gullet** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Purple Worm Slime](suspension-of-purple-worm-slime.md), which is used to make [Purple Worm Toxin](../consumables/purple-worm-toxin.md).
 
 Tiny veins of gemstone marble the gullet - evidence of the [worm's](https://forgottenrealms.fandom.com/wiki/Purple_worm) unique (and highly toxic) digestive system.
 

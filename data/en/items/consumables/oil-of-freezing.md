@@ -20,13 +20,13 @@ uids:
 
 # Oil of Freezing
 
-Oil of Freezing is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns.
+Oil of Freezing is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns.
 
 Coils of frost sprial against the vial's glass - in hushed environments, you can even hear it crackling
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -35,7 +35,7 @@ Coils of frost sprial against the vial's glass - in hushed environments, you can
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon in Oil of Freezing
 
@@ -45,22 +45,22 @@ Coils of frost sprial against the vial's glass - in hushed environments, you can
 
 Duration: 10 turns
 
-- Targets receive [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost) for 2 turns.
+- Targets receive [Encrusted with Frost](../../conditions/encrusted-with-frost.md) for 2 turns.
 
 ## Condition: Encrusted with Frost
 
-**[Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost)**
+**[Encrusted with Frost](../../conditions/encrusted-with-frost.md)**
 
 Duration: 2 turns
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- When there are 7 or more turns remaining, the entity must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d4 [Cold](https://bg3.wiki/wiki/Cold)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) and become [Frozen](https://bg3.wiki/wiki/Frozen). On a successful save, it only takes half damage. Afterward, the frost sloughs away.
-- Removed by [Burning](https://bg3.wiki/wiki/Burning).
+- Affected entity has [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- When there are 7 or more turns remaining, the entity must succeed a [DC](../../core-rules/dice-rolls.md) 12 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d4 [Cold](../../core-rules/damage-types/cold.md)[DRS](../../core-rules/damage-mechanics.md) and become [Frozen](../../conditions/frozen.md). On a successful save, it only takes half damage. Afterward, the frost sloughs away.
+- Removed by [Burning](../../conditions/burning.md).
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Suspension of Frost Salamander Tongue](https://bg3.wiki/wiki/Suspension_of_Frost_Salamander_Tongue) (procured from [Frost Salamander Tongue](https://bg3.wiki/wiki/Frost_Salamander_Tongue)) and any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Frost Salamander Tongue](../other/suspension-of-frost-salamander-tongue.md) (procured from [Frost Salamander Tongue](../other/frost-salamander-tongue.md)) and any [Sublimate](../../core-rules/alchemy.md)
 
 ## Notes
 
-- This item *cannot* be [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+- This item *cannot* be [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.

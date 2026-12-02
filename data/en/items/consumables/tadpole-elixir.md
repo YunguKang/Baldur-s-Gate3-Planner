@@ -18,13 +18,13 @@ uids:
 
 # Tadpole Elixir
 
-Tadpole Elixir is a rare [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) and [Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment).
+Tadpole Elixir is a rare [Elixir](elixirs.md) that grants [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) and [Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment).
 
 Stimulates the pineal gland in the brain, unlocking malevolent power.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,15 +33,15 @@ Stimulates the pineal gland in the brain, unlocking malevolent power.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Grants [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) and [Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment) (after using an [Illithid power](https://bg3.wiki/wiki/Illithid_powers)).
+[Bonus Action](../../core-rules/resources.md) Grants [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) and [Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment) (after using an [Illithid power](../../features/illithid-powers/illithid-powers.md)).
 
 ## Condition: Psionic Weakening
 
 **[Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution, Wisdom and Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). Replaces effects from other elixirs when drunk.
+- Affected entity has [Disadvantage](../../core-rules/advantage.md) on Constitution, Wisdom and Intelligence [Saving Throws](../../core-rules/saving-throws.md). Replaces effects from other elixirs when drunk.
 
 ## Condition: Psionic Enrichment
 
@@ -49,8 +49,8 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Duration: 3 turns
 
-- After using a tadpole power, affected entity gains [Advantage](https://bg3.wiki/wiki/Advantage) on all attacks for 3 rounds.
+- After using a tadpole power, affected entity gains [Advantage](../../core-rules/advantage.md) on all attacks for 3 rounds.
 
 ## Where to find
 
-- Can be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Sublimate of Tongue of Madness](https://bg3.wiki/wiki/Sublimate_of_Tongue_of_Madness) (procured from [Tongue of Madness](https://bg3.wiki/wiki/Tongue_of_Madness)) and any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Tongue of Madness](../other/sublimate-of-tongue-of-madness.md) (procured from [Tongue of Madness](../other/tongue-of-madness.md)) and any [Essence](../../core-rules/alchemy.md)

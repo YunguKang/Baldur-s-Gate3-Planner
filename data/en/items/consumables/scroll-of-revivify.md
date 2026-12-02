@@ -18,7 +18,7 @@ uids:
 
 # Scroll of Revivify
 
-**Scroll of Revivify** is a single-use scroll that allows the user to cast [Revivify](../../spells/level-3/revivify.md) to raise a [Companion](../../characters/companions.md) from death with 1 [Hit Point](https://bg3.wiki/wiki/Hit_Points). This scroll cannot be used on non-companion characters.
+**Scroll of Revivify** is a single-use scroll that allows the user to cast [Revivify](../../spells/level-3/revivify.md) to raise a [Companion](../../characters/companions.md) from death with 1 [Hit Point](../../core-rules/hit-points.md). This scroll cannot be used on non-companion characters.
 
 ## Properties
 
@@ -39,9 +39,9 @@ uids:
 ## Where to find
 
 - Starting item for most playable characters
-- Sold by some [Traders](https://bg3.wiki/wiki/Trader)
-- Among a pile of items in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 275 Y: -30
-- Behind a locked gate (DC 14 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) to lockpick) in a room above the [Dawnmasters' Memorial](https://bg3.wiki/wiki/Rosymorn_Monastery#Dawnmasters'_Memorial). To reach the room, jump through the broken window and climb up the vines.
+- Sold by some [Traders](../../core-rules/traders.md)
+- Among a pile of items in the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 275 Y: -30
+- Behind a locked gate (DC 14 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) to lockpick) in a room above the [Dawnmasters' Memorial](../../locations/rosymorn-monastery.md). To reach the room, jump through the broken window and climb up the vines.
 
 ## Notes
 

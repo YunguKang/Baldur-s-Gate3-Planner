@@ -40,4 +40,4 @@ Plump and juicy, this berry exudes a soothing, sweet smell.
 
 ## Where to find
 
-- Conjured by casting the [Goodberry](https://bg3.wiki/wiki/Goodberry) spell.
+- Conjured by casting the [Goodberry](../../spells/level-1/goodberry.md) spell.

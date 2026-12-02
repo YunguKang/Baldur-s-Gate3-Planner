@@ -17,7 +17,7 @@ uids:
 
 # Night Orchid
 
-**Night Orchid** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create a [Solution of Night Orchid](https://bg3.wiki/wiki/Solution_of_Night_Orchid), which is used to make [Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation).
+**Night Orchid** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Solution of Night Orchid](solution-of-night-orchid.md), which is used to make [Superior Elixir of Arcane Cultivation](../consumables/superior-elixir-of-arcane-cultivation.md).
 
 ## Properties
 
@@ -30,10 +30,10 @@ uids:
 
 ## Where to find
 
-- Throughout the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), including at X: 54 Y: 175, X: 39 Y: 35, and X: 88 Y: 104
+- Throughout the [Ruined Battlefield](../../locations/ruined-battlefield.md), including at X: 54 Y: 175, X: 39 Y: 35, and X: 88 Y: 104
 - Sold by [Popper](https://bg3.wiki/wiki/Popper)
-- In the hidden Night Orchid Cave within the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+- In the hidden Night Orchid Cave within the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 ## Trivia
 
-If the party first obtain this item in [Act Two](https://bg3.wiki/wiki/Act_Two) and the player character's approval with [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is high enough, it can be given to her, prompting unique [comments](https://bg3.wiki/wiki/Shadowheart#Act_Two) and dialogue.
+If the party first obtain this item in [Act Two](../../quests/acts/act-two.md) and the player character's approval with [Shadowheart](../../creatures/shadowheart.md) is high enough, it can be given to her, prompting unique [comments](../../creatures/shadowheart.md) and dialogue.

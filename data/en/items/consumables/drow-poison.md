@@ -23,13 +23,13 @@ uids:
 
 # Drow Poison
 
-Drow Poison is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or [thrown](https://bg3.wiki/wiki/Throw) as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+Drow Poison is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.
 
-Many [drow](https://bg3.wiki/wiki/Drow) cultivate poisons with religious fervour. After all, [Lolth](https://bg3.wiki/wiki/Lolth), their dread arachnid Goddess, is pleased by only the deadliest of concoctions.
+Many [drow](../../races/drow.md) cultivate poisons with religious fervour. After all, [Lolth](../../creatures/lolth.md), their dread arachnid Goddess, is pleased by only the deadliest of concoctions.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -39,13 +39,13 @@ Many [drow](https://bg3.wiki/wiki/Drow) cultivate poisons with religious fervour
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon with drow poison.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the poison to create a Drow Poison Cloud
+- [Throw](../../features/actions/throw.md) the poison to create a Drow Poison Cloud
 
 ## Condition: Coated in Drow Poison
 
@@ -53,18 +53,18 @@ Many [drow](https://bg3.wiki/wiki/Drow) cultivate poisons with religious fervour
 
 Duration: 10 turns
 
-- Targets must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Poisoned](https://bg3.wiki/wiki/Poisoned) and fall [Asleep](https://bg3.wiki/wiki/Sleeping).
+- Targets must succeed a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md) and fall [Asleep](../../conditions/sleeping.md).
 - On a successful save, targets receive [Inoculated: Drow Poison](https://bg3.wiki/wiki/Inoculated:_Drow_Poison) for 2 turns.
 
 ## Area: Drow Poison Cloud
 
-**[Drow Poison Cloud](https://bg3.wiki/wiki/Drow_Poison_Cloud)**Duration: 1 turnAoE: 1 m (3 ft) Radius Chance to set Poisoned. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Stricken with Drow Poison **[Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison)**[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13) • Affected entity is [Poisoned](https://bg3.wiki/wiki/Poisoned) and has fallen [Asleep](https://bg3.wiki/wiki/Sleeping).<br>• Lasts until affected entity has made a successful [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or takes damage.
+**[Drow Poison Cloud](https://bg3.wiki/wiki/Drow_Poison_Cloud)**Duration: 1 turnAoE: 1 m (3 ft) Radius Chance to set Poisoned. Type: [Cloud](../../core-rules/areas.md) Condition: Stricken with Drow Poison **[Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) • Affected entity is [Poisoned](../../conditions/poisoned.md) and has fallen [Asleep](../../conditions/sleeping.md).<br>• Lasts until affected entity has made a successful [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or takes damage.
 
 ## Where to find
 
 - Obtainable from various merchants and locations
 - Carried by some Drow enemies
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Swarming Toadstool](https://bg3.wiki/wiki/Essence_of_Swarming_Toadstool) (procured from [Swarming Toadstool](https://bg3.wiki/wiki/Swarming_Toadstool)) and any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Swarming Toadstool](../other/essence-of-swarming-toadstool.md) (procured from [Swarming Toadstool](../other/swarming-toadstool.md)) and any [Salt](../../core-rules/alchemy.md)
 
 ## Notes
 

@@ -17,7 +17,7 @@ uids:
 
 # Cloud Giant Finger
 
-**Cloud Giant Finger** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to grind them into [Salts of Cloud Giant Fingernails](https://bg3.wiki/wiki/Salts_of_Cloud_Giant_Fingernails), which is used to make [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength).
+**Cloud Giant Finger** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to grind them into [Salts of Cloud Giant Fingernails](salts-of-cloud-giant-fingernails.md), which is used to make [Elixir of Cloud Giant Strength](../consumables/elixir-of-cloud-giant-strength.md).
 
 The blood on this finger has clotted in strange swirling patterns - like a grotesque facsimile of cumulus clouds.
 
@@ -31,16 +31,16 @@ The blood on this finger has clotted in strange swirling patterns - like a grote
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including (but not limited to):
-  - [Act 1](https://bg3.wiki/wiki/Act_1)
-    - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) ([Underdark](https://bg3.wiki/wiki/Underdark)) starting at Level 6 (25% chance)
-    - [Blurg](https://bg3.wiki/wiki/Blurg) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) ([Underdark](https://bg3.wiki/wiki/Underdark)) after reaching Level 6
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, including (but not limited to):
+  - [Act 1](../../quests/acts/act-one.md)
+    - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md)) starting at Level 6 (25% chance)
+    - [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md)) after reaching Level 6
   - [Act 2](https://bg3.wiki/wiki/Act_2)
-    - [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon) inside the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
+    - [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon) inside the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
     - In the Brewer's Alchemist stash
   - [Act 3](https://bg3.wiki/wiki/Act_3)
-    - [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
-    - [Stylin' Horst](https://bg3.wiki/wiki/Horst) at his [Potion Shop](https://bg3.wiki/wiki/The_Velveteen_Elixir) in Wyrm's Crossing
+    - [Mystic Carrion](../../creatures/mystic-carrion.md) in the [Lower City](../../locations/lower-city.md)
+    - [Stylin' Horst](../../creatures/horst.md) at his [Potion Shop](https://bg3.wiki/wiki/The_Velveteen_Elixir) in Wyrm's Crossing
     - [Voiceless Penitent Bareki](https://bg3.wiki/wiki/Bareki), next to the Undercity Ruins [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
 
 ## Notes

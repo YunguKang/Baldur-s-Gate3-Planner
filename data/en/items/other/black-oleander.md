@@ -17,7 +17,7 @@ uids:
 
 # Black Oleander
 
-**Black Oleander** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy). Combine 3 of these to create [Vitriol of Oleander](https://bg3.wiki/wiki/Vitriol_of_Oleander), which is used to make [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance).
+**Black Oleander** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create [Vitriol of Oleander](vitriol-of-oleander.md), which is used to make [Elixir of Necrotic Resistance](../consumables/elixir-of-necrotic-resistance.md).
 
 Oft planted near graveyards and gifted to the sickest of patients, black [oleander](https://forgottenrealms.fandom.com/wiki/oleander) is believed to keep necrosis from spreading.
 
@@ -31,4 +31,4 @@ Oft planted near graveyards and gifted to the sickest of patients, black [oleand
 
 ## Where to find
 
-Various places on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield)
+Various places on the [Ruined Battlefield](../../locations/ruined-battlefield.md)

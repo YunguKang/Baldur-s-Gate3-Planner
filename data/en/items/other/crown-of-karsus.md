@@ -59,13 +59,13 @@ wiki_categories:
 
 ## Overview
 
-The Crown of Karsus is a very powerful item and anyone who wields it is said to obtain godlike powers. It is an invulnerable entity found [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) in [Act Three](https://bg3.wiki/wiki/Act_Three). Targeting it with [Karsus' Compulsion](https://bg3.wiki/wiki/Karsus'_Compulsion) is the penultimate goal of the final battle to defeat [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain).
+The Crown of Karsus is a very powerful item and anyone who wields it is said to obtain godlike powers. It is an invulnerable entity found [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) in [Act Three](../../quests/acts/act-three.md). Targeting it with [Karsus' Compulsion](../../spells/level-9/karsus-compulsion.md) is the penultimate goal of the final battle to defeat [The Netherbrain](../../creatures/the-netherbrain.md).
 
 ## History
 
 The crown was taken by the archdevil [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) and held in a vault for more than a thousand years. This was until someone managed to steal the crown from Mephistopheles and bring it back to Faerûn.
 
-Three Netherstones were removed from the crown and distributed between [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Enver Gortash](../../creatures/enver-gortash.md) and [Orin the Red](https://bg3.wiki/wiki/Orin). Through the power of the Netherstones the chosen can control whoever wears the crown, and the power that comes with it. At this point the game of Baldur's Gate 3 begins. For more information read [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge).
+Three Netherstones were removed from the crown and distributed between [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Enver Gortash](../../creatures/enver-gortash.md) and [Orin the Red](../../creatures/orin.md). Through the power of the Netherstones the chosen can control whoever wears the crown, and the power that comes with it. At this point the game of Baldur's Gate 3 begins. For more information read [The Dark Urge](../../creatures/the-dark-urge-origin.md).
 
 ## Involvement
 
@@ -73,7 +73,7 @@ The goal of the final battle's first phase is ultimately to bring the party's de
 
 ## Honour Mode
 
-On [Honour Mode](https://bg3.wiki/wiki/Honour_Mode) the artifact itself gains a free spell once per round, akin to a [Legendary Action](https://bg3.wiki/wiki/Legendary_action):
+On [Honour Mode](../../core-rules/difficulty.md) the artifact itself gains a free spell once per round, akin to a [Legendary Action](../../unsorted/legendary-actions.md):
 
 [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip) (Action)
 
@@ -84,10 +84,10 @@ Crush a creature's being with pure Netherese energy that can fork across to thre
 
 ## Related characters
 
-- [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - [Enver Gortash](../../creatures/enver-gortash.md)
-- [Orin the Red](https://bg3.wiki/wiki/Orin)
-- [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
+- [Orin the Red](../../creatures/orin.md)
+- [The Netherbrain](../../creatures/the-netherbrain.md)
 
 ## Related items
 
@@ -98,6 +98,6 @@ Crush a creature's being with pure Netherese energy that can fork across to thre
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
+- [Confront the Elder Brain](../../quests/confront-the-elder-brain.md)
 - [Control the Elder Brain](https://bg3.wiki/wiki/Control_the_Elder_Brain)
 - [Destroy the Elder Brain](https://bg3.wiki/wiki/Destroy_the_Elder_Brain)

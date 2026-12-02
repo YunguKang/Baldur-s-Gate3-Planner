@@ -17,13 +17,13 @@ uids:
 
 # Ashes of Dried Fey Flower
 
-**Ashes of Dried Fey Flower** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Essence](https://bg3.wiki/wiki/Alchemy#Extractions) to create the [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane).
+**Ashes of Dried Fey Flower** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Essence](../../core-rules/alchemy.md) to create the [Hag's Bane](../consumables/hags-bane.md).
 
 Floral needles of scent thread the air around this extract with the smell of honeysuckle, balmy eucalyptus, croacus and cyclamen.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,7 +32,7 @@ Floral needles of scent thread the air around this extract with the smell of hon
 
 ## Where to find
 
-- Inside a safe in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place)
+- Inside a safe in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place)
 
 ## Notes
 

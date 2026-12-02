@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Cloud Giant Strength
 
-Elixir of Cloud Giant Strength is an [elixir](https://bg3.wiki/wiki/Elixir) that increases [Strength](https://bg3.wiki/wiki/Strength) when consumed.
+Elixir of Cloud Giant Strength is an [elixir](elixirs.md) that increases [Strength](../../core-rules/abilities/strength.md) when consumed.
 
 Angling this solution just so refracts the colours of sunrise within.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,14 +34,14 @@ Angling this solution just so refracts the colours of sunrise within.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to increase your [Strength](https://bg3.wiki/wiki/Strength) to 27.
+- Consume the elixir to increase your [Strength](../../core-rules/abilities/strength.md) to 27.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the elixir to increase the [Strength](https://bg3.wiki/wiki/Strength) of all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the elixir to increase the [Strength](../../core-rules/abilities/strength.md) of all creatures in a small 1 m (3 ft) radius.
   - Replaces effects of other elixirs when applied this way as well.
   - The effect lasts only 10 turns when applied this way.
 
@@ -49,35 +49,35 @@ Angling this solution just so refracts the colours of sunrise within.
 
 **[Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Strength](https://bg3.wiki/wiki/Strength) increased to 27.
+- [Strength](../../core-rules/abilities/strength.md) increased to 27.
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Salts of Cloud Giant Fingernails](https://bg3.wiki/wiki/Salts_of_Cloud_Giant_Fingernails) (procured from [Cloud Giant Finger](https://bg3.wiki/wiki/Cloud_Giant_Finger)) and any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Cloud Giant Fingernails](../other/salts-of-cloud-giant-fingernails.md) (procured from [Cloud Giant Finger](../other/cloud-giant-finger.md)) and any [Suspension](../../core-rules/alchemy.md)
 - Sold by any merchant who has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 9*; as stock is generated semi-random, merchants may have anywhere from 0 to 2:
-  - [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the main floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and in a house north to [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) in [Lower City](https://bg3.wiki/wiki/Lower_City)
-  - [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) at [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in [Lower City](https://bg3.wiki/wiki/Lower_City) (if healed with the [Noblestalk](https://bg3.wiki/wiki/Noblestalk) during [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker))
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in [Lower City](https://bg3.wiki/wiki/Lower_City) (if given the [Noblestalk](https://bg3.wiki/wiki/Noblestalk) during [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker))
-  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) at [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
-  - [Helsik](https://bg3.wiki/wiki/Helsik) at [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) in [Lower City](https://bg3.wiki/wiki/Lower_City)
-  - [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), the [Merregon](https://bg3.wiki/wiki/Merregon) vendor who is part of [Yurgir's](https://bg3.wiki/wiki/Yurgir) retinue in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
-  - [Mattis](https://bg3.wiki/wiki/Mattis) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) and outside of [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 59 Y: -127
-  - [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco) at [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) in [Lower City](https://bg3.wiki/wiki/Lower_City)
-  - [Popper](https://bg3.wiki/wiki/Popper) the kobold at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) and on the main floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Stylin' Horst](https://bg3.wiki/wiki/Horst) at [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir), the floor above [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
-  - [Traveller Griska](https://bg3.wiki/wiki/Griska) on the ground floor of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+  - [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md) and in a house north to [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) in [Lower City](../../locations/lower-city.md)
+  - [Baelen Bonecloak](../../creatures/baelen-bonecloak.md) at [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) in [Lower City](../../locations/lower-city.md) (if healed with the [Noblestalk](../other/noblestalk.md) during [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md))
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) in [Lower City](../../locations/lower-city.md) (if given the [Noblestalk](../other/noblestalk.md) during [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md))
+  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) at [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+  - [Helsik](../../creatures/helsik.md) at [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) in [Lower City](../../locations/lower-city.md)
+  - [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), the [Merregon](../../races/merregon.md) vendor who is part of [Yurgir's](https://bg3.wiki/wiki/Yurgir) retinue in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
+  - [Mattis](https://bg3.wiki/wiki/Mattis) at the [Last Light Inn](../../locations/last-light-inn.md) and outside of [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in [Rivington](../../locations/rivington.md) at X: 59 Y: -127
+  - [Oliver Tefoco](../../creatures/oliver-tefoco.md) at [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) in [Lower City](../../locations/lower-city.md)
+  - [Popper](https://bg3.wiki/wiki/Popper) the kobold at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
+  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at [Last Light Inn](../../locations/last-light-inn.md) and on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) at [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Stylin' Horst](../../creatures/horst.md) at [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir), the floor above [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+  - [Traveller Griska](../../creatures/griska.md) on the ground floor of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 - Found in the following locations:
   - Inside the sarcophagus belonging to [Zina](https://bg3.wiki/wiki/Zina) at X: 1225 Y: 790 in the [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum)
-  - Next to [Koll](https://bg3.wiki/wiki/Koll_(kobold)) at X: 235 Y: 45 in [High Hall](https://bg3.wiki/wiki/High_Hall)
-  - Inside the display case in the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) at X: 8 Y: -1024 (has a 1 in 3 chance to contain one; the other options being a [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation) or an [Elixir of Psychic Resistance](https://bg3.wiki/wiki/Elixir_of_Psychic_Resistance))
+  - Next to [Koll](https://bg3.wiki/wiki/Koll_(kobold)) at X: 235 Y: 45 in [High Hall](../../locations/high-hall.md)
+  - Inside the display case in the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) at X: 8 Y: -1024 (has a 1 in 3 chance to contain one; the other options being a [Supreme Elixir of Arcane Cultivation](supreme-elixir-of-arcane-cultivation.md) or an [Elixir of Psychic Resistance](elixir-of-psychic-resistance.md))
 
 ## Notes
 
-- The earliest vendors to stock [Cloud Giant Fingers](https://bg3.wiki/wiki/Cloud_Giant_Finger) are [Blurg](https://bg3.wiki/wiki/Blurg) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark), starting at level 6. Thus it is possible to [craft](https://bg3.wiki/wiki/Alchemy) this elixir while still in [Act One](https://bg3.wiki/wiki/Act_One).
-- As the 27 [Strength](https://bg3.wiki/wiki/Strength) provided by this elixir lasts until long rest, it is arguably the most useful in the game for Strength-based party members. If the party have sufficient quantities of this elixir once it becomes available, characters can be [respecced](https://bg3.wiki/wiki/Respec) with 8 Strength and have ability score points and feats which would have been used to increase Strength allocated elsewhere. For example:
-  - Stat points may be reallocated to [Dexterity](https://bg3.wiki/wiki/Dexterity) to increase AC and [initiative](https://bg3.wiki/wiki/Initiative) or [Constitution](https://bg3.wiki/wiki/Constitution) to increase HP.
-  - An [Ability Improvement](https://bg3.wiki/wiki/Feats#Ability_Improvement) feat used on Strength may instead be used on the [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler_(feat)) feat, which massively benefits high-Strength characters that primarily use [Throw](https://bg3.wiki/wiki/Throw) attacks or [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike). Otherwise, characters might take broadly useful feats like [Alert](https://bg3.wiki/wiki/Alert_(feat)) or [Lucky](https://bg3.wiki/wiki/Lucky_(feat)).
+- The earliest vendors to stock [Cloud Giant Fingers](../other/cloud-giant-finger.md) are [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md), starting at level 6. Thus it is possible to [craft](../../core-rules/alchemy.md) this elixir while still in [Act One](../../quests/acts/act-one.md).
+- As the 27 [Strength](../../core-rules/abilities/strength.md) provided by this elixir lasts until long rest, it is arguably the most useful in the game for Strength-based party members. If the party have sufficient quantities of this elixir once it becomes available, characters can be [respecced](../../creatures/withers.md) with 8 Strength and have ability score points and feats which would have been used to increase Strength allocated elsewhere. For example:
+  - Stat points may be reallocated to [Dexterity](../../core-rules/abilities/dexterity.md) to increase AC and [initiative](../../core-rules/initiative.md) or [Constitution](../../core-rules/abilities/constitution.md) to increase HP.
+  - An [Ability Improvement](../../feats/feats.md) feat used on Strength may instead be used on the [Tavern Brawler](../../feats/feats.md) feat, which massively benefits high-Strength characters that primarily use [Throw](../../features/actions/throw.md) attacks or [Unarmed Strikes](../../features/actions/unarmed-strike.md). Otherwise, characters might take broadly useful feats like [Alert](../../feats/feats.md) or [Lucky](https://bg3.wiki/wiki/Lucky_(feat)).

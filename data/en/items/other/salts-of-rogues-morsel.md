@@ -18,13 +18,13 @@ uids:
 
 # Salts of Rogue's Morsel
 
-**Salts of Rogue's Morsel** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing).
+**Salts of Rogue's Morsel** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Potion of Healing](../consumables/potion-of-healing.md).
 
 Created using the dried gills of the rogue's morsel mushroom, this powder smells surprisingly sweet.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,4 +33,4 @@ Created using the dried gills of the rogue's morsel mushroom, this powder smells
 
 ## Where to find
 
-- Crafted by combining 3 [Rogue's Morsels](https://bg3.wiki/wiki/Rogue%27s_Morsel)
+- Crafted by combining 3 [Rogue's Morsels](rogues-morsel.md)

@@ -17,13 +17,13 @@ uids:
 
 # Suspension of Mergrass
 
-**Suspension of Mergrass** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Sublimate](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading).
+**Suspension of Mergrass** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Sublimate](../../core-rules/alchemy.md) to create [Potion of Mind Reading](../consumables/potion-of-mind-reading.md).
 
 Touching a little of the substance to your lips, you begin to hear muffled pulses of sound - daubs of thoughts belonging to those nearby.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Touching a little of the substance to your lips, you begin to hear muffled pulse
 
 ## Where to find
 
-- Crafted by combining 3 [Mergrasses](https://bg3.wiki/wiki/Mergrass)
+- Crafted by combining 3 [Mergrasses](mergrass.md)

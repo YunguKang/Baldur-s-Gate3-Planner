@@ -16,7 +16,7 @@ wiki_categories:
 
 > This page is about consumable items listed as Potions on the Alchemy tab. For a list of weapon coatings, see [Coatings](coatings.md). For a list of Elixirs, see [Elixirs](elixirs.md). For a full list of liquid consumables, see [Alchemy](../../core-rules/alchemy.md).
 
-**Potions** are [Consumables](consumables.md) that can restore [Hit Points](https://bg3.wiki/wiki/Hit_Points), cure [Conditions](../../core-rules/conditions.md), or to grant a variety of other effects when consumed (or, in some cases, applied after being [thrown](../../features/actions/throw.md)). These effects can range from gaining extra actions in combat, speaking to animals, or even gaining the benefit of [Long Rest](https://bg3.wiki/wiki/Long_Rest) without resting.
+**Potions** are [Consumables](consumables.md) that can restore [Hit Points](../../core-rules/hit-points.md), cure [Conditions](../../core-rules/conditions.md), or to grant a variety of other effects when consumed (or, in some cases, applied after being [thrown](../../features/actions/throw.md)). These effects can range from gaining extra actions in combat, speaking to animals, or even gaining the benefit of [Long Rest](../../core-rules/resting.md) without resting.
 
 Potions can be looted, bought from vendors, or crafted with the [Alchemy](../../core-rules/alchemy.md) system.
 
@@ -32,10 +32,10 @@ All healing potions also remove the condition [Burning](../../conditions/burning
 
 | Name | Heal Amount | Value | Trade Level[1] | Throwable | Crafting |
 |---|---|---|---|---|---|
-| [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) | 2d4+2 [Hit Points](../../core-rules/hit-points.md) | 10 | 1 | Yes | 3 [Rogue's Morsel](https://bg3.wiki/wiki/Rogue's_Morsel) + any [Suspension](https://bg3.wiki/wiki/Suspension) |
-| [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) | 4d4+4 [Hit Points](../../core-rules/hit-points.md) | 16 | 1 | Yes | 3 [Balsam](https://bg3.wiki/wiki/Balsam) + any [Salt](https://bg3.wiki/wiki/Salt) |
-| [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing) | 8d4+8 [Hit Points](../../core-rules/hit-points.md) | 25 | 8[2] | Yes | 3 [Yellow Musk Creeper Petals](https://bg3.wiki/wiki/Yellow_Musk_Creeper_Petals) + any [Suspension](https://bg3.wiki/wiki/Suspension). |
-| [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing) | 10d4+20 [Hit Points](../../core-rules/hit-points.md) | 45 | 11[2] | Yes | 3 [Ki-Rin Hair](https://bg3.wiki/wiki/Ki-Rin_Hair) + any [Ash](https://bg3.wiki/wiki/Ash) |
+| [Potion of Healing](potion-of-healing.md) | 2d4+2 [Hit Points](../../core-rules/hit-points.md) | 10 | 1 | Yes | 3 [Rogue's Morsel](../other/rogues-morsel.md) + any [Suspension](../../core-rules/alchemy.md) |
+| [Potion of Greater Healing](potion-of-greater-healing.md) | 4d4+4 [Hit Points](../../core-rules/hit-points.md) | 16 | 1 | Yes | 3 [Balsam](../other/balsam.md) + any [Salt](../../core-rules/alchemy.md) |
+| [Potion of Superior Healing](potion-of-superior-healing.md) | 8d4+8 [Hit Points](../../core-rules/hit-points.md) | 25 | 8[2] | Yes | 3 [Yellow Musk Creeper Petals](../other/yellow-musk-creeper-petals.md) + any [Suspension](../../core-rules/alchemy.md). |
+| [Potion of Supreme Healing](potion-of-supreme-healing.md) | 10d4+20 [Hit Points](../../core-rules/hit-points.md) | 45 | 11[2] | Yes | 3 [Ki-Rin Hair](../other/ki-rin-hair.md) + any [Ash](https://bg3.wiki/wiki/Ash) |
 
 1. ↑ Trade level means here the level requirement for buying the consumable item.
 2. ↑ 2.0 2.1 Potions of Superior and Supreme Healing can be bought from [Jeera](https://bg3.wiki/wiki/Jeera) at level 1.
@@ -44,20 +44,20 @@ All healing potions also remove the condition [Burning](../../conditions/burning
 
 | Name | Effect | Duration | Value | Trade Level[1] | Throwable | Crafting |
 |---|---|---|---|---|---|---|
-| [Antidote](https://bg3.wiki/wiki/Antidote) | Removes all [poisons](https://bg3.wiki/wiki/Poisoned_(status_group)) | - | 13 | 1 | Yes | 3 [Mugwort](https://bg3.wiki/wiki/Mugwort) + any [Suspension](https://bg3.wiki/wiki/Suspension) |
-| [Basilisk Oil](https://bg3.wiki/wiki/Basilisk_Oil) | Removes all [petrifications](https://bg3.wiki/wiki/Petrified_(status_group)) | - | 10 | 1 | Yes | - |
-| [Potion of Angelic Reprieve](https://bg3.wiki/wiki/Potion_of_Angelic_Reprieve) | [Potion of Angelic Relief](https://bg3.wiki/wiki/Potion_of_Angelic_Relief) | 2 | 90 | 1[2] | No | 3 [Unicorn Horn](https://bg3.wiki/wiki/Unicorn_Horn) + any [Salt](https://bg3.wiki/wiki/Salt) |
-| [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber) | [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber_(condition)) | 2 | 200 | 1[3] | No | 3 [Planetar Feather](https://bg3.wiki/wiki/Planetar_Feather) + any [Suspension](https://bg3.wiki/wiki/Suspension) |
-| [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking) | [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition)) | Until long rest | 13 | 1 | No | 3 [Acorn Truffle](https://bg3.wiki/wiki/Acorn_Truffle) + any [Salt](https://bg3.wiki/wiki/Salt) |
-| [Potion of Feather Fall](https://bg3.wiki/wiki/Potion_of_Feather_Fall) | [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition)) | 10 | 13 | 1 | Yes | 3 [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus) + any [Essence](../../core-rules/alchemy.md) |
-| [Potion of Flying](https://bg3.wiki/wiki/Potion_of_Flying) | [Flight](https://bg3.wiki/wiki/Flight) | 10 | 30 | 6 | Yes | 3 [Eagle Feather](https://bg3.wiki/wiki/Eagle_Feather) + any [Essence](../../core-rules/alchemy.md) |
-| [Potion of Gaseous Form](https://bg3.wiki/wiki/Potion_of_Gaseous_Form) | [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 10 | 60 | 1 | No | - |
-| [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting) | [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting_(condition)) | 10 | 13 | 6 | Yes | 3 [Wispweed](https://bg3.wiki/wiki/Wispweed) + any [Ashes](../../core-rules/alchemy.md) |
-| [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) | [Invisible](https://bg3.wiki/wiki/Invisible) | 10 | 65 | 1 | Yes | 3 [Imp Patagium](https://bg3.wiki/wiki/Imp_Patagium) + any [Essence](../../core-rules/alchemy.md) |
-| [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading) | [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) | Until long rest | 20 | 1 | No | 3 [Mergrass](https://bg3.wiki/wiki/Mergrass) + any [Sublimate](https://bg3.wiki/wiki/Sublimate) |
+| [Antidote](antidote.md) | Removes all [poisons](../../conditions/technical/poisoned-status-group.md) | - | 13 | 1 | Yes | 3 [Mugwort](../other/mugwort.md) + any [Suspension](../../core-rules/alchemy.md) |
+| [Basilisk Oil](basilisk-oil.md) | Removes all [petrifications](../../conditions/technical/petrified-status-group.md) | - | 10 | 1 | Yes | - |
+| [Potion of Angelic Reprieve](potion-of-angelic-reprieve.md) | [Potion of Angelic Relief](https://bg3.wiki/wiki/Potion_of_Angelic_Relief) | 2 | 90 | 1[2] | No | 3 [Unicorn Horn](../other/unicorn-horn.md) + any [Salt](../../core-rules/alchemy.md) |
+| [Potion of Angelic Slumber](potion-of-angelic-slumber.md) | [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber_(condition)) | 2 | 200 | 1[3] | No | 3 [Planetar Feather](../other/planetar-feather.md) + any [Suspension](../../core-rules/alchemy.md) |
+| [Potion of Animal Speaking](potion-of-animal-speaking.md) | [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition)) | Until long rest | 13 | 1 | No | 3 [Acorn Truffle](../other/acorn-truffle.md) + any [Salt](../../core-rules/alchemy.md) |
+| [Potion of Feather Fall](potion-of-feather-fall.md) | [Feather Fall](../../conditions/feather-fall-condition.md) | 10 | 13 | 1 | Yes | 3 [Autumncrocus](../other/autumncrocus.md) + any [Essence](../../core-rules/alchemy.md) |
+| [Potion of Flying](potion-of-flying.md) | [Flight](https://bg3.wiki/wiki/Flight) | 10 | 30 | 6 | Yes | 3 [Eagle Feather](../other/eagle-feather.md) + any [Essence](../../core-rules/alchemy.md) |
+| [Potion of Gaseous Form](https://bg3.wiki/wiki/Potion_of_Gaseous_Form) | [Gaseous Form](../../conditions/gaseous-form-condition.md) | 10 | 60 | 1 | No | - |
+| [Potion of Glorious Vaulting](potion-of-glorious-vaulting.md) | [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting_(condition)) | 10 | 13 | 6 | Yes | 3 [Wispweed](../other/wispweed.md) + any [Ashes](../../core-rules/alchemy.md) |
+| [Potion of Invisibility](potion-of-invisibility.md) | [Invisible](../../conditions/invisible.md) | 10 | 65 | 1 | Yes | 3 [Imp Patagium](../other/imp-patagium.md) + any [Essence](../../core-rules/alchemy.md) |
+| [Potion of Mind Reading](potion-of-mind-reading.md) | [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) | Until long rest | 20 | 1 | No | 3 [Mergrass](../other/mergrass.md) + any [Sublimate](../../core-rules/alchemy.md) |
 | [Potion of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep) | [Sleeping](../../conditions/sleeping.md) | 3 | 25 | –[4] | Yes | - |
-| [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed) | [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) | 3 | 20 | 1[5] | Yes | 3 [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear) + any [Salt](https://bg3.wiki/wiki/Salt) |
-| [Remedial Potion](https://bg3.wiki/wiki/Remedial_Potion) | Removes [blindness](../../unsorted/blinded-status-group.md), [disease](../../unsorted/diseased-status-group.md), [poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [paralyzation](https://bg3.wiki/wiki/Paralyzed_(status_group)), [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)), and [Silenced](../../conditions/silenced.md) | - | 25 | 6 | Yes | 3 [Xorn Scales](https://bg3.wiki/wiki/Xorn_Scales) + any [Suspension](https://bg3.wiki/wiki/Suspension) |
+| [Potion of Speed](potion-of-speed.md) | [Hastened](../../conditions/hastened-condition.md) | 3 | 20 | 1[5] | Yes | 3 [Hyena Ear](../other/hyena-ear.md) + any [Salt](../../core-rules/alchemy.md) |
+| [Remedial Potion](remedial-potion.md) | Removes [blindness](../../unsorted/blinded-status-group.md), [disease](../../unsorted/diseased-status-group.md), [poisoned](../../conditions/technical/poisoned-status-group.md), [paralyzation](../../conditions/technical/paralyzed-status-group.md), [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)), and [Silenced](../../conditions/silenced.md) | - | 25 | 6 | Yes | 3 [Xorn Scales](../other/xorn-scales.md) + any [Suspension](../../core-rules/alchemy.md) |
 
 1. ↑ Trade level means here the level requirement for buying the consumable item.
 2. ↑ Potions of Angelic Reprieve can only be bought from [Koll](https://bg3.wiki/wiki/Koll_(kobold)), [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv), and [Lucretious](https://bg3.wiki/wiki/Lucretious).
@@ -67,7 +67,7 @@ All healing potions also remove the condition [Burning](../../conditions/burning
 
 ## Hag's potions
 
-These potions are at the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md) in the Acrid Workshop in [Act One](../../unsorted/act-one.md). Some are also in her lair under the [Blushing Mermaid](../../locations/the-blushing-mermaid.md) in [Act Three](https://bg3.wiki/wiki/Act_Three). Unlike other potions, most of these do not have positive effects. While they primarily exist as background flavour for [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) and their related actions, they may also be useful when utilized judiciously for certain battles (e.g., bosses).
+These potions are at the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md) in the Acrid Workshop in [Act One](../../unsorted/act-one.md). Some are also in her lair under the [Blushing Mermaid](../../locations/the-blushing-mermaid.md) in [Act Three](../../quests/acts/act-three.md). Unlike other potions, most of these do not have positive effects. While they primarily exist as background flavour for [Auntie Ethel](../../creatures/auntie-ethel.md) and their related actions, they may also be useful when utilized judiciously for certain battles (e.g., bosses).
 
 Aside from the effects listed in their in-game descriptions, these all have unlisted negative/positive effects (see individual wiki pages for details).
 
@@ -78,16 +78,16 @@ Consuming any of these special potions for the first time in a playthrough earns
 | Name | Condition | Duration | Effect |
 |---|---|---|---|
 | [A Mother's Loathing](https://bg3.wiki/wiki/A_Mother's_Loathing) | [Mother's Loathing](https://bg3.wiki/wiki/Mother's_Loathing_(condition)) | Until long rest | Gains [Bite](https://bg3.wiki/wiki/Bite_(Mother's_Loathing)) |
-| [Boon of the Hag](https://bg3.wiki/wiki/Boon_of_the_Hag)[1] | [Auntie Ethel's Special Brew](https://bg3.wiki/wiki/Auntie_Ethel's_Special_Brew) | 10 | Deals 2d6 [Poison](https://bg3.wiki/wiki/Poison) at the start of every turn until a successful [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
-| [Broken Promises](https://bg3.wiki/wiki/Broken_Promises) | [Broken Promises](https://bg3.wiki/wiki/Broken_Promises_(condition)) | Until long rest | [Strength](../../core-rules/abilities/strength.md) is increased by 2. Strength is decreased indefinitely by 1 after that [Long Rest](https://bg3.wiki/wiki/Long_Rest). |
-| [Butterflies in the Stomach](https://bg3.wiki/wiki/Butterflies_in_the_Stomach) | [Haemorrhaged](https://bg3.wiki/wiki/Haemorrhaged) | 5 | Takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the end of each turn. |
-| [Faltering Will](https://bg3.wiki/wiki/Faltering_Will) | [Faltering Will](https://bg3.wiki/wiki/Faltering_Will_(condition)) | Until long rest | [Disadvantage](../../core-rules/advantage.md) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). |
-| [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone) | [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone_(condition)) | Until long rest | Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison). |
+| [Boon of the Hag](https://bg3.wiki/wiki/Boon_of_the_Hag)[1] | [Auntie Ethel's Special Brew](https://bg3.wiki/wiki/Auntie_Ethel's_Special_Brew) | 10 | Deals 2d6 [Poison](../../core-rules/damage-types/poison.md) at the start of every turn until a successful [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). |
+| [Broken Promises](https://bg3.wiki/wiki/Broken_Promises) | [Broken Promises](https://bg3.wiki/wiki/Broken_Promises_(condition)) | Until long rest | [Strength](../../core-rules/abilities/strength.md) is increased by 2. Strength is decreased indefinitely by 1 after that [Long Rest](../../core-rules/resting.md). |
+| [Butterflies in the Stomach](https://bg3.wiki/wiki/Butterflies_in_the_Stomach) | [Haemorrhaged](https://bg3.wiki/wiki/Haemorrhaged) | 5 | Takes 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage at the end of each turn. |
+| [Faltering Will](https://bg3.wiki/wiki/Faltering_Will) | [Faltering Will](https://bg3.wiki/wiki/Faltering_Will_(condition)) | Until long rest | [Disadvantage](../../core-rules/advantage.md) on Wisdom [Saving Throws](../../core-rules/saving-throws.md). |
+| [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone) | [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone_(condition)) | Until long rest | Gain [Resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md). |
 | [Insanity's Kiss](https://bg3.wiki/wiki/Insanity's_Kiss) | [Insanity's Kiss](https://bg3.wiki/wiki/Insanity's_Kiss_(condition)) | 5 | Hostile to all other creatures for the condition's duration. |
-| [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice) | [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition)) | Until long rest | Wisdom is indefinitely reduced by 1. |
+| [Lover's Avarice](lovers-avarice.md) | [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition)) | Until long rest | Wisdom is indefinitely reduced by 1. |
 | [Lost Time](https://bg3.wiki/wiki/Lost_Time) | [Lost Time](https://bg3.wiki/wiki/Lost_Time_(condition)) | 50 | [Armour Class](../../core-rules/armour-class.md) is reduced by 2. Can't take [Reaction](../../core-rules/resources.md). |
 | [Missing Pets](https://bg3.wiki/wiki/Missing_Pets) | [Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition)) | 3 | Cannot move. Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
-| [Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams) | [Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams_(condition)) | Until long rest | Takes 3d6 [Psychic](https://bg3.wiki/wiki/Psychic) during its next Long Rest. |
+| [Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams) | [Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams_(condition)) | Until long rest | Takes 3d6 [Psychic](../../core-rules/damage-types/psychic.md) during its next Long Rest. |
 
 1. ↑ Not found in either lair, see item page for details on acquisition
 
@@ -97,10 +97,10 @@ These are consumables which cannot be thrown. Their function seems to imitate th
 
 | Name | Condition | Duration | Effect |
 |---|---|---|---|
-| [Dream Mist](https://bg3.wiki/wiki/Dream_Mist) | [Dream Mist Apparitions](https://bg3.wiki/wiki/Dream_Mist_Apparitions) | 3 | Equivalent to the [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) condition. |
+| [Dream Mist](https://bg3.wiki/wiki/Dream_Mist) | [Dream Mist Apparitions](https://bg3.wiki/wiki/Dream_Mist_Apparitions) | 3 | Equivalent to the [Incapacitated](../../conditions/incapacitated-condition.md) condition. |
 | [Essence of Ether](https://bg3.wiki/wiki/Essence_of_Ether) | [Ether-Essence Slumber](https://bg3.wiki/wiki/Ether-Essence_Slumber) | 2 | Equivalent to the [Sleeping](../../conditions/sleeping.md) condition. |
 | [Silkroot](https://bg3.wiki/wiki/Silkroot) | [Silkroot Euphoria](https://bg3.wiki/wiki/Silkroot_Euphoria) | 3 | Equivalent to the [Drunk](../../conditions/drunk.md) condition. |
-| [Terazul](https://bg3.wiki/wiki/Terazul) | [The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters) | 2 | Equivalent to the [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) condition, but also stacks with it. |
+| [Terazul](https://bg3.wiki/wiki/Terazul) | [The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters) | 2 | Equivalent to the [Hastened](../../conditions/hastened-condition.md) condition, but also stacks with it. |
 
 ## Unique potions
 
@@ -108,12 +108,12 @@ These potions are one-of-a-kind, some of which have powerful effects.
 
 | Name | Condition | Duration | Effect |
 |---|---|---|---|
-| [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote) | [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote_(condition)) | 10 | Grants [Poison](https://bg3.wiki/wiki/Poison) resistance and nullifies certain [Duergar](../../races/dwarf.md) poisons. |
-| [Elixir of Health](https://bg3.wiki/wiki/Elixir_of_Health) | - | - | Neutralize all [poisons](https://bg3.wiki/wiki/Poisoned_(Condition_Type)), [blindness](../../unsorted/blinded-status-group.md), [petrification](https://bg3.wiki/wiki/Petrified_(status_group)), and [diseases](../../unsorted/diseased-status-group.md). |
-| [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus) | [Curative Antidote](https://bg3.wiki/wiki/Curative_Antidote) | 1 | Neutralizes all [poisons](https://bg3.wiki/wiki/Poisoned_(Condition_Type)) and grant [Advantage](../../core-rules/advantage.md) on Saving Throws against poisons. |
-| [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir) | [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | 10 | Goes into a protective coma. They become [Resistant](https://bg3.wiki/wiki/Resistant) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic). [Disease](../../unsorted/diseased-status-group.md) and [poison](https://bg3.wiki/wiki/Poisoned_(status_group)) no longer have any effect. |
-| [Potion of Everlasting Vigour](https://bg3.wiki/wiki/Potion_of_Everlasting_Vigour) | - | Permanent | Increases your [Strength](../../core-rules/abilities/strength.md) by 2. |
-| [Potion of Vitality](https://bg3.wiki/wiki/Potion_of_Vitality) | - | - | Cures any [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) or [Diseased](../../unsorted/diseased-status-group.md) |
+| [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote) | [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote_(condition)) | 10 | Grants [Poison](../../core-rules/damage-types/poison.md) resistance and nullifies certain [Duergar](../../races/dwarf.md) poisons. |
+| [Elixir of Health](https://bg3.wiki/wiki/Elixir_of_Health) | - | - | Neutralize all [poisons](../../conditions/technical/poisoned-status-group.md), [blindness](../../unsorted/blinded-status-group.md), [petrification](../../conditions/technical/petrified-status-group.md), and [diseases](../../unsorted/diseased-status-group.md). |
+| [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus) | [Curative Antidote](https://bg3.wiki/wiki/Curative_Antidote) | 1 | Neutralizes all [poisons](../../conditions/technical/poisoned-status-group.md) and grant [Advantage](../../core-rules/advantage.md) on Saving Throws against poisons. |
+| [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir) | [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | 10 | Goes into a protective coma. They become [Resistant](../../core-rules/resistances.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md). [Disease](../../unsorted/diseased-status-group.md) and [poison](../../conditions/technical/poisoned-status-group.md) no longer have any effect. |
+| [Potion of Everlasting Vigour](potion-of-everlasting-vigour.md) | - | Permanent | Increases your [Strength](../../core-rules/abilities/strength.md) by 2. |
+| [Potion of Vitality](https://bg3.wiki/wiki/Potion_of_Vitality) | - | - | Cures any [Poisoned](../../conditions/technical/poisoned-status-group.md) or [Diseased](../../unsorted/diseased-status-group.md) |
 
 ## Legacy potions
 

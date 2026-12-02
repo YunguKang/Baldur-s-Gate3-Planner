@@ -31,7 +31,7 @@ Enfolded in darkness, monsters and tucked-away treasures hide, glimpsed only by 
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.2 kg (0.4 lb)
@@ -41,7 +41,7 @@ Enfolded in darkness, monsters and tucked-away treasures hide, glimpsed only by 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Drink to gain the condition [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision_(condition)), allowing the ability to see in the dark up to 12 m (40 ft).
 
@@ -49,10 +49,10 @@ Enfolded in darkness, monsters and tucked-away treasures hide, glimpsed only by 
 
 **[Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Can see in the dark up to 12 m (40 ft).
 
 ## Where to find
 
-- Crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy) by combining [Essence of Crystalline Lens](https://bg3.wiki/wiki/Essence_of_Crystalline_Lens) (procured from [Crystalline Lens](https://bg3.wiki/wiki/Crystalline_Lens)) and any [Salt](https://bg3.wiki/wiki/Alchemy#Extractions)
+- Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Crystalline Lens](../other/essence-of-crystalline-lens.md) (procured from [Crystalline Lens](../other/crystalline-lens.md)) and any [Salt](../../core-rules/alchemy.md)

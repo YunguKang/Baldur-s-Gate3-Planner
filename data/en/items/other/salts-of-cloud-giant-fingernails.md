@@ -17,13 +17,13 @@ uids:
 
 # Salts of Cloud Giant Fingernails
 
-**Salts of Cloud Giant Fingernails** is an [Alchemical Extraction](https://bg3.wiki/wiki/Alchemy). It can be combined with any [Suspension](https://bg3.wiki/wiki/Alchemy#Extractions) to create [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength).
+**Salts of Cloud Giant Fingernails** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create [Elixir of Cloud Giant Strength](../consumables/elixir-of-cloud-giant-strength.md).
 
 Despotic, artistic, and terribly powerful, [cloud giants](https://forgottenrealms.fandom.com/wiki/Cloud_giant) often view themselves as elegant sovereigns over the cruder, more terrestrial giantkin.
 
 ## Properties
 
-- [Alchemical Extracts](https://bg3.wiki/wiki/Alchemy#Extractions)
+- [Alchemical Extracts](../../core-rules/alchemy.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,4 +32,4 @@ Despotic, artistic, and terribly powerful, [cloud giants](https://forgottenrealm
 
 ## Where to find
 
-- Crafted by combining 3 [Cloud Giant Fingers](https://bg3.wiki/wiki/Cloud_Giant_Finger)
+- Crafted by combining 3 [Cloud Giant Fingers](cloud-giant-finger.md)
