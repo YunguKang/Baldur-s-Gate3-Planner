@@ -13,7 +13,7 @@ wiki_categories:
 
 # Nature
 
-**Nature** is an [Intelligence](../abilities/intelligence.md)-based [Skill](https://bg3.wiki/wiki/Skills).
+**Nature** is an [Intelligence](../abilities/intelligence.md)-based [Skill](../abilities.md).
 
 The higher a creature's Intelligence Score, the more likely they will succeed on Nature [Checks](../abilities.md) to recognize plants and natural creatures.
 
@@ -23,7 +23,7 @@ The higher a creature's Intelligence Score, the more likely they will succeed on
 
 ## Proficiency
 
-Characters who are **proficient** in Nature can add their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) when making [Ability Checks](../abilities.md).
+Characters who are **proficient** in Nature can add their [Proficiency Bonus](../proficiency.md) when making [Ability Checks](../abilities.md).
 
 The following classes can choose to select **Nature** as a proficient skill at Level 1:
 
@@ -33,14 +33,14 @@ The following classes can choose to select **Nature** as a proficient skill at L
 - [Ranger](../../classes/ranger.md)
 - [Warlock](../../classes/warlock.md)
 
-[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](../../classes/cleric.md) can choose to gain proficiency in Nature at Level 1 through [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge). If they choose Nature, they gain [Expertise](../proficiency.md) in the skill, allowing them to add *double* their proficiency bonus to Nature checks.
+[Knowledge](../../classes/subclasses/knowledge-domain.md) domain [Clerics](../../classes/cleric.md) can choose to gain proficiency in Nature at Level 1 through [Blessings of Knowledge](../../features/passive/blessings-of-knowledge.md). If they choose Nature, they gain [Expertise](../proficiency.md) in the skill, allowing them to add *double* their proficiency bonus to Nature checks.
 
-[Nature](https://bg3.wiki/wiki/Nature_Domain) domain Clerics gain [Acolyte of Nature](https://bg3.wiki/wiki/Acolyte_of_Nature) which grants **Nature** proficiency.
+[Nature](../../classes/subclasses/nature-domain.md) domain Clerics gain [Acolyte of Nature](../../features/passive/acolyte-of-nature.md) which grants **Nature** proficiency.
 
 ## Uses
 
 - Used in dialogue.
-- Used to harvest [Nightlight Fronds](https://bg3.wiki/wiki/Nightlight_Frond).
+- Used to harvest [Nightlight Fronds](../../items/other/nightlight-frond.md).
 
 ## Ways to boost or penalize
 
@@ -50,29 +50,29 @@ Raising or lowering [Intelligence](../abilities/intelligence.md) will also boost
 |---|---|---|
 | [Elixir of Halfling Luck](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | Advantage | All ability checks |
 | [Elixir of Human Versatility](https://bg3.wiki/wiki/Elixir_of_Human_Versatility) | Proficiency | All skills |
-| [Explorer's Ring](https://bg3.wiki/wiki/Explorer's_Ring) | +1 |  |
-| [Hedge Wanderer Armour](https://bg3.wiki/wiki/Hedge_Wanderer_Armour) | +1 |  |
+| [Explorer's Ring](../../equipment/rings/explorers-ring.md) | +1 |  |
+| [Hedge Wanderer Armour](../../equipment/armour/hedge-wanderer-armour.md) | +1 |  |
 | [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus) | Proficiency |  |
-| [Key of the Ancients](https://bg3.wiki/wiki/Key_of_the_Ancients) | +1 |  |
-| [Shapeshifter Hat](https://bg3.wiki/wiki/Shapeshifter_Hat) | +1 |  |
-| [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter's_Boon_Ring) | +1d4 | All ability checks while shapeshifted/disguised |
+| [Key of the Ancients](../../equipment/headwear/key-of-the-ancients.md) | +1 |  |
+| [Shapeshifter Hat](../../equipment/headwear/shapeshifter-hat.md) | +1 |  |
+| [Shapeshifter's Boon Ring](../../equipment/rings/shapeshifters-boon-ring.md) | +1d4 | All ability checks while shapeshifted/disguised |
 | [Spoiled Treacle Tart](https://bg3.wiki/wiki/Spoiled_Treacle_Tart) | Disadvantage | All Intelligence/Wisdom ability checks |
 
 | Name | Bonus or<br> Penalty | Notes |
 |---|---|---|
-| [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (target)<br>+1 (user) | All ability checks |
+| [Ascendant Bite](../../features/actions/ascendant-bite.md) | -1 (target)<br>+1 (user) | All ability checks |
 | [Astral Knowledge: Intelligence](https://bg3.wiki/wiki/Astral_Knowledge:_Intelligence) | Proficiency |  |
-| [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | Next ability check |
+| [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md)<br> [Combat Inspiration](../../features/actions/combat-inspiration.md) | +1d6<br>+1d8<br>+1d10 | Next ability check |
 | [Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | All ability checks |
 | [Bestow Curse: Intelligence Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Intelligence_Disadvantage) | Disadvantage | All Intelligence ability checks |
-| [Bolstering Magic: Boon](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | All ability checks |
+| [Bolstering Magic: Boon](../../features/actions/bolstering-magic-boon.md) | +1d4 | All ability checks |
 | [Contagion: Mindfire](https://bg3.wiki/wiki/Contagion:_Mindfire) | Disadvantage | All Intelligence ability checks |
 | [Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | All ability checks |
-| [Cutting Words](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | All ability checks |
+| [Cutting Words](../../features/passive/cutting-words.md) | -1d6 | All ability checks |
 | [Fox's Cunning](https://bg3.wiki/wiki/Fox's_Cunning) | Advantage | All Intelligence ability checks |
 | [Guidance](../../spells/level-0/guidance.md) | +1d4 | All ability checks |
 | [Hex (Intelligence)](https://bg3.wiki/wiki/Hex_(Intelligence)) | Disadvantage | All Intelligence ability checks |
-| [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) | +1d12 | Next ability check |
+| [Improved Bardic Inspiration](../../features/actions/improved-bardic-inspiration-class-action.md) | +1d12 | Next ability check |
 | [Knowledge of the Ages: Intelligence](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Intelligence) | Proficiency |  |
 | [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) | Disadvantage | All Intelligence/Wisdom ability checks |
 | [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) | -1 (target)<br>+1 (user) | All ability checks |
@@ -82,5 +82,5 @@ Raising or lowering [Intelligence](../abilities/intelligence.md) will also boost
 | [Aura of Possibility](https://bg3.wiki/wiki/Aura_of_Possibility_(condition)) | +10 | All ability checks |
 | [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | All ability checks |
 | [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
-| [Dark One's Own Luck](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | All ability checks once per short rest |
+| [Dark One's Own Luck](../../features/passive/dark-ones-own-luck.md) | +1d10 | All ability checks once per short rest |
 | [Jack of All Trades](../../features/passive/jack-of-all-trades.md) | Proficiency bonus/2 | All skills not proficient in |

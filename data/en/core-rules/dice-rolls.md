@@ -52,7 +52,7 @@ These attempts are categorised as attack rolls – rolled against the target's [
 
 d20 + ability score modifier + proficiency bonus (if proficient) + other modifiers
 
-- ***Attack rolls***: When a creature attacks a target, it makes an attack roll against the target's AC to determine whether the attack is a hit or a miss. The weapon they are using (or lack thereof) determines the ability score modifier used, normally Strength or Dexterity.[1] If the attack is a hit, the attacker rolls for damage. Creatures usually make attacks with their equipped [weapon](https://bg3.wiki/wiki/Weapon), but some [spells](../spells/spells.md) – such as [Eldritch Blast](../spells/level-0/eldritch-blast.md) – require the caster to make spell attack rolls; a spell attack functions similarly to a weapon attack, but uses the caster's spellcasting ability to determine the ability score modifier.
+- ***Attack rolls***: When a creature attacks a target, it makes an attack roll against the target's AC to determine whether the attack is a hit or a miss. The weapon they are using (or lack thereof) determines the ability score modifier used, normally Strength or Dexterity.[1] If the attack is a hit, the attacker rolls for damage. Creatures usually make attacks with their equipped [weapon](../equipment/weapons/weapons.md), but some [spells](../spells/spells.md) – such as [Eldritch Blast](../spells/level-0/eldritch-blast.md) – require the caster to make spell attack rolls; a spell attack functions similarly to a weapon attack, but uses the caster's spellcasting ability to determine the ability score modifier.
 - ***Saving throws***: Traps, spells, conditions, and other sources of harm may allow a creature the chance to avoid or reduce their effects, known as a saving throw or save. To attempt a save, a creature rolls a d20 against a target save DC. The ability associated with the saving throw is determined by the type of harm caused by the source. For a physical threat that must be avoided, a Dexterity saving throw is made. For a poisonous effect, a Constitution saving throw is made. For a magical or non-corporeal effect, the saving throw may be Intelligence, Wisdom, or Charisma, though most commonly Wisdom.
 - ***Ability checks***: An ability check is an attempt to perform a specific task, and the associated ability and DC are set by the game for that task. If the final result of the roll equals or exceeds the DC, the attempt is successful.
 
@@ -101,7 +101,7 @@ Characters add their proficiency bonus to any ability checks they make using ski
 | **[Strength](abilities/strength.md)** | • [Athletics](skills/athletics.md) |
 | **[Wisdom](abilities/wisdom.md)** | • [Animal Handling](skills/animal-handling.md)<br>• [Insight](skills/insight.md)<br>• [Medicine](skills/medicine.md)<br>• [Perception](skills/perception.md)<br>• [Survival](skills/survival.md) |
 
-Custom characters gain proficiency in two skills based on their chosen [background](../backgrounds/backgrounds.md) during character creation, with [origin](https://bg3.wiki/wiki/Origin) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](../classes/classes.md) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
+Custom characters gain proficiency in two skills based on their chosen [background](../backgrounds/backgrounds.md) during character creation, with [origin](../character-creation/origins.md) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](../classes/classes.md) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
 
 Additionally, some [races](../races/races.md), subclasses, and [feats](../feats/feats.md) also grant proficiency in specific skills, and [bards](../classes/bard.md) receive the class feature [Jack of All Trades](../features/passive/jack-of-all-trades.md) at level 2, allowing them to add half their proficiency bonus (rounded down) to ability checks they make using skills they *are not* proficient in.
 
@@ -129,7 +129,7 @@ Sources of expertise that do not require prior proficiency in the respective ski
 - **During dialogue**: Ability checks are also common during dialogue, where some responses require an ability check to determine the outcome. Examples include using Charisma skills like [Persuasion](skills/persuasion.md), [Deception](skills/deception.md), or [Intimidation](skills/intimidation.md) to influence others, or Intelligence skills like [Arcana](skills/arcana.md), [History](skills/history.md), or [Religion](skills/religion.md) to determine or remember facts. Before these checks, a button labelled "Add Bonus" appears along the bottom of the screen,[4] allowing the player character and other party members to use certain spells and / or items to grant bonuses to the check. This is also possible when making ability checks while interacting with objects, such as when disarming traps or picking locks.
 - **Contests**
   - A contest is a situation in which two creatures both make a roll, and the one with the better roll wins. One could also say that one creature makes a roll to determine the [Difficulty Class](dice-rolls.md) for the other creature's roll. An example is attacking while [hidden](../features/actions/hide.md), in which case the target rolls Perception and the attacker rolls Stealth to contest it.
-  - This may also involve a [passive check](https://bg3.wiki/wiki/Passive_check) instead of an active roll. For example, a hiding player character in the line of sight of a non-allied creature must make a Stealth check contesting the other creature's passive Perception score. Another example is attempting to [Shove](../features/actions/shove.md) or [Throw](../features/actions/throw.md) a creature, in which case the creature making the attempt rolls an [Athletics](skills/athletics.md) check, which contests the other creature's passive Athletics or [Acrobatics](skills/acrobatics.md) score (whichever is higher).
+  - This may also involve a [passive check](passive-checks.md) instead of an active roll. For example, a hiding player character in the line of sight of a non-allied creature must make a Stealth check contesting the other creature's passive Perception score. Another example is attempting to [Shove](../features/actions/shove.md) or [Throw](../features/actions/throw.md) a creature, in which case the creature making the attempt rolls an [Athletics](skills/athletics.md) check, which contests the other creature's passive Athletics or [Acrobatics](skills/acrobatics.md) score (whichever is higher).
 
 #### Frequency of checks
 
@@ -143,7 +143,7 @@ Arcana is among the most common lore checks, and often enables options for using
 
 ## Saving throws
 
-Saving throws represent a creature's attempt to "save" themself from harm. Spells and actions taken by other creatures frequently allow their targets to attempt a save, as do hazards like [traps](https://bg3.wiki/wiki/Traps) and [surfaces](https://bg3.wiki/wiki/Surface). Each save has an associated ability and a save DC that creatures attempting to 'save' roll against. When attempting a save, a creature adds the ability score modifier of that save's associated ability; if they are proficient in saves made using that ability, they add their proficiency bonus as well.
+Saving throws represent a creature's attempt to "save" themself from harm. Spells and actions taken by other creatures frequently allow their targets to attempt a save, as do hazards like [traps](trap.md) and [surfaces](surfaces/surfaces.md). Each save has an associated ability and a save DC that creatures attempting to 'save' roll against. When attempting a save, a creature adds the ability score modifier of that save's associated ability; if they are proficient in saves made using that ability, they add their proficiency bonus as well.
 
 While the result of an attempted saving throw is always binary – either a success or a failure – the exact outcome of a successful save depends on the effect in question. Typically, the damage or conditions inflicted by the associated effect will be reduced in severity, or sometimes negated entirely.
 
@@ -153,9 +153,9 @@ A [number of features](../lists/list-of-features-and-items-that-affect-saving-th
 
 ### Save proficiency
 
-Each class grants proficiency in saving throws with two abilities. Though when multiclassing, only the first class taken grants saving throw proficiencies (unless they come from a separate feature, like [Iron Mind](../features/passive/iron-mind.md)). An additional save proficiency can be gained by taking the [Resilient](https://bg3.wiki/wiki/Resilient) feat.
+Each class grants proficiency in saving throws with two abilities. Though when multiclassing, only the first class taken grants saving throw proficiencies (unless they come from a separate feature, like [Iron Mind](../features/passive/iron-mind.md)). An additional save proficiency can be gained by taking the [Resilient](../feats/feats.md) feat.
 
-| Class | [STR](https://bg3.wiki/wiki/STR) | [DEX](abilities/dexterity.md) | [CON](abilities/constitution.md) | [INT](https://bg3.wiki/wiki/Int) | [WIS](https://bg3.wiki/wiki/WIS) | [CHA](abilities/charisma.md) |
+| Class | [STR](abilities/strength.md) | [DEX](abilities/dexterity.md) | [CON](abilities/constitution.md) | [INT](abilities/intelligence.md) | [WIS](abilities/wisdom.md) | [CHA](abilities/charisma.md) |
 |---|---|---|---|---|---|---|
 | [Barbarian](../classes/barbarian.md) | ✓ |  | ✓ |  |  |  |
 | [Bard](../classes/bard.md) |  | ✓ |  |  |  | ✓ |
@@ -180,21 +180,21 @@ Different mechanics calculate save DC differently:*[See: Bugs]*
 
 - Each class, except for fighter and rogue, has a spellcasting ability which is used for its class features (features that appear under a class's tab in the spellbook) and spells that call for a spellcasting ability modifier. Some non-class features also use this spellcasting ability, such as spells cast through items (including [scrolls](../items/consumables/scrolls.md)), free recasts of recastable spells (regardless of source), and [illithid powers](../features/illithid-powers/illithid-powers.md). A multiclassed character uses the spellcasting ability of their newest class (the class in which they most recently reached level 1) for non-class features. There are some class features which are bugged and will incorrectly use the newest class's spellcasting ability, as noted on those features' pages.
 
-- Fighter and rogue do not have a spellcasting ability properly defined, and so use the caster's default spellcasting ability. The default spellcasting ability is Intelligence for custom characters, as well as the Origin characters [Astarion](../creatures/astarion.md), [The Dark Urge](../characters/the-dark-urge-origin.md), [Gale](https://bg3.wiki/wiki/Gale), [Karlach](../creatures/karlach.md), and [Lae'zel](https://bg3.wiki/wiki/Lae'zel); Wisdom is used by [Halsin](https://bg3.wiki/wiki/Halsin), [Jaheira](https://bg3.wiki/wiki/Jaheira), [Minsc](https://bg3.wiki/wiki/Minsc), [Minthara](https://bg3.wiki/wiki/Minthara), and [Shadowheart](https://bg3.wiki/wiki/Shadowheart); and finally, [Wyll](https://bg3.wiki/wiki/Wyll) uses Charisma. For a monoclassed character, this works as expected, but if they are multiclassed and their most recently taken class was fighter or rogue, then the next most recent class's spellcasting ability will be used instead.
+- Fighter and rogue do not have a spellcasting ability properly defined, and so use the caster's default spellcasting ability. The default spellcasting ability is Intelligence for custom characters, as well as the Origin characters [Astarion](../creatures/astarion.md), [The Dark Urge](../characters/the-dark-urge-origin.md), [Gale](https://bg3.wiki/wiki/Gale), [Karlach](../creatures/karlach.md), and [Lae'zel](../creatures/laezel.md); Wisdom is used by [Halsin](../creatures/halsin.md), [Jaheira](../creatures/jaheira.md), [Minsc](../creatures/minsc.md), [Minthara](../creatures/minthara.md), and [Shadowheart](../creatures/shadowheart.md); and finally, [Wyll](../creatures/wyll.md) uses Charisma. For a monoclassed character, this works as expected, but if they are multiclassed and their most recently taken class was fighter or rogue, then the next most recent class's spellcasting ability will be used instead.
 
 - The Arcane Trickster and Eldritch Knight subclasses, however, *do* properly define Intelligence as their spellcasting ability, and so both of those subclasses will behave as expected on a multiclassed character. Even though the spellcasting ability for those subclasses is only defined after level 3, the newest class is still the most recent to reach level 1.
 
-- Spellcasting Ability [Intelligence](abilities/intelligence.md) [Wisdom](abilities/wisdom.md) [Charisma](abilities/charisma.md) [Arcane Trickster](https://bg3.wiki/wiki/Arcane_Trickster)<br> [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)<br> [Wizard](../classes/wizard.md) [Cleric](../classes/cleric.md)<br> [Druid](../classes/druid.md)<br> [Monk](../classes/monk.md)<br> [Ranger](../classes/ranger.md) [Barbarian](../classes/barbarian.md)<br> [Bard](../classes/bard.md)<br> [Paladin](../classes/paladin.md)<br> [Sorcerer](../classes/sorcerer.md)<br> [Warlock](../classes/warlock.md)
+- Spellcasting Ability [Intelligence](abilities/intelligence.md) [Wisdom](abilities/wisdom.md) [Charisma](abilities/charisma.md) [Arcane Trickster](../classes/subclasses/arcane-trickster.md)<br> [Eldritch Knight](../classes/subclasses/eldritch-knight.md)<br> [Wizard](../classes/wizard.md) [Cleric](../classes/cleric.md)<br> [Druid](../classes/druid.md)<br> [Monk](../classes/monk.md)<br> [Ranger](../classes/ranger.md) [Barbarian](../classes/barbarian.md)<br> [Bard](../classes/bard.md)<br> [Paladin](../classes/paladin.md)<br> [Sorcerer](../classes/sorcerer.md)<br> [Warlock](../classes/warlock.md)
 
-- Certain [conditions and equipment](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC) worn by the caster can also affect their spell save DC.
+- Certain [conditions and equipment](../lists/list-of-sources-that-affect-spell-save-dc.md) worn by the caster can also affect their spell save DC.
 - Spellcasting classes can check their spell save DC in the spellbook (shortcut "K"). A target's saving throws can be checked by examining them (shortcut "T").
 
 - **Weapon action DC**
-  - Most weapons allow proficient users to perform special "[weapon actions](../features/actions/weapon-actions.md)", which are typically limited to once per short rest (e.g., [Backbreaker](https://bg3.wiki/wiki/Backbreaker)). These actions often include the chance to inflict a condition on the target, and these conditions require the target to attempt a save to avoid them. Each weapon action can grant its own inherent bonus to DC that is not listed anywhere, but is frequently +2. The Difficulty Class of saves against weapon actions is calculated as follows: Weapon Action DC = 8 + proficiency bonus + [Strength](abilities/strength.md) or [Dexterity](abilities/dexterity.md) modifier (whichever is higher) + inherent weapon action bonus DC
-  - Equipment other than weapons may have features that use weapon action DC. Some class features also use weapon action DC, notably most manoeuvres of a [Battle Master](../classes/subclasses/battle-master.md), and many [monk](../classes/monk.md) abilities, such as [Stunning Strike](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)).
+  - Most weapons allow proficient users to perform special "[weapon actions](../features/actions/weapon-actions.md)", which are typically limited to once per short rest (e.g., [Backbreaker](../features/actions/backbreaker.md)). These actions often include the chance to inflict a condition on the target, and these conditions require the target to attempt a save to avoid them. Each weapon action can grant its own inherent bonus to DC that is not listed anywhere, but is frequently +2. The Difficulty Class of saves against weapon actions is calculated as follows: Weapon Action DC = 8 + proficiency bonus + [Strength](abilities/strength.md) or [Dexterity](abilities/dexterity.md) modifier (whichever is higher) + inherent weapon action bonus DC
+  - Equipment other than weapons may have features that use weapon action DC. Some class features also use weapon action DC, notably most manoeuvres of a [Battle Master](../classes/subclasses/battle-master.md), and many [monk](../classes/monk.md) abilities, such as [Stunning Strike](../features/actions/stunning-strike-unarmed.md).
   - Some [unique weapons actions](../features/actions/weapon-actions.md) instead use spell save DC.
 
-- **Hybrid save DC**: Certain weapon actions, notably [Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash), instead allow the acting creature to either use their spell save DC or weapon action DC with a +2 bonus, whichever is higher.
+- **Hybrid save DC**: Certain weapon actions, notably [Concussive Smash](../features/actions/concussive-smash.md), instead allow the acting creature to either use their spell save DC or weapon action DC with a +2 bonus, whichever is higher.
 
 - **Fixed Save DC**: In the case of threats which do not originate from a spellcaster, such as a trap or poisonous apple, the game sets the DC based on how serious the threat is intended to be. For example, a slightly spoiled tart could impose a DC 5 Constitution save when eaten, whereas a potent snake venom could impose a DC 15 Constitution save on the victim. Many consumable items, such as elemental [arrows](../items/consumables/arrows.md), [throwables](../items/consumables/grenades.md), and [coatings](../items/consumables/coatings.md), use fixed save DCs.
 
@@ -204,13 +204,13 @@ Death saving throws are a special type of saving throw made by playable characte
 
 Playable characters [die](../conditions/dead.md) when three failures are accumulated or stabilise when three successes are accumulated, whichever happens first.
 
-Death saving throws are not associated with an ability score and so do not get any ability score modifiers, nor do they benefit from a proficiency bonus. They only benefit from bonuses which apply to all saving throws (such as [Bless](https://bg3.wiki/wiki/Bless)) or specifically to death saves (such as from the [Family Ring](https://bg3.wiki/wiki/Family_Ring)).
+Death saving throws are not associated with an ability score and so do not get any ability score modifiers, nor do they benefit from a proficiency bonus. They only benefit from bonuses which apply to all saving throws (such as [Bless](../spells/level-1/bless.md)) or specifically to death saves (such as from the [Family Ring](../equipment/rings/family-ring.md)).
 
 ## Attack rolls
 
-Creatures make attack rolls when they attack a target, usually with a [weapon](https://bg3.wiki/wiki/Weapon) or a [spell](https://bg3.wiki/wiki/Spell).
+Creatures make attack rolls when they attack a target, usually with a [weapon](../equipment/weapons/weapons.md) or a [spell](../spells/spells.md).
 
-If the result of the attack roll is equal to or higher than the target's AC, the attack hits, and the attacker rolls for damage, unless prevented by [immunity](https://bg3.wiki/wiki/Immunity) or another feature. If the result is lower than the target's AC, the attack misses unless it is a [critical hit](critical-hit.md).
+If the result of the attack roll is equal to or higher than the target's AC, the attack hits, and the attacker rolls for damage, unless prevented by [immunity](resistances.md) or another feature. If the result is lower than the target's AC, the attack misses unless it is a [critical hit](critical-hit.md).
 
 ### Attack roll modifiers
 
@@ -218,36 +218,36 @@ Attack rolls are always made using an associated ability:
 
 - Unarmed attacks, melee weapon attacks, and thrown weapon attacks generally add the attacking creature's [Strength](abilities/strength.md) modifier.
 - Attacks made with ranged weapons add the creature's [Dexterity](abilities/dexterity.md) modifier.
-- Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), add either the attacker's Strength or Dexterity modifier, whichever is higher.
+- Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](../features/passive/martial-arts-dextrous-attacks.md), add either the attacker's Strength or Dexterity modifier, whichever is higher.
 - Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](../classes/classes.md).
 
 Spell attacks, unarmed attacks, and attacks with weapons that the attacker is proficient with also add their [proficiency](proficiency.md) bonus. Certain attacks add extra modifiers as well:
 
-- If the attacker is using an [enchanted](https://bg3.wiki/wiki/Enchantment) weapon, the enchantment value is added, from +1 to +3.
+- If the attacker is using an [enchanted](enchantment.md) weapon, the enchantment value is added, from +1 to +3.
 - According to [high ground rules](high-ground-rules.md), attacking from at least 2.5 m (8 ft) above applies a +2 bonus to the attack roll, while attacking from at least 2.5 m (8 ft) below applies a -2 penalty.
 
 Attack rolls are also modified by:
 
-- [Class](../classes/classes.md) [Features](features.md) - e.g., [Archery](https://bg3.wiki/wiki/Archery)
-- [Coatings](../items/consumables/coatings.md) - e.g., [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
-- [Conditions](conditions.md) - e.g., [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
-- [Feats](../feats/feats.md) - e.g., [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter)
-- [Items](../items/items.md) - e.g., [Gloves of Dexterity](https://bg3.wiki/wiki/Gloves_of_Dexterity)
-- [Spells](../spells/spells.md) - e.g., [Bless](https://bg3.wiki/wiki/Bless)
+- [Class](../classes/classes.md) [Features](features.md) - e.g., [Archery](../features/passive/archery.md)
+- [Coatings](../items/consumables/coatings.md) - e.g., [Diluted Oil of Sharpness](../items/consumables/diluted-oil-of-sharpness.md)
+- [Conditions](conditions.md) - e.g., [Lightning Charges](../conditions/lightning-charges.md)
+- [Feats](../feats/feats.md) - e.g., [Sharpshooter](../feats/feats.md)
+- [Items](../items/items.md) - e.g., [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md)
+- [Spells](../spells/spells.md) - e.g., [Bless](../spells/level-1/bless.md)
 
-For a comprehensive list, see [list of features and items that affect attack rolls](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_attack_rolls).
+For a comprehensive list, see [list of features and items that affect attack rolls](../lists/list-of-features-and-items-that-affect-attack-rolls.md).
 
 ### Critical hits
 
 > Main article: [Critical hit](critical-hit.md)
 
-When a creature rolls a natural 20 on an attack roll, the attack is a critical hit. Critical hits automatically land regardless of the target's AC, and the attacker also rolls twice the normal number of dice to determine damage dealt, including additional dice such as those from [smites](https://bg3.wiki/wiki/Smite) or [manoeuvres](https://bg3.wiki/wiki/Manoeuvres). However, some items (e.g., [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)) grant immunity to critical hits, treating them as regular attack rolls.
+When a creature rolls a natural 20 on an attack roll, the attack is a critical hit. Critical hits automatically land regardless of the target's AC, and the attacker also rolls twice the normal number of dice to determine damage dealt, including additional dice such as those from [smites](../spells/other/smite.md) or [manoeuvres](../features/other/manoeuvres.md). However, some items (e.g., [Adamantine Shield](../equipment/shields/adamantine-shield.md)) grant immunity to critical hits, treating them as regular attack rolls.
 
 Modifiers and flat bonuses (i.e., any bonus that does not involve dice) – including the creature's relevant ability score modifier – are not doubled.
 
 Some feats, class features, and items [reduce the critical hit threshold](critical-hit.md) by 1, allowing attack rolls to land critical hits by rolling either 19 or 20. Multiple sources of this effect stack, allowing the critical hit threshold to go below 19.
 
-If an [adamantine](https://bg3.wiki/wiki/Adamantine) weapon strikes an object, the hit is always critical.
+If an [adamantine](../disambiguation/adamantine.md) weapon strikes an object, the hit is always critical.
 
 ### Critical misses
 
@@ -255,7 +255,7 @@ When a creature rolls a natural 1 on an attack roll, the attack is a critical mi
 
 ### Armour Class
 
-Armour Class (AC) is a measurement of how difficult a creature is to hit with an attack. In order to successfully hit a creature, the results of an attack roll must be equal to or greater than the target's Armour Class. AC can be increased by equipping [armour](../equipment/armour/armour.md) and [shields](https://bg3.wiki/wiki/Shields), by selecting certain [feats](../feats/feats.md) when levelling up, or by utilising certain [spells](../spells/spells.md).
+Armour Class (AC) is a measurement of how difficult a creature is to hit with an attack. In order to successfully hit a creature, the results of an attack roll must be equal to or greater than the target's Armour Class. AC can be increased by equipping [armour](../equipment/armour/armour.md) and [shields](../equipment/other/shields-equipment.md), by selecting certain [feats](../feats/feats.md) when levelling up, or by utilising certain [spells](../spells/spells.md).
 
 #### Base formula
 
@@ -265,31 +265,31 @@ The formula which determines AC when not wearing armour is:
 
 If armour is equipped, then its AC value will be used instead of 10. The AC bonus from Dexterity is typically capped at +2 when wearing medium armour,[6][7] and is removed entirely when wearing heavy armour.
 
-Most [shields](https://bg3.wiki/wiki/Shields) grant +2 AC, though some rare ones grant +3 AC.
+Most [shields](../equipment/other/shields-equipment.md) grant +2 AC, though some rare ones grant +3 AC.
 
-Other bonuses include things like the [Defence](../features/passive/defence.md) fighting style, which grants +1 AC while wearing armour, and the [Cloak of Protection](https://bg3.wiki/wiki/Cloak_of_Protection), which grants +1 AC at all times. AC bonuses stack with each other.
+Other bonuses include things like the [Defence](../features/passive/defence.md) fighting style, which grants +1 AC while wearing armour, and the [Cloak of Protection](../equipment/cloaks/cloak-of-protection.md), which grants +1 AC at all times. AC bonuses stack with each other.
 
 #### Other formulas
 
 Unlike bonuses to AC, which all stack with each other, some spells and features grant a creature a new base formula with which to determine AC when not wearing armour. Only one of these formulas can be active at a time, and if a creature has access to multiple, then it uses whichever results in the highest AC at the given time. Any piece of equipment tagged Light Armour, Medium Armour, or Heavy Armour impedes the use of any of these formulas when equipped, even if it provides no AC value itself.
 
-[Mage Armour](https://bg3.wiki/wiki/Mage_Armour) and [Draconic Resilience](https://bg3.wiki/wiki/Draconic_Resilience):
+[Mage Armour](../spells/level-1/mage-armour.md) and [Draconic Resilience](../features/passive/draconic-resilience.md):
 
 - 13 + Dexterity modifier + shield bonus + other bonuses and penalties
 
-[Unarmoured Defence (Barbarian)](https://bg3.wiki/wiki/Unarmoured_Defence_(Barbarian)):
+[Unarmoured Defence (Barbarian)](../features/passive/unarmoured-defence-barbarian.md):
 
 - 10 + Constitution modifier + Dexterity modifier + shield bonus + other bonuses and penalties
 
-[Unarmoured Defence (Monk)](https://bg3.wiki/wiki/Unarmoured_Defence_(Monk)):
+[Unarmoured Defence (Monk)](../features/passive/unarmoured-defence-monk.md):
 
 - 10 + Wisdom modifier + Dexterity modifier + other bonuses and penalties
 
-The spell [Barkskin](https://bg3.wiki/wiki/Barkskin) sets the affected creature's AC to 16 if they would otherwise have less. It is not impeded by wearing armour.
+The spell [Barkskin](../spells/level-2/barkskin.md) sets the affected creature's AC to 16 if they would otherwise have less. It is not impeded by wearing armour.
 
 ## Damage rolls
 
-The base damage dealt by a [weapon](https://bg3.wiki/wiki/Weapon), [spell](https://bg3.wiki/wiki/Spell), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) or 2d6 [Fire](../unsorted/fire.md).
+The base damage dealt by a [weapon](../equipment/weapons/weapons.md), [spell](../spells/spells.md), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](damage-types/piercing.md) or 2d6 [Fire](../unsorted/fire.md).
 
 ### Damage modifiers
 
@@ -298,14 +298,14 @@ Modifiers added to damage rolls are only added *once* per source, even if multip
 Whether an ability score modifier is added to a damage roll depends on the attack:
 
 - When making weapon attacks, the attacking creature usually adds the same ability score modifier to both the attack roll and damage roll.
-- Ability score modifiers are not normally added to damage rolls for spells and spell attacks, unless specifically enabled by a feature such as [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast). Though not stated in the spell's description, [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade) adds the higher of the caster's Strength or Dexterity modifiers to its damage when making weapon attacks, in contrast to [Flame Blade](https://bg3.wiki/wiki/Flame_Blade).
+- Ability score modifiers are not normally added to damage rolls for spells and spell attacks, unless specifically enabled by a feature such as [Agonising Blast](../features/passive/agonising-blast.md). Though not stated in the spell's description, [Shadow Blade](../spells/level-2/shadow-blade.md) adds the higher of the caster's Strength or Dexterity modifiers to its damage when making weapon attacks, in contrast to [Flame Blade](../spells/level-2/flame-blade.md).
 
-Proficiency bonuses are not added to damage rolls unless the attack being used states otherwise, such as [Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow), or if enabled by a feature, such as [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse).
+Proficiency bonuses are not added to damage rolls unless the attack being used states otherwise, such as [Shadowsoaked Blow](../features/actions/shadowsoaked-blow.md), or if enabled by a feature, such as [Hexblade's Curse](../features/actions/hexblades-curse.md).
 
 ## Other rolls
 
-- **Healing**: [Healing](healing.md) restores a target's [hit points](hit-points.md) similarly to damage rolls. Healing rolls may also add modifiers, but there is no general rule for this; any bonuses are determined by the source of the healing. For example, a [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) restores 2d4+2 [Hit Points](hit-points.md). There are magic items, class features, and other effects which provide bonuses to healing, for example, the [Life Domain](../classes/subclasses/life-domain.md) cleric's [Disciple of Life](../features/passive/disciple-of-life.md) feature.
-- **Wild Magic**: When a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) sorcerer casts a levelled spell, a d20 is rolled to determine if they will trigger a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) surge. A surge is triggered only when the outcome is 20. The resulting effect is also determined with a dice roll, as are the similar [Wild Magic](../classes/subclasses/wild-magic-barbarian-subclass.md) barbarian surge effects for [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic).
+- **Healing**: [Healing](healing.md) restores a target's [hit points](hit-points.md) similarly to damage rolls. Healing rolls may also add modifiers, but there is no general rule for this; any bonuses are determined by the source of the healing. For example, a [Potion of Healing](../items/consumables/potion-of-healing.md) restores 2d4+2 [Hit Points](hit-points.md). There are magic items, class features, and other effects which provide bonuses to healing, for example, the [Life Domain](../classes/subclasses/life-domain.md) cleric's [Disciple of Life](../features/passive/disciple-of-life.md) feature.
+- **Wild Magic**: When a [Wild Magic](../classes/subclasses/wild-magic-sorcerer-subclass.md) sorcerer casts a levelled spell, a d20 is rolled to determine if they will trigger a [Wild Magic](../features/passive/wild-magic-passive-feature.md) surge. A surge is triggered only when the outcome is 20. The resulting effect is also determined with a dice roll, as are the similar [Wild Magic](../classes/subclasses/wild-magic-barbarian-subclass.md) barbarian surge effects for [Rage: Wild Magic](../features/actions/rage-wild-magic.md).
 
 ## Karmic Dice
 
@@ -321,13 +321,13 @@ Note that for this purpose, succeeding a saving throw against an enemy spell cou
 
 #### Bugs with Karmic Dice
 
-- There are some[*verify*] bugged dialogues which treat the speaking character as both source and target of a check or save. This functionally wields the character's own karmic debt against them, making the game believe that their goal is to fail the check, which causes debt to accumulate on successes, and the triggering of an automatic success actually forces the check to fail. One example of this is the dialogue with the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss).
-  - When calculating the probability of a check's success, p, the game does not take the effect of [Reliable Talent](https://bg3.wiki/wiki/Reliable_Talent) into account, causing significant debt to accumulate even if a roll is guaranteed to succeed.
+- There are some[*verify*] bugged dialogues which treat the speaking character as both source and target of a check or save. This functionally wields the character's own karmic debt against them, making the game believe that their goal is to fail the check, which causes debt to accumulate on successes, and the triggering of an automatic success actually forces the check to fail. One example of this is the dialogue with the [Mirror of Loss](../meta/mirror-of-loss.md).
+  - When calculating the probability of a check's success, p, the game does not take the effect of [Reliable Talent](../features/passive/reliable-talent.md) into account, causing significant debt to accumulate even if a roll is guaranteed to succeed.
   - Forced failures override effects such as Reliable Talent, which would otherwise guarantee a successful check.
 
 ### Damage Distribution
 
-A secondary effect of enabling Karmic Dice is that damage rolls are made against a [normal distribution](https://en.wikipedia.org/wiki/normal_distribution), with a mean equal to D+12 and a standard deviation equal to (D−1)(13−D120) for a D-sided damage die, rather than a [discrete uniform distribution](https://en.wikipedia.org/wiki/discrete_uniform_distribution). The effect of this is to reduce the variance of the rolls and skew them to the mean. Thus, features which reduce damage variance, such as [Great Weapon Fighting](../features/passive/great-weapon-fighting.md) and [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker), are less effective when Karmic Dice are enabled.
+A secondary effect of enabling Karmic Dice is that damage rolls are made against a [normal distribution](https://en.wikipedia.org/wiki/normal_distribution), with a mean equal to D+12 and a standard deviation equal to (D−1)(13−D120) for a D-sided damage die, rather than a [discrete uniform distribution](https://en.wikipedia.org/wiki/discrete_uniform_distribution). The effect of this is to reduce the variance of the rolls and skew them to the mean. Thus, features which reduce damage variance, such as [Great Weapon Fighting](../features/passive/great-weapon-fighting.md) and [Savage Attacker](../features/passive/savage-attacker.md), are less effective when Karmic Dice are enabled.
 
 ## Mathematics
 
@@ -443,17 +443,17 @@ Effectively, rolling with advantage means that critical failures are *20 times *
 ## Bugs
 
 - Tooltips for a saving throw on a specific spell or other type of ability incorrectly calculate the DC using the caster's ability score modifier for the ability targeted by the save.
-  - For example, if a [Cleric](../classes/cleric.md) has the cantrip [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame), then the tooltip for Sacred Flame's Dexterity save will incorrectly calculate its spell save DC as 8 + the cleric's *Dexterity* modifier + proficiency bonus. Sacred Flame's true spell save DC would be 8 + the cleric's *Wisdom* modifier + proficiency bonus.
+  - For example, if a [Cleric](../classes/cleric.md) has the cantrip [Sacred Flame](../spells/level-0/sacred-flame.md), then the tooltip for Sacred Flame's Dexterity save will incorrectly calculate its spell save DC as 8 + the cleric's *Dexterity* modifier + proficiency bonus. Sacred Flame's true spell save DC would be 8 + the cleric's *Wisdom* modifier + proficiency bonus.
 
 ## Notes
 
-1. ↑ Some weapons have the [Melee Caster](https://bg3.wiki/wiki/Melee_Caster) passive, which allows them to use their spellcasting ability modifier instead. The spell [Shillelagh](../spells/level-0/shillelagh.md) has a similar effect. The [warlock](../classes/warlock.md)'s [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade_(passive_feature)) feature enables them to use Charisma for their weapon attacks.
-2. ↑ 2.0 2.1 2.2 [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck) allows the first instance of almost all natural 1 rolls to be re-rolled. While another 1 can be rolled again, this is rare, thus allowing this racial feat to negate most critical failures.
+1. ↑ Some weapons have the [Melee Caster](../features/passive/melee-caster.md) passive, which allows them to use their spellcasting ability modifier instead. The spell [Shillelagh](../spells/level-0/shillelagh.md) has a similar effect. The [warlock](../classes/warlock.md)'s [Pact of the Blade](../features/passive/pact-of-the-blade-passive-feature.md) feature enables them to use Charisma for their weapon attacks.
+2. ↑ 2.0 2.1 2.2 [Halfling Luck](../features/passive/halfling-luck.md) allows the first instance of almost all natural 1 rolls to be re-rolled. While another 1 can be rolled again, this is rare, thus allowing this racial feat to negate most critical failures.
 3. ↑ These rolls are often referred to as "skill checks" by the community, although they are not referred to as such in-game.
 4. ↑ Certain story events do not allow adding bonuses in this way, such as some checks to resist the [Dark Urge](../characters/the-dark-urge-origin.md).
-5. ↑ When on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), party members and their summons cannot critically miss.
-6. ↑ The [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master_(feat)) feat increases the cap from +2 to +3.
-7. ↑ Four rare medium armours have the [Exotic Material](https://bg3.wiki/wiki/Exotic_Material) passive, which allows the wearer to add their full Dexterity modifier to AC: [Armour of Agility](https://bg3.wiki/wiki/Armour_of_Agility), [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass), [Unwanted Masterwork Scalemail](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail), and [Yuan-Ti Scale Mail](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail).
+5. ↑ When on the [Nautiloid](../locations/nautiloid.md), party members and their summons cannot critically miss.
+6. ↑ The [Medium Armour Master](../feats/feats.md) feat increases the cap from +2 to +3.
+7. ↑ Four rare medium armours have the [Exotic Material](../features/passive/exotic-material.md) passive, which allows the wearer to add their full Dexterity modifier to AC: [Armour of Agility](../equipment/armour/armour-of-agility.md), [Sharpened Snare Cuirass](../equipment/armour/sharpened-snare-cuirass.md), [Unwanted Masterwork Scalemail](../equipment/armour/unwanted-masterwork-scalemail.md), and [Yuan-Ti Scale Mail](../equipment/armour/yuan-ti-scale-mail.md).
 8. ↑ Previously referred to as "Loaded Dice"
 9. ↑ In Early Access Hotfix 10,[url 1] Larian wrote: "We introduced loaded dice in Patch 4 to try to smooth out the extremes of the dice-rolling bell curve... From now on, loaded dice will only bend RNG in the rolling character's favour. That means you will not be made to miss to make up for a lucky streak of hits. This change also applies to NPC's and enemies."
 10. ↑ A much-discussed case where enemies hit far more often was tied to a bug that Larian says was fixed before full release.[url 2]

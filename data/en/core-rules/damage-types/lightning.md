@@ -15,7 +15,7 @@ wiki_categories:
 
 > This article is about the damage type. For other uses, see [Lightning (disambiguation)](https://bg3.wiki/wiki/Lightning_(disambiguation)).
 
-**Lightning** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Lightning** is one of the [damage types](../damage.md) in the game.
 
 - For all sources of Lightning, see Category:Sources of Lightning damage.
 - For creatures weak to Lightning, see Category:Vulnerable to Lightning.
@@ -32,31 +32,31 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 - [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)
 - [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt)
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning)
+- [Call Lightning](../../spells/level-3/call-lightning.md)
+- [Chain Lightning](../../spells/level-6/chain-lightning.md)
 - [Chromatic Orb: Lightning](https://bg3.wiki/wiki/Chromatic_Orb:_Lightning)
 - [Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock)
 - [Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning)
-- [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow)
-- [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)
-- [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp)
-- [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt)
+- [Lightning Arrow](../../spells/level-3/lightning-arrow.md)
+- [Lightning Bolt](../../spells/level-3/lightning-bolt.md)
+- [Shocking Grasp](../../spells/level-0/shocking-grasp.md)
+- [Witch Bolt](../../spells/level-1/witch-bolt.md)
 
 ### Class actions
 
-- [Heart of the Storm: Lightning](https://bg3.wiki/wiki/Heart_of_the_Storm:_Lightning)
+- [Heart of the Storm: Lightning](../../features/actions/heart-of-the-storm-lightning.md)
 - [Sphere of Elemental Balance: Lightning](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Lightning)
-- [Storm's Fury](https://bg3.wiki/wiki/Storm%27s_Fury)
-- [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm)
+- [Storm's Fury](https://bg3.wiki/wiki/Storm's_Fury)
+- [Touch of the Storm](../../features/actions/touch-of-the-storm.md)
 
 ### Special actions
 
-- [Divine Strike: Lightning (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Melee))
-- [Divine Strike: Lightning (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Ranged))
-- [Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail)
+- [Divine Strike: Lightning (Melee)](../../features/actions/divine-strike-lightning-melee.md)
+- [Divine Strike: Lightning (Ranged)](../../features/actions/divine-strike-lightning-ranged.md)
+- [Electrified Flail](../../features/actions/electrified-flail.md)
 - [Elemental Cleaver (lightning)](https://bg3.wiki/wiki/Elemental_Cleaver_(lightning))
 - [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura)
-- [Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)
+- [Lightning Breath](../../features/actions/lightning-breath.md)
 - [Multiattack (Air Elemental)](https://bg3.wiki/wiki/Multiattack_(Air_Elemental))
 - [Primordial Gales](https://bg3.wiki/wiki/Primordial_Gales)
 - [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning)
@@ -65,30 +65,30 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 The following weapons deal Lightning damage as part of their regular attacks.
 
-- [Flail of the Vortex](https://bg3.wiki/wiki/Flail_of_the_Vortex) - *inaccessible*
-- [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation)
-- [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber)
+- [Flail of the Vortex](../../equipment/weapons/flail-of-the-vortex.md) - *inaccessible*
+- [Light of Creation](../../equipment/weapons/light-of-creation.md)
+- [Lightning Jabber](../../equipment/weapons/lightning-jabber.md)
 
 ### Equipment
 
 The following equipment adds Lightning damage to the wearer's attacks or deals Lightning damage through other means.
 
-- [Charge-Bound Warhammer](https://bg3.wiki/wiki/Charge-Bound_Warhammer): Deals +1d6 Lightning damage while [bound](https://bg3.wiki/wiki/Bind) by a [Warlock](https://bg3.wiki/wiki/Warlock) or [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight).
-- [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber): Deals +1d4 Lightning when [thrown](https://bg3.wiki/wiki/Throw).
-- [The Blast Pendant](https://bg3.wiki/wiki/The_Blast_Pendant): See [Lightning Blast](https://bg3.wiki/wiki/Lightning_Blast).
+- [Charge-Bound Warhammer](../../equipment/weapons/charge-bound-warhammer.md): Deals +1d6 Lightning damage while [bound](https://bg3.wiki/wiki/Bind) by a [Warlock](../../classes/warlock.md) or [Eldritch Knight](../../classes/subclasses/eldritch-knight.md).
+- [Lightning Jabber](../../equipment/weapons/lightning-jabber.md): Deals +1d4 Lightning when [thrown](../../features/actions/throw.md).
+- [The Blast Pendant](../../equipment/amulets/the-blast-pendant.md): See [Lightning Blast](../../features/actions/lightning-blast.md).
 - [The Real Sparky Sparkswall](https://bg3.wiki/wiki/The_Real_Sparky_Sparkswall): See [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura).
 
 ### Consumables
 
-The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Lightning damage. In the case of [arrows](https://bg3.wiki/wiki/Arrows), the damage is in addition to the attacker's regular ranged weapon damage.
+The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Lightning damage. In the case of [arrows](../../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning): Deal +2d4 Lightning in an area. [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to negate.
+- [Arrow of Lightning](../../items/consumables/arrow-of-lightning.md): Deal +2d4 Lightning in an area. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 12) to negate.
 
 ## Interactions
 
-- [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): When the wielder deals [Radiant](https://bg3.wiki/wiki/Radiant), Lightning, or [Thunder](https://bg3.wiki/wiki/Thunder) damage, apply 2 turns of [Reverberation](https://bg3.wiki/wiki/Reverberation) to the target(s).
-- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton): Gain [resistance](https://bg3.wiki/wiki/Resistance) to lightning.
-- [The Sparkswall](https://bg3.wiki/wiki/The_Sparkswall): Gain [resistance](https://bg3.wiki/wiki/Resistance) to lightning.
-- [The Watersparkers](https://bg3.wiki/wiki/The_Watersparkers): Standing on [Water](https://bg3.wiki/wiki/Water_(surface)) turns it into [Electrified Water](https://bg3.wiki/wiki/Electrified_Water).
-- [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation): When dealing lightning damage with a [cantrip](https://bg3.wiki/wiki/Cantrip), adds the [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to the damage.
-- [Water](https://bg3.wiki/wiki/Water_(surface)): Turns into [Electrified Water](https://bg3.wiki/wiki/Electrified_Water) upon receiving lightning damage.
+- [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): When the wielder deals [Radiant](radiant.md), Lightning, or [Thunder](thunder.md) damage, apply 2 turns of [Reverberation](../../conditions/reverberation.md) to the target(s).
+- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton): Gain [resistance](../resistances.md) to lightning.
+- [The Sparkswall](../../equipment/rings/the-sparkswall.md): Gain [resistance](../resistances.md) to lightning.
+- [The Watersparkers](../../equipment/footwear/the-watersparkers.md): Standing on [Water](../surfaces/water-surface.md) turns it into [Electrified Water](../surfaces/electrified-water.md).
+- [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md): When dealing lightning damage with a [cantrip](../../spells/lists/list-of-cantrips.md), adds the [spellcasting modifier](../../spells/spells.md) to the damage.
+- [Water](../surfaces/water-surface.md): Turns into [Electrified Water](../surfaces/electrified-water.md) upon receiving lightning damage.

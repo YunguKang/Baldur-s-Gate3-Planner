@@ -13,18 +13,18 @@ wiki_categories:
 
 # Eyestalk Action
 
-- [Resources](https://bg3.wiki/wiki/Resources)
+- [Resources](resources.md)
 - Core actions
-- • [Action](https://bg3.wiki/wiki/Action)<br>• [Bonus Action](https://bg3.wiki/wiki/Bonus_Action)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
+- • [Action](resources.md)<br>• [Bonus Action](resources.md)<br>• [Movement Speed](resources.md)<br>• [Reaction](resources.md)
 - Spell slot resources
-- • [Shadow Spell Slot](https://bg3.wiki/wiki/Shadow_Spell_Slot)<br>• [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)<br>• [Warlock Spell Slot](https://bg3.wiki/wiki/Warlock_Spell_Slot)
+- • [Shadow Spell Slot](../spells/spells.md)<br>• [Spell Slot](../spells/spells.md)<br>• [Warlock Spell Slot](../spells/spells.md)
 - Class specific
-- • [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)<br>• [Arcane Recovery Charge](https://bg3.wiki/wiki/Arcane_Recovery_Charge)<br>• [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))<br>• [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power)<br>• [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)<br>• [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)<br>• [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen_(resource))<br>• [Fungal Infestation Charge](https://bg3.wiki/wiki/Fungal_Infestation_Charge)<br>• [Ki Point](https://bg3.wiki/wiki/Ki_Point)<br>• [Lay on Hands Charge](https://bg3.wiki/wiki/Lay_on_Hands_Charge)<br>• [Natural Recovery Charge](https://bg3.wiki/wiki/Natural_Recovery_Charge)<br>• [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)<br>• [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)<br>• [Star Map](https://bg3.wiki/wiki/Star_Map)<br>• [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)<br>• [Tides of Chaos Charge](https://bg3.wiki/wiki/Tides_of_Chaos_Charge)<br>• [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge)<br>• [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)<br>• [Writhing Current](https://bg3.wiki/wiki/Writhing_Current)
+- • [Arcane Arrow](../features/other/arcane-arrow.md)<br>• [Arcane Recovery Charge](../features/other/arcane-recovery-charge.md)<br>• [Bardic Inspiration](../features/other/bardic-inspiration-resource.md)<br>• [Bladesong Power](../features/other/bladesong-power.md)<br>• [Channel Divinity Charge](../features/other/channel-divinity-charge.md)<br>• [Channel Oath Charge](../features/other/channel-oath-charge.md)<br>• [Cosmic Omen](../features/other/cosmic-omen-resource.md)<br>• [Fungal Infestation Charge](../features/other/fungal-infestation-charge.md)<br>• [Ki Point](../features/other/ki-point.md)<br>• [Lay on Hands Charge](../features/other/lay-on-hands-charge.md)<br>• [Natural Recovery Charge](../features/other/natural-recovery-charge.md)<br>• [Rage Charge](../features/other/rage-charge.md)<br>• [Sorcery Point](sorcery-point.md)<br>• [Star Map](../features/other/star-map.md)<br>• [Superiority Die](../features/other/superiority-die.md)<br>• [Tides of Chaos Charge](../features/other/tides-of-chaos-charge.md)<br>• [War Priest Charge](../features/other/war-priest-charge.md)<br>• [Wild Shape Charge](../features/other/wild-shape-charge.md)<br>• [Writhing Current](../features/other/writhing-current.md)
 - Other
-- • Eyestalk Action<br>• [Inspiration Point](https://bg3.wiki/wiki/Inspiration)<br>• [Luck Point](https://bg3.wiki/wiki/Luck_Point)
+- • Eyestalk Action<br>• [Inspiration Point](inspiration.md)<br>• [Luck Point](luck-point.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Resources)<br>• e
 
-Eyestalk action**Eyestalk Action** is a special type of action only used by [Spectators](https://bg3.wiki/wiki/Spectator).
+Eyestalk action**Eyestalk Action** is a special type of action only used by [Spectators](../creatures/spectator.md).
 
 ## Overview
 
@@ -36,8 +36,8 @@ While a spectator can perform two eyestalk actions per turn it cannot use the sa
 
 | Name | Cost/Recharge | Range/Area | Roll | Effect |
 |---|---|---|---|---|
-| [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | Shoot an eye ray that [Befuddles](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)) its target. |
-| [Fear Ray](https://bg3.wiki/wiki/Fear_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | Shoot an eye ray that [Frightens](https://bg3.wiki/wiki/Frightened) its target. |
-| [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | Shoot an eye ray that [Paralyses](https://bg3.wiki/wiki/Paralysed) its target. |
-| [Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | Turn a [Petrified](https://bg3.wiki/wiki/Petrified) creature back to its organic form. |
-| [Wounding Ray (Spectator)](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | Shoot an eye ray that deals 4d8 + 3 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. |
+| [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](abilities/wisdom.md) [Save](saving-throws.md) | Shoot an eye ray that [Befuddles](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)) its target. |
+| [Fear Ray](https://bg3.wiki/wiki/Fear_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](abilities/wisdom.md) [Save](saving-throws.md) | Shoot an eye ray that [Frightens](../conditions/frightened.md) its target. |
+| [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Shoot an eye ray that [Paralyses](../conditions/paralysed.md) its target. |
+| [Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Turn a [Petrified](../conditions/petrified.md) creature back to its organic form. |
+| [Wounding Ray (Spectator)](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Shoot an eye ray that deals 4d8 + 3 [Necrotic](damage-types/necrotic.md) damage. |

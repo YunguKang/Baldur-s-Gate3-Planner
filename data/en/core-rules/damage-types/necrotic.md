@@ -15,7 +15,7 @@ wiki_categories:
 
 > This article is about the damage type. For other uses, see [Necrotic (disambiguation)](https://bg3.wiki/wiki/Necrotic_(disambiguation)).
 
-**Necrotic** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Necrotic** is one of the [damage types](../damage.md) in the game.
 
 - For all sources of Necrotic, see Category:Sources of Necrotic damage.
 - For creatures weak to Necrotic, see Category:Vulnerable to Necrotic.
@@ -30,33 +30,33 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 ### Spells
 
-- [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar)
-- [Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness)
+- [Arms of Hadar](../../spells/level-1/arms-of-hadar.md)
+- [Beckoning Darkness](../../spells/level-4/beckoning-darkness.md)
 - [Bestow Curse: Additional Damage](https://bg3.wiki/wiki/Bestow_Curse:_Additional_Damage)
-- [Blight](https://bg3.wiki/wiki/Blight)
-- [Bone Chill](https://bg3.wiki/wiki/Bone_Chill)
-- [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death)
+- [Blight](../../spells/level-4/blight.md)
+- [Bone Chill](../../spells/level-0/bone-chill.md)
+- [Circle of Death](../../spells/level-6/circle-of-death.md)
 - [Destructive Wave: Necrotic](https://bg3.wiki/wiki/Destructive_Wave:_Necrotic)
-- [Dethrone](https://bg3.wiki/wiki/Dethrone)
-- [Ghoulish Touch](https://bg3.wiki/wiki/Ghoulish_Touch)
-- [Harm](https://bg3.wiki/wiki/Harm)
-- [Hex](https://bg3.wiki/wiki/Hex)
+- [Dethrone](../../spells/level-5/dethrone.md)
+- [Ghoulish Touch](../../spells/level-1/ghoulish-touch.md)
+- [Harm](../../spells/level-6/harm.md)
+- [Hex](../../spells/level-1/hex.md)
 - [Hex (Charisma)](https://bg3.wiki/wiki/Hex_(Charisma))
 - [Hex (Constitution)](https://bg3.wiki/wiki/Hex_(Constitution))
 - [Hex (Dexterity)](https://bg3.wiki/wiki/Hex_(Dexterity))
 - [Hex (Intelligence)](https://bg3.wiki/wiki/Hex_(Intelligence))
 - [Hex (Strength)](https://bg3.wiki/wiki/Hex_(Strength))
 - [Hex (Wisdom)](https://bg3.wiki/wiki/Hex_(Wisdom))
-- [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds)
+- [Inflict Wounds](../../spells/level-1/inflict-wounds.md)
 - [Spirit Guardians (Necrotic)](https://bg3.wiki/wiki/Spirit_Guardians_(Necrotic))
-- [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-- [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
-- [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray)
+- [Toll the Dead](../../spells/level-0/toll-the-dead.md)
+- [Vampiric Touch](../../spells/level-3/vampiric-touch.md)
+- [Wounding Ray](../../spells/level-3/wounding-ray.md)
 
 ### Class actions
 
-- [Arcane Shot: Enfeebling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Enfeebling_Arrow)
-- [Halo of Spores](https://bg3.wiki/wiki/Halo_of_Spores)
+- [Arcane Shot: Enfeebling Arrow](../../features/actions/arcane-shot-enfeebling-arrow.md)
+- [Halo of Spores](../../features/actions/halo-of-spores.md)
 - [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex)
 - [Reapply Hex (Charisma)](https://bg3.wiki/wiki/Reapply_Hex_(Charisma))
 - [Reapply Hex (Constitution)](https://bg3.wiki/wiki/Reapply_Hex_(Constitution))
@@ -64,26 +64,26 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 - [Reapply Hex (Intelligence)](https://bg3.wiki/wiki/Reapply_Hex_(Intelligence))
 - [Reapply Hex (Strength)](https://bg3.wiki/wiki/Reapply_Hex_(Strength))
 - [Reapply Hex (Wisdom)](https://bg3.wiki/wiki/Reapply_Hex_(Wisdom))
-- [Spiteful Suffering](https://bg3.wiki/wiki/Spiteful_Suffering)
-- [Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores)
+- [Spiteful Suffering](../../features/actions/spiteful-suffering.md)
+- [Spreading Spores](../../features/actions/spreading-spores.md)
 
 ### Class features
 
-- [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body): Unarmed attacks deal + 1d4 + Wisdom Modifier Necrotic.
+- [Manifestation of Body](../../features/passive/manifestation-of-body.md): Unarmed attacks deal + 1d4 + Wisdom Modifier Necrotic.
 
 ### Special actions
 
-- [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite)
-- [Bite (Vampire Spawn)](https://bg3.wiki/wiki/Bite_(Vampire_Spawn))
+- [Ascendant Bite](../../features/actions/ascendant-bite.md)
+- [Bite (Vampire Spawn)](../../features/actions/bite-vampire-spawn.md)
 - [Devour Soul](https://bg3.wiki/wiki/Devour_Soul)
-- [Divine Strike: Necrotic](https://bg3.wiki/wiki/Divine_Strike:_Necrotic)
-- [Divine Strike: Necrotic (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Melee))
-- [Divine Strike: Necrotic (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Ranged))
+- [Divine Strike: Necrotic](../../features/actions/divine-strike-necrotic.md)
+- [Divine Strike: Necrotic (Melee)](../../features/actions/divine-strike-necrotic-melee.md)
+- [Divine Strike: Necrotic (Ranged)](../../features/actions/divine-strike-necrotic-ranged.md)
 - [Infectious Bite (Wolf Companion)](https://bg3.wiki/wiki/Infectious_Bite_(Wolf_Companion))
 - [Multiattack (Mummy)](https://bg3.wiki/wiki/Multiattack_(Mummy))
-- [Part the Flesh](https://bg3.wiki/wiki/Part_the_Flesh)
+- [Part the Flesh](../../features/actions/part-the-flesh.md)
 - [Pluck Soul](https://bg3.wiki/wiki/Pluck_Soul)
-- [Revitalising Strike](https://bg3.wiki/wiki/Revitalising_Strike)
+- [Revitalising Strike](../../features/actions/revitalising-strike.md)
 - [Right Behind You](https://bg3.wiki/wiki/Right_Behind_You)
 - [Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist)
 - [Seize Soul](https://bg3.wiki/wiki/Seize_Soul)
@@ -96,42 +96,42 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 The following weapons deal Necrotic damage as part of their regular attacks.
 
-- [Blackguard's Sword](https://bg3.wiki/wiki/Blackguard%27s_Sword)
-- [Crimson Mischief](https://bg3.wiki/wiki/Crimson_Mischief)
-- [Dagger of Shar](https://bg3.wiki/wiki/Dagger_of_Shar) - *inaccessible*
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
-- [Hollow's Staff](https://bg3.wiki/wiki/Hollow%27s_Staff)
-- [Loviatar's Scourge](https://bg3.wiki/wiki/Loviatar%27s_Scourge)
-- [Makeshift Bow](https://bg3.wiki/wiki/Makeshift_Bow) - *inaccessible*
-- [Myrkulite Scourge](https://bg3.wiki/wiki/Myrkulite_Scourge)
-- [Render of Scrumptious Flesh](https://bg3.wiki/wiki/Render_of_Scrumptious_Flesh) - *unobtainable*
-- [Ritual Dagger of Shar](https://bg3.wiki/wiki/Ritual_Dagger_of_Shar)
-- [Shadow Battleaxe](https://bg3.wiki/wiki/Shadow_Battleaxe) - *unobtainable*
-- [Shar's Sting](https://bg3.wiki/wiki/Shar%27s_Sting) - *unobtainable*
-- [Staff of Cherished Necromancy](https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy)
-- [Sword of Chaos](https://bg3.wiki/wiki/Sword_of_Chaos)
-- [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation)
+- [Blackguard's Sword](../../equipment/weapons/blackguards-sword.md)
+- [Crimson Mischief](../../equipment/weapons/crimson-mischief.md)
+- [Dagger of Shar](../../equipment/weapons/dagger-of-shar.md) - *inaccessible*
+- [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md)
+- [Hollow's Staff](../../equipment/weapons/hollows-staff.md)
+- [Loviatar's Scourge](../../equipment/weapons/loviatars-scourge.md)
+- [Makeshift Bow](../../equipment/weapons/makeshift-bow.md) - *inaccessible*
+- [Myrkulite Scourge](../../equipment/weapons/myrkulite-scourge.md)
+- [Render of Scrumptious Flesh](../../equipment/weapons/render-of-scrumptious-flesh.md) - *unobtainable*
+- [Ritual Dagger of Shar](../../equipment/weapons/ritual-dagger-of-shar.md)
+- [Shadow Battleaxe](../../equipment/weapons/shadow-battleaxe.md) - *unobtainable*
+- [Shar's Sting](../../equipment/weapons/shars-sting.md) - *unobtainable*
+- [Staff of Cherished Necromancy](../../equipment/weapons/staff-of-cherished-necromancy.md)
+- [Sword of Chaos](../../equipment/weapons/sword-of-chaos.md)
+- [Torch of Revocation](../../equipment/weapons/torch-of-revocation.md)
 
 ### Equipment
 
 The following equipment adds Necrotic damage to the wearer's attacks or deals Necrotic damage through other means.
 
-- [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper): When dealing necrotic damage, deal +1 Necrotic damage.
-- [Dark Justiciar Mail](https://bg3.wiki/wiki/Dark_Justiciar_Mail): While [obscured](https://bg3.wiki/wiki/Obscured), deal 1d4 Necrotic to any creature that hits the wearer with a melee attack.
-- [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)): Casting [Shar's Aegis](https://bg3.wiki/wiki/Shar%27s_Aegis) grants [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) which deals 1d4 Necrotic to attackers.
-- [Dark Justiciar Half-Plate (Very Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)): Gaining [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition)) through any means grants [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) which deals 1d4 Necrotic to attackers.
+- [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md): When dealing necrotic damage, deal +1 Necrotic damage.
+- [Dark Justiciar Mail](../../equipment/armour/dark-justiciar-mail.md): While [obscured](../obscurity.md), deal 1d4 Necrotic to any creature that hits the wearer with a melee attack.
+- [Dark Justiciar Half-Plate (Rare)](../../equipment/armour/dark-justiciar-half-plate-rare.md): Casting [Shar's Aegis](../../spells/level-1/shars-aegis.md) grants [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) which deals 1d4 Necrotic to attackers.
+- [Dark Justiciar Half-Plate (Very Rare)](../../equipment/armour/dark-justiciar-half-plate-very-rare.md): Gaining [Shield of Faith](../../conditions/shield-of-faith-condition.md) through any means grants [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) which deals 1d4 Necrotic to attackers.
 - [Dark Justiciar Gauntlets (Uncommon)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon)): Weapon attacks deal +1d4 Necrotic.
 - [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare)): Weapon attacks deal +1d4 Necrotic.
 - [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves): Unarmed attacks deal +1d4 Necrotic.
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves): Unarmed attacks deal +1d6 Necrotic.
-- [Horns of the Berserker](https://bg3.wiki/wiki/Horns_of_the_Berserker): Unarmed and weapon attacks deal +2 Necrotic unless wearer has full HP.
+- [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md): Unarmed attacks deal +1d6 Necrotic.
+- [Horns of the Berserker](../../equipment/headwear/horns-of-the-berserker.md): Unarmed and weapon attacks deal +2 Necrotic unless wearer has full HP.
 
 ### Consumables
 
-The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Necrotic damage. In the case of [arrows](https://bg3.wiki/wiki/Arrows), the damage is in addition to the attacker's regular ranged weapon damage.
+The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Necrotic damage. In the case of [arrows](../../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
 - [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater): Deal +1d4 Necrotic.
 
 ## Interactions
 
-- [Protective Plate](https://bg3.wiki/wiki/Protective_Plate): Gain [resistance](https://bg3.wiki/wiki/Resistance) to necrotic.
+- [Protective Plate](../../equipment/armour/protective-plate.md): Gain [resistance](../resistances.md) to necrotic.

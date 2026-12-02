@@ -13,17 +13,17 @@ wiki_categories:
 
 # Temporary bonuses
 
-**Temporary bonuses** are special [conditions](https://bg3.wiki/wiki/Conditions), character enhancements, or other abilities, which will only last for a limited period of time.
+**Temporary bonuses** are special [conditions](conditions.md), character enhancements, or other abilities, which will only last for a limited period of time.
 
-There are many different temporary character enhancements or bonuses that can be obtained throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. See below for details on these bonuses and how they can be obtained.
+There are many different temporary character enhancements or bonuses that can be obtained throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. See below for details on these bonuses and how they can be obtained.
 
 ## Act One
 
-The following temporary character bonuses can be obtained in [Act One](https://bg3.wiki/wiki/Act_One) of the game.
+The following temporary character bonuses can be obtained in [Act One](../quests/acts/act-one.md) of the game.
 
 ### Bliss Spores
 
-[Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) - gain a +1d6 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) - gain a +1d6 bonus to [Attack Rolls](attacks.md), [Ability Checks](abilities.md), and [Saving Throws](saving-throws.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
@@ -31,140 +31,140 @@ Complete [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar
 
 ### Happy
 
-[Happy](https://bg3.wiki/wiki/Happy) - [Astarion's](https://bg3.wiki/wiki/Astarion) vampiric hunger has been temporarily sated. He gains +1 to all [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and most [Ability Checks](https://bg3.wiki/wiki/Ability_Check) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Happy](https://bg3.wiki/wiki/Happy) - [Astarion's](../creatures/astarion.md) vampiric hunger has been temporarily sated. He gains +1 to all [Attack Rolls](attacks.md), [Saving Throws](saving-throws.md), and most [Ability Checks](abilities.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Trigger either the long rest cutscene in which Astarion attempts to drink the player character's blood or the moment in camp when he reveals that he is a [vampire spawn](https://bg3.wiki/wiki/Vampire_spawn). This unlocks [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) which gives him this condition after being used on a [Humanoid](https://bg3.wiki/wiki/Humanoid).
+Trigger either the long rest cutscene in which Astarion attempts to drink the player character's blood or the moment in camp when he reveals that he is a [vampire spawn](../races/vampire-spawn.md). This unlocks [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) which gives him this condition after being used on a [Humanoid](../races/humanoid.md).
 
 ### Infernal Fury
 
-[Infernal Fury](https://bg3.wiki/wiki/Infernal_Fury) - the hatred and pain of a captured soul fuels [Karlach](https://bg3.wiki/wiki/Karlach)'s infernal machine. Her weapon and unarmed attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage when she is [Raging](https://bg3.wiki/wiki/Rage_(condition)) or when her [Hit Points](https://bg3.wiki/wiki/Hit_Points) drop below 25% Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Infernal Fury](../conditions/infernal-fury.md) - the hatred and pain of a captured soul fuels [Karlach](../creatures/karlach.md)'s infernal machine. Her weapon and unarmed attacks deal an additional 1d4 [Fire](damage-types/fire.md) damage when she is [Raging](../conditions/rage-condition.md) or when her [Hit Points](hit-points.md) drop below 25% Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Consume a [Soul Coin](https://bg3.wiki/wiki/Soul_Coin) as [Karlach](https://bg3.wiki/wiki/Karlach).
+Consume a [Soul Coin](../items/other/soul-coin.md) as [Karlach](../creatures/karlach.md).
 
 ### Morninglord's Radiance
 
-[Morninglord's Radiance](https://bg3.wiki/wiki/Morninglord%27s_Radiance) - weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Morninglord's Radiance](https://bg3.wiki/wiki/Morninglord's_Radiance) - weapon attacks deal an additional 1d4 [Radiant](damage-types/radiant.md) damage Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Place all four of the [Ceremonial](https://bg3.wiki/wiki/Ceremonial) weapons onto the correct altars in the [four weapons puzzle](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander#The_Dawnmaster's_Crest) within [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) to unlock the hidden compartment containing [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster%27s_Crest). This bonus is applied to all current party members.
+Place all four of the [Ceremonial](https://bg3.wiki/wiki/Ceremonial) weapons onto the correct altars in the [four weapons puzzle](../quests/find-the-blood-of-lathander.md) within [Rosymorn Monastery](../locations/rosymorn-monastery.md) to unlock the hidden compartment containing [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest). This bonus is applied to all current party members.
 
 ## Act Two
 
-The following temporary character bonuses can be obtained in [Act Two](https://bg3.wiki/wiki/Act_Two) of the game.
+The following temporary character bonuses can be obtained in [Act Two](../quests/acts/act-two.md) of the game.
 
 ### Dark Lady's Awareness
 
-[Dark Lady's Awareness](https://bg3.wiki/wiki/Dark_Lady%27s_Awareness) - gain +5 bonus to [Wisdom](https://bg3.wiki/wiki/Wisdom) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Dark Lady's Awareness](../conditions/dark-ladys-awareness.md) - gain +5 bonus to [Wisdom](abilities/wisdom.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Pass a DC 14 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the south-eastern statue. This bonus is only applied to the character who interacts with the statue. [Shadowheart](https://bg3.wiki/wiki/Shadowheart) can skip this saving throw with a unique dialogue option unless the party has freed the [Nightsong](https://bg3.wiki/wiki/Aylin), in which case she instead rolls with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Pass a DC 14 [Wisdom](abilities/wisdom.md) [Saving Throw](saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the south-eastern statue. This bonus is only applied to the character who interacts with the statue. [Shadowheart](../creatures/shadowheart.md) can skip this saving throw with a unique dialogue option unless the party has freed the [Nightsong](../creatures/aylin.md), in which case she instead rolls with [Disadvantage](advantage.md).
 
 ### Dark Lady's Erudition
 
-[Dark Lady's Erudition](https://bg3.wiki/wiki/Dark_Lady%27s_Erudition) - gain a +5 bonus to [Intelligence](https://bg3.wiki/wiki/Intelligence) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Dark Lady's Erudition](../conditions/dark-ladys-erudition.md) - gain a +5 bonus to [Intelligence](abilities/intelligence.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Pass a DC 14 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the north-eastern statue. This bonus is only applied to the character who interacts with the statue. [Shadowheart](https://bg3.wiki/wiki/Shadowheart) can skip this saving throw with a unique dialogue option unless the party has freed the [Nightsong](https://bg3.wiki/wiki/Aylin), in which case she instead rolls with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Pass a DC 14 [Intelligence](abilities/intelligence.md) [Saving Throw](saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the north-eastern statue. This bonus is only applied to the character who interacts with the statue. [Shadowheart](../creatures/shadowheart.md) can skip this saving throw with a unique dialogue option unless the party has freed the [Nightsong](../creatures/aylin.md), in which case she instead rolls with [Disadvantage](advantage.md).
 
 ### Dark Lady's Grace
 
-[Dark Lady's Grace](https://bg3.wiki/wiki/Dark_Lady%27s_Grace) - gain +5 bonus to [Charisma](https://bg3.wiki/wiki/Charisma) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Dark Lady's Grace](../conditions/dark-ladys-grace.md) - gain +5 bonus to [Charisma](abilities/charisma.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Pass a DC 14 [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the center statue. This bonus is only applied to the character who interacts with the statue. [Shadowheart](https://bg3.wiki/wiki/Shadowheart) can skip this saving throw with a unique dialogue option unless the party has freed the [Nightsong](https://bg3.wiki/wiki/Aylin), in which case she instead rolls with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Pass a DC 14 [Charisma](abilities/charisma.md) [Saving Throw](saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the center statue. This bonus is only applied to the character who interacts with the statue. [Shadowheart](../creatures/shadowheart.md) can skip this saving throw with a unique dialogue option unless the party has freed the [Nightsong](../creatures/aylin.md), in which case she instead rolls with [Disadvantage](advantage.md).
 
 ### Mystra's Benevolence
 
-[Mystra's Benevolence](https://bg3.wiki/wiki/Mystra%27s_Benevolence) - [Gale](https://bg3.wiki/wiki/Gale) gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) saving throws Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Mystra's Benevolence](https://bg3.wiki/wiki/Mystra's_Benevolence) - [Gale](https://bg3.wiki/wiki/Gale) gains [Advantage](advantage.md) on [Concentration](concentration.md) saving throws Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-As Gale, destroy the ritual circle in [Balthazar's](https://bg3.wiki/wiki/Balthazar) laboratory in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). Completing the ritual instead will grant the [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern). This bonus can be acquired with Gale as an origin or companion.
+As Gale, destroy the ritual circle in [Balthazar's](../creatures/balthazar.md) laboratory in [Moonrise Towers](../locations/moonrise-towers.md). Completing the ritual instead will grant the [Shadow Lantern](../equipment/weapons/shadow-lantern.md). This bonus can be acquired with Gale as an origin or companion.
 
 ### Mystra's Blessing
 
-[Mystra's Blessing](https://bg3.wiki/wiki/Mystra%27s_Blessing_(Gale)) - [Gale](https://bg3.wiki/wiki/Gale) gains [Immunity](https://bg3.wiki/wiki/Immune) to [Fire](https://bg3.wiki/wiki/Fire), [Cold](https://bg3.wiki/wiki/Cold), [Force](https://bg3.wiki/wiki/Force), and [Thunder](https://bg3.wiki/wiki/Thunder) damage unless the damage dealt exceeds 10 points Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Mystra's Blessing](../conditions/mystras-blessing-gale.md) - [Gale](https://bg3.wiki/wiki/Gale) gains [Immunity](resistances.md) to [Fire](damage-types/fire.md), [Cold](damage-types/cold.md), [Force](damage-types/force.md), and [Thunder](damage-types/thunder.md) damage unless the damage dealt exceeds 10 points Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-This bonus is only available while playing as origin Gale, not with Gale as a companion. As Gale, choose to cleanse the Shadow Weave after defeating [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm), [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm) or [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm). You can only do so once and you will give up the permanent bonus [Consumed Shadow Weave](https://bg3.wiki/wiki/Consumed_Shadow_Weave).
+This bonus is only available while playing as origin Gale, not with Gale as a companion. As Gale, choose to cleanse the Shadow Weave after defeating [Malus Thorm](../creatures/malus-thorm.md), [Gerringothe Thorm](../creatures/gerringothe-thorm.md) or [Thisobald Thorm](../creatures/thisobald-thorm.md). You can only do so once and you will give up the permanent bonus [Consumed Shadow Weave](../features/passive/consumed-shadow-weave.md).
 
 ### Nightsinger's Favour
 
-[Nightsinger's Favour](https://bg3.wiki/wiki/Nightsinger%27s_Favour) - gain [Resistance](https://bg3.wiki/wiki/Resistant) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Nightsinger's Favour](https://bg3.wiki/wiki/Nightsinger's_Favour) - gain [Resistance](resistances.md) to [Necrotic](damage-types/necrotic.md) damage Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Succeed a DC 14 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) at the Altar to Shar in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). Failing the check will instead curse the character with [Shar-Stricken](https://bg3.wiki/wiki/Shar-Stricken). Clerics of an evil [Deity](https://bg3.wiki/wiki/Deity) can get this bonus without passing the skill check.
+Succeed a DC 14 [Religion](skills/religion.md) [Check](abilities.md) at the Altar to Shar in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). Failing the check will instead curse the character with [Shar-Stricken](https://bg3.wiki/wiki/Shar-Stricken). Clerics of an evil [Deity](../lore/deities.md) can get this bonus without passing the skill check.
 
 ### Pixie Blessing
 
-[Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing) - the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) cannot affect this creature thanks to a pixie's protective magic Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing) - the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) cannot affect this creature thanks to a pixie's protective magic Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Free [Dolly Dolly Dolly](https://bg3.wiki/wiki/Dolly_Dolly_Dolly) from the [Moonlantern](https://bg3.wiki/wiki/Moonlantern) to obtain [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell). Using the bell grants this condition to all allies and allied summons.
+Free [Dolly Dolly Dolly](../creatures/dolly-dolly-dolly.md) from the [Moonlantern](../equipment/weapons/moonlantern.md) to obtain [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell). Using the bell grants this condition to all allies and allied summons.
 
 ### Blessing of Selûne
 
-[Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne) - [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) radiance protects allies against the lesser effects of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) and grants them. But beware - even Her light cannot guard against the darkest shadows.
+[Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne) - [Selûne's](../creatures/selune.md) radiance protects allies against the lesser effects of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) and grants them. But beware - even Her light cannot guard against the darkest shadows.
 
 #### How to unlock
 
-Speak to [Isobel](https://bg3.wiki/wiki/Isobel_Thorm) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). This bonus applies to all current party members and lasts until the end of [Act Two](https://bg3.wiki/wiki/Act_Two).
+Speak to [Isobel](../creatures/isobel.md) in the [Last Light Inn](../locations/last-light-inn.md). This bonus applies to all current party members and lasts until the end of [Act Two](../quests/acts/act-two.md).
 
 ## Act Three
 
-The following temporary character bonuses can be obtained in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+The following temporary character bonuses can be obtained in [Act Three](../quests/acts/act-three.md) of the game.
 
 ### Bless
 
-[Bless](https://bg3.wiki/wiki/Bless_(condition)) - gain a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Bless](../conditions/bless-condition.md) - gain a +1d4 bonus to [Attack Rolls](attacks.md), [Ability Checks](abilities.md), and [Saving Throws](saving-throws.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Place any item into the **Offering Chest** near the fountain in the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) within the [Lower City](https://bg3.wiki/wiki/Lower_City). This bonus is applied to the character who places the item in the chest.
+Place any item into the **Offering Chest** near the fountain in the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) within the [Lower City](../locations/lower-city.md). This bonus is applied to the character who places the item in the chest.
 
 ### Gather Your Allies
 
-[Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) Quest - Various temporary summons and passive bonuses usable for the duration of the [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) quest.
+[Gather Your Allies](../quests/gather-your-allies-quest.md) Quest - Various temporary summons and passive bonuses usable for the duration of the [Confront the Elder Brain](../quests/confront-the-elder-brain.md) quest.
 
-- [A Most Bloody Inheritance](https://bg3.wiki/wiki/A_Most_Bloody_Inheritance)
-- [Fetcher's Favour](https://bg3.wiki/wiki/Fetcher%27s_Favour)
+- [A Most Bloody Inheritance](../conditions/a-most-bloody-inheritance.md)
+- [Fetcher's Favour](https://bg3.wiki/wiki/Fetcher's_Favour)
 - [Gather Your Allies (class action)](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action))
 - [Rallied](https://bg3.wiki/wiki/Rallied)
-- [Spirit of the Land](https://bg3.wiki/wiki/Spirit_of_the_Land)
-- [Volo's Guide to Monsters](https://bg3.wiki/wiki/Volo%27s_Guide_to_Monsters)
+- [Spirit of the Land](../conditions/spirit-of-the-land.md)
+- [Volo's Guide to Monsters](https://bg3.wiki/wiki/Volo's_Guide_to_Monsters)
 - [Weavewalker](https://bg3.wiki/wiki/Weavewalker)
 
 #### How to unlock
 
-Ally the party with various characters during the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) quest.
+Ally the party with various characters during the [Gather Your Allies](../quests/gather-your-allies-quest.md) quest.
 
 ### Power Word Kill
 
-[Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill) - force an enemy with 100 [Hit Points](https://bg3.wiki/wiki/Hit_Points) or fewer to die instantly. Limited to one use only.
+[Power Word Kill](../spells/level-9/power-word-kill.md) - force an enemy with 100 [Hit Points](hit-points.md) or fewer to die instantly. Limited to one use only.
 
 #### How to unlock
 
-This spell can only be learned as the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) after slaying [Orin](https://bg3.wiki/wiki/Orin) if they choose to accept [Bhaal](https://bg3.wiki/wiki/Bhaal)'s gift.
+This spell can only be learned as the [Dark Urge](../creatures/the-dark-urge-origin.md) after slaying [Orin](../creatures/orin.md) if they choose to accept [Bhaal](../creatures/bhaal.md)'s gift.
 
 ### Rapture
 
-[Rapture](https://bg3.wiki/wiki/Rapture) - gain +1d6 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest).
+[Rapture](https://bg3.wiki/wiki/Rapture) - gain +1d6 bonus to [Attack Rolls](attacks.md), [Ability Checks](abilities.md), and [Saving Throws](saving-throws.md) Duration: Until [long rest](resting.md).
 
 #### How to unlock
 
-Can be obtained through a dialogue option with [Naoise Nallinto](https://bg3.wiki/wiki/Naoise_Nallinto) in the Nymph's Grotto, her room at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), after killing the transformed [Fist Jara](https://bg3.wiki/wiki/Jara) and commenting on her arousal towards the mind flayer. This bonus is only applied to the character who spoke with Naoise.
+Can be obtained through a dialogue option with [Naoise Nallinto](https://bg3.wiki/wiki/Naoise_Nallinto) in the Nymph's Grotto, her room at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), after killing the transformed [Fist Jara](https://bg3.wiki/wiki/Jara) and commenting on her arousal towards the mind flayer. This bonus is only applied to the character who spoke with Naoise.
 
 ## See Also
 
-- [Permanent bonuses](https://bg3.wiki/wiki/Permanent_bonuses)
+- [Permanent bonuses](permanent-bonuses.md)

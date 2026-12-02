@@ -14,7 +14,7 @@ wiki_categories:
 
 # Burrow Hole
 
-> See also: [Rocky Crevice](https://bg3.wiki/wiki/Rocky_Crevice)
+> See also: [Rocky Crevice](rocky-crevice.md)
 
 ## Burrow Hole
 
@@ -35,8 +35,8 @@ Only [Tiny](https://bg3.wiki/wiki/Tiny) creatures can enter Burrow Holes. They s
 
 Some ways to become Tiny:
 
-- [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat)
-- [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form)
+- [Wild Shape: Cat](../features/actions/wild-shape-cat.md)
+- [Gaseous Form](../spells/level-3/gaseous-form.md)
 - [Reduce](https://bg3.wiki/wiki/Reduce) (if already being Small).
 
 ## Notes

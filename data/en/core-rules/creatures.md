@@ -21,7 +21,7 @@ Every creature have assortment of properties that can be inspected by the player
 
 ### Race and creature type
 
-Every creature has a [race](https://bg3.wiki/wiki/Race) and a [creature type](../lists/list-of-creature-types.md):
+Every creature has a [race](../races/races.md) and a [creature type](../lists/list-of-creature-types.md):
 
 - **Creature type**: All creatures are categorised as belonging to a creature type. A creature's type may affect how certain [conditions](conditions.md) or [spells](../spells/spells.md) affect them, and may give access to special [features](features.md).
 - **Race**
@@ -34,10 +34,10 @@ Every creature has a set of basic statistics:
 
 - **Hit points**: All creatures have [hit points](hit-points.md) (hp) which are reduced when they take [damage](damage.md). When a creature's health points are reduced to 0, the creature becomes [Downed](../conditions/downed.md).
 - **Armour Class**: A creature's Armour Class (AC) determines how difficult it is to hit them with [attacks](attacks.md).
-- **Level**: A creature's level determines their maximum amount of health points and their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus). Characters can also take one class for each level have.
+- **Level**: A creature's level determines their maximum amount of health points and their [proficiency bonus](proficiency.md). Characters can also take one class for each level have.
 - **Size**: A creature's [size](creature-size.md) determines how much they weigh and how much space they occupy.
 - **Weight**: Weight determines a creature's mass and plays a significant role when using the [Throw](../features/actions/throw.md) or [Shove](../features/actions/shove.md) actions.
-- **Movement speed**: A [resource](https://bg3.wiki/wiki/Resource) used to [move](https://bg3.wiki/wiki/Movement_speed) on a creature's turn.
+- **Movement speed**: A [resource](resources.md) used to [move](resources.md) on a creature's turn.
 
 ### Ability scores
 
@@ -47,7 +47,7 @@ Abilities are a measure of a character's physical and mental abilities. Every cr
 
 #### Ability checks and skills
 
-An [ability check](abilities.md) is d20 roll made when a creature attempts to perform a task involving one of their abilities. Ability checks are often made using a specific [skill](https://bg3.wiki/wiki/Skill). If a creature is proficient in a skill, they add their proficiency bonus to any ability checks made using that skill.
+An [ability check](abilities.md) is d20 roll made when a creature attempts to perform a task involving one of their abilities. Ability checks are often made using a specific [skill](abilities.md). If a creature is proficient in a skill, they add their proficiency bonus to any ability checks made using that skill.
 
 ### Proficiency
 
@@ -73,7 +73,7 @@ Conditions are effects, often temporary, that are usually caused by features, ac
 
 ## Resistances
 
-> See also: [Resistance](https://bg3.wiki/wiki/Resistance)
+> See also: [Resistance](resistances.md)
 
 Creatures sometimes have unique resistances and vulnerabilities, often determined by their race or creature type.
 

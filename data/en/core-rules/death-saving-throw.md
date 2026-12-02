@@ -13,7 +13,7 @@ wiki_categories:
 
 # Death saving throw
 
-A **death saving throw** is a special type of [saving throw](https://bg3.wiki/wiki/Saving_throw) that a [Downed](../conditions/downed.md) creature must make to avoid dying. Typically, death saving throws are only performed by player characters, [companions](../characters/companions.md), and certain notable [non-player characters](https://bg3.wiki/wiki/Non-Player_Characters). Most enemy creatures simply die when reduced to 0 [hit points](hit-points.md) from [damage](damage.md) that is not [non-lethal](https://bg3.wiki/wiki/Non-Lethal_Damage).
+A **death saving throw** is a special type of [saving throw](saving-throws.md) that a [Downed](../conditions/downed.md) creature must make to avoid dying. Typically, death saving throws are only performed by player characters, [companions](../characters/companions.md), and certain notable [non-player characters](non-player-characters.md). Most enemy creatures simply die when reduced to 0 [hit points](hit-points.md) from [damage](damage.md) that is not [non-lethal](https://bg3.wiki/wiki/Non-Lethal_Damage).
 
 ## Rolling death saving throws
 
@@ -21,8 +21,8 @@ When an eligible creature is reduced to 0 [hit points](hit-points.md), they fall
 
 The die rolled is a d20 and the [Difficulty Class](dice-rolls.md) of the roll is 10. A roll of 9 or lower results in one failed save, and 10 or higher results in one successful save. A "critical failure", a roll of 1, results in failure regardless of the modifiers to the roll.
 
-- Bonuses to saving throws from conditions (e.g. [Bless](https://bg3.wiki/wiki/Bless) or [Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection)) and bonuses from items that specifically add to death saving throw (e.g. [Family Ring](https://bg3.wiki/wiki/Family_Ring)) are added to this roll.
-- [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is *not* added to the roll, as characters cannot be proficient in death saving throws.
+- Bonuses to saving throws from conditions (e.g. [Bless](../spells/level-1/bless.md) or [Aura of Protection](../features/actions/aura-of-protection.md)) and bonuses from items that specifically add to death saving throw (e.g. [Family Ring](../equipment/rings/family-ring.md)) are added to this roll.
+- [Proficiency bonus](proficiency.md) is *not* added to the roll, as characters cannot be proficient in death saving throws.
 - [Ability score modifiers](abilities.md) are *not* added to the roll as a death saving throw is not tied to any [ability score](abilities.md).
 - As of Hotfix #6, bonuses to generic saving throws from items (e.g. [Safeguard Shield](https://bg3.wiki/wiki/Safeguard_Shield)) are *not* added to the roll.
 
@@ -38,7 +38,7 @@ Note that granting a creature [temporary hit points](hit-points.md) is not the s
 
 ## Receiving damage when downed
 
-Whilst downed, if a creature receives ranged damage (either magical or martial), they automatically fail one death saving throw per damage application (for example, outside of [Death Ward](https://bg3.wiki/wiki/Death_Ward), 3 separate [Magic Missile](../spells/level-1/magic-missile.md) hits cause the target to fail 3 saves and die instantly).
+Whilst downed, if a creature receives ranged damage (either magical or martial), they automatically fail one death saving throw per damage application (for example, outside of [Death Ward](../spells/level-4/death-ward.md), 3 separate [Magic Missile](../spells/level-1/magic-missile.md) hits cause the target to fail 3 saves and die instantly).
 
 A critical hit against a Downed target results in 2 failed saves. Further, melee attacks are always critical against a Downed target.
 

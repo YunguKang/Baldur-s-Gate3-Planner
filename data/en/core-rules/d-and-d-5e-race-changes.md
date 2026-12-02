@@ -55,7 +55,7 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 > See also: [Dwarf](../races/dwarf.md)
 
-- As there is no movement speed penalty for wearing [heavy armour](https://bg3.wiki/wiki/Heavy_armour) in the game, the racial trait for nullifying it is not in the game either.
+- As there is no movement speed penalty for wearing [heavy armour](../equipment/armour/armour.md) in the game, the racial trait for nullifying it is not in the game either.
 - Dwarves get unique dialogue options instead of Stonecunning's double proficiency bonus for stonework-related History.
 - Tool Proficiency is not in the game as tool proficiencies in general are not.
 
@@ -71,8 +71,8 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 - Duergar Resilience gives advantage on saving throws against illusions, charm effects, and paralysing effects, rather than against poison.
   - This matches the first 5e version of the Duergar (the "Gray Dwarves" from the *Sword Coast Adventurer's Guide*) rather than the updated version from *Monsters of the Multiverse*.
-- The racial [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) spell can be cast once per combat (or unlimited times when not in combat).
-- The duergar version of [Enlarge](https://bg3.wiki/wiki/Enlarge) does not require concentration.
+- The racial [Invisibility](../spells/level-2/invisibility-spell.md) spell can be cast once per combat (or unlimited times when not in combat).
+- The duergar version of [Enlarge](../spells/level-2/enlarge.md) does not require concentration.
 - There is no restriction on casting the racial spells while in sunlight.
   - This matches the updated *Monsters of the Multiverse* version of the duergar rather than the original *Sword Coast Adventurer's Guide* version.
 - Duergar player characters do not have Sunlight Sensitivity, though some duergar NPCs do.
@@ -100,19 +100,19 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 ### Drow half-elves
 
-- Only a single variant feature is available, that being [Drow Magic](https://bg3.wiki/wiki/Drow_Magic).
+- Only a single variant feature is available, that being [Drow Magic](../features/other/drow-magic.md).
 
 ### High half-elves
 
-- Only a single variant feature is available, that being [High Elf Cantrip](https://bg3.wiki/wiki/Half-Elf#High_half-elf).
+- Only a single variant feature is available, that being [High Elf Cantrip](../races/half-elf.md).
 
 ### Wood half-elves
 
-- Only a single variant feature is available, that being [Fleet of Foot](https://bg3.wiki/wiki/Fleet_of_Foot) and proficiency in [Stealth](skills/stealth.md).
+- Only a single variant feature is available, that being [Fleet of Foot](../features/passive/fleet-of-foot.md) and proficiency in [Stealth](skills/stealth.md).
 
 ## Half-orcs
 
-> See also: [Half-orc](https://bg3.wiki/wiki/Half-orc)
+> See also: [Half-orc](../races/half-orc.md)
 
 - Menacing is not listed as a feature, though half-orcs still get proficiency in [Intimidation](skills/intimidation.md).
 
@@ -124,7 +124,7 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 ### Lightfoot halflings
 
-- [Naturally Stealthy](https://bg3.wiki/wiki/Naturally_Stealthy) provides advantage on [Stealth](skills/stealth.md) checks, as characters can attempt to hide at any time in the game.
+- [Naturally Stealthy](../features/passive/naturally-stealthy.md) provides advantage on [Stealth](skills/stealth.md) checks, as characters can attempt to hide at any time in the game.
 
 ### Strongheart halflings (stout halflings)
 
@@ -132,23 +132,23 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 ## Humans
 
-> See also: [Humans](https://bg3.wiki/wiki/Humans)
+> See also: [Humans](../races/human.md)
 
 - The standard and "Variant Human" subraces are not present. There is a single type of human with the following traits:
   - [Civil Militia](../features/passive/civil-militia.md), which grants proficiency in Light Armour, Shields, Spears, Pikes, Halberds, and Glaives, is a new feature granted to humans and half-elves.
-  - [Human Versatility](https://bg3.wiki/wiki/Human_Versatility), which grants an extra skill proficiency and increases carrying capacity by 25%.
+  - [Human Versatility](../features/passive/human-versatility.md), which grants an extra skill proficiency and increases carrying capacity by 25%.
 
 ## Githyanki
 
 > See also: [Githyanki](../races/githyanki.md)
 
-- Githyanki have traits from *Mordenkainen's Tome of Foes*, with [Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge) from *Monsters of the Multiverse* replacing Decadent Mastery. Astral Knowledge has been improved to grant proficiency in all skills of a selected ability, rather than just a single skill.
+- Githyanki have traits from *Mordenkainen's Tome of Foes*, with [Astral Knowledge](../features/actions/astral-knowledge.md) from *Monsters of the Multiverse* replacing Decadent Mastery. Astral Knowledge has been improved to grant proficiency in all skills of a selected ability, rather than just a single skill.
 
 ## Gnomes
 
 > See also: [Gnome](../races/gnome.md)
 
-- [Gnome Cunning](https://bg3.wiki/wiki/Gnome_Cunning) applies to all Intelligence, Wisdom, and Charisma saving throws (rather than just those against magic).
+- [Gnome Cunning](../features/passive/gnome-cunning.md) applies to all Intelligence, Wisdom, and Charisma saving throws (rather than just those against magic).
 
 ### Forest gnomes
 
@@ -163,7 +163,7 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 ### Deep gnomes (svirfneblin)
 
-- [Stone Camouflage](https://bg3.wiki/wiki/Stone_Camouflage) provides [Advantage](advantage.md) on [Stealth](skills/stealth.md) checks at all times, not just against rocky terrain.
+- [Stone Camouflage](../features/passive/stone-camouflage.md) provides [Advantage](advantage.md) on [Stealth](skills/stealth.md) checks at all times, not just against rocky terrain.
 - Deep gnomes otherwise match the version from the *Sword Coast Adventurer's Guide* rather than the updated version from *Monsters of the Multiverse*.
 
 ## Tieflings
@@ -176,7 +176,7 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 *This is the Player's Handbook base tiefling with Infernal Legacy.*
 
-- The description states that the racial spells for all the subraces use Charisma as their spellcasting ability (as is the case in 5e). However, [Produce Flame](https://bg3.wiki/wiki/Produce_Flame) for the Asmodeus tieflings actually uses Wisdom. This appears to be a bug rather than an intentional change, as the other racial spells use Charisma.
+- The description states that the racial spells for all the subraces use Charisma as their spellcasting ability (as is the case in 5e). However, [Produce Flame](../spells/level-0/produce-flame.md) for the Asmodeus tieflings actually uses Wisdom. This appears to be a bug rather than an intentional change, as the other racial spells use Charisma.
 
 ### Mephistopheles tieflings
 

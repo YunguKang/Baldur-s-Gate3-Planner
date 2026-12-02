@@ -14,7 +14,7 @@ wiki_categories:
 
 # Rocky Crevice
 
-> See also: [Burrow Hole](https://bg3.wiki/wiki/Burrow_Hole)
+> See also: [Burrow Hole](burrow-hole.md)
 
 ## Stats
 
@@ -26,21 +26,21 @@ wiki_categories:
 
 ## Involvement
 
-Only [Small](https://bg3.wiki/wiki/Small) or [Tiny](https://bg3.wiki/wiki/Tiny) creatures can enter Rocky Crevices. They serve as shortcuts or alternative means of reaching some areas.
+Only [Small](creature-size.md) or [Tiny](https://bg3.wiki/wiki/Tiny) creatures can enter Rocky Crevices. They serve as shortcuts or alternative means of reaching some areas.
 
 Small races:
 
-- [Gnome](https://bg3.wiki/wiki/Gnome)
-- [Halfling](https://bg3.wiki/wiki/Halfling)
+- [Gnome](../races/gnome.md)
+- [Halfling](../races/halfling.md)
 
 Some ways to become Small:
 
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
-- [Shapeshift](https://bg3.wiki/wiki/Shapeshift)Unknown action
+- [Disguise Self](../spells/level-1/disguise-self.md)
+- [Shapeshift](../spells/level-1/disguise-self.md)Unknown action
 - [Reduce](https://bg3.wiki/wiki/Reduce)
 
 Some ways to become Tiny:
 
-- [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat)
-- [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form)
+- [Wild Shape: Cat](../features/actions/wild-shape-cat.md)
+- [Gaseous Form](../spells/level-3/gaseous-form.md)
 - [Reduce](https://bg3.wiki/wiki/Reduce) (If the creature is already Small).

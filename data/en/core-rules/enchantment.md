@@ -13,37 +13,37 @@ wiki_categories:
 
 # Enchantment
 
-> For the school of magic, see [Enchantment (school)](https://bg3.wiki/wiki/Enchantment_(school)). For the [Wizard](https://bg3.wiki/wiki/Wizard) subclass, see [Enchantment School](https://bg3.wiki/wiki/Enchantment_School).
+> For the school of magic, see [Enchantment (school)](../lists/enchantment-school.md). For the [Wizard](../classes/wizard.md) subclass, see [Enchantment School](../classes/subclasses/enchantment-school.md).
 
-An **enchantment** is a property of powerful magical [Weapons](https://bg3.wiki/wiki/Weapon) and [Armour](https://bg3.wiki/wiki/Armour) that increases their base effectiveness in battle. Enchantment values range from +1 to +5.
+An **enchantment** is a property of powerful magical [Weapons](../equipment/weapons/weapons.md) and [Armour](../equipment/armour/armour.md) that increases their base effectiveness in battle. Enchantment values range from +1 to +5.
 
 An item with an enchantment value is always at least Uncommon rarity. Some magical weapons and armour pieces - particularly those with names and histories - have an enchantment value *in addition to* a variety of possible item-specific properties.
 
 ## Weapon enchantments
 
-**Weapon enchantments** add a bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll) equal to the enchantment value.
+**Weapon enchantments** add a bonus to [Attack Rolls](attacks.md) and [Damage Rolls](damage.md) equal to the enchantment value.
 
-For example, a mundane [Shortsword](https://bg3.wiki/wiki/Shortsword) deals a base damage of 1d6 (1~6) [Piercing](https://bg3.wiki/wiki/Piercing). A [Shortsword +1](https://bg3.wiki/wiki/Shortsword_%2B1) increases that base damage to 1d6+1 (2~7) [Piercing](https://bg3.wiki/wiki/Piercing).
+For example, a mundane [Shortsword](../equipment/weapons/shortsword.md) deals a base damage of 1d6 (1~6) [Piercing](damage-types/piercing.md). A [Shortsword +1](../equipment/weapons/shortsword-plus-1.md) increases that base damage to 1d6+1 (2~7) [Piercing](damage-types/piercing.md).
 
 ## Armour enchantments
 
-**Armour enchantments** increase the base [Armour Class](https://bg3.wiki/wiki/Armour_Class) of armour by an amount equal to the enchantment value. For example, a mundane [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) has a base Armour Class of 11. A [Leather Armour +1](https://bg3.wiki/wiki/Leather_Armour_%2B1) increases that base Armour Class to 12.
+**Armour enchantments** increase the base [Armour Class](armour-class.md) of armour by an amount equal to the enchantment value. For example, a mundane [Leather Armour](../equipment/armour/leather-armour.md) has a base Armour Class of 11. A [Leather Armour +1](../equipment/armour/leather-armour-plus-1.md) increases that base Armour Class to 12.
 
 In addition, +1 enchanted armour has an extra passive effect depending on their type, while +2 enchanted armour gains a second passive effect.
 
 | Armour type | Base AC | +1 effect | +2 effect |
 |---|---|---|---|
-| [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) | 11 + [DEX](https://bg3.wiki/wiki/DEX) | +1 to [Stealth](https://bg3.wiki/wiki/Stealth) [checks](https://bg3.wiki/wiki/Checks) | +1 to [Dexterity](https://bg3.wiki/wiki/Dexterity) [saves](https://bg3.wiki/wiki/Saves) and [checks](https://bg3.wiki/wiki/Checks) |
-| [Padded Armour](https://bg3.wiki/wiki/Padded_Armour) | 11 + [DEX](https://bg3.wiki/wiki/DEX) | Take 1 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage | Take 1 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage (2 total) |
-| [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour) | 12 + [DEX](https://bg3.wiki/wiki/DEX) | Take 1 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage | +1 to [Initiative](https://bg3.wiki/wiki/Initiative) |
-| [Hide Armour](https://bg3.wiki/wiki/Hide_Armour) | 12 + [DEX](https://bg3.wiki/wiki/DEX) (max 2) | +1 to [Dexterity](https://bg3.wiki/wiki/Dexterity) [saves](https://bg3.wiki/wiki/Saves) and [checks](https://bg3.wiki/wiki/Checks) | +1 to [Initiative](https://bg3.wiki/wiki/Initiative) |
-| [Chain Shirt](https://bg3.wiki/wiki/Chain_Shirt) | 13 + [DEX](https://bg3.wiki/wiki/DEX) (max 2) | Take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage | +1 to [Dexterity](https://bg3.wiki/wiki/Dexterity) [saves](https://bg3.wiki/wiki/Saves) and [checks](https://bg3.wiki/wiki/Checks) |
-| [Breastplate](https://bg3.wiki/wiki/Breastplate) | 14 + [DEX](https://bg3.wiki/wiki/DEX) (max 2) | Take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage | +1 to [Dexterity](https://bg3.wiki/wiki/Dexterity) [saves](https://bg3.wiki/wiki/Saves) and [checks](https://bg3.wiki/wiki/Checks) |
-| [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) | 14 + [DEX](https://bg3.wiki/wiki/DEX) (max 2) | Take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage | +1 to [Initiative](https://bg3.wiki/wiki/Initiative) |
-| [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour) | 15 + [DEX](https://bg3.wiki/wiki/DEX) (max 2) | Take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage | Take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage (2 total) |
-| [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour) | 14 | +1 to [Strength](https://bg3.wiki/wiki/Strength) [saves](https://bg3.wiki/wiki/Saves) and [checks](https://bg3.wiki/wiki/Checks) | Take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage |
-| [Chain Mail](https://bg3.wiki/wiki/Chain_Mail) | 16 | Take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage | Take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage (2 total) |
-| [Splint Armour](https://bg3.wiki/wiki/Splint_Armour) | 17 | Take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage | +1 to [Strength](https://bg3.wiki/wiki/Strength) [saves](https://bg3.wiki/wiki/Saves) and [checks](https://bg3.wiki/wiki/Checks) |
-| [Plate Armour](https://bg3.wiki/wiki/Plate_Armour) | 18 | Take 1 less physical damage[1] | Take 1 less physical damage[1] (2 total) |
+| [Leather Armour](../equipment/armour/leather-armour.md) | 11 + [DEX](abilities/dexterity.md) | +1 to [Stealth](skills/stealth.md) [checks](abilities.md) | +1 to [Dexterity](abilities/dexterity.md) [saves](https://bg3.wiki/wiki/Saves) and [checks](abilities.md) |
+| [Padded Armour](../equipment/armour/padded-armour.md) | 11 + [DEX](abilities/dexterity.md) | Take 1 less [Bludgeoning](damage-types/bludgeoning.md) damage | Take 1 less [Bludgeoning](damage-types/bludgeoning.md) damage (2 total) |
+| [Studded Leather Armour](../equipment/armour/studded-leather-armour.md) | 12 + [DEX](abilities/dexterity.md) | Take 1 less [Bludgeoning](damage-types/bludgeoning.md) damage | +1 to [Initiative](initiative.md) |
+| [Hide Armour](../equipment/armour/hide-armour.md) | 12 + [DEX](abilities/dexterity.md) (max 2) | +1 to [Dexterity](abilities/dexterity.md) [saves](https://bg3.wiki/wiki/Saves) and [checks](abilities.md) | +1 to [Initiative](initiative.md) |
+| [Chain Shirt](../equipment/armour/chain-shirt.md) | 13 + [DEX](abilities/dexterity.md) (max 2) | Take 1 less [Slashing](damage-types/slashing.md) damage | +1 to [Dexterity](abilities/dexterity.md) [saves](https://bg3.wiki/wiki/Saves) and [checks](abilities.md) |
+| [Breastplate](../equipment/armour/breastplate.md) | 14 + [DEX](abilities/dexterity.md) (max 2) | Take 1 less [Piercing](damage-types/piercing.md) damage | +1 to [Dexterity](abilities/dexterity.md) [saves](https://bg3.wiki/wiki/Saves) and [checks](abilities.md) |
+| [Scale Mail](../equipment/armour/scale-mail.md) | 14 + [DEX](abilities/dexterity.md) (max 2) | Take 1 less [Slashing](damage-types/slashing.md) damage | +1 to [Initiative](initiative.md) |
+| [Half Plate Armour](../equipment/armour/half-plate-armour.md) | 15 + [DEX](abilities/dexterity.md) (max 2) | Take 1 less [Piercing](damage-types/piercing.md) damage | Take 1 less [Piercing](damage-types/piercing.md) damage (2 total) |
+| [Ring Mail Armour](../equipment/armour/ring-mail-armour.md) | 14 | +1 to [Strength](abilities/strength.md) [saves](https://bg3.wiki/wiki/Saves) and [checks](abilities.md) | Take 1 less [Slashing](damage-types/slashing.md) damage |
+| [Chain Mail](../equipment/armour/chain-mail.md) | 16 | Take 1 less [Slashing](damage-types/slashing.md) damage | Take 1 less [Slashing](damage-types/slashing.md) damage (2 total) |
+| [Splint Armour](../equipment/armour/splint-armour.md) | 17 | Take 1 less [Piercing](damage-types/piercing.md) damage | +1 to [Strength](abilities/strength.md) [saves](https://bg3.wiki/wiki/Saves) and [checks](abilities.md) |
+| [Plate Armour](../equipment/armour/plate-armour.md) | 18 | Take 1 less physical damage[1] | Take 1 less physical damage[1] (2 total) |
 
-1. ↑ 1.0 1.1 1 less [Slashing](https://bg3.wiki/wiki/Slashing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), and [Piercing](https://bg3.wiki/wiki/Piercing) damage
+1. ↑ 1.0 1.1 1 less [Slashing](damage-types/slashing.md), [Bludgeoning](damage-types/bludgeoning.md), and [Piercing](damage-types/piercing.md) damage

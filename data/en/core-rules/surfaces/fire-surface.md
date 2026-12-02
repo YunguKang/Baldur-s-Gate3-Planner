@@ -14,24 +14,24 @@ wiki_categories:
 
 # Fire (surface)
 
-**Fire** is a type of [surface](https://bg3.wiki/wiki/Surface). When stepped on, characters catch on fire and take Fire damage every round. Dipping [weapons](https://bg3.wiki/wiki/Weapons) into this surface makes them deal an additional 1d4 Fire damage.
+**Fire** is a type of [surface](surfaces.md). When stepped on, characters catch on fire and take Fire damage every round. Dipping [weapons](../../equipment/weapons/weapons.md) into this surface makes them deal an additional 1d4 Fire damage.
 
 ## Description
 
-Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+Deals 1d4 [Fire](../damage-types/fire.md) damage per turn.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
-- [Dippable](https://bg3.wiki/wiki/Dip)
+- Type: [Surface](../areas.md)
+- [Dippable](../../features/actions/dip.md)
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 1 turn
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../damage-types/fire.md) damage per turn.
 
 ## Creation
 
@@ -39,8 +39,8 @@ This area can be created by the following:
 
 ### Items
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire)
+- [Alchemist's Fire](../../items/consumables/alchemists-fire.md)
+- [Arrow of Fire](../../items/consumables/arrow-of-fire.md)
 - [Concussion Grenade](https://bg3.wiki/wiki/Concussion_Grenade)
 - [Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb)
 - [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial)
@@ -53,19 +53,19 @@ This area can be created by the following:
 - [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder)
 - [Fiery Regurgitation](https://bg3.wiki/wiki/Fiery_Regurgitation)
 - [Firewine Explosion](https://bg3.wiki/wiki/Firewine_Explosion)
-- [Incinerate](https://bg3.wiki/wiki/Incinerate)
-- [Self Immolation](https://bg3.wiki/wiki/Self_Immolation)
+- [Incinerate](../../spells/level-6/incinerate.md)
+- [Self Immolation](../../features/actions/self-immolation.md)
 - [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch)
 - [Sphere of Elemental Balance: Fire](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Fire)
 
 ## Interactions
 
-[Dippable](https://bg3.wiki/wiki/Dip)
+[Dippable](../../features/actions/dip.md)
 
 A Fire surface can also be created by:
 
 - Exploding a [Oil](https://bg3.wiki/wiki/Oil_Barrel), [Smokepowder](https://bg3.wiki/wiki/Smokepowder_Barrel) and/or [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel).
-- Igniting an [Oil](https://bg3.wiki/wiki/Oil), [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)), [Grease](https://bg3.wiki/wiki/Grease_(surface)), [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)), and/or [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)).
+- Igniting an [Oil](https://bg3.wiki/wiki/Oil), [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)), [Grease](grease-surface.md), [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)), and/or [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)).
 
 When the fire burns out, it leaves behind an [Ash](https://bg3.wiki/wiki/Ash) surface.
 

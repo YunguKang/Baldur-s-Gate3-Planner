@@ -15,7 +15,7 @@ wiki_categories:
 
 > For a comprehensive overview of the game's damage calculations, see [Damage mechanics](damage-mechanics.md).
 
-**Damage** is a number which represents how deadly a threat is. When a [creature](creatures.md) *takes damage*, their current [hit point](https://bg3.wiki/wiki/Hit_point) total is reduced by the amount specified.
+**Damage** is a number which represents how deadly a threat is. When a [creature](creatures.md) *takes damage*, their current [hit point](hit-points.md) total is reduced by the amount specified.
 
 Damage is *dealt* with [attacks](attacks.md) and other harmful [actions](actions.md), as well as by a variety of [conditions](conditions.md).
 
@@ -23,7 +23,7 @@ Damage is *dealt* with [attacks](attacks.md) and other harmful [actions](actions
 
 > This section is an excerpt from [Dice rolls § Damage rolls](dice-rolls.md).[edit]
 
-The base damage dealt by a [weapon](https://bg3.wiki/wiki/Weapon), [spell](https://bg3.wiki/wiki/Spell), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) or 2d6 [Fire](../unsorted/fire.md).
+The base damage dealt by a [weapon](../equipment/weapons/weapons.md), [spell](../spells/spells.md), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](damage-types/piercing.md) or 2d6 [Fire](../unsorted/fire.md).
 
 ### Damage modifiers
 
@@ -32,17 +32,17 @@ Modifiers added to damage rolls are only added *once* per source, even if multip
 Whether an ability score modifier is added to a damage roll depends on the attack:
 
 - When making weapon attacks, the attacking creature usually adds the same ability score modifier to both the attack roll and damage roll.
-- Ability score modifiers are not normally added to damage rolls for spells and spell attacks, unless specifically enabled by a feature such as [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast). Though not stated in the spell's description, [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade) adds the higher of the caster's Strength or Dexterity modifiers to its damage when making weapon attacks, in contrast to [Flame Blade](https://bg3.wiki/wiki/Flame_Blade).
+- Ability score modifiers are not normally added to damage rolls for spells and spell attacks, unless specifically enabled by a feature such as [Agonising Blast](../features/passive/agonising-blast.md). Though not stated in the spell's description, [Shadow Blade](../spells/level-2/shadow-blade.md) adds the higher of the caster's Strength or Dexterity modifiers to its damage when making weapon attacks, in contrast to [Flame Blade](../spells/level-2/flame-blade.md).
 
-Proficiency bonuses are not added to damage rolls unless the attack being used states otherwise, such as [Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow), or if enabled by a feature, such as [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse).
+Proficiency bonuses are not added to damage rolls unless the attack being used states otherwise, such as [Shadowsoaked Blow](../features/actions/shadowsoaked-blow.md), or if enabled by a feature, such as [Hexblade's Curse](../features/actions/hexblades-curse.md).
 
 #### Example
 
-A successful attack with a [dagger](https://bg3.wiki/wiki/Daggers) does a base of 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage. This means a single four-sided die is rolled to determine the damage, for a total of 1 to 4 Piercing damage. Most weapons use a single damage die, but some weapons use two: a successful attack with a [greatsword](https://bg3.wiki/wiki/Greatswords) does 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage, rolling two six-sided dice for a total of 2 to 12 Slashing damage. Damaging spells typically roll more dice, for example, a creature caught in a [Fireball](../spells/level-3/fireball.md) takes 8d6 [Fire](../unsorted/fire.md) damage, though a successful [saving throw](https://bg3.wiki/wiki/Saving_throw) can reduce it to half.
+A successful attack with a [dagger](../equipment/other/daggers.md) does a base of 1d4 [Piercing](damage-types/piercing.md) damage. This means a single four-sided die is rolled to determine the damage, for a total of 1 to 4 Piercing damage. Most weapons use a single damage die, but some weapons use two: a successful attack with a [greatsword](../equipment/other/greatswords.md) does 2d6 [Slashing](damage-types/slashing.md) damage, rolling two six-sided dice for a total of 2 to 12 Slashing damage. Damaging spells typically roll more dice, for example, a creature caught in a [Fireball](../spells/level-3/fireball.md) takes 8d6 [Fire](../unsorted/fire.md) damage, though a successful [saving throw](saving-throws.md) can reduce it to half.
 
 ### Attacks
 
-Generally, to damage a target when making an attack, attackers must first succeed on an attack roll. Attack rolls are rolled against the target's [AC](armour-class.md). If the roll is greater than or equal to the target's AC, the attack is a *hit*, and the attacker then rolls for damage. If the result is less than the target's AC, the attack is a *miss*, and no damage is rolled. However, in some instances, damage is dealt even on a miss (e.g., [Tenacity](https://bg3.wiki/wiki/Tenacity)) or damage is applied from other sources related to the attack (e.g., areas of effect, such as an [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire)).
+Generally, to damage a target when making an attack, attackers must first succeed on an attack roll. Attack rolls are rolled against the target's [AC](armour-class.md). If the roll is greater than or equal to the target's AC, the attack is a *hit*, and the attacker then rolls for damage. If the result is less than the target's AC, the attack is a *miss*, and no damage is rolled. However, in some instances, damage is dealt even on a miss (e.g., [Tenacity](../features/passive/tenacity.md)) or damage is applied from other sources related to the attack (e.g., areas of effect, such as an [Arrow of Fire](../items/consumables/arrow-of-fire.md)).
 
 #### Attack roll modifiers
 
@@ -52,24 +52,24 @@ Attack rolls are always made using an associated ability:
 
 - Unarmed attacks, melee weapon attacks, and thrown weapon attacks generally add the attacking creature's [Strength](abilities/strength.md) modifier.
 - Attacks made with ranged weapons add the creature's [Dexterity](abilities/dexterity.md) modifier.
-- Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), add either the attacker's Strength or Dexterity modifier, whichever is higher.
+- Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](../features/passive/martial-arts-dextrous-attacks.md), add either the attacker's Strength or Dexterity modifier, whichever is higher.
 - Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](../classes/classes.md).
 
 Spell attacks, unarmed attacks, and attacks with weapons that the attacker is proficient with also add their [proficiency](proficiency.md) bonus. Certain attacks add extra modifiers as well:
 
-- If the attacker is using an [enchanted](https://bg3.wiki/wiki/Enchantment) weapon, the enchantment value is added, from +1 to +3.
+- If the attacker is using an [enchanted](enchantment.md) weapon, the enchantment value is added, from +1 to +3.
 - According to [high ground rules](high-ground-rules.md), attacking from at least 2.5 m (8 ft) above applies a +2 bonus to the attack roll, while attacking from at least 2.5 m (8 ft) below applies a -2 penalty.
 
 Attack rolls are also modified by:
 
-- [Class](../classes/classes.md) [Features](features.md) - e.g., [Archery](https://bg3.wiki/wiki/Archery)
-- [Coatings](../items/consumables/coatings.md) - e.g., [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
-- [Conditions](conditions.md) - e.g., [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
-- [Feats](../feats/feats.md) - e.g., [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter)
-- [Items](../items/items.md) - e.g., [Gloves of Dexterity](https://bg3.wiki/wiki/Gloves_of_Dexterity)
-- [Spells](../spells/spells.md) - e.g., [Bless](https://bg3.wiki/wiki/Bless)
+- [Class](../classes/classes.md) [Features](features.md) - e.g., [Archery](../features/passive/archery.md)
+- [Coatings](../items/consumables/coatings.md) - e.g., [Diluted Oil of Sharpness](../items/consumables/diluted-oil-of-sharpness.md)
+- [Conditions](conditions.md) - e.g., [Lightning Charges](../conditions/lightning-charges.md)
+- [Feats](../feats/feats.md) - e.g., [Sharpshooter](../feats/feats.md)
+- [Items](../items/items.md) - e.g., [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md)
+- [Spells](../spells/spells.md) - e.g., [Bless](../spells/level-1/bless.md)
 
-For a comprehensive list, see [list of features and items that affect attack rolls](https://bg3.wiki/wiki/List_of_features_and_items_that_affect_attack_rolls).
+For a comprehensive list, see [list of features and items that affect attack rolls](../lists/list-of-features-and-items-that-affect-attack-rolls.md).
 
 #### Critical hits
 
@@ -77,23 +77,23 @@ For a comprehensive list, see [list of features and items that affect attack rol
 
 > Main article: [Critical hit](critical-hit.md)
 
-When a creature rolls a natural 20 on an attack roll, the attack is a critical hit. Critical hits automatically land regardless of the target's AC, and the attacker also rolls twice the normal number of dice to determine damage dealt, including additional dice such as those from [smites](https://bg3.wiki/wiki/Smite) or [manoeuvres](https://bg3.wiki/wiki/Manoeuvres). However, some items (e.g., [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)) grant immunity to critical hits, treating them as regular attack rolls.
+When a creature rolls a natural 20 on an attack roll, the attack is a critical hit. Critical hits automatically land regardless of the target's AC, and the attacker also rolls twice the normal number of dice to determine damage dealt, including additional dice such as those from [smites](../spells/other/smite.md) or [manoeuvres](../features/other/manoeuvres.md). However, some items (e.g., [Adamantine Shield](../equipment/shields/adamantine-shield.md)) grant immunity to critical hits, treating them as regular attack rolls.
 
 Modifiers and flat bonuses (i.e., any bonus that does not involve dice) – including the creature's relevant ability score modifier – are not doubled.
 
 Some feats, class features, and items [reduce the critical hit threshold](critical-hit.md) by 1, allowing attack rolls to land critical hits by rolling either 19 or 20. Multiple sources of this effect stack, allowing the critical hit threshold to go below 19.
 
-If an [adamantine](https://bg3.wiki/wiki/Adamantine) weapon strikes an object, the hit is always critical.
+If an [adamantine](../disambiguation/adamantine.md) weapon strikes an object, the hit is always critical.
 
 ## Damage types
 
 All damage has a *damage type*, of which there are 13:
 
-Bludgeoning, Piercing, and Slashing damage are sometimes collectively referred to as **Physical damage**. Acid, Cold, Fire, Lightning, Poison, and Thunder damage are sometimes collectively referred to as **Elemental damage**. However, other non-Physical damage types are also occasionally treated as "elemental damage" (and some of the normally included types are sometimes excluded), as seen in features such as [Crystal Skin](https://bg3.wiki/wiki/Crystal_Skin), [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort), [Shell of Resistance](https://bg3.wiki/wiki/Shell_of_Resistance_(condition)), and [Malfunctioning Shell of Resistance](https://bg3.wiki/wiki/Malfunctioning_Shell_of_Resistance_(condition)).
+Bludgeoning, Piercing, and Slashing damage are sometimes collectively referred to as **Physical damage**. Acid, Cold, Fire, Lightning, Poison, and Thunder damage are sometimes collectively referred to as **Elemental damage**. However, other non-Physical damage types are also occasionally treated as "elemental damage" (and some of the normally included types are sometimes excluded), as seen in features such as [Crystal Skin](../conditions/crystal-skin.md), [Elemental Retort](../spells/level-5/elemental-retort.md), [Shell of Resistance](../conditions/shell-of-resistance-condition.md), and [Malfunctioning Shell of Resistance](../conditions/malfunctioning-shell-of-resistance-condition.md).
 
-This wiki sometimes uses the term **Weapon damage** when the damage type is based on the *primary* damage type of the weapon being used. Almost all weapons, melee or ranged, deal one of the physical damage types, although there are exceptions, such as the [Ne'er Misser](https://bg3.wiki/wiki/Ne'er_Misser). For example, after casting [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) on an enemy, an attack with most longswords deals additional Slashing damage, and an attack with most hand crossbows deals additional Piercing damage. However, an attack with the Ne'er Misser deals additional Force damage because the Ne'er Misser uses Force as its primary damage type. Another example is using [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) with a [Flame Blade](https://bg3.wiki/wiki/Flame_Blade_(weapon)) or [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade_(weapon)), which makes the sneak attack deal Fire or Psychic damage, respectively.
+This wiki sometimes uses the term **Weapon damage** when the damage type is based on the *primary* damage type of the weapon being used. Almost all weapons, melee or ranged, deal one of the physical damage types, although there are exceptions, such as the [Ne'er Misser](../equipment/weapons/neer-misser.md). For example, after casting [Hunter's Mark](../spells/level-1/hunters-mark.md) on an enemy, an attack with most longswords deals additional Slashing damage, and an attack with most hand crossbows deals additional Piercing damage. However, an attack with the Ne'er Misser deals additional Force damage because the Ne'er Misser uses Force as its primary damage type. Another example is using [Sneak Attack](../features/actions/sneak-attack-melee.md) with a [Flame Blade](../equipment/weapons/flame-blade-weapon.md) or [Shadow Blade](../equipment/weapons/shadow-blade-weapon.md), which makes the sneak attack deal Fire or Psychic damage, respectively.
 
-If a source of damage mixes different sizes of dice or damage types, they are listed separately with a plus sign between them, e.g., 1d8 [Piercing](https://bg3.wiki/wiki/Piercing) + 1d4 [Fire](../unsorted/fire.md). Each damage type is dealt separately; see [damage mechanics](damage-mechanics.md) for more details.
+If a source of damage mixes different sizes of dice or damage types, they are listed separately with a plus sign between them, e.g., 1d8 [Piercing](damage-types/piercing.md) + 1d4 [Fire](../unsorted/fire.md). Each damage type is dealt separately; see [damage mechanics](damage-mechanics.md) for more details.
 
 ### Resistance, Vulnerability and Immunity
 

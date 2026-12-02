@@ -36,7 +36,7 @@ The rule changes described on this and related pages are written with the assump
 
 ## New feats
 
-- [Performer](https://bg3.wiki/wiki/Performer_(feat)) is a new feat which increases your [Charisma](abilities/charisma.md) by 1 and grants proficiency with all [Musical Instruments](https://bg3.wiki/wiki/Instrument).
+- [Performer](../feats/feats.md) is a new feat which increases your [Charisma](abilities/charisma.md) by 1 and grants proficiency with all [Musical Instruments](../items/other/musical-instruments.md).
 
 ## Changed feats
 
@@ -49,64 +49,64 @@ The rule changes described on this and related pages are written with the assump
   - It does not include ignoring the loading property of crossbows, as BG3 does not have a loading mechanic.
   - It does not include the ability to fire a hand crossbow as a bonus action after making a one-handed attack action, as BG3 allows freely switching between ranged and melee weapons at any time even when dual-wielding both.
   - The removal of [Disadvantage](advantage.md) when attacking at close range only applies to crossbow attacks, instead of all ranged attacks.
-  - It doubles the duration of the [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) effect applied by [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot), which does not exist in 5e.
+  - It doubles the duration of the [Gaping Wounds](../conditions/gaping-wounds.md) effect applied by [Piercing Shot](../features/actions/piercing-shot.md), which does not exist in 5e.
 - {{Pass|Defensive Duellist (feat)]] ignores the 13 [Dexterity](abilities/dexterity.md) prerequisite.
 - [Dual Wielder](../feats/feats.md) does not include the drawing and stowing weapon features, as BG3's action economy already largely ignores the penalty for switching between your equipped weapon sets.
 - [Dungeon Delver](../feats/feats.md) does not include the removal of the penalty on passive [Perception](skills/perception.md) checks due to traveling quickly, as travel speed is not included as a game mechanic in BG3. It also does not provide advantage on saving throws against traps, only resistance to the damage from traps.
 - [Durable](../feats/feats.md) heals all hit points on a short rest, rather than simply implementing a minimum heal based on your [Constitution](abilities/constitution.md) modifier. This is due to the lack of a Hit Dice mechanic in BG3.
 - [Elemental Adept](../feats/feats.md) ignores the requirement to be a spellcaster. Non-spellcasters with this feat gain its benefits when casting a spell from a scroll or other item.
 - [Great Weapon Master](../feats/feats.md)'s ability to take an attack penalty in exchange for a damage bonus applies to any melee weapon wielded with two hands (including versatile weapons when using both hands), and is not limited to only weapons with the "heavy" property, which does not exist in BG3.
-- [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master_(feat))'s damage reduction applies to all non-magical damage, not just bludgeoning, piercing, and slashing damage from non-magical attacks.
-- [Lucky](https://bg3.wiki/wiki/Lucky_(Feat))'s luck points give [Advantage](advantage.md) before an attack roll, ability check, or saving throw, which has implications on mechanics such as the [Rogue's](../classes/rogue.md) [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack).
+- [Heavy Armour Master](../feats/feats.md)'s damage reduction applies to all non-magical damage, not just bludgeoning, piercing, and slashing damage from non-magical attacks.
+- [Lucky](../feats/feats.md)'s luck points give [Advantage](advantage.md) before an attack roll, ability check, or saving throw, which has implications on mechanics such as the [Rogue's](../classes/rogue.md) [Sneak Attack](../disambiguation/sneak-attack-disambiguation.md).
   - In 5e, Lucky does not use Advantage before the roll; it allows the character to choose to spend a luck point after the roll, but before the outcome is determined, to roll an additional d20 and choose which roll to use.
-- [Mage Slayer](https://bg3.wiki/wiki/Mage_Slayer) allows using the character's reaction to make an attack of any kind against a creature casting a spell within melee range, not just a melee weapon attack. For instance, a character with both this and [War Caster](https://bg3.wiki/wiki/War_Caster) can cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) as a reaction to someone else casting a spell nearby.
-- [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric_(feat)) has an unlisted feature that increases the maximum Dexterity bonus applied to AC when wearing medium armor from +2 to +3, as with the [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master) feat. It is not clear whether this is intentional, as it is not mentioned in the in-game description and is not part of the feat in 5e.
+- [Mage Slayer](../feats/feats.md) allows using the character's reaction to make an attack of any kind against a creature casting a spell within melee range, not just a melee weapon attack. For instance, a character with both this and [War Caster](../feats/feats.md) can cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) as a reaction to someone else casting a spell nearby.
+- [Magic Initiate: Cleric](../feats/feats.md) has an unlisted feature that increases the maximum Dexterity bonus applied to AC when wearing medium armor from +2 to +3, as with the [Medium Armour Master](../features/passive/medium-armour-master.md) feat. It is not clear whether this is intentional, as it is not mentioned in the in-game description and is not part of the feat in 5e.
   - This does *not* remove [Disadvantage](advantage.md) on [Stealth](skills/stealth.md) checks while wearing medium armour the way Medium Armour Master does.
   - The other class versions of Magic Initiate are unchanged.
-- [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master_(feat)) sets the cap on the Dexterity modifier added to medium armour AC to +3 as in 5e, but this overrides the properties of certain types of magical armour (e.g. [Armour of Agility](https://bg3.wiki/wiki/Armour_of_Agility)) that entirely remove the cap and allow the *full* Dexterity modifier to be added. As such, taking this feat actually *decreases* the AC of such armour if the wearer's Dexterity is at least 18. This is not generally considered the intent of the 5e feat when combined with similar 5e magic items such as Serpent Scale Armour.
-- [Ritual Caster](https://bg3.wiki/wiki/Ritual_Caster) has several changes:
+- [Medium Armour Master](../feats/feats.md) sets the cap on the Dexterity modifier added to medium armour AC to +3 as in 5e, but this overrides the properties of certain types of magical armour (e.g. [Armour of Agility](../equipment/armour/armour-of-agility.md)) that entirely remove the cap and allow the *full* Dexterity modifier to be added. As such, taking this feat actually *decreases* the AC of such armour if the wearer's Dexterity is at least 18. This is not generally considered the intent of the 5e feat when combined with similar 5e magic items such as Serpent Scale Armour.
+- [Ritual Caster](../feats/feats.md) has several changes:
   - It does not require 13 [Intelligence](abilities/intelligence.md) or [Wisdom](abilities/wisdom.md).
   - It does not include the requirement to carry a ritual book.
   - It does not allow a character to learn ritual spells from spell scrolls (though Wizards can do this already).
-  - While the 5e version of this feat only allows choosing first-level spells at the time of feat selection, BG3 allows learning any of the six ritual spells available in the game, including the third-level [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) spell.
-- [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker_(feat)) is not limited to one roll per turn. It also applies to extra damage dice added by features such as [Divine Smite](https://bg3.wiki/wiki/Divine_Smite), which was not the intended behaviour in 5e, as clarified in the *Sage Advice Compendium*.
-  - As of [Patch 7](https://bg3.wiki/wiki/Patch_7), Savage Attacker now also rerolls extra damage dice granted by [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack), [Blade Flourish](https://bg3.wiki/wiki/Blade_Flourish), and [Battle Master](../classes/subclasses/battle-master.md) [Manoeuvres](https://bg3.wiki/wiki/Manoeuvres), none of which are meant to get this behaviour in 5e.
-- [Sentinel](https://bg3.wiki/wiki/Sentinel) does not allow an [Opportunity Attack](../features/passive/opportunity-attack.md) against enemies who use [Disengage](https://bg3.wiki/wiki/Disengage) before moving out of melee range, as in 5e. Instead, it grants [Advantage](advantage.md) on all Opportunity Attacks.
-- [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter) ignores penalties due to [High Ground Rules](https://bg3.wiki/wiki/High_Ground_Rules) (a mechanic unique to BG3), rather than ignoring penalties due to attacking at long range (despite this mechanic also being present in BG3). The ability to ignore half and three-quarters cover is also not included, as BG3 does not include a cover system.
-- [Shield Master](https://bg3.wiki/wiki/Shield_Master_(feat)) has a few changes:
+  - While the 5e version of this feat only allows choosing first-level spells at the time of feat selection, BG3 allows learning any of the six ritual spells available in the game, including the third-level [Speak with Dead](../spells/level-3/speak-with-dead.md) spell.
+- [Savage Attacker](../feats/feats.md) is not limited to one roll per turn. It also applies to extra damage dice added by features such as [Divine Smite](../features/actions/divine-smite.md), which was not the intended behaviour in 5e, as clarified in the *Sage Advice Compendium*.
+  - As of [Patch 7](../meta/patch-notes.md), Savage Attacker now also rerolls extra damage dice granted by [Sneak Attack](../disambiguation/sneak-attack-disambiguation.md), [Blade Flourish](../features/actions/blade-flourish.md), and [Battle Master](../classes/subclasses/battle-master.md) [Manoeuvres](../features/other/manoeuvres.md), none of which are meant to get this behaviour in 5e.
+- [Sentinel](../feats/feats.md) does not allow an [Opportunity Attack](../features/passive/opportunity-attack.md) against enemies who use [Disengage](../features/actions/disengage.md) before moving out of melee range, as in 5e. Instead, it grants [Advantage](advantage.md) on all Opportunity Attacks.
+- [Sharpshooter](../feats/feats.md) ignores penalties due to [High Ground Rules](high-ground-rules.md) (a mechanic unique to BG3), rather than ignoring penalties due to attacking at long range (despite this mechanic also being present in BG3). The ability to ignore half and three-quarters cover is also not included, as BG3 does not include a cover system.
+- [Shield Master](../feats/feats.md) has a few changes:
   - It does not give the option to shove as a bonus action, as all characters already have this option.
-  - The bonus to [Dexterity](abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) is fixed at +2, even if using a magic shield that provides a higher AC bonus.
+  - The bonus to [Dexterity](abilities/dexterity.md) [Saving Throws](saving-throws.md) is fixed at +2, even if using a magic shield that provides a higher AC bonus.
   - The saving throw bonus applies to all such saves (e.g. to mitigate the area of effect damage from [Fireball](../spells/level-3/fireball.md)), rather than applying only to spells and harmful effects which target you specifically.
   - Although the description claims that the reaction granted by this feat causes a failed Dexterity save to only result in half damage, this does not actually work as of hotfix 25, meaning its behavior is actually the same as 5e's in this regard: full damage on a failed save and no damage on a success.
-- [Skilled](https://bg3.wiki/wiki/Skilled_(feat)) does not allow you to select [Proficiency](proficiency.md) with tools, as this mechanic is not present in BG3.
-- [Spell Sniper](https://bg3.wiki/wiki/Spell_Sniper_(feat)) is revamped due to general changes in ranged attack mechanics:
+- [Skilled](../feats/feats.md) does not allow you to select [Proficiency](proficiency.md) with tools, as this mechanic is not present in BG3.
+- [Spell Sniper](../feats/feats.md) is revamped due to general changes in ranged attack mechanics:
   - It does not require being a spellcaster. Since you do not select a class spell list, non-casting classes use their highest mental ability ([Intelligence](abilities/intelligence.md), [Wisdom](abilities/wisdom.md), or [Charisma](abilities/charisma.md)) for the selected [Cantrip](../spells/lists/list-of-cantrips.md).
   - It does not include the enhancement to spell range.
   - It does not include the ability for spell attacks to ignore cover (as BG3 does not include a cover system).
   - It decreases the critical hit threshold of all spell attacks by 1, which can stack with other similar effects.
-- [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler_(feat)) has several changes:
-  - It does not include proficiency with [Improvised Melee Weapons](https://bg3.wiki/wiki/Improvised_Melee_Weapon), as all characters already gain their proficiency bonus on attack rolls with such weapons in BG3.
+- [Tavern Brawler](../feats/feats.md) has several changes:
+  - It does not include proficiency with [Improvised Melee Weapons](../features/actions/improvised-melee-weapon.md), as all characters already gain their proficiency bonus on attack rolls with such weapons in BG3.
   - The ability to grapple your target as a bonus action upon a successful unarmed hit is not included, due to the lack of grappling mechanics in BG3.
-  - It *doubles* the [Strength](abilities/strength.md) modifier added to attack rolls *and* damage for [thrown](../features/actions/throw.md) attacks, [unarmed attacks](https://bg3.wiki/wiki/Unarmed_attacks), and attacks with improvised weapons. In the case of unarmed attack damage, this is an increase in average damage output for characters with a Strength score of 14 or higher, since Tavern Brawler in 5e rules converts unarmed base damage from a flat 1 to 1d4. The doubling to these types of attack rolls and damage makes Tavern Brawler one of the most powerful feats in the game.
-- [War Caster](https://bg3.wiki/wiki/War_Caster) has several changes:
+  - It *doubles* the [Strength](abilities/strength.md) modifier added to attack rolls *and* damage for [thrown](../features/actions/throw.md) attacks, [unarmed attacks](../features/actions/unarmed-strike.md), and attacks with improvised weapons. In the case of unarmed attack damage, this is an increase in average damage output for characters with a Strength score of 14 or higher, since Tavern Brawler in 5e rules converts unarmed base damage from a flat 1 to 1d4. The doubling to these types of attack rolls and damage makes Tavern Brawler one of the most powerful feats in the game.
+- [War Caster](../feats/feats.md) has several changes:
   - It ignores the requirement to be a spellcaster. Non-spellcasters with this feat gain its benefits when casting a spell from a scroll or other item.
   - Taking this feat does not enhance your ability to cast spells without a free hand, as spell components (i.e. verbal, somatic, material) are not included as a game mechanic.
-  - While the 5e version of this feat allows you to cast any available single-target spell as an [Opportunity Attack](../features/passive/opportunity-attack.md), the BG3 version of this feat explicitly only allows you to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp), even if you did not previously know this cantrip or it is not normally available to your class.
+  - While the 5e version of this feat allows you to cast any available single-target spell as an [Opportunity Attack](../features/passive/opportunity-attack.md), the BG3 version of this feat explicitly only allows you to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md), even if you did not previously know this cantrip or it is not normally available to your class.
 
 ## Unchanged feats
 
-- [Heavily Armoured](https://bg3.wiki/wiki/Heavily_Armoured_(feat))
-- [Lightly Armoured](https://bg3.wiki/wiki/Lightly_Armoured_(feat))
-- [Magic Initiate](https://bg3.wiki/wiki/Magic_Initiate) class versions other than Cleric
-- [Martial Adept](https://bg3.wiki/wiki/Martial_Adept_(feat))
+- [Heavily Armoured](../feats/feats.md)
+- [Lightly Armoured](../feats/feats.md)
+- [Magic Initiate](../feats/feats.md) class versions other than Cleric
+- [Martial Adept](../feats/feats.md)
   - The list of selectable [Manoeuvres](../classes/subclasses/battle-master.md) is limited to those available in BG3.
-- [Mobile](https://bg3.wiki/wiki/Mobile_(feat))
-- [Moderately Armoured](https://bg3.wiki/wiki/Moderately_Armoured_(feat))
-- [Polearm Master](https://bg3.wiki/wiki/Polearm_Master)
-  - Enchantments on the wielded polearm and buff spells affecting the wielder or weapon such as [Shillelagh](../spells/level-0/shillelagh.md) or [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) do not properly apply to the bonus action attack added by the feat. This appears to be a bug rather than an intentional change from 5e rules.
-- [Resilient](https://bg3.wiki/wiki/Resilient)
-- [Tough](https://bg3.wiki/wiki/Tough_(feat))
-- [Weapon Master](https://bg3.wiki/wiki/Weapon_Master_(feat))
+- [Mobile](../feats/feats.md)
+- [Moderately Armoured](../feats/feats.md)
+- [Polearm Master](../feats/feats.md)
+  - Enchantments on the wielded polearm and buff spells affecting the wielder or weapon such as [Shillelagh](../spells/level-0/shillelagh.md) or [Hunter's Mark](../spells/level-1/hunters-mark.md) do not properly apply to the bonus action attack added by the feat. This appears to be a bug rather than an intentional change from 5e rules.
+- [Resilient](../feats/feats.md)
+- [Tough](../feats/feats.md)
+- [Weapon Master](../feats/feats.md)
 
 ## See also
 

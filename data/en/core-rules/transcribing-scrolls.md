@@ -13,11 +13,11 @@ wiki_categories:
 
 # Transcribing scrolls
 
-Transcribing scrolls is game mechanic which allows [wizard](../classes/wizard.md) characters to add [wizard spells](https://bg3.wiki/wiki/List_of_Wizard_spells) to their spellbook by using [scrolls](../items/consumables/scrolls.md).
+Transcribing scrolls is game mechanic which allows [wizard](../classes/wizard.md) characters to add [wizard spells](../spells/lists/list-of-wizard-spells.md) to their spellbook by using [scrolls](../items/consumables/scrolls.md).
 
 ## Overview
 
-[Wizards](../classes/wizard.md) who find a scroll for a spell may *permanently* transcribe (copy) it into their spellbook at the cost of consuming the scroll plus 50 gp per level of the spell.[1] Wizards (except for [Bladesingers](../classes/subclasses/bladesinging.md)) get a discount of 50% when transcribing spells from the [school of magic](https://bg3.wiki/wiki/School_of_magic) associated with their subclass. A wizard must have at least one spell slot of the same level as the spell to be able to transcribe it, meaning it is not possible to transcribe the scroll of a level 3 spell without first having a level 3 spell slot.
+[Wizards](../classes/wizard.md) who find a scroll for a spell may *permanently* transcribe (copy) it into their spellbook at the cost of consuming the scroll plus 50 gp per level of the spell.[1] Wizards (except for [Bladesingers](../classes/subclasses/bladesinging.md)) get a discount of 50% when transcribing spells from the [school of magic](../lore/schools-of-magic.md) associated with their subclass. A wizard must have at least one spell slot of the same level as the spell to be able to transcribe it, meaning it is not possible to transcribe the scroll of a level 3 spell without first having a level 3 spell slot.
 
 ## Game mechanic
 
@@ -28,56 +28,56 @@ Spell transcribing may be done in one of two ways:
 
 ### Multiclassing
 
-- A [multiclassed](https://bg3.wiki/wiki/Multiclass) character can use any transcribed wizard spell with any of their own spell slots. However, transcribed spells must be prepared as wizard spells, and so are limited by the number of wizard spell preparation slots available. The quantity of these slots is determined by the sum of a character's wizard level and Intelligence modifier.[2]
-  - If a wizard tries to transcribe the scroll of a wizard spell with too high a level, "Learn Spell" is greyed out and says "Wizard level too low", however, this is not necessarily true. In fact, to transcribe a higher-level spell scroll, the [effective spellcaster level](../spells/spells.md) of that character's spellcasting classes must be high enough to cast that spell. A character only needs one wizard level to transcribe any wizard spell contained on a scroll.[3] For example, a *wizard 1/bard 2* character has 2nd-level spell slots, and thus can transcribe the 2nd-level wizard spell [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts); although, in this case they would not be able to learn 2nd-level spells from either class during level up.
-  - A character's effective spellcaster level is largely dependant on which of their [spellcaster](https://bg3.wiki/wiki/Spellcaster) classes are full-, half-, and one-third casters.
-- In the event of a [class change](https://bg3.wiki/wiki/Respec), if a character is no longer a wizard, they lose access to their transcribed spells. However, if the same character later takes at least 1 level in wizard, previously transcribed spells can be prepared again.
+- A [multiclassed](../classes/classes.md) character can use any transcribed wizard spell with any of their own spell slots. However, transcribed spells must be prepared as wizard spells, and so are limited by the number of wizard spell preparation slots available. The quantity of these slots is determined by the sum of a character's wizard level and Intelligence modifier.[2]
+  - If a wizard tries to transcribe the scroll of a wizard spell with too high a level, "Learn Spell" is greyed out and says "Wizard level too low", however, this is not necessarily true. In fact, to transcribe a higher-level spell scroll, the [effective spellcaster level](../spells/spells.md) of that character's spellcasting classes must be high enough to cast that spell. A character only needs one wizard level to transcribe any wizard spell contained on a scroll.[3] For example, a *wizard 1/bard 2* character has 2nd-level spell slots, and thus can transcribe the 2nd-level wizard spell [Detect Thoughts](../spells/level-2/detect-thoughts.md); although, in this case they would not be able to learn 2nd-level spells from either class during level up.
+  - A character's effective spellcaster level is largely dependant on which of their [spellcaster](../spells/spells.md) classes are full-, half-, and one-third casters.
+- In the event of a [class change](../creatures/withers.md), if a character is no longer a wizard, they lose access to their transcribed spells. However, if the same character later takes at least 1 level in wizard, previously transcribed spells can be prepared again.
 
 ## Wizard spells without scrolls
 
-> This section is an excerpt from [List of Wizard spells § Wizard spells without scrolls](https://bg3.wiki/wiki/List_of_Wizard_spells#Wizard_spells_without_scrolls).[edit]
+> This section is an excerpt from [List of Wizard spells § Wizard spells without scrolls](../spells/lists/list-of-wizard-spells.md).[edit]
 
 The following wizard spells do not have an acquirable scroll, and thus cannot be learned by transcribing scrolls, and can only be learned through leveling:
 
 ### Cantrips
 
-- [Acid Splash](https://bg3.wiki/wiki/Acid_Splash)
-- [Blade Ward](https://bg3.wiki/wiki/Blade_Ward)
-- [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)
-- [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew)
-- [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights)
-- [Friends](https://bg3.wiki/wiki/Friends)
-- [Light](https://bg3.wiki/wiki/Light)
-- [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)
-- [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
-- [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-- [True Strike](https://bg3.wiki/wiki/True_Strike)
+- [Acid Splash](../spells/level-0/acid-splash.md)
+- [Blade Ward](../spells/level-0/blade-ward.md)
+- [Booming Blade](../spells/level-0/booming-blade.md)
+- [Bursting Sinew](../spells/level-0/bursting-sinew.md)
+- [Dancing Lights](../spells/level-0/dancing-lights.md)
+- [Friends](../spells/level-0/friends.md)
+- [Light](../spells/level-0/light.md)
+- [Mage Hand](../spells/level-0/mage-hand.md)
+- [Minor Illusion](../spells/level-0/minor-illusion.md)
+- [Poison Spray](../spells/level-0/poison-spray.md)
+- [Toll the Dead](../spells/level-0/toll-the-dead.md)
+- [True Strike](../spells/level-0/true-strike.md)
 
 ### First Level
 
-- [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
+- [Enhance Leap](../spells/level-1/enhance-leap.md)
 - [Find Familiar](../spells/level-1/find-familiar.md)
-- [Longstrider](https://bg3.wiki/wiki/Longstrider)
-- [Shield](https://bg3.wiki/wiki/Shield_(spell))
+- [Longstrider](../spells/level-1/longstrider.md)
+- [Shield](../spells/level-1/shield-spell.md)
 
 ### Second Level
 
-- [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force)
-- [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade)
+- [Phantasmal Force](../spells/level-2/phantasmal-force.md)
+- [Shadow Blade](../spells/level-2/shadow-blade.md)
 
 ### Third Level
 
-- [Counterspell](https://bg3.wiki/wiki/Counterspell)
+- [Counterspell](../spells/level-3/counterspell.md)
 
 ### Fourth Level
 
-- [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke's_Resilient_Sphere)
+- [Otiluke's Resilient Sphere](../spells/level-4/otilukes-resilient-sphere.md)
 
 ### Sixth Level
 
-- [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate)
-- [Create Undead](https://bg3.wiki/wiki/Create_Undead)
+- [Arcane Gate](../spells/level-6/arcane-gate.md)
+- [Create Undead](../spells/level-6/create-undead.md)
 
 ## Scrolls that cannot be transcribed
 
@@ -110,11 +110,11 @@ Scrolls that cannot be obtained in the game, but can still be spawned by using 3
 
 ## See Also
 
-- [Spells without scrolls](https://bg3.wiki/wiki/Spells_without_scrolls)
-- [List of Wizard spells](https://bg3.wiki/wiki/List_of_Wizard_spells)
+- [Spells without scrolls](../items/consumables/scrolls.md)
+- [List of Wizard spells](../spells/lists/list-of-wizard-spells.md)
 
 ## Notes and references
 
 1. ↑ If the Wizard does not have the required gold in their inventory, the cost of learning new spells is drawn from other characters in the party.
-2. ↑ The [Warped Headband of Intellect](https://bg3.wiki/wiki/Warped_Headband_of_Intellect) can be used to guarantee a minimum of 4 wizard spell preparation slots.
+2. ↑ The [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md) can be used to guarantee a minimum of 4 wizard spell preparation slots.
 3. ↑ See [D&D 5e rule changes](d-and-d-5e-rule-changes.md).

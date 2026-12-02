@@ -15,9 +15,9 @@ wiki_categories:
 
 **Proficiency** is a representation of a creature's familiarity with something. When a creature has proficiency in something, they may add their **proficiency bonus** to [dice rolls](dice-rolls.md) that involve it.
 
-A creature can have proficiency in specific categories of [weapons](../equipment/weapons/weapons.md), [armours](../equipment/armour/armour.md), and [shields](https://bg3.wiki/wiki/Shields), which is required to use them properly.
+A creature can have proficiency in specific categories of [weapons](../equipment/weapons/weapons.md), [armours](../equipment/armour/armour.md), and [shields](../equipment/other/shields-equipment.md), which is required to use them properly.
 
-A creature can also also have proficiency in [spellcasting](../spells/spells.md), [saving throws](https://bg3.wiki/wiki/Saving_throw), and [skills](https://bg3.wiki/wiki/Skills), but this is not required to attempt them.
+A creature can also also have proficiency in [spellcasting](../spells/spells.md), [saving throws](saving-throws.md), and [skills](abilities.md), but this is not required to attempt them.
 
 Having the same proficiency twice from two different sources does not provided any added bonus.
 
@@ -38,25 +38,25 @@ Creatures with spellcasting proficiency also add the bonus to the saving throw [
 
 ## Weapon proficiency
 
-A creature can be proficient in entire categories of [weapons](../equipment/weapons/weapons.md) (martial or simple), or it can be proficient in specific weapon types such as Longswords, Shortbows, etc. These proficiencies can be granted by the creature's [race](https://bg3.wiki/wiki/Race), [class](../classes/classes.md), or [feats](../feats/feats.md) chosen when leveling up, and even by some equipment.
+A creature can be proficient in entire categories of [weapons](../equipment/weapons/weapons.md) (martial or simple), or it can be proficient in specific weapon types such as Longswords, Shortbows, etc. These proficiencies can be granted by the creature's [race](../races/races.md), [class](../classes/classes.md), or [feats](../feats/feats.md) chosen when leveling up, and even by some equipment.
 
-When a creature is proficient in a wielded weapon, they add their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to [attack rolls](attacks.md) with that weapon. When the weapon is equipped in the main hand, it also enables special properties and actions of that weapon type, such as [Flourish](https://bg3.wiki/wiki/Flourish), [Lacerate](https://bg3.wiki/wiki/Lacerate), [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike), [Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike), [Tenacity](https://bg3.wiki/wiki/Tenacity), and so on.
+When a creature is proficient in a wielded weapon, they add their [proficiency bonus](proficiency.md) to [attack rolls](attacks.md) with that weapon. When the weapon is equipped in the main hand, it also enables special properties and actions of that weapon type, such as [Flourish](../features/actions/flourish.md), [Lacerate](../features/actions/lacerate.md), [Piercing Strike](../features/actions/piercing-strike.md), [Pommel Strike](../features/actions/pommel-strike.md), [Tenacity](../features/passive/tenacity.md), and so on.
 
 | Racial Weapon Proficiencies | Racial Weapon Proficiencies |
 |---|---|
-| [Drow](../races/drow.md) | [Rapiers](https://bg3.wiki/wiki/Rapiers), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows) |
-| [Dwarf](../races/dwarf.md) | [Battleaxes](https://bg3.wiki/wiki/Battleaxes), [Handaxes](https://bg3.wiki/wiki/Handaxes), [Light Hammers](https://bg3.wiki/wiki/Light_Hammers), [Warhammers](https://bg3.wiki/wiki/Warhammers) |
-| [Elf](../races/elf.md) | [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longbows](https://bg3.wiki/wiki/Longbows), [Shortbows](https://bg3.wiki/wiki/Shortbows) |
-| [Githyanki](../races/githyanki.md) | [Greatswords](https://bg3.wiki/wiki/Greatswords), [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords) |
-| [Half-Elf](https://bg3.wiki/wiki/Half-Elf), [Human](../races/human.md) | [Pikes](https://bg3.wiki/wiki/Pikes), [Spears](https://bg3.wiki/wiki/Spears), [Halberds](https://bg3.wiki/wiki/Halberds), [Glaives](https://bg3.wiki/wiki/Glaives) |
+| [Drow](../races/drow.md) | [Rapiers](../equipment/other/rapiers.md), [Shortswords](../equipment/other/shortswords.md), [Hand Crossbows](../equipment/other/hand-crossbows.md) |
+| [Dwarf](../races/dwarf.md) | [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), [Warhammers](../equipment/other/warhammers.md) |
+| [Elf](../races/elf.md) | [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), [Shortbows](../equipment/other/shortbows.md) |
+| [Githyanki](../races/githyanki.md) | [Greatswords](../equipment/other/greatswords.md), [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md) |
+| [Half-Elf](../races/half-elf.md), [Human](../races/human.md) | [Pikes](../equipment/other/pikes.md), [Spears](../equipment/other/spears.md), [Halberds](../equipment/other/halberds.md), [Glaives](../equipment/other/glaives.md) |
 | Class Weapon Proficiencies | Class Weapon Proficiencies |
-| [Barbarian](../classes/barbarian.md), [Fighter](../classes/fighter.md), [Paladin](../classes/paladin.md), [Ranger](../classes/ranger.md) | [Martial weapons](https://bg3.wiki/wiki/Martial_weapons), [Simple weapons](https://bg3.wiki/wiki/Simple_weapons) (In effect, all weapons except Improvised.) |
-| [Bard](../classes/bard.md), [Rogue](../classes/rogue.md) | [Simple weapons](https://bg3.wiki/wiki/Simple_weapons), [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows), [Longswords](https://bg3.wiki/wiki/Longswords), [Rapiers](https://bg3.wiki/wiki/Rapiers), [Shortswords](https://bg3.wiki/wiki/Shortswords) |
-| [Cleric](../classes/cleric.md) | [Simple weapons](https://bg3.wiki/wiki/Simple_weapons), [Flails](https://bg3.wiki/wiki/Flails), [Morningstars](https://bg3.wiki/wiki/Morningstars) |
-| [Druid](../classes/druid.md) | [Clubs](https://bg3.wiki/wiki/Clubs), [Daggers](https://bg3.wiki/wiki/Daggers), [Javelins](https://bg3.wiki/wiki/Javelins), [Maces](https://bg3.wiki/wiki/Maces), [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves), [Scimitars](https://bg3.wiki/wiki/Scimitars), [Sickles](https://bg3.wiki/wiki/Sickles), [Spears](https://bg3.wiki/wiki/Spears) |
-| [Monk](../classes/monk.md) | [Simple weapons](https://bg3.wiki/wiki/Simple_weapons), [Shortswords](https://bg3.wiki/wiki/Shortswords) |
-| [Sorcerer](../classes/sorcerer.md), [Wizard](../classes/wizard.md) | [Daggers](https://bg3.wiki/wiki/Daggers), [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows), [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves) |
-| [Warlock](../classes/warlock.md) | [Simple weapons](https://bg3.wiki/wiki/Simple_weapons) |
+| [Barbarian](../classes/barbarian.md), [Fighter](../classes/fighter.md), [Paladin](../classes/paladin.md), [Ranger](../classes/ranger.md) | [Martial weapons](../equipment/weapons/weapons.md), [Simple weapons](../equipment/weapons/weapons.md) (In effect, all weapons except Improvised.) |
+| [Bard](../classes/bard.md), [Rogue](../classes/rogue.md) | [Simple weapons](../equipment/weapons/weapons.md), [Hand Crossbows](../equipment/other/hand-crossbows.md), [Longswords](../equipment/other/longswords.md), [Rapiers](../equipment/other/rapiers.md), [Shortswords](../equipment/other/shortswords.md) |
+| [Cleric](../classes/cleric.md) | [Simple weapons](../equipment/weapons/weapons.md), [Flails](../equipment/other/flails.md), [Morningstars](../equipment/other/morningstars.md) |
+| [Druid](../classes/druid.md) | [Clubs](../equipment/other/clubs.md), [Daggers](../equipment/other/daggers.md), [Javelins](../equipment/other/javelins.md), [Maces](../equipment/other/maces.md), [Quarterstaves](../equipment/other/quarterstaves.md), [Scimitars](../equipment/other/scimitars.md), [Sickles](../equipment/other/sickles.md), [Spears](../equipment/other/spears.md) |
+| [Monk](../classes/monk.md) | [Simple weapons](../equipment/weapons/weapons.md), [Shortswords](../equipment/other/shortswords.md) |
+| [Sorcerer](../classes/sorcerer.md), [Wizard](../classes/wizard.md) | [Daggers](../equipment/other/daggers.md), [Light Crossbows](../equipment/other/light-crossbows.md), [Quarterstaves](../equipment/other/quarterstaves.md) |
+| [Warlock](../classes/warlock.md) | [Simple weapons](../equipment/weapons/weapons.md) |
 
 ## Armour proficiency
 
@@ -74,9 +74,9 @@ A creature wielding a shield without proficiency in Shields suffers disadvantage
 
 | Race |  |  |  |  |
 |---|---|---|---|---|
-| [Shield Dwarf](https://bg3.wiki/wiki/Shield_Dwarf) | ✔ | ✔ | - | - |
+| [Shield Dwarf](../races/dwarf.md) | ✔ | ✔ | - | - |
 | [Githyanki](../races/githyanki.md) | ✔ | ✔ | - | - |
-| [Half-Elf](https://bg3.wiki/wiki/Half-Elf) | ✔ | - | - | ✔ |
+| [Half-Elf](../races/half-elf.md) | ✔ | - | - | ✔ |
 | [Human](../races/human.md) | ✔ | - | - | ✔ |
 | Class |  |  |  |  |
 | [Barbarian](../classes/barbarian.md) | ✔ | ✔ | - | ✔ |
@@ -164,11 +164,11 @@ A creature proficient in a skill adds its proficiency bonus to any ability check
 
 - [Drow](../races/drow.md) are proficient in [Perception](skills/perception.md).
 - [Elves](../races/elf.md) are proficient in [Perception](skills/perception.md).
-- [Githyanki](../races/githyanki.md) can temporarily gain Proficiency in all Skills corresponding to a chosen Ability by using [Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge).
+- [Githyanki](../races/githyanki.md) can temporarily gain Proficiency in all Skills corresponding to a chosen Ability by using [Astral Knowledge](../features/actions/astral-knowledge.md).
 - [Half-Orcs](../races/half-orc.md) are proficient in [Intimidation](skills/intimidation.md).
 - [Humans](../races/human.md) can select any one free skill proficiency.
-- [Rock Gnomes](https://bg3.wiki/wiki/Rock_Gnome) add twice their proficiency bonus in [History](skills/history.md).
-- [Wood Elves](../races/elf.md) and [Wood Half-Elves](https://bg3.wiki/wiki/Half-Elf#Wood_Half-Elves) are proficient in [Stealth](skills/stealth.md).
+- [Rock Gnomes](../races/gnome.md) add twice their proficiency bonus in [History](skills/history.md).
+- [Wood Elves](../races/elf.md) and [Wood Half-Elves](../races/half-elf.md) are proficient in [Stealth](skills/stealth.md).
 
 ### Class skill proficiencies
 
@@ -195,17 +195,17 @@ Skill proficiencies available to each class at Level 1:
 
 | Favoured Enemy | Skill |
 |---|---|
-| [Bounty Hunter](https://bg3.wiki/wiki/Bounty_Hunter) | [Investigation](skills/investigation.md) |
-| [Keeper of the Veil](https://bg3.wiki/wiki/Keeper_of_the_Veil) | [Arcana](skills/arcana.md) |
-| [Mage Breaker](https://bg3.wiki/wiki/Mage_Breaker) | [Arcana](skills/arcana.md) |
-| [Ranger Knight](https://bg3.wiki/wiki/Ranger_Knight) | [History](skills/history.md) |
-| [Sanctified Stalker](https://bg3.wiki/wiki/Sanctified_Stalker) | [Religion](skills/religion.md) |
+| [Bounty Hunter](../features/passive/bounty-hunter.md) | [Investigation](skills/investigation.md) |
+| [Keeper of the Veil](../features/passive/keeper-of-the-veil.md) | [Arcana](skills/arcana.md) |
+| [Mage Breaker](../features/passive/mage-breaker.md) | [Arcana](skills/arcana.md) |
+| [Ranger Knight](../features/passive/ranger-knight.md) | [History](skills/history.md) |
+| [Sanctified Stalker](../features/passive/sanctified-stalker.md) | [Religion](skills/religion.md) |
 
 In addition, a [Ranger](../classes/ranger.md) who chooses **Urban Tracker** as their favoured environment gains [Sleight of Hand](skills/sleight-of-hand.md) proficiency.
 
 #### Bard
 
-A [Bard](../classes/bard.md) of the [College of Lore](https://bg3.wiki/wiki/College_of_Lore) subclass can choose any three additional Skills to gain proficiency in.
+A [Bard](../classes/bard.md) of the [College of Lore](../classes/subclasses/college-of-lore.md) subclass can choose any three additional Skills to gain proficiency in.
 
 #### Warlock
 
@@ -231,15 +231,15 @@ Sources of expertise which *do not* require prior proficiency in the respective 
 
 ## Instrument proficiency
 
-[Instruments](https://bg3.wiki/wiki/Instruments) can be used to entertain and distract crowds. When a character proficient in an instrument [Performs](https://bg3.wiki/wiki/Perform), nearby people might approach and gather to listen. If they roll well on a [Performance](skills/performance.md) check, those gathered might toss gold to the performer as well.
+[Instruments](../items/other/musical-instruments.md) can be used to entertain and distract crowds. When a character proficient in an instrument [Performs](../disambiguation/perform-disambiguation.md), nearby people might approach and gather to listen. If they roll well on a [Performance](skills/performance.md) check, those gathered might toss gold to the performer as well.
 
-Proficiency with [Musical Instruments](../items/other/musical-instruments.md) is granted by taking one level in [bard](../classes/bard.md), taking the [Performer](https://bg3.wiki/wiki/Performer_(feat)) feat, or passing one of two [Performance](skills/performance.md) checks while helping [Alfira](../creatures/alfira.md) with her song in the [Emerald Grove](../locations/emerald-grove.md).
+Proficiency with [Musical Instruments](../items/other/musical-instruments.md) is granted by taking one level in [bard](../classes/bard.md), taking the [Performer](../feats/feats.md) feat, or passing one of two [Performance](skills/performance.md) checks while helping [Alfira](../creatures/alfira.md) with her song in the [Emerald Grove](../locations/emerald-grove.md).
 
 ## Unused proficiencies
 
-Some [NPCs](https://bg3.wiki/wiki/Non-Player_Characters) have two special weapon proficiencies unavailable to the player character and their [companions](../characters/companions.md). The weapons for these proficiencies cannot be normally obtained and are only referred to in the game files.
+Some [NPCs](non-player-characters.md) have two special weapon proficiencies unavailable to the player character and their [companions](../characters/companions.md). The weapons for these proficiencies cannot be normally obtained and are only referred to in the game files.
 
 | Class weapon proficiencies | Class weapon proficiencies |
 |---|---|
-| [Druid](../classes/druid.md) | [Darts](https://bg3.wiki/wiki/Darts), [Slings](https://bg3.wiki/wiki/Slings) |
-| [Wizard](../classes/wizard.md) | [Darts](https://bg3.wiki/wiki/Darts), [Slings](https://bg3.wiki/wiki/Slings) |
+| [Druid](../classes/druid.md) | [Darts](../equipment/other/darts.md), [Slings](../equipment/other/slings.md) |
+| [Wizard](../classes/wizard.md) | [Darts](../equipment/other/darts.md), [Slings](../equipment/other/slings.md) |

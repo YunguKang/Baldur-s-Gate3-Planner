@@ -23,19 +23,19 @@ There are different types of areas, which have different properties and interact
 
 > Main article: [Surfaces](surfaces/surfaces.md)
 
-An area that exists as a flat layer on the floor. The effects of surfaces can be avoided by flying over them with things like [Fly](https://bg3.wiki/wiki/Fly_(class_action)) or [Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight). Surfaces include [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface or [Ice](https://bg3.wiki/wiki/Ice) surface, and can also include spells such as [Web](https://bg3.wiki/wiki/Web). These areas can be examined in-game and will display as a Surface.
+An area that exists as a flat layer on the floor. The effects of surfaces can be avoided by flying over them with things like [Fly](../features/actions/fly-class-action.md) or [Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight). Surfaces include [Acid](surfaces/acid-surface.md) surface or [Ice](surfaces/ice.md) surface, and can also include spells such as [Web](../spells/level-2/web.md). These areas can be examined in-game and will display as a Surface.
 
 Examples of surfaces are:
 
-- [Acid](https://bg3.wiki/wiki/Acid_(surface))
-- [Fire](https://bg3.wiki/wiki/Fire_(surface))
-- [Grease](https://bg3.wiki/wiki/Grease_(surface))
+- [Acid](surfaces/acid-surface.md)
+- [Fire](surfaces/fire-surface.md)
+- [Grease](surfaces/grease-surface.md)
 
 ### Cloud
 
 > Main article: [Clouds](surfaces/clouds.md)
 
-An area that exists as a cloud above the floor. They can be blown away with [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind). These areas can be examined in-game and will display as a Cloud.
+An area that exists as a cloud above the floor. They can be blown away with [Gust of Wind](../spells/level-2/gust-of-wind.md). These areas can be examined in-game and will display as a Cloud.
 
 Examples of clouds are:
 
@@ -61,15 +61,15 @@ These values are from `ValueLists.txt`:
 | None |  |  |  |
 | Clear |  |  |  |
 | Condense |  |  |  |
-| CreateWater | Extinguishes fire | Can remove Fire | [Create Water](https://bg3.wiki/wiki/Create_Water) |
-| Daylight |  |  | [Daylight](https://bg3.wiki/wiki/Daylight) |
+| CreateWater | Extinguishes fire | Can remove Fire | [Create Water](../spells/level-1/create-water.md) |
+| Daylight |  |  | [Daylight](../spells/level-3/daylight.md) |
 | Deelectrify |  |  |  |
 | DestroyWater | Destroys water | Removes Water | [Destroy Water](https://bg3.wiki/wiki/Destroy_Water) |
-| Douse | Extinguishes fire | Can remove Fire | [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) |
-| Electrify | Makes the surface electric | Can turn Water into Electrified Water | [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) |
-| Freeze | Freezes the area | Can turn Water to Ice | [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) |
-| Ignite | Explodes the area or sets it on fire | Can explode Smokepowder and turn multiple surfaces into Fire | [Fireball](../spells/level-3/fireball.md), [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) |
-| Melt | Melt a surface | Can turn Ice to Water | [Fireball](../spells/level-3/fireball.md), [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) |
+| Douse | Extinguishes fire | Can remove Fire | [Ray of Frost](../spells/level-0/ray-of-frost.md) |
+| Electrify | Makes the surface electric | Can turn Water into Electrified Water | [Shocking Grasp](../spells/level-0/shocking-grasp.md) |
+| Freeze | Freezes the area | Can turn Water to Ice | [Ray of Frost](../spells/level-0/ray-of-frost.md) |
+| Ignite | Explodes the area or sets it on fire | Can explode Smokepowder and turn multiple surfaces into Fire | [Fireball](../spells/level-3/fireball.md), [Fire Bolt](../spells/level-0/fire-bolt.md) |
+| Melt | Melt a surface | Can turn Ice to Water | [Fireball](../spells/level-3/fireball.md), [Fire Bolt](../spells/level-0/fire-bolt.md) |
 | TurnHellfire |  |  | [Hellfire Exhaust](https://bg3.wiki/wiki/Hellfire_Exhaust), [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles), [Igniting Spark](https://bg3.wiki/wiki/Igniting_Spark), [Diabolic Chains](https://bg3.wiki/wiki/Diabolic_Chains), [Ravaging Inferno](https://bg3.wiki/wiki/Ravaging_Inferno) |
 | UnturnHellfire |  |  |  |
 | Vaporize | Vaporizes a surface |  |  |

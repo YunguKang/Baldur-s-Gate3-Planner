@@ -15,7 +15,7 @@ wiki_categories:
 
 > This article is about the damage type. For other uses, see [Psychic (disambiguation)](https://bg3.wiki/wiki/Psychic_(disambiguation)).
 
-**Psychic** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Psychic** is one of the [damage types](../damage.md) in the game.
 
 - For all sources of Psychic, see Category:Sources of Psychic damage.
 - For creatures weak to Psychic, see Category:Vulnerable to Psychic.
@@ -30,75 +30,75 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 ### Spells
 
-- [Dirty Trick: Vicious Mockery](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery)
-- [Dissonant Whispers](https://bg3.wiki/wiki/Dissonant_Whispers)
-- [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer)
-- [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade)
+- [Dirty Trick: Vicious Mockery](../../spells/level-0/dirty-trick-vicious-mockery.md)
+- [Dissonant Whispers](../../spells/level-1/dissonant-whispers.md)
+- [Phantasmal Killer](../../spells/level-4/phantasmal-killer.md)
+- [Shadow Blade](../../spells/level-2/shadow-blade.md)
 - [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret)
-- [Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite)
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery)
-- [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite)
+- [Staggering Smite](../../spells/level-4/staggering-smite.md)
+- [Vicious Mockery](../../spells/level-0/vicious-mockery.md)
+- [Wrathful Smite](../../spells/level-1/wrathful-smite.md)
 
 ### Class actions
 
-- [Arcane Shot: Beguiling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow)
-- [Arcane Shot: Shadow Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Shadow_Arrow)
-- [Shadow Strike](https://bg3.wiki/wiki/Shadow_Strike)
-- [Shadow Strike: Unarmed](https://bg3.wiki/wiki/Shadow_Strike:_Unarmed)
-- [Sobering Realisation](https://bg3.wiki/wiki/Sobering_Realisation)
+- [Arcane Shot: Beguiling Arrow](../../features/actions/arcane-shot-beguiling-arrow.md)
+- [Arcane Shot: Shadow Arrow](../../features/actions/arcane-shot-shadow-arrow.md)
+- [Shadow Strike](../../features/actions/shadow-strike.md)
+- [Shadow Strike: Unarmed](../../features/actions/shadow-strike-unarmed.md)
+- [Sobering Realisation](../../features/actions/sobering-realisation.md)
 
 ### Class features
 
-- [Manifestation of Mind](https://bg3.wiki/wiki/Manifestation_of_Mind): Unarmed attacks deal + 1d4 + Wisdom Modifier Psychic.
+- [Manifestation of Mind](../../features/passive/manifestation-of-mind.md): Unarmed attacks deal + 1d4 + Wisdom Modifier Psychic.
 
 ### Special actions
 
-- [Concentrated Blast](https://bg3.wiki/wiki/Concentrated_Blast)
-- [Crowning Strike](https://bg3.wiki/wiki/Crowning_Strike)
-- [Devour Intellect](https://bg3.wiki/wiki/Devour_Intellect)
-- [Displace (Displacer Beast)](https://bg3.wiki/wiki/Displace_(Displacer_Beast))
+- [Concentrated Blast](../../features/illithid-powers/concentrated-blast.md)
+- [Crowning Strike](../../features/actions/crowning-strike.md)
+- [Devour Intellect](../../features/actions/devour-intellect.md)
+- [Displace (Displacer Beast)](../../features/actions/displace-displacer-beast.md)
 - [Flail of Pain](https://bg3.wiki/wiki/Flail_of_Pain)
 - [Horrific Visage](https://bg3.wiki/wiki/Horrific_Visage)
-- [Mind Blast](https://bg3.wiki/wiki/Mind_Blast)
+- [Mind Blast](../../features/illithid-powers/mind-blast.md)
 - [Mind Tax](https://bg3.wiki/wiki/Mind_Tax)
-- [Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies)
-- [Potent Concentrated Blast](https://bg3.wiki/wiki/Potent_Concentrated_Blast)
-- [Psionic Overload](https://bg3.wiki/wiki/Psionic_Overload)
-- [Shadowsoaked Blow](https://bg3.wiki/wiki/Shadowsoaked_Blow)
-- [Soulbreaker](https://bg3.wiki/wiki/Soulbreaker)
-- [Stage Fright](https://bg3.wiki/wiki/Stage_Fright)
+- [Moonlight Butterflies](../../features/actions/moonlight-butterflies.md)
+- [Potent Concentrated Blast](../../features/illithid-powers/potent-concentrated-blast.md)
+- [Psionic Overload](../../features/illithid-powers/psionic-overload.md)
+- [Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md)
+- [Soulbreaker](../../features/actions/soulbreaker.md)
+- [Stage Fright](../../features/illithid-powers/stage-fright.md)
 - [Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge)
 - [Synaptic Discharge (Us)](https://bg3.wiki/wiki/Synaptic_Discharge_(Us))
-- [Tentacle Whip (Full-illithid)](https://bg3.wiki/wiki/Tentacle_Whip_(Full-illithid))
+- [Tentacle Whip (Full-illithid)](../../features/actions/tentacle-whip-full-illithid.md)
 
 ### Weapons
 
 The following weapons deal Psychic damage as part of their regular attacks.
 
-- [Blade of Oppressed Souls](https://bg3.wiki/wiki/Blade_of_Oppressed_Souls)
-- [Ketheric's Warhammer](https://bg3.wiki/wiki/Ketheric%27s_Warhammer)
-- [Mind Sundering Dagger](https://bg3.wiki/wiki/Mind_Sundering_Dagger) - *unobtainable*
-- [Shadow Blade (weapon)](https://bg3.wiki/wiki/Shadow_Blade_(weapon))
-- [Sword of Screams](https://bg3.wiki/wiki/Sword_of_Screams)
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword)
+- [Blade of Oppressed Souls](../../equipment/weapons/blade-of-oppressed-souls.md)
+- [Ketheric's Warhammer](../../equipment/weapons/ketherics-warhammer.md)
+- [Mind Sundering Dagger](../../equipment/weapons/mind-sundering-dagger.md) - *unobtainable*
+- [Shadow Blade (weapon)](../../equipment/weapons/shadow-blade-weapon.md)
+- [Sword of Screams](../../equipment/weapons/sword-of-screams.md)
+- [Voss' Silver Sword](../../equipment/weapons/voss-silver-sword.md)
 
 ### Equipment
 
 The following equipment adds Psychic damage to the wearer's attacks or deals Psychic damage through other means.
 
-- [Bonespike Helmet](https://bg3.wiki/wiki/Bonespike_Helmet): Upon [Rage](https://bg3.wiki/wiki/Rage), inflict 2d4 Psychic to nearby enemies. [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC)) to halve damage.
-- [Boots of Psionic Movement](https://bg3.wiki/wiki/Boots_of_Psionic_Movement): A [githyanki](https://bg3.wiki/wiki/Githyanki) wearer who casts [Fly](https://bg3.wiki/wiki/Fly) gains +1d4 Psychic on their next weapon attack.
-- [Circlet of Psionic Revenge](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge): When succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw), deal 1d4 Psychic to the attacker.
-- [Githyanki Greatsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic)): A githyanki wielder deals an additional 1d4 Psychic with this weapon.
-- [Render of Mind and Body](https://bg3.wiki/wiki/Render_of_Mind_and_Body): When the wielder attacks with [Advantage](https://bg3.wiki/wiki/Advantage), they deal an additional 1d8 Psychic.
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane): A githyanki wielder deals an additional 1d6 Psychic with this weapon.
-- [Slinging Shoes](https://bg3.wiki/wiki/Slinging_Shoes): This item deals +2d4 Psychic when [thrown](https://bg3.wiki/wiki/Throw).
-- [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword): A githyanki wielder deals an additional 1d4 Psychic with this weapon.
-- [Strange Conduit Ring](https://bg3.wiki/wiki/Strange_Conduit_Ring): When [concentrating](https://bg3.wiki/wiki/Concentration), weapon attacks deal +1d4 Psychic.
+- [Bonespike Helmet](../../equipment/headwear/bonespike-helmet.md): Upon [Rage](../../features/actions/rage.md), inflict 2d4 Psychic to nearby enemies. [WIS](../abilities/wisdom.md) [Save](../saving-throws.md) ([Weapon action DC](../dice-rolls.md)) to halve damage.
+- [Boots of Psionic Movement](../../equipment/footwear/boots-of-psionic-movement.md): A [githyanki](../../races/githyanki.md) wearer who casts [Fly](../../disambiguation/fly.md) gains +1d4 Psychic on their next weapon attack.
+- [Circlet of Psionic Revenge](../../equipment/headwear/circlet-of-psionic-revenge.md): When succeeding a [saving throw](../saving-throws.md), deal 1d4 Psychic to the attacker.
+- [Githyanki Greatsword (Psionic)](../../equipment/weapons/githyanki-greatsword-psionic.md): A githyanki wielder deals an additional 1d4 Psychic with this weapon.
+- [Render of Mind and Body](../../equipment/weapons/render-of-mind-and-body.md): When the wielder attacks with [Advantage](../advantage.md), they deal an additional 1d8 Psychic.
+- [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md): A githyanki wielder deals an additional 1d6 Psychic with this weapon.
+- [Slinging Shoes](../../equipment/footwear/slinging-shoes.md): This item deals +2d4 Psychic when [thrown](../../features/actions/throw.md).
+- [Soulbreaker Greatsword](../../equipment/weapons/soulbreaker-greatsword.md): A githyanki wielder deals an additional 1d4 Psychic with this weapon.
+- [Strange Conduit Ring](../../equipment/rings/strange-conduit-ring.md): When [concentrating](../concentration.md), weapon attacks deal +1d4 Psychic.
 
 ## Interactions
 
-- [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves): Inflict [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue) upon dealing Psychic damage.
-- [Psionic Ward Armour](https://bg3.wiki/wiki/Psionic_Ward_Armour): A [githyanki](https://bg3.wiki/wiki/Githyanki) wearer gains [resistance](https://bg3.wiki/wiki/Resistance) to psychic damage.
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane): A githyanki wielder gains [resistance](https://bg3.wiki/wiki/Resistance) to psychic damage.
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone): The wielder and those around gain the [Steeped In Bliss](https://bg3.wiki/wiki/Steeped_In_Bliss) condition, making them [vulnerable](https://bg3.wiki/wiki/Damage_types#Vulnerability) to psychic damage.
+- [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves): Inflict [Mental Fatigue](../../conditions/mental-fatigue.md) upon dealing Psychic damage.
+- [Psionic Ward Armour](../../equipment/armour/psionic-ward-armour.md): A [githyanki](../../races/githyanki.md) wearer gains [resistance](../resistances.md) to psychic damage.
+- [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md): A githyanki wielder gains [resistance](../resistances.md) to psychic damage.
+- [Resonance Stone](../../unsorted/resonance-stone.md): The wielder and those around gain the [Steeped In Bliss](https://bg3.wiki/wiki/Steeped_In_Bliss) condition, making them [vulnerable](https://bg3.wiki/wiki/Damage_types#Vulnerability) to psychic damage.

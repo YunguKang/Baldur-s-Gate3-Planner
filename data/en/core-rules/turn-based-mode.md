@@ -15,7 +15,7 @@ wiki_categories:
 
 **Turn-based mode** is one of the two gameplay modes in *Baldur's Gate 3*, in which time passes in **turns** and **rounds**, as opposed to **real-time mode**, where events occur in real-time. Story events and cutscenes could be considered a third gameplay mode, in which nether turn-based nor real-time action are possible; it could also be considered not a mode at all, but outside of normal gameplay.
 
-Each round, the game cycles through each participating creature's turn, during which each creature may [move](https://bg3.wiki/wiki/Movement_speed) or take [actions](actions.md). One round passes when all creatures complete their turn.
+Each round, the game cycles through each participating creature's turn, during which each creature may [move](resources.md) or take [actions](actions.md). One round passes when all creatures complete their turn.
 
 ## Overview
 
@@ -45,7 +45,7 @@ If an attacked creature is unaware of their attacker at the start of combat – 
 
 Surprised creatures retain the [Surprised](../conditions/surprised.md) condition for the entirety of the first round, and cannot take actions or [reactions](reactions.md) until the start of the second round.[4]
 
-Creatures with the [Alert](https://bg3.wiki/wiki/Alert) feature or [Feral Instinct](https://bg3.wiki/wiki/Feral_Instinct) feature cannot be surprised. The [Elixir of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance) also gives temporary immunity to being surprised.
+Creatures with the [Alert](../features/passive/alert.md) feature or [Feral Instinct](../features/passive/feral-instinct.md) feature cannot be surprised. The [Elixir of Vigilance](../items/consumables/elixir-of-vigilance.md) also gives temporary immunity to being surprised.
 
 ## Action economy
 
@@ -61,7 +61,7 @@ Most actions require the acting creature to expend one of three resources:
 - Bonus action
 - Reaction
 
-By default, a creature has 1 charge each of these three resources which always recharge at the start of their turn. However, additional resources can also be acquired through [various means](https://bg3.wiki/wiki/List_of_sources_of_additional_resources).
+By default, a creature has 1 charge each of these three resources which always recharge at the start of their turn. However, additional resources can also be acquired through [various means](../lists/list-of-sources-of-additional-resources.md).
 
 ### Reactions
 
@@ -69,8 +69,8 @@ Reactions are a form of action that can be taken by creatures as a response to c
 
 ## Notes and references
 
-1. ↑ In what may be considered an exploit, this limitation can be bypassed by initiating combat. A known example is the tribunal dialogue with [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev). During [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal), when Sarevok summons a murder victim's ghost, the player can switch to a different party member, and try to steal from or attack the ghost to force turn-based mode.
+1. ↑ In what may be considered an exploit, this limitation can be bypassed by initiating combat. A known example is the tribunal dialogue with [Sarevok Anchev](../creatures/sarevok-anchev.md). During [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md), when Sarevok summons a murder victim's ghost, the player can switch to a different party member, and try to steal from or attack the ghost to force turn-based mode.
 2. ↑ Certain [feats](../feats/feats.md), passives, and items prevent surprise.
-3. ↑ [Certain combat encounters](https://bg3.wiki/wiki/Surprise_(game_mechanic)#List_of_encounters_with_surprised_participants) are rigged to always Surprise either the player's party or the enemy party when the proper conditions are met.
+3. ↑ [Certain combat encounters](surprise-game-mechanic.md) are rigged to always Surprise either the player's party or the enemy party when the proper conditions are met.
 4. ↑ While surprised creatures are unable to take actions, some can warn nearby allies, preventing them from becoming surprised too.
-5. ↑ [Movement speed](resources.md) can be modified by a wide variety of circumstances such as [areas](areas.md), [class](../classes/classes.md) features, [feats](../feats/feats.md), [items](https://bg3.wiki/wiki/List_of_magic_items), [races](https://bg3.wiki/wiki/Race), and [spells](../spells/spells.md).
+5. ↑ [Movement speed](resources.md) can be modified by a wide variety of circumstances such as [areas](areas.md), [class](../classes/classes.md) features, [feats](../feats/feats.md), [items](../lists/list-of-magic-items.md), [races](../races/races.md), and [spells](../spells/spells.md).

@@ -14,23 +14,23 @@ wiki_categories:
 
 # Electrified Water
 
-**Electrified Water** is an [area](https://bg3.wiki/wiki/Area) created when [water](https://bg3.wiki/wiki/Water_(surface)) becomes charged with [lightning](https://bg3.wiki/wiki/Lightning) damage.
+**Electrified Water** is an [area](../areas.md) created when [water](water-surface.md) becomes charged with [lightning](../damage-types/lightning.md) damage.
 
 ## Description
 
-Deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage per turn.
+Deals 1d4 [Lightning](../damage-types/lightning.md) damage per turn.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Electrocuted
 
-**[Electrocuted](https://bg3.wiki/wiki/Electrocuted)**
+**[Electrocuted](../../conditions/electrocuted.md)**
 
 Duration: Whilst on surface
 
-- Takes 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage at the start of each turn.
+- Takes 1d4 [Lightning](../damage-types/lightning.md) damage at the start of each turn.
 
 ## Creation
 
@@ -38,7 +38,7 @@ This area can be created by the following:
 
 ### Items
 
-- [The Watersparkers](https://bg3.wiki/wiki/The_Watersparkers)
+- [The Watersparkers](../../equipment/footwear/the-watersparkers.md)
 
 ### Spells and actions
 
@@ -48,4 +48,4 @@ This area can be created by the following:
 
 ## Interactions
 
-- Created when [Water](https://bg3.wiki/wiki/Water_(surface)) is exposed to [lightning](https://bg3.wiki/wiki/Lightning) damage. Reverts back to regular water after 2 turns.
+- Created when [Water](water-surface.md) is exposed to [lightning](../damage-types/lightning.md) damage. Reverts back to regular water after 2 turns.

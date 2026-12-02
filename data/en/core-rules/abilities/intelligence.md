@@ -16,7 +16,7 @@ wiki_categories:
 
 **Intelligence** is an [ability score](../abilities.md) and the primary ability of [wizards](../../classes/wizard.md).
 
-Intelligence affects the [Arcana](../skills/arcana.md), [History](../skills/history.md), [Investigation](../skills/investigation.md), [Nature](../skills/nature.md), and [Religion](../skills/religion.md) skills. It also improves spellcasting for wizards, [Eldritch Knights](https://bg3.wiki/wiki/Eldritch_Knight), and [Arcane Tricksters](https://bg3.wiki/wiki/Arcane_Trickster) by increasing the [attack roll modifier](../attacks.md) of their spell attacks and by increasing the [Difficulty Class](../dice-rolls.md) of saving throws against their spells. In addition, it increases the maximum number of prepared spells for wizards.
+Intelligence affects the [Arcana](../skills/arcana.md), [History](../skills/history.md), [Investigation](../skills/investigation.md), [Nature](../skills/nature.md), and [Religion](../skills/religion.md) skills. It also improves spellcasting for wizards, [Eldritch Knights](../../classes/subclasses/eldritch-knight.md), and [Arcane Tricksters](../../classes/subclasses/arcane-trickster.md) by increasing the [attack roll modifier](../attacks.md) of their spell attacks and by increasing the [Difficulty Class](../dice-rolls.md) of saving throws against their spells. In addition, it increases the maximum number of prepared spells for wizards.
 
 > “ Memory and mental power. Improves spellcasting for wizards. „
 
@@ -42,61 +42,61 @@ Intelligence affects the [Arcana](../skills/arcana.md), [History](../skills/hist
 The following sources can permanently increase a character's Intelligence score:
 
 - [Ability Improvement](../../feats/feats.md): +2 to one chosen ability, or +1 to two chosen abilities, up to a maximum of 20
-- [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel's_Hair): +1 to any chosen ability
-- [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss): +2 to any chosen ability, up to a maximum of 24
-- [Resilient](https://bg3.wiki/wiki/Resilient): +1 to any chosen ability, up to a maximum of 20
+- [Auntie Ethel's Hair](../../items/consumables/auntie-ethels-hair.md): +1 to any chosen ability
+- [Mirror of Loss](../../meta/mirror-of-loss.md): +2 to any chosen ability, up to a maximum of 24
+- [Resilient](../../feats/feats.md): +1 to any chosen ability, up to a maximum of 20
 
 ## Related items
 
 ### Affecting Intelligence
 
-- [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask) reduces Intelligence by 1 per nearby creature also wearing a mask
-- [Harmonium Halberd](https://bg3.wiki/wiki/Harmonium_Halberd) reduces Intelligence by 1
-- [Warped Headband of Intellect](https://bg3.wiki/wiki/Warped_Headband_of_Intellect) sets Intelligence to 17
+- [Devilfoil Mask](../../equipment/headwear/devilfoil-mask.md) reduces Intelligence by 1 per nearby creature also wearing a mask
+- [Harmonium Halberd](../../equipment/weapons/harmonium-halberd.md) reduces Intelligence by 1
+- [Warped Headband of Intellect](../../equipment/headwear/warped-headband-of-intellect.md) sets Intelligence to 17
 
 ### Affecting saving throws
 
-- [Cerebral Citadel Armour](https://bg3.wiki/wiki/Cerebral_Citadel_Armour) grants +1 to Intelligence saves (must have parasite)
-- [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet) provides [Advantage](../advantage.md) on Intelligence saves
-- [Githzerai Mind Barrier](https://bg3.wiki/wiki/Githzerai_Mind_Barrier) provides [Advantage](../advantage.md) on Intelligence saves
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone) provides [Disadvantage](../advantage.md) on Intelligence saves
+- [Cerebral Citadel Armour](../../equipment/armour/cerebral-citadel-armour.md) grants +1 to Intelligence saves (must have parasite)
+- [Fey Semblance Amulet](../../equipment/amulets/fey-semblance-amulet.md) provides [Advantage](../advantage.md) on Intelligence saves
+- [Githzerai Mind Barrier](../../conditions/githzerai-mind-barrier.md) provides [Advantage](../advantage.md) on Intelligence saves
+- [Resonance Stone](../../unsorted/resonance-stone.md) provides [Disadvantage](../advantage.md) on Intelligence saves
 
 For [githyanki](../../races/githyanki.md) characters only:
 
-- [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters'_Amulet) provides [Advantage](../advantage.md) on Intelligence saves
-- [Circlet of Psionic Revenge](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge) grants +1 to Intelligence saves
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) provides [Advantage](../advantage.md) on Intelligence saves
+- [Aberration Hunters' Amulet](../../equipment/amulets/aberration-hunters-amulet.md) provides [Advantage](../advantage.md) on Intelligence saves
+- [Circlet of Psionic Revenge](../../equipment/headwear/circlet-of-psionic-revenge.md) grants +1 to Intelligence saves
+- [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md) provides [Advantage](../advantage.md) on Intelligence saves
 
 ### Benefiting from Intelligence
 
-- [The Pointy Hat](https://bg3.wiki/wiki/The_Pointy_Hat) grants a bonus to [Persuasion](../skills/persuasion.md) ability checks equal to the wearer's Intelligence modifier
+- [The Pointy Hat](../../equipment/headwear/the-pointy-hat.md) grants a bonus to [Persuasion](../skills/persuasion.md) ability checks equal to the wearer's Intelligence modifier
 
 ## Related conditions and passives
 
 The following conditions and passives affect a character's Intelligence score:
 
-- [Ability Drain: Intelligence](https://bg3.wiki/wiki/Ability_Drain:_Intelligence) -1 per stack, down to 1
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_1)) (stage 1) -5
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_2)) (stage 2) -6
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_3)) (stage 3) -7
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_4)) (stage 4) -8
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_5)) (stage 5) -9
-- [Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_1)) (stage 1) -1
-- [Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_2)) (stage 2) -2
-- [Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_3)) (stage 3) -3
-- [Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_4)) (stage 4) -4
-- [Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_5)) (stage 5) -5
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_1)) (stage 1) -2
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_2)) (stage 2) -4
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_3)) (stage 3) -6
-- [Cheater's Folly](https://bg3.wiki/wiki/Cheater's_Folly) between -1 and -4
-- [Dark Lady's Erudition](https://bg3.wiki/wiki/Dark_Lady's_Erudition) +5
-- [Dark Lady's Fool](https://bg3.wiki/wiki/Dark_Lady's_Fool) -5
-- [Devoured Intellect](https://bg3.wiki/wiki/Devoured_Intellect) -1 per stack, down to 2
-- [Her Voice: Commanding](https://bg3.wiki/wiki/Her_Voice:_Commanding) -1
-- [Her Voice: Transforming](https://bg3.wiki/wiki/Her_Voice:_Transforming) -2
-- [Her Voice: the End of All](https://bg3.wiki/wiki/Her_Voice:_the_End_of_All) -4
-- [Psionic Drain](https://bg3.wiki/wiki/Psionic_Drain) -2
-- [Spirit of the Land](https://bg3.wiki/wiki/Spirit_of_the_Land) +1
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Intelligence)) -2
-- [Weakened Intelligence](https://bg3.wiki/wiki/Weakened_Intelligence) -2
+- [Ability Drain: Intelligence](../../conditions/ability-drain-intelligence.md) -1 per stack, down to 1
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-1.md) (stage 1) -5
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-2.md) (stage 2) -6
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-3.md) (stage 3) -7
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-4.md) (stage 4) -8
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-5.md) (stage 5) -9
+- [Absorbed Intellect](../../conditions/absorbed-intellect-stage-1.md) (stage 1) -1
+- [Absorbed Intellect](../../conditions/absorbed-intellect-stage-2.md) (stage 2) -2
+- [Absorbed Intellect](../../conditions/absorbed-intellect-stage-3.md) (stage 3) -3
+- [Absorbed Intellect](../../conditions/absorbed-intellect-stage-4.md) (stage 4) -4
+- [Absorbed Intellect](../../conditions/absorbed-intellect-stage-5.md) (stage 5) -5
+- [At Death's Door](../../conditions/at-deaths-door-stage-1.md) (stage 1) -2
+- [At Death's Door](../../conditions/at-deaths-door-stage-2.md) (stage 2) -4
+- [At Death's Door](../../conditions/at-deaths-door-stage-3.md) (stage 3) -6
+- [Cheater's Folly](../../conditions/cheaters-folly.md) between -1 and -4
+- [Dark Lady's Erudition](../../conditions/dark-ladys-erudition.md) +5
+- [Dark Lady's Fool](../../conditions/dark-ladys-fool.md) -5
+- [Devoured Intellect](../../conditions/devoured-intellect.md) -1 per stack, down to 2
+- [Her Voice: Commanding](../../conditions/her-voice-commanding.md) -1
+- [Her Voice: Transforming](../../conditions/her-voice-transforming.md) -2
+- [Her Voice: the End of All](../../conditions/her-voice-the-end-of-all.md) -4
+- [Psionic Drain](../../conditions/psionic-drain.md) -2
+- [Spirit of the Land](../../conditions/spirit-of-the-land.md) +1
+- [Stolen Vigour](../../conditions/stolen-vigour-intelligence.md) -2
+- [Weakened Intelligence](../../features/passive/weakened-intelligence.md) -2

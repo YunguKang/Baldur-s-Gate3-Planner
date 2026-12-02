@@ -13,7 +13,7 @@ wiki_categories:
 
 # Bludgeoning
 
-**Bludgeoning** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Bludgeoning** is one of the [damage types](../damage.md) in the game.
 
 - For all sources of Bludgeoning, see Category:Sources of Bludgeoning damage.
 - For creatures weak to Bludgeoning, see Category:Vulnerable to Bludgeoning.
@@ -28,18 +28,18 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 ### Spells
 
-- [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles)
-- [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
-- [Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad%27s_Ensnaring_Strike)
+- [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
+- [Ice Storm](../../spells/level-4/ice-storm.md)
+- [Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad's_Ensnaring_Strike)
 
 ### Weapon types
 
-- [Clubs](https://bg3.wiki/wiki/Clubs)
-- [Flails](https://bg3.wiki/wiki/Flails)
-- [Greatclubs](https://bg3.wiki/wiki/Greatclubs)
-- [Light Hammers](https://bg3.wiki/wiki/Light_Hammers)
-- [Maces](https://bg3.wiki/wiki/Maces)
-- [Mauls](https://bg3.wiki/wiki/Mauls)
-- [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves)
-- [Slings](https://bg3.wiki/wiki/Slings)
-- [Warhammers](https://bg3.wiki/wiki/Warhammers)
+- [Clubs](../../equipment/other/clubs.md)
+- [Flails](../../equipment/other/flails.md)
+- [Greatclubs](../../equipment/other/greatclubs.md)
+- [Light Hammers](../../equipment/other/light-hammers.md)
+- [Maces](../../equipment/other/maces.md)
+- [Mauls](../../equipment/other/mauls.md)
+- [Quarterstaves](../../equipment/other/quarterstaves.md)
+- [Slings](../../equipment/other/slings.md)
+- [Warhammers](../../equipment/other/warhammers.md)

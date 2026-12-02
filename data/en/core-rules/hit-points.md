@@ -50,15 +50,15 @@ This also applies to [permanent](abilities/constitution.md) or [temporary](abili
 
 ### Spells & Conditions
 
-- [Aid](https://bg3.wiki/wiki/Aid_(condition)): Hit points maximum is increased by 5 Hit Points + 5 Hit Points for every [Spell Slot Level](../spells/spells.md) above 2 used.
-- [Thoroughly Stuffed](https://bg3.wiki/wiki/Thoroughly_Stuffed): Affected party members' maximum Hit Points are increased by 12.
-- [Harm](https://bg3.wiki/wiki/Harm_(condition)): Affected entity's maximum Hit Points are reduced by the damage inflicted by the [Harm](https://bg3.wiki/wiki/Harm) spell (14d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)).
+- [Aid](../conditions/aid-condition.md): Hit points maximum is increased by 5 Hit Points + 5 Hit Points for every [Spell Slot Level](../spells/spells.md) above 2 used.
+- [Thoroughly Stuffed](../conditions/thoroughly-stuffed.md): Affected party members' maximum Hit Points are increased by 12.
+- [Harm](../conditions/harm-condition.md): Affected entity's maximum Hit Points are reduced by the damage inflicted by the [Harm](../spells/level-6/harm.md) spell (14d6 [Necrotic](damage-types/necrotic.md)).
 
 ### Passive features
 
-- [Dwarven Toughness](https://bg3.wiki/wiki/Dwarven_Toughness), a passive feature for [Gold Dwarves](../races/dwarf.md) which increases their maximum Hit Points by 1 per level.
-- [Draconic Resilience](https://bg3.wiki/wiki/Draconic_Resilience), a passive feature for the [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) subclass which increase their Hit Points by 1 per [Sorcerer](../classes/sorcerer.md) level.
-- [Inured to Undeath](https://bg3.wiki/wiki/Inured_to_Undeath), a level 10 [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) wizard passive feature which prevents maximum Hit Points from being reduced.
+- [Dwarven Toughness](../features/passive/dwarven-toughness.md), a passive feature for [Gold Dwarves](../races/dwarf.md) which increases their maximum Hit Points by 1 per level.
+- [Draconic Resilience](../features/passive/draconic-resilience.md), a passive feature for the [Draconic Bloodline](../classes/subclasses/draconic-bloodline.md) subclass which increase their Hit Points by 1 per [Sorcerer](../classes/sorcerer.md) level.
+- [Inured to Undeath](../features/passive/inured-to-undeath.md), a level 10 [Necromancy School](../classes/subclasses/necromancy-school.md) wizard passive feature which prevents maximum Hit Points from being reduced.
 
 ### Going below 0 HP
 
@@ -68,23 +68,23 @@ Creatures cannot have fewer than zero hit points, or more than their Hit Point m
 
 *Temporary hit points* are not governed in the same way as regular (or base) hit points; they are a separate pool and are applied last. Thus, gaining or losing temporary hit points does not affect a crearure's *base* hit points or their hit point *maximum*, though temporary hit points typically increase their *total* hit points for a time.
 
-For example, if a creature has 24 base hit points and receives 7 temporary hit points, their total hit points are now 31. If they suffer 14 hit points of damage and are fully healed, their total hit points are 24, because the additional 7 were *temporary*. Conversely, if a party member has 80 hit points are receives 12 more from [Thoroughly Stuffed](https://bg3.wiki/wiki/Thoroughly_Stuffed), their total hit points are now 92, where the additional 12 are a part of their *maximum* hit points (until the next long rest). If this character suffers 14 hit points of damage and is later fully healed, their hit point total remains 92, because the additional 12 hitpoints from [Thoroughly Stuffed](https://bg3.wiki/wiki/Thoroughly_Stuffed) are added to their maximum and are not temporary in nature like those added from [False Life](https://bg3.wiki/wiki/False_Life).
+For example, if a creature has 24 base hit points and receives 7 temporary hit points, their total hit points are now 31. If they suffer 14 hit points of damage and are fully healed, their total hit points are 24, because the additional 7 were *temporary*. Conversely, if a party member has 80 hit points are receives 12 more from [Thoroughly Stuffed](../conditions/thoroughly-stuffed.md), their total hit points are now 92, where the additional 12 are a part of their *maximum* hit points (until the next long rest). If this character suffers 14 hit points of damage and is later fully healed, their hit point total remains 92, because the additional 12 hitpoints from [Thoroughly Stuffed](../conditions/thoroughly-stuffed.md) are added to their maximum and are not temporary in nature like those added from [False Life](../spells/level-1/false-life.md).
 
-Finally, if a character has 80 hit points, receives [Thoroughly Stuffed](https://bg3.wiki/wiki/Thoroughly_Stuffed) and then casts [False Life](https://bg3.wiki/wiki/False_Life) at spell slot level 1, their hit points are 80 + 12 + 7, for a total of 99.
+Finally, if a character has 80 hit points, receives [Thoroughly Stuffed](../conditions/thoroughly-stuffed.md) and then casts [False Life](../spells/level-1/false-life.md) at spell slot level 1, their hit points are 80 + 12 + 7, for a total of 99.
 
 The mechanics of temporary hit points are explained below.
 
 ### Temporary hit points
 
-*Temporary hit points* are additional Hit Points which are lost before base hit points. They are added to a crearure's hit point *total*, but not their *maximum* hit points, as explained above. Temporary hit points can be obtained from a [variety of spells and effects](https://bg3.wiki/wiki/Sources_of_Temporary_Hit_Points).
+*Temporary hit points* are additional Hit Points which are lost before base hit points. They are added to a crearure's hit point *total*, but not their *maximum* hit points, as explained above. Temporary hit points can be obtained from a [variety of spells and effects](../lists/sources-of-temporary-hit-points.md).
 
-As an example, [False Life](https://bg3.wiki/wiki/False_Life) cast with a level 1 slot gives the caster 7 temporary hit points. Damage they suffer from any source comes out of this pool first. Once all 7 temporary HP are gone, any remaining damage overflows to their base hit points as normal. In this instance, if a wizard has cast False Life and then suffers 4 damage, they have 3 temporary HP remaining. If they suffer another 5 damage, they lose the remaining temporary Hit Points, and the leftover 2 damage is applied against their regular (base) hit points.
+As an example, [False Life](../spells/level-1/false-life.md) cast with a level 1 slot gives the caster 7 temporary hit points. Damage they suffer from any source comes out of this pool first. Once all 7 temporary HP are gone, any remaining damage overflows to their base hit points as normal. In this instance, if a wizard has cast False Life and then suffers 4 damage, they have 3 temporary HP remaining. If they suffer another 5 damage, they lose the remaining temporary Hit Points, and the leftover 2 damage is applied against their regular (base) hit points.
 
 Creatures can only have one set of temporary hit points at a time; healing does not restore them.
 
 While concentrating, damage applied to a creature's temporary hit points still causes a Concentration check, even if it does not overflow to their base hit points.
 
-Temporary hit points do not remove [Downed](../conditions/downed.md), and disappear after a [long rest](https://bg3.wiki/wiki/Long_rest) if not removed earlier.
+Temporary hit points do not remove [Downed](../conditions/downed.md), and disappear after a [long rest](resting.md) if not removed earlier.
 
 ### Stacking temporary hit points
 
@@ -92,6 +92,6 @@ Temporary hit points do not combine as one might otherwise expect. This is becau
 
 For example, if False Life is cast with a level 1 slot, 7 temporary hit points are gained. If the caster then steps on a trap and loses 5 of them, they still have 2 left. If they cast False Life again, their remaining temporary hit points (2) are replaced with a new application of 7. As the existing temporary hit point pool is replaced, not added to, they end up with 7, not 9 (2 + 7).
 
-As another example, a character who receives 20 temporary hit points from [Tharchiate Vigour](https://bg3.wiki/wiki/Tharchiate_Vigour) will see them overridden by a lesser amount given by the passive [Well-Liked and Well-Fortified](https://bg3.wiki/wiki/Well-Liked_and_Well-Fortified) (from the [Potent Robe](https://bg3.wiki/wiki/Potent_Robe)) at the start of combat.
+As another example, a character who receives 20 temporary hit points from [Tharchiate Vigour](../conditions/tharchiate-vigour.md) will see them overridden by a lesser amount given by the passive [Well-Liked and Well-Fortified](../features/passive/well-liked-and-well-fortified.md) (from the [Potent Robe](../equipment/armour/potent-robe.md)) at the start of combat.
 
-Similarly, casting [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) at level 3 grants 15 temporary HP. These will override the existing 7 from the previous application of False Life (or whatever might be remaining), and are not added to them.
+Similarly, casting [Armour of Agathys](../spells/level-1/armour-of-agathys.md) at level 3 grants 15 temporary HP. These will override the existing 7 from the previous application of False Life (or whatever might be remaining), and are not added to them.

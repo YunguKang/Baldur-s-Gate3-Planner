@@ -13,22 +13,22 @@ wiki_categories:
 
 # Sorcery Point
 
-Sorcery Point is a class specific resources for [Sorcerers](https://bg3.wiki/wiki/Sorcerer).
+Sorcery Point is a class specific resources for [Sorcerers](../classes/sorcerer.md).
 
-- [Resources](https://bg3.wiki/wiki/Resources)
+- [Resources](resources.md)
 - Core actions
-- • [Action](https://bg3.wiki/wiki/Action)<br>• [Bonus Action](https://bg3.wiki/wiki/Bonus_Action)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
+- • [Action](resources.md)<br>• [Bonus Action](resources.md)<br>• [Movement Speed](resources.md)<br>• [Reaction](resources.md)
 - Spell slot resources
-- • [Shadow Spell Slot](https://bg3.wiki/wiki/Shadow_Spell_Slot)<br>• [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)<br>• [Warlock Spell Slot](https://bg3.wiki/wiki/Warlock_Spell_Slot)
+- • [Shadow Spell Slot](../spells/spells.md)<br>• [Spell Slot](../spells/spells.md)<br>• [Warlock Spell Slot](../spells/spells.md)
 - Class specific
-- • [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)<br>• [Arcane Recovery Charge](https://bg3.wiki/wiki/Arcane_Recovery_Charge)<br>• [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))<br>• [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power)<br>• [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)<br>• [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)<br>• [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen_(resource))<br>• [Fungal Infestation Charge](https://bg3.wiki/wiki/Fungal_Infestation_Charge)<br>• [Ki Point](https://bg3.wiki/wiki/Ki_Point)<br>• [Lay on Hands Charge](https://bg3.wiki/wiki/Lay_on_Hands_Charge)<br>• [Natural Recovery Charge](https://bg3.wiki/wiki/Natural_Recovery_Charge)<br>• [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)<br>• Sorcery Point<br>• [Star Map](https://bg3.wiki/wiki/Star_Map)<br>• [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)<br>• [Tides of Chaos Charge](https://bg3.wiki/wiki/Tides_of_Chaos_Charge)<br>• [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge)<br>• [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)<br>• [Writhing Current](https://bg3.wiki/wiki/Writhing_Current)
+- • [Arcane Arrow](../features/other/arcane-arrow.md)<br>• [Arcane Recovery Charge](../features/other/arcane-recovery-charge.md)<br>• [Bardic Inspiration](../features/other/bardic-inspiration-resource.md)<br>• [Bladesong Power](../features/other/bladesong-power.md)<br>• [Channel Divinity Charge](../features/other/channel-divinity-charge.md)<br>• [Channel Oath Charge](../features/other/channel-oath-charge.md)<br>• [Cosmic Omen](../features/other/cosmic-omen-resource.md)<br>• [Fungal Infestation Charge](../features/other/fungal-infestation-charge.md)<br>• [Ki Point](../features/other/ki-point.md)<br>• [Lay on Hands Charge](../features/other/lay-on-hands-charge.md)<br>• [Natural Recovery Charge](../features/other/natural-recovery-charge.md)<br>• [Rage Charge](../features/other/rage-charge.md)<br>• Sorcery Point<br>• [Star Map](../features/other/star-map.md)<br>• [Superiority Die](../features/other/superiority-die.md)<br>• [Tides of Chaos Charge](../features/other/tides-of-chaos-charge.md)<br>• [War Priest Charge](../features/other/war-priest-charge.md)<br>• [Wild Shape Charge](../features/other/wild-shape-charge.md)<br>• [Writhing Current](../features/other/writhing-current.md)
 - Other
-- • [Eyestalk Action](https://bg3.wiki/wiki/Eyestalk_Action)<br>• [Inspiration Point](https://bg3.wiki/wiki/Inspiration)<br>• [Luck Point](https://bg3.wiki/wiki/Luck_Point)
+- • [Eyestalk Action](eyestalk-action.md)<br>• [Inspiration Point](inspiration.md)<br>• [Luck Point](luck-point.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Resources)<br>• e
 
 ## Overview
 
-Sorcerers can use Sorcery Points to fuel their [Metamagic](https://bg3.wiki/wiki/Metamagic) or they can be turned into spell slots. Like all resources, they are displayed above a character's hotbar next to their other resources such as [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), and Level 1 Spell SlotSpell Slots.
+Sorcerers can use Sorcery Points to fuel their [Metamagic](../features/other/metamagic.md) or they can be turned into spell slots. Like all resources, they are displayed above a character's hotbar next to their other resources such as [Actions](resources.md), [Bonus Actions](resources.md), and Level 1 Spell SlotSpell Slots.
 
 Sorcery Points are recovered on a long rest.
 
@@ -53,34 +53,34 @@ Sorcerers are the only class able to acquire and use Sorcery Points, and they ga
 
 ## Gaining and Exchanging Sorcery Points
 
-Unlike many other resources in the game, there are no items that directly recover Sorcery Points. However, sorcerers have the ability to transform a Level 1 Spell Slot [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) of any level into Sorcery Points freely using [Create Sorcery Points](https://bg3.wiki/wiki/Create_Sorcery_Points). The amount recovered is equal to the level of the Spell Slot used.
+Unlike many other resources in the game, there are no items that directly recover Sorcery Points. However, sorcerers have the ability to transform a Level 1 Spell Slot [Spell Slot](../spells/spells.md) of any level into Sorcery Points freely using [Create Sorcery Points](../features/actions/create-sorcery-points.md). The amount recovered is equal to the level of the Spell Slot used.
 
-Sorcery Points can also be turned into Spell Slots using [Create Spell Slot](https://bg3.wiki/wiki/Create_Spell_Slot), but the Sorcery Point cost is higher than the gained Spell Slot's level. The costs are defined by the following table. Spell Slots above level 5 cannot be created.
+Sorcery Points can also be turned into Spell Slots using [Create Spell Slot](../features/actions/create-spell-slot.md), but the Sorcery Point cost is higher than the gained Spell Slot's level. The costs are defined by the following table. Spell Slots above level 5 cannot be created.
 
 | Sorcery Points spent | Spell Slot gained |
 |---|---|
-| Sorcery Point2 | [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) |
-| Sorcery Point3 | [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) |
-| Sorcery Point5 | [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) |
-| Sorcery Point6 | [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) |
-| Sorcery Point7 | [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) |
+| Sorcery Point2 | [Level 1 Spell Slot](../spells/spells.md) |
+| Sorcery Point3 | [Level 2 Spell Slot](../spells/spells.md) |
+| Sorcery Point5 | [Level 3 Spell Slot](../spells/spells.md) |
+| Sorcery Point6 | [Level 4 Spell Slot](../spells/spells.md) |
+| Sorcery Point7 | [Level 5 Spell Slot](../spells/spells.md) |
 
 ## Sorcery Point Uses
 
 | Name | Cost | Effect | How to Learn |
 |---|---|---|---|
-| [Bend Luck](https://bg3.wiki/wiki/Bend_Luck) | 2Sorcery Point + Reaction | Give a target a 1d4 bonus or penalty to [Ability checks](https://bg3.wiki/wiki/Ability_check). You can also apply this bonus or penalty to a target's [Attack roll](https://bg3.wiki/wiki/Attack_roll) or [Saving throw](https://bg3.wiki/wiki/Saving_throw) as a [Reaction](https://bg3.wiki/wiki/Actions#Reactions). | Subclass Level 6 [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) |
-| [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance) | 1Sorcery Point + Reaction | When you cast a spell that deals damage matching your draconic ancestry, you can spend a Sorcery Point to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to that damage type. | Subclass Level 6 [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) |
-| [Eyes of the Dark: Darkness](https://bg3.wiki/wiki/Eyes_of_the_Dark:_Darkness) | 2Sorcery Point + 1Action | Create a dark shroud that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured_(condition)) and [Blinds](https://bg3.wiki/wiki/Blinded_(condition)) creatures within. Creatures cannot make ranged attacks into or out of it.**[Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition))** • You can see normally in darkness, both magical and non-magical, to a distance of 25 m (83 ft). | Subclass Level 3 [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic) |
-| [Hound of Ill Omen](https://bg3.wiki/wiki/Hound_of_Ill_Omen) | 3Sorcery Point + Bonus Action | Summon forth a creature of darkness. (See [Hound of Ill Omen](https://bg3.wiki/wiki/Hound_of_Ill_Omen)) | Subclass Level 6 [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic) |
-| [Metamagic: Careful Spell](https://bg3.wiki/wiki/Metamagic:_Careful_Spell) | 1Sorcery Point | Allies automatically succeed [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against spells that required them. | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 2 |
-| [Metamagic: Distant Spell](https://bg3.wiki/wiki/Metamagic:_Distant_Spell) | 1Sorcery Point | Increases the range of the spell by 50%. Melee spells are increased to 9 m (30 ft). | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 2 |
-| [Metamagic: Extended Spell](https://bg3.wiki/wiki/Metamagic:_Extended_Spell) | 1Sorcery Point | Double the duration of [conditions](https://bg3.wiki/wiki/Condition), summons, and surfaces caused by spells. | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 2 |
-| [Metamagic: Heightened Spell](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell) | 3Sorcery Point | Targets of spells that require [saving throws](https://bg3.wiki/wiki/Saving_throws) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their first saving throw. | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 3 |
-| [Metamagic: Quickened Spell](https://bg3.wiki/wiki/Metamagic:_Quickened_Spell) | 3Sorcery Point | Spells that take an [Action](https://bg3.wiki/wiki/Resources#Action) take a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead. | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 3 |
-| [Metamagic: Subtle Spell](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell) | 1Sorcery Point | You can cast spells while [Silenced](https://bg3.wiki/wiki/Silenced_(condition)). | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 3 |
-| [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell) | 1Sorcery Point per Spell Slot Level[1] | Spells that only target 1 creature can target an additional creature. Costs 1 Sorcery Point per [Spell Slot](https://bg3.wiki/wiki/Sorcerer#Spell_Slots) level used. [Cantrips](https://bg3.wiki/wiki/Spells#Cantrips) also cost 1 Sorcery Point. | [Sorcerer](https://bg3.wiki/wiki/Sorcerer) Level 2 |
-| [Seeking Spell](https://bg3.wiki/wiki/Seeking_Spell) | 1Sorcery Point per Spell Slot Level[1] | When you make a [Spell Attack Roll](https://bg3.wiki/wiki/Spell_Attack_Roll), you can spend a Sorcery Point to gain [Advantage](https://bg3.wiki/wiki/Advantage). This costs 1 Sorcery Point per spell slot Level. [Cantrips](https://bg3.wiki/wiki/Cantrip) cost 1 Sorcery Point. | Granted by [Spellseeking Gloves](https://bg3.wiki/wiki/Spellseeking_Gloves) |
+| [Bend Luck](../features/actions/bend-luck.md) | 2Sorcery Point + Reaction | Give a target a 1d4 bonus or penalty to [Ability checks](abilities.md). You can also apply this bonus or penalty to a target's [Attack roll](attacks.md) or [Saving throw](saving-throws.md) as a [Reaction](actions.md). | Subclass Level 6 [Wild Magic](../classes/subclasses/wild-magic-sorcerer-subclass.md) |
+| [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md) | 1Sorcery Point + Reaction | When you cast a spell that deals damage matching your draconic ancestry, you can spend a Sorcery Point to gain [Resistance](damage.md) to that damage type. | Subclass Level 6 [Draconic Bloodline](../classes/subclasses/draconic-bloodline.md) |
+| [Eyes of the Dark: Darkness](../spells/level-2/eyes-of-the-dark-darkness.md) | 2Sorcery Point + 1Action | Create a dark shroud that [Heavily Obscures](../conditions/heavily-obscured.md) and [Blinds](../conditions/blinded.md) creatures within. Creatures cannot make ranged attacks into or out of it.**[Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition))** • You can see normally in darkness, both magical and non-magical, to a distance of 25 m (83 ft). | Subclass Level 3 [Shadow Magic](../classes/subclasses/shadow-magic.md) |
+| [Hound of Ill Omen](../features/actions/hound-of-ill-omen.md) | 3Sorcery Point + Bonus Action | Summon forth a creature of darkness. (See [Hound of Ill Omen](../features/actions/hound-of-ill-omen.md)) | Subclass Level 6 [Shadow Magic](../classes/subclasses/shadow-magic.md) |
+| [Metamagic: Careful Spell](../features/passive/metamagic-careful-spell.md) | 1Sorcery Point | Allies automatically succeed [Saving Throws](saving-throws.md) against spells that required them. | [Sorcerer](../classes/sorcerer.md) Level 2 |
+| [Metamagic: Distant Spell](../features/passive/metamagic-distant-spell.md) | 1Sorcery Point | Increases the range of the spell by 50%. Melee spells are increased to 9 m (30 ft). | [Sorcerer](../classes/sorcerer.md) Level 2 |
+| [Metamagic: Extended Spell](../features/passive/metamagic-extended-spell.md) | 1Sorcery Point | Double the duration of [conditions](conditions.md), summons, and surfaces caused by spells. | [Sorcerer](../classes/sorcerer.md) Level 2 |
+| [Metamagic: Heightened Spell](../features/passive/metamagic-heightened-spell.md) | 3Sorcery Point | Targets of spells that require [saving throws](saving-throws.md) have [Disadvantage](advantage.md) on their first saving throw. | [Sorcerer](../classes/sorcerer.md) Level 3 |
+| [Metamagic: Quickened Spell](../features/passive/metamagic-quickened-spell.md) | 3Sorcery Point | Spells that take an [Action](resources.md) take a [Bonus Action](resources.md) instead. | [Sorcerer](../classes/sorcerer.md) Level 3 |
+| [Metamagic: Subtle Spell](../features/passive/metamagic-subtle-spell.md) | 1Sorcery Point | You can cast spells while [Silenced](../conditions/silenced.md). | [Sorcerer](../classes/sorcerer.md) Level 3 |
+| [Metamagic: Twinned Spell](../features/passive/metamagic-twinned-spell.md) | 1Sorcery Point per Spell Slot Level[1] | Spells that only target 1 creature can target an additional creature. Costs 1 Sorcery Point per [Spell Slot](../classes/sorcerer.md) level used. [Cantrips](../spells/spells.md) also cost 1 Sorcery Point. | [Sorcerer](../classes/sorcerer.md) Level 2 |
+| [Seeking Spell](../features/passive/seeking-spell.md) | 1Sorcery Point per Spell Slot Level[1] | When you make a [Spell Attack Roll](attacks.md), you can spend a Sorcery Point to gain [Advantage](advantage.md). This costs 1 Sorcery Point per spell slot Level. [Cantrips](../spells/lists/list-of-cantrips.md) cost 1 Sorcery Point. | Granted by [Spellseeking Gloves](../equipment/handwear/spellseeking-gloves.md) |
 
 ## Notes and references
 

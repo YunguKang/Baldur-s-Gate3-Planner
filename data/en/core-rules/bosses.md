@@ -15,20 +15,20 @@ wiki_categories:
 
 > See also: [List of Bosses](https://bg3.wiki/wiki/List_of_Bosses)
 
-**Bosses** are a special type of [NPCs](https://bg3.wiki/wiki/NPC) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3), describing unique, particularly strong enemies. The informal term *Boss* is used by the community to describe those NPCs, but is not mentioned in [Quests](https://bg3.wiki/wiki/Quests) or in the Journal.
+**Bosses** are a special type of [NPCs](non-player-characters.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md), describing unique, particularly strong enemies. The informal term *Boss* is used by the community to describe those NPCs, but is not mentioned in [Quests](../quests/quests.md) or in the Journal.
 
 Whether an NPC is a boss is ultimately subjective.
 
 ## Boss Categories
 
-Bosses in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) can be divided in three categories, depending on their impact on the game:
+Bosses in [Baldur's Gate 3](../meta/baldurs-gate-3.md) can be divided in three categories, depending on their impact on the game:
 
 ### Main Story Bosses
 
 - These bosses are integral to the main storyline and are encountered at key points in the game's plot.
 - Defeating them is often necessary to progress the story.
 
-- Example: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- Example: [Ketheric Thorm](../creatures/ketheric-thorm.md)
 
 ### Optional Bosses
 
@@ -49,7 +49,7 @@ Bosses in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) can be divi
 ### Increased Difficulty
 
 - Bosses have higher health, stronger attacks, and better defenses compared to regular enemies.
-- They often have unique abilities or [resistances](https://bg3.wiki/wiki/Resistances) that require strategic planning to overcome.
+- They often have unique abilities or [resistances](resistances.md) that require strategic planning to overcome.
 
 - Example: [Call of the Damned](https://bg3.wiki/wiki/Call_of_the_Damned) used by [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
 
@@ -58,7 +58,7 @@ Bosses in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) can be divi
 - Defeating bosses typically yields rare or powerful loot, such as unique weapons, armor, or items.
 - Some bosses drop key items necessary for quest and story progression.
 
-- Example: [Ketheric's Netherstone](https://bg3.wiki/wiki/Ketheric%27s_Netherstone)
+- Example: [Ketheric's Netherstone](https://bg3.wiki/wiki/Ketheric's_Netherstone)
 
 ### Environmental and Encounter Design
 
@@ -69,4 +69,4 @@ Bosses in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) can be divi
 
 ## Notes
 
-- The game's main story cannot be completed without defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Prelate Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c) and [Orin](https://bg3.wiki/wiki/Orin).
+- The game's main story cannot be completed without defeating [Ketheric Thorm](../creatures/ketheric-thorm.md), [Prelate Lir'i'c](../creatures/liric.md) and [Orin](../creatures/orin.md).

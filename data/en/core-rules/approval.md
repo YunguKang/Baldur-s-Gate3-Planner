@@ -16,7 +16,7 @@ wiki_categories:
 
 > Not to be confused with [Attitude](attitude.md)
 
-In [*Baldur's Gate 3*](https://bg3.wiki/wiki/Baldur's_Gate_3), every [companion](../characters/companions.md) has an approval rating towards the player character. **Approval** or **disapproval** is gained based on certain choices made in dialogue, quests, combat, etc.[1][2]
+In [*Baldur's Gate 3*](../meta/baldurs-gate-3.md), every [companion](../characters/companions.md) has an approval rating towards the player character. **Approval** or **disapproval** is gained based on certain choices made in dialogue, quests, combat, etc.[1][2]
 
 This system plays a pivotal role in each character's personal quest and how they react to the player character's actions; certain outcomes can only occur if the companion has high enough approval with the player character.
 
@@ -31,7 +31,7 @@ The maximum approval a companion can have with a player character is 100. Once i
 Approval can be viewed on the character sheet in three places:
 
 - At the bottom of the Summary page, displayed as a coloured bar with the player character's portrait on it.
-- At the bottom of the Detailed View page, between [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) Bonuses and [Tags](tags.md). This shows the actual numerical value of their approval.
+- At the bottom of the Detailed View page, between [Saving Throw](saving-throws.md) Bonuses and [Tags](tags.md). This shows the actual numerical value of their approval.
 - In the bottom-right corner of the Character Sheet (R2) on consoles, *but only for characters in the current party*. The actual numerical value is not visible on consoles.
 
 In all locations, hovering over the approval rating displays a short description for that rating, as seen in the table below.
@@ -46,7 +46,7 @@ If a companion's approval drops to -50 or lower, they leave the party permanentl
 
 Companions give two warnings (once at -20 and once at -40) before leaving.
 
-Casting [Charm Person](https://bg3.wiki/wiki/Charm_Person), [Friends](https://bg3.wiki/wiki/Friends), or [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) on companions lowers their approval by 10 when the effect ends, regardless of game [difficulty](difficulty.md).
+Casting [Charm Person](../spells/level-1/charm-person.md), [Friends](../spells/level-0/friends.md), or [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) on companions lowers their approval by 10 when the effect ends, regardless of game [difficulty](difficulty.md).
 
 ## Thresholds
 
@@ -68,7 +68,7 @@ Approval values are divided into broad categories. When not using a mouse (on co
 
 [Gale](https://bg3.wiki/wiki/Gale/Approval)
 
-[Halsin](https://bg3.wiki/wiki/Halsin/Approval)
+[Halsin](../unsorted/halsin-approval.md)
 
 [Jaheira](https://bg3.wiki/wiki/Jaheira/Approval)
 
@@ -101,5 +101,5 @@ Approval values are divided into broad categories. When not using a mouse (on co
 
 1. ↑ Approval typically changes based on the proximity of eligible companions to the player character during qualifying events. If a companion's distance from the player character is great enough when an eligible event occurs, approval does not change. The [condition](conditions.md) of the companion does not matter. For example, being [asleep](../conditions/sleeping.md) or [dead](../conditions/dead.md) has no bearing on changes in approval, though it does prevent certain conversations from taking place that otherwise result in such changes.
 2. ↑ It is well documented that there are numerous instances in the game where changes in approval likely *should* fire, but do not. This [Nexusmods page](https://www.nexusmods.com/baldursgate3/mods/17297) explains the problem and offers a solution via a mod.
-3. ↑ Companions who join the party later in the game sometimes have opportunities for large shifts in approval based on the player character's choices. For example, being kind or magnanimous with [Thaniel](https://bg3.wiki/wiki/Thaniel) after lifting the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) from the land in [Act Two](https://bg3.wiki/wiki/Act_Two) results in a gain of 20 approval with [Halsin](https://bg3.wiki/wiki/Halsin/approval) from that conversation event alone.
-4. ↑ Once maximum approval is obtained with a companion, the only ("vanilla") way to continue seeing positive approval messages for them is by first reducing their approval below maximum, such as via [Friends](https://bg3.wiki/wiki/Friends). A [mod](https://www.nexusmods.com/baldursgate3/mods/4675/) is also available.
+3. ↑ Companions who join the party later in the game sometimes have opportunities for large shifts in approval based on the player character's choices. For example, being kind or magnanimous with [Thaniel](https://bg3.wiki/wiki/Thaniel) after lifting the [Shadow Curse](../lore/shadow-curse.md) from the land in [Act Two](../quests/acts/act-two.md) results in a gain of 20 approval with [Halsin](../unsorted/halsin-approval.md) from that conversation event alone.
+4. ↑ Once maximum approval is obtained with a companion, the only ("vanilla") way to continue seeing positive approval messages for them is by first reducing their approval below maximum, such as via [Friends](../spells/level-0/friends.md). A [mod](https://www.nexusmods.com/baldursgate3/mods/4675/) is also available.

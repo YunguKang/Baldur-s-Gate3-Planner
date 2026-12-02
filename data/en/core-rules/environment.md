@@ -25,7 +25,7 @@ Many environmental mechanics overlap. A single area may simultaneously contain a
 
 > Main article: [Clouds](surfaces/clouds.md)
 
-Clouds occupy the air space above the terrain rather than replacing the ground floor. They affect creatures moving through their volume, providing concealment, applying conditions, blocking vision, or inflicting ongoing area damage. Examples include [Fog Cloud](../spells/level-1/fog-cloud.md) and [Cloudkill](https://bg3.wiki/wiki/Cloudkill).
+Clouds occupy the air space above the terrain rather than replacing the ground floor. They affect creatures moving through their volume, providing concealment, applying conditions, blocking vision, or inflicting ongoing area damage. Examples include [Fog Cloud](../spells/level-1/fog-cloud.md) and [Cloudkill](../spells/level-5/cloudkill.md).
 
 ## Darkvision
 
@@ -73,7 +73,7 @@ Traps are environmental objects that trigger harmful effects when detected chara
 
 Environmental systems frequently overlap to alter the battlefield. A single location can simultaneously feature a hazardous surface, an obscuring cloud, and difficult terrain. Furthermore, surfaces and clouds interact dynamically with elemental damage types:
 
-- *Chain Reactions:* Applying [Fire](../unsorted/fire.md) damage to a [Grease](https://bg3.wiki/wiki/Grease_(surface)) or [Oil](https://bg3.wiki/wiki/Oil) surface ignites it into [Fire](https://bg3.wiki/wiki/Fire_(surface)), while [Cold](../unsorted/cold.md) damage applied to [Water](https://bg3.wiki/wiki/Water_(surface)) freezes it into [Ice](https://bg3.wiki/wiki/Ice).
+- *Chain Reactions:* Applying [Fire](../unsorted/fire.md) damage to a [Grease](surfaces/grease-surface.md) or [Oil](https://bg3.wiki/wiki/Oil) surface ignites it into [Fire](surfaces/fire-surface.md), while [Cold](../unsorted/cold.md) damage applied to [Water](surfaces/water-surface.md) freezes it into [Ice](surfaces/ice.md).
 - *Tactical Control:* Restricting sightlines with clouds forces ranged combatants into melee range, while layering difficult terrain with hazardous surfaces prevents enemies from closing distance effectively.
 
 Using the environment effectively is crucial both before and during combat. Controlling creature movement, restricting sightlines, and managing hazards can offer tactical advantages just as valuable as dealing direct damage – if not more so.

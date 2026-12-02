@@ -57,27 +57,27 @@ Exceeding **80%** of a character's [carrying capacity](../carrying-capacity.md) 
 **[Heavily Encumbered](../../conditions/heavily-encumbered.md)**
 
 - Carrying far too much weight.
-- [Movement Speed](../resources.md) heavily reduced, and you can no longer climb or [Jump](../../features/actions/jump.md). You also have [Disadvantage](../advantage.md) on [Ability Checks](../abilities.md) and [Attack Rolls](../attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Movement Speed](../resources.md) heavily reduced, and you can no longer climb or [Jump](../../features/actions/jump.md). You also have [Disadvantage](../advantage.md) on [Ability Checks](../abilities.md) and [Attack Rolls](../attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](../saving-throws.md).
 
 ## Ways to increase
 
 The following items/entities can be consumed/used for a permanent bonus to Strength:
 
-- [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel's_Hair): +1 to any chosen ability
-- [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss): +2 to any chosen ability, up to a maximum of 24
-- [Potion of Everlasting Vigour](https://bg3.wiki/wiki/Potion_of_Everlasting_Vigour): +2 to Strength
+- [Auntie Ethel's Hair](../../items/consumables/auntie-ethels-hair.md): +1 to any chosen ability
+- [Mirror of Loss](../../meta/mirror-of-loss.md): +2 to any chosen ability, up to a maximum of 24
+- [Potion of Everlasting Vigour](../../items/consumables/potion-of-everlasting-vigour.md): +2 to Strength
 
 The following [feats](../../feats/feats.md) can increase Strength up to a *base* value of 20:
 
 - [Ability Improvement](../../feats/feats.md): +2 to one chosen ability, or +1 to two chosen abilities, up to a maximum of 20
 - [Athlete](../../feats/feats.md): +1 to either Strength or Dexterity
-- [Heavily Armoured](https://bg3.wiki/wiki/Heavily_Armoured_(feat)): +1 to Strength
-- [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master_(feat)): +1 to Strength
-- [Lightly Armoured](https://bg3.wiki/wiki/Lightly_Armoured_(feat)): +1 to either Strength or Dexterity
-- [Moderately Armoured](https://bg3.wiki/wiki/Moderately_Armoured_(feat)): +1 to either Strength or Dexterity
-- [Resilient](https://bg3.wiki/wiki/Resilient): +1 to any chosen ability
-- [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler_(feat)): +1 to either Strength or Constitution
-- [Weapon Master](https://bg3.wiki/wiki/Weapon_Master_(feat)): +1 to either Strength or Dexterity
+- [Heavily Armoured](../../feats/feats.md): +1 to Strength
+- [Heavy Armour Master](../../feats/feats.md): +1 to Strength
+- [Lightly Armoured](../../feats/feats.md): +1 to either Strength or Dexterity
+- [Moderately Armoured](../../feats/feats.md): +1 to either Strength or Dexterity
+- [Resilient](../../feats/feats.md): +1 to any chosen ability
+- [Tavern Brawler](../../feats/feats.md): +1 to either Strength or Constitution
+- [Weapon Master](../../feats/feats.md): +1 to either Strength or Dexterity
 
 ## Related items
 
@@ -85,18 +85,18 @@ The following [feats](../../feats/feats.md) can increase Strength up to a *base*
 
 The following items set the user's Strength score to the specified value. They will have no effect if the user's Strength score is higher without them:
 
-- [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength) sets Strength to 19
-- [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength) sets Strength to 27
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) sets Strength to 21
+- [Club of Hill Giant Strength](../../equipment/weapons/club-of-hill-giant-strength.md) sets Strength to 19
+- [Elixir of Cloud Giant Strength](../../items/consumables/elixir-of-cloud-giant-strength.md) sets Strength to 27
+- [Elixir of Hill Giant Strength](../../items/consumables/elixir-of-hill-giant-strength.md) sets Strength to 21
 - [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) sets Strength to 23
-- [Handmaiden's Mace](https://bg3.wiki/wiki/Handmaiden's_Mace) sets Strength to 18
+- [Handmaiden's Mace](../../equipment/weapons/handmaidens-mace.md) sets Strength to 18
 
 The following items increase Strength while equipped, or until the effect wears off.
 
 - [Broken Promises](https://bg3.wiki/wiki/Broken_Promises) increases Strength by +2 until long rest, and then permanently reduces it by -1
-- [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask) increases Strength by +1 per nearby creature also wearing a mask
-- [Harmonium Halberd](https://bg3.wiki/wiki/Harmonium_Halberd) increases Strength by +2 *(up to 23)*
-- [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth) increases Strength by +2 *(up to 20)*
+- [Devilfoil Mask](../../equipment/headwear/devilfoil-mask.md) increases Strength by +1 per nearby creature also wearing a mask
+- [Harmonium Halberd](../../equipment/weapons/harmonium-halberd.md) increases Strength by +2 *(up to 23)*
+- [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md) increases Strength by +2 *(up to 20)*
 
 ### Affecting saving throws
 
@@ -104,10 +104,10 @@ The following items grant a +1 bonus to Strength saving throws:
 
 - [Blackguard's Gauntlets](https://bg3.wiki/wiki/Blackguard's_Gauntlets)
 - [Cerebral Citadel Gloves](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves)
-- [Craterflesh Gloves](https://bg3.wiki/wiki/Craterflesh_Gloves)
+- [Craterflesh Gloves](../../equipment/handwear/craterflesh-gloves.md)
 - [Dark Justiciar Gauntlets (Uncommon)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))
 - [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
-- [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail)
+- [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md)
 - [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
 - [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
 - [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage's_Power)
@@ -115,52 +115,52 @@ The following items grant a +1 bonus to Strength saving throws:
 - [Gloves of Succour](https://bg3.wiki/wiki/Gloves_of_Succour)
 - [Gloves of the Growling Underdog](https://bg3.wiki/wiki/Gloves_of_the_Growling_Underdog)
 - [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride)
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves)
+- [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md)
 - [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers)
 - [Legacy of the Masters](https://bg3.wiki/wiki/Legacy_of_the_Masters)
 - [Luminous Gloves](https://bg3.wiki/wiki/Luminous_Gloves)
 - [Metallic Gloves](https://bg3.wiki/wiki/Metallic_Gloves)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Ring Mail Armour +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1)
-- [Ring Mail Armour +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2)
-- [Splint Armour +2](https://bg3.wiki/wiki/Splint_Armour_%2B2)
+- [Ring Mail Armour](../../equipment/armour/ring-mail-armour.md)
+- [Ring Mail Armour +1](../../equipment/armour/ring-mail-armour-plus-1.md)
+- [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md)
+- [Splint Armour +2](../../equipment/armour/splint-armour-plus-2.md)
 - [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands)
 - [Unwanted Masterwork Gauntlets](https://bg3.wiki/wiki/Unwanted_Masterwork_Gauntlets)
 
 ### Affecting ability checks
 
-The following items grant the passive feature [Body Aid](https://bg3.wiki/wiki/Body_Aid), which grants a +1 bonus to Strength ability checks and saving throws:
+The following items grant the passive feature [Body Aid](../../features/passive/body-aid.md), which grants a +1 bonus to Strength ability checks and saving throws:
 
-- [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail)
-- [Ring Mail Armour +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1)
-- [Ring Mail Armour +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2)
-- [Splint Armour +2](https://bg3.wiki/wiki/Splint_Armour_%2B2)
+- [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md)
+- [Ring Mail Armour +1](../../equipment/armour/ring-mail-armour-plus-1.md)
+- [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md)
+- [Splint Armour +2](../../equipment/armour/splint-armour-plus-2.md)
 
 The following items grant [Advantage](../advantage.md) on Strength ability checks:
 
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone)
+- [Resonance Stone](../../unsorted/resonance-stone.md)
 
 ### Benefiting from Strength
 
-- [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran's_Giantslayer) on a hit, double the damage from your Strength modifier
-- [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow) deals additional damage equal to your Strength modifier
+- [Balduran's Giantslayer](../../equipment/weapons/baldurans-giantslayer.md) on a hit, double the damage from your Strength modifier
+- [Titanstring Bow](../../equipment/weapons/titanstring-bow.md) deals additional damage equal to your Strength modifier
 
 ## Related conditions
 
 The following conditions affect a character's Strength score:
 
 - [Ability Drain: Strength](https://bg3.wiki/wiki/Ability_Drain:_Strength) -1 per stack, down to 1
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_1)) (stage 1) -5
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_2)) (stage 2) -6
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_3)) (stage 3) -7
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_4)) (stage 4) -8
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_5)) (stage 5) -9
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_1)) (stage 1) -2
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_2)) (stage 2) -4
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_3)) (stage 3) -6
-- [Cheater's Folly](https://bg3.wiki/wiki/Cheater's_Folly) between -1 and -4
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-1.md) (stage 1) -5
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-2.md) (stage 2) -6
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-3.md) (stage 3) -7
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-4.md) (stage 4) -8
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-5.md) (stage 5) -9
+- [At Death's Door](../../conditions/at-deaths-door-stage-1.md) (stage 1) -2
+- [At Death's Door](../../conditions/at-deaths-door-stage-2.md) (stage 2) -4
+- [At Death's Door](../../conditions/at-deaths-door-stage-3.md) (stage 3) -6
+- [Cheater's Folly](../../conditions/cheaters-folly.md) between -1 and -4
 - [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape)) +2
-- [Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism) -4
-- [Spirit of the Land](https://bg3.wiki/wiki/Spirit_of_the_Land) +1
+- [Ptarian Pacifism](../../conditions/ptarian-pacifism.md) -4
+- [Spirit of the Land](../../conditions/spirit-of-the-land.md) +1
 - [Strength Drain](https://bg3.wiki/wiki/Strength_Drain_(condition)) -4
 - [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Strength)) -2

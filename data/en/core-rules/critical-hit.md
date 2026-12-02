@@ -21,9 +21,9 @@ While initially a stochastic game mechanic, a number of features, abilities, and
 
 ## Mechanics
 
-Any ability which uses an attack roll, including spell attacks, is capable of landing a critical hit. Any dice that are rolled for damage, including additional dice such as those from [smites](https://bg3.wiki/wiki/Divine_Smite) or [combat manoeuvres](../classes/subclasses/battle-master.md), are rolled twice. Abilities with multiple attack rolls like [Slashing Flourish](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged)) or [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) can have multiple critical hits, with each attack rolling independently of the other.
+Any ability which uses an attack roll, including spell attacks, is capable of landing a critical hit. Any dice that are rolled for damage, including additional dice such as those from [smites](../features/actions/divine-smite.md) or [combat manoeuvres](../classes/subclasses/battle-master.md), are rolled twice. Abilities with multiple attack rolls like [Slashing Flourish](../features/actions/slashing-flourish-ranged.md) or [Scorching Ray](../spells/level-2/scorching-ray.md) can have multiple critical hits, with each attack rolling independently of the other.
 
-Flat modifiers and bonuses to damage – including one's relevant [ability score modifier](abilities.md) and [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) – are not doubled. Attacks that deal a flat amount of damage rather than a die roll, such as [Familiars](../spells/level-1/find-familiar.md), can roll critical hits but do not deal extra damage on doing so.
+Flat modifiers and bonuses to damage – including one's relevant [ability score modifier](abilities.md) and [proficiency bonus](proficiency.md) – are not doubled. Attacks that deal a flat amount of damage rather than a die roll, such as [Familiars](../spells/level-1/find-familiar.md), can roll critical hits but do not deal extra damage on doing so.
 
 ## Reducing critical threshold
 
@@ -33,50 +33,50 @@ Some feats, passive features, and items reduce the critical hit threshold by 1, 
 
 #### Weapons
 
-- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) → [Improved Critical](https://bg3.wiki/wiki/Improved_Critical)
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist's_Prerogative) → [Elegant Duellist](https://bg3.wiki/wiki/Elegant_Duellist) *(while off-hand is empty)*
-- [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King) → [Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger)
-- [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot) → [Improved Critical](https://bg3.wiki/wiki/Improved_Critical)[1]
-- [Unseen Menace](https://bg3.wiki/wiki/Unseen_Menace) *(while the weapon is [invisible](https://bg3.wiki/wiki/Invisible_Weapon_(condition)))*
+- [Bloodthirst](../equipment/weapons/bloodthirst.md) → [Improved Critical](../features/passive/improved-critical.md)
+- [Duellist's Prerogative](../equipment/weapons/duellists-prerogative.md) → [Elegant Duellist](../features/passive/elegant-duellist.md) *(while off-hand is empty)*
+- [Knife of the Undermountain King](../equipment/weapons/knife-of-the-undermountain-king.md) → [Organ Rearranger](../features/passive/organ-rearranger.md)
+- [The Dead Shot](../equipment/weapons/the-dead-shot.md) → [Improved Critical](../features/passive/improved-critical.md)[1]
+- [Unseen Menace](../equipment/weapons/unseen-menace.md) *(while the weapon is [invisible](../conditions/invisible-weapon-condition.md))*
 
 #### Cloaks
 
-- [Shade-Slayer Cloak](https://bg3.wiki/wiki/Shade-Slayer_Cloak) → [Stealthy Critical](https://bg3.wiki/wiki/Stealthy_Critical) *(while [Hiding](../features/actions/hide.md))*
+- [Shade-Slayer Cloak](../equipment/cloaks/shade-slayer-cloak.md) → [Stealthy Critical](../features/passive/stealthy-critical.md) *(while [Hiding](../features/actions/hide.md))*
 
 #### Armour and headgear
 
-- [Covert Cowl](https://bg3.wiki/wiki/Covert_Cowl) → [Covert Critical](https://bg3.wiki/wiki/Covert_Critical) *(while [Obscured](https://bg3.wiki/wiki/Obscured))*
-- [Dark Justiciar Helmet](https://bg3.wiki/wiki/Dark_Justiciar_Helmet) → [Covert Critical](https://bg3.wiki/wiki/Covert_Critical) *(while [Obscured](https://bg3.wiki/wiki/Obscured))*
-- [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) → [Deathbringer's Sight](https://bg3.wiki/wiki/Deathbringer's_Sight)
+- [Covert Cowl](../equipment/headwear/covert-cowl.md) → [Covert Critical](../features/passive/covert-critical.md) *(while [Obscured](obscurity.md))*
+- [Dark Justiciar Helmet](../equipment/headwear/dark-justiciar-helmet.md) → [Covert Critical](../features/passive/covert-critical.md) *(while [Obscured](obscurity.md))*
+- [Sarevok's Horned Helmet](../equipment/headwear/sarevoks-horned-helmet.md) → [Deathbringer's Sight](../features/passive/deathbringers-sight.md)
 
 ### Conditions
 
-- [A Most Bloody Inheritance](https://bg3.wiki/wiki/A_Most_Bloody_Inheritance) - Critical threshold reduced by 2, available only to the [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) origin.
+- [A Most Bloody Inheritance](../conditions/a-most-bloody-inheritance.md) - Critical threshold reduced by 2, available only to the [The Dark Urge](../creatures/the-dark-urge-origin.md) origin.
 
 ### Consumables
 
-- [Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness) - Reduces the number needed to roll a [Critical Hit](critical-hit.md) by 1.
+- [Elixir of Viciousness](../items/consumables/elixir-of-viciousness.md) - Reduces the number needed to roll a [Critical Hit](critical-hit.md) by 1.
 
 ### Class features
 
-- [Improved Critical Hit](https://bg3.wiki/wiki/Improved_Critical_Hit) - Level 3 passive for the [Champion](https://bg3.wiki/wiki/Champion) [Fighter](../classes/fighter.md) subclass.
-- [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse_(condition)) - Reduces critical threshold by 1; this can be applied through two [Hexblade](https://bg3.wiki/wiki/Hexblade) level 1 features:
-  - [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse) - Directly apply [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse_(condition)) for 10 turns with a [Bonus Action](resources.md) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-  - [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon) - 20% chance to apply [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade's_Curse_(condition)) for 10 turns when landing an attack with a [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon).
+- [Improved Critical Hit](../features/passive/improved-critical-hit.md) - Level 3 passive for the [Champion](../classes/subclasses/champion.md) [Fighter](../classes/fighter.md) subclass.
+- [Hexblade's Curse](../conditions/hexblades-curse-condition.md) - Reduces critical threshold by 1; this can be applied through two [Hexblade](../classes/subclasses/the-hexblade.md) level 1 features:
+  - [Hexblade's Curse](../features/actions/hexblades-curse.md) - Directly apply [Hexblade's Curse](../conditions/hexblades-curse-condition.md) for 10 turns with a [Bonus Action](resources.md) (Recharge: [Short rest](resting.md))
+  - [Bind Hexed Weapon](../features/actions/bind-hexed-weapon.md) - 20% chance to apply [Hexblade's Curse](../conditions/hexblades-curse-condition.md) for 10 turns when landing an attack with a [Hexed Weapon](../conditions/hexed-weapon.md).
 
 ### Feats
 
-- [Spell Sniper](https://bg3.wiki/wiki/Spell_Sniper) - Spell attacks only.
+- [Spell Sniper](../features/passive/spell-sniper.md) - Spell attacks only.
 
 ### Illithid Powers
 
-- [Fierce Perilous Stakes](https://bg3.wiki/wiki/Fierce_Perilous_Stakes) - Target's critical threshold is reduced by 5, but this also makes the caster vulnerable to all damage. Multiple applications of this feature stack.
+- [Fierce Perilous Stakes](../features/illithid-powers/fierce-perilous-stakes.md) - Target's critical threshold is reduced by 5, but this also makes the caster vulnerable to all damage. Multiple applications of this feature stack.
 
 ## Maximising critical hit value
 
 ### Increasing likelihood of critical hits
 
-Any effect that triggers a re-roll of an attack die increases the likelihood of landing a critical hit. Attacking with [Advantage](advantage.md) almost doubles the likelihood of rolling a critical.[2] Features that allow for situational rerolls, like [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck), similarly increase the odds. Reducing the critical threshold increases chances of scoring a critical hit accordingly; taking into account advantage and multiple attacks, the odds of hitting at least one critical with a character in one round of combat are as follows:[3]
+Any effect that triggers a re-roll of an attack die increases the likelihood of landing a critical hit. Attacking with [Advantage](advantage.md) almost doubles the likelihood of rolling a critical.[2] Features that allow for situational rerolls, like [Halfling Luck](../features/passive/halfling-luck.md), similarly increase the odds. Reducing the critical threshold increases chances of scoring a critical hit accordingly; taking into account advantage and multiple attacks, the odds of hitting at least one critical with a character in one round of combat are as follows:[3]
 
 | Critical Hit Threshold | Chance without Advantage | Chance with Advantage | Two attacks with advantage | Three attacks with advantage |
 |---|---|---|---|---|
@@ -94,62 +94,62 @@ On the other side of things, some effects add an additional value to critical hi
 
 #### Passives
 
-- [Brutal Critical](https://bg3.wiki/wiki/Brutal_Critical) and [Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks) add an extra damage die to the damage of the attack, i.e. an attack dealing 1d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) will critically deal 2d10 + 1d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning). Additional damage dice, like those from battle manoeuvres, are not subject to this additive bonus, with the exception of [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
+- [Brutal Critical](../features/passive/brutal-critical.md) and [Savage Attacks](../features/passive/savage-attacks.md) add an extra damage die to the damage of the attack, i.e. an attack dealing 1d10 [Bludgeoning](damage-types/bludgeoning.md) will critically deal 2d10 + 1d10 [Bludgeoning](damage-types/bludgeoning.md). Additional damage dice, like those from battle manoeuvres, are not subject to this additive bonus, with the exception of [Divine Smite](../features/actions/divine-smite.md).
 - [Great Weapon Fighting](../features/passive/great-weapon-fighting.md) rerolls damage die for two-handed melee weapons, when rolling a 1 or 2.
-- [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack) enables an attack using a bonus action, after a critical hit.
-- [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) possibly frightens enemies on critical hit.
-- [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker) rerolls all damage die twice.
+- [Great Weapon Master: Bonus Attack](../features/passive/great-weapon-master-bonus-attack.md) enables an attack using a bonus action, after a critical hit.
+- [Mortal Reminder](../features/passive/mortal-reminder.md) possibly frightens enemies on critical hit.
+- [Savage Attacker](../features/passive/savage-attacker.md) rerolls all damage die twice.
 
 #### Actions and spells
 
-- [Paralysing Critical](https://bg3.wiki/wiki/Paralysing_Critical) paralyzes a target on critical hit, once per long rest.
+- [Paralysing Critical](../features/passive/paralysing-critical.md) paralyzes a target on critical hit, once per long rest.
 
 #### Equipment
 
-- [Blightbringer](https://bg3.wiki/wiki/Blightbringer) inflicts [Slowed](https://bg3.wiki/wiki/Slowed) on critical hit.
-- [Clown Hammer](https://bg3.wiki/wiki/Clown_Hammer) inflicts [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter) on both target and user on critical hit.
-- [Craterflesh Gloves](https://bg3.wiki/wiki/Craterflesh_Gloves) adds 1d6 [Force](https://bg3.wiki/wiki/Force) to critical hits, itself doubled as it is adding an additional damage die.
-- [Dolor Amarus](https://bg3.wiki/wiki/Dolor_Amarus) adds a flat damage boost of 7 to critical hits.
-- [Intransigent Warhammer](https://bg3.wiki/wiki/Intransigent_Warhammer) knocks creatures prone in a radius on critical hit.
-- [Spellthief](https://bg3.wiki/wiki/Spellthief) restores a level 1 spell slot on critical hit.
-- [Sword of Life Stealing](https://bg3.wiki/wiki/Sword_of_Life_Stealing) adds a flat damage boost to critical hits and adds [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
-- [Vicious Battleaxe](https://bg3.wiki/wiki/Vicious_Battleaxe) adds a flat damage boost of 7 to critical hits.
-- [Vicious Shortbow](https://bg3.wiki/wiki/Vicious_Shortbow) adds a flat damage boost of 7 to critical hits.
+- [Blightbringer](../equipment/weapons/blightbringer.md) inflicts [Slowed](../conditions/slowed.md) on critical hit.
+- [Clown Hammer](../equipment/weapons/clown-hammer.md) inflicts [Hideous Laughter](../conditions/hideous-laughter.md) on both target and user on critical hit.
+- [Craterflesh Gloves](../equipment/handwear/craterflesh-gloves.md) adds 1d6 [Force](damage-types/force.md) to critical hits, itself doubled as it is adding an additional damage die.
+- [Dolor Amarus](../equipment/weapons/dolor-amarus.md) adds a flat damage boost of 7 to critical hits.
+- [Intransigent Warhammer](../equipment/weapons/intransigent-warhammer.md) knocks creatures prone in a radius on critical hit.
+- [Spellthief](../equipment/weapons/spellthief.md) restores a level 1 spell slot on critical hit.
+- [Sword of Life Stealing](../equipment/weapons/sword-of-life-stealing.md) adds a flat damage boost to critical hits and adds [temporary hit points](hit-points.md).
+- [Vicious Battleaxe](../equipment/weapons/vicious-battleaxe.md) adds a flat damage boost of 7 to critical hits.
+- [Vicious Shortbow](../equipment/weapons/vicious-shortbow.md) adds a flat damage boost of 7 to critical hits.
 
 ### Guaranteed critical hits
 
 There are also several ways to guarantee a critical hit.
 
-- [Assassinate: Ambush](https://bg3.wiki/wiki/Assassinate:_Ambush) against [Surprised](../conditions/surprised.md) creatures
-- [Exposing Bite](https://bg3.wiki/wiki/Exposing_Bite_(condition)), on the next attack made from within melee range
-- [Killer's Sweetheart](https://bg3.wiki/wiki/Killer's_Sweetheart) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) after killing a creature
-- [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- [Assassinate: Ambush](../features/passive/assassinate-ambush.md) against [Surprised](../conditions/surprised.md) creatures
+- [Exposing Bite](../conditions/exposing-bite-condition.md), on the next attack made from within melee range
+- [Killer's Sweetheart](../equipment/rings/killers-sweetheart.md) once per [Long Rest](resting.md) after killing a creature
+- [Luck of the Far Realms](../features/illithid-powers/luck-of-the-far-realms.md) once per [Long Rest](resting.md)
 - Melee-range attacks against [Paralysed](../conditions/paralysed.md) or [Sleeping](../conditions/sleeping.md) targets
-  - [Clench of the North Wind](https://bg3.wiki/wiki/Clench_of_the_North_Wind)
-  - [Hold Monster](https://bg3.wiki/wiki/Hold_Monster)
-  - [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-- [Scarlet Saturation](https://bg3.wiki/wiki/Scarlet_Saturation) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) after consuming the +3 bonus from [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3))
-- [Wild Magic: Enchant Weapons](https://bg3.wiki/wiki/Wild_Magic:_Enchant_Weapons)
+  - [Clench of the North Wind](../features/actions/clench-of-the-north-wind.md)
+  - [Hold Monster](../spells/level-5/hold-monster.md)
+  - [Hold Person](../spells/level-2/hold-person.md)
+- [Scarlet Saturation](../features/actions/scarlet-saturation.md) once per [Long Rest](resting.md) after consuming the +3 bonus from [Scarlet Remittance](../conditions/scarlet-remittance-plus-3.md)
+- [Wild Magic: Enchant Weapons](../features/actions/wild-magic-enchant-weapons.md)
 
 ## Negating critical hits
 
 Some equipment prevent attackers from landing critical hits when worn. In these instances, when [a natural 20 is rolled](dice-rolls.md) against the wearer, instead of automatically landing, the roll is simply treated as a 20. All [attack roll](attacks.md) modifiers are applied, and the roll is compared against the wearer's [armour class](armour-class.md) as with any other attack roll. Therefore, while wearing equipment that prevents critical hits, a high enough armour class makes it possible to *always be missed* by attack rolls, even if a natural 20 is rolled.
 
-Guaranteed critical hits are also affected by these equipment items.[*verify*] Conditions such as [Sleeping](../conditions/sleeping.md) and [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition)), which would normally provide a critical hit on any attack roll, will no longer do so. However, [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms) still allows for a critical hit if the attack lands.
+Guaranteed critical hits are also affected by these equipment items.[*verify*] Conditions such as [Sleeping](../conditions/sleeping.md) and [Hold Person](../conditions/hold-person-condition.md), which would normally provide a critical hit on any attack roll, will no longer do so. However, [Luck of the Far Realms](../features/illithid-powers/luck-of-the-far-realms.md) still allows for a critical hit if the attack lands.
 
 ### Equipment
 
 #### Armour and headgear
 
-- [Adamantine Scale Mail](https://bg3.wiki/wiki/Adamantine_Scale_Mail)
-- [Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour)
-- [Grymskull Helm](https://bg3.wiki/wiki/Grymskull_Helm)
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet)
-- [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran)
+- [Adamantine Scale Mail](../equipment/armour/adamantine-scale-mail.md)
+- [Adamantine Splint Armour](../equipment/armour/adamantine-splint-armour.md)
+- [Grymskull Helm](../equipment/headwear/grymskull-helm.md)
+- [Helldusk Helmet](../equipment/headwear/helldusk-helmet.md)
+- [Helm of Balduran](../equipment/headwear/helm-of-balduran.md)
 
 #### Shields
 
-- [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)
+- [Adamantine Shield](../equipment/shields/adamantine-shield.md)
 
 ## See also
 
@@ -158,10 +158,10 @@ Guaranteed critical hits are also affected by these equipment items.[*verify*] C
 ## Notes
 
 - Enemy critical hits can be disabled with a [Custom Difficulty](difficulty.md) setting.
-- Enemy critical hits are always disabled while on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) (regardless of difficulty settings).
+- Enemy critical hits are always disabled while on the [Nautiloid](../locations/nautiloid.md) (regardless of difficulty settings).
 
 ## Footnotes and references
 
-1. ↑ Both [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot) and [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) grant the same passive, but are still able to stack.
+1. ↑ Both [The Dead Shot](../equipment/weapons/the-dead-shot.md) and [Bloodthirst](../equipment/weapons/bloodthirst.md) grant the same passive, but are still able to stack.
 2. ↑ [https://statmodeling.stat.columbia.edu/2014/07/12/dnd-5e-advantage-disadvantage-probability/](https://statmodeling.stat.columbia.edu/2014/07/12/dnd-5e-advantage-disadvantage-probability/)
 3. ↑ [Guide:Book's Guide to Crits](https://bg3.wiki/wiki/Guide:Book's_Guide_to_Crits)

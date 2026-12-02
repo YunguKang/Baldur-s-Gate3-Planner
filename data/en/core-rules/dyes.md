@@ -14,7 +14,7 @@ wiki_categories:
 
 # Dyes
 
-**Dyes** are [Consumables](../items/consumables/consumables.md) that can [combined](https://bg3.wiki/wiki/Combining) with various [Equipment](../equipment/equipment.md) and [Clothing](../equipment/armour/clothing.md) items in the game to change their base colour to that of the dye in question. The full list of dyes can be found below.
+**Dyes** are [Consumables](../items/consumables/consumables.md) that can [combined](combining.md) with various [Equipment](../equipment/equipment.md) and [Clothing](../equipment/armour/clothing.md) items in the game to change their base colour to that of the dye in question. The full list of dyes can be found below.
 
 ## Dyeing
 

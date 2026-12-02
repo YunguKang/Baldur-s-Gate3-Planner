@@ -14,35 +14,35 @@ wiki_categories:
 
 # Grease (surface)
 
-> See also: [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle) and [Grease](https://bg3.wiki/wiki/Grease)
+> See also: [Grease Bottle](../../items/consumables/grease-bottle.md) and [Grease](../../spells/level-1/grease.md)
 
-**Grease** is a [surface](https://bg3.wiki/wiki/Surface). This flammable [surface](https://bg3.wiki/wiki/Surface) threatens to knock characters [Prone](https://bg3.wiki/wiki/Prone) as they pass over.
+**Grease** is a [surface](surfaces.md). This flammable [surface](surfaces.md) threatens to knock characters [Prone](../../conditions/prone.md) as they pass over.
 
 ## Description
 
-Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Flammable.
+Difficult terrain - [movement speed](../resources.md) is halved and creatures may fall Prone. Flammable.
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 12)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../resources.md), [Bonus Actions](../resources.md), or [Reactions](../resources.md), and has [Disadvantage](../advantage.md) on [Strength](../abilities/strength.md) and [Dexterity](../abilities/dexterity.md) [Saving Throws](../saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](../../conditions/difficult-terrain.md)**
 
 Duration: Whilst on surface
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../resources.md) halved
 
 ## Creation
 
@@ -50,11 +50,11 @@ This area can be created by the following:
 
 ### Items
 
-- [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle)
+- [Grease Bottle](../../items/consumables/grease-bottle.md)
 
 ### Spells and actions
 
-- [Grease](https://bg3.wiki/wiki/Grease)
+- [Grease](../../spells/level-1/grease.md)
 - [Ochre Sputum (grease)](https://bg3.wiki/wiki/Ochre_Sputum_(grease))
 
 ### Other
@@ -63,9 +63,9 @@ This area can be created by the following:
 
 ## Interactions
 
-- Ignited in a small explosion when exposed to a fire source, leaving behind a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface.
+- Ignited in a small explosion when exposed to a fire source, leaving behind a [Fire](fire-surface.md) surface.
 
 ## Notes
 
-- Throwing a character onto this surface does not cause them to make the Dexterity saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](https://bg3.wiki/wiki/Prone) is applied before the Dexterity saving throw.
-- Created by the movement trails or abilities of [Grease Elementals](https://bg3.wiki/wiki/Grease_Elemental), [Grease Mephits](https://bg3.wiki/wiki/Grease_Mephit), and [Greaseballs](https://bg3.wiki/wiki/Greaseball).
+- Throwing a character onto this surface does not cause them to make the Dexterity saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](../../conditions/prone.md) is applied before the Dexterity saving throw.
+- Created by the movement trails or abilities of [Grease Elementals](../../creatures/grease-elemental.md), [Grease Mephits](../../creatures/grease-mephit.md), and [Greaseballs](../../creatures/greaseball.md).

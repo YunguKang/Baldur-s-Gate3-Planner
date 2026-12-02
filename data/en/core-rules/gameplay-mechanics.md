@@ -88,13 +88,13 @@ Additional modifiers can be applied, which are either bonuses which add to the r
 
 > Main article: [Advantage](advantage.md)
 
-[Advantage](advantage.md) and [Disadvantage](advantage.md) only apply to d20 rolls for [Attack Rolls](attacks.md), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Ability Checks](abilities.md). The die is rolled twice and the higher or lower number is applied respectively. This mechanic does not apply to [Damage Rolls](damage.md).
+[Advantage](advantage.md) and [Disadvantage](advantage.md) only apply to d20 rolls for [Attack Rolls](attacks.md), [Saving Throws](saving-throws.md), and [Ability Checks](abilities.md). The die is rolled twice and the higher or lower number is applied respectively. This mechanic does not apply to [Damage Rolls](damage.md).
 
 ### Attacks
 
 > Main article: [Attacks](attacks.md)
 
-Attacks are attempts by a [creature](creatures.md) at hitting a target, usually with a [weapon](https://bg3.wiki/wiki/Weapon) or a [spell](../spells/spells.md). The outcome of an attempted attack is determined by making an *attack roll* against the target's [AC](armour-class.md). If successful, the attack may deal [damage](damage.md) and / or inflict a [condition](conditions.md).
+Attacks are attempts by a [creature](creatures.md) at hitting a target, usually with a [weapon](../equipment/weapons/weapons.md) or a [spell](../spells/spells.md). The outcome of an attempted attack is determined by making an *attack roll* against the target's [AC](armour-class.md). If successful, the attack may deal [damage](damage.md) and / or inflict a [condition](conditions.md).
 
 **Result = d20 + Ability score modifier + Proficiency bonus**
 
@@ -114,7 +114,7 @@ Non-player characters are characters not controlled by the player. They have pre
 
 > Main article: [Character creation](../character-creation/character-creation.md)
 
-When starting the game, the player is prompted to create their own character. The character can be fully customized or be choosen from the [Origin](https://bg3.wiki/wiki/Origin) characters.
+When starting the game, the player is prompted to create their own character. The character can be fully customized or be choosen from the [Origin](../character-creation/origins.md) characters.
 
 ### Classes
 
@@ -122,7 +122,7 @@ When starting the game, the player is prompted to create their own character. Th
 
 A character's class in Baldur's Gate 3 is one of their primary defining features. Each class represents a different calling, and each offers a number of unique abilities, powers, and skills that influence how that character interacts with the world.
 
-Player characters and all companions also have a [background](../backgrounds/backgrounds.md), [race](https://bg3.wiki/wiki/Race) and can use [equipment](../equipment/equipment.md). Having levels in a class allows access to *class features*, which are the features that set classes apart from each other.
+Player characters and all companions also have a [background](../backgrounds/backgrounds.md), [race](../races/races.md) and can use [equipment](../equipment/equipment.md). Having levels in a class allows access to *class features*, which are the features that set classes apart from each other.
 
 The [Character level](character-level.md) can be increased by gaining [Experience](experience.md), characters start at 0 experience and can gain up to 100,000 experience, which is the experience required to reach level 12.
 
@@ -130,7 +130,7 @@ Classes may also grant access to [spells](../spells/spells.md) and [feats](../fe
 
 ### Spellcasting
 
-> Main article: [Spellcasting](https://bg3.wiki/wiki/Spellcasting)
+> Main article: [Spellcasting](../spells/spells.md)
 
 While all classes are capable of casting spells, some classes are proficient in spellcasting, and automatically learn spells. These classes may cast these learned spells using *spell slots*.
 
@@ -156,7 +156,7 @@ Hit points (or HP), given in numbers, represent a creature's life force, or an o
 
 > Main article: [Armour Class](armour-class.md)
 
-Armour Class (AC) is a measurement of how difficult a creature is to be hit by an attack. AC can be increased by equipping [armour](../equipment/armour/armour.md) and [shields](https://bg3.wiki/wiki/Shields), by selecting certain [feats](../feats/feats.md) when leveling up, or utilizing certain [spells](../spells/spells.md).
+Armour Class (AC) is a measurement of how difficult a creature is to be hit by an attack. AC can be increased by equipping [armour](../equipment/armour/armour.md) and [shields](../equipment/other/shields-equipment.md), by selecting certain [feats](../feats/feats.md) when leveling up, or utilizing certain [spells](../spells/spells.md).
 
 #### Size
 
@@ -166,9 +166,9 @@ A [creature's](creatures.md) size indicates how large it is, roughly communicati
 
 #### Speed
 
-> Main article: [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)
+> Main article: [Movement Speed](resources.md)
 
-Movement speed determines how far a creature can move on its turn, on a 1:1 ratio. A creature's [race](https://bg3.wiki/wiki/Race) determines whether their default movement speed is *slow*, *normal* or *fast*:
+Movement speed determines how far a creature can move on its turn, on a 1:1 ratio. A creature's [race](../races/races.md) determines whether their default movement speed is *slow*, *normal* or *fast*:
 
 - Slow: 7.5 m (25 ft)
 - Normal: 9 m (30 ft)
@@ -186,7 +186,7 @@ This applies to both player characters and NPCs. Resistances represent a creatur
 
 > Main article: [Conditions](conditions.md)
 
-Conditions are changes in a character's status, both beneficial and harmful. They can be inflicted by certain [Spells](../spells/spells.md), class features, [surfaces](https://bg3.wiki/wiki/Surface) and other environmental hazards. Many conditions are temporary, and some can also be removed with the right spell or potion.
+Conditions are changes in a character's status, both beneficial and harmful. They can be inflicted by certain [Spells](../spells/spells.md), class features, [surfaces](surfaces/surfaces.md) and other environmental hazards. Many conditions are temporary, and some can also be removed with the right spell or potion.
 
 ## Equipment
 

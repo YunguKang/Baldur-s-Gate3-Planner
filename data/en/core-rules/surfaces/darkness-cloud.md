@@ -22,16 +22,16 @@ A shroud of magical darkness that Heavily Obscures and Blinds creatures within. 
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: Whilst on surface
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../advantage.md) on [Attack Rolls](../attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../advantage.md).
 
 ## Creation
 
@@ -43,10 +43,10 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Darkness](https://bg3.wiki/wiki/Darkness)
+- [Darkness](../../spells/level-2/darkness.md)
 - [Darkness Cloak](https://bg3.wiki/wiki/Darkness_Cloak)
-- [Edge of Darkness](https://bg3.wiki/wiki/Edge_of_Darkness)
+- [Edge of Darkness](../../features/actions/edge-of-darkness.md)
 - [Fly (Dire Raven Companion)](https://bg3.wiki/wiki/Fly_(Dire_Raven_Companion))
 - [Inkblot](https://bg3.wiki/wiki/Inkblot)
 - [Sanctuary of Loss](https://bg3.wiki/wiki/Sanctuary_of_Loss)
-- [Shar's Darkness](https://bg3.wiki/wiki/Shar%27s_Darkness)
+- [Shar's Darkness](../../spells/level-2/shars-darkness.md)

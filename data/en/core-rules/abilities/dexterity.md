@@ -41,17 +41,17 @@ Dexterity affects your [Acrobatics](../skills/acrobatics.md), [Sleight of Hand](
 
 The following items/entities can be consumed/used for a permanent bonus to Dexterity:
 
-- [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel's_Hair): +1 to any chosen ability
-- [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss): +2 to any chosen ability, up to a maximum of 24
+- [Auntie Ethel's Hair](../../items/consumables/auntie-ethels-hair.md): +1 to any chosen ability
+- [Mirror of Loss](../../meta/mirror-of-loss.md): +2 to any chosen ability, up to a maximum of 24
 
 The following [feats](../../feats/feats.md) can increase Dexterity up to a *base* value of 20:
 
 - [Ability Improvement](../../feats/feats.md): +2 to one chosen ability, or +1 to two chosen abilities, up to a maximum of 20
 - [Athlete](../../feats/feats.md): +1 to either Strength or Dexterity
-- [Lightly Armoured](https://bg3.wiki/wiki/Lightly_Armoured_(feat)) +1 to either Strength or Dexterity
-- [Moderately Armoured](https://bg3.wiki/wiki/Moderately_Armoured_(feat)) +1 to either Strength or Dexterity
-- [Resilient](https://bg3.wiki/wiki/Resilient): +1 to any chosen ability
-- [Weapon Master](https://bg3.wiki/wiki/Weapon_Master_(feat)) +1 to either Strength or Dexterity
+- [Lightly Armoured](../../feats/feats.md) +1 to either Strength or Dexterity
+- [Moderately Armoured](../../feats/feats.md) +1 to either Strength or Dexterity
+- [Resilient](../../feats/feats.md): +1 to any chosen ability
+- [Weapon Master](../../feats/feats.md) +1 to either Strength or Dexterity
 
 ## Related items
 
@@ -59,70 +59,70 @@ The following [feats](../../feats/feats.md) can increase Dexterity up to a *base
 
 The following item sets the user's Dexterity score to the specified value. It will have no effect if the user's Dexterity score is higher without it:
 
-- [Gloves of Dexterity](https://bg3.wiki/wiki/Gloves_of_Dexterity) sets Dexterity to 18
+- [Gloves of Dexterity](../../equipment/handwear/gloves-of-dexterity.md) sets Dexterity to 18
 
 The following items increase Dexterity while equipped:
 
 - [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) increase Dexterity by +2 for [gnomes](../../races/gnome.md), and +1 for [halflings](../../races/halfling.md) and [dwarves](../../races/dwarf.md).
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth) increases Dexterity by +2 *(up to 20)* and grants advantage on Dexterity checks.
+- [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md) increases Dexterity by +2 *(up to 20)* and grants advantage on Dexterity checks.
 
 ### Affecting saving throws
 
 The following items add a +1 to Dexterity saving throws:
 
-- [Boots of Persistence](https://bg3.wiki/wiki/Boots_of_Persistence)
-- [Boots of Psionic Movement](https://bg3.wiki/wiki/Boots_of_Psionic_Movement)
-- [Breastplate +2](https://bg3.wiki/wiki/Breastplate_%2B2)
-- [Chain Shirt +2](https://bg3.wiki/wiki/Chain_Shirt_%2B2)
-- [Covert Cowl](https://bg3.wiki/wiki/Covert_Cowl)
-- [Frayed Drow Hood](https://bg3.wiki/wiki/Frayed_Drow_Hood)
-- [Hedge Wanderer Armour](https://bg3.wiki/wiki/Hedge_Wanderer_Armour)
-- [Helmet of Grit](https://bg3.wiki/wiki/Helmet_of_Grit)
-- [Helmet of Arcane Acuity](https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity)
-- [Hide Armour +1](https://bg3.wiki/wiki/Hide_Armour_%2B1)
-- [Hide Armour +2](https://bg3.wiki/wiki/Hide_Armour_%2B2)
-- [Leather Armour +2](https://bg3.wiki/wiki/Leather_Armour_%2B2)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
-- [Slinging Shoes](https://bg3.wiki/wiki/Slinging_Shoes)
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth)
+- [Boots of Persistence](../../equipment/footwear/boots-of-persistence.md)
+- [Boots of Psionic Movement](../../equipment/footwear/boots-of-psionic-movement.md)
+- [Breastplate +2](../../equipment/armour/breastplate-plus-2.md)
+- [Chain Shirt +2](../../equipment/armour/chain-shirt-plus-2.md)
+- [Covert Cowl](../../equipment/headwear/covert-cowl.md)
+- [Frayed Drow Hood](../../equipment/headwear/frayed-drow-hood.md)
+- [Hedge Wanderer Armour](../../equipment/armour/hedge-wanderer-armour.md)
+- [Helmet of Grit](../../equipment/headwear/helmet-of-grit.md)
+- [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md)
+- [Hide Armour +1](../../equipment/armour/hide-armour-plus-1.md)
+- [Hide Armour +2](../../equipment/armour/hide-armour-plus-2.md)
+- [Leather Armour +2](../../equipment/armour/leather-armour-plus-2.md)
+- [Leather Helmet](../../equipment/headwear/leather-helmet.md)
+- [Slinging Shoes](../../equipment/footwear/slinging-shoes.md)
+- [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md)
 
 The following items grant [Advantage](../advantage.md) on Dexterity saving throws:
 
-- [Acrobat Shoes](https://bg3.wiki/wiki/Acrobat_Shoes)
-- [Elven Chain](https://bg3.wiki/wiki/Elven_Chain)
+- [Acrobat Shoes](../../equipment/footwear/acrobat-shoes.md)
+- [Elven Chain](../../equipment/armour/elven-chain.md)
 - [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield)
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar's_Spear_of_Evening) if the wielder is [Obscured](https://bg3.wiki/wiki/Obscured)
+- [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md) if the wielder is [Obscured](../obscurity.md)
 
 The following items grant [Disadvantage](../advantage.md) on Dexterity saving throws:
 
-- [Reaper's Embrace](https://bg3.wiki/wiki/Reaper's_Embrace) if the [Reaper's Rigidity](https://bg3.wiki/wiki/Reaper's_Rigidity) passive feature is activated
+- [Reaper's Embrace](../../equipment/armour/reapers-embrace.md) if the [Reaper's Rigidity](../../features/passive/reapers-rigidity.md) passive feature is activated
 
 ### Affecting Dexterity checks
 
-The following items grant the passive feature [Balance](https://bg3.wiki/wiki/Balance), which grants a +1 bonus to Dexterity ability checks:
+The following items grant the passive feature [Balance](../../features/passive/balance.md), which grants a +1 bonus to Dexterity ability checks:
 
-- [Breastplate +2](https://bg3.wiki/wiki/Breastplate_%2B2)
-- [Chain Shirt +2](https://bg3.wiki/wiki/Chain_Shirt_%2B2)
-- [Hedge Wanderer Armour](https://bg3.wiki/wiki/Hedge_Wanderer_Armour)
-- [Hide Armour +1](https://bg3.wiki/wiki/Hide_Armour_%2B1)
-- [Hide Armour +2](https://bg3.wiki/wiki/Hide_Armour_%2B2)
-- [Leather Armour +2](https://bg3.wiki/wiki/Leather_Armour_%2B2)
+- [Breastplate +2](../../equipment/armour/breastplate-plus-2.md)
+- [Chain Shirt +2](../../equipment/armour/chain-shirt-plus-2.md)
+- [Hedge Wanderer Armour](../../equipment/armour/hedge-wanderer-armour.md)
+- [Hide Armour +1](../../equipment/armour/hide-armour-plus-1.md)
+- [Hide Armour +2](../../equipment/armour/hide-armour-plus-2.md)
+- [Leather Armour +2](../../equipment/armour/leather-armour-plus-2.md)
 
 The following items grant [Advantage](../advantage.md) on Dexterity ability checks:
 
-- [Resonance Stone](https://bg3.wiki/wiki/Resonance_Stone)
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth)
+- [Resonance Stone](../../unsorted/resonance-stone.md)
+- [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md)
 
 }}
 
 ### Benefiting from Dexterity
 
-The following pieces of [medium armour](../../equipment/armour/armour.md) have the [Exotic Material](https://bg3.wiki/wiki/Exotic_Material) feature, which lets you add your full Dexterity modifier to your Armour Class while wearing them, instead of it being limited to +2 as it normally is for medium armour:
+The following pieces of [medium armour](../../equipment/armour/armour.md) have the [Exotic Material](../../features/passive/exotic-material.md) feature, which lets you add your full Dexterity modifier to your Armour Class while wearing them, instead of it being limited to +2 as it normally is for medium armour:
 
-- [Armour of Agility](https://bg3.wiki/wiki/Armour_of_Agility)
-- [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass)
-- [Unwanted Masterwork Scalemail](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail)
-- [Yuan-Ti Scale Mail](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail)
+- [Armour of Agility](../../equipment/armour/armour-of-agility.md)
+- [Sharpened Snare Cuirass](../../equipment/armour/sharpened-snare-cuirass.md)
+- [Unwanted Masterwork Scalemail](../../equipment/armour/unwanted-masterwork-scalemail.md)
+- [Yuan-Ti Scale Mail](../../equipment/armour/yuan-ti-scale-mail.md)
 
 The following magic items have effects which can be improved or boosted by dexterity:
 
@@ -133,16 +133,16 @@ The following magic items have effects which can be improved or boosted by dexte
 The following conditions affect a character's Dexterity score:
 
 - [Ability Drain: Dexterity](https://bg3.wiki/wiki/Ability_Drain:_Dexterity) -1 per stack, down to 1
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_1)) (stage 1) -5
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_2)) (stage 2) -6
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_3)) (stage 3) -7
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_4)) (stage 4) -8
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_5)) (stage 5) -9
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_1)) (stage 1) -2
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_2)) (stage 2) -4
-- [At Death's Door](https://bg3.wiki/wiki/At_Death's_Door_(stage_3)) (stage 3) -6
-- [Cheater's Folly](https://bg3.wiki/wiki/Cheater's_Folly) between -1 and -4
-- [Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism) -4
-- [Spirit of the Land](https://bg3.wiki/wiki/Spirit_of_the_Land) +1
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-1.md) (stage 1) -5
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-2.md) (stage 2) -6
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-3.md) (stage 3) -7
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-4.md) (stage 4) -8
+- [Absolute Consumption](../../conditions/absolute-consumption-stage-5.md) (stage 5) -9
+- [At Death's Door](../../conditions/at-deaths-door-stage-1.md) (stage 1) -2
+- [At Death's Door](../../conditions/at-deaths-door-stage-2.md) (stage 2) -4
+- [At Death's Door](../../conditions/at-deaths-door-stage-3.md) (stage 3) -6
+- [Cheater's Folly](../../conditions/cheaters-folly.md) between -1 and -4
+- [Ptarian Pacifism](../../conditions/ptarian-pacifism.md) -4
+- [Spirit of the Land](../../conditions/spirit-of-the-land.md) +1
 - [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Dexterity)) -2
 - [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs) -1

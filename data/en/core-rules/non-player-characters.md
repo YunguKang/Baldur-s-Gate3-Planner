@@ -13,11 +13,11 @@ wiki_categories:
 
 # Non-player characters
 
-> This article is about the concept. For lists of all characters, see [List of characters](https://bg3.wiki/wiki/List_of_characters) and Category:Characters.
+> This article is about the concept. For lists of all characters, see [List of characters](../lists/list-of-characters.md) and Category:Characters.
 
-**Non-player characters** (also known as **NPCs**) are characters not controlled by the player. They have pre-determined behaviours and defined [ability scores](abilities.md), [class actions](actions.md), and inventories. NPCs commonly have dialogue and voice lines, and many NPCs in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3) are involved in [quests](../quests/quests.md).
+**Non-player characters** (also known as **NPCs**) are characters not controlled by the player. They have pre-determined behaviours and defined [ability scores](abilities.md), [class actions](actions.md), and inventories. NPCs commonly have dialogue and voice lines, and many NPCs in [Baldur's Gate 3](../meta/baldurs-gate-3.md) are involved in [quests](../quests/quests.md).
 
-Some NPCs, particularly humanoid ones, have sets of abilities that mimic [player character](../character-creation/origins.md) progression. A [ranger](../classes/ranger.md) archetype NPC might have ranger-like abilities such as [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) or [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike). Other NPCs can have class actions that are unique to them and cannot be learned by player characters.
+Some NPCs, particularly humanoid ones, have sets of abilities that mimic [player character](../character-creation/origins.md) progression. A [ranger](../classes/ranger.md) archetype NPC might have ranger-like abilities such as [Hunter's Mark](../spells/level-1/hunters-mark.md) or [Ensnaring Strike](../spells/level-1/ensnaring-strike.md). Other NPCs can have class actions that are unique to them and cannot be learned by player characters.
 
 ## Types of NPC
 
@@ -25,15 +25,15 @@ NPCs can be divided into a number of archetypes that are not necessarily mutuall
 
 ### Bosses
 
-- An informal term used by the [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3) playerbase to describe unique, particularly strong enemies. Bosses usually have special and powerful abilities, and are often in set-piece areas that play to their strengths. Bosses also often drop plentiful loot, and might have a few unique magic items as well. However, whether an NPC is a boss is ultimately subjective.
+- An informal term used by the [Baldur's Gate 3](../meta/baldurs-gate-3.md) playerbase to describe unique, particularly strong enemies. Bosses usually have special and powerful abilities, and are often in set-piece areas that play to their strengths. Bosses also often drop plentiful loot, and might have a few unique magic items as well. However, whether an NPC is a boss is ultimately subjective.
 
-> See [Bosses](https://bg3.wiki/wiki/Bosses).
+> See [Bosses](bosses.md).
 
 ### Companions
 
 #### Origin Companions
 
-- [Origin](https://bg3.wiki/wiki/Origin) companions are playable characters with rich backgrounds and ties to the world and the events of the game. The origin companions can be recruited shortly after completing the [Prologue](https://bg3.wiki/wiki/Prologue). Each Origin can also be selected as a player character as an alternative to creating a custom character.
+- [Origin](../character-creation/origins.md) companions are playable characters with rich backgrounds and ties to the world and the events of the game. The origin companions can be recruited shortly after completing the [Prologue](../quests/escape-the-nautiloid.md). Each Origin can also be selected as a player character as an alternative to creating a custom character.
 
 > See [Origin Companions](../characters/companions.md).
 
@@ -53,7 +53,7 @@ NPCs can be divided into a number of archetypes that are not necessarily mutuall
 
 #### Attached Followers
 
-- Attached Followers are characters that can be attached to the player character or other party members like [Summons](https://bg3.wiki/wiki/Summon) during [Quests](../quests/quests.md) or through world interactions.
+- Attached Followers are characters that can be attached to the player character or other party members like [Summons](../disambiguation/summon.md) during [Quests](../quests/quests.md) or through world interactions.
 
 > See [Attached Followers](../characters/companions.md).
 
@@ -75,6 +75,6 @@ NPCs can be divided into a number of archetypes that are not necessarily mutuall
 
 ### Traders
 
-- A trader is an NPC with an expanded list of items to trade or [pickpocket](https://bg3.wiki/wiki/Pickpocket), as well as a large amount of gold. They can be commonly found in what can be considered settlements or cities.
+- A trader is an NPC with an expanded list of items to trade or [pickpocket](stealing.md), as well as a large amount of gold. They can be commonly found in what can be considered settlements or cities.
 
 > See [Traders](traders.md) or [Trading](trading-and-item-pricing.md).

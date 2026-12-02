@@ -28,7 +28,7 @@ For an exhaustive list of sources of advantage and disadvantage, see the followi
 - For attack rolls: [Advantage](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md) and [Disadvantage](../lists/list-of-sources-of-advantage-and-disadvantage-on-attack-rolls.md)
 - For saving throws: [Advantage](../lists/list-of-features-and-items-that-affect-saving-throws.md) and [Disadvantage](../lists/list-of-features-and-items-that-affect-saving-throws.md)
 
-Rolling two dice only applies to d20 rolls: [Attack Rolls](attacks.md), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Ability Checks](abilities.md). They never apply to [Damage Rolls](damage.md), though other features and effects can make a character re-roll damage dice in other ways.
+Rolling two dice only applies to d20 rolls: [Attack Rolls](attacks.md), [Saving Throws](saving-throws.md), and [Ability Checks](abilities.md). They never apply to [Damage Rolls](damage.md), though other features and effects can make a character re-roll damage dice in other ways.
 
 ### Advantage
 
@@ -40,8 +40,8 @@ Example: You roll two d20 for an Attack Roll, the results are 16 and 4. Your eff
 
 Examples of situations that grant Advantage on attack rolls:
 
-- Attacking an enemy that is under these conditions: [Restrained](https://bg3.wiki/wiki/Restrained), [Prone](../conditions/prone.md), [Sleeping](../conditions/sleeping.md), [Entangled](https://bg3.wiki/wiki/Entangled), [Paralysed](../conditions/paralysed.md), [Off Balance](https://bg3.wiki/wiki/Off_Balance), [Enwebbed](../conditions/enwebbed.md), [Blinded](../conditions/blinded.md).
-- Attacking an enemy while being [Hidden](../features/actions/hide.md), [invisible](https://bg3.wiki/wiki/Invisible), or from [Obscurity](obscurity.md) with [Darkvision](../features/passive/darkvision.md) while the enemy lacks Darkvision (i.e. "Attacking from shadows").
+- Attacking an enemy that is under these conditions: [Restrained](../conditions/restrained.md), [Prone](../conditions/prone.md), [Sleeping](../conditions/sleeping.md), [Entangled](../conditions/entangled.md), [Paralysed](../conditions/paralysed.md), [Off Balance](../conditions/off-balance.md), [Enwebbed](../conditions/enwebbed.md), [Blinded](../conditions/blinded.md).
+- Attacking an enemy while being [Hidden](../features/actions/hide.md), [invisible](../conditions/invisible.md), or from [Obscurity](obscurity.md) with [Darkvision](../features/passive/darkvision.md) while the enemy lacks Darkvision (i.e. "Attacking from shadows").
 - Armour, Weapons, and Spells that grant advantage when attacking enemies of a specific [Race](../races/races.md).
 
 ### Disadvantage
@@ -56,7 +56,7 @@ Examples of situations that grant [Disadvantage](advantage.md) on attack rolls:
 
 - Trying to make a [ranged attack](../features/actions/ranged-attack.md) against an enemy while you are [Threatened](../conditions/threatened.md).
 - Trying to make a ranged attack against an enemy that is within 3 m (10 ft) (i.e. "Target is too close").
-- Trying to make a ranged attack without Darkvision against an enemy that is [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) and does have Darkvision (i.e. "Too dark").
+- Trying to make a ranged attack without Darkvision against an enemy that is [Heavily Obscured](../conditions/heavily-obscured.md) and does have Darkvision (i.e. "Too dark").
 - Various spells and abilities that grant Disadvantage.
 
 ### Advantage and Disadvantage
@@ -141,7 +141,7 @@ Effectively, rolling with advantage means that critical failures are 20 times *l
 
 ### Similar effects
 
-While advantage and disadvantage only apply to d20 rolls, some character features can grant a similar bonus to other rolls. The clearest example is [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker), a [feat](../feats/feats.md) which has a character roll all melee damage dice twice, taking the highest result. This is effectively advantage on melee [damage rolls](damage.md), though none of the advantage rules apply: the effect can stack with others that double damage dice, and there is no similar negative effect that gives you the equivalent of disadvantage on damage.
+While advantage and disadvantage only apply to d20 rolls, some character features can grant a similar bonus to other rolls. The clearest example is [Savage Attacker](../features/passive/savage-attacker.md), a [feat](../feats/feats.md) which has a character roll all melee damage dice twice, taking the highest result. This is effectively advantage on melee [damage rolls](damage.md), though none of the advantage rules apply: the effect can stack with others that double damage dice, and there is no similar negative effect that gives you the equivalent of disadvantage on damage.
 
 Using the result of the calculations above to see what the average bonus to our damage becomes, depending on what dice the weapon uses.
 
@@ -154,9 +154,9 @@ Using the result of the calculations above to see what the average bonus to our 
 | 1d12 | 1.986 | +30.6% |
 | 2d6 | 1.944 | +27.8% |
 
-Note that Savage Attacker also applies to *all* additional damage dice from *any* source added to a weapon, including [Sneak Attacks](https://bg3.wiki/wiki/Sneak_Attack), [Blade Flourishes](https://bg3.wiki/wiki/Blade_Flourish) and [Manoeuvres](https://bg3.wiki/wiki/Manoeuvres) (as of [Patch 7](https://bg3.wiki/wiki/Patch_7)).
+Note that Savage Attacker also applies to *all* additional damage dice from *any* source added to a weapon, including [Sneak Attacks](../disambiguation/sneak-attack-disambiguation.md), [Blade Flourishes](../features/actions/blade-flourish.md) and [Manoeuvres](../features/other/manoeuvres.md) (as of [Patch 7](../meta/patch-notes.md)).
 
-For example, the [Halberd of Vigilance](https://bg3.wiki/wiki/Halberd_of_Vigilance) (1d10 slashing damage and 1d4 force damage) which was [dipped in fire](../features/actions/dip.md) (1d4 fire damage) will, on average, do 1.65 + 0.625 + 0.625 = 2.9 (+27.6%) more damage with Savage Attacker.
+For example, the [Halberd of Vigilance](../equipment/weapons/halberd-of-vigilance.md) (1d10 slashing damage and 1d4 force damage) which was [dipped in fire](../features/actions/dip.md) (1d4 fire damage) will, on average, do 1.65 + 0.625 + 0.625 = 2.9 (+27.6%) more damage with Savage Attacker.
 
 ## Used with contesting ability checks
 

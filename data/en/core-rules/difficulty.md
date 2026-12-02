@@ -15,7 +15,7 @@ wiki_categories:
 
 *Baldur's Gate 3* has five **difficulty** settings, or **modes**: the preset Explorer, Balanced, Tactician and Honour modes – as well Custom mode, which lets the player tweak various gameplay elements.
 
-When starting a new game, players are prompted to select a difficulty. With the exception of [Honour mode](https://bg3.wiki/wiki/Honour_mode) mode and certain aspects of [Custom](difficulty.md) mode, this selection can be changed at any time from the *Difficulty* option of the pause menu. Any resulting changes to creature statistics are immediate.
+When starting a new game, players are prompted to select a difficulty. With the exception of [Honour mode](difficulty.md) mode and certain aspects of [Custom](difficulty.md) mode, this selection can be changed at any time from the *Difficulty* option of the pause menu. Any resulting changes to creature statistics are immediate.
 
 ## Difficulty modes
 
@@ -30,7 +30,7 @@ The difficulty modes are the preset Explorer, Balanced, Tactician, and Honour mo
 - All [proficiency bonuses](proficiency.md) (including allies' and enemies') are increased by 2.
 - Multiclassing is not allowed on Explorer difficulty. Multiclass levels previously gained will stay if the difficulty is lowered to Explorer.
   - This makes the Jack-of-all-Trades [achievement](../unsorted/achievements.md) unobtainable.
-- The [Iron Throne](https://bg3.wiki/wiki/Iron_Throne)'s timer is set to 8 turns, up from 6.
+- The [Iron Throne](../locations/iron-throne.md)'s timer is set to 8 turns, up from 6.
 
 ## Balanced Mode
 
@@ -44,11 +44,11 @@ Balanced mode is the baseline mode to which all other modes are compared.
 - More aggressive enemy NPC behavior, such as targeting spellcasters more often and attempting to finish off downed characters.
   - This could also be somewhat beneficial as they end up triggering attack of opportunity reactions more frequently.
 - Some enemies gain special attacks or passive features which are not present in the other difficulties.
-  - Examples from the Prologue: [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer) gain a ranged psychic attack, [Cambions](https://bg3.wiki/wiki/Cambion) can cast [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt), [Commander Zhalk](../creatures/zhalk.md) can attack twice.
+  - Examples from the Prologue: [Intellect Devourers](../creatures/intellect-devourer.md) gain a ranged psychic attack, [Cambions](../races/cambion.md) can cast [Fire Bolt](../spells/level-0/fire-bolt.md), [Commander Zhalk](../creatures/zhalk.md) can attack twice.
 - All non-party characters receive modifiers that, when examined, are noted as "Difficulty: Tactician" in the combat log.
   - All enemies gain +2 to attack rolls and +2 [DC](dice-rolls.md) to their spells and abilities.
   - Other modifiers can be additional attack rolls, AC, resistances, better saving throws and sometimes unique modifiers that are not present in the other difficulties.
-- [Camp Supplies](../items/consumables/camp-supplies.md) requirements for a [Long Rest](https://bg3.wiki/wiki/Long_Rest) increased from 40 to 80.
+- [Camp Supplies](../items/consumables/camp-supplies.md) requirements for a [Long Rest](resting.md) increased from 40 to 80.
   - Insufficient camp supplies rules remain the same (restore half HP and half one's spell slots rounded down).
 - At stores, the baseline attitude bonus for discounting is reduced, making items cost more to purchase and sell for less.
 - The Iron Throne's timer is set to 5 turns, down from 6.
@@ -59,12 +59,12 @@ Players who beat the game in Tactician Mode earn the **Critical Hit** [achieveme
 
 ## Honour mode
 
-> See also: [Patch notes/Patch 5#Honour mode](https://bg3.wiki/wiki/Patch_notes/Patch_5#Honour_mode)
+> See also: [Patch notes/Patch 5#Honour mode](../unsorted/patch-notes-patch-5.md)
 
 |  | Honour mode has a [community guide](https://bg3.wiki/wiki/Guide:Circumventing_Honour_Mode_Save_File_Restrictions) about circumventing the save file restriction. |
 |---|---|
 
-- 30 tweaks to boss fights, giving bosses [Legendary Actions](https://bg3.wiki/wiki/Legendary_action): actions that the boss can take at the end of another creature's turn.
+- 30 tweaks to boss fights, giving bosses [Legendary Actions](../unsorted/legendary-actions.md): actions that the boss can take at the end of another creature's turn.
 - Stricter action economy and [damage bonuses](damage-mechanics.md) as the game progresses.
 - The player only gets a *single save file* for the entire campaign, with many special conditions:
   - The save file cannot be loaded outside the main menu.
@@ -81,7 +81,7 @@ Players who beat the game in Tactician Mode earn the **Critical Hit** [achieveme
 
 #### Rewards
 
-Players who beat the game in Honour Mode receive an in-game golden [D20 skin](https://bg3.wiki/wiki/Die_designs), "Shining Honour", and the **Foehammer** [achievement](../unsorted/achievements.md).
+Players who beat the game in Honour Mode receive an in-game golden [D20 skin](../meta/die-designs.md), "Shining Honour", and the **Foehammer** [achievement](../unsorted/achievements.md).
 
 ## Custom mode
 
@@ -148,12 +148,12 @@ The following options can be tweaked:
 
 - Default: On.
 
-- **Camp cost multiplier**: Adjust how many [camp supplies](../items/consumables/camp-supplies.md) a [long rest](https://bg3.wiki/wiki/Long_rest) costs.
+- **Camp cost multiplier**: Adjust how many [camp supplies](../items/consumables/camp-supplies.md) a [long rest](resting.md) costs.
 
 - Default: 1x (40 supplies per Long Rest).
 - Range: 0.5x - 3x (20, 40, 60, 80, 100, 120).
 
-- **Short rest full heal**: The party's is fully restored on a [short rest](https://bg3.wiki/wiki/Short_rest).
+- **Short rest full heal**: The party's is fully restored on a [short rest](resting.md).
 
 - Default: Off.
 

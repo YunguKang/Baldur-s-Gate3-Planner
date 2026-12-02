@@ -13,7 +13,7 @@ wiki_categories:
 
 # Slashing
 
-**Slashing** is one of the [damage types](https://bg3.wiki/wiki/Damage_type) in the game.
+**Slashing** is one of the [damage types](../damage.md) in the game.
 
 - For all sources of Slashing, see Category:Sources of Slashing damage.
 - For creatures weak to Slashing, see Category:Vulnerable to Slashing.
@@ -28,18 +28,18 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 ### Spells
 
-- [Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier)
-- [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers)
-- [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands)
+- [Blade Barrier](../../spells/level-6/blade-barrier.md)
+- [Cloud of Daggers](../../spells/level-2/cloud-of-daggers.md)
+- [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
 
 ### Weapon types
 
-- [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
-- [Glaives](https://bg3.wiki/wiki/Glaives)
-- [Greataxes](https://bg3.wiki/wiki/Greataxes)
-- [Greatswords](https://bg3.wiki/wiki/Greatswords)
-- [Halberds](https://bg3.wiki/wiki/Halberds)
-- [Handaxes](https://bg3.wiki/wiki/Handaxes)
-- [Longswords](https://bg3.wiki/wiki/Longswords)
-- [Scimitars](https://bg3.wiki/wiki/Scimitars)
-- [Sickles](https://bg3.wiki/wiki/Sickles)
+- [Battleaxes](../../equipment/other/battleaxes.md)
+- [Glaives](../../equipment/other/glaives.md)
+- [Greataxes](../../equipment/other/greataxes.md)
+- [Greatswords](../../equipment/other/greatswords.md)
+- [Halberds](../../equipment/other/halberds.md)
+- [Handaxes](../../equipment/other/handaxes.md)
+- [Longswords](../../equipment/other/longswords.md)
+- [Scimitars](../../equipment/other/scimitars.md)
+- [Sickles](../../equipment/other/sickles.md)

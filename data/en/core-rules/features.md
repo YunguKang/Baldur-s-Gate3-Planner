@@ -17,7 +17,7 @@ wiki_categories:
 
 ## Overview
 
-Features give [creatures](creatures.md) access to passive effects or actions. Features that come from [classes](../classes/classes.md) are called **class features**, whereas features that come from [race](https://bg3.wiki/wiki/Race) are called **racial features**.
+Features give [creatures](creatures.md) access to passive effects or actions. Features that come from [classes](../classes/classes.md) are called **class features**, whereas features that come from [race](../races/races.md) are called **racial features**.
 
 Many features are called class features despite not originating from a class. [Class actions](actions.md) are a common example of this.[1]
 
@@ -26,7 +26,7 @@ Many features are called class features despite not originating from a class. [C
 - [Conditions](conditions.md)
 - [Feats](../feats/feats.md)
 - [Illithid powers](../features/illithid-powers/illithid-powers.md)
-- [Passives](https://bg3.wiki/wiki/Passives)
+- [Passives](passive-feature.md)
 - [Permanent bonuses](permanent-bonuses.md)
 - [Spells](../spells/spells.md)
 

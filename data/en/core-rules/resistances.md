@@ -33,7 +33,7 @@ Fire damage from **All** sources increased by 100%.
 
 ### Resistance
 
-> For the cantrip, see [Resistance (cantrip)](https://bg3.wiki/wiki/Resistance_(cantrip)).
+> For the cantrip, see [Resistance (cantrip)](../spells/level-0/resistance-cantrip.md).
 
 *Resistance* means the total damage taken from a type of damage is *halved* (rounded down). When inspecting an entity, resistance is indicated by an upwards blue and / or grey arrow on the corresponding element. Grey indicates that non-magical sources of damage are reduced, and blue indicates that magical sources of damage are reduced.
 
@@ -57,9 +57,9 @@ All modifiers of the hit and vulnerabilities/resistances of the object are calcu
 
 There are several ways to beat the **Toughness** threshold of an object. Here are some common methods:
 
-- Exploiting any specific damage **Vulnerability** of the material (typically [Fire](../unsorted/fire.md) for wood, [Force](https://bg3.wiki/wiki/Force) for stone, and [Acid](https://bg3.wiki/wiki/Acid) for metal)
-- Attacking with a [Maul](https://bg3.wiki/wiki/Maul) using [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In) to deal high [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- Using the [Shatter](https://bg3.wiki/wiki/Shatter) spell or another source of high [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Exploiting any specific damage **Vulnerability** of the material (typically [Fire](../unsorted/fire.md) for wood, [Force](damage-types/force.md) for stone, and [Acid](damage-types/acid.md) for metal)
+- Attacking with a [Maul](../equipment/weapons/maul.md) using [Great Weapon Master: All In](../features/passive/great-weapon-master-all-in.md) to deal high [Bludgeoning](damage-types/bludgeoning.md) damage.
+- Using the [Shatter](../spells/level-2/shatter.md) spell or another source of high [Thunder](damage-types/thunder.md) damage.
 - Igniting [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) or other explosives.
 
 ## See Also

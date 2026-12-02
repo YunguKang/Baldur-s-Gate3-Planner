@@ -19,7 +19,7 @@ A **passive check** or **passive skill check** is an alternative [ability check]
 
 Because passive checks do not involve any rolls, the advantage modifier is a flat +5 bonus for [Advantage](advantage.md) or a -5 penalty for [Disadvantage](advantage.md).
 
-Other modifiers apply in the usual way. For example, for a passive [Athletics](skills/athletics.md) check, the creature's [Strength](abilities/strength.md) modifier would be added, and its [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) if it has proficiency in Athletics. Other bonuses, such as from [Guidance](../spells/level-0/guidance.md) or various equipment, also apply to the result as if it were a normal ability check.
+Other modifiers apply in the usual way. For example, for a passive [Athletics](skills/athletics.md) check, the creature's [Strength](abilities/strength.md) modifier would be added, and its [proficiency bonus](proficiency.md) if it has proficiency in Athletics. Other bonuses, such as from [Guidance](../spells/level-0/guidance.md) or various equipment, also apply to the result as if it were a normal ability check.
 
 Examples of passive checks in the game are:
 
