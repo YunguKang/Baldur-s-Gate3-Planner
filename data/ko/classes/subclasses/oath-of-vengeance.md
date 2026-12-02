@@ -91,7 +91,7 @@ wiki_categories:
 
 - [네레](https://bg3.wiki/wiki/Nere)가 무너진 동굴에서 구출된 뒤 노예로 잡힌 딥 노움들을 죽이게 둔다.
 - [장로 브리스바](https://bg3.wiki/wiki/Brithvar)와 그의 두에르가 반란군에 맞서 네레 편에 선다.
-- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서 [군주 글룻](https://bg3.wiki/wiki/Glut) 편에 서서 [군주 스포](https://bg3.wiki/wiki/Spaw)를 쓰러뜨리도록 돕는다.
+- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서 [군주 글럿](https://bg3.wiki/wiki/Glut) 편에 서서 [군주 스포](https://bg3.wiki/wiki/Spaw)를 쓰러뜨리도록 돕는다.
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)으로서, 비버뱅 군락의 포자 한가운데로 [바엘렌](https://bg3.wiki/wiki/Baelen)의 가방을 던진다.
 - [게크 콜](https://bg3.wiki/wiki/Gekh_Coal) 일행에게 이유 없이 먼저 전투를 걸어 그들을 쓰러뜨린다.
 

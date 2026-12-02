@@ -99,7 +99,7 @@ wiki_categories:
 
 [언더다크](https://bg3.wiki/wiki/Underdark)
 
-- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서 [군주 글룻](https://bg3.wiki/wiki/Glut) 편에 서서 [군주 스포](https://bg3.wiki/wiki/Spaw)를 쓰러뜨리도록 돕는다
+- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서 [군주 글럿](https://bg3.wiki/wiki/Glut) 편에 서서 [군주 스포](https://bg3.wiki/wiki/Spaw)를 쓰러뜨리도록 돕는다
 
 [야영지](https://bg3.wiki/wiki/Campsite)
 

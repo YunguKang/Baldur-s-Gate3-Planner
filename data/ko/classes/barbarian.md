@@ -182,7 +182,7 @@ wiki_categories:
 
 ## 주요 바바리안
 
-- [드로르 라그즐린](../creatures/dror-ragzlin.md)
+- [드로르 라즐린](../creatures/dror-ragzlin.md)
 - [베디](../creatures/bedi.md)
 - [가모르](../creatures/garmor.md)
 - [신난 클롱](../creatures/gleeful-clong.md)

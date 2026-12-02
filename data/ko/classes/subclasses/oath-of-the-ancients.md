@@ -105,7 +105,7 @@ wiki_categories:
 
 - [네레](https://bg3.wiki/wiki/Nere)가 무너진 동굴에서 풀려난 뒤 노예가 된 딥 노움들을 죽이도록 내버려 두는 것
 - [장로 브리스바](https://bg3.wiki/wiki/Brithvar)와 두에르가 반란자들에 맞서 네레의 편을 드는 것
-- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서 [군주 글룻](https://bg3.wiki/wiki/Glut)의 편을 들어 [군주 스포](https://bg3.wiki/wiki/Spaw)를 쓰러뜨리도록 돕는 것
+- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서 [군주 글럿](https://bg3.wiki/wiki/Glut)의 편을 들어 [군주 스포](https://bg3.wiki/wiki/Spaw)를 쓰러뜨리도록 돕는 것
 - 두에르가 침입자 처치 퀘스트 중 글룻이 파티에 합류했을 때 만들어진 포자 하인을 죽이는 것
 - [셀루네 전초기지 근처](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost#Petrified_Battlefield)의 석화된 드로우를 아직 돌에 갇혀 있는 동안 죽이는 것
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))으로서, 비버뱅 밭에서 [바엘렌](https://bg3.wiki/wiki/Baelen_Bonecloak)의 가방을 포자 한가운데로 던지는 것

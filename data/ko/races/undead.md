@@ -283,7 +283,7 @@ wiki_categories:
 
 **발더스 게이트 3의 뱀파이어**
 
-- [카사도어 자르](../creatures/cazador-szarr.md)
+- [카사도르 자르](../creatures/cazador-szarr.md)
 
 ### 뱀파이어 스폰
 
@@ -358,7 +358,7 @@ wiki_categories:
 - [수티다 아타나](https://bg3.wiki/wiki/Suttida_Attana)
 - [스럼보](https://bg3.wiki/wiki/Thrumbo)
 - [열성적인 조수](https://bg3.wiki/wiki/Zealous_Assistant)
-- [좀비 드롤 라글린](../creatures/dror-ragzlin.md)
+- [좀비 드로르 라즐린](../creatures/dror-ragzlin.md)
 - [좀비 민타라](../creatures/minthara.md)
 - [좀비 울브렌](../creatures/wulbren-bongle.md)
 
@@ -371,7 +371,7 @@ wiki_categories:
 - [말루스 쏜](../creatures/malus-thorm.md)
 - [맹세파기자 기사](../creatures/oathbreaker-knight.md)
 - [폴터가이스트](../creatures/poltergeist.md)
-- [그림자 저주에 걸린 까마귀](../creatures/shadow-cursed-raven.md)
+- [그림자 저주에 걸린 큰까마귀](../creatures/shadow-cursed-raven.md)
 - [아냐 수녀](https://bg3.wiki/wiki/Anya)
 - [지안 수녀](https://bg3.wiki/wiki/Geanne)
 - [후나 수녀](https://bg3.wiki/wiki/Hunna)

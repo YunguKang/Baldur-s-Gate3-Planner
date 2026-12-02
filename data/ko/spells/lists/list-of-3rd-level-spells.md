@@ -125,7 +125,7 @@ wiki_categories:
 | [공포 광선](../level-3/ray-of-fear.md) | 3 |  | 행동 | 2턴 | 18 m (60 ft) | [지혜](../../core-rules/abilities/wisdom.md) [내성 굴림](../../core-rules/saving-throws.md) | - |
 | [바람 타기](../level-3/ride-the-winds.md) | 3 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |
 | [헌신의 방패: 원조](https://bg3.wiki/wiki/Shield_of_Devotion:_Aid) | 3 |  | 행동 | 긴 휴식 전까지 | 자신 | - | 10 [치유](../../core-rules/healing.md) |
-| [까마귀 쿼스 소환](../level-3/summon-quothe-the-raven.md) | 3 |  | 행동 | 영구 | 18 m (60 ft) | - | - |
+| [큰까마귀 쿼스 소환](../level-3/summon-quothe-the-raven.md) | 3 |  | 행동 | 영구 | 18 m (60 ft) | - | - |
 | [조여드는 궤도](https://bg3.wiki/wiki/Tightening_Orbit) | 3 |  | 행동 | - | 9 m (30 ft) 반경 | - | - |
 | [상처의 광선](../level-3/wounding-ray.md) | 3 |  | 행동 | - | 18 m (60 ft) | [건강](../../core-rules/abilities/constitution.md) [내성 굴림](../../core-rules/saving-throws.md) | 2d8 [사령](../../core-rules/damage-types/necrotic.md) |
 

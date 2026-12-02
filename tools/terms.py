@@ -124,6 +124,54 @@ def subset(batch: str, out: str):
     print(f"{len(rows)} of {len(g)} glossary rows -> {out}")
 
 
+
+def _jamo(s: str) -> str:
+    out = []
+    for ch in s:
+        o = ord(ch) - 0xAC00
+        if 0 <= o < 11172:
+            out.append(chr(0x1100 + o // 588) + chr(0x1161 + (o % 588) // 28)
+                       + (chr(0x11A7 + o % 28) if o % 28 else ""))
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+PROPER_NOTES = ("character", "location", "creature", "race", "quest", "faction",
+                "deity", "npc", "place", "monster")
+
+
+def _translit_pairs(g: dict) -> list:
+    """Names: a compound containing a proper name uses the name's exact spelling."""
+    import difflib
+    pairs = []
+    names = {k: r["ko"] for k, r in g.items()
+             if " " not in k and len(k) >= 3 and r["ko"] and "|" not in r["ko"]
+             and " " not in r["ko"] and len(r["ko"]) >= 2
+             and any(t in (r.get("note") or "").lower() for t in PROPER_NOTES)}
+    for k, r in g.items():
+        if r.get("status") == "verified" or "|" in r["ko"] or " " not in k:
+            continue
+        words = re.findall(r"[a-z']+", k)
+        ko = r["ko"]
+        for w in words:
+            name = names.get(w)
+            if not name or name in ko:
+                continue
+            for tok in re.findall(r"[\uac00-\ud7a3]+", ko):
+                if tok == name:
+                    break
+                ratio = difflib.SequenceMatcher(None, _jamo(tok), _jamo(name)).ratio()
+                if ratio >= 0.8 or (abs(len(tok) - len(name)) <= 1 and (tok in name or name in tok)):
+                    new = ko.replace(tok, name)
+                    if new != ko:
+                        pairs.append((ko, new))
+                        ko = new
+                    break
+        if ko != r["ko"]:
+            r["ko"] = ko
+    return pairs
+
 def align(apply: bool):
     from collections import Counter
     g = load()
@@ -216,6 +264,9 @@ if __name__ == "__main__":
         candidates(sys.argv[2])
     elif cmd == "subset":
         subset(sys.argv[2], sys.argv[3])
+    elif cmd == "names":  # report-only: proper-name spelling variants in compounds
+        for old, new in _translit_pairs(load()):
+            print(f"{old} -> {new}")
     elif cmd == "align":
         align("--apply" in sys.argv)
     elif cmd == "check":

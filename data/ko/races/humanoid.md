@@ -96,7 +96,7 @@ wiki_categories:
 
 #### 발더스 게이트 3의 홉고블린
 
-- [드로르 라그즐린](../creatures/dror-ragzlin.md)
+- [드로르 라즐린](../creatures/dror-ragzlin.md)
 - [블러그](../creatures/blurg.md)
 - [클레드](https://bg3.wiki/wiki/Kled)
 

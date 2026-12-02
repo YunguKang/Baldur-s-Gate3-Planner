@@ -94,7 +94,7 @@ wiki_categories:
 
 - [네레](https://bg3.wiki/wiki/Nere)가 낙반에서 풀려난 뒤 노예가 된 딥 노움들을 죽이도록 내버려 두기
 - [장로 브리스바](https://bg3.wiki/wiki/Brithvar)와 두에르가 반란자들에 맞서 네레의 편을 들기
-- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서, [군주 글룻](https://bg3.wiki/wiki/Glut)의 편을 들어 [군주 스포](https://bg3.wiki/wiki/Spaw)를 물리치도록 돕기
+- [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)에서, [군주 글럿](https://bg3.wiki/wiki/Glut)의 편을 들어 [군주 스포](https://bg3.wiki/wiki/Spaw)를 물리치도록 돕기
 - 두에르가에게 돕겠다고 말한 뒤 그들을 공격하기
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)으로, 비버뱅 밭의 포자 한가운데에 [바엘렌](https://bg3.wiki/wiki/Baelen)의 가방을 던지기
 

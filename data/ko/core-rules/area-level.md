@@ -165,7 +165,7 @@ uids:
 | 4 | PLA_TollhouseCellar | UUID `d979d91b-de9c-4994-905e-40dd9131f823` | PLA_Plains | WLD_Main_A | 0 | • [라이즌 로드 통행료 징수소](https://bg3.wiki/wiki/The_Risen_Road#Toll_House) |
 | 4 | PLA_ZhentHideout | UUID `8e3b6144-219d-41a6-b93c-530cb5e4b970` | PLA_Plains | WLD_Main_A | 9 | • [젠타림 지하실](https://bg3.wiki/wiki/Zhentarim_Basement) |
 | 4 | UND_Underdark | UUID `55dab4d2-f41f-440c-8204-3adf9a8f3c97` | - | WLD_Main_A | 48 | • [언더다크](https://bg3.wiki/wiki/Underdark)<br>• [비전 탑](https://bg3.wiki/wiki/Arcane_Tower)<br>• [에본레이크 동굴](https://bg3.wiki/wiki/Ebonlake_Grotto)<br>• [쇠락한 마을](https://bg3.wiki/wiki/Decrepit_Village)<br>• [공포의 골짜기](https://bg3.wiki/wiki/Dread_Hollow)<br>• [셀루네 전초기지](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)<br>• [창고](https://bg3.wiki/wiki/Storehouse) |
-| 5 | UND_KuotoaVillage | UUID `739d67ac-d72e-4b85-aa9d-089a7d6cc648` | UND_Underdark | WLD_Main_A | 1 | • [곪아가는 만](https://bg3.wiki/wiki/The_Festering_Cove) |
+| 5 | UND_KuotoaVillage | UUID `739d67ac-d72e-4b85-aa9d-089a7d6cc648` | UND_Underdark | WLD_Main_A | 1 | • [곪아 터진 후미](https://bg3.wiki/wiki/The_Festering_Cove) |
 | 5 | UND_KethericCity | UUID `99328fe1-ee8e-4053-a472-66906307dc9f` | - | WLD_Main_A | 34 | • [그림포지](https://bg3.wiki/wiki/Grymforge) |
 | 5 | UND_Rafts | UUID `cfe3a440-0435-4d49-bc6c-e29c0ff6cfe3` | UND_KethericCity | WLD_Main_A | 0 |  |
 | 5 | CRE_GithCreche | UUID `54938b37-e81d-49f6-901b-81794c2fbb2e` | - | CRE_Main_A | 45 | • [로지몬 수도원 길](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)<br>• [로지몬 수도원](https://bg3.wiki/wiki/Rosymorn_Monastery)<br>• [크레쉬 일렉](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek) |

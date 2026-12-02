@@ -338,7 +338,7 @@ wiki_categories:
 - [그림자 검](level-2/shadow-blade.md)
 - [샤의 보호막](level-1/shars-aegis.md)
 - [시리의 시야: 데바 소환](level-6/sights-of-the-seelie-summon-deva.md)
-- [까마귀 쿼스 소환](level-3/summon-quothe-the-raven.md)
+- [큰까마귀 쿼스 소환](level-3/summon-quothe-the-raven.md)
 - [상처의 광선](level-3/wounding-ray.md)
 
 ## 참고

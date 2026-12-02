@@ -47,7 +47,7 @@ wiki_categories:
 
 #### 획득 방법
 
-[곪아가는 만](https://bg3.wiki/wiki/The_Festering_Cove)에서 동료 한 명을 [부우알](https://bg3.wiki/wiki/BOOOAL)에게 제물로 바친다([용병](hirelings.md)은 제물로 바칠 수 없다). 효과는 그 자리에 있는 모든 파티원에게 주어지지만, 만에 있는 [쿠오토아](https://bg3.wiki/wiki/Kuo-toa)를 모두 죽이면 사라진다.
+[곪아 터진 후미](https://bg3.wiki/wiki/The_Festering_Cove)에서 동료 한 명을 [부우알](https://bg3.wiki/wiki/BOOOAL)에게 제물로 바친다([용병](hirelings.md)은 제물로 바칠 수 없다). 효과는 그 자리에 있는 모든 파티원에게 주어지지만, 만에 있는 [쿠오토아](https://bg3.wiki/wiki/Kuo-toa)를 모두 죽이면 사라진다.
 
 또는 한 파티원이 대화하는 동안 다른 파티원이 [풀드립](https://bg3.wiki/wiki/Pooldripp)에게서 [부우알의 낫](https://bg3.wiki/wiki/Sickle_of_BOOOAL)을 소매치기할 수 있다. 그런 다음 대화 중인 파티원이 제물이 되라는 요구를 받았을 때 더 나은 제안이 있다고 말하고 설득 판정을 통과하거나, *또는* 쿠오토아들의 부우알에 대한 믿음을 흔든 뒤 부우알의 선택받은 자가 되라는 제안에 동의하면 된다.
 

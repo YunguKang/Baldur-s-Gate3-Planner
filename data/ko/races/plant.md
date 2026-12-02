@@ -57,7 +57,7 @@ wiki_categories:
 
 #### 발더스 게이트 3의 마이코니드
 
-- [군주 글룻](https://bg3.wiki/wiki/Glut)
+- [군주 글럿](https://bg3.wiki/wiki/Glut)
 - [이끼 낀 마이코니드](https://bg3.wiki/wiki/Mossy_Myconid)
 - [유독한 마이코니드](https://bg3.wiki/wiki/Noxious_Myconid)
 - [안식 없는 마이코니드](https://bg3.wiki/wiki/Restless_Myconid)
