@@ -800,6 +800,7 @@ campsite	야영지	draft	high	location
 Can't Bribe 'Em All	모두를 매수할 수는 없다	draft	low	inspiration
 CanAreaDamageEvade	CanAreaDamageEvade	draft	low	other
 Candulhallow's Tombstones	칸둘할로우의 묘비	draft	low	location
+Cania	카니아	draft	high	location
 cantrip	소마법	draft	high	rule
 Cantrips	소마법	draft	high	spell
 Cantrips Known	습득한 소마법	draft	medium	rule
@@ -836,6 +837,7 @@ Caustic Band	부식의 반지	draft	low	item
 Caustic Brine	부식성 소금물	draft	low	other
 Caustic Bulb	부식성 구근	draft	low	item
 Caustic Strikes	부식성 타격	draft	low	feature
+Caution Before the Seelie	시리를 경계하라	draft	low	item
 Cave Bear	동굴곰	draft	medium	character
 Cazador	카사도르	draft	medium	character
 Cazador Szarr	카사도르 자르	draft	medium	character
@@ -864,6 +866,7 @@ Chain of Tyranny	폭정의 사슬	draft	low	spell
 Chain Shirt	사슬 셔츠	draft	medium	item
 Chain Shirt +2	사슬 셔츠 +2	draft	low	item
 Chained, Unfortunate Souls	사슬에 묶인 불운한 영혼들	draft	low	feature
+Chains of Karsus	카서스의 사슬	draft	low	condition
 Chalice Healing	성배의 치유	draft	low	feature
 Challenge to Duel	결투 신청	draft	low	feature
 Champion	챔피언	draft	high	class
@@ -877,6 +880,7 @@ Channel Divinity: Cloak of Shadows	신성 변환: 그림자 망토	draft	medium	
 Channel Oath	맹세 변환	draft	medium	feature
 Channel Oath Charge	맹세 변환 충전	draft	medium	feature
 Channel Oath Charges	맹세 변환 충전	draft	medium	align plural with Channel Oath Charge
+Channelling Karsus' Compulsion	카서스의 강제 집중 시전 중	draft	low	condition
 Chapel Entrance	예배당 입구	draft	low	location
 character creation	캐릭터 생성	draft	high	rule
 Character level	캐릭터 레벨	draft	medium	rule
@@ -1113,6 +1117,7 @@ Control Undead	언데드 조종	draft	medium	feature
 Controlled Chaos	통제된 혼돈	draft	low	feature
 Copper	코퍼	draft	low	other
 Copper Dragonborn	코퍼 드래곤본	draft	medium	race
+Copper/Acid Ancestry	코퍼/산성 선조	draft	low	feature
 Cora	코라	draft	low	character
 Cora Highberry	코라 하이베리	draft	low	character
 Core actions	기본 행동	draft	low	rule
@@ -1417,6 +1422,7 @@ Did My Homework	숙제는 해 왔다	draft	low	inspiration
 Difficult Terrain	험지	draft	medium	condition
 Difficult Terrain: Deep Water	험지: 깊은 물	draft	low	condition
 Difficult Terrain: Vines	험지: 덩굴	draft	low	condition
+Difficult Terrain: Web	험지: 거미줄	draft	medium	condition
 Difficulty	난이도	draft	medium	rule
 Difficulty Class	난이도	draft	medium	rule; DC
 Dig Deep	깊이 파기	draft	low	feature
@@ -1787,6 +1793,7 @@ Entertainer	예능인	draft	low	background
 Entharl Danthelon	엔타를 단텔론	draft	low	character
 Entharl's basement	엔사를의 지하실	draft	low	location
 Enthrall	매료	draft	low	spell
+Enthralled	매료됨	draft	medium	condition
 Entitled	칭호를 얻은 자	draft	low	inspiration
 Entombed Scribe	매장된 필경사	draft	low	creature
 Entombed Warrior	매장된 전사	draft	low	creature
@@ -3081,6 +3088,7 @@ Lightning Charges	번개 충전	draft	medium	condition
 Lightning Hallucination	번개 환각	draft	low	character
 Lightning Jabber	번개 찌르개	draft	low	item
 Ligus	리구스	draft	low	character
+Limeleech	라임리치	draft	low	character
 Line	직선	draft	low	rule
 line of sight	시야	draft	medium	rule
 Linsella	린셀라	draft	low	character
@@ -3296,6 +3304,7 @@ Mattis	매티스	draft	medium	character
 Mattis'	매티스의	draft	low	character
 Maturity	성숙도	draft	low	rule
 Maul	대형 망치	draft	medium	item
+max shove weight	최대 밀치기 무게	draft	low	rule
 Mayrina	메이리나	draft	medium	character
 Meat Shield	고기 방패	draft	low	inspiration
 Meazel	미젤	draft	low	creature
@@ -3337,6 +3346,8 @@ Metallic Boots	금속성 장화	draft	low	item
 Metallic dragon	금속 드래곤	draft	medium	race
 Metallic Gloves	금속성 장갑	draft	low	item
 Metamagic	변형 마법	draft	medium	feature
+Metamagic: Extended Spell	변형 마법: 연장 주문	draft	high	feature
+Metamagic: Twinned Spell	변형 마법: 이중 주문	draft	high	feature
 Metzli	메츨리	draft	low	character
 Meygan	메이건	draft	low	character
 Mielikki	미엘리키	draft	medium	character
@@ -3403,6 +3414,7 @@ Moderately Armoured	평갑 숙련	draft	low	feature; 재주
 modifier	수정치	draft	medium	rule
 Mol	몰	draft	medium	character
 Mol's Eyepatch	몰의 안대	draft	medium	item
+Momentary God	찰나의 신	draft	low	character
 Monastic Boots	수도승 장화	draft	low	item
 Monastic Robes	수도승 로브	draft	low	item
 Monk	몽크	draft	high	class
@@ -3786,6 +3798,7 @@ partial rest	부분 휴식	draft	medium	rule
 Partial-illithid	반 일리시드	draft	low	other
 party member	파티원	draft	medium	rule
 Pass Without Trace	흔적 없는 이동	draft	medium	spell
+Pass Without Trace Aura	흔적 없는 이동 오라	draft	low	condition
 passive	지속 효과 [패시브 특성] | 수동 [수동 판정·수동 기술 수치]	draft	medium	homonym
 passive check	수동 판정	draft	high	rule
 Passive checks	수동 판정	draft	medium	rule
@@ -3921,6 +3934,7 @@ Potent Spellcasting	강력한 주문 시전	draft	low	feature
 Potion	물약	draft	high	item
 Potion of Angelic Reprieve	천사의 유예 물약	draft	low	item
 Potion of Angelic Slumber	천사의 수면 물약	draft	low	item
+Potion of Animal Speaking	동물과 대화 물약	draft	medium	item
 Potion of Everlasting Vigour	영원한 활력의 물약	draft	medium	item
 Potion of Feather Fall	깃털 낙하 물약	draft	medium	item
 Potion of Greater Healing	상급 치유 물약	draft	medium	item
@@ -4113,6 +4127,7 @@ Raven Sight	큰까마귀의 시야	draft	low	feature
 Ray of Enfeeblement	쇠약 광선	draft	medium	spell
 Ray of Fear	공포 광선	draft	low	spell
 Ray of Frost	서리 광선	draft	medium	spell
+Ray of Frost (condition)	서리 광선	draft	medium	condition
 Ray of Sickness	질병 광선	draft	medium	spell
 Rays of Fire	화염 광선	draft	low	spell
 Rays of Fire (Cantrip)	화염 광선 (소마법)	draft	low	spell
@@ -4348,6 +4363,7 @@ Sage	현자	draft	high	background
 Sage Advice Compendium	현자의 조언 모음집	draft	low	rule
 Sahuagin	사후아긴	draft	medium	creature
 Sailor	선원	draft	medium	background
+Salty Scimitar(rrr)	짭짤한 시미터(르르르)	draft	low	item
 Sanctified Stalker	신성한 추적자	draft	medium	feature; ranger favoured enemy
 Sanctuary	성역	draft	medium	spell
 Sanctuary Blocked	성역 차단	draft	low	condition
@@ -4392,6 +4408,7 @@ Scarlet Saturation	진홍빛 포화	draft	low	feature
 School	학파	draft	high	rule
 school of magic	마법 학파	draft	medium	rule
 Schools of magic	마법 학파	draft	medium	rule
+Scimitar	시미터	draft	high	item
 Scimitar Mould	시미터 거푸집	draft	low	item
 Scimitar of Cinder	불씨의 시미터	draft	low	item
 Scimitars	시미터	draft	low	item
@@ -4413,6 +4430,7 @@ Scroll of Arcane Eye	비전 눈 주문서	draft	low	item
 Scroll of Armour of Agathys	아가시스의 갑옷 두루마리	draft	medium	item
 Scroll of Artistry of War	전쟁의 기예 두루마리	draft	medium	item
 Scroll of Bestial Communion	야수와의 교감 두루마리	draft	low	item
+Scroll of Blight	황폐 두루마리	draft	medium	item
 Scroll of Blink	점멸 두루마리	draft	medium	item
 Scroll of Blur	흐려짐 두루마리	draft	medium	item
 Scroll of Cloudkill	죽음의 구름 두루마리	draft	medium	item
@@ -4423,6 +4441,7 @@ Scroll of Disguise Self	변장 두루마리	draft	high	item
 Scroll of Dispel Magic	마법 무효화 주문서	draft	low	item
 Scroll of Enlarge	확대 두루마리	draft	medium	item
 Scroll of Evard's Black Tentacles	에바드의 검은 촉수 두루마리	draft	medium	item
+Scroll of Fear	공포 두루마리	draft	medium	item
 Scroll of Feather Fall	깃털 낙하 주문서	draft	medium	item
 Scroll of Feign Death	죽음 가장 두루마리	draft	low	item
 Scroll of Find Familiar	패밀리어 찾기 주문서	draft	medium	item
@@ -4445,17 +4464,22 @@ Scroll of Moonbeam	달빛 광선 주문서	draft	medium	item
 Scroll of Otiluke's Resilient Sphere	오틸루크의 탄력 구체 주문서	draft	medium	item
 Scroll of Otto's Irresistible Dance	오토의 참을 수 없는 춤 두루마리	draft	low	item
 Scroll of Phantasmal Force	환영의 힘 주문서	draft	medium	item
+Scroll of Ray of Frost	서리 광선 두루마리	draft	medium	item
 Scroll of Revivify	소생 주문서	draft	medium	item
 Scroll of Scorching Ray	작열 광선 두루마리	draft	low	item
 Scroll of Shield	방패 두루마리	draft	medium	item
+Scroll of Sleet Storm	진눈깨비 폭풍 두루마리	draft	medium	item
+Scroll of Slow	감속 두루마리	draft	medium	item
 Scroll of Speak with Dead	망자와 대화 주문서	draft	medium	item
 Scroll of Spike Growth	가시 성장 두루마리	draft	medium	item
 Scroll of Summon Quasit	쿼짓 소환 주문서	draft	low	item
 Scroll of Sunbeam	태양 광선 주문서	draft	medium	item
+Scroll of Tasha's Hideous Laughter	타샤의 끔찍한 웃음 두루마리	draft	medium	item
 Scroll of Telekinesis	염동력 두루마리	draft	medium	item
 Scroll of True Resurrection	진정한 부활 주문서	draft	medium	item
 Scroll of Vampiric Touch	흡혈의 손길 두루마리	draft	medium	item
 Scroll of Wall of Fire	화염 벽 두루마리	draft	medium	item
+Scroll of Web	거미줄 두루마리	draft	medium	item
 Scrolls	두루마리	draft	high	item
 Scrying Eye	감시의 눈	draft	medium	character
 Sculpt Spells	주문 조형	draft	low	feature
@@ -4789,6 +4813,7 @@ Sorcerer Spell List	소서러 주문 목록	draft	medium	other
 Sorcerer's Vault	소서러의 금고	draft	low	location
 Sorcerers	소서러	draft	high	class
 Sorcerous Sundries	소서러 잡화점	draft	low	location
+Sorcerous Vault	마법 금고	draft	low	location
 Sorcery Point	마술 점수	draft	medium	feature
 Sorcery Points	마술 점수	draft	medium	align plural with Sorcery Point
 Sorn Orlith	소른 올리스	draft	low	character
@@ -4817,6 +4842,7 @@ Spaw	스포	draft	medium	character
 spawn	스폰	draft	medium	creature
 Spawn Cleanup Crew	자손 청소반	draft	low	background goal
 Speak with Animals	동물과 대화	draft	high	spell
+Speak with Animals (condition)	동물과 대화 (상태)	draft	medium	condition
 Speak with Dead	망자와 대화	draft	medium	spell
 Speak with Small Beasts	작은 야수와 대화	draft	low	feature
 spear	창	draft	high	item
@@ -5025,6 +5051,7 @@ Summon Mephit	메핏 소환	draft	medium	feature
 Summon Quothe the Raven	큰까마귀 쿼스 소환	draft	low	spell
 Summon Us	어스 소환	draft	low	feature
 Summoned	소환됨	draft	low	rule
+Summoned (area type)	소환됨	draft	low	rule
 Summoned (area)	소환됨	draft	low	rule
 summoned creature	소환된 크리처	draft	medium	rule
 summons	소환수	draft	medium	rule
@@ -5119,6 +5146,7 @@ Targeting Module	조준 모듈	draft	low	item
 Tarhun Mnemonis	타르훈 네모니스	draft	low	character
 Tarnished Charm	변색된 부적	draft	low	item
 Tarnished Ring	변색된 반지	draft	low	item
+Tasha	타샤	draft	high	character
 Tasha's Hideous Laughter	타샤의 끔찍한 웃음	draft	medium	spell
 Tattered Journal	너덜너덜한 일지	draft	low	item
 Tav	타브	draft	high	character
@@ -5387,6 +5415,7 @@ Trident of the Depths	심연의 삼지창	draft	low	item
 Trident of the Waves	파도의 삼지창	draft	low	item
 Tridents	삼지창	draft	medium	item
 Triel	트리엘	draft	medium	location
+Triggered effect	발동 효과	draft	low	rule
 Trip Attack	넘어뜨리기 공격	draft	medium	feature
 Tripwires	인계철선	draft	low	other
 Triune Netherstone	삼위일체 네더스톤	draft	low	item
@@ -5713,6 +5742,7 @@ Weave	위브	draft	high	lore
 Weavemoss	위브이끼	draft	low	item
 Weavewalker	위브를 걷는 자	draft	low	feature
 Web	거미줄	draft	high	spell
+Web (disambiguation)	거미줄 (동음이의)	draft	low	rule
 Web Grenade	거미줄 수류탄	draft	low	item
 Web Walker	거미줄 보행	draft	low	feature
 Web-Covered Journal	거미줄에 덮인 일지	draft	low	item
@@ -5752,6 +5782,7 @@ Wild Magic: Cats and Dogs	야생 마법: 고양이와 개	draft	low	feature
 Wild Magic: Dog Form	야생 마법: 개 형상	draft	low	condition
 Wild Magic: Enchant Weapons	야생 마법: 무기 마법 부여	draft	low	feature
 Wild Magic: Polymorph	야생 마법: 변이	draft	low	feature
+Wild Magic: Speak with Animals	야생 마법: 동물과 대화	draft	medium	feature
 Wild Shape	야생 변신	draft	medium	feature
 Wild Shape Charge	야생 변신 충전	draft	medium	feature
 Wild Shape Charges	야생 변신 충전	draft	low	rule
@@ -5793,6 +5824,7 @@ Winter's Clutches	겨울의 손아귀	draft	low	item
 WIS	지혜	draft	high	rule
 Wisdom	지혜	draft	high	ability
 Wise Sentinel	지혜의 파수꾼	draft	low	creature
+Wish	소원	draft	medium	spell
 Wispweed	도깨비풀	draft	low	item
 Witch Bolt	마녀의 화살	draft	medium	spell
 Withering Cut	시드는 베기	draft	low	feature
@@ -5807,6 +5839,7 @@ wizards	위저드	draft	high	class
 Wizards of the Coast	위저드 오브 더 코스트	draft	high	character
 Woad's Ensnaring Strike	워드의 올가미 타격	draft	low	spell
 Wobb	워브	draft	low	character
+Woe	비통	draft	low	item
 Wolf	늑대	draft	high	race
 Wolf Companion	늑대 동료	draft	low	creature
 Wolf Heart	늑대의 심장	draft	medium	feature
