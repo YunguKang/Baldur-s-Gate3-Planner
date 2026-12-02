@@ -15,7 +15,7 @@ wiki_categories:
 
 # Adamantine golem
 
-**Adamantine golems** are a [non-playable](https://bg3.wiki/wiki/Non-playable_races) type of [construct](https://bg3.wiki/wiki/Construct). They are terrifyingly resilient creations, able to withstand incredible punishment thanks to their construction from adamantine.
+**Adamantine golems** are a [non-playable](https://bg3.wiki/wiki/Non-playable_races) type of [construct](../creatures/construct.md). They are terrifyingly resilient creations, able to withstand incredible punishment thanks to their construction from adamantine.
 
 > “ Unstoppable juggernauts that exist only to follow their creator's orders, even if that creator has long since passed. „
 
@@ -30,7 +30,7 @@ Adamantine golems are extremely difficult to damage, often immune to damage from
 - **Base Racial Speed**: 11m / 36ft
 - **Size**: Large
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 - **[Adamantine Skin](https://bg3.wiki/wiki/Adamantine_Skin)**: Made entirely from adamantine, this mass is about as heavy as a dragon, and nearly as indestructible. Only intense heat can soften the metal enough to be shaped.
 

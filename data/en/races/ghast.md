@@ -16,7 +16,7 @@ wiki_categories:
 
 # Ghast
 
-**Ghasts** are an [undead](https://bg3.wiki/wiki/Undead) [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Ghasts** are an [undead](undead.md) [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Orcus, god of undeath, creates ghasts by infusing ghouls with a particularly baleful dosage of his abyssal energy. Whereas a ghoul is little more than a savage beast, a ghast is cunning and can inspire a pack of ghouls to obey its commands. „
 
@@ -24,14 +24,14 @@ wiki_categories:
 
 ## About ghasts
 
-Ghasts are similar to [ghouls](https://bg3.wiki/wiki/Ghoul) – sharing a hunched, lean appearance and [Paralysing](https://bg3.wiki/wiki/Paralysed) claw attack – though larger, stronger, and permanently bearing an aura that resists being [Turned](https://bg3.wiki/wiki/Turned). They also have the unique ability to weaponise their stench and cause [Nausea](https://bg3.wiki/wiki/Nauseous) in foes.
+Ghasts are similar to [ghouls](ghoul.md) – sharing a hunched, lean appearance and [Paralysing](../conditions/paralysed.md) claw attack – though larger, stronger, and permanently bearing an aura that resists being [Turned](../conditions/turned.md). They also have the unique ability to weaponise their stench and cause [Nausea](https://bg3.wiki/wiki/Nauseous) in foes.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Ghast characters
 

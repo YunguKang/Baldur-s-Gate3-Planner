@@ -14,7 +14,7 @@ wiki_categories:
 
 # Halfling
 
-**Halflings** are a playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3).
+**Halflings** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Small yet capable, halflings prefer the comforts of home and hearth - but their natural luck and dexterity makes them fine adventurers. „
 
@@ -29,9 +29,9 @@ Halflings are small in stature but famously resilient, possessing quick reflexes
 - **Base Racial Speed**: You can move 7.5 m (25 ft) per turn.
 - **Size**: Small
 
-- **[Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck)**: When you roll a 1 for an [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can reroll the dice and must use the new roll.
+- **[Halfling Luck](../features/passive/halfling-luck.md)**: When you roll a 1 for an [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md), you can reroll the dice and must use the new roll.
 
-- **[Brave](https://bg3.wiki/wiki/Brave)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Frightened](../conditions/frightened.md).
+- **[Brave](../features/passive/brave.md)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Frightened](../conditions/frightened.md).
 
 ## Subraces
 
@@ -43,7 +43,7 @@ Halflings are small in stature but famously resilient, possessing quick reflexes
 
 #### Subrace features
 
-- **[Naturally Stealthy](https://bg3.wiki/wiki/Naturally_Stealthy)**: Your nimble nature makes you skilled at concealment. You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) [Checks](../core-rules/abilities.md).
+- **[Naturally Stealthy](../features/passive/naturally-stealthy.md)**: Your nimble nature makes you skilled at concealment. You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) [Checks](../core-rules/abilities.md).
 
 ### Strongheart halfling
 
@@ -53,7 +53,7 @@ Halflings are small in stature but famously resilient, possessing quick reflexes
 
 #### Subrace features
 
-- **[Strongheart Resilience](https://bg3.wiki/wiki/Strongheart_Resilience)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Resistance](../core-rules/damage.md) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Strongheart Resilience](../features/passive/strongheart-resilience.md)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Poisoned](../conditions/poisoned.md) and [Resistance](../core-rules/damage.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Equipment
 
@@ -68,16 +68,16 @@ Certain items have bonuses when wielded or worn by a Halfling. These bonuses can
 - [Arron](https://bg3.wiki/wiki/Arron)
 - [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry)
 - [Dashkent Moliver](https://bg3.wiki/wiki/Dashkent_Moliver)
-- [Findal](https://bg3.wiki/wiki/Findal)
+- [Findal](../creatures/findal.md)
 - [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson)
 - [Hydrangea Wubb](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel))
 - [Ironfinger](https://bg3.wiki/wiki/Ironfinger)
-- [Linsella](https://bg3.wiki/wiki/Linsella)
+- [Linsella](../creatures/linsella.md)
 - [Miklaur](https://bg3.wiki/wiki/Miklaur)
-- [Olodan](https://bg3.wiki/wiki/Olodan)
-- [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow)
+- [Olodan](../creatures/olodan.md)
+- [Roah Moonglow](../creatures/roah-moonglow.md)
 - [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry)
-- [Yannis](https://bg3.wiki/wiki/Yannis)
+- [Yannis](../creatures/yannis.md)
 
 ### Strongheart halflings
 
@@ -91,7 +91,7 @@ Certain items have bonuses when wielded or worn by a Halfling. These bonuses can
 - [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson)
 - [Huido](https://bg3.wiki/wiki/Huido)
 - [Ironfinger](https://bg3.wiki/wiki/Ironfinger)
-- [Linsella](https://bg3.wiki/wiki/Linsella)
+- [Linsella](../creatures/linsella.md)
 - [Sledge Pettifeet](https://bg3.wiki/wiki/Sledge_Pettifeet)
 - [Terse Torvalt](https://bg3.wiki/wiki/Terse_Torvalt)
 - [Three-Piece](https://bg3.wiki/wiki/Three-Piece)

@@ -34,7 +34,7 @@ Tiny
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](../creatures/beast.md)
 
 ### Race
 
@@ -127,7 +127,7 @@ Crab
 |---|---|---|
 | -4 | 0 | -1 |
 
-**Crabs** are [Beast](https://bg3.wiki/wiki/Beast) creatures found in various locations in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Crabs** are [Beast](../creatures/beast.md) creatures found in various locations in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ The member of nature's ecological club most likely to pinch your ankles. „
 
@@ -149,4 +149,4 @@ Crabs are crustaceans found around [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
 
 ## Loot
 
-- [Carrion Crawler Tentacle](https://bg3.wiki/wiki/Carrion_Crawler_Tentacle) - on normal Crabs
+- [Carrion Crawler Tentacle](../items/other/carrion-crawler-tentacle.md) - on normal Crabs

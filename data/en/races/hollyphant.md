@@ -16,7 +16,7 @@ wiki_categories:
 
 # Hollyphant
 
-**Hollyphant** are non-playable [Celestial](https://bg3.wiki/wiki/Celestial) creatures in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They closely resemble miniature elephants with golden fur and wings.
+**Hollyphant** are non-playable [Celestial](celestial.md) creatures in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They closely resemble miniature elephants with golden fur and wings.
 
 > “ Bobbing like corks in the earnest, busy muddle-puddle of their lives, hollyphants are sweet-natured little pachyderms who often serve as helpers to good-aligned deities. „
 

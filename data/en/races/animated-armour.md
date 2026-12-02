@@ -16,7 +16,7 @@ wiki_categories:
 
 # Animated armour
 
-**Animated armours** are a non-playable [construct](https://bg3.wiki/wiki/Construct) race in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Animated armours** are a non-playable [construct](../creatures/construct.md) race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Suits of magically animated plate armour. Ponderous and persistent, these constructs are often used as guardians. „
 
@@ -31,7 +31,7 @@ Animated armours are magically created constructs usually made to serve their cr
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Antimagic Susceptibility](https://bg3.wiki/wiki/Antimagic_Susceptibility)**: Held together by the Weave itself, this armour is [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
+- **[Antimagic Susceptibility](https://bg3.wiki/wiki/Antimagic_Susceptibility)**: Held together by the Weave itself, this armour is [Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
 
 ## Animated armour characters
 

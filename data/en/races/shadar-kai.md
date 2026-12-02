@@ -16,7 +16,7 @@ wiki_categories:
 
 # Shadar-kai
 
-**Shadar-kai** are a non-playable [race](https://bg3.wiki/wiki/Race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Shadar-kai** are a non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ These elves were transformed by the Shadowfell, until nothing remained but a mournful, joyless existence between life and death. „
 
@@ -31,10 +31,10 @@ Shadar-kai serve the [Raven Queen](https://forgottenrealms.fandom.com/wiki/Raven
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)**: The Feywild casts a veil over your mind. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(condition)), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
+- **[Fey Ancestry](../features/passive/fey-ancestry.md)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](../conditions/charmed.md), and magic can't put you to [Sleep](../conditions/sleeping.md).
 
 ## Notable shadar-kai
 
-- [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+- [He Who Was](../creatures/he-who-was.md)

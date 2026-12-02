@@ -15,7 +15,7 @@ wiki_categories:
 
 # Bat
 
-**Bats** are a [non-playable](https://bg3.wiki/wiki/Non-playable_races) type of [beast](https://bg3.wiki/wiki/Beast). They are simple creatures, largely encountered in the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) and [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon).
+**Bats** are a [non-playable](https://bg3.wiki/wiki/Non-playable_races) type of [beast](../creatures/beast.md). They are simple creatures, largely encountered in the [Szarr Palace](../locations/szarr-palace.md) and [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon).
 
 > “ Reliant upon echolocation, bats fill the caves of the world with shrieks like the ghoulish little winged mice they are. „
 

@@ -16,7 +16,7 @@ wiki_categories:
 
 # Cloaker
 
-**Cloakers** are a non-playable [race](https://bg3.wiki/wiki/Race) and [aberration](https://bg3.wiki/wiki/Aberration) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). Though they ambush in shadows and attack alone, they can summon illusory copies of themselves to bolster their forces.
+**Cloakers** are a non-playable [race](races.md) and [aberration](aberration.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). Though they ambush in shadows and attack alone, they can summon illusory copies of themselves to bolster their forces.
 
 > “ Resembling dark leathery cloaks, these aberrations lurk in caves, waiting to slay lone or injured prey stumbling through the darkness. „
 
@@ -31,7 +31,7 @@ Cloakers are large, flying creatures that resemble large, flying (manta) rays. T
 - **Base Racial Speed**: 16m / 53ft (Flying)
 - **Size**: Large
 
-- **[Light Sensitivity](https://bg3.wiki/wiki/Light_Sensitivity)**: While in bright light, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- **[Light Sensitivity](https://bg3.wiki/wiki/Light_Sensitivity)**: While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
 
 ## Cloaker variants
 

@@ -16,7 +16,7 @@ wiki_categories:
 
 # Doppelganger
 
-**Doppelgangers** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) and type of [Monstrosity](https://bg3.wiki/wiki/Monstrosity) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Doppelgangers** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) and type of [Monstrosity](../creatures/monstrosity.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Capable of morphing their physiology to impersonate other humanoids, doppelgangers have served as cunning spies, political envoys, and assassins. „
 
@@ -24,14 +24,14 @@ wiki_categories:
 
 ## About doppelgangers
 
-Doppelgangers can completely transform their appearance to mimic almost any [Humanoid](https://bg3.wiki/wiki/Humanoid) creature. They refer to themselves as **Shallar**. They disguise themselves as other humanoids, then try to [Ambush](https://bg3.wiki/wiki/Ambushed) enemies by reverting to their true form. Successfully ambushing an enemy allows them to use their multiattack.
+Doppelgangers can completely transform their appearance to mimic almost any [Humanoid](humanoid.md) creature. They refer to themselves as **Shallar**. They disguise themselves as other humanoids, then try to [Ambush](https://bg3.wiki/wiki/Ambushed) enemies by reverting to their true form. Successfully ambushing an enemy allows them to use their multiattack.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 - **[Multiattack: Morphic Ambush](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)**: Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if the target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
 
@@ -39,7 +39,7 @@ Doppelgangers can completely transform their appearance to mimic almost any [Hum
 
 ### Circus of the Last Days
 
-- [Fumm](https://bg3.wiki/wiki/Dribbles) / (disguised as [Dribbles](https://bg3.wiki/wiki/Dribbles))
+- [Fumm](../creatures/dribbles.md) / (disguised as [Dribbles](../creatures/dribbles.md))
 - [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) (unamed) / (disguised as [Keren](https://bg3.wiki/wiki/Keren))
 - [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) (unamed) / (disguised as [Ryland](https://bg3.wiki/wiki/Ryland))
 

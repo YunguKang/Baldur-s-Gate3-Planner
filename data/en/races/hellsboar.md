@@ -16,9 +16,9 @@ wiki_categories:
 
 # Hellsboar
 
-> Not to be confused with [Boar](https://bg3.wiki/wiki/Boar)
+> Not to be confused with [Boar](boar.md)
 
-**Hellsboars** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of the [fiend](https://bg3.wiki/wiki/Fiend) type. They are native to the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells).
+**Hellsboars** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of the [fiend](fiend.md) type. They are native to the [Nine Hells](../locations/nine-hells.md).
 
 > “ Grafted with infernal iron and burning with hellfire, these porcine brutes are filled with a distinct brand of malice. „
 
@@ -26,20 +26,20 @@ wiki_categories:
 
 ## About hellsboars
 
-Hellsboars resemble regular [boar](https://bg3.wiki/wiki/Boar), except their face and body feature large bony protrusions. Hellsboars come in a variety of sizes, and can be found accompanying other fiendish creatures.
+Hellsboars resemble regular [boar](boar.md), except their face and body feature large bony protrusions. Hellsboars come in a variety of sizes, and can be found accompanying other fiendish creatures.
 
 ### Racial features
 
 - **Base Racial Speed**: 12m / 40ft
 - **Size**: Medium
 
-- **[Blazing Hide](https://bg3.wiki/wiki/Blazing_Hide)**: When the hellsboar is hit with a melee attack, the attacker starts [Burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
+- **[Blazing Hide](https://bg3.wiki/wiki/Blazing_Hide)**: When the hellsboar is hit with a melee attack, the attacker starts [Burning](../conditions/burning.md) for 3 turns.
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Hellsboar enemy variants
 
-- [Gilded Hellsboar](https://bg3.wiki/wiki/Gilded_Hellsboar)
+- [Gilded Hellsboar](../creatures/gilded-hellsboar.md)
 - [Hellsboar](https://bg3.wiki/wiki/Hellsboar_(creature))
-- [Lesser Hellsboar](https://bg3.wiki/wiki/Lesser_Hellsboar)
-- [Vengeful Boar](https://bg3.wiki/wiki/Vengeful_Boar_(creature)) – technically defined as a separate race in game data
+- [Lesser Hellsboar](../creatures/lesser-hellsboar.md)
+- [Vengeful Boar](../creatures/vengeful-boar-creature.md) – technically defined as a separate race in game data

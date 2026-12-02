@@ -15,7 +15,7 @@ wiki_categories:
 
 # Elf
 
-**Elves** are a playable [race](https://bg3.wiki/wiki/Race). They are long lived, and have an affinity for magic.
+**Elves** are a playable [race](races.md). They are long lived, and have an affinity for magic.
 
 > “ With ethereal countenances and long lifespans, elves are at home with nature's power, flourishing in light and dark alike. „
 
@@ -33,11 +33,11 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 - **Size**: Medium
 - **[Keen Senses](https://bg3.wiki/wiki/Keen_Senses)**: You gain [Proficiency](../core-rules/proficiency.md) in the [Perception](../core-rules/skills/perception.md) skill.
 
-- **[Elven Weapon Training](https://bg3.wiki/wiki/Elven_Weapon_Training)**: You have [Proficiency](../core-rules/proficiency.md) with [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longbows](https://bg3.wiki/wiki/Longbows), and [Shortbows](https://bg3.wiki/wiki/Shortbows).
+- **[Elven Weapon Training](https://bg3.wiki/wiki/Elven_Weapon_Training)**: You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](../conditions/charmed.md), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping_(condition)).
+- **[Fey Ancestry](../features/passive/fey-ancestry.md)**: The Feywild casts a veil over your mind. You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](../conditions/charmed.md), and magic can't put you to [Sleep](../conditions/sleeping.md).
 
 ## Subraces
 
@@ -51,22 +51,22 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 - Cantrip: Choose 1 [Cantrip](../spells/spells.md) from the [Wizard](../classes/wizard.md) spell list. Note that this means these cantrips use [Intelligence](../core-rules/abilities/intelligence.md) as a casting stat.
 
-- [Acid Splash](https://bg3.wiki/wiki/Acid_Splash)
-- [Blade Ward](https://bg3.wiki/wiki/Blade_Ward)
-- [Bone Chill](https://bg3.wiki/wiki/Bone_Chill)
-- [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)
-- [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew)
-- [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights)
-- [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt)
-- [Friends](https://bg3.wiki/wiki/Friends)
-- [Light](https://bg3.wiki/wiki/Light)
-- [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)
-- [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
-- [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost)
-- [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp)
-- [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-- [True Strike](https://bg3.wiki/wiki/True_Strike)
+- [Acid Splash](../spells/level-0/acid-splash.md)
+- [Blade Ward](../spells/level-0/blade-ward.md)
+- [Bone Chill](../spells/level-0/bone-chill.md)
+- [Booming Blade](../spells/level-0/booming-blade.md)
+- [Bursting Sinew](../spells/level-0/bursting-sinew.md)
+- [Dancing Lights](../spells/level-0/dancing-lights.md)
+- [Fire Bolt](../spells/level-0/fire-bolt.md)
+- [Friends](../spells/level-0/friends.md)
+- [Light](../spells/level-0/light.md)
+- [Mage Hand](../spells/level-0/mage-hand.md)
+- [Minor Illusion](../spells/level-0/minor-illusion.md)
+- [Poison Spray](../spells/level-0/poison-spray.md)
+- [Ray of Frost](../spells/level-0/ray-of-frost.md)
+- [Shocking Grasp](../spells/level-0/shocking-grasp.md)
+- [Toll the Dead](../spells/level-0/toll-the-dead.md)
+- [True Strike](../spells/level-0/true-strike.md)
 
 ### Wood elf
 
@@ -78,7 +78,7 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 [Stealth](../core-rules/skills/stealth.md) Proficiency
 
-- **[Fleet of Foot](https://bg3.wiki/wiki/Fleet_of_Foot)**: • Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is increased by 1.5 m (5 ft).
+- **[Fleet of Foot](../features/passive/fleet-of-foot.md)**: • Your [Movement Speed](../core-rules/resources.md) is increased by 1.5 m (5 ft).
 
 ## Notable elves
 
@@ -93,14 +93,14 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 ### Wood elves
 
-- [Halsin](https://bg3.wiki/wiki/Halsin)
+- [Halsin](../creatures/halsin.md)
 - [Branthos](https://bg3.wiki/wiki/Branthos)
 - [Elifer](https://bg3.wiki/wiki/Elifer)
-- [Jeorna](https://bg3.wiki/wiki/Jeorna)
-- [Kagha](https://bg3.wiki/wiki/Kagha)
+- [Jeorna](../creatures/jeorna.md)
+- [Kagha](../creatures/kagha.md)
 - [Naoise Nallinto](https://bg3.wiki/wiki/Naoise_Nallinto)
 - [The Professor](https://bg3.wiki/wiki/The_Professor)
-- [Klaus](https://bg3.wiki/wiki/Klaus)
+- [Klaus](../creatures/klaus.md)
 
 ### Uncategorized elves
 
@@ -114,4 +114,4 @@ Across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), elven cultures differ — f
 
 ## Bugs
 
-- Cast animations are broken for "weapon spells" (actions that target a weapon, such as [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon) and [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)) used by Elf **Body Type 4** when wielding [Glaives](https://bg3.wiki/wiki/Glaive), [Halberds](https://bg3.wiki/wiki/Halberd), [Pikes](https://bg3.wiki/wiki/Pike), or [Tridents](https://bg3.wiki/wiki/Trident).
+- Cast animations are broken for "weapon spells" (actions that target a weapon, such as [Bind Pact Weapon](../features/actions/bind-pact-weapon.md) and [Basic Poison](../items/consumables/basic-poison.md)) used by Elf **Body Type 4** when wielding [Glaives](../equipment/weapons/glaive.md), [Halberds](../equipment/weapons/halberd.md), [Pikes](../equipment/weapons/pike.md), or [Tridents](../equipment/weapons/trident.md).

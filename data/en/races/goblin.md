@@ -15,7 +15,7 @@ wiki_categories:
 
 # Goblin
 
-**Goblins** are a small [humanoid](https://bg3.wiki/wiki/Humanoid) and non-playable [race](https://bg3.wiki/wiki/Race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*. Some Goblins are hostile [NPCs](../core-rules/non-player-characters.md) to the party, but others can be interacted with.
+**Goblins** are a small [humanoid](humanoid.md) and non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. Some Goblins are hostile [NPCs](../core-rules/non-player-characters.md) to the party, but others can be interacted with.
 
 > “ Weak, selfish humanoids. Though they often serve stronger races, they crave power and abuse what authority they obtain. „
 
@@ -34,14 +34,14 @@ Goblins are [small-sized](../core-rules/creature-size.md), which is advantageous
 
 #### Tactician only
 
-- **[Fury of the Small](https://bg3.wiki/wiki/Fury_of_the_Small)**: When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
+- **[Fury of the Small](https://bg3.wiki/wiki/Fury_of_the_Small)**: When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 
 ## Notable goblins
 
-- [Crusher](https://bg3.wiki/wiki/Crusher)
+- [Crusher](../creatures/crusher.md)
 - [Fezzerk](https://bg3.wiki/wiki/Fezzerk)
 - [Grat](https://bg3.wiki/wiki/Grat)
-- [Gut](https://bg3.wiki/wiki/Gut)
+- [Gut](../creatures/gut.md)
 - [Sazza](https://bg3.wiki/wiki/Sazza)
 
 ## Goblin enemy variants

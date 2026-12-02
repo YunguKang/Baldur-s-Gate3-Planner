@@ -15,9 +15,9 @@ wiki_categories:
 
 # Bird
 
-> See also: [Raven](https://bg3.wiki/wiki/Raven)
+> See also: [Raven](raven.md)
 
-**Birds** are a [race](https://bg3.wiki/wiki/Race) of [beast](https://bg3.wiki/wiki/Beast) creature. They can be encountered as [NPCs](https://bg3.wiki/wiki/NPC), summoned as allies, or even transformed into using special abilities.
+**Birds** are a [race](races.md) of [beast](../creatures/beast.md) creature. They can be encountered as [NPCs](../core-rules/non-player-characters.md), summoned as allies, or even transformed into using special abilities.
 
 > “ Their melodies fill the woods of Toril with a mellow sweetness, and their feathers paint brush strokes on even the dullest sky. „
 
@@ -25,9 +25,9 @@ wiki_categories:
 
 ## About birds
 
-Though the party encounters birds with varied personalities, all share low intelligence and the ability to fly. NPC birds can be conversed with using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+Though the party encounters birds with varied personalities, all share low intelligence and the ability to fly. NPC birds can be conversed with using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
-[Transmutation](https://bg3.wiki/wiki/Transmutation_School) wizards can transform into a bird using the [Shapechanger](https://bg3.wiki/wiki/Shapechanger) ability, as can [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) druids with [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven), or any character wearing the [Corvid Token](https://bg3.wiki/wiki/Corvid_Token).
+[Transmutation](../classes/subclasses/transmutation-school.md) wizards can transform into a bird using the [Shapechanger](../features/actions/shapechanger.md) ability, as can [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md) druids with [Wild Shape: Dire Raven](../features/actions/wild-shape-dire-raven.md), or any character wearing the [Corvid Token](../equipment/amulets/corvid-token.md).
 
 ## Bird characters
 

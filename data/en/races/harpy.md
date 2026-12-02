@@ -16,7 +16,7 @@ wiki_categories:
 
 # Harpy
 
-**Harpies** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) and non-playable [race](https://bg3.wiki/wiki/Race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Harpies** are a type of [monstrosity](../creatures/monstrosity.md) and non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Sadistic creatures with the legs and wings of a vulture and the body of an elf. Their sweet song enchants their prey, luring them to their deaths. „
 

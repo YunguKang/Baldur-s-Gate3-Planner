@@ -16,9 +16,9 @@ wiki_categories:
 
 # Boar
 
-> Not to be confused with [Hellsboar](https://bg3.wiki/wiki/Hellsboar)
+> Not to be confused with [Hellsboar](hellsboar.md)
 
-**Boars** are a type of [beast](https://bg3.wiki/wiki/Beast) found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They can be found as [NPC's](https://bg3.wiki/wiki/Npc) and spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), or summoned as a [companion](https://bg3.wiki/wiki/Boar_Companion) for [Beast Master](https://bg3.wiki/wiki/Beast_Master) [Ranger](https://bg3.wiki/wiki/Ranger) characters.
+**Boars** are a type of [beast](../creatures/beast.md) found in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They can be found as [NPC's](https://bg3.wiki/wiki/Npc) and spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md), or summoned as a [companion](../features/actions/boar-companion.md) for [Beast Master](../classes/subclasses/beast-master.md) [Ranger](../classes/ranger.md) characters.
 
 > “ Bulky and tusked, wild boar are at their most dangerous during mating season, and can use those tusks and the muscle in their bodies to gore and crush. „
 

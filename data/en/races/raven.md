@@ -16,7 +16,7 @@ wiki_categories:
 
 # Raven
 
-**Ravens** are a type of [bird](https://bg3.wiki/wiki/Bird) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Ravens** are a type of [bird](bird.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Ravens are often employed as messengers or decorative scene-setting by a certain kind of wizard (the kind that drinks out of skull goblets and owns dribbly candles). „
 
@@ -24,11 +24,11 @@ wiki_categories:
 
 ## About ravens
 
-Ravens are a type of bird found in several places, most notably in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two). Ravens are often associated with the [Raven Queen](https://forgottenrealms.fandom.com/wiki/Raven_Queen).
+Ravens are a type of bird found in several places, most notably in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md). Ravens are often associated with the [Raven Queen](https://forgottenrealms.fandom.com/wiki/Raven_Queen).
 
-They are generally low intelligence but higher than other animals, and can often be spoken to with [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+They are generally low intelligence but higher than other animals, and can often be spoken to with [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
-A raven companion, [Dire Raven Companion](https://bg3.wiki/wiki/Dire_Raven_Companion), is available to [Beast Master](https://bg3.wiki/wiki/Beast_Master) Rangers. [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids can transform into a raven using [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven).
+A raven companion, [Dire Raven Companion](../features/actions/dire-raven-companion.md), is available to [Beast Master](../classes/subclasses/beast-master.md) Rangers. [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md) Druids can transform into a raven using [Wild Shape: Dire Raven](../features/actions/wild-shape-dire-raven.md).
 
 ### Racial features
 
@@ -45,8 +45,8 @@ A raven companion, [Dire Raven Companion](https://bg3.wiki/wiki/Dire_Raven_Compa
 - [Corvus](https://bg3.wiki/wiki/Corvus)
 - [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer)
 - [Corvus Major](https://bg3.wiki/wiki/Corvus_Major)
-- [Dire Raven](https://bg3.wiki/wiki/Dire_Raven)
-- [Shadow-Cursed Raven](https://bg3.wiki/wiki/Shadow-Cursed_Raven)
+- [Dire Raven](../creatures/dire-raven.md)
+- [Shadow-Cursed Raven](../creatures/shadow-cursed-raven.md)
 
 ## Related items
 

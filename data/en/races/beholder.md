@@ -16,7 +16,7 @@ wiki_categories:
 
 # Beholder
 
-**Beholders** are a type of [aberration](https://bg3.wiki/wiki/Aberration) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They resemble a floating eyeball with smaller eyes on eyestalks.
+**Beholders** are a type of [aberration](aberration.md) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They resemble a floating eyeball with smaller eyes on eyestalks.
 
 > “ Aggressive and greedy aberrations that believe their own forms to be the ideal, and hold all others - be it other beholders or 'lesser beings' - in contempt. „
 
@@ -31,15 +31,15 @@ Beholders are large sphere-like creatures that resemble a giant floating head wi
 - **Base Racial Speed**: 12m / 40ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Beholder variants
 
-- [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Spectator](../creatures/spectator.md)
 
 ## Related items
 
-- [Beholder Iris](https://bg3.wiki/wiki/Beholder_Iris)
+- [Beholder Iris](../items/other/beholder-iris.md)
 - [Boiled Beholder Eyestalks](https://bg3.wiki/wiki/Boiled_Beholder_Eyestalks)
-- [Essence of Beholder Eye](https://bg3.wiki/wiki/Essence_of_Beholder_Eye)
+- [Essence of Beholder Eye](../items/other/essence-of-beholder-eye.md)
 - [Fables of Faerûn V: The Boy and the Beholder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_V:_The_Boy_and_the_Beholder)

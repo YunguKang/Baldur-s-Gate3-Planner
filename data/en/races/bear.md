@@ -15,7 +15,7 @@ wiki_categories:
 
 # Bear
 
-**Bears** are a non-playable [Race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Bears** are a non-playable [Race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Juggernauts of the animal world, bears are capable of walking on their hind legs, hibernating during colder seasons, and absolutely ruining your mountain hike. „
 
@@ -23,9 +23,9 @@ wiki_categories:
 
 ## About bears
 
-Bears are carnivorous mammals with stocky legs, long snouts and small, rounded ears. In combat, bears are notable for their large [health](https://bg3.wiki/wiki/Hit_points) pools and slashing claw attacks.
+Bears are carnivorous mammals with stocky legs, long snouts and small, rounded ears. In combat, bears are notable for their large [health](../core-rules/hit-points.md) pools and slashing claw attacks.
 
-Bears can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). [Beast Master](https://bg3.wiki/wiki/Beast_Master) Rangers may summon a [Bear Companion](https://bg3.wiki/wiki/Bear_Companion), and [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids may turn into a bear with [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear). [Halsin](https://bg3.wiki/wiki/Halsin) has the unique ability [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear).
+Bears can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). [Beast Master](../classes/subclasses/beast-master.md) Rangers may summon a [Bear Companion](../features/actions/bear-companion.md), and [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md) Druids may turn into a bear with [Wild Shape: Bear](../features/actions/wild-shape-bear.md). [Halsin](../creatures/halsin.md) has the unique ability [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear).
 
 ### Racial features
 
@@ -54,4 +54,4 @@ Bears can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_wi
 ## Bear-related abilities
 
 - [Aspect of the Beast (Bear)](https://bg3.wiki/wiki/Aspect_of_the_Beast_(Bear))
-- [Bear's Endurance](https://bg3.wiki/wiki/Bear%27s_Endurance)
+- [Bear's Endurance](https://bg3.wiki/wiki/Bear's_Endurance)

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Ox
 
-**Oxen** are a type of common [beast](https://bg3.wiki/wiki/Beast) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Oxen** are a type of common [beast](../creatures/beast.md) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## About oxen
 

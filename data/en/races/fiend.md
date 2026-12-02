@@ -14,7 +14,7 @@ wiki_categories:
 
 # Fiend
 
-> For the Warlock subclass, see [The Fiend](https://bg3.wiki/wiki/The_Fiend).
+> For the Warlock subclass, see [The Fiend](../classes/subclasses/the-fiend.md).
 
 **Fiends** are a type of [creature](../lists/list-of-creature-types.md) that are from the [Lower Planes](../locations/nine-hells.md). They are creatures born of pure evil.
 
@@ -24,7 +24,7 @@ wiki_categories:
 
 ## Characteristics
 
-Fiends come in a variety of forms and sizes. Some are intelligent, while others are not. They are so long-lived that they have an unknown lifespan; as such they do not grow old. With the possible exceptions of [Shovel](https://bg3.wiki/wiki/Shovel_(familiar)) and [Haarlep](https://bg3.wiki/wiki/Haarlep), most fiends in the game are from the (nine) Hells, rather than the Abyss.[1]
+Fiends come in a variety of forms and sizes. Some are intelligent, while others are not. They are so long-lived that they have an unknown lifespan; as such they do not grow old. With the possible exceptions of [Shovel](../creatures/shovel-familiar.md) and [Haarlep](https://bg3.wiki/wiki/Haarlep), most fiends in the game are from the (nine) Hells, rather than the Abyss.[1]
 
 Most fiend creatures are resistant or immune to [Fire](../unsorted/fire.md) damage, due to coming from the Lower Planes.
 
@@ -32,7 +32,7 @@ Most fiend creatures are resistant or immune to [Fire](../unsorted/fire.md) dama
 
 ### Cambion
 
-> Main articles: [Cambion](https://bg3.wiki/wiki/Cambion) and [Cambion](https://forgottenrealms.fandom.com/wiki/Cambion) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Cambion](cambion.md) and [Cambion](https://forgottenrealms.fandom.com/wiki/Cambion) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Scarlet-eyed and bitter-tempered, cambion are the bastard children of devils and mortals, a fusion of two Planes in one body. „
 
@@ -44,9 +44,9 @@ Cambion are half-humanoid half-fiend hybrids.
 
 - [Cirrus](https://bg3.wiki/wiki/Cirrus)
 - [Feena](https://bg3.wiki/wiki/Feena)
-- [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Mizora](../creatures/mizora.md)
 - [Raphael](https://bg3.wiki/wiki/Raphael)
-- [Vengeful Cambion](https://bg3.wiki/wiki/Vengeful_Cambion)
+- [Vengeful Cambion](../creatures/vengeful-cambion.md)
 - [Zhalk](../creatures/zhalk.md)
 
 ### Devil
@@ -67,7 +67,7 @@ Devils are highly lawful fiends that believe in order. They differ greatly from 
 
 ### Gnoll Flind
 
-> Main articles: [Flind](https://bg3.wiki/wiki/Flind) and [Flind](https://forgottenrealms.fandom.com/wiki/Flind) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Flind](../creatures/flind.md) and [Flind](https://forgottenrealms.fandom.com/wiki/Flind) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Feral, hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, Yeenoghu. „
 
@@ -77,11 +77,11 @@ Flinds are related to Gnolls, but are particularly strong and vicious and part-f
 
 #### Gnoll Flinds in Baldur's Gate 3
 
-- [Flind](https://bg3.wiki/wiki/Flind)
+- [Flind](../creatures/flind.md)
 
 ### Hellsboar
 
-> Main articles: [Hellsboar](https://bg3.wiki/wiki/Hellsboar) and [Hellsboar](https://forgottenrealms.fandom.com/wiki/Hellsboar) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Hellsboar](hellsboar.md) and [Hellsboar](https://forgottenrealms.fandom.com/wiki/Hellsboar) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Grafted with infernal iron and burning with hellfire, these porcine brutes are filled with a distinct brand of malice. „
 
@@ -91,15 +91,15 @@ Hellsboar are fiends that look like large boars, with large boney skulls.
 
 #### Hellsboars in Baldur's Gate 3
 
-- [Gilded Hellsboar](https://bg3.wiki/wiki/Gilded_Hellsboar)
-- [Lesser Hellsboar](https://bg3.wiki/wiki/Lesser_Hellsboar)
-- [Vengeful Boar](https://bg3.wiki/wiki/Vengeful_Boar_(creature))
+- [Gilded Hellsboar](../creatures/gilded-hellsboar.md)
+- [Lesser Hellsboar](../creatures/lesser-hellsboar.md)
+- [Vengeful Boar](../creatures/vengeful-boar-creature.md)
 
 *The Vengeful Boar is defined as its own race in game data, making it technically not a hellsboar.*
 
 ### Imp
 
-> Main articles: [Imp](https://bg3.wiki/wiki/Imp) and [Imp](https://forgottenrealms.fandom.com/wiki/Imp) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Imp](imp.md) and [Imp](https://forgottenrealms.fandom.com/wiki/Imp) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Cackling peddlers of infernal mischief, imps bind themselves to the service of more powerful devils who furnish them with commands. „
 
@@ -111,13 +111,13 @@ Imps are a small, manipulative fiends that serve their masters as foot soldiers 
 
 - [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp)
 - [Cruor](https://bg3.wiki/wiki/Cruor)
-- [Gilded Imp](https://bg3.wiki/wiki/Gilded_Imp)
-- [Lesser Imp](https://bg3.wiki/wiki/Lesser_Imp)
-- [Vengeful Imp](https://bg3.wiki/wiki/Vengeful_Imp_(creature))
+- [Gilded Imp](../creatures/gilded-imp.md)
+- [Lesser Imp](../creatures/lesser-imp.md)
+- [Vengeful Imp](../creatures/vengeful-imp-creature.md)
 
 ### Merregon
 
-> Main articles: [Merregon](https://bg3.wiki/wiki/Merregon) and [Merregon](https://forgottenrealms.fandom.com/wiki/Merregon) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Merregon](merregon.md) and [Merregon](https://forgottenrealms.fandom.com/wiki/Merregon) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ In life, these faceless legionnaires of the Nine Hells were soldiers who served evil without reservation. „
 
@@ -129,11 +129,11 @@ Merregon are the foot soldiers of the armies of most devils in the Nine Hells an
 
 - [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon)
 - [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire)
-- [Vengeful Merregon](https://bg3.wiki/wiki/Vengeful_Merregon)
+- [Vengeful Merregon](../creatures/vengeful-merregon.md)
 
 ### Succubus & Incubus
 
-> Main articles: [Succubus & Incubus](https://bg3.wiki/wiki/Succubus_&_Incubus) and [Succubus](https://forgottenrealms.fandom.com/wiki/Succubus) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Succubus & Incubus](succubus-and-incubus.md) and [Succubus](https://forgottenrealms.fandom.com/wiki/Succubus) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Native to the Lower Planes, succubi beckon those they seduce with soft fingers, concealing their claws beneath. „
 
@@ -165,34 +165,34 @@ Orthons are hulking humanoid fiends that serve as heavy infantry in the Nine Hel
 
 ### Quasit
 
-> Main article: [Quasit](https://bg3.wiki/wiki/Quasit) and [Quasit](https://forgottenrealms.fandom.com/wiki/Quasit) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main article: [Quasit](../creatures/quasit.md) and [Quasit](https://forgottenrealms.fandom.com/wiki/Quasit) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 Quasits are a chaotic race of fiend that embody wickedness and cruelty.
 
 #### Quasits in Baldur's Gate 3
 
 - [Conjured Quasit](https://bg3.wiki/wiki/Conjured_Quasit)
-- [Shovel](https://bg3.wiki/wiki/Shovel_(familiar))
+- [Shovel](../creatures/shovel-familiar.md)
 
 ## Related items
 
-- [Hammer of the Just](https://bg3.wiki/wiki/Hammer_of_the_Just) - additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage against fiends
-- [Holy Water](https://bg3.wiki/wiki/Holy_Water) - deals 3d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage against fiends
+- [Hammer of the Just](../equipment/weapons/hammer-of-the-just.md) - additional 1d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage against fiends
+- [Holy Water](https://bg3.wiki/wiki/Holy_Water) - deals 3d6 [Radiant](../core-rules/damage-types/radiant.md) damage against fiends
 - [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) - blinds nearby fiends
-- [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane) - deals additional damage and applies [Bane](../conditions/bane-condition.md) to fiends
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss'_Silver_Sword) - +1d4 bonus to attack rolls and damage against fiends
+- [The Undead Bane](../equipment/weapons/the-undead-bane.md) - deals additional damage and applies [Bane](../conditions/bane-condition.md) to fiends
+- [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) - +1d4 bonus to attack rolls and damage against fiends
 
 ## Related spells and abilities
 
-- [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate) - nearby fiends deal [Charisma](../core-rules/abilities/charisma.md) modifier additional damage with weapon attacks
-- [Divine Sense](https://bg3.wiki/wiki/Divine_Sense) - grants advantage on attack rolls against fiends
-- [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) - deals an additional 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) to fiends
-- [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) - deals an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) per turn to fiends
-- [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) - if successful, takes control of enemy fiend
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) - fiends have disadvantage against the target
-- [Turn the Faithless](https://bg3.wiki/wiki/Turn_the_Faithless) - turns fiends, causing them to flee
-- [Turn the Unholy](https://bg3.wiki/wiki/Turn_the_Unholy) - turns fiends, causing them to flee
-- [Undead Ward Aura](https://bg3.wiki/wiki/Undead_Ward_Aura) - allied fiends become resistant to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- [Aura of Hate](../features/actions/aura-of-hate.md) - nearby fiends deal [Charisma](../core-rules/abilities/charisma.md) modifier additional damage with weapon attacks
+- [Divine Sense](../features/actions/divine-sense.md) - grants advantage on attack rolls against fiends
+- [Divine Smite](../features/actions/divine-smite.md) - deals an additional 1d8 [Radiant](../core-rules/damage-types/radiant.md) to fiends
+- [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) - deals an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) per turn to fiends
+- [Planar Binding](../spells/level-5/planar-binding.md) - if successful, takes control of enemy fiend
+- [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) - fiends have disadvantage against the target
+- [Turn the Faithless](../features/actions/turn-the-faithless.md) - turns fiends, causing them to flee
+- [Turn the Unholy](../features/actions/turn-the-unholy.md) - turns fiends, causing them to flee
+- [Undead Ward Aura](https://bg3.wiki/wiki/Undead_Ward_Aura) - allied fiends become resistant to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Notes and references
 

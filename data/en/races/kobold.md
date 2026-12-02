@@ -15,7 +15,7 @@ wiki_categories:
 
 # Kobold
 
-**Kobolds** are a type of non-playable [Humanoid](https://bg3.wiki/wiki/Humanoid) race in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Kobolds** are a type of non-playable [Humanoid](humanoid.md) race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Clever but craven reptilians that overcome their physical ineptitude by banding together. „
 
@@ -23,22 +23,22 @@ wiki_categories:
 
 ## About Kobolds
 
-Kobolds resemble small scaley lizards that stand upright, and can be found at the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) and in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Kobolds resemble small scaley lizards that stand upright, and can be found at the [Rosymorn Monastery](../locations/rosymorn-monastery.md) and in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ### Racial Features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Small
 
-- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), your [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the target have [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../conditions/incapacitated-condition.md), your [Attack Rolls](../core-rules/attacks.md) against the target have [Advantage](../core-rules/advantage.md).
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) checks that rely on sight.
+- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 #### Tactician Only
 
-- **[Evasion](https://bg3.wiki/wiki/Evasion)**: Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it deals no damage if you succeed, and only half damage if you fail.
+- **[Evasion](../features/passive/evasion.md)**: Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md), it deals no damage if you succeed, and only half damage if you fail.
 
 ## Kobold characters
 

@@ -18,7 +18,7 @@ wiki_categories:
 
 > This article is about the race. For other uses, see [Ghoul (disambiguation)](https://bg3.wiki/wiki/Ghoul_(disambiguation)).
 
-**Ghouls** are a type of [undead](https://bg3.wiki/wiki/Undead) and non-playable [race](https://bg3.wiki/wiki/Race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Ghouls** are a type of [undead](undead.md) and non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Driven by their insatiable hunger for humanoid flesh, ghouls usually roam the night in packs. „
 
@@ -26,14 +26,14 @@ wiki_categories:
 
 ## About ghouls
 
-Ghouls devour the flesh of corpses and hunger for that of the living. Their claws can cause [paralysis](https://bg3.wiki/wiki/Paralysed), and they are immune to [Poison](https://bg3.wiki/wiki/Poison) damage.
+Ghouls devour the flesh of corpses and hunger for that of the living. Their claws can cause [paralysis](../conditions/paralysed.md), and they are immune to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Ghoul characters
 

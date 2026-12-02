@@ -14,7 +14,7 @@ wiki_categories:
 
 # Humanoid
 
-**Humanoids** are a type of bipedal [creature](https://bg3.wiki/wiki/List_of_creature_types) that can be frequently found throughout Baldur's Gate 3. They are the most common creature type, and include all [playable races](https://bg3.wiki/wiki/Races).
+**Humanoids** are a type of bipedal [creature](../lists/list-of-creature-types.md) that can be frequently found throughout Baldur's Gate 3. They are the most common creature type, and include all [playable races](races.md).
 
 > “ A collection of bipedal races, ranging from humans, elves, and halflings to goblins, gnolls, and kobolds. „
 
@@ -28,7 +28,7 @@ Humanoids primarily consist of non-monstrous, bipedal and intelligent creatures.
 
 ### Bugbear
 
-> Main articles: [Bugbear](https://bg3.wiki/wiki/Bugbear) and [Bugbear](https://forgottenrealms.fandom.com/wiki/Bugbear) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Bugbear](bugbear.md) and [Bugbear](https://forgottenrealms.fandom.com/wiki/Bugbear) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Hairy humanoids that crave carnage and treasure in equal measure. „
 
@@ -38,14 +38,14 @@ Bugbears are tall, hairy humanoids related to goblins who thrive in the heat of 
 
 #### Bugbears in Baldur's Gate 3
 
-- [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin)
+- [Bugbear Assassin](../creatures/bugbear-assassin.md)
 - [Chop](https://bg3.wiki/wiki/Chop)
 - [Grukkoh](https://bg3.wiki/wiki/Grukkoh)
 - [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv)
 
 ### Gnoll
 
-> Main articles: [Gnoll](https://bg3.wiki/wiki/Gnoll) and [Gnoll](https://forgottenrealms.fandom.com/wiki/Gnoll) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Gnoll](gnoll.md) and [Gnoll](https://forgottenrealms.fandom.com/wiki/Gnoll) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Feral, hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, Yeenoghu. „
 
@@ -62,7 +62,7 @@ Gnolls are large, bipedal hyena-like creatures that are consumed with a primal b
 
 ### Goblin
 
-> Main articles: [Goblin](https://bg3.wiki/wiki/Goblin) and [Goblin](https://forgottenrealms.fandom.com/wiki/Goblin) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Goblin](goblin.md) and [Goblin](https://forgottenrealms.fandom.com/wiki/Goblin) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Weak, selfish humanoids. Though they often serve stronger races, they crave power and abuse what authority they obtain. „
 
@@ -84,7 +84,7 @@ Goblins are small humanoid creatures who often live in underground caverns in la
 
 ### Hobgoblin
 
-> Main articles: [Hobgoblin](https://bg3.wiki/wiki/Hobgoblin) and [Hobgoblin](https://forgottenrealms.fandom.com/wiki/Hobgoblin) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Hobgoblin](hobgoblin.md) and [Hobgoblin](https://forgottenrealms.fandom.com/wiki/Hobgoblin) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Large, brutal humanoids that live for martial prowess, war, and glory. „
 
@@ -94,13 +94,13 @@ Hobgoblins are larger, stronger versions of Goblins and share many features, exc
 
 #### Hobgoblins in Baldur's Gate 3
 
-- [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
-- [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Dror Ragzlin](../creatures/dror-ragzlin.md)
+- [Blurg](../creatures/blurg.md)
 - [Kled](https://bg3.wiki/wiki/Kled)
 
 ### Kobold
 
-> Main articles: [Kobold](https://bg3.wiki/wiki/Kobold) and [Kobold](https://forgottenrealms.fandom.com/wiki/Kobold) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Kobold](kobold.md) and [Kobold](https://forgottenrealms.fandom.com/wiki/Kobold) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Clever but craven reptilians that overcome their physical ineptitude by banding together. „
 
@@ -116,7 +116,7 @@ Kobolds are very similar to goblins except they resemble small scaley lizards th
 
 ### Kuo-toa
 
-> Main articles: [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) and [Kuo-toa](https://forgottenrealms.fandom.com/wiki/Kuo-toa) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Kuo-toa](kuo-toa.md) and [Kuo-toa](https://forgottenrealms.fandom.com/wiki/Kuo-toa) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Mad, fish-like denizens of the Underdark. They revere imaginary gods with an insane religious fervour. „
 
@@ -130,11 +130,11 @@ Kuo-toa are humanoid, fish-like creatures which inhabit the seas but can occasio
 - [Cursed Kuo-Toa (melee)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(melee))
 - [Cursed Kuo-Toa (ranged)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(ranged))
 - [Cursed Kuo-Toa Chief](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief)
-- [Pooldripp](https://bg3.wiki/wiki/Pooldripp)
+- [Pooldripp](../creatures/pooldripp.md)
 
 ### Meazel
 
-> Main articles: [Meazel](https://bg3.wiki/wiki/Meazel) and [Meazel](https://forgottenrealms.fandom.com/wiki/Meazel) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Meazel](meazel.md) and [Meazel](https://forgottenrealms.fandom.com/wiki/Meazel) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Twisted, cruel hermits affected by the Shadowfell. Imbued with magic, they move through the shadows to snatch their victims. „
 
@@ -144,7 +144,7 @@ Meazel are small, hairy creatures that are recluses. When disturbed, they respon
 
 ### Shadar-kai
 
-> Main articles: [Shadar-kai](https://bg3.wiki/wiki/Shadar-kai) and [Shadar-kai](https://forgottenrealms.fandom.com/wiki/Shadar-kai_(elf)) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Shadar-kai](shadar-kai.md) and [Shadar-kai](https://forgottenrealms.fandom.com/wiki/Shadar-kai_(elf)) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ These elves were transformed by the Shadowfell, until nothing remained but a mournful, joyless existence between life and death. „
 
@@ -154,11 +154,11 @@ Shadar-kai are special elves who are bound to the [Shadowfell](https://bg3.wiki/
 
 #### Shadar-kai in Baldur's Gate 3
 
-- [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+- [He Who Was](../creatures/he-who-was.md)
 
 ### Werewolf
 
-> Main articles: [Werewolf](https://bg3.wiki/wiki/Werewolf) and [Werewolf](https://forgottenrealms.fandom.com/wiki/Werewolf) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Werewolf](werewolf.md) and [Werewolf](https://forgottenrealms.fandom.com/wiki/Werewolf) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Savage predators that spread their curse through biting other humanoids. 
 > 
@@ -178,30 +178,30 @@ Werewolves are savage predators created by a curse which is transmitted by being
 
 ### Other humanoids
 
-- [Aasimar](https://bg3.wiki/wiki/Aasimar)
+- [Aasimar](aasimar.md)
 - [Changeling](https://bg3.wiki/wiki/Changeling)
-- [Sahuagin](https://bg3.wiki/wiki/Sahuagin)
+- [Sahuagin](../creatures/sahuagin.md)
 
 ## Related items
 
 - [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying) - double damage against humanoid creatures
-- [Clown Hammer](https://bg3.wiki/wiki/Clown_Hammer) - [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter) is only applied if the target is humanoid
-- [Surgeon's Subjugation Amulet](https://bg3.wiki/wiki/Surgeon%27s_Subjugation_Amulet) - [Paralysing Critical](https://bg3.wiki/wiki/Paralysing_Critical) only paralyzes humanoid targets
+- [Clown Hammer](../equipment/weapons/clown-hammer.md) - [Hideous Laughter](../conditions/hideous-laughter.md) is only applied if the target is humanoid
+- [Surgeon's Subjugation Amulet](../equipment/amulets/surgeons-subjugation-amulet.md) - [Paralysing Critical](../features/passive/paralysing-critical.md) only paralyzes humanoid targets
 
 ## Related spells and abilities
 
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) - only works on humanoids
+- [Animate Dead](../spells/level-3/animate-dead.md) - only works on humanoids
 - [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - only works on monstrosities, humanoids, and beasts
-- [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) - grants [Happy](https://bg3.wiki/wiki/Happy) if the user is humanoid
+- [Ascendant Bite](../features/actions/ascendant-bite.md) - grants [Happy](https://bg3.wiki/wiki/Happy) if the user is humanoid
 - [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura) - affects beasts and humanoids (except elves)
-- [Charm Person](https://bg3.wiki/wiki/Charm_Person) - only works on humanoids
-- [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness) - only works on humanoids
-- [Crowning Strike](https://bg3.wiki/wiki/Crowning_Strike) - only usable on humanoids
-- [Dominate Person](https://bg3.wiki/wiki/Dominate_Person) - only works on humanoids
+- [Charm Person](../spells/level-1/charm-person.md) - only works on humanoids
+- [Crown of Madness](../spells/level-2/crown-of-madness.md) - only works on humanoids
+- [Crowning Strike](../features/actions/crowning-strike.md) - only usable on humanoids
+- [Dominate Person](../spells/level-5/dominate-person.md) - only works on humanoids
 - [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) - only works on humanoids
-- [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) - only works on beasts and humanoids
+- [Fungal Infestation](../features/actions/fungal-infestation.md) - only works on beasts and humanoids
 - [Garrotte (Meazel)](https://bg3.wiki/wiki/Garrotte_(Meazel)) - only works on humanoids
-- [Hold Person](https://bg3.wiki/wiki/Hold_Person) - only works on humanoids
+- [Hold Person](../spells/level-2/hold-person.md) - only works on humanoids
 - [Incubus Charm](https://bg3.wiki/wiki/Incubus_Charm) - only works on humanoids
 - [Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination) - only works on humanoids
 - [Singing](https://bg3.wiki/wiki/Singing) - only affects humanoids

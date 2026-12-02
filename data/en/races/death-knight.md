@@ -16,7 +16,7 @@ wiki_categories:
 
 # Death knight
 
-**Death knights** are a [race](https://bg3.wiki/wiki/Race) of [undead](https://bg3.wiki/wiki/Undead) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They were once [paladins](https://bg3.wiki/wiki/Paladin) in life, twisted in undeath into powerful and cruel entities.
+**Death knights** are a [race](races.md) of [undead](undead.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They were once [paladins](../classes/paladin.md) in life, twisted in undeath into powerful and cruel entities.
 
 > “ When a fallen paladin dies without atonement, it can be brought back from the grave as something entirely different - entirely evil. „
 
@@ -31,17 +31,17 @@ Death Knights appear fully clad in armour, such that you cannot see anything ben
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Improved Extra Attack](https://bg3.wiki/wiki/Improved_Extra_Attack)**: You can make two additional attacks after attacking with your main-hand weapon.
+- **[Improved Extra Attack](../features/passive/improved-extra-attack.md)**: You can make two additional attacks after attacking with your main-hand weapon.
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Spells](https://bg3.wiki/wiki/Spells) and other magical effects.
+- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
-- **[Revenant's Ire](https://bg3.wiki/wiki/Revenant%27s_Ire)**: This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- **[Revenant's Ire](https://bg3.wiki/wiki/Revenant's_Ire)**: This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
-- **[Parry](https://bg3.wiki/wiki/Parry)**: Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
+- **[Parry](https://bg3.wiki/wiki/Parry)**: Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
 
-- **[Riposte](https://bg3.wiki/wiki/Riposte_(passive_feature))**: When a hostile creature misses you with a melee attack, expend a superiority die to retaliate with a powerful strike that deals an additional [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) damage.
+- **[Riposte](../features/passive/riposte-passive-feature.md)**: When a hostile creature misses you with a melee attack, expend a superiority die to retaliate with a powerful strike that deals an additional [Superiority Die](../features/other/superiority-die.md) damage.
 
 ## Known death knight characters
 

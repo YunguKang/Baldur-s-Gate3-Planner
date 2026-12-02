@@ -14,7 +14,7 @@ wiki_categories:
 
 # Bulette
 
-**Bulette** are a [monstrosity](https://bg3.wiki/wiki/Monstrosity) and non-playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Bulette** are a [monstrosity](../creatures/monstrosity.md) and non-playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ The bulette's deep burrowing and powerful leap makes it an apex predator in nearly every terrain it finds itself in. „
 

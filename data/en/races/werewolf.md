@@ -15,7 +15,7 @@ wiki_categories:
 
 # Werewolf
 
-**Werewolves** are a non-playable [humanoid](https://bg3.wiki/wiki/Humanoid) race in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Werewolves** are a non-playable [humanoid](humanoid.md) race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Savage predators that spread their curse through biting other humanoids. 
 > 
@@ -25,7 +25,7 @@ wiki_categories:
 
 ## About werewolves
 
-Werewolves possess the feature [Multiattack: Wounded](https://bg3.wiki/wiki/Multiattack:_Wounded_(Werewolf)), and have the very rare distinction of being [immune](https://bg3.wiki/wiki/Immune) to non-magical Bludgeoning, Slashing, and Piercing damage. This makes them dangerous against opponents who do not wield magical weapons or cast spells.
+Werewolves possess the feature [Multiattack: Wounded](https://bg3.wiki/wiki/Multiattack:_Wounded_(Werewolf)), and have the very rare distinction of being [immune](../core-rules/resistances.md) to non-magical Bludgeoning, Slashing, and Piercing damage. This makes them dangerous against opponents who do not wield magical weapons or cast spells.
 
 Werewolves receive [Lycanthropic Fury](https://bg3.wiki/wiki/Lycanthropic_Fury) when they are damaged while their *attacker's* hitpoints are below 30% of their maximum ([see bugs](https://bg3.wiki/wiki/Lycanthropic_Fury_(condition)#Bugs)).
 
@@ -34,7 +34,7 @@ Werewolves receive [Lycanthropic Fury](https://bg3.wiki/wiki/Lycanthropic_Fury) 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Multiattack: Wounded](https://bg3.wiki/wiki/Multiattack:_Wounded_(Werewolf))**: Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Werewolf)) if the target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or if its [hit points](https://bg3.wiki/wiki/Hit_Points) are at 60% or less.
+- **[Multiattack: Wounded](https://bg3.wiki/wiki/Multiattack:_Wounded_(Werewolf))**: Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Werewolf)) if the target is [Prone](../conditions/prone.md) or if its [hit points](../core-rules/hit-points.md) are at 60% or less.
 
 ## Werewolf characters
 
@@ -52,5 +52,5 @@ Werewolves receive [Lycanthropic Fury](https://bg3.wiki/wiki/Lycanthropic_Fury) 
 
 ## Notes
 
-1. ↑ Arnell only appears transformed during flashbacks, and does so as a [Wolf](https://bg3.wiki/wiki/Wolf) proper.
+1. ↑ Arnell only appears transformed during flashbacks, and does so as a [Wolf](wolf.md) proper.
 2. ↑ A potential Werewolf origin character, cut during development.

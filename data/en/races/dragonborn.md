@@ -14,7 +14,7 @@ wiki_categories:
 
 # Dragonborn
 
-**Dragonborn** are a playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3). They have [resistance](https://bg3.wiki/wiki/Resistance) to a type of energy damage, and are able to make deadly [breath weapon](https://bg3.wiki/wiki/Breath_weapon) attacks. These abilities are affected by their dragonborn subrace. Dragonborn resemble draconic humanoids, can have scales in a variety of colours, and may or may not have a tail.
+**Dragonborn** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They have [resistance](../core-rules/resistances.md) to a type of energy damage, and are able to make deadly [breath weapon](../unsorted/breath-weapon.md) attacks. These abilities are affected by their dragonborn subrace. Dragonborn resemble draconic humanoids, can have scales in a variety of colours, and may or may not have a tail.
 
 > “ A proud race that values clan and skills above all else. Once enslaved by dragons, they strive to be self-sufficient, not wanting to be beholden to anyone, not even the gods. „
 
@@ -41,9 +41,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Acid Breath](https://bg3.wiki/wiki/Acid_Breath)**: Spew forth a column of acid, dealing 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Acid Breath](../features/actions/acid-breath.md)**: Spew forth a column of acid, dealing 2d6 [Acid](../core-rules/damage-types/acid.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-acid.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ### Blue dragonborn
 
@@ -53,9 +53,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
+- **[Lightning Breath](../features/actions/lightning-breath.md)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
 
 ### Brass dragonborn
 
@@ -65,9 +65,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Fire Breath (Line)](https://bg3.wiki/wiki/Fire_Breath_(Line))**: Spew forth a column of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
+- **[Fire Breath (Line)](../features/actions/fire-breath-line.md)**: Spew forth a column of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
 
 ### Bronze dragonborn
 
@@ -77,9 +77,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
+- **[Lightning Breath](../features/actions/lightning-breath.md)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Lightning))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
 
 ### Copper dragonborn
 
@@ -89,9 +89,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Acid Breath](https://bg3.wiki/wiki/Acid_Breath)**: Spew forth a column of acid, dealing 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Acid Breath](../features/actions/acid-breath.md)**: Spew forth a column of acid, dealing 2d6 [Acid](../core-rules/damage-types/acid.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Acid))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-acid.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ### Gold dragonborn
 
@@ -101,9 +101,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Fire Breath (Cone)](https://bg3.wiki/wiki/Fire_Breath_(Cone))**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
+- **[Fire Breath (Cone)](../features/actions/fire-breath-cone.md)**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
 
 ### Green dragonborn
 
@@ -113,9 +113,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Poison Breath](https://bg3.wiki/wiki/Poison_Breath)**: Spew forth a cone of poison, dealing 2d6 [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Poison Breath](../features/actions/poison-breath.md)**: Spew forth a cone of poison, dealing 2d6 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Poison))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-poison.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ### Red dragonborn
 
@@ -125,9 +125,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Fire Breath (Cone)](https://bg3.wiki/wiki/Fire_Breath_(Cone))**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
+- **[Fire Breath (Cone)](../features/actions/fire-breath-cone.md)**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Fire))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
 
 ### Silver dragonborn
 
@@ -137,9 +137,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Frost Breath](https://bg3.wiki/wiki/Frost_Breath)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
+- **[Frost Breath](../features/actions/frost-breath.md)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
 
 ### White dragonborn
 
@@ -149,15 +149,15 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Frost Breath](https://bg3.wiki/wiki/Frost_Breath)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
+- **[Frost Breath](../features/actions/frost-breath.md)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
 
-- **[Draconic Ancestry](https://bg3.wiki/wiki/Draconic_Ancestry_(Cold))**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
 
 ## Equipment
 
 Certain items have unique bonuses when wielded or worn by a Dragonborn.
 
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) ([Vicious Dragon Breath](https://bg3.wiki/wiki/Vicious_Dragon_Breath)): Enemies have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your dragonborn [breath weapon](https://bg3.wiki/wiki/Breath_weapon).
+- [Drakethroat Glaive](../equipment/weapons/drakethroat-glaive.md) ([Vicious Dragon Breath](../features/passive/vicious-dragon-breath.md)): Enemies have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against your dragonborn [breath weapon](../unsorted/breath-weapon.md).
 
 ## Notable dragonborn
 
@@ -171,7 +171,7 @@ Certain items have unique bonuses when wielded or worn by a Dragonborn.
 - [Medrash](https://bg3.wiki/wiki/Medrash)
 - [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
 - [Pritt Yellowbreath](https://bg3.wiki/wiki/Pritt_Yellowbreath)
-- [Quil Grootslang](https://bg3.wiki/wiki/Quil_Grootslang)
+- [Quil Grootslang](../creatures/quil-grootslang.md)
 - [Tarhun Mnemonis](https://bg3.wiki/wiki/Tarhun_Mnemonis)
 - [Thomas C. Quirkilious](https://bg3.wiki/wiki/Thomas_C._Quirkilious)
 
@@ -189,4 +189,4 @@ Certain items have unique bonuses when wielded or worn by a Dragonborn.
 
 ## Bugs
 
-- [Shortbows](https://bg3.wiki/wiki/Shortbows) and [Longbows](https://bg3.wiki/wiki/Longbows) do not make weapon sounds when fired by Dragonborns.
+- [Shortbows](../equipment/other/shortbows.md) and [Longbows](../equipment/other/longbows.md) do not make weapon sounds when fired by Dragonborns.

@@ -24,11 +24,11 @@ wiki_categories:
 
 ## About shadows
 
-They are twisted remnants of humanoids that were transformed by the [shadow curse](https://bg3.wiki/wiki/Shadow_curse). They are visually similar to [Wraiths](https://bg3.wiki/wiki/Wraith) but are, in fact, in their own eponymous [non-playable race](https://bg3.wiki/wiki/Non-playable_race).
+They are twisted remnants of humanoids that were transformed by the [shadow curse](../lore/shadow-curse.md). They are visually similar to [Wraiths](wraith.md) but are, in fact, in their own eponymous [non-playable race](https://bg3.wiki/wiki/Non-playable_race).
 
 ## Shadow enemy variants
 
-- [Shadow (creature)](https://bg3.wiki/wiki/Shadow_(creature))
+- [Shadow (creature)](../creatures/shadow-creature.md)
 - [Shadow Friend](https://bg3.wiki/wiki/Shadow_Friend)
 - [Shadow Plush](https://bg3.wiki/wiki/Shadow_Plush)
 
@@ -38,4 +38,4 @@ They are twisted remnants of humanoids that were transformed by the [shadow curs
 
 ## Related items
 
-- [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) - grants [Conjure Shadow Lantern Wraith](https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith) which conjures an allied shadow.
+- [Shadow Lantern](../equipment/weapons/shadow-lantern.md) - grants [Conjure Shadow Lantern Wraith](../spells/level-6/conjure-shadow-lantern-wraith.md) which conjures an allied shadow.

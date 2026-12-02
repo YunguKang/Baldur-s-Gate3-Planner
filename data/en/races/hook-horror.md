@@ -16,7 +16,7 @@ wiki_categories:
 
 # Hook horror
 
-**Hook horrors** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Hook horrors** are a type of [monstrosity](../creatures/monstrosity.md) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Vulture-like, with a chitinous exoskeleton, the Hook Horror is a bipedal subterranean creature with razor-sharp hooks instead of hands. „
 
@@ -31,9 +31,9 @@ They are large, vulture-like creatures with beaks for mouths and hooks for limbs
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Large
 
-- **[Blindsight](https://bg3.wiki/wiki/Blindsight)**: This creature can perceive its surroundings without relying on sight.
+- **[Blindsight](../features/passive/blindsight.md)**: This creature can perceive its surroundings without relying on sight.
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Hook horror variants
 

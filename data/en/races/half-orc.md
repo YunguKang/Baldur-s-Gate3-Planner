@@ -14,7 +14,7 @@ wiki_categories:
 
 # Half-Orc
 
-**Half-orcs** are a playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3). They are born of both [human](human.md) and [orc](https://bg3.wiki/wiki/Orc) ancestry, and exhibit a blend of orcish and human characteristics, their appearances varying widely.
+**Half-orcs** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are born of both [human](human.md) and [orc](https://bg3.wiki/wiki/Orc) ancestry, and exhibit a blend of orcish and human characteristics, their appearances varying widely.
 
 > “ Creatures of intense emotion, half-orcs are more inclined to act than contemplate - whether the rage burning their bodies compels them to fight, or the love filling their hearts inspires acts of incredible kindness. „
 
@@ -32,13 +32,13 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Relentless Endurance](https://bg3.wiki/wiki/Relentless_Endurance)**: If you reach 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of becoming [Downed](../conditions/downed.md).
+- **[Relentless Endurance](../features/passive/relentless-endurance.md)**: If you reach 0 [hit points](../core-rules/hit-points.md), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of becoming [Downed](../conditions/downed.md).
 
-- **[Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks)**: When you land a [Critical Hit](../core-rules/critical-hit.md) with a melee weapon attack, you deal an extra dice of weapon damage.
+- **[Savage Attacks](../features/passive/savage-attacks.md)**: When you land a [Critical Hit](../core-rules/critical-hit.md) with a melee weapon attack, you deal an extra dice of weapon damage.
 
 ## Notable half-orcs
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
+- [Bedi](../creatures/bedi.md)
 - [Enforcer Skoona](https://bg3.wiki/wiki/Skoona)
 - [Gronch](https://bg3.wiki/wiki/Gronch)
 - [Kansif](https://bg3.wiki/wiki/Kansif)
@@ -49,7 +49,7 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 - [Somi](https://bg3.wiki/wiki/Somi)
 - [Tairn](https://bg3.wiki/wiki/Tairn)
 - [Tusgront](https://bg3.wiki/wiki/Tusgront)
-- [Disciple Z'rell](https://bg3.wiki/wiki/Z'rell)
+- [Disciple Z'rell](../creatures/zrell.md)
 
 ## See also
 

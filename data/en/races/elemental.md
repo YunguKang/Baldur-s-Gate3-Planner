@@ -14,7 +14,7 @@ wiki_categories:
 
 # Elemental
 
-**Elementals** are a type of [creature](https://bg3.wiki/wiki/List_of_creature_types) that hail from the [Elemental planes](https://forgottenrealms.fandom.com/wiki/Elemental_planes). They are creatures that embody a single elemental plane.
+**Elementals** are a type of [creature](../lists/list-of-creature-types.md) that hail from the [Elemental planes](https://forgottenrealms.fandom.com/wiki/Elemental_planes). They are creatures that embody a single elemental plane.
 
 > “ Creatures native to the Elemental Planes. They range from simple masses of a specific element to beings infused with elemental energy. „
 
@@ -28,7 +28,7 @@ Elementals come in a wide variety of forms and sizes depending on their element.
 
 ### Azer
 
-> Main articles: [Azer](https://bg3.wiki/wiki/Azer) and [Azer](https://forgottenrealms.fandom.com/wiki/Azer) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Azer](azer.md) and [Azer](https://forgottenrealms.fandom.com/wiki/Azer) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Master craftsmen and expert miners made from bronze and fire. „
 
@@ -38,7 +38,7 @@ Azer are dwarf-like creatures with bronze skin that burns so hot that their weap
 
 ### Mephit
 
-> Main articles: [Mephit](https://bg3.wiki/wiki/Mephit) and [Mephit](https://forgottenrealms.fandom.com/wiki/Mephit) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Mephit](mephit.md) and [Mephit](https://forgottenrealms.fandom.com/wiki/Mephit) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Capricious, vulgar, and rarely endearing - except to their masters. Mephits are curious, impish creatures from the Elemental Planes. „
 
@@ -48,10 +48,10 @@ Mephits are imp-like creatures that enjoy being tricksters.
 
 #### Mephits in Baldur's Gate 3
 
-- [Grease Mephit](https://bg3.wiki/wiki/Grease_Mephit)
-- [Ice Mephit](https://bg3.wiki/wiki/Ice_Mephit)
-- [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit)
-- [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit)
+- [Grease Mephit](../creatures/grease-mephit.md)
+- [Ice Mephit](../creatures/ice-mephit.md)
+- [Magma Mephit](../creatures/magma-mephit.md)
+- [Mud Mephit](../creatures/mud-mephit.md)
 
 ### Mud Elemental
 
@@ -75,27 +75,27 @@ Lava elementals are similar in appearance to earth elementals except they are ma
 
 ## Other
 
-- [Air Elemental](https://bg3.wiki/wiki/Air_Elemental)
-- [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon)
-- [Djinni](https://bg3.wiki/wiki/Djinni)
-- [Earth Elemental](https://bg3.wiki/wiki/Earth_Elemental)
-- [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon)
-- [Fire Elemental](https://bg3.wiki/wiki/Fire_Elemental)
-- [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon)
-- [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere_(creature))
-- [Hell Sphere](https://bg3.wiki/wiki/Hell_Sphere)
-- [Water Elemental](https://bg3.wiki/wiki/Water_Elemental)
-- [Water Myrmidon](https://bg3.wiki/wiki/Water_Myrmidon)
+- [Air Elemental](../creatures/air-elemental.md)
+- [Air Myrmidon](../creatures/air-myrmidon.md)
+- [Djinni](../creatures/djinni.md)
+- [Earth Elemental](../creatures/earth-elemental.md)
+- [Earth Myrmidon](../creatures/earth-myrmidon.md)
+- [Fire Elemental](../creatures/fire-elemental.md)
+- [Fire Myrmidon](../creatures/fire-myrmidon.md)
+- [Flaming Sphere](../creatures/flaming-sphere-creature.md)
+- [Hell Sphere](../creatures/hell-sphere.md)
+- [Water Elemental](../creatures/water-elemental.md)
+- [Water Myrmidon](../creatures/water-myrmidon.md)
 
 ## Related items
 
 - [Arrow of Elemental Slaying](https://bg3.wiki/wiki/Arrow_of_Elemental_Slaying) - deals double damage against Constructs
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword) - +1d4 bonus to attack rolls and damage against elementals
+- [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) - +1d4 bonus to attack rolls and damage against elementals
 
 ## Related spells and abilities
 
-- [Banishing Smite](https://bg3.wiki/wiki/Banishing_Smite) - if successful, banishes an elemental back to their plane of existence.
+- [Banishing Smite](../spells/level-5/banishing-smite.md) - if successful, banishes an elemental back to their plane of existence.
 - [Blood Frenzy](https://bg3.wiki/wiki/Blood_Frenzy) - won't grant advantage against injured elementals
-- [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) - if successful, takes control of enemy elemental
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) - elementals have disadvantage against the target
-- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) - won't apply [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw) to elementals
+- [Planar Binding](../spells/level-5/planar-binding.md) - if successful, takes control of enemy elemental
+- [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) - elementals have disadvantage against the target
+- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) - won't apply [Crawling Gnaw](../conditions/crawling-gnaw.md) to elementals

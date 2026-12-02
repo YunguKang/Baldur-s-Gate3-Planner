@@ -16,7 +16,7 @@ wiki_categories:
 
 # Meenlock
 
-**Meenlocks** are a type of [fey](https://bg3.wiki/wiki/Fey) and non-playable race in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Meenlocks** are a type of [fey](../creatures/fey.md) and non-playable race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ These crustacean-like Fey are spawned by fear and seek to destroy all that is good, innocent, and beautiful. „
 
@@ -31,9 +31,9 @@ Meenlocks are crustacean-like critters with large, paralysing claws, and a prese
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Small
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Light Sensitivity](https://bg3.wiki/wiki/Light_Sensitivity)**: While in bright light, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- **[Light Sensitivity](https://bg3.wiki/wiki/Light_Sensitivity)**: While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
 
 ## Meenlock variants
 

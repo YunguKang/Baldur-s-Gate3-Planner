@@ -15,7 +15,7 @@ wiki_categories:
 
 # Gnoll
 
-**Gnolls** are non-playable [humanoid](https://bg3.wiki/wiki/Humanoid) creatures in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They closely resemble [hyenas](https://bg3.wiki/wiki/Hyena) and are consumed with a primal bloodlust and hunger. Oftentimes, gnolls worship the demon lord [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
+**Gnolls** are non-playable [humanoid](humanoid.md) creatures in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They closely resemble [hyenas](hyena.md) and are consumed with a primal bloodlust and hunger. Oftentimes, gnolls worship the demon lord [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
 
 > “ Feral, hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, Yeenoghu. „
 
@@ -27,23 +27,23 @@ Gnolls are a race of carnivorous humanoids, tall and lean with a craving for the
 
 ### Flinds
 
-Flinds are a stronger and more vicious cousin to gnolls who have become part [fiend](https://bg3.wiki/wiki/Fiend). They often command war bands of gnolls but are otherwise solitary hunters. A gnoll who vanquishes a flind is said to transform into a flind themselves; however, *Baldur's Gate 3* has no such mechanic.
+Flinds are a stronger and more vicious cousin to gnolls who have become part [fiend](fiend.md). They often command war bands of gnolls but are otherwise solitary hunters. A gnoll who vanquishes a flind is said to transform into a flind themselves; however, *Baldur's Gate 3* has no such mechanic.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Rampage](https://bg3.wiki/wiki/Rampage)**: When a Gnoll [Downs](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, the gnoll can use a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action) to move up to half its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) and make a bite attack.
+- **[Rampage](https://bg3.wiki/wiki/Rampage)**: When a Gnoll [Downs](../conditions/downed.md) a creature with a melee attack, the gnoll can use a [Bonus Action](../core-rules/resources.md) to move up to half its [Movement Speed](../core-rules/resources.md) and make a bite attack.
 
 ## Gnoll characters
 
-- ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27)
-- [Flind](https://bg3.wiki/wiki/Flind)
-- ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27)
-- ['Tomelia'](https://bg3.wiki/wiki/%27Tomelia%27)
+- ['Barnabus'](../creatures/barnabus.md)
+- [Flind](../creatures/flind.md)
+- ['Timothy'](https://bg3.wiki/wiki/'Timothy')
+- ['Tomelia'](https://bg3.wiki/wiki/'Tomelia')
 
 ## Gnoll enemy variants
 
@@ -54,4 +54,4 @@ Flinds are a stronger and more vicious cousin to gnolls who have become part [fi
 
 ## Notes
 
-- Prior to Patch 6, gnolls were categorized as [monstrosities](https://bg3.wiki/wiki/Monstrosity) rather than [humanoids](https://bg3.wiki/wiki/Humanoid). This change makes *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)* more similar to 5th Edition D&D (which also categorizes gnolls as humanoids).
+- Prior to Patch 6, gnolls were categorized as [monstrosities](../creatures/monstrosity.md) rather than [humanoids](humanoid.md). This change makes *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* more similar to 5th Edition D&D (which also categorizes gnolls as humanoids).

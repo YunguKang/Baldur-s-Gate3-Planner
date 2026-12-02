@@ -14,7 +14,7 @@ wiki_categories:
 
 # Dwarf
 
-**Dwarves** are a playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3).
+**Dwarves** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ As durable and unyielding as their homes of stone, dwarves are some of the finest warriors, miners, and smiths of Faerûn. „
 
@@ -24,18 +24,18 @@ wiki_categories:
 
 Dwarves are a stalwart and ancient people, shaped by stone, steel, and unyielding tradition. Dwelling in mountain halls and subterranean strongholds, they hold craftsmanship, clan loyalty, and ancestral honor as central pillars of their culture.[1] Their lives are long, their memories longer still, and every triumph or grievance is etched into song and stone.[2] Patience and discipline guide them, whether at the forge, the council table, or the battlefield.
 
-Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), where various subraces exist.[3] Shield dwarves[4] and gold dwarves[5] fiercely uphold the legacies of their clans and mountain kingdoms, while [duergar](dwarf.md) – the gray dwarves of the [Underdark](https://bg3.wiki/wiki/Underdark) – embody a harsher existence forged through ancient enslavement by illithids, relying on cunning, secrecy, and iron will.[6] Across Faerûn, dwarves are respected for their skill, resilience, and loyalty – remaining steadfast allies and formidable foes.
+Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), where various subraces exist.[3] Shield dwarves[4] and gold dwarves[5] fiercely uphold the legacies of their clans and mountain kingdoms, while [duergar](dwarf.md) – the gray dwarves of the [Underdark](../locations/underdark.md) – embody a harsher existence forged through ancient enslavement by illithids, relying on cunning, secrecy, and iron will.[6] Across Faerûn, dwarves are respected for their skill, resilience, and loyalty – remaining steadfast allies and formidable foes.
 
 ## Racial features
 
 - **Base Racial Speed**: You can move 7.5 m (25 ft) per turn.
 - **Size**: Medium
 
-- **[Dwarven Combat Training](https://bg3.wiki/wiki/Dwarven_Combat_Training)**: You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](https://bg3.wiki/wiki/Battleaxes), [Handaxes](https://bg3.wiki/wiki/Handaxes), [Light Hammers](https://bg3.wiki/wiki/Light_Hammers), and [Warhammers](https://bg3.wiki/wiki/Warhammers).
+- **[Dwarven Combat Training](https://bg3.wiki/wiki/Dwarven_Combat_Training)**: You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned) and you have [Resistance](https://bg3.wiki/wiki/Resistance) against [Poison](https://bg3.wiki/wiki/Poison) damage.
+- **[Dwarven Resilience](../features/passive/dwarven-resilience.md)**: You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Poisoned](../conditions/poisoned.md) and you have [Resistance](../core-rules/resistances.md) against [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Subraces
 
@@ -47,7 +47,7 @@ Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), 
 
 #### Subrace features
 
-- **[Dwarven Toughness](https://bg3.wiki/wiki/Dwarven_Toughness)**: You have 1 extra maximum [hit points](../core-rules/hit-points.md) per level.
+- **[Dwarven Toughness](../features/passive/dwarven-toughness.md)**: You have 1 extra maximum [hit points](../core-rules/hit-points.md) per level.
 
 ### Shield dwarf
 
@@ -57,7 +57,7 @@ Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), 
 
 #### Subrace features
 
-- **[Dwarven Armour Training](https://bg3.wiki/wiki/Dwarven_Armour_Training)**: You have [Armour Proficiency](../core-rules/proficiency.md) with [Light armour](../equipment/armour/armour.md) and [Medium armour](../equipment/armour/armour.md).
+- **[Dwarven Armour Training](../features/passive/dwarven-armour-training.md)**: You have [Armour Proficiency](../core-rules/proficiency.md) with [Light armour](../equipment/armour/armour.md) and [Medium armour](../equipment/armour/armour.md).
 
 ### Duergar
 
@@ -69,9 +69,9 @@ Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), 
 
 - **[Superior Darkvision](../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
-- **[Duergar Resilience](https://bg3.wiki/wiki/Duergar_Resilience)**: An affected creature has [Advantage](../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Illusions](https://bg3.wiki/wiki/Illusion) and against being [Charmed](../unsorted/charmed-status-group.md) or [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
+- **[Duergar Resilience](../features/passive/duergar-resilience.md)**: An affected creature has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Illusions](../lists/illusion.md) and against being [Charmed](../unsorted/charmed-status-group.md) or [Paralysed](../conditions/paralysed.md).
 
-- **Duergar Magic**: You gain the access to the following [Cantrips](../spells/lists/list-of-cantrips.md): • Level 3: [Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest), does not require [Concentration](../core-rules/concentration.md) and does not use Spell Slots).<br>• Level 5: [Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Recharge: Per combat, does not use Spell Slots).
+- **Duergar Magic**: You gain the access to the following [Cantrips](../spells/lists/list-of-cantrips.md): • Level 3: [Enlarge](../spells/level-0/enlarge-duergar.md) (Recharge: [Long rest](../core-rules/resting.md), does not require [Concentration](../core-rules/concentration.md) and does not use Spell Slots).<br>• Level 5: [Invisibility](../spells/level-0/invisibility-duergar.md) (Recharge: Per combat, does not use Spell Slots).
 
 #### NPC characters
 
@@ -97,7 +97,7 @@ Due to the position Laduguer takes within duergar society, only duergar [Clerics
 
 Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses can be enabled by being [disguised](../spells/level-1/disguise-self.md) as one before equipping the item.
 
-- [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower): [Dwarven Thrower (passive feature)](https://bg3.wiki/wiki/Dwarven_Thrower_(passive_feature)) - a Dwarf throwing this warhammer deals an extra 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. If the target is a Large, Huge or Gargantuan creature, the strike deals an additional 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- [Dwarven Thrower](../equipment/weapons/dwarven-thrower.md): [Dwarven Thrower (passive feature)](../features/passive/dwarven-thrower-passive-feature.md) - a Dwarf throwing this warhammer deals an extra 1d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. If the target is a Large, Huge or Gargantuan creature, the strike deals an additional 2d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
 - [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves): [Nimblefinger](https://bg3.wiki/wiki/Nimblefinger) - a Dwarf wearing this gloves gains +1 Dexterity.
 
 ## Notable dwarves
@@ -106,20 +106,20 @@ Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses
 
 - [Baelen Bonecloak](../creatures/baelen-bonecloak.md)
 - [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
-- [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
-- [Dolor](https://bg3.wiki/wiki/Dolor)
+- [Derryth Bonecloak](../creatures/derryth-bonecloak.md)
+- [Dolor](../creatures/dolor.md)
 - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon)
 - [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
-- [Hope](https://bg3.wiki/wiki/Hope)
-- [Helsik](https://bg3.wiki/wiki/Helsik)
-- [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
-- [Nettie](https://bg3.wiki/wiki/Nettie)
+- [Hope](../creatures/hope.md)
+- [Helsik](../creatures/helsik.md)
+- [Korrilla](../creatures/korrilla-hearthflame.md)
+- [Nettie](../creatures/nettie.md)
 - [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)
 - [Redhammer the Diviser](https://bg3.wiki/wiki/Redhammer)
 
 ### Shield dwarves
 
-- [Delverdenn](https://bg3.wiki/wiki/Delverdenn)
+- [Delverdenn](../creatures/delverdenn.md)
 - [Malek Stones](https://bg3.wiki/wiki/Malek_Stones)
 - [Old Troutman](https://bg3.wiki/wiki/Old_Troutman)
 
@@ -132,11 +132,11 @@ Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses
 
 - [Brathwen](https://bg3.wiki/wiki/Brathwen)
 - [Corsair Greymon](https://bg3.wiki/wiki/Greymon)
-- [Elder Brithvar](https://bg3.wiki/wiki/Brithvar)
-- [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
-- [Havkelaag](https://bg3.wiki/wiki/Havkelaag)
+- [Elder Brithvar](../creatures/brithvar.md)
+- [Gekh Coal](../creatures/gekh-coal.md)
+- [Havkelaag](../creatures/havkelaag.md)
 - [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall)
-- [Morghal](https://bg3.wiki/wiki/Morghal)
+- [Morghal](../creatures/morghal.md)
 - [Murmath](https://bg3.wiki/wiki/Murmath)
 - [Pistle](https://bg3.wiki/wiki/Pistle)
 - [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
@@ -153,10 +153,10 @@ Certain items have unique bonuses when wielded or worn by a Dwarf. These bonuses
 ## Bugs
 
 - Dwarves are subject to bugs resulting from errors in animation scripting:
-  - Due to a timing error, reactions such as [Deflect Missiles](https://bg3.wiki/wiki/Deflect_Missiles) cannot be used against Dwarves attacking with two-handed crossbows as the attack animation finishes before the reaction can trigger.
-  - Due to erroneous animation binding of [Off-Hand Melee Attacks](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) initiated from outside melee range, i.e., 1.5 m (5 ft), male Dwarves perform two off-hand attacks from a single off-hand melee attack (1 [Bonus Action](../core-rules/resources.md)) when a specific combination of weapons is equipped:
-    - The main-hand weapon must be `Small1H`: any [Dagger](https://bg3.wiki/wiki/Dagger) or a [Practice Sword](https://bg3.wiki/wiki/Practice_Sword)
-    - The off-hand weapon must be a `Piercing1H` or `Javelin1H`: any [Shortsword](https://bg3.wiki/wiki/Shortsword) (except Practice Sword), [Rapier](https://bg3.wiki/wiki/Rapier), [Javelin](https://bg3.wiki/wiki/Javelin), [Spear](https://bg3.wiki/wiki/Spear), or [Trident](https://bg3.wiki/wiki/Trident)
+  - Due to a timing error, reactions such as [Deflect Missiles](../features/passive/deflect-missiles.md) cannot be used against Dwarves attacking with two-handed crossbows as the attack animation finishes before the reaction can trigger.
+  - Due to erroneous animation binding of [Off-Hand Melee Attacks](../features/actions/off-hand-attack-melee.md) initiated from outside melee range, i.e., 1.5 m (5 ft), male Dwarves perform two off-hand attacks from a single off-hand melee attack (1 [Bonus Action](../core-rules/resources.md)) when a specific combination of weapons is equipped:
+    - The main-hand weapon must be `Small1H`: any [Dagger](../equipment/weapons/dagger.md) or a [Practice Sword](../equipment/weapons/practice-sword.md)
+    - The off-hand weapon must be a `Piercing1H` or `Javelin1H`: any [Shortsword](../equipment/weapons/shortsword.md) (except Practice Sword), [Rapier](../equipment/weapons/rapier.md), [Javelin](../equipment/weapons/javelin.md), [Spear](../equipment/weapons/spear.md), or [Trident](../equipment/weapons/trident.md)
 
 ## Notes and references
 

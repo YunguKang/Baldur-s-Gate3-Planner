@@ -15,7 +15,7 @@ wiki_categories:
 
 # Bugbear
 
-**Bugbears** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race). They are hairy [humanoids](https://bg3.wiki/wiki/Humanoid) that thrive in battle and are fond of raiding, hunting, and ambushing.
+**Bugbears** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race). They are hairy [humanoids](humanoid.md) that thrive in battle and are fond of raiding, hunting, and ambushing.
 
 > “ Hairy humanoids that crave carnage and treasure in equal measure. „
 
@@ -23,25 +23,25 @@ wiki_categories:
 
 ## About bugbears
 
-Bugbears often fight alongside [goblins](https://bg3.wiki/wiki/Goblin) and other members of the [Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute). These hairy humanoids crave carnage and treasure in equal measure, using a mix of brute force and guile to meet their needs.
+Bugbears often fight alongside [goblins](goblin.md) and other members of the [Absolute](../unsorted/absolute.md). These hairy humanoids crave carnage and treasure in equal measure, using a mix of brute force and guile to meet their needs.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Brute](https://bg3.wiki/wiki/Brute)**: Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
+- **[Brute](https://bg3.wiki/wiki/Brute)**: Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
 
 #### Tactician Only
 
-- **[Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker)**: When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- **[Savage Attacker](../features/passive/savage-attacker.md)**: When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Bugbear characters
 
-- [Bao'ek'nuk](https://bg3.wiki/wiki/Bao%27ek%27nuk)
-- [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin)
+- [Bao'ek'nuk](https://bg3.wiki/wiki/Bao'ek'nuk)
+- [Bugbear Assassin](../creatures/bugbear-assassin.md)
 - [Chop](https://bg3.wiki/wiki/Chop)
 - [Fyodor](https://bg3.wiki/wiki/Fyodor)
 - [Grukkoh](https://bg3.wiki/wiki/Grukkoh)

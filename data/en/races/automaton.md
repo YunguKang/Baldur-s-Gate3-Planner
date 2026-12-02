@@ -16,7 +16,7 @@ wiki_categories:
 
 # Automaton
 
-**Automatons** are non-playable [construct](https://bg3.wiki/wiki/Construct) creatures in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They look like mechanical creatures, often with facial features derived from their creator or creature they were trying to emulate.
+**Automatons** are non-playable [construct](../creatures/construct.md) creatures in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They look like mechanical creatures, often with facial features derived from their creator or creature they were trying to emulate.
 
 > “ Once a blueprint, now an indication of modern technology, this machine can only ever be a facsimile of a real person. „
 

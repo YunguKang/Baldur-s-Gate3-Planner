@@ -16,11 +16,11 @@ wiki_categories:
 
 # Mummy
 
-> See also: [Mummy lord](https://bg3.wiki/wiki/Mummy_lord)
+> See also: [Mummy lord](mummy-lord.md)
 
 > Not to be confused with [Mummy (wraith)](https://bg3.wiki/wiki/Mummy_(wraith))
 
-**Mummies** are a non-playable [undead](https://bg3.wiki/wiki/Undead) race in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Mummies** are a non-playable [undead](undead.md) race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Shambling, their bodies clothed with rotted scraps of funereal wrappings, mummies bring their malice with them out of their tombs. „
 
@@ -33,9 +33,9 @@ wiki_categories:
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Multiattack: Frightened](https://bg3.wiki/wiki/Multiattack:_Frightened)**: The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+- **[Multiattack: Frightened](https://bg3.wiki/wiki/Multiattack:_Frightened)**: The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
 
 ## Mummy characters
 

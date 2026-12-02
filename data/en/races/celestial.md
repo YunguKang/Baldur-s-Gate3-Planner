@@ -28,7 +28,7 @@ Celestials come in a variety of forms and sizes and are united in their common c
 
 ### Hollyphant
 
-> Main articles: [Hollyphant](https://bg3.wiki/wiki/Hollyphant) and [Hollyphant](https://forgottenrealms.fandom.com/wiki/Hollyphant) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Hollyphant](hollyphant.md) and [Hollyphant](https://forgottenrealms.fandom.com/wiki/Hollyphant) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Bobbing like corks in the earnest, busy muddle-puddle of their lives, hollyphants are sweet-natured little pachyderms who often serve as helpers to good-aligned deities. „
 
@@ -42,11 +42,11 @@ Hollyphant are winged miniature elephant-like creatures with golden fur.
 
 ## Other
 
-- [Deva](https://bg3.wiki/wiki/Deva)
-- [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+- [Deva](../creatures/deva.md)
+- [Moonlight Sliver](../creatures/moonlight-sliver.md)
 
 ## Related spells and abilities
 
-- [Divine Sense](https://bg3.wiki/wiki/Divine_Sense) - grants advantage on attack rolls against celestials
-- [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) - if successful, takes control of enemy celestial
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) - celestials have disadvantage against the target
+- [Divine Sense](../features/actions/divine-sense.md) - grants advantage on attack rolls against celestials
+- [Planar Binding](../spells/level-5/planar-binding.md) - if successful, takes control of enemy celestial
+- [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) - celestials have disadvantage against the target

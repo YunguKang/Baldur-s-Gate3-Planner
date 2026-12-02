@@ -15,7 +15,7 @@ wiki_categories:
 
 # Mephit
 
-**Mephits** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) and type of [elemental](https://bg3.wiki/wiki/Elemental) creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Mephits** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) and type of [elemental](elemental.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Capricious, vulgar, and rarely endearing - except to their masters. Mephits are curious, impish creatures from the Elemental Planes. „
 
@@ -32,19 +32,19 @@ Mephits have a [Death Burst](https://bg3.wiki/wiki/Death_Burst) action and passi
 - **Base Racial Speed**: 9m / 30ft (flying)
 - **Size**: Tiny
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Mephit characters
 
-- [Boney](https://bg3.wiki/wiki/Boney)
+- [Boney](../creatures/boney.md)
 
 ## Mephit enemy variants
 
-- [Grease Mephit](https://bg3.wiki/wiki/Grease_Mephit)
+- [Grease Mephit](../creatures/grease-mephit.md)
   - [Young Grease Mephit](https://bg3.wiki/wiki/Young_Grease_Mephit)
-- [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit)
+- [Magma Mephit](../creatures/magma-mephit.md)
   - [Young Magma Mephit](https://bg3.wiki/wiki/Young_Magma_Mephit)
-- [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit)
+- [Mud Mephit](../creatures/mud-mephit.md)
   - [Ancient Mud Mephit](https://bg3.wiki/wiki/Ancient_Mud_Mephit)
   - [Young Mud Mephit](https://bg3.wiki/wiki/Young_Mud_Mephit)
-- [Ice Mephit](https://bg3.wiki/wiki/Ice_Mephit)
+- [Ice Mephit](../creatures/ice-mephit.md)

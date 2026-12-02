@@ -15,7 +15,7 @@ wiki_categories:
 
 # Vampire spawn
 
-**Vampire spawn** are [undead](https://bg3.wiki/wiki/Undead) creatures in various locations in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three). With the exception of Astarion as [Origin](https://bg3.wiki/wiki/Origin), they are not playable characters.
+**Vampire spawn** are [undead](undead.md) creatures in various locations in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md). With the exception of Astarion as [Origin](../character-creation/origins.md), they are not playable characters.
 
 > “ Subservient to the one who created them, vampire spawn are deadly hunters both ravenous and proud. „
 
@@ -23,22 +23,22 @@ wiki_categories:
 
 ## About vampire spawn
 
-Vampire spawn are created when a [vampire](https://bg3.wiki/wiki/Vampire) bites and drinks the blood of another creature. Once spawn are born, they are entirely subservient to their creator. They may only regain their free-will through the death of their creator, or reciprocally drinking their masters blood to become a true vampire. [Astarion](https://bg3.wiki/wiki/Astarion) is a notable exception to this rule, having regained his free will from being infected by a [Tadpole](https://bg3.wiki/wiki/Tadpole).
+Vampire spawn are created when a [vampire](vampire.md) bites and drinks the blood of another creature. Once spawn are born, they are entirely subservient to their creator. They may only regain their free-will through the death of their creator, or reciprocally drinking their masters blood to become a true vampire. [Astarion](../creatures/astarion.md) is a notable exception to this rule, having regained his free will from being infected by a [Tadpole](https://bg3.wiki/wiki/Tadpole).
 
-Vampire spawn do not possess the powerful abilities of a true vampire, though they suffer from the usual afflictions. They have [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity), making spells such as [Daylight](https://bg3.wiki/wiki/Daylight) useful against them. They also have resistance to [Physical](https://bg3.wiki/wiki/Physical) and [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Vampire spawn do not possess the powerful abilities of a true vampire, though they suffer from the usual afflictions. They have [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity), making spells such as [Daylight](../spells/level-3/daylight.md) useful against them. They also have resistance to [Physical](../core-rules/damage.md) and [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)**: This creature takes 20 [Radiant](https://bg3.wiki/wiki/Radiant) damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)**: This creature takes 20 [Radiant](../core-rules/damage-types/radiant.md) damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-- **[Vampire Regeneration](https://bg3.wiki/wiki/Vampire_Regeneration)**: The vampire regains 10 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of its turn if it isn't in sunlight, or has taken [Radiant](https://bg3.wiki/wiki/Radiant) damage or damage from [Holy Water](https://bg3.wiki/wiki/Holy_Water), in which case this trait doesn't function until the start of its next turn.
+- **[Vampire Regeneration](https://bg3.wiki/wiki/Vampire_Regeneration)**: The vampire regains 10 [Hit Points](../core-rules/hit-points.md) at the start of its turn if it isn't in sunlight, or has taken [Radiant](../core-rules/damage-types/radiant.md) damage or damage from [Holy Water](https://bg3.wiki/wiki/Holy_Water), in which case this trait doesn't function until the start of its next turn.
 
 ## Vampire spawn characters
 
-- [Astarion](https://bg3.wiki/wiki/Astarion)[1]
+- [Astarion](../creatures/astarion.md)[1]
 - [Amanita Szarr](https://bg3.wiki/wiki/Amanita_Szarr)[2]
 - [Andrik](https://bg3.wiki/wiki/Andrik)
 - [Antwun Dufay](https://bg3.wiki/wiki/Antwun_Dufay)
@@ -62,7 +62,7 @@ Vampire spawn do not possess the powerful abilities of a true vampire, though th
 
 ## See also
 
-- [Vampire](https://bg3.wiki/wiki/Vampire)
+- [Vampire](vampire.md)
 
 ## Notes and references
 

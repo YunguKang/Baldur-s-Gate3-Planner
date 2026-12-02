@@ -15,7 +15,7 @@ wiki_categories:
 
 # Merregon
 
-**Merregon** are a non-playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They are the foot soldiers of the nine hells, and typically wield halberds.
+**Merregon** are a non-playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are the foot soldiers of the nine hells, and typically wield halberds.
 
 > “ In life, these faceless legionnaires of the Nine Hells were soldiers who served evil without reservation. „
 
@@ -23,18 +23,18 @@ wiki_categories:
 
 ## About Merregons
 
-Merregon are faceless warriors, and permanently wear a [mask](https://bg3.wiki/wiki/Devilfoil_Mask) and do not speak, instead they communicate telepathically. They can be outfitted in a variety of armor and weapons but typically wield a [halberd](https://bg3.wiki/wiki/Merregon_Halberd).
+Merregon are faceless warriors, and permanently wear a [mask](../equipment/headwear/devilfoil-mask.md) and do not speak, instead they communicate telepathically. They can be outfitted in a variety of armor and weapons but typically wield a [halberd](../equipment/weapons/merregon-halberd.md).
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Devil's Sight](https://bg3.wiki/wiki/Devil%27s_Sight)**: You can see normally in darkness, both magical and non-magical, to a distance of 24 m (80 ft).
+- **[Devil's Sight](../features/passive/devils-sight.md)**: You can see normally in darkness, both magical and non-magical, to a distance of 24 m (80 ft).
 
-- **[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)**: You can make an additional free attack after making an unarmed or weapon attack.
+- **[Extra Attack](../features/passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Spells](https://bg3.wiki/wiki/Spells) and other magical effects.
+- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
 ## Known merregon characters
 
@@ -43,8 +43,8 @@ Merregon are faceless warriors, and permanently wear a [mask](https://bg3.wiki/w
 
 ## Merregon variants
 
-- [Vengeful Merregon](https://bg3.wiki/wiki/Vengeful_Merregon)
+- [Vengeful Merregon](../creatures/vengeful-merregon.md)
 
 ## Related literature
 
-- [Sharran's Journal](https://bg3.wiki/wiki/Sharran%27s_Journal)
+- [Sharran's Journal](https://bg3.wiki/wiki/Sharran's_Journal)

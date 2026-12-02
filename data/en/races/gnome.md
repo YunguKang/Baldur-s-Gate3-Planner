@@ -15,7 +15,7 @@ wiki_categories:
 
 # Gnome
 
-**Gnomes** are a playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3).
+**Gnomes** are a playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Small, clever, and energetic, gnomes use their long lives to explore Faerûn's brightest corners and darkest depths. „
 
@@ -23,14 +23,14 @@ wiki_categories:
 
 ## About gnomes
 
-Gnomes are a small, long-lived race known for their sharp intellect, innate magic, and boundless curiosity. Distantly related to the fey,[1] their keen minds and natural mental resilience – known as Gnome Cunning[2] – allow them to parse complex arcane theory, master intricate engineering, or navigate danger with cleverness rather than brute force. Though many gnomes approach life with cheerful optimism and a delight in discovery, their culture is far from monolithic. In [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), gnomes span a wide spectrum: from the inventive Gondian artificers of [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate) to the reclusive deep gnomes of the [Underdark](https://bg3.wiki/wiki/Underdark). Whether crafting bizarre contraptions, unlocking ancient lore, or fighting for survival in shadowy subterranean realms, gnomes rely on resourcefulness and ingenuity to leave an indelible mark on the world.
+Gnomes are a small, long-lived race known for their sharp intellect, innate magic, and boundless curiosity. Distantly related to the fey,[1] their keen minds and natural mental resilience – known as Gnome Cunning[2] – allow them to parse complex arcane theory, master intricate engineering, or navigate danger with cleverness rather than brute force. Though many gnomes approach life with cheerful optimism and a delight in discovery, their culture is far from monolithic. In [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), gnomes span a wide spectrum: from the inventive Gondian artificers of [Baldur's Gate](../locations/baldurs-gate.md) to the reclusive deep gnomes of the [Underdark](../locations/underdark.md). Whether crafting bizarre contraptions, unlocking ancient lore, or fighting for survival in shadowy subterranean realms, gnomes rely on resourcefulness and ingenuity to leave an indelible mark on the world.
 
 ## Racial features
 
 - **Base Racial Speed**: You can move 7.5 m (25 ft) per turn.
 - **Size**: Small
 
-- **[Gnome Cunning](https://bg3.wiki/wiki/Gnome_Cunning)**: You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- **[Gnome Cunning](../features/passive/gnome-cunning.md)**: You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 
 - **[Shortened Stride](https://bg3.wiki/wiki/Shortened_Stride)**: Your movement speed is 7.5 m (25 ft).
 
@@ -46,7 +46,7 @@ Gnomes are a small, long-lived race known for their sharp intellect, innate magi
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Artificer's Lore](https://bg3.wiki/wiki/Artificer's_Lore)**: Add twice your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) to [History](../core-rules/skills/history.md) checks.
+- **[Artificer's Lore](../features/passive/artificers-lore.md)**: Add twice your [Proficiency Bonus](../core-rules/proficiency.md) to [History](../core-rules/skills/history.md) checks.
 
 ### Forest gnome
 
@@ -58,7 +58,7 @@ Gnomes are a small, long-lived race known for their sharp intellect, innate magi
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Speak with Animals](../spells/level-1/speak-with-animals.md)**: Gain the ability to comprehend and communicate with beasts. Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).
+- **[Speak with Animals](../spells/level-1/speak-with-animals.md)**: Gain the ability to comprehend and communicate with beasts. Recharge: [Long rest](../core-rules/resting.md).
 
 ### Deep gnome
 
@@ -70,7 +70,7 @@ Gnomes are a small, long-lived race known for their sharp intellect, innate magi
 
 - **[Superior Darkvision](../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
-- **[Stone Camouflage](https://bg3.wiki/wiki/Stone_Camouflage)**: You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- **[Stone Camouflage](../features/passive/stone-camouflage.md)**: You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
 
 ## Equipment
 
@@ -84,10 +84,10 @@ Rock gnomes uniquely start with a [Music Box](https://bg3.wiki/wiki/Music_Box).
 
 ### Rock gnomes
 
-- [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead)
+- [Devella Fountainhead](../creatures/devella-fountainhead.md)
 - [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno)
-- [Phase](https://bg3.wiki/wiki/Phase)
-- [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes)
+- [Phase](../creatures/phase.md)
+- [Vicar Humbletoes](../creatures/humbletoes.md)
 - [Warryn](https://bg3.wiki/wiki/Warryn)
 - [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
 
@@ -107,14 +107,14 @@ Rock gnomes uniquely start with a [Music Box](https://bg3.wiki/wiki/Music_Box).
 - [Philomeen](https://bg3.wiki/wiki/Philomeen)
 - [Skickpit](https://bg3.wiki/wiki/Skickpit)
 - [Thulla](https://bg3.wiki/wiki/Thulla)
-- [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle)
+- [Wulbren Bongle](../creatures/wulbren-bongle.md)
 
 ### Uncategorized gnomes
 
 - [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn)
 - [Bearclaw](https://bg3.wiki/wiki/Bearclaw)
 - [Garrigan](https://bg3.wiki/wiki/Garrigan)
-- [Gimblebock](https://bg3.wiki/wiki/Gimblebock)
+- [Gimblebock](../creatures/gimblebock.md)
 - [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse)
 
 ## See also

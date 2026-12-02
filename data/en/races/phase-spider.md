@@ -17,7 +17,7 @@ wiki_categories:
 
 # Phase spider
 
-**Phase Spiders** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They can phase teleport to travel short distances instantly.
+**Phase Spiders** are a type of [monstrosity](../creatures/monstrosity.md) and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They can phase teleport to travel short distances instantly.
 
 > “ Giant spiders that can phase in and out of the Ethereal Plane, making it seem like they can teleport. „
 
@@ -25,20 +25,20 @@ wiki_categories:
 
 ## About
 
-Phase spiders are arachnid-kin who dwell in the ethereal plane. Four of them can be found in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths), where they created [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces that warn them of intruders.
+Phase spiders are arachnid-kin who dwell in the ethereal plane. Four of them can be found in the [Whispering Depths](../locations/whispering-depths.md), where they created [Web](../core-rules/surfaces/web-surface.md) surfaces that warn them of intruders.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by them.
+- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Phase spider enemy variants
 
 - [Phase Spider (creature)](https://bg3.wiki/wiki/Phase_Spider_(creature))
-- [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+- [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md)
 - [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling)
 - [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider)

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Myconid
 
-**Myconids** are a non-playable [race](https://bg3.wiki/wiki/Race) of ambulatory and sentient fungi in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Myconids** are a non-playable [race](races.md) of ambulatory and sentient fungi in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Intelligent, ambulatory fungi residing in the Underdark. They use spores to both communicate and attack, though they'd rather avoid the latter. „
 
@@ -23,7 +23,7 @@ wiki_categories:
 
 ## About myconids
 
-Myconids are a peaceful species of sentient fungi found in the [Underdark](https://bg3.wiki/wiki/Underdark). Groups of myconids live in communities called circles – a collective consciousness or hivemind that communicate through a song-like telepathy, speaking in visions and music. Other species may communicate with myconids through the ingestion of airborn spores.
+Myconids are a peaceful species of sentient fungi found in the [Underdark](../locations/underdark.md). Groups of myconids live in communities called circles – a collective consciousness or hivemind that communicate through a song-like telepathy, speaking in visions and music. Other species may communicate with myconids through the ingestion of airborn spores.
 
 Circles are lead by a single Sovereign, who determines the song of its people (and thus the temperament of a circle), and is able to spawn more myconid by embedding spores into a corpse and resurrecting it.
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Imp
 
-**Imps** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of [Fiend](https://bg3.wiki/wiki/Fiend) creatures, a small flying lesser devil with a venom stinger tail. Found primarily in the [Nine Hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells), Imps are the first enemies encountered in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Imps** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of [Fiend](fiend.md) creatures, a small flying lesser devil with a venom stinger tail. Found primarily in the [Nine Hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells), Imps are the first enemies encountered in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Cackling peddlers of infernal mischief, imps bind themselves to the service of more powerful devils who furnish them with commands. „
 
@@ -23,16 +23,16 @@ wiki_categories:
 
 ## About Imps
 
-Imps are found throughout the game as enemies, including as the very first scripted combat encounter. An allied imp can be summoned by [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain) [Warlocks](https://bg3.wiki/wiki/Warlock) using [Find Familiar: Imp](https://bg3.wiki/wiki/Find_Familiar:_Imp).
+Imps are found throughout the game as enemies, including as the very first scripted combat encounter. An allied imp can be summoned by [Pact of the Chain](../features/passive/pact-of-the-chain.md) [Warlocks](../classes/warlock.md) using [Find Familiar: Imp](../spells/level-1/find-familiar-imp.md).
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft (Flying)
 - **Size**: Small
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Devil's Sight](https://bg3.wiki/wiki/Devil%27s_Sight)**: You can see normally in darkness, both magical and non-magical, to a distance of 24 m (80 ft).
+- **[Devil's Sight](../features/passive/devils-sight.md)**: You can see normally in darkness, both magical and non-magical, to a distance of 24 m (80 ft).
 
 ## Known imp characters
 
@@ -44,11 +44,11 @@ Imps are found throughout the game as enemies, including as the very first scrip
 - [Cold Hallucination](https://bg3.wiki/wiki/Cold_Hallucination_(creature))
 - [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp)
 - [Fire Hallucination](https://bg3.wiki/wiki/Fire_Hallucination_(creature))
-- [Gilded Imp](https://bg3.wiki/wiki/Gilded_Imp)
-- [Lesser Imp](https://bg3.wiki/wiki/Lesser_Imp)
+- [Gilded Imp](../creatures/gilded-imp.md)
+- [Lesser Imp](../creatures/lesser-imp.md)
 - [Lightning Hallucination](https://bg3.wiki/wiki/Lightning_Hallucination)
 - [Poison Hallucination](https://bg3.wiki/wiki/Poison_Hallucination_(creature))
-- [Vengeful Imp](https://bg3.wiki/wiki/Vengeful_Imp_(creature))
+- [Vengeful Imp](../creatures/vengeful-imp-creature.md)
 
 ## Imp Summons
 

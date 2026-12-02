@@ -16,7 +16,7 @@ wiki_categories:
 
 # Meazel
 
-**Meazels** are [humanoid](https://bg3.wiki/wiki/Humanoid) creatures and a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Meazels** are [humanoid](humanoid.md) creatures and a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in [Act Two](../quests/acts/act-two.md).
 
 > “ Twisted, cruel hermits affected by the Shadowfell. Imbued with magic, they move through the shadows to snatch their victims. „
 
@@ -31,7 +31,7 @@ Meazels are short humanoids with clawed hands and feet. They are malicious creat
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 ## Meazel variants
 

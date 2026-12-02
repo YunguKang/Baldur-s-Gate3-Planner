@@ -14,7 +14,7 @@ wiki_categories:
 
 # Aberration
 
-**Aberrations** are a type of [creature](https://bg3.wiki/wiki/List_of_creature_types) that are unnatural, and do not resemble any creature in the natural world in any way shape or form. They can be found throughout Baldur's Gate 3, most notably as the game's main antagonist, the mind flayers.
+**Aberrations** are a type of [creature](../lists/list-of-creature-types.md) that are unnatural, and do not resemble any creature in the natural world in any way shape or form. They can be found throughout Baldur's Gate 3, most notably as the game's main antagonist, the mind flayers.
 
 > “ Warped, alien beings that have come to Faerûn from beyond the multiverse. „
 
@@ -30,7 +30,7 @@ As such, aberrations rarely have common features or characteristics, unlike othe
 
 ### Beholder
 
-> Main articles: [Beholder](https://bg3.wiki/wiki/Beholder) and [Beholder](https://forgottenrealms.fandom.com/wiki/Beholder) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Beholder](beholder.md) and [Beholder](https://forgottenrealms.fandom.com/wiki/Beholder) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Aggressive and greedy aberrations that believe their own forms to be the ideal, and hold all others - be it other beholders or 'lesser beings' - in contempt. „
 
@@ -40,11 +40,11 @@ Beholders are large, floating orb-like creatures with a giant eye in the middle 
 
 #### Beholders in Baldur's Gate 3
 
-- [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Spectator](../creatures/spectator.md)
 
 ### Cloaker
 
-> Main articles: [Cloaker](https://bg3.wiki/wiki/Cloaker) and [Cloaker](https://forgottenrealms.fandom.com/wiki/Cloaker) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Cloaker](cloaker.md) and [Cloaker](https://forgottenrealms.fandom.com/wiki/Cloaker) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Resembling dark leathery cloaks, these aberrations lurk in caves, waiting to slay lone or injured prey stumbling through the darkness. „
 
@@ -72,7 +72,7 @@ Phasms are sentient, though amorphous, shapechangers that can take the shape of 
 
 ### Mind flayer
 
-> Main articles: [Mind flayer](https://bg3.wiki/wiki/Mind_flayer) and [Mind flayer](https://forgottenrealms.fandom.com/wiki/Mind_flayer) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Mind flayer](mind-flayer.md) and [Mind flayer](https://forgottenrealms.fandom.com/wiki/Mind_flayer) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Psionic tyrants, slavers, and interdimensional voyagers that feed off the brains of thinking creatures.
 > 
@@ -85,32 +85,32 @@ Highly intelligent, sadistic creatures that possess powerful psionic abilities, 
 #### Mind flayers in Baldur's Gate 3
 
 - [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
-- [Omeluum](https://bg3.wiki/wiki/Omeluum)
-- [The Emperor](https://bg3.wiki/wiki/The_Emperor)
+- [Omeluum](../creatures/omeluum.md)
+- [The Emperor](../creatures/the-emperor.md)
 
 ## Other
 
-- [Countermeasure](https://bg3.wiki/wiki/Countermeasure)
-- [Flaming Fist Marcus](https://bg3.wiki/wiki/Marcus_Falgor)
-- [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer)
+- [Countermeasure](../creatures/countermeasure.md)
+- [Flaming Fist Marcus](../creatures/marcus-falgor.md)
+- [Intellect Devourer](../creatures/intellect-devourer.md)
 - [Intellect Glutton](https://bg3.wiki/wiki/Intellect_Glutton)
 - [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole_(creature))
-- [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
-- [Spectral Flumph](https://bg3.wiki/wiki/Spectral_Flumph)
-- [Tentacle](https://bg3.wiki/wiki/Tentacle)
-- [Us](https://bg3.wiki/wiki/Us)
+- [Netherbrain](../creatures/the-netherbrain.md)
+- [Spectral Flumph](../creatures/spectral-flumph.md)
+- [Tentacle](../creatures/tentacle.md)
+- [Us](../creatures/us.md)
 
 ## Related items
 
-- [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet) – If worn by a githyanki, aberations have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against the wearer
+- [Aberration Hunters' Amulet](../equipment/amulets/aberration-hunters-amulet.md) – If worn by a githyanki, aberations have [Disadvantage](../core-rules/advantage.md) against the wearer
 - [Arrow of Aberration Slaying](https://bg3.wiki/wiki/Arrow_of_Aberration_Slaying) – Deals double damage against aberrations
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword) – Bonus +1d4 to attack rolls and damage against aberrations
+- [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md) – Bonus +1d4 to attack rolls and damage against aberrations
 
 ## Related spells and abilities
 
 - [Moan](https://bg3.wiki/wiki/Moan) – Frightens and damages targets, unless they are aberrations
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) – Aberrations have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against the target
+- [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) – Aberrations have [Disadvantage](../core-rules/advantage.md) on attacks against the target
 
 ## Notes
 
-1. ↑ Although Zlorb is the only phasm in the game, it incorrectly uses the [ooze](https://bg3.wiki/wiki/Ooze) race and type in-game.
+1. ↑ Although Zlorb is the only phasm in the game, it incorrectly uses the [ooze](../creatures/ooze.md) race and type in-game.

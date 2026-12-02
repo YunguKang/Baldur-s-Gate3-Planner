@@ -16,7 +16,7 @@ wiki_categories:
 
 # Ettercap
 
-**Ettercaps** are a type of [Monstrosity](https://bg3.wiki/wiki/Monstrosity) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are infested with crawling spiders and can shoot webs at their prey.
+**Ettercaps** are a type of [Monstrosity](../creatures/monstrosity.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are infested with crawling spiders and can shoot webs at their prey.
 
 > “ Though they only have two arms and two legs, these foul predators have more in common with the spiders they herd than with humanoids. „
 
@@ -24,16 +24,16 @@ wiki_categories:
 
 ## About
 
-Ettercaps are [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)), making them dangerous to attack with melee weapons. This can be removed by dealing [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage to them. Two of them are in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths).
+Ettercaps are [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)), making them dangerous to attack with melee weapons. This can be removed by dealing [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage to them. Two of them are in the [Whispering Depths](../locations/whispering-depths.md).
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by them.
+- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Ettercap creatures
 

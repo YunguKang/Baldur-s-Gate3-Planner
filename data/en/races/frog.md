@@ -15,7 +15,7 @@ wiki_categories:
 
 # Frog
 
-**Frogs** are a type of [Beast](https://bg3.wiki/wiki/Beast) and non-playable [Race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Frogs** are a type of [Beast](../creatures/beast.md) and non-playable [Race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ These hopping fellows look terribly unfortunate, which isn't a problem, because they sound absolutely miserable, too. „
 
@@ -25,7 +25,7 @@ wiki_categories:
 
 Frogs are carnivorous amphibians, widely distributed over a range of different climates such as deserts and swamps. They also sometimes serve as familiars to magic users.
 
-Frogs can be spoken to with [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), and conjured as a familiar with the spell [Find Familiar: Frog](https://bg3.wiki/wiki/Find_Familiar:_Frog). It is also possible to be briefly polymorphed into a frog through the condition [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) cast by [Dolly Dolly Dolly](https://bg3.wiki/wiki/Dolly_Dolly_Dolly).
+Frogs can be spoken to with [Speak with Animals](../spells/level-1/speak-with-animals.md), and conjured as a familiar with the spell [Find Familiar: Frog](https://bg3.wiki/wiki/Find_Familiar:_Frog). It is also possible to be briefly polymorphed into a frog through the condition [Toad Mode](../conditions/toad-mode.md) cast by [Dolly Dolly Dolly](../creatures/dolly-dolly-dolly.md).
 
 ### Racial features
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Grim visage
 
-**Grim visages** are a type of [undead](https://bg3.wiki/wiki/Undead) in [Act Two](https://bg3.wiki/wiki/Act_Two). They haunt the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) alongside its tollmaster [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm), muttering madness the whole time. Each grim visage resembles a floating skull filled with billowing green smoke.
+**Grim visages** are a type of [undead](undead.md) in [Act Two](../quests/acts/act-two.md). They haunt the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) alongside its tollmaster [Gerringothe Thorm](../creatures/gerringothe-thorm.md), muttering madness the whole time. Each grim visage resembles a floating skull filled with billowing green smoke.
 
 > “ These skulls spawned from Gerringothe Thorm's twisted psyche. Manifestations of her worst flaws, they keep the coins of her protective armour intact. „
 
@@ -30,7 +30,7 @@ Each visage guards a portion of the [accursed coins](https://bg3.wiki/wiki/Accur
 - **Base Racial Speed**: 12m / 40ft
 - **Size**: Tiny
 
-- **[Accursed Coins](https://bg3.wiki/wiki/Accursed_Coins)**: This cursed visage controls part of the coins protecting the [Toll Collector](https://bg3.wiki/wiki/Gerringothe_Thorm).
+- **[Accursed Coins](https://bg3.wiki/wiki/Accursed_Coins)**: This cursed visage controls part of the coins protecting the [Toll Collector](../creatures/gerringothe-thorm.md).
 
 - **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 

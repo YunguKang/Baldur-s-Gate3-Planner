@@ -15,7 +15,7 @@ wiki_categories:
 
 # Hobgoblin
 
-**Hobgoblins** are a non-playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Hobgoblins** are a non-playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Large, brutal humanoids that live for martial prowess, war, and glory. „
 
@@ -23,21 +23,21 @@ wiki_categories:
 
 ## About hobgoblins
 
-Hobgoblins resemble larger [Goblins](https://bg3.wiki/wiki/Goblin) with dark orange or red-orange skin. Hobgoblins typically prize strength and martial prowess, and value skill and cunning in battle.
+Hobgoblins resemble larger [Goblins](goblin.md) with dark orange or red-orange skin. Hobgoblins typically prize strength and martial prowess, and value skill and cunning in battle.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Martial Advantage](https://bg3.wiki/wiki/Martial_Advantage)**: Once per turn, the Hobgoblin can deal an extra 2d6 [Physical](https://bg3.wiki/wiki/Physical) damage to a creature it hits with a weapon attack. The hobgoblin must have an ally who is within 2 m (7 ft) of the target and isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- **[Martial Advantage](https://bg3.wiki/wiki/Martial_Advantage)**: Once per turn, the Hobgoblin can deal an extra 2d6 [Physical](../core-rules/damage.md) damage to a creature it hits with a weapon attack. The hobgoblin must have an ally who is within 2 m (7 ft) of the target and isn't [Incapacitated](../conditions/incapacitated-condition.md).
 
 ## Notable hobgoblins
 
-- [Blurg](https://bg3.wiki/wiki/Blurg)
-- [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+- [Blurg](../creatures/blurg.md)
+- [Dror Ragzlin](../creatures/dror-ragzlin.md)
 - [Kled](https://bg3.wiki/wiki/Kled)
 
 ## See also

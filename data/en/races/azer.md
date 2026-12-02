@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](elemental.md)
 
 - Balanced
 - Explorer
@@ -86,7 +86,7 @@ wiki_categories:
 ## Features
 
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,9 +133,9 @@ wiki_categories:
 ## Features
 
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Azer** are a type of [Elemental](https://bg3.wiki/wiki/Elemental) creature and non-playable [race](https://bg3.wiki/wiki/Race) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Azer** are a type of [Elemental](elemental.md) creature and non-playable [race](races.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Master craftsmen and expert miners made from bronze and fire. „
 
@@ -149,34 +149,34 @@ Azer can be summoned using the spell [Conjure Minor Elemental: Azer](https://bg3
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Azer Warhammer](https://bg3.wiki/wiki/Azer_Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Azer Warhammer](../equipment/weapons/azer-warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Overheat](https://bg3.wiki/wiki/Overheat) (Bonus Action)
+[Overheat](../features/actions/overheat.md) (Bonus Action)
 
-Release a fraction of your inner fire. All nearby creatures take damage and start [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely).
+Release a fraction of your inner fire. All nearby creatures take damage and start [Burning Fiercely](../conditions/burning-fiercely.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 2 m (7 ft) Radius
 
-[Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(Azer)) (Action) – [Azer Warhammer](https://bg3.wiki/wiki/Azer_Warhammer)
+[Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(Azer)) (Action) – [Azer Warhammer](../equipment/weapons/azer-warhammer.md)
 
-Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage and marks the target with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition)).
+Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](../core-rules/damage-types/fire.md) damage and marks the target with [Searing Smite](../conditions/searing-smite-condition.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Recharge: Once per battle
 
 ### Equipment
 
-- [Azer Warhammer](https://bg3.wiki/wiki/Azer_Warhammer)
+- [Azer Warhammer](../equipment/weapons/azer-warhammer.md)
 - [Shield](https://bg3.wiki/wiki/Shield_(item))
 
 ## Notes
 
-- The other options for [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) summon creatures of level 7, but the summoned azer remains at level 1. The primary implication of this is that the azer's [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is 2 instead of 3. Therefore its attack rolls are lower.
+- The other options for [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md) summon creatures of level 7, but the summoned azer remains at level 1. The primary implication of this is that the azer's [proficiency bonus](../core-rules/proficiency.md) is 2 instead of 3. Therefore its attack rolls are lower.
 - The azer's current HP level is visually reflected by his fiery hair (lower health = less fire).

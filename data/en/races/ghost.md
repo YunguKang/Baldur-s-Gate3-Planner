@@ -16,7 +16,7 @@ wiki_categories:
 
 # Ghost
 
-**Ghosts** are a type of [Undead](https://bg3.wiki/wiki/Undead) creature in *Baldur's Gate 3*. They primarily appear in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) and the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Ghosts** are a type of [Undead](undead.md) creature in *Baldur's Gate 3*. They primarily appear in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) and the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) in the [Lower City](../locations/lower-city.md).
 
 > “ The soul of a once-living creature, bound to the material plane by its desire to resolve some unfinished task from its life. „
 
@@ -31,11 +31,11 @@ Ghosts are a spectral form of undead. They cannot be summoned or controlled by t
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
 
-- **[Incorporeal Movement](https://bg3.wiki/wiki/Incorporeal_Movement)**: Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- **[Incorporeal Movement](https://bg3.wiki/wiki/Incorporeal_Movement)**: Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
 
 ## Ghost characters
 
@@ -58,4 +58,4 @@ Ghosts are a spectral form of undead. They cannot be summoned or controlled by t
 
 ## Notes
 
-- Despite appearing almost indistinguishable from ghosts, [Poltergeists](https://bg3.wiki/wiki/Poltergeist) are not classified as ghosts in game.
+- Despite appearing almost indistinguishable from ghosts, [Poltergeists](../creatures/poltergeist.md) are not classified as ghosts in game.

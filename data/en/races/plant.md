@@ -14,7 +14,7 @@ wiki_categories:
 
 # Plant
 
-**Plants** are a type of [creature](https://bg3.wiki/wiki/List_of_creature_types) that are plant-like or fungal in nature. They can be found throughout Baldur's Gate 3, most notably in the Underdark in Act One, or in shadow-cursed form during Act Two.
+**Plants** are a type of [creature](../lists/list-of-creature-types.md) that are plant-like or fungal in nature. They can be found throughout Baldur's Gate 3, most notably in the Underdark in Act One, or in shadow-cursed form during Act Two.
 
 > “ Vegetative or fungal creatures. Most can walk and move - and some are carnivorous. „
 
@@ -24,13 +24,13 @@ wiki_categories:
 
 Plant creatures are creatures that have plant-like features like wood and bark or fungal features like fruiting bodies, but are able to rapidly move and even attack, unlike typical plants. Most plant creatures are non-sentient, but some of the fungi encountered in *Baldur's Gate 3* such as the Myconid are indeed sentient.
 
-Most plant creatures usually have an aversion to fire, and as such are vulnerable to [Fire](https://bg3.wiki/wiki/Fire) damage.
+Most plant creatures usually have an aversion to fire, and as such are vulnerable to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Types of plants
 
 ### Blights
 
-> Main articles: [Blight (race)](https://bg3.wiki/wiki/Blight_(race)) and [Blight](https://forgottenrealms.fandom.com/wiki/Blight) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Blight (race)](../creatures/blight-race.md) and [Blight](https://forgottenrealms.fandom.com/wiki/Blight) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ These awakened plants, gifted with intelligence and mobility, plague lands contaminated with darkness. „
 
@@ -45,7 +45,7 @@ Blights are twisted, corrupted plants that have been tainted by evil. They resem
 
 ### Myconid
 
-> Main articles: [Myconid](https://bg3.wiki/wiki/Myconid) and [Myconid](https://forgottenrealms.fandom.com/wiki/Myconid) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Myconid](myconid.md) and [Myconid](https://forgottenrealms.fandom.com/wiki/Myconid) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Intelligent, ambulatory fungi residing in the Underdark. They use spores to both communicate and attack, though they'd rather avoid the latter. „
 
@@ -77,19 +77,19 @@ Shambling mounds are large, rotting masses of plant material that dwells often i
 
 ## Other
 
-- [Wood Woad](https://bg3.wiki/wiki/Wood_Woad)
+- [Wood Woad](../creatures/wood-woad.md)
 - [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper)
 - [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine_(creature))
-- [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper)
+- [Shadow Creeper](../creatures/shadow-creeper.md)
 
 ## Related items
 
-- [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator%27s_Axe) - deals 1d6 [Fire](https://bg3.wiki/wiki/Fire) extra damage against plant creatures.
-- [Nature's Snare](https://bg3.wiki/wiki/Nature%27s_Snare) - ensnared effect does not work against plant creatures.
+- [Exterminator's Axe](../equipment/weapons/exterminators-axe.md) - deals 1d6 [Fire](../core-rules/damage-types/fire.md) extra damage against plant creatures.
+- [Nature's Snare](../equipment/weapons/natures-snare.md) - ensnared effect does not work against plant creatures.
 
 ## Related spells and abilities
 
-- [Blight](https://bg3.wiki/wiki/Blight) - always deals maximum damage on plant creatures.
-- [Charm Animals and Plants](https://bg3.wiki/wiki/Charm_Animals_and_Plants) - charms plants on success
-- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) - [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw) does not apply to plant creatures.
-- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite), [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite), and [Bite (Mother's Loathing)](https://bg3.wiki/wiki/Bite_(Mother%27s_Loathing)) - cannot be used on plant creatures.
+- [Blight](../spells/level-4/blight.md) - always deals maximum damage on plant creatures.
+- [Charm Animals and Plants](../features/actions/charm-animals-and-plants.md) - charms plants on success
+- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) - [Crawling Gnaw](../conditions/crawling-gnaw.md) does not apply to plant creatures.
+- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite), [Ascendant Bite](../features/actions/ascendant-bite.md), and [Bite (Mother's Loathing)](https://bg3.wiki/wiki/Bite_(Mother's_Loathing)) - cannot be used on plant creatures.

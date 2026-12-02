@@ -15,9 +15,9 @@ wiki_categories:
 
 # Mummy lord
 
-> See also: [Mummy](https://bg3.wiki/wiki/Mummy)
+> See also: [Mummy](mummy.md)
 
-**Mummy lords** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of the [Undead](https://bg3.wiki/wiki/Undead) type. The only mummy lord in Baldur's Gate 3 is [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion).
+**Mummy lords** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of the [Undead](undead.md) type. The only mummy lord in Baldur's Gate 3 is [Mystic Carrion](../creatures/mystic-carrion.md).
 
 > “ Huddled in their sarcophagi like sickly penitents, mummy lords creep out to protect their tombs, their crumbling rags host to fierce ancient fists and skin crawling with curses. „
 
@@ -25,23 +25,23 @@ wiki_categories:
 
 ## About mummy lords
 
-Mummy lords are a more powerful type of [mummy](https://bg3.wiki/wiki/Mummy) who are effectively immortal unless their heart is destroyed. They lack resistance to physical damage, but also do not have a weakness to fire.
+Mummy lords are a more powerful type of [mummy](mummy.md) who are effectively immortal unless their heart is destroyed. They lack resistance to physical damage, but also do not have a weakness to fire.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
 - **[Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed)**: Creature can't be disarmed.
 
-- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Spells](https://bg3.wiki/wiki/Spells) and other magical effects.
+- **[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)**: Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
-- **[Multiattack: Frightened](https://bg3.wiki/wiki/Multiattack:_Frightened)**: The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+- **[Multiattack: Frightened](https://bg3.wiki/wiki/Multiattack:_Frightened)**: The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
 
-- **[Turn Resistance](https://bg3.wiki/wiki/Turn_Resistance)**: **Turn Resistance** gives [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- **[Turn Resistance](https://bg3.wiki/wiki/Turn_Resistance)**: **Turn Resistance** gives [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Mummy lord characters
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../creatures/mystic-carrion.md)

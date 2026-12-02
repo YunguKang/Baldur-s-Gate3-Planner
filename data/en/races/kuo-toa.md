@@ -14,7 +14,7 @@ wiki_categories:
 
 # Kuo-toa
 
-**Kuo-toa** are a non-playable [race](https://bg3.wiki/wiki/Race) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They are degenerate and sadistic amphibian humanoids, but they can generally be communicated with.
+**Kuo-toa** are a non-playable [race](races.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are degenerate and sadistic amphibian humanoids, but they can generally be communicated with.
 
 > “ Mad, fish-like denizens of the Underdark. They revere imaginary gods with an insane religious fervour. „
 
@@ -22,20 +22,20 @@ wiki_categories:
 
 ## About kuo-toa
 
-Once inhabiting the shores and islands of the surface world, kuo-toa now dwell in the [Underdark](https://bg3.wiki/wiki/Underdark). They are generally cruel and sadistic creatures with a cunning intelligence and have the appearance of fish-like humanoids. Kuo-toa are former [mind flayer](https://bg3.wiki/wiki/Mind_flayer) slaves that have the power to manifest their gods through their own belief.
+Once inhabiting the shores and islands of the surface world, kuo-toa now dwell in the [Underdark](../locations/underdark.md). They are generally cruel and sadistic creatures with a cunning intelligence and have the appearance of fish-like humanoids. Kuo-toa are former [mind flayer](mind-flayer.md) slaves that have the power to manifest their gods through their own belief.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) checks that rely on sight.
+- **[Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity)**: While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) checks that rely on sight.
 
 ## Kuo-toa characters
 
-- [Pooldripp the Zealous](https://bg3.wiki/wiki/Pooldripp)
+- [Pooldripp the Zealous](../creatures/pooldripp.md)
 - [Proselyte of Mahkloompah](https://bg3.wiki/wiki/Proselyte_of_Mahkloompah)
 
 ## Kuo-toa enemy variants
@@ -48,4 +48,4 @@ Once inhabiting the shores and islands of the surface world, kuo-toa now dwell i
 
 ## See also
 
-- [Sahuagin](https://bg3.wiki/wiki/Sahuagin)
+- [Sahuagin](../creatures/sahuagin.md)

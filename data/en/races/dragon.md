@@ -14,7 +14,7 @@ wiki_categories:
 
 # Dragon
 
-**Dragons** are a type of powerful and magical [creature](https://bg3.wiki/wiki/List_of_creature_types) that exists in Baldur's Gate 3. There are many types of dragons, differentiated by their colour and shine of the scales on their skin.
+**Dragons** are a type of powerful and magical [creature](../lists/list-of-creature-types.md) that exists in Baldur's Gate 3. There are many types of dragons, differentiated by their colour and shine of the scales on their skin.
 
 > “ Immensely intelligent, ancient, and powerful reptiles that covet wealth. 
 > 
@@ -40,13 +40,13 @@ Undead dragons are an extremely rare type of dragon that are reanimated from the
 
 #### Undead dragons in Baldur's Gate 3
 
-- [Ansur](https://bg3.wiki/wiki/Ansur)
+- [Ansur](../creatures/ansur.md)
 
 ## Other dragons
 
-- [Red Dragon](https://bg3.wiki/wiki/Red_Dragon)
+- [Red Dragon](../creatures/red-dragon.md)
 
 ## Related items
 
 - [Arrow of Dragon Slaying](https://bg3.wiki/wiki/Arrow_of_Dragon_Slaying) - consumable arrow that deals double damage against dragon targets.
-- [Staff of the Ram](https://bg3.wiki/wiki/Staff_of_the_Ram) - Knockback not applied against dragons or Huge creatures.
+- [Staff of the Ram](../equipment/weapons/staff-of-the-ram.md) - Knockback not applied against dragons or Huge creatures.

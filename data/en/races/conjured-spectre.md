@@ -15,7 +15,7 @@ wiki_categories:
 
 # Conjured spectre
 
-**Conjured spectres** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They are typically created through [conjuration](https://bg3.wiki/wiki/Conjuration) magic.
+**Conjured spectres** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are typically created through [conjuration](../lists/conjuration.md) magic.
 
 > “ Phantasms of arcane origin. „
 
@@ -23,7 +23,7 @@ wiki_categories:
 
 ## About conjured spectres
 
-Conjured spectres are a creation of magic, typically conjuration magic such as [Mage Hand](https://bg3.wiki/wiki/Mage_Hand). They appear as whispy ghostly creatures, and some can even be invisible.
+Conjured spectres are a creation of magic, typically conjuration magic such as [Mage Hand](../spells/level-0/mage-hand.md). They appear as whispy ghostly creatures, and some can even be invisible.
 
 ### Racial features
 
@@ -32,4 +32,4 @@ Conjured spectres are a creation of magic, typically conjuration magic such as [
 
 ## Conjured spectre variants
 
-- [Mage Hand (creature)](https://bg3.wiki/wiki/Mage_Hand_(creature))
+- [Mage Hand (creature)](../creatures/mage-hand-creature.md)
