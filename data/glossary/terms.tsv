@@ -205,6 +205,7 @@ Arcane Ward	비전 보호막	draft	medium	feature
 archdevil	대악마	draft	medium	rule
 Archducal Coronation - Admission Pass	대공 대관식 입장권	draft	low	item
 Archery	궁술	draft	medium	feature
+archetype	아키타입	draft	low	rule
 Arctic	극지	draft	low	other
 Ardent Apostle	열렬한 사도	draft	low	condition
 Area	지역	draft	low	rule
@@ -276,6 +277,7 @@ Astral Plane	아스트랄계	draft	medium	location
 Astral-Touched Tadpole	아스트랄에 닿은 올챙이	draft	low	item
 At Death's Door	죽음의 문턱	draft	low	condition
 Athlete	운동선수	draft	medium	feature; 재주
+Athlete: Standing Up	운동선수: 일어서기	draft	low	feature
 Athletics	운동	draft	high	skill
 Atrophied	위축	draft	low	condition
 Attached Followers	동행 추종자	draft	low	character
@@ -665,6 +667,8 @@ Character level	캐릭터 레벨	draft	medium	rule
 Character Summary	캐릭터 요약	draft	low	rule
 Charge (Deep Rothé)	돌진	draft	medium	feature
 Charge-Bound Warhammer	전하 결속 전쟁 망치	draft	low	item
+Charger	돌격자	draft	low	feature
+Charger: Shove	돌격자: 밀치기	draft	low	feature
 Charger: Weapon Attack	돌격자: 무기 공격	draft	low	feature
 Charisma	매력	draft	high	ability
 Charismatic Sentinel	매력의 파수꾼	draft	low	creature
@@ -881,6 +885,9 @@ critical hit threshold	치명타 기준값	draft	low	rule
 critical miss	치명적 실패	draft	medium	rule
 Critical Success	치명적 성공	draft	medium	rule
 Crocodile	악어	draft	high	feature
+Crossbow Expert	석궁 전문가	draft	medium	feature
+Crossbow Expert: Point-Blank	석궁 전문가: 근거리 사격	draft	low	feature
+Crossbow Expert: Wounding	석궁 전문가: 상처 입히기	draft	low	feature
 Crossing's Namesake	교차로 이름의 유래	draft	low	inspiration
 Crown of Madness	광기의 왕관	draft	medium	spell
 Crowning Strike	왕관의 일격	draft	low	feature
@@ -1181,6 +1188,8 @@ Drunken Master	취권의 길	draft	low	class
 Drunken Performance	취중 공연	draft	low	feature
 Drunken Technique	취권 기술	draft	low	feature
 dryad	드라이어드	draft	medium	race
+Dual Wielder	쌍수 전문가	draft	low	feature
+Dual Wielder: Bonus Armour Class	쌍수 전문가: 방어력 보너스	draft	low	feature
 dual wielding	쌍수 무기 사용	draft	low	rule
 Duelist's Prerogative	결투가의 특권	draft	low	item
 Duelling	결투술	draft	medium	feature
@@ -1586,6 +1595,7 @@ Gale's	게일의	draft	high	other
 Galvanise	고무	draft	low	feature
 Gameplay mechanics	게임플레이 메커니즘	draft	low	rule
 Gandrel	간드렐	draft	medium	character
+Gaping Wounds	벌어진 상처	draft	medium	condition
 Garb of the Land and Sky	대지와 하늘의 의복	draft	low	item
 Gargantuan	초대형	draft	medium	rule
 Gargantuan Cleave	거대한 가르기	draft	low	feature
@@ -2374,10 +2384,14 @@ Mage Breaker	마법사 파괴자	draft	medium	feature; ranger favoured enemy
 Mage Hand	마법사의 손	draft	medium	spell
 Mage Hand Legerdemain	마법사의 손 요술	draft	low	feature
 Mage Slayer	마법사 살해자	draft	medium	feat
+Mage Slayer: Attack Caster	마법사 살해자: 시전자 공격	draft	low	feature
+Mage Slayer: Break Concentration	마법사 살해자: 집중 방해	draft	low	feature
+Mage Slayer: Saving Throw Advantage	마법사 살해자: 내성 굴림 이점	draft	low	feature
 Mage's Friend	마법사의 친구	draft	low	feature; item passive
 Magic Allergy: Ice Bloom	마법 알레르기: 얼음 개화	draft	low	spell
 Magic Arrow	마법 화살	draft	low	feature
 Magic Awareness	마법 감지	draft	low	feature
+Magic Initiate	마법 입문자	draft	low	feature
 Magic Mirror	마법 거울	draft	medium	other
 Magic Missile	마법 화살	draft	high	spell
 Magic Resistance	마법 저항	draft	medium	feature
@@ -2517,9 +2531,12 @@ Misty Step	안개 걸음	draft	high	spell
 Mithral	미스릴	draft	high	item
 Mithral Ore	미스릴 광석	draft	medium	item
 Mizora	미조라	draft	high	character
+Mobile	기동성	draft	low	feature
 Mobile Flourish	기동 검무	draft	medium	feature
 Mobile Flourish (Melee)	기동 검무 (근접)	draft	low	feature
 Mobile Flourish (Ranged)	기동 검무 (원거리)	draft	low	feature
+Mobile: Evade Difficult Terrain	기동성: 험지 회피	draft	low	feature
+Mobile: Evade Opportunity Attack	기동성: 기회 공격 회피	draft	low	feature
 Moderately Armoured	평갑 숙련	draft	low	feature; 재주
 modifier	수정치	draft	medium	rule
 Mol	몰	draft	medium	character
@@ -2873,6 +2890,7 @@ Pickpocketing	소매치기	draft	high	rule
 Pied Piper	피리 부는 사나이	draft	low	background goal
 Piercing	관통	draft	high	damage-type
 Piercing Growl	관통하는 포효	draft	low	feature
+Piercing Shot	관통 사격	draft	medium	feature
 Piercing Strike	관통 타격	draft	low	feature; weapon action
 Pike	파이크	draft	low	item
 Pikes	파이크	draft	low	item
@@ -2904,6 +2922,8 @@ Poisoner's Robe	독살자의 로브	draft	low	item
 Poisonous Slime Bomb	독성 점액 폭탄	draft	low	item
 polar bear	북극곰	draft	high	creature
 Polearm Master	장병기의 대가	draft	medium	feat
+Polearm Master: Bonus Attack	장병기의 대가: 추가 공격	draft	low	feature
+Polearm Master: Opportunity Attack	장병기의 대가: 기회 공격	draft	low	feature
 Polma	폴마	draft	low	character
 Poltergeist	폴터가이스트	draft	medium	creature
 Polymorph	변이	draft	low	spell
@@ -3178,6 +3198,7 @@ Rite of Profane Ascension	불경한 승천 의식	draft	low	other
 Rites of Loss	상실의 의례	draft	low	inspiration
 ritual	의식	draft	medium	rule
 Ritual Caster	의식 시전자	draft	medium	feat
+Ritual Caster: Free Spells	의식 시전자: 무료 주문	draft	low	feature
 Ritual Dagger	의식 단검	draft	low	item
 Ritual Dagger of Shar	샤의 의식 단검	draft	low	item
 Ritual Point	의식 점수	draft	low	rule
@@ -3352,6 +3373,9 @@ Sentient Amulet	지각 있는 부적	draft	low	item
 Sentinel	파수꾼	draft	medium	feat
 Sentinel Olak	파수꾼 올락	draft	low	character
 Sentinel Shield	파수꾼의 방패	draft	low	item
+Sentinel: Opportunity Advantage	파수꾼: 기회 이점	draft	low	feature
+Sentinel: Snare	파수꾼: 속박	draft	low	feature
+Sentinel: Vengeance	파수꾼: 복수	draft	low	feature
 Septic	패혈	draft	low	condition
 Seraphic Pugilist Gloves	세라핌 권투사 장갑	draft	low	item
 Serpent Fang Toxin	뱀 송곳니 독소	draft	low	item
@@ -3420,6 +3444,8 @@ Sharess' Caress	샤레스의 손길	draft	low	location
 Sharpened Snare	날 선 올가미	draft	low	feature
 Sharpened Snare Cuirass	날 선 올가미 흉갑	draft	low	item
 Sharpshooter	명사수	draft	medium	feat
+Sharpshooter: All In	명사수: 전력	draft	low	feature
+Sharpshooter: Low Ground	명사수: 저지대	draft	low	feature
 Sharran gems	샤 추종자의 보석	draft	low	item
 Sharran Retribution	샤 신도의 응보	draft	low	condition
 Sharran Sanctuary	샤의 추종자 성소	draft	low	location
@@ -3438,6 +3464,7 @@ Shield	방패	draft	high	item
 Shield (item)	방패 (아이템)	draft	medium	item
 Shield Blow	방패 타격	draft	low	feature
 Shield Dwarf	실드 드워프	draft	medium	race
+Shield Master	방패의 대가	draft	low	feature
 Shield Master: Block	방패의 대가: 막기	draft	low	feature
 Shield Mould	방패 거푸집	draft	low	item
 Shield of Faith	신앙의 방패	draft	medium	spell
@@ -3499,6 +3526,7 @@ skill	기술	draft	high	rule
 skill check	기술 판정	draft	medium	rule
 skill checks	기술 판정	draft	medium	rule
 Skill Versatility	기술 다재다능	draft	low	feature
+Skilled	숙련가	draft	low	feature
 skills	기술	draft	high	rule
 Skullduggery Attack	속임수 공격	draft	low	feature
 Slack-Skinned Head	피부가 늘어진 머리	draft	low	character
@@ -3970,6 +3998,7 @@ Total Concealment	완전 엄폐	draft	low	rule
 Touch	접촉	draft	medium	rule
 Touch of Death	죽음의 손길	draft	medium	feature
 Touch of the Storm	폭풍의 손길	draft	low	spell
+Tough	강인함	draft	low	feature
 Tough Letter	거친 편지	draft	low	item
 Toughness	강인함	draft	low	rule
 Touring the Sights	명소 둘러보기	draft	low	feature
@@ -4210,6 +4239,7 @@ Wall of Stone	바위 벽	draft	medium	spell
 Wall of Thorns	가시 벽	draft	medium	spell
 War	전쟁	draft	medium	other
 War Caster	전쟁 시전자	draft	medium	feature; 재주
+War Caster: Concentration	전쟁 시전자: 집중	draft	low	feature
 War Caster: Opportunity Spell	전쟁 시전자: 기회 주문	draft	low	feature
 War Cleric	전쟁 클레릭	draft	low	class
 War Domain	전쟁 권역	draft	medium	subclass
