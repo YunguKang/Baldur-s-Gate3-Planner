@@ -21,17 +21,17 @@ properties:
 
 # Dark One's Own Luck
 
-Dark One's Own Luck is a toggleable passive feature unique to [The Fiend](https://bg3.wiki/wiki/The_Fiend) Warlock subclass that adds 1d10 to an [Ability Check](https://bg3.wiki/wiki/Ability_Check) every [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Dark One's Own Luck is a toggleable passive feature unique to [The Fiend](../../classes/subclasses/the-fiend.md) Warlock subclass that adds 1d10 to an [Ability Check](../../core-rules/abilities.md) every [Short Rest](../../core-rules/resting.md).
 
 ## Description
 
-Call on your patron to change your fate and add a 1d10 to an [Ability Check](https://bg3.wiki/wiki/Ability_Check).
+Call on your patron to change your fate and add a 1d10 to an [Ability Check](../../core-rules/abilities.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 - Toggleable
 
 ## Technical details
@@ -50,8 +50,8 @@ Toggle off context: `OnAbilityCheck`
 
 Classes:
 
-- Class level 6: [The Fiend](https://bg3.wiki/wiki/The_Fiend)
+- Class level 6: [The Fiend](../../classes/subclasses/the-fiend.md)
 
 Used by creatures:
 
-- [Helsik](https://bg3.wiki/wiki/Helsik), [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Helsik](../../creatures/helsik.md), [Z'rell](../../creatures/zrell.md)

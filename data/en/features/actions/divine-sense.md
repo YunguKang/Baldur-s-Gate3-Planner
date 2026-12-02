@@ -21,18 +21,18 @@ properties:
 
 # Divine Sense
 
-**Divine Sense** is a [Paladin](https://bg3.wiki/wiki/Paladin) class action that allows them to briefly gain advantage on attacks against certain enemies.
+**Divine Sense** is a [Paladin](../../classes/paladin.md) class action that allows them to briefly gain advantage on attacks against certain enemies.
 
 ## Description
 
-Tap into your spiritual awareness to gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against [celestials](https://bg3.wiki/wiki/Celestials), [fiends](https://bg3.wiki/wiki/Fiends), and [undead](https://bg3.wiki/wiki/Undead).
+Tap into your spiritual awareness to gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against [celestials](../../races/celestial.md), [fiends](../../races/fiend.md), and [undead](../../races/undead.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,10 +50,10 @@ UnavailableInDialogs
 
 Duration: 2 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against celestials, fiends, and undead.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against celestials, fiends, and undead.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [Paladin](../../classes/paladin.md)

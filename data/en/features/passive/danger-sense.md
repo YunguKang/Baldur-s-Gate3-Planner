@@ -17,15 +17,15 @@ uids:
 
 # Danger Sense
 
-**Danger Sense** is a [Barbarian](https://bg3.wiki/wiki/Barbarian) passive feature that gives its user [Advantage](https://bg3.wiki/wiki/Advantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against traps, [Spells](https://bg3.wiki/wiki/Spells), and [surfaces](https://bg3.wiki/wiki/Surface) as long as they are not [Blinded](https://bg3.wiki/wiki/Blinded) or [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+**Danger Sense** is a [Barbarian](../../classes/barbarian.md) passive feature that gives its user [Advantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md) against traps, [Spells](../../spells/spells.md), and [surfaces](../../core-rules/surfaces/surfaces.md) as long as they are not [Blinded](../../conditions/blinded.md) or [Incapacitated](../../conditions/incapacitated-condition.md).
 
 ## Description
 
 You sense when things aren't as they should be.
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), such as against traps, [spells](https://bg3.wiki/wiki/Spells), and [surfaces](https://bg3.wiki/wiki/Surface).
+You have [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), such as against traps, [spells](../../spells/spells.md), and [surfaces](../../core-rules/surfaces/surfaces.md).
 
-To gain this benefit, you can't be [Blinded](https://bg3.wiki/wiki/Blinded) or [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+To gain this benefit, you can't be [Blinded](../../conditions/blinded.md) or [Incapacitated](../../conditions/incapacitated-condition.md).
 
 ## Technical details
 
@@ -39,15 +39,15 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 2: [Barbarian](https://bg3.wiki/wiki/Barbarian)
+- Class level 2: [Barbarian](../../classes/barbarian.md)
 
 Used by creatures:
 
-- [Abby](https://bg3.wiki/wiki/Abby), [Arthus](https://bg3.wiki/wiki/Arthus), [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Bedi](https://bg3.wiki/wiki/Bedi), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Bor](https://bg3.wiki/wiki/Bor), [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin), [Garmor](https://bg3.wiki/wiki/Garmor), [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong), [Haseid](https://bg3.wiki/wiki/Haseid), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lady Flux](https://bg3.wiki/wiki/Lady_Flux), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard), [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Morgya](https://bg3.wiki/wiki/Morgya), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia), [Thudd](https://bg3.wiki/wiki/Thudd), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma), [Vol](https://bg3.wiki/wiki/Vol)
+- [Abby](https://bg3.wiki/wiki/Abby), [Arthus](https://bg3.wiki/wiki/Arthus), [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Bedi](../../creatures/bedi.md), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Bor](https://bg3.wiki/wiki/Bor), [Dror Ragzlin](../../creatures/dror-ragzlin.md), [Garmor](../../creatures/garmor.md), [Gleeful Clong](../../creatures/gleeful-clong.md), [Haseid](../../creatures/haseid.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Morgya](../../creatures/morgya.md), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia), [Thudd](../../creatures/thudd.md), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma), [Vol](https://bg3.wiki/wiki/Vol)
 
 ## Bugs
 
-- Danger Sense *specifically* checks for [Blinded](https://bg3.wiki/wiki/Blinded) and [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), rather than any condition within the [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) or [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)) condition groups. This means similar conditions, such as [Blindness](https://bg3.wiki/wiki/Blindness_(condition)) and [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)), do not block Danger Sense.
+- Danger Sense *specifically* checks for [Blinded](../../conditions/blinded.md) and [Knocked Out](../../conditions/knocked-out.md), rather than any condition within the [Blinded](../../conditions/technical/blinded-status-group.md) or [Incapacitated](../../conditions/technical/incapacitated-status-group.md) condition groups. This means similar conditions, such as [Blindness](https://bg3.wiki/wiki/Blindness_(condition)) and [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)), do not block Danger Sense.
 
 ## Brief preview
 

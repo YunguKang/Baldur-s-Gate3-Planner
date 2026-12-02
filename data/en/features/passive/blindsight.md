@@ -32,11 +32,11 @@ UID
 
 Used by creatures:
 
-- [Crawling Claw (creature)](https://bg3.wiki/wiki/Crawling_Claw_(creature)), [Fetid Ooze](https://bg3.wiki/wiki/Fetid_Ooze), [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper), [Greaseball](https://bg3.wiki/wiki/Greaseball), [Hook Horror (creature)](https://bg3.wiki/wiki/Hook_Horror_(creature)), [Hook Horror Spore Servant](https://bg3.wiki/wiki/Hook_Horror_Spore_Servant), [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer), [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened)), [Intellect Glutton](https://bg3.wiki/wiki/Intellect_Glutton), [Itchy](https://bg3.wiki/wiki/Itchy), [Ochre Jelly](https://bg3.wiki/wiki/Ochre_Jelly), [Scratchy](https://bg3.wiki/wiki/Scratchy), [Shadow Creeper](../../creatures/shadow-creeper.md), [Strange Ox](https://bg3.wiki/wiki/Strange_Ox), [Us](https://bg3.wiki/wiki/Us)
+- [Crawling Claw (creature)](../../creatures/crawling-claw-creature.md), [Fetid Ooze](../../creatures/fetid-ooze.md), [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper), [Greaseball](../../creatures/greaseball.md), [Hook Horror (creature)](https://bg3.wiki/wiki/Hook_Horror_(creature)), [Hook Horror Spore Servant](https://bg3.wiki/wiki/Hook_Horror_Spore_Servant), [Intellect Devourer](../../creatures/intellect-devourer.md), [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened)), [Intellect Glutton](https://bg3.wiki/wiki/Intellect_Glutton), [Itchy](https://bg3.wiki/wiki/Itchy), [Ochre Jelly](../../creatures/ochre-jelly.md), [Scratchy](https://bg3.wiki/wiki/Scratchy), [Shadow Creeper](../../creatures/shadow-creeper.md), [Strange Ox](https://bg3.wiki/wiki/Strange_Ox), [Us](../../creatures/us.md)
 
 ## Notes
 
-- Grants immunity to the [Blinded](../../unsorted/blinded-status-group.md) status group and prevents disadvantage against targets affected by the [Blur](https://bg3.wiki/wiki/Blur) spell.
+- Grants immunity to the [Blinded](../../unsorted/blinded-status-group.md) status group and prevents disadvantage against targets affected by the [Blur](../../spells/level-2/blur.md) spell.
 
 ## Bugs
 

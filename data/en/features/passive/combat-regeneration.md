@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-At the beginning of your turn, the ring activates and heals you 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+At the beginning of your turn, the ring activates and heals you 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,29 +32,29 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Regeneration](https://bg3.wiki/wiki/Ring_of_Regeneration)
+- [Ring of Regeneration](../../equipment/rings/ring-of-regeneration.md)
 
 ## Notes
 
 - The healing effect from Combat Regeneration activates only while in combat.
 - The healing effect still triggers even if the wearer has full hit points.
-- The healing effect does not trigger when [Downed](https://bg3.wiki/wiki/Downed).
+- The healing effect does not trigger when [Downed](../../conditions/downed.md).
 
 Pairs well with:
 
-- [Blessed Healer](https://bg3.wiki/wiki/Blessed_Healer) for an additional 3 [Hit Points](https://bg3.wiki/wiki/Hit_points)
-- [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort) for an additional 3 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points)
-- [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother%27s_Revenge) for an additional 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage on weapon attacks
-- [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist%27s_Gloves) to remove [Poison](https://bg3.wiki/wiki/Poisoned)
-- [Periapt of Wound Closure](https://bg3.wiki/wiki/Periapt_of_Wound_Closure) to always heal for the maximum amount
-- [Slippery Chain Shirt](https://bg3.wiki/wiki/Slippery_Chain_Shirt) to automatically [Disengage](https://bg3.wiki/wiki/Disengage)
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) for [Resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage
-- [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) for self [Bless](https://bg3.wiki/wiki/Bless)
+- [Blessed Healer](blessed-healer.md) for an additional 3 [Hit Points](../../core-rules/hit-points.md)
+- [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md) for an additional 3 [temporary hit points](../../core-rules/hit-points.md)
+- [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md) for an additional 1d6 [Poison](../../core-rules/damage-types/poison.md) damage on weapon attacks
+- [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist's_Gloves) to remove [Poison](../../conditions/poisoned.md)
+- [Periapt of Wound Closure](../../equipment/amulets/periapt-of-wound-closure.md) to always heal for the maximum amount
+- [Slippery Chain Shirt](../../equipment/armour/slippery-chain-shirt.md) to automatically [Disengage](../actions/disengage.md)
+- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) for [Resistance](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage
+- [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) for self [Bless](../../spells/level-1/bless.md)
 
 Does not activate the effects of:
 
-- [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume), if the wearer [Disengaged](https://bg3.wiki/wiki/Disengage) as a result of Combat Regeneration activating [Slippery Chain Shirt](https://bg3.wiki/wiki/Slippery_Chain_Shirt)
-- [Disciple of Life](https://bg3.wiki/wiki/Disciple_of_Life)
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride)
-- [Ring of Salving](https://bg3.wiki/wiki/Ring_of_Salving)
-- [Wapira's Crown](https://bg3.wiki/wiki/Wapira%27s_Crown)
+- [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md), if the wearer [Disengaged](../actions/disengage.md) as a result of Combat Regeneration activating [Slippery Chain Shirt](../../equipment/armour/slippery-chain-shirt.md)
+- [Disciple of Life](disciple-of-life.md)
+- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride)
+- [Ring of Salving](../../equipment/rings/ring-of-salving.md)
+- [Wapira's Crown](../../equipment/headwear/wapiras-crown.md)

@@ -15,11 +15,11 @@ uids:
 
 # Mage Slayer: Break Concentration
 
-**Mage Slayer: Break Concentration** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Mage Slayer](https://bg3.wiki/wiki/Mage_Slayer) feat. When a creature with this passive hits a target with a melee attack, the target has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to [Concentration](https://bg3.wiki/wiki/Concentration) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).*[See Notes]*
+**Mage Slayer: Break Concentration** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Mage Slayer](../../feats/feats.md) feat. When a creature with this passive hits a target with a melee attack, the target has [Disadvantage](../../core-rules/advantage.md) to [Concentration](../../core-rules/concentration.md) [Saving Throws](../../core-rules/saving-throws.md).*[See Notes]*
 
 ## Description
 
-Enemies you hit have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) when making [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) to maintain their [Concentration](https://bg3.wiki/wiki/Concentration).*[See Notes]*
+Enemies you hit have [Disadvantage](../../core-rules/advantage.md) when making [Saving Throws](../../core-rules/saving-throws.md) to maintain their [Concentration](../../core-rules/concentration.md).*[See Notes]*
 
 ## Technical details
 
@@ -31,7 +31,7 @@ Stats functor context: `OnDamage`
 
 ## How to learn
 
-Granted by the feats: [Mage Slayer](https://bg3.wiki/wiki/Mage_Slayer)
+Granted by the feats: [Mage Slayer](../../feats/feats.md)
 
 ## Notes
 

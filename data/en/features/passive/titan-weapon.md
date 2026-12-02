@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-This weapon deals additional damage equal to your [Strength](https://bg3.wiki/wiki/Strength) [Modifier](https://bg3.wiki/wiki/Ability_Modifier).
+This weapon deals additional damage equal to your [Strength](../../core-rules/abilities/strength.md) [Modifier](../../core-rules/abilities.md).
 
 The weapon only adds the modifier if it improves your chance to hit.
 
@@ -35,15 +35,15 @@ UID
 
 Granted by the weapons:
 
-- [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow)
+- [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)
 
 ## Notes
 
-- Titan Weapon adds a minimum of +1 to the damage roll, even if the attacker has a [Strength](https://bg3.wiki/wiki/Strength) of 11 or lower.
-  - The bonus damage is in addition to the normal [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus for ranged weapons.
-  - The bonus damage can be applied [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single ranged weapon attack. For example, special [arrows](https://bg3.wiki/wiki/Arrows) with additional damage will receive the bonus to its additional damage, e.g. the additional Necrotic damage from [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater) will also receive bonus Necrotic damage equal to your Strength modifier. Another example is a rogue's [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack) when used as a reaction.
-    - This is mostly changed in [Honour mode](https://bg3.wiki/wiki/Honour_mode), but the bonus damage can still apply to special arrows.
-- The bonus damage applies to most [Arcane Shots](https://bg3.wiki/wiki/Arcane_Shots). Notably, [Arcane Shot: Seeking Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Seeking_Arrow) and [Arcane Shot: Piercing Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Piercing_Arrow) do not apply the bonus damage due to the lack of attack rolls for these actions.
+- Titan Weapon adds a minimum of +1 to the damage roll, even if the attacker has a [Strength](../../core-rules/abilities/strength.md) of 11 or lower.
+  - The bonus damage is in addition to the normal [Dexterity](../../core-rules/abilities/dexterity.md) bonus for ranged weapons.
+  - The bonus damage can be applied [multiple times](../../core-rules/damage-mechanics.md) to a single ranged weapon attack. For example, special [arrows](../../items/consumables/arrows.md) with additional damage will receive the bonus to its additional damage, e.g. the additional Necrotic damage from [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater) will also receive bonus Necrotic damage equal to your Strength modifier. Another example is a rogue's [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) when used as a reaction.
+    - This is mostly changed in [Honour mode](../../core-rules/difficulty.md), but the bonus damage can still apply to special arrows.
+- The bonus damage applies to most [Arcane Shots](../other/arcane-shots.md). Notably, [Arcane Shot: Seeking Arrow](../actions/arcane-shot-seeking-arrow.md) and [Arcane Shot: Piercing Arrow](../actions/arcane-shot-piercing-arrow.md) do not apply the bonus damage due to the lack of attack rolls for these actions.
 
 ## Bugs
 

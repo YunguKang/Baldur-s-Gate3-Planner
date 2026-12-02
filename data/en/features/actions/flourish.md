@@ -29,22 +29,22 @@ properties:
 
 # Flourish
 
-**Flourish** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [rapier](https://bg3.wiki/wiki/Rapiers), [scimitar](https://bg3.wiki/wiki/Scimitars), or [shortsword](https://bg3.wiki/wiki/Shortswords) in their main hand.
+**Flourish** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [rapier](../../equipment/other/rapiers.md), [scimitar](../../equipment/other/scimitars.md), or [shortsword](../../equipment/other/shortswords.md) in their main hand.
 
 ## Description
 
-Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Feint an attack to possibly throw your opponent [Off Balance](../../conditions/off-balance.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) (Non-lethal)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) (Non-lethal)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -58,22 +58,22 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Off Balance
 
-**[Off Balance](https://bg3.wiki/wiki/Off_Balance)**
+**[Off Balance](../../conditions/off-balance.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Removed by taking damage or when [Helped](https://bg3.wiki/wiki/Help).
+- The affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Ability Checks](../../core-rules/abilities.md), and [Attack Rolls](../../core-rules/attacks.md) against the entity have [Advantage](../../core-rules/advantage.md).
+- Removed by taking damage or when [Helped](help.md).
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Rapiers](https://bg3.wiki/wiki/Rapiers)
-- [Scimitars](https://bg3.wiki/wiki/Scimitars)
-- [Shortswords](https://bg3.wiki/wiki/Shortswords)
+- [Rapiers](../../equipment/other/rapiers.md)
+- [Scimitars](../../equipment/other/scimitars.md)
+- [Shortswords](../../equipment/other/shortswords.md)
 
 ## Notes
 

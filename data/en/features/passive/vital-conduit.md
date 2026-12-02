@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Grants the wearer 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) when they cast a [Spell](https://bg3.wiki/wiki/Spell) that requires [Concentration](https://bg3.wiki/wiki/Concentration).
+Grants the wearer 8 [temporary hit points](../../core-rules/hit-points.md) when they cast a [Spell](../../spells/spells.md) that requires [Concentration](../../core-rules/concentration.md).
 
 Can only have temporary hit points from one source.
 
@@ -36,16 +36,16 @@ Stats functor context: `OnCast`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(8))**
 
-- Kept from death's door by a brief magical boost. Gained 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 8 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Vital Conduit Boots](https://bg3.wiki/wiki/Vital_Conduit_Boots)
+- [Vital Conduit Boots](../../equipment/footwear/vital-conduit-boots.md)
 
 ## Notes
 
-- **Vital Conduit** is triggered even by casting concentration cantrips, like [True Strike](https://bg3.wiki/wiki/True_Strike) or [Resistance](https://bg3.wiki/wiki/Resistance_(cantrip)).
-- Vital Conduit is not triggered by most concentrations spells allowing free recast. Tested with: [Hex](https://bg3.wiki/wiki/Hex), [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark), [Moonbeam](https://bg3.wiki/wiki/Moonbeam), [Heat Metal](https://bg3.wiki/wiki/Heat_Metal), [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) and [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch).
-- The exception known to trigger this ability multiple times is [Cloudkill](https://bg3.wiki/wiki/Cloudkill). It is possible to move the cloud every turn without expending spell slots and trigger this ability.
+- **Vital Conduit** is triggered even by casting concentration cantrips, like [True Strike](../../spells/level-0/true-strike.md) or [Resistance](../../spells/level-0/resistance-cantrip.md).
+- Vital Conduit is not triggered by most concentrations spells allowing free recast. Tested with: [Hex](../../spells/level-1/hex.md), [Hunter's Mark](../../spells/level-1/hunters-mark.md), [Moonbeam](../../spells/level-2/moonbeam.md), [Heat Metal](../../spells/level-2/heat-metal.md), [Call Lightning](../../spells/level-3/call-lightning.md) and [Vampiric Touch](../../spells/level-3/vampiric-touch.md).
+- The exception known to trigger this ability multiple times is [Cloudkill](../../spells/level-5/cloudkill.md). It is possible to move the cloud every turn without expending spell slots and trigger this ability.

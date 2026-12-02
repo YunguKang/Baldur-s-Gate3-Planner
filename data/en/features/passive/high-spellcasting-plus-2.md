@@ -16,13 +16,13 @@ uids:
 
 # High Spellcasting (+2)
 
-> Not to be confused with [High Spellcasting (+1)](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))
+> Not to be confused with [High Spellcasting (+1)](high-spellcasting-plus-1.md)
 
 **High Spellcasting** is a passive feature that makes the wearers spells more potent and difficult to defend against.
 
 ## Description
 
-You gain a +2 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+You gain a +2 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Amulet of the Devout](https://bg3.wiki/wiki/Amulet_of_the_Devout)
+- [Amulet of the Devout](../../equipment/amulets/amulet-of-the-devout.md)

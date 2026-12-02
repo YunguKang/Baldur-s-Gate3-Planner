@@ -22,11 +22,11 @@ properties:
 
 # Mighty Cloud of Jellyfish
 
-**Mighty Cloud of Jellyfish** is passive feature available to [Swarmkeepers](https://bg3.wiki/wiki/Swarmkeeper). It turns the Gathered Swarm into jellyfish that deal [Lightning](https://bg3.wiki/wiki/Lightning) damage and can shock enemies. This feature can be switched out at level up.
+**Mighty Cloud of Jellyfish** is passive feature available to [Swarmkeepers](../../classes/subclasses/swarmkeeper.md). It turns the Gathered Swarm into jellyfish that deal [Lightning](../../core-rules/damage-types/lightning.md) damage and can shock enemies. This feature can be switched out at level up.
 
 ## Description
 
-You gain a mighty swarm of jellyfish that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Lightning](https://bg3.wiki/wiki/Lightning) damage, [Shock](https://bg3.wiki/wiki/Shocked) your enemy, or teleport you to a safer location.
+You gain a mighty swarm of jellyfish that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Lightning](../../core-rules/damage-types/lightning.md) damage, [Shock](../../conditions/shocked.md) your enemy, or teleport you to a safer location.
 
 ## Properties
 
@@ -44,7 +44,7 @@ UID
 
 [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack)
 
-Use your swarm to attack the same target and deal 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+Use your swarm to attack the same target and deal 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 - Recharge: Per turn
 - Ask
@@ -54,7 +54,7 @@ Use your swarm to attack the same target and deal 1d6 [Lightning](https://bg3.wi
 
 [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting)
 
-Use your swarm to [Shock](https://bg3.wiki/wiki/Shocked_(Condition)) and [Disarm](https://bg3.wiki/wiki/Disarmed_(Condition)) your target.
+Use your swarm to [Shock](../../conditions/shocked.md) and [Disarm](../../conditions/disarmed.md) your target.
 
 - Recharge: Per turn
 - Ask
@@ -64,7 +64,7 @@ Use your swarm to [Shock](https://bg3.wiki/wiki/Shocked_(Condition)) and [Disarm
 
 [Cloud of Jellyfish: Mighty Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport)
 
-Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../../core-rules/armour-class.md).
 
 - Recharge: Per turn
 - Ask
@@ -74,7 +74,7 @@ Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Te
 
 Classes:
 
-- Class level 11: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 11: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
 ## Notes
 

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Channel the dark allure of the tadpole to [Charm](https://bg3.wiki/wiki/Charmed) an enemy that attacks you, preventing them from attacking you until their next turn.
+Channel the dark allure of the tadpole to [Charm](../../conditions/charmed.md) an enemy that attacks you, preventing them from attacking you until their next turn.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Property flags: Highlighted
 
 Charm (Reaction)
 
-[Charm](https://bg3.wiki/wiki/Charmed) an enemy that attacks you, preventing them from attacking you until their next turn.
+[Charm](../../conditions/charmed.md) an enemy that attacks you, preventing them from attacking you until their next turn.
 
 - Targets: Attacking enemy
 - Ask
@@ -45,12 +45,12 @@ Charm (Reaction)
 
 Used by creatures:
 
-- [Dead Mind Flayer (Goblin Camp)](https://bg3.wiki/wiki/Dead_Mind_Flayer_(Goblin_Camp)), [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian), [Full-illithid](https://bg3.wiki/wiki/Full-illithid), [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)), [Mind Flayer (nautiloid wreck)](https://bg3.wiki/wiki/Mind_Flayer_(nautiloid_wreck)), [Mind Flayer (windmill)](https://bg3.wiki/wiki/Mind_Flayer_(windmill)), [Minthara](https://bg3.wiki/wiki/Minthara), [Omeluum](https://bg3.wiki/wiki/Omeluum), [Orpheus](https://bg3.wiki/wiki/Orpheus), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)
+- [Dead Mind Flayer (Goblin Camp)](https://bg3.wiki/wiki/Dead_Mind_Flayer_(Goblin_Camp)), [Dream Guardian](../../creatures/dream-guardian.md), [Full-illithid](../../races/full-illithid.md), [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)), [Mind Flayer (nautiloid wreck)](https://bg3.wiki/wiki/Mind_Flayer_(nautiloid_wreck)), [Mind Flayer (windmill)](../../creatures/mind-flayer-windmill.md), [Minthara](../../creatures/minthara.md), [Omeluum](../../creatures/omeluum.md), [Orpheus](../../creatures/orpheus.md), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)
 
 Other ways to learn:
 
-- Unlock with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining the following [illithid power](https://bg3.wiki/wiki/Illithid_powers):
-  - [Favourable Beginnings](https://bg3.wiki/wiki/Favourable_Beginnings)
+- Unlock with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining the following [illithid power](../illithid-powers/illithid-powers.md):
+  - [Favourable Beginnings](../illithid-powers/favourable-beginnings.md)
 - Obtained automatically after becoming a Full-Illithid
 
 ## Notes
@@ -61,4 +61,4 @@ Other ways to learn:
 
 ## Brief preview
 
-Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
+Can [charm](../../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.

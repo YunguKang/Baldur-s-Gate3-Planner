@@ -15,11 +15,11 @@ uids:
 
 # Mage Slayer: Saving Throw Advantage
 
-**Mage Slayer: Saving Throw Advantage** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Mage Slayer](https://bg3.wiki/wiki/Mage_Slayer) feat. It grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against spells cast by nearby creatures.
+**Mage Slayer: Saving Throw Advantage** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Mage Slayer](../../feats/feats.md) feat. It grants [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells cast by nearby creatures.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells cast by creatures within 1.5m of you.
+You have [Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against spells cast by creatures within 1.5m of you.
 
 ## Technical details
 
@@ -29,7 +29,7 @@ UID
 
 ## How to learn
 
-Granted by the feats: [Mage Slayer](https://bg3.wiki/wiki/Mage_Slayer)
+Granted by the feats: [Mage Slayer](../../feats/feats.md)
 
 ## Notes
 

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While imbued with [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity_(condition)), you can spread [Bibberbang Spores](https://bg3.wiki/wiki/Bibberbang_Spores), [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(class_action)), and [Haste Spores](https://bg3.wiki/wiki/Haste_Spores).
+While imbued with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md), you can spread [Bibberbang Spores](../actions/bibberbang-spores.md), [Timmask Spores](../actions/timmask-spores-class-action.md), and [Haste Spores](../actions/haste-spores.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnStatusApplied`
 
 **[Festering Spores](https://bg3.wiki/wiki/Festering_Spores)**
 
-- While [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) is active you can spread [Bibberbang Spores](https://bg3.wiki/wiki/Bibberbang_Spores), [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(class_action)), and [Haste Spores](https://bg3.wiki/wiki/Haste_Spores).
+- While [Symbiotic Entity](../actions/symbiotic-entity.md) is active you can spread [Bibberbang Spores](../actions/bibberbang-spores.md), [Timmask Spores](../actions/timmask-spores-class-action.md), and [Haste Spores](../actions/haste-spores.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper)
+- [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md)

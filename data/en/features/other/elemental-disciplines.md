@@ -13,7 +13,7 @@ wiki_categories:
 
 # Elemental Disciplines
 
-**Elemental Disciplines** are a set of class actions available to the [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk at Level 3. They are powerful spell-like abilities that use [Ki Point](https://bg3.wiki/wiki/Ki_Point), a resource that recovers on a [Short Rest](https://bg3.wiki/wiki/Short_Rest) or [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Elemental Disciplines** are a set of class actions available to the [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk at Level 3. They are powerful spell-like abilities that use [Ki Point](ki-point.md), a resource that recovers on a [Short Rest](../../core-rules/resting.md) or [Long Rest](../../core-rules/resting.md).
 
 ### Save DC
 
@@ -26,38 +26,38 @@ wiki_categories:
 
 | Name | Level | Cost | Ki Points | Damage | Effect |
 |---|---|---|---|---|---|
-| [Blade of Rime](https://bg3.wiki/wiki/Blade_of_Rime) | 3 | Action | 2 Ki Point | 1d10 [Piercing](https://bg3.wiki/wiki/Piercing)<br> 2d6 [Cold](https://bg3.wiki/wiki/Cold) | Creates an ice surface on impact |
-| [Chill of the Mountain](https://bg3.wiki/wiki/Chill_of_the_Mountain) | 3 | Action | Ki Point | 1d10 [Cold](https://bg3.wiki/wiki/Cold) | Reduces the target's movement speed by 3 m (10 ft). |
-| [Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake) | 3 | Action | Ki Point | Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)<br> 1d10 [Fire](https://bg3.wiki/wiki/Fire) | Your next melee attacks this turn deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage. |
-| [Fist of Four Thunders](https://bg3.wiki/wiki/Fist_of_Four_Thunders) | 3 | Action | 2 Ki Point | 2d8 [Thunder](https://bg3.wiki/wiki/Thunder) | Pushes away all creatures and objects on a failed [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) |
-| [Fist of Unbroken Air](https://bg3.wiki/wiki/Fist_of_Unbroken_Air) | 3 | Action | 2 Ki Point | 3d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) | Push the target back 6 m (20 ft) and knock it [Prone](https://bg3.wiki/wiki/Prone). |
-| [Rush of the Gale Spirits](https://bg3.wiki/wiki/Rush_of_the_Gale_Spirits) | 3 | Action | 2 Ki Point | - | Summon a strong wind that clears all clouds and pushes creatures back 5 m (17 ft), forcing them [Off Balance](https://bg3.wiki/wiki/Off_Balance). |
-| [Shaping of the Ice](https://bg3.wiki/wiki/Shaping_of_the_Ice) | 3 | Action | Ki Point | - | Create a climbable ice cube. |
-| [Sphere of Elemental Balance](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance) | 3 | Action | 2 Ki Point | 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) or<br> 3d8 [Acid](https://bg3.wiki/wiki/Acid) or<br> 3d8 [Cold](https://bg3.wiki/wiki/Cold) or<br> 3d8 [Fire](https://bg3.wiki/wiki/Fire) or<br> 3d8 [Lightning](https://bg3.wiki/wiki/Lightning) or<br> 3d8 [Poison](https://bg3.wiki/wiki/Poison) | - |
-| [Sweeping Cinder Strike](https://bg3.wiki/wiki/Sweeping_Cinder_Strike) | 3 | Action | 2 Ki Point | 3d6 [Fire](https://bg3.wiki/wiki/Fire) | - |
-| [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm) | 3 | Action | Ki Point | 1d10 [Lightning](https://bg3.wiki/wiki/Lightning) | The target cannot use reactions. |
-| [Water Whip](https://bg3.wiki/wiki/Water_Whip) | 3 | Action | 2 Ki Point | 3d10 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) | Possibly pulls a target Range: 9 m (30 ft) toward you or knocks it [Prone](https://bg3.wiki/wiki/Prone). |
-| [Clench of the North Wind](https://bg3.wiki/wiki/Clench_of_the_North_Wind) | 6 | Action | 3 Ki Point | - | Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m (10 ft) are always [critical hits](https://bg3.wiki/wiki/Critical_hit). |
-| [Embrace of the Inferno](https://bg3.wiki/wiki/Embrace_of_the_Inferno) | 6 | Action | 3 Ki Point | 2d6 [Fire](https://bg3.wiki/wiki/Fire) per ray | - |
-| [Gong of the Summit](https://bg3.wiki/wiki/Gong_of_the_Summit) | 6 | Action | 3 Ki Point | 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) | - |
-| [Flames of the Phoenix](https://bg3.wiki/wiki/Flames_of_the_Phoenix) | 11 | Action | 4 Ki Point | 8d6 [Fire](https://bg3.wiki/wiki/Fire) | - |
-| [Mist Stance](https://bg3.wiki/wiki/Mist_Stance) | 11 | Action | 4 Ki Point | - | Transform into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage. The cloud has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Ride the Wind](https://bg3.wiki/wiki/Ride_the_Wind) | 11 | Action | 4 Ki Point | - | Gain the ability to [Fly](https://bg3.wiki/wiki/Flight). |
+| [Blade of Rime](../actions/blade-of-rime.md) | 3 | Action | 2 Ki Point | 1d10 [Piercing](../../core-rules/damage-types/piercing.md)<br> 2d6 [Cold](../../core-rules/damage-types/cold.md) | Creates an ice surface on impact |
+| [Chill of the Mountain](../actions/chill-of-the-mountain.md) | 3 | Action | Ki Point | 1d10 [Cold](../../core-rules/damage-types/cold.md) | Reduces the target's movement speed by 3 m (10 ft). |
+| [Fangs of the Fire Snake](../actions/fangs-of-the-fire-snake.md) | 3 | Action | Ki Point | Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)<br> 1d10 [Fire](../../core-rules/damage-types/fire.md) | Your next melee attacks this turn deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage. |
+| [Fist of Four Thunders](../actions/fist-of-four-thunders.md) | 3 | Action | 2 Ki Point | 2d8 [Thunder](../../core-rules/damage-types/thunder.md) | Pushes away all creatures and objects on a failed [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) |
+| [Fist of Unbroken Air](../actions/fist-of-unbroken-air.md) | 3 | Action | 2 Ki Point | 3d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) | Push the target back 6 m (20 ft) and knock it [Prone](../../conditions/prone.md). |
+| [Rush of the Gale Spirits](../actions/rush-of-the-gale-spirits.md) | 3 | Action | 2 Ki Point | - | Summon a strong wind that clears all clouds and pushes creatures back 5 m (17 ft), forcing them [Off Balance](../../conditions/off-balance.md). |
+| [Shaping of the Ice](../actions/shaping-of-the-ice.md) | 3 | Action | Ki Point | - | Create a climbable ice cube. |
+| [Sphere of Elemental Balance](../actions/sphere-of-elemental-balance.md) | 3 | Action | 2 Ki Point | 3d8 [Thunder](../../core-rules/damage-types/thunder.md) or<br> 3d8 [Acid](../../core-rules/damage-types/acid.md) or<br> 3d8 [Cold](../../core-rules/damage-types/cold.md) or<br> 3d8 [Fire](../../core-rules/damage-types/fire.md) or<br> 3d8 [Lightning](../../core-rules/damage-types/lightning.md) or<br> 3d8 [Poison](../../core-rules/damage-types/poison.md) | - |
+| [Sweeping Cinder Strike](../actions/sweeping-cinder-strike.md) | 3 | Action | 2 Ki Point | 3d6 [Fire](../../core-rules/damage-types/fire.md) | - |
+| [Touch of the Storm](../actions/touch-of-the-storm.md) | 3 | Action | Ki Point | 1d10 [Lightning](../../core-rules/damage-types/lightning.md) | The target cannot use reactions. |
+| [Water Whip](../actions/water-whip.md) | 3 | Action | 2 Ki Point | 3d10 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) | Possibly pulls a target Range: 9 m (30 ft) toward you or knocks it [Prone](../../conditions/prone.md). |
+| [Clench of the North Wind](../actions/clench-of-the-north-wind.md) | 6 | Action | 3 Ki Point | - | Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m (10 ft) are always [critical hits](../../core-rules/critical-hit.md). |
+| [Embrace of the Inferno](../actions/embrace-of-the-inferno.md) | 6 | Action | 3 Ki Point | 2d6 [Fire](../../core-rules/damage-types/fire.md) per ray | - |
+| [Gong of the Summit](../actions/gong-of-the-summit.md) | 6 | Action | 3 Ki Point | 3d8 [Thunder](../../core-rules/damage-types/thunder.md) | - |
+| [Flames of the Phoenix](../actions/flames-of-the-phoenix.md) | 11 | Action | 4 Ki Point | 8d6 [Fire](../../core-rules/damage-types/fire.md) | - |
+| [Mist Stance](../actions/mist-stance.md) | 11 | Action | 4 Ki Point | - | Transform into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage. The cloud has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md). |
+| [Ride the Wind](../actions/ride-the-wind.md) | 11 | Action | 4 Ki Point | - | Gain the ability to [Fly](https://bg3.wiki/wiki/Flight). |
 
 ## Notes
 
-- These spells also trigger [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike).
-- While called spells, these Disciple of the Elements abilities are not classified as true [Spells](https://bg3.wiki/wiki/Spells) and will not interact with features or equipment that only work with proper spells.
-  - They cannot be [Counterspelled](https://bg3.wiki/wiki/Counterspell).
-  - They can be used while [Silenced](https://bg3.wiki/wiki/Silenced).
-  - They can be used while [Raging](https://bg3.wiki/wiki/Rage_(condition)).
+- These spells also trigger [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md).
+- While called spells, these Disciple of the Elements abilities are not classified as true [Spells](../../spells/spells.md) and will not interact with features or equipment that only work with proper spells.
+  - They cannot be [Counterspelled](../../spells/level-3/counterspell.md).
+  - They can be used while [Silenced](../../conditions/silenced.md).
+  - They can be used while [Raging](../../conditions/rage-condition.md).
   - They do not benefit from features that apply only to spells. Examples include:
-    - [Spell Sniper](https://bg3.wiki/wiki/Spell_Sniper)
-    - [Tempestuous Magic](https://bg3.wiki/wiki/Tempestuous_Magic)
-    - Any form of [Metamagic](https://bg3.wiki/wiki/Metamagic)
+    - [Spell Sniper](../passive/spell-sniper.md)
+    - [Tempestuous Magic](../passive/tempestuous-magic.md)
+    - Any form of [Metamagic](metamagic.md)
   - They do not benefit from items that apply only to spells. Examples include:
-    - [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation)
-    - [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion)
-    - [Boots of Elemental Momentum](https://bg3.wiki/wiki/Boots_of_Elemental_Momentum)
-    - [Vivacious Cloak](https://bg3.wiki/wiki/Vivacious_Cloak)
-    - [Hat of the Sharp Caster](https://bg3.wiki/wiki/Hat_of_the_Sharp_Caster)
+    - [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md)
+    - [Ring of Elemental Infusion](../../equipment/rings/ring-of-elemental-infusion.md)
+    - [Boots of Elemental Momentum](../../equipment/footwear/boots-of-elemental-momentum.md)
+    - [Vivacious Cloak](../../equipment/cloaks/vivacious-cloak.md)
+    - [Hat of the Sharp Caster](../../equipment/headwear/hat-of-the-sharp-caster.md)

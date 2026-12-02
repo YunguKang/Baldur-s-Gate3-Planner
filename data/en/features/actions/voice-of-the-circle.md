@@ -21,18 +21,18 @@ properties:
 
 # Voice of the Circle
 
-**Voice of the Circle** is a class action granted by [Envoy's Amulet](https://bg3.wiki/wiki/Envoy%27s_Amulet). It allows the wearer to grant a bonus to an ally's Persuasion ability.
+**Voice of the Circle** is a class action granted by [Envoy's Amulet](../../equipment/amulets/envoys-amulet.md). It allows the wearer to grant a bonus to an ally's Persuasion ability.
 
 ## Description
 
-Grant an ally a +2 bonus on [Persuasion](https://bg3.wiki/wiki/Persuasion) [Checks](https://bg3.wiki/wiki/Ability_check).
+Grant an ally a +2 bonus on [Persuasion](../../core-rules/skills/persuasion.md) [Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,13 +51,13 @@ Spell flags
 Duration: 10 turns
 
 - The Soverign's spores have infused the vocal cords, making them echo with authority.
-- Has a +2 bonus on Persuasion [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has a +2 bonus on Persuasion [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Envoy's Amulet](https://bg3.wiki/wiki/Envoy%27s_Amulet)
+- [Envoy's Amulet](../../equipment/amulets/envoys-amulet.md)
 
 ## Notes
 

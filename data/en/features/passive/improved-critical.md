@@ -16,13 +16,13 @@ uids:
 
 # Improved Critical
 
-> Not to be confused with [Improved Critical Hit](https://bg3.wiki/wiki/Improved_Critical_Hit)
+> Not to be confused with [Improved Critical Hit](improved-critical-hit.md)
 
 **Improved Critical** is a passive feature that increases the wielder's critical hit chance.
 
 ## Description
 
-The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+The number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Technical details
 
@@ -34,19 +34,19 @@ UID
 
 Granted by the weapons:
 
-- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst)
-- [Netherstone-Pommelled Bloodthirst](https://bg3.wiki/wiki/Netherstone-Pommelled_Bloodthirst) *(inaccessible)*
-- [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot)
+- [Bloodthirst](../../equipment/weapons/bloodthirst.md)
+- [Netherstone-Pommelled Bloodthirst](../../equipment/weapons/netherstone-pommelled-bloodthirst.md) *(inaccessible)*
+- [The Dead Shot](../../equipment/weapons/the-dead-shot.md)
 
 Used by creatures:
 
-- [Orin](https://bg3.wiki/wiki/Orin)
+- [Orin](../../creatures/orin.md)
 
 ## Notes
 
 - Improved Critical also applies to all attacks, not just those made with the corresponding weapon.
-- Improved Critical stacks with features that increase critical hit range. This includes multiple copies of Improved Critical itself (with both [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) and [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot) equipped) or similar features like [Organ Rearranger](https://bg3.wiki/wiki/Organ_Rearranger) (from [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King)). For a full list, see [Reducing critical threshold](https://bg3.wiki/wiki/Critical_hit#Reducing_critical_threshold).
+- Improved Critical stacks with features that increase critical hit range. This includes multiple copies of Improved Critical itself (with both [Bloodthirst](../../equipment/weapons/bloodthirst.md) and [The Dead Shot](../../equipment/weapons/the-dead-shot.md) equipped) or similar features like [Organ Rearranger](organ-rearranger.md) (from [Knife of the Undermountain King](../../equipment/weapons/knife-of-the-undermountain-king.md)). For a full list, see [Reducing critical threshold](../../core-rules/critical-hit.md).
 
 ## Brief preview
 
-Roll needed for [criticals](https://bg3.wiki/wiki/Critical_hit) reduced by 1.
+Roll needed for [criticals](../../core-rules/critical-hit.md) reduced by 1.

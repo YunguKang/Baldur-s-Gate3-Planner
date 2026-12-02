@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +1 bonus to [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+Gain a +1 bonus to [Stealth Checks](../../core-rules/skills/stealth.md).
 
 ## Technical details
 
@@ -32,15 +32,15 @@ UID
 
 Granted by the equipment:
 
-- [Leather Armour +1](https://bg3.wiki/wiki/Leather_Armour_%2B1)
-- [Leather Armour +2](https://bg3.wiki/wiki/Leather_Armour_%2B2)
-- [Scarlet Leather Armour](https://bg3.wiki/wiki/Scarlet_Leather_Armour)
-- [Spidersilk Armour](https://bg3.wiki/wiki/Spidersilk_Armour)
+- [Leather Armour +1](../../equipment/armour/leather-armour-plus-1.md)
+- [Leather Armour +2](../../equipment/armour/leather-armour-plus-2.md)
+- [Scarlet Leather Armour](../../equipment/armour/scarlet-leather-armour.md)
+- [Spidersilk Armour](../../equipment/armour/spidersilk-armour.md)
 
 Used by creatures:
 
-- [Dolor](https://bg3.wiki/wiki/Dolor), [Drim](https://bg3.wiki/wiki/Drim), [Friol](https://bg3.wiki/wiki/Friol), [Minthara](https://bg3.wiki/wiki/Minthara), [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), [Trinoda](https://bg3.wiki/wiki/Trinoda)
+- [Dolor](../../creatures/dolor.md), [Drim](https://bg3.wiki/wiki/Drim), [Friol](../../creatures/friol.md), [Minthara](../../creatures/minthara.md), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Trinoda](https://bg3.wiki/wiki/Trinoda)
 
 ## Brief preview
 
-+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
++1 to [Stealth](../../core-rules/skills/stealth.md).

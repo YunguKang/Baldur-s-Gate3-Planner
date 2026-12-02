@@ -29,24 +29,24 @@ properties:
 
 # Heartstopper
 
-Smash an enemy's chest in and possibly inflict [Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma).
+Smash an enemy's chest in and possibly inflict [Chest Trauma](../../conditions/chest-trauma.md).
 
 ## Description
 
-Smash an enemy's chest in and possibly inflict [Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma).
+Smash an enemy's chest in and possibly inflict [Chest Trauma](../../conditions/chest-trauma.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't get Chest Trauma.
+[Undead](../../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't get Chest Trauma.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -60,20 +60,20 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Chest Trauma
 
-**[Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma)**
+**[Chest Trauma](../../conditions/chest-trauma.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and has one fewer action.
+- Has [Disadvantage](../../core-rules/advantage.md) on Constitution [Saving Throws](../../core-rules/saving-throws.md) and has one fewer action.
 - Removed by healing.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Morningstars](https://bg3.wiki/wiki/Morningstars)
+- [Morningstars](../../equipment/other/morningstars.md)
 
 ## Notes
 

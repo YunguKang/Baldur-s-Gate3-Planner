@@ -23,19 +23,19 @@ properties:
 
 # Virulent Venom
 
-**Virulent Venom** is an action granted by wearing the [Poisoner's Ring](https://bg3.wiki/wiki/Poisoner%27s_Ring).
+**Virulent Venom** is an action granted by wearing the [Poisoner's Ring](../../equipment/rings/poisoners-ring.md).
 
 ## Description
 
-Point your ringed finger at a target to make it [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Poison](https://bg3.wiki/wiki/Poison) damage, unless it is immune to [Poison](https://bg3.wiki/wiki/Poison) damage.
+Point your ringed finger at a target to make it [vulnerable](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage, unless it is immune to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Range: 9 m (30 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,19 +53,19 @@ Spell flags
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## How to learn
 
 Granted by items:
 
-- [Poisoner's Ring](https://bg3.wiki/wiki/Poisoner%27s_Ring)
+- [Poisoner's Ring](../../equipment/rings/poisoners-ring.md)
 
 ## Notes
 
 - Contrary to the description, Virulent Venom may be cast on up to three targets, or up to three times on the same target.
-- A target does not automatically receive [Poison](https://bg3.wiki/wiki/Poison) vulnerability. It must first fail a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-  - Targets that have [Poison](https://bg3.wiki/wiki/Poison) resistance lose the resistance (instead of becoming vulnerable).
-  - Targets that have [Poison](https://bg3.wiki/wiki/Poison) immunity will see no change, despite being able to be targeted by this effect.
+- A target does not automatically receive [Poison](../../core-rules/damage-types/poison.md) vulnerability. It must first fail a [DC](../../core-rules/dice-rolls.md) 14 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
+  - Targets that have [Poison](../../core-rules/damage-types/poison.md) resistance lose the resistance (instead of becoming vulnerable).
+  - Targets that have [Poison](../../core-rules/damage-types/poison.md) immunity will see no change, despite being able to be targeted by this effect.

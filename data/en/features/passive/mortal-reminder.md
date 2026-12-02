@@ -17,11 +17,11 @@ uids:
 
 # Mortal Reminder
 
-**Mortal Reminder** is a passive feature unique to [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One) Warlock subclass that [Frightens](https://bg3.wiki/wiki/Frightened) creatures upon a critical hit.
+**Mortal Reminder** is a passive feature unique to [The Great Old One](../../classes/subclasses/the-great-old-one.md) Warlock subclass that [Frightens](../../conditions/frightened.md) creatures upon a critical hit.
 
 ## Description
 
-When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) against a creature,*[See: Bugs]* that creature and any nearby enemies must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Frightened](https://bg3.wiki/wiki/Frightened) until the end of their next turn.
+When you land a [Critical Hit](../../core-rules/critical-hit.md) against a creature,*[See: Bugs]* that creature and any nearby enemies must succeed a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Frightened](../../conditions/frightened.md) until the end of their next turn.
 
 ## Technical details
 
@@ -35,34 +35,34 @@ Stats functor context: `OnAttack`
 
 ## Condition: Frightened (Mortal Reminder)
 
-**[Frightened](https://bg3.wiki/wiki/Frightened_(Mortal_Reminder))**
+**[Frightened](../../conditions/frightened-mortal-reminder.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+- Class level 1: [The Great Old One](../../classes/subclasses/the-great-old-one.md)
 
 Used by creatures:
 
-- [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp), [Kree Derryck](https://bg3.wiki/wiki/Kree_Derryck)
+- [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp), [Kree Derryck](../../creatures/kree-derryck.md)
 
 ## Notes
 
 - The Wisdom save DC uses the [spellcasting ability modifier](https://bg3.wiki/wiki/Item_spellcasting_ability) of the last class the attacker took a first level in. This may not be Charisma if they multiclassed from warlock to another class.
 - The Wisdom saving throw for Mortal Reminder applies to all enemies within a 3 m (10 ft) radius of the critically hit target.
 - This passive is also triggered from some unexpected critical hit sources:
-  - Actions and consumables with hidden attack rolls against enemies in the effect radius can trigger it. Namely, [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker), [Ice Knife](https://bg3.wiki/wiki/Ice_Knife), and the elemental [arrows](https://bg3.wiki/wiki/Arrows) ([Acid](https://bg3.wiki/wiki/Arrow_of_Acid), [Fire](https://bg3.wiki/wiki/Arrow_of_Fire), [Ice](https://bg3.wiki/wiki/Arrow_of_Ice), [Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning), and [Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)). A single use of them can potentially trigger Mortal Reminder multiple times if there are multiple hidden critical hits rolled.
+  - Actions and consumables with hidden attack rolls against enemies in the effect radius can trigger it. Namely, [Horde Breaker](horde-breaker.md), [Ice Knife](../../spells/level-1/ice-knife.md), and the elemental [arrows](../../items/consumables/arrows.md) ([Acid](../../items/consumables/arrow-of-acid.md), [Fire](../../items/consumables/arrow-of-fire.md), [Ice](../../items/consumables/arrow-of-ice.md), [Lightning](../../items/consumables/arrow-of-lightning.md), and [Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)). A single use of them can potentially trigger Mortal Reminder multiple times if there are multiple hidden critical hits rolled.
 
 ## Bugs
 
-- Contrary to the description from the in-game tooltip, there is no requirement that a *creature* be the target of a critical hit. For example, when an object is struck on the ground, the [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane) passive from an [adamantine](https://bg3.wiki/wiki/Adamantine) weapon triggers Mortal Reminder.
-  - As Mortal Reminder triggers on each critical hit, and destructable objects can be dropped without using [action resources](https://bg3.wiki/wiki/Actions#Resources), this bug can be used to great effect by a character with [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) and [items](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC) which give bonuses to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
-  - As [Battle Acuity](https://bg3.wiki/wiki/Battle_Acuity) also triggers on dealing weapon damage to objects, the [Helmet of Arcane Acuity](https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity) pairs well with this feature.
-- This feature ignores effects that grant either [Advantage](https://bg3.wiki/wiki/Advantage) or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against being [Frightened](https://bg3.wiki/wiki/Frightened), such as [Countercharm](https://bg3.wiki/wiki/Countercharm) or the [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- Contrary to the description from the in-game tooltip, there is no requirement that a *creature* be the target of a critical hit. For example, when an object is struck on the ground, the [Diamondsbane](diamondsbane.md) passive from an [adamantine](../../disambiguation/adamantine.md) weapon triggers Mortal Reminder.
+  - As Mortal Reminder triggers on each critical hit, and destructable objects can be dropped without using [action resources](../../core-rules/actions.md), this bug can be used to great effect by a character with [Extra Attack](extra-attack.md) and [items](../../lists/list-of-sources-that-affect-spell-save-dc.md) which give bonuses to [Spell Save DC](../../core-rules/dice-rolls.md).
+  - As [Battle Acuity](battle-acuity.md) also triggers on dealing weapon damage to objects, the [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md) pairs well with this feature.
+- This feature ignores effects that grant either [Advantage](../../core-rules/advantage.md) or [Disadvantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../actions/countercharm.md) or the [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).

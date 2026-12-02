@@ -16,13 +16,13 @@ uids:
 
 # Improved Critical Hit
 
-> Not to be confused with [Improved Critical](https://bg3.wiki/wiki/Improved_Critical)
+> Not to be confused with [Improved Critical](improved-critical.md)
 
-**Improved Critical Hit** is a [Champion](https://bg3.wiki/wiki/Champion) Fighter passive feature that reduces the number they need to roll for a critical hit by 1.
+**Improved Critical Hit** is a [Champion](../../classes/subclasses/champion.md) Fighter passive feature that reduces the number they need to roll for a critical hit by 1.
 
 ## Description
 
-The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+The number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Technical details
 
@@ -36,8 +36,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Champion](https://bg3.wiki/wiki/Champion)
+- Class level 3: [Champion](../../classes/subclasses/champion.md)
 
 Used by creatures:
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor), [Robust Guardian](https://bg3.wiki/wiki/Robust_Guardian), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Kar'niss](https://bg3.wiki/wiki/Kar'niss), [Marcus Falgor](../../creatures/marcus-falgor.md), [Robust Guardian](https://bg3.wiki/wiki/Robust_Guardian), [Skoona](https://bg3.wiki/wiki/Skoona)

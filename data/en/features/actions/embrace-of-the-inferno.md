@@ -26,24 +26,24 @@ properties:
 
 # Embrace of the Inferno
 
-**Embrace of the Inferno** is a class action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to cast their equivalent of [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) by expending [Ki Points](https://bg3.wiki/wiki/Ki_Point) instead of spell slots.
+**Embrace of the Inferno** is a class action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to cast their equivalent of [Scorching Ray](../../spells/level-2/scorching-ray.md) by expending [Ki Points](../other/ki-point.md) instead of spell slots.
 
 ## Description
 
-Expel the fire burning through your veins as 3 flaming rays. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire).
+Expel the fire burning through your veins as 3 flaming rays. Each ray deals 2d6 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 3 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 6~36**: 2d6 [Fire](https://bg3.wiki/wiki/Fire)+ 2d6 [Fire](https://bg3.wiki/wiki/Fire)+ 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + 3 [Ki Points](../other/ki-point.md)
+- **Damage: 6~36**: 2d6 [Fire](../../core-rules/damage-types/fire.md)+ 2d6 [Fire](../../core-rules/damage-types/fire.md)+ 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Targets: 3
 
 ## At higher levels
 
-At level 9 with [Improved Elemental Casting](https://bg3.wiki/wiki/Improved_Elemental_Casting), gain an additional ray dealing 2d6 [Fire](https://bg3.wiki/wiki/Fire).
+At level 9 with [Improved Elemental Casting](../passive/improved-elemental-casting.md), gain an additional ray dealing 2d6 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Technical details
 
@@ -57,10 +57,10 @@ Spell flags
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 6: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)

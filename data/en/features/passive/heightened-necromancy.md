@@ -16,11 +16,11 @@ uids:
 
 # Heightened Necromancy
 
-**Heightened Necromancy** is a passive feature that causes creatures to be more likely to fail against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
+**Heightened Necromancy** is a passive feature that causes creatures to be more likely to fail against your [necromancy spells](../../lists/necromancy.md).
 
 ## Description
 
-Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
+Creatures have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against your [necromancy spells](../../lists/necromancy.md).
 
 ## Technical details
 
@@ -32,31 +32,31 @@ UID
 
 Granted by the weapons:
 
-- [Hollow's Staff](https://bg3.wiki/wiki/Hollow%27s_Staff)
-- [Staff of Cherished Necromancy](https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy)
+- [Hollow's Staff](../../equipment/weapons/hollows-staff.md)
+- [Staff of Cherished Necromancy](../../equipment/weapons/staff-of-cherished-necromancy.md)
 
 Used by creatures:
 
-- [Lucretious](https://bg3.wiki/wiki/Lucretious), [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Lucretious](https://bg3.wiki/wiki/Lucretious), [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 
 - Any Necromancy spell that has a saving throw benefits from Heightened Necromancy. These are:
-  - [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew)
-  - [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-  - [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-  - [Blindness](https://bg3.wiki/wiki/Blindness)
-  - [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)
-  - [Paralyzing Ray](https://bg3.wiki/wiki/Paralyzing_Ray)
-  - [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear)
-  - [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray)
-  - [Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness)
-  - [Blight](https://bg3.wiki/wiki/Blight)
-  - [Dethrone](https://bg3.wiki/wiki/Dethrone)
-  - [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death)
-  - [Eyebite](https://bg3.wiki/wiki/Eyebite)
-  - [Harm](https://bg3.wiki/wiki/Harm)
+  - [Bursting Sinew](../../spells/level-0/bursting-sinew.md)
+  - [Toll the Dead](../../spells/level-0/toll-the-dead.md)
+  - [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
+  - [Blindness](../../spells/level-2/blindness.md)
+  - [Bestow Curse](../../spells/level-3/bestow-curse.md)
+  - [Paralyzing Ray](../../spells/level-3/paralyzing-ray.md)
+  - [Ray of Fear](../../spells/level-3/ray-of-fear.md)
+  - [Wounding Ray](../../spells/level-3/wounding-ray.md)
+  - [Beckoning Darkness](../../spells/level-4/beckoning-darkness.md)
+  - [Blight](../../spells/level-4/blight.md)
+  - [Dethrone](../../spells/level-5/dethrone.md)
+  - [Circle of Death](../../spells/level-6/circle-of-death.md)
+  - [Eyebite](../../spells/level-6/eyebite.md)
+  - [Harm](../../spells/level-6/harm.md)
 
 ## Brief preview
 
-Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving throws](https://bg3.wiki/wiki/Saving_throws) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
+Creatures have [Disadvantage](../../core-rules/advantage.md) on [Saving throws](../../core-rules/saving-throws.md) against your [necromancy spells](../../lists/necromancy.md).

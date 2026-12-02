@@ -26,39 +26,39 @@ properties:
 
 # Wolf Spider Companion
 
-**Wolf Spider Companion** is a variant of [Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion) which is a class action of [Rangers](https://bg3.wiki/wiki/Ranger) learned immediately upon choosing the [Beast Master](https://bg3.wiki/wiki/Beast_Master) subclass. This ability allows the Beast Master to call upon their animal companion to fight and aid them in combat.
+**Wolf Spider Companion** is a variant of [Ranger's Companion](rangers-companion.md) which is a class action of [Rangers](../../classes/ranger.md) learned immediately upon choosing the [Beast Master](../../classes/subclasses/beast-master.md) subclass. This ability allows the Beast Master to call upon their animal companion to fight and aid them in combat.
 
 ## Description
 
-Summon a wolf spider that can shoot [Webs](https://bg3.wiki/wiki/Web_(Spider)) and [Poison](https://bg3.wiki/wiki/Poisoned) enemies with its [Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)).
+Summon a wolf spider that can shoot [Webs](web-spider.md) and [Poison](../../conditions/poisoned.md) enemies with its [Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 #### [Aranea](https://bg3.wiki/wiki/Aranea)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **16** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **13** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **4** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **16** (+3) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 10 | 10 | 10 |
 | Armour Class | Armour Class | Armour Class | 14 | 14 | 14 |
 
 Summon a **Wolf Spider** companion that can poison enemies and shoot webs from afar.
 
-- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly [Poison](https://bg3.wiki/wiki/Poisoned_(Condition)) it.
+- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
 
-- **[Web](https://bg3.wiki/wiki/Web_(Spider)) (Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed_(Condition)) them.
+- **[Web](web-spider.md) (Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](../../conditions/enwebbed.md) them.
 
-- **[Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent)**: You deal an additional 1d6 [Physical](https://bg3.wiki/wiki/Physical) damage to creatures marked by your Ranger's [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
+- **[Prey's Scent](../passive/preys-scent.md)**: You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by them.
+- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](../../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../../conditions/enwebbed.md) by them.
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-Your wolf spider companion has 10 Hit Points and 14 [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Your wolf spider companion has 10 Hit Points and 14 [Armour Class](../../core-rules/armour-class.md).
 
 ## At higher levels
 
@@ -66,7 +66,7 @@ Your wolf spider companion has 10 Hit Points and 14 [Armour Class](https://bg3.w
 
 #### [Aranea Major](https://bg3.wiki/wiki/Aranea_Major)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **13** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **4** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 24 | 24 | 24 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
@@ -75,23 +75,23 @@ New Ability:
 
 - **[Cocoon](https://bg3.wiki/wiki/Cocoon) (Action)**: Trap a creature in your web to [Cocoon](https://bg3.wiki/wiki/Cocooned) it.
 
-- **[Companion's Bond](https://bg3.wiki/wiki/Companion%27s_Bond)**: Your [Ranger's Companions](https://bg3.wiki/wiki/Ranger%27s_Companion) receive a bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage equal to its [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+- **[Companion's Bond](../passive/companions-bond.md)**: Your [Ranger's Companions](rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
-Your Wolf Spider companion now has 24 Hit Points and 18 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Its [Dexterity](https://bg3.wiki/wiki/Dexterity) increases by 2 and its proficiency bonus increases from +0 to +3.
+Your Wolf Spider companion now has 24 Hit Points and 18 [Armour Class](../../core-rules/armour-class.md). Its [Dexterity](../../core-rules/abilities/dexterity.md) increases by 2 and its proficiency bonus increases from +0 to +3.
 
 ### Level 7
 
-- **[Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
 
 ### Level 8
 
-Your Wolf Spider companion now has 42 Hit Points and 18 [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Your Wolf Spider companion now has 42 Hit Points and 18 [Armour Class](../../core-rules/armour-class.md).
 
 ### Level 11
 
 #### [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **13** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **15** (+2) | [CHA](https://bg3.wiki/wiki/Charisma) **4** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **15** (+2) | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 60 | 60 | 60 |
 | Armour Class | Armour Class | Armour Class | 21 | 21 | 21 |
@@ -100,11 +100,11 @@ New Ability:
 
 - **[Bursting Brood](https://bg3.wiki/wiki/Bursting_Brood) (Action)**: Launch of clutch of brood to [Infest](https://bg3.wiki/wiki/Infested_(Bursting_Brood)_(Condition)) your target.
 
-- **[Bestial Fury](https://bg3.wiki/wiki/Bestial_Fury)**: Grants all your companions an extra attack.
+- **[Bestial Fury](../passive/bestial-fury.md)**: Grants all your companions an extra attack.
 
-- **[Eight Legged Waltz](https://bg3.wiki/wiki/Eight_Legged_Waltz)**: Whenever you start your turn on a web surface, you now gain extra [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) and become [Resistant](https://bg3.wiki/wiki/Resistant) to [Poison](https://bg3.wiki/wiki/Poison).
+- **[Eight Legged Waltz](https://bg3.wiki/wiki/Eight_Legged_Waltz)**: Whenever you start your turn on a web surface, you now gain extra [Movement Speed](../../core-rules/resources.md) and become [Resistant](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md).
 
-Your Wolf Spider companion now has 60 Hit Points and 21 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Its [Wisdom](https://bg3.wiki/wiki/Wisdom) increases by 3 and its proficiency bonus increases to +4.
+Your Wolf Spider companion now has 60 Hit Points and 21 [Armour Class](../../core-rules/armour-class.md). Its [Wisdom](../../core-rules/abilities/wisdom.md) increases by 3 and its proficiency bonus increases to +4.
 
 ## Technical details
 
@@ -120,9 +120,9 @@ CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](https://bg3.wiki/wiki/
 
 Classes:
 
-- Class level 3: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 3: [Beast Master](../../classes/subclasses/beast-master.md)
 
-This spell is a variation of:<br>[Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion)
+This spell is a variation of:<br>[Ranger's Companion](rangers-companion.md)
 
 ## Notes
 

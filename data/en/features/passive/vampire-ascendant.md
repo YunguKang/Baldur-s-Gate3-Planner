@@ -16,13 +16,13 @@ uids:
 
 # Vampire Ascendant
 
-**Vampire Ascendant** is a passive feature available to [Astarion](https://bg3.wiki/wiki/Astarion) if he completes his [quest](https://bg3.wiki/wiki/The_Pale_Elf) by ascending. It gives him the class actions [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) and [Misty Escape (Vampire Ascendant)](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant)), as well as a bonus 1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to weapon and unarmed attacks.
+**Vampire Ascendant** is a passive feature available to [Astarion](../../creatures/astarion.md) if he completes his [quest](https://bg3.wiki/wiki/The_Pale_Elf) by ascending. It gives him the class actions [Ascendant Bite](../actions/ascendant-bite.md) and [Misty Escape (Vampire Ascendant)](../actions/misty-escape-vampire-ascendant.md), as well as a bonus 1d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to weapon and unarmed attacks.
 
 ## Description
 
-Behold, the Vampire Ascendant! Thousands of souls have bought you power, granting you [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) and [Gaseous Form](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant)).
+Behold, the Vampire Ascendant! Thousands of souls have bought you power, granting you [Ascendant Bite](../actions/ascendant-bite.md) and [Gaseous Form](../actions/misty-escape-vampire-ascendant.md).
 
-You also have a +1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage bonus to weapon and unarmed attacks.
+You also have a +1d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage bonus to weapon and unarmed attacks.
 
 ## Technical details
 
@@ -34,19 +34,19 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite)
-- [Misty Escape (Vampire Ascendant)](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant))
+- [Ascendant Bite](../actions/ascendant-bite.md)
+- [Misty Escape (Vampire Ascendant)](../actions/misty-escape-vampire-ascendant.md)
 
 ## How to learn
 
 Other ways to learn:
 
-Only available to [Astarion](https://bg3.wiki/wiki/Astarion) after becoming an ascendant vampire.
+Only available to [Astarion](../../creatures/astarion.md) after becoming an ascendant vampire.
 
 ## Notes
 
-- Does not seem to apply when [wild shaped](https://bg3.wiki/wiki/Wild_Shape), except for forms that attack with weapons.
+- Does not seem to apply when [wild shaped](../actions/wild-shape.md), except for forms that attack with weapons.
 
 ## Bugs
 
-- The in-game description states Astarion gains a +1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage bonus to **[Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls)**. This appears to be a typo, as attack rolls are what decide if one hits or misses rather than how much damage they deal.
+- The in-game description states Astarion gains a +1d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage bonus to **[Attack Rolls](../../core-rules/attacks.md)**. This appears to be a typo, as attack rolls are what decide if one hits or misses rather than how much damage they deal.

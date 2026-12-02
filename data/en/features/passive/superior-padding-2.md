@@ -16,13 +16,13 @@ uids:
 
 # Superior Padding (-2)
 
-> Not to be confused with [Superior Padding (-1)](https://bg3.wiki/wiki/Superior_Padding_(-1))
+> Not to be confused with [Superior Padding (-1)](superior-padding-1.md)
 
 **Superior Padding** is a passive feature that lets the owner take less bludgeoning damage.
 
 ## Description
 
-You take 2 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+You take 2 less [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Technical details
 
@@ -34,5 +34,5 @@ UID
 
 Granted by the equipment:
 
-- [Padded Armour +2](https://bg3.wiki/wiki/Padded_Armour_%2B2)
-- [Padded Armour +2](https://bg3.wiki/wiki/Padded_Armour_%2B2) *(unobtainable)*
+- [Padded Armour +2](../../equipment/armour/padded-armour-plus-2.md)
+- [Padded Armour +2](../../equipment/armour/padded-armour-plus-2.md) *(unobtainable)*

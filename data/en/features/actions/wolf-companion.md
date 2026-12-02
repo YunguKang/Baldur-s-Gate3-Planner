@@ -25,7 +25,7 @@ properties:
 
 # Wolf Companion
 
-**Wolf Companion** is a variant of [Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion) which is a class action of [Rangers](https://bg3.wiki/wiki/Ranger) learned immediately upon choosing the [Beast Master](https://bg3.wiki/wiki/Beast_Master) subclass. This ability allows the Beast Master to call upon their animal companion to fight and aid them in combat.
+**Wolf Companion** is a variant of [Ranger's Companion](rangers-companion.md) which is a class action of [Rangers](../../classes/ranger.md) learned immediately upon choosing the [Beast Master](../../classes/subclasses/beast-master.md) subclass. This ability allows the Beast Master to call upon their animal companion to fight and aid them in combat.
 
 ## Description
 
@@ -33,14 +33,14 @@ Summon a wolf that can inflict devastating wounds and knock down enemies with it
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 #### [Lupus](https://bg3.wiki/wiki/Lupus)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 11 | 11 | 11 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
@@ -49,13 +49,13 @@ Summon a **Wolf** that can inflict devastating wounds and knock enemies Prone.
 
 - **[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)**: Bite a target.
 
-- **[Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite) (Action)**: Lunge at a target to bite it and possibly knock it [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite) (Action)**: Lunge at a target to bite it and possibly knock it [Prone](../../conditions/prone.md).
 
-- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), your [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the target have [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics)**: When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](../../conditions/incapacitated-condition.md), your [Attack Rolls](../../core-rules/attacks.md) against the target have [Advantage](../../core-rules/advantage.md).
 
-- **[Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent)**: You deal an additional 1d6 [Physical](https://bg3.wiki/wiki/Physical) damage to creatures marked by your Ranger's [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
+- **[Prey's Scent](../passive/preys-scent.md)**: You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
-Your wolf companion has 11 Hit Points and 13 [Armour Class](https://bg3.wiki/wiki/Armour_Class). It is also proficient in [Stealth](https://bg3.wiki/wiki/Stealth) and [Perception](https://bg3.wiki/wiki/Perception).
+Your wolf companion has 11 Hit Points and 13 [Armour Class](../../core-rules/armour-class.md). It is also proficient in [Stealth](../../core-rules/skills/stealth.md) and [Perception](../../core-rules/skills/perception.md).
 
 ## At higher levels
 
@@ -63,30 +63,30 @@ Your wolf companion has 11 Hit Points and 13 [Armour Class](https://bg3.wiki/wik
 
 #### [Lupus Major](https://bg3.wiki/wiki/Lupus_Major)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 31 | 31 | 31 |
 | Armour Class | Armour Class | Armour Class | 16 | 16 | 16 |
 
 - **[Infectious Bite](https://bg3.wiki/wiki/Infectious_Bite_(Wolf_Companion)) (Action)**: Bite a target and possibly turn it [Septic](https://bg3.wiki/wiki/Septic_(Condition)).
 
-- **[Companion's Bond](https://bg3.wiki/wiki/Companion%27s_Bond)**: Your [Ranger's Companions](https://bg3.wiki/wiki/Ranger%27s_Companion) receive a bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage equal to its [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+- **[Companion's Bond](../passive/companions-bond.md)**: Your [Ranger's Companions](rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
-Your Wolf companion now has 31 Hit Points and 16 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Its [Constitution](https://bg3.wiki/wiki/Constitution) increases by 3 and its proficiency bonus increases from +0 to +3.
+Your Wolf companion now has 31 Hit Points and 16 [Armour Class](../../core-rules/armour-class.md). Its [Constitution](../../core-rules/abilities/constitution.md) increases by 3 and its proficiency bonus increases from +0 to +3.
 
 ### Level 7
 
-- **[Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
 
 ### Level 8
 
-Your Wolf companion now has 61 Hit Points and 16 [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Your Wolf companion now has 61 Hit Points and 16 [Armour Class](../../core-rules/armour-class.md).
 
 ### Level 11
 
 #### [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 91 | 91 | 91 |
 | Armour Class | Armour Class | Armour Class | 21 | 21 | 21 |
@@ -95,9 +95,9 @@ New Ability:
 
 - **[Lupine Slash](https://bg3.wiki/wiki/Lupine_Slash) (Action)**: Strike nearby targets within 3 m (10 ft) using a spectral sword that appears between your jaws.
 
-- **[Bestial Fury](https://bg3.wiki/wiki/Bestial_Fury)**: Grants all your companions an extra attack.
+- **[Bestial Fury](../passive/bestial-fury.md)**: Grants all your companions an extra attack.
 
-Your Wolf companion now has 91 Hit Points and 21 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Its [Dexterity](https://bg3.wiki/wiki/Dexterity) increases by 3 and its proficiency bonus increases to +4.
+Your Wolf companion now has 91 Hit Points and 21 [Armour Class](../../core-rules/armour-class.md). Its [Dexterity](../../core-rules/abilities/dexterity.md) increases by 3 and its proficiency bonus increases to +4.
 
 ## Technical details
 
@@ -113,9 +113,9 @@ CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](https://bg3.wiki/wiki/
 
 Classes:
 
-- Class level 3: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 3: [Beast Master](../../classes/subclasses/beast-master.md)
 
-This spell is a variation of:<br>[Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion)
+This spell is a variation of:<br>[Ranger's Companion](rangers-companion.md)
 
 ## Notes
 

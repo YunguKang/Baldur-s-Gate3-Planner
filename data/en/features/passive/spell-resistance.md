@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 Granted by the weapons:
 
-- [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer)
+- [Orphic Hammer](../../equipment/weapons/orphic-hammer.md)
 
 Granted by the equipment:
 
-- [Shelter of Athkatla](https://bg3.wiki/wiki/Shelter_of_Athkatla)
+- [Shelter of Athkatla](../../equipment/armour/shelter-of-athkatla.md)
 
 Used by creatures:
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../../creatures/lorroakan.md)
 
 ## Brief preview
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against spells.
+[Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against spells.

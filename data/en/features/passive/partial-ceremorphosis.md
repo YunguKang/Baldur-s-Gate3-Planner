@@ -15,7 +15,7 @@ uids:
 
 # Partial Ceremorphosis
 
-**Partial Ceremorphosis** is a special passive feature gained after consuming the [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole).
+**Partial Ceremorphosis** is a special passive feature gained after consuming the [Astral-Touched Tadpole](../../items/other/astral-touched-tadpole.md).
 
 ## Description
 
@@ -33,8 +33,8 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- Obtained by using or consuming the [Astral-Touched Tadpole](https://bg3.wiki/wiki/Astral-Touched_Tadpole).
+- Obtained by using or consuming the [Astral-Touched Tadpole](../../items/other/astral-touched-tadpole.md).
 
 ## Notes
 
-- Once obtained, this passive can only be only removed with full [Ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis), or by destroying the Netherbrain (the character's appearance reverts in the epilogue). To selectively remove the cosmetic changes, see [Guide:Partial-illithid](https://bg3.wiki/wiki/Guide:Partial-illithid).
+- Once obtained, this passive can only be only removed with full [Ceremorphosis](../actions/ceremorphosis.md), or by destroying the Netherbrain (the character's appearance reverts in the epilogue). To selectively remove the cosmetic changes, see [Guide:Partial-illithid](https://bg3.wiki/wiki/Guide:Partial-illithid).

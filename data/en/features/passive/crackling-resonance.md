@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When the wearer deals damage with a ranged [Spell Attack](https://bg3.wiki/wiki/Spell_Attack), inflict 2 turns of [Reverberation](https://bg3.wiki/wiki/Reverberation) on the target(s).
+When the wearer deals damage with a ranged [Spell Attack](../../core-rules/attacks.md), inflict 2 turns of [Reverberation](../../conditions/reverberation.md) on the target(s).
 
 ## Properties
 
@@ -43,22 +43,22 @@ Stats functor context: `OnDamage`
 
 ## Condition: Reverberation
 
-**[Reverberation](https://bg3.wiki/wiki/Reverberation)**
+**[Reverberation](../../conditions/reverberation.md)**
 
 Duration: 2 turns
 
-- Affected entity has a -1 penalty to [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) per remaining turn.
+- Affected entity has a -1 penalty to [Strength](../../core-rules/abilities/strength.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) per remaining turn.
 
-- When the entity has 5 or more turns of Reverberation, it takes 1d4 [Thunder](https://bg3.wiki/wiki/Thunder)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 10 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone). The condition is removed afterward.
+- When the entity has 5 or more turns of Reverberation, it takes 1d4 [Thunder](../../core-rules/damage-types/thunder.md)[DRS](../../core-rules/damage-mechanics.md) damage and must succeed a [DC](../../core-rules/dice-rolls.md) 10 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md). The condition is removed afterward.
 
-- Creatures [Immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage can't receive Reverberation.
+- Creatures [Immune](../../core-rules/damage.md) to [Thunder](../../core-rules/damage-types/thunder.md) damage can't receive Reverberation.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Spineshudder Amulet](https://bg3.wiki/wiki/Spineshudder_Amulet)
+- [Spineshudder Amulet](../../equipment/amulets/spineshudder-amulet.md)
 
 ## Notes
 
-- There are non-obvious ways to apply spell attacks. The blasts from [Fungal Bamboozler](https://bg3.wiki/wiki/Fungal_Bamboozler), [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion), and [Noxious Spore Grenade](https://bg3.wiki/wiki/Noxious_Spore_Grenade) are examples which count as spell attacks.
+- There are non-obvious ways to apply spell attacks. The blasts from [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md), [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion), and [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md) are examples which count as spell attacks.

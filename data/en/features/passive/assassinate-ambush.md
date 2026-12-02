@@ -16,11 +16,11 @@ uids:
 
 # Assassinate: Ambush
 
-**Assassinate: Ambush** is an [Assassin](https://bg3.wiki/wiki/Assassin) Rogue passive feature that greatly increases damage against foes you surprise.
+**Assassinate: Ambush** is an [Assassin](../../classes/subclasses/assassin.md) Rogue passive feature that greatly increases damage against foes you surprise.
 
 ## Description
 
-Any successful [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against a [Surprised](https://bg3.wiki/wiki/Surprised) creature is a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Any successful [Attack Roll](../../core-rules/attacks.md) against a [Surprised](../../conditions/surprised.md) creature is a [Critical Hit](../../core-rules/critical-hit.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Assassin](https://bg3.wiki/wiki/Assassin)
+- Class level 3: [Assassin](../../classes/subclasses/assassin.md)

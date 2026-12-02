@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When you roll a 1 or 2 on a damage die(s) for a [Spell Attack](https://bg3.wiki/wiki/Spell_Attack), that die(s) is rerolled once.
+When you roll a 1 or 2 on a damage die(s) for a [Spell Attack](../../core-rules/attacks.md), that die(s) is rerolled once.
 
 ## Technical details
 
@@ -35,11 +35,11 @@ Property flags: Highlighted
 
 Granted by the equipment:
 
-- [Hat of the Sharp Caster](https://bg3.wiki/wiki/Hat_of_the_Sharp_Caster)
+- [Hat of the Sharp Caster](../../equipment/headwear/hat-of-the-sharp-caster.md)
 
 ## Notes
 
-- Sharp Caster does not reroll the [Thunder](https://bg3.wiki/wiki/Thunder) damage from [Booming Blade](https://bg3.wiki/wiki/Booming_Blade), but rerolls the added elemental damage from the [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion) if Booming Blade is used.
+- Sharp Caster does not reroll the [Thunder](../../core-rules/damage-types/thunder.md) damage from [Booming Blade](../../spells/level-0/booming-blade.md), but rerolls the added elemental damage from the [Ring of Elemental Infusion](../../equipment/rings/ring-of-elemental-infusion.md) if Booming Blade is used.
 
 ## Bugs
 

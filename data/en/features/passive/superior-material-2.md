@@ -16,13 +16,13 @@ uids:
 
 # Superior Material (-2)
 
-> Not to be confused with [Superior Material (-1)](https://bg3.wiki/wiki/Superior_Material_(-1))
+> Not to be confused with [Superior Material (-1)](superior-material-1.md)
 
 **Superior Material** is a passive feature that provides some damage reduction.
 
 ## Description
 
-You take 2 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+You take 2 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Chain Mail +2](https://bg3.wiki/wiki/Chain_Mail_%2B2)
+- [Chain Mail +2](../../equipment/armour/chain-mail-plus-2.md)

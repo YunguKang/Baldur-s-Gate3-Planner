@@ -25,19 +25,19 @@ properties:
 
 # Clench of the North Wind
 
-**Clench of the North Wind** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to cast their equivalent of [Hold Person](https://bg3.wiki/wiki/Hold_Person) by expending [Ki Points](https://bg3.wiki/wiki/Ki_Point) instead of spell slots.
+**Clench of the North Wind** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to cast their equivalent of [Hold Person](../../spells/level-2/hold-person.md) by expending [Ki Points](../other/ki-point.md) instead of spell slots.
 
 ## Description
 
-Hold a [humanoid](https://bg3.wiki/wiki/Humanoid) enemy still. They can't move, act or react. Attacks from within 3 m (10 ft) are always [critical hits](https://bg3.wiki/wiki/Critical_hit).
+Hold a [humanoid](../../races/humanoid.md) enemy still. They can't move, act or react. Attacks from within 3 m (10 ft) are always [critical hits](../../core-rules/critical-hit.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 3 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 3 [Ki Points](../other/ki-point.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -55,28 +55,28 @@ Spell flags
 
 ## Condition: Hold Person
 
-**[Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition))**
+**[Hold Person](../../conditions/hold-person-condition.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Attacks against the entity automatically succeed their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- Attacks against the entity are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) if the attacker is within Range: 3 m (10 ft).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- At the end of each turn, the affected entity makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a successful save, the condition is removed.
+- Affected entity can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity automatically succeed their [Attack Roll](../../core-rules/attacks.md).
+- Attacks against the entity are always [Critical Hits](../../core-rules/critical-hit.md) if the attacker is within Range: 3 m (10 ft).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- At the end of each turn, the affected entity makes a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). On a successful save, the condition is removed.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 6: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)
 
 ## Notes
 
-- Unlike with an upcast [Hold Person](https://bg3.wiki/wiki/Hold_Person), the targets of a level 9 Clench of the North Wind do not need to be distinct. This means a single target can be chosen twice, forcing it to make two initial saves. However, on subsequent turns, it will only need to succeed one saving throw to remove the [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition)) effect since multiple instances of this effect do not stack.
+- Unlike with an upcast [Hold Person](../../spells/level-2/hold-person.md), the targets of a level 9 Clench of the North Wind do not need to be distinct. This means a single target can be chosen twice, forcing it to make two initial saves. However, on subsequent turns, it will only need to succeed one saving throw to remove the [Hold Person](../../conditions/hold-person-condition.md) effect since multiple instances of this effect do not stack.
 
 ## Bugs
 
-- Unlike other Way of the Four Elements actions, this still retains its `HasVerbalComponent` SpellFlag from its parent spell Hold Person and thus cannot be used while [Silenced](https://bg3.wiki/wiki/Silenced).
+- Unlike other Way of the Four Elements actions, this still retains its `HasVerbalComponent` SpellFlag from its parent spell Hold Person and thus cannot be used while [Silenced](../../conditions/silenced.md).

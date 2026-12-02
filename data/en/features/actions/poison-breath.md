@@ -27,7 +27,7 @@ properties:
 
 # Poison Breath
 
-**Poison Breath** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) racial [breath weapon](https://bg3.wiki/wiki/Breath_weapon). This action allows them to breathe a cone of poisonous breath in a target direction.
+**Poison Breath** is a [dragonborn](../../races/dragonborn.md) racial [breath weapon](../../unsorted/breath-weapon.md). This action allows them to breathe a cone of poisonous breath in a target direction.
 
 ## Description
 
@@ -35,18 +35,18 @@ Spew forth a cone of poison.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8 + [Constitution](https://bg3.wiki/wiki/Constitution) modifier + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus)) (On Save: Targets take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8 + [Constitution](../../core-rules/abilities/constitution.md) modifier + [proficiency bonus](../../core-rules/proficiency.md)) (On Save: Targets take half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 6, the damage increases to 3d6 [Poison](https://bg3.wiki/wiki/Poison).
-- At character level 11, the damage increases to 4d6 [Poison](https://bg3.wiki/wiki/Poison).
+- At [character level](../../core-rules/character-level.md) 6, the damage increases to 3d6 [Poison](../../core-rules/damage-types/poison.md).
+- At character level 11, the damage increases to 4d6 [Poison](../../core-rules/damage-types/poison.md).
 
 ## Technical details
 
@@ -68,8 +68,8 @@ Races:
 
 ## Notes
 
-- Breath weapons use [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) calculated using [Constitution](https://bg3.wiki/wiki/Constitution). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC).
+- Breath weapons use [spell save DC](../../core-rules/dice-rolls.md) calculated using [Constitution](../../core-rules/abilities/constitution.md). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](../../lists/list-of-sources-that-affect-spell-save-dc.md).
 
 ## Related items
 
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) – Enemies suffer [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against dragonborn breath attacks
+- [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) – Enemies suffer [Disadvantage](../../core-rules/advantage.md) against dragonborn breath attacks

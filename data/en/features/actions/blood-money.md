@@ -23,19 +23,19 @@ properties:
 
 # Blood Money
 
-**Blood Money** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune).
+**Blood Money** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Twist of Fortune](../../equipment/weapons/twist-of-fortune.md).
 
 ## Description
 
-Strike out greedily, dealing an additional proficiency bonus [Piercing](https://bg3.wiki/wiki/Piercing) damage per 300 [gold](https://bg3.wiki/wiki/Gold) that the target possesses. The gold will be consumed.
+Strike out greedily, dealing an additional proficiency bonus [Piercing](../../core-rules/damage-types/piercing.md) damage per 300 [gold](../../items/other/gold.md) that the target possesses. The gold will be consumed.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,9 +51,9 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 Granted by items:
 
-- [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune)
+- [Twist of Fortune](../../equipment/weapons/twist-of-fortune.md)
 
 ## Notes
 
-- As of Patch 5, this ability consumes gold the target carries in increments of 300 as it is converted to proficiency bonus [Piercing](https://bg3.wiki/wiki/Piercing) damage, so a target with 99,999 gold hit by a level 9 character will have around 99 gold left in their inventory after being dealt approximately [99,900/4]=1330 damage from a hit (before any applicable reductions).
+- As of Patch 5, this ability consumes gold the target carries in increments of 300 as it is converted to proficiency bonus [Piercing](../../core-rules/damage-types/piercing.md) damage, so a target with 99,999 gold hit by a level 9 character will have around 99 gold left in their inventory after being dealt approximately [99,900/4]=1330 damage from a hit (before any applicable reductions).
 - Many bosses and tough enemies in the game can be assassinated with this action by "reverse-pickpocketing" large sums of gold into their inventory.

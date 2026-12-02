@@ -18,7 +18,7 @@ properties:
 
 # Stalker's Flurry
 
-**Stalker's Flurry** is a [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) Ranger passive feature that lets you continue attacking when you miss.
+**Stalker's Flurry** is a [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) Ranger passive feature that lets you continue attacking when you miss.
 
 ## Description
 
@@ -44,4 +44,4 @@ Stats functor context: `OnAttack`, `OnStatusRemoved`
 
 Classes:
 
-- Class level 11: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 11: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)

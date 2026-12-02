@@ -16,11 +16,11 @@ uids:
 
 # Martial Arts: Dextrous Attacks
 
-**Martial Arts: Dextrous Attacks** is a [Monk](https://bg3.wiki/wiki/Monk) passive which makes attacks with Monk Weapons and unarmed attacks scale with [Dexterity](https://bg3.wiki/wiki/Dexterity) instead of [Strength](https://bg3.wiki/wiki/Strength), if the user's [Dexterity](https://bg3.wiki/wiki/Dexterity) is higher.
+**Martial Arts: Dextrous Attacks** is a [Monk](../../classes/monk.md) passive which makes attacks with Monk Weapons and unarmed attacks scale with [Dexterity](../../core-rules/abilities/dexterity.md) instead of [Strength](../../core-rules/abilities/strength.md), if the user's [Dexterity](../../core-rules/abilities/dexterity.md) is higher.
 
 ## Description
 
-Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+Attacks with [Monk weapons](../../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 
 ## Technical details
 
@@ -36,13 +36,13 @@ Boost context: `OnCreate`, `OnEquip`, `OnInventoryChanged`, `OnLongRest`, `OnSho
 
 Classes:
 
-- Class level 1: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 1: [Monk](../../classes/monk.md)
 
 Used by creatures:
 
-- [G'imre](https://bg3.wiki/wiki/G%27imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik%27lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr%27ack%27la), [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27), [K'i'lar](https://bg3.wiki/wiki/K%27i%27lar), [Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber%27s_Bodyguard), [Luke](https://bg3.wiki/wiki/Luke), [M'i'hayk](https://bg3.wiki/wiki/M%27i%27hayk), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mir'ic](https://bg3.wiki/wiki/Mir%27ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](https://bg3.wiki/wiki/Orpheus), [Phase](https://bg3.wiki/wiki/Phase), [Sh'ari](https://bg3.wiki/wiki/Sh%27ari), [Sina'zith](https://bg3.wiki/wiki/Sina%27zith), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [G'imre](https://bg3.wiki/wiki/G'imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik'lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr'ack'la), [Jyd'i'](https://bg3.wiki/wiki/Jyd'i'), [K'i'lar](https://bg3.wiki/wiki/K'i'lar), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [Luke](https://bg3.wiki/wiki/Luke), [M'i'hayk](https://bg3.wiki/wiki/M'i'hayk), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mir'ic](https://bg3.wiki/wiki/Mir'ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](https://bg3.wiki/wiki/Sh'ari), [Sina'zith](../../creatures/sinazith.md), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
 
 ## Notes
 
-- This overrides the effect of [Shillelagh](https://bg3.wiki/wiki/Shillelagh) and [Melee Caster](https://bg3.wiki/wiki/Melee_Caster), even if the character's [Spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) is higher, and the effect of [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon)/ [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon)/[Mephistopheles Tiefling](https://bg3.wiki/wiki/Mephistopheles_Tiefling) [Flame Blade](https://bg3.wiki/wiki/Flame_Blade), even if the character's [Charisma](https://bg3.wiki/wiki/Charisma) is higher, as long as the character's Dexterity remains higher than its Strength.
-- Even though this feature can make some types of non-finesse weapons behave like [Finesse](https://bg3.wiki/wiki/Finesse) weapons, it does not allow them to be used with [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack).
+- This overrides the effect of [Shillelagh](../../spells/level-0/shillelagh.md) and [Melee Caster](melee-caster.md), even if the character's [Spellcasting modifier](../../spells/spells.md) is higher, and the effect of [Bind Pact Weapon](../actions/bind-pact-weapon.md)/ [Bind Hexed Weapon](../actions/bind-hexed-weapon.md)/[Mephistopheles Tiefling](../../races/tiefling.md) [Flame Blade](../../spells/level-2/flame-blade.md), even if the character's [Charisma](../../core-rules/abilities/charisma.md) is higher, as long as the character's Dexterity remains higher than its Strength.
+- Even though this feature can make some types of non-finesse weapons behave like [Finesse](../../equipment/weapon-properties/finesse.md) weapons, it does not allow them to be used with [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md).

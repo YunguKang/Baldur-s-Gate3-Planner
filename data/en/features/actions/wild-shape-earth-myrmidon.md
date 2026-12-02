@@ -19,17 +19,17 @@ properties:
 
 # Wild Shape: Earth Myrmidon
 
-**Wild Shape: Earth Myrmidon** is a [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids.
+**Wild Shape: Earth Myrmidon** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) Druids.
 
 ## Description
 
 Take the shape of an Earth Myrmidon.
 
-Your earth myrmidon shape has a starting health of 103 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels. It can cast [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal), [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling), and [Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)).
+Your earth myrmidon shape has a starting health of 103 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal), [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling), and [Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 2 [Wild Shape Charges](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 2 [Wild Shape Charges](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -52,15 +52,15 @@ Spell flags
 
 ## Condition: Wild Shape: Earth Myrmidon
 
-**[Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon_(condition))**
+**[Wild Shape: Earth Myrmidon](../../conditions/wild-shape-earth-myrmidon-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into an Earth Myrmidon
 
 ### Creature: Earth Myrmidon
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **17** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **17** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 127 |
 | Armour Class | Armour Class | 18 |
@@ -71,11 +71,11 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) (Action)**: Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) (Action)**: Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](../../conditions/prone.md).
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) (Movement Speed)**: Harden your slippery body into a substance like steel, increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- **[Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) (Movement Speed)**: Harden your slippery body into a substance like steel, increasing your [Armour Class](../../core-rules/armour-class.md) by 2.
 
 - **[Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling) (Action)**: Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
 
@@ -83,11 +83,11 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 10: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 10: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 
 - This shape consumes 2 Wild Shape charges
-- The tooltip for [Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) incorrectly shows the damage as 1d10 + Strength Modifier [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) + 1d10 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- The tooltip for [Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) incorrectly shows the damage as 1d10 + Strength Modifier [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) + 1d10 [Thunder](../../core-rules/damage-types/thunder.md) damage.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When a [dwarf](https://bg3.wiki/wiki/Dwarf) throws this warhammer, it deals an extra 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, or an extra 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage if the target is a Large, Huge, or Gargantuan creature.
+When a [dwarf](../../races/dwarf.md) throws this warhammer, it deals an extra 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, or an extra 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage if the target is a Large, Huge, or Gargantuan creature.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the weapons:
 
-- [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower)
+- [Dwarven Thrower](../../equipment/weapons/dwarven-thrower.md)
 
 ## Notes
 
-- Being [disguised](https://bg3.wiki/wiki/Disguise_Self) as a Dwarf when equipping the weapon also activates Dwarven Thrower.
+- Being [disguised](../../spells/level-1/disguise-self.md) as a Dwarf when equipping the weapon also activates Dwarven Thrower.

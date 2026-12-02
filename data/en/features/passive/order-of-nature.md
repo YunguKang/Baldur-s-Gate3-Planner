@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Undead](https://bg3.wiki/wiki/Undead) creatures that hit the wearer receive 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage. [Beasts](https://bg3.wiki/wiki/Beasts) that hit the wearer deal an additional 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+[Undead](../../races/undead.md) creatures that hit the wearer receive 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage. [Beasts](../../creatures/beast.md) that hit the wearer deal an additional 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Stats functor context: `OnDamaged`
 
 Granted by the equipment:
 
-- [The Oak Father's Embrace](https://bg3.wiki/wiki/The_Oak_Father%27s_Embrace)
+- [The Oak Father's Embrace](../../equipment/armour/the-oak-fathers-embrace.md)
 
 ## Notes
 

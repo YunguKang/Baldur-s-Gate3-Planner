@@ -16,13 +16,13 @@ uids:
 
 # High Spellcasting (+1)
 
-> Not to be confused with [High Spellcasting (+2)](https://bg3.wiki/wiki/High_Spellcasting_(%2B2))
+> Not to be confused with [High Spellcasting (+2)](high-spellcasting-plus-2.md)
 
 **High Spellcasting** is a passive feature that makes the wearers spells more potent and difficult to defend against.
 
 ## Description
 
-You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
 ## Technical details
 
@@ -34,21 +34,21 @@ UID
 
 Granted by the weapons:
 
-- [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier)
+- [Infernal Rapier](../../equipment/weapons/infernal-rapier.md)
 
 Granted by the equipment:
 
-- [Armour of Landfall](https://bg3.wiki/wiki/Armour_of_Landfall)
-- [Fistbreaker Helm](https://bg3.wiki/wiki/Fistbreaker_Helm)
+- [Armour of Landfall](../../equipment/armour/armour-of-landfall.md)
+- [Fistbreaker Helm](../../equipment/headwear/fistbreaker-helm.md)
 - [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant)
 - [Netherstone-Studded Gauntlet](https://bg3.wiki/wiki/Netherstone-Studded_Gauntlet) *(inaccessible)*
-- [Robe of Exquisite Focus](https://bg3.wiki/wiki/Robe_of_Exquisite_Focus)
-- [The Protecty Sparkswall](https://bg3.wiki/wiki/The_Protecty_Sparkswall)
+- [Robe of Exquisite Focus](../../equipment/armour/robe-of-exquisite-focus.md)
+- [The Protecty Sparkswall](../../equipment/armour/the-protecty-sparkswall.md)
 
 Used by creatures:
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Brief preview
 
-+1 to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
++1 to [Spell Save DC](../../core-rules/dice-rolls.md).

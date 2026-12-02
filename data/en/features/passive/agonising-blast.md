@@ -17,11 +17,11 @@ uids:
 
 # Agonising Blast
 
-**Agonising Blast** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) passive feature from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows the caster to increase their damage by adding their [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+**Agonising Blast** is an [Eldritch Invocation](../other/eldritch-invocation.md) passive feature from the [Warlock](../../classes/warlock.md) class. It allows the caster to increase their damage by adding their [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ## Description
 
-When you cast [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast), add your [Charisma](https://bg3.wiki/wiki/Charisma) Modifier to the damage it deals, unless it is negative.
+When you cast [Eldritch Blast](../../spells/level-0/eldritch-blast.md), add your [Charisma](../../core-rules/abilities/charisma.md) Modifier to the damage it deals, unless it is negative.
 
 ## Technical details
 
@@ -41,12 +41,12 @@ Stats functor context: `OnAttack`
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)
 
 Used by creatures:
 
-- [Delverdenn](https://bg3.wiki/wiki/Delverdenn), [Helsik](https://bg3.wiki/wiki/Helsik), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Tska'an](https://bg3.wiki/wiki/Tska%27an), [Vengeful Imp (creature)](https://bg3.wiki/wiki/Vengeful_Imp_(creature)), [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Delverdenn](../../creatures/delverdenn.md), [Helsik](../../creatures/helsik.md), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md), [Z'rell](../../creatures/zrell.md)
 
 ## Brief preview
 
-[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
+[Charisma](../../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../../spells/level-0/eldritch-blast.md) damage.

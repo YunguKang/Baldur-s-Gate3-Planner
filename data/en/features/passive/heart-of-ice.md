@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When dealing [Cold](https://bg3.wiki/wiki/Cold) damage, the wielder deals an additional 1 [Cold](https://bg3.wiki/wiki/Cold).
+When dealing [Cold](../../core-rules/damage-types/cold.md) damage, the wielder deals an additional 1 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the weapons:
 
-- [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost)
+- [Mourning Frost](../../equipment/weapons/mourning-frost.md)
 
 ## Bugs
 

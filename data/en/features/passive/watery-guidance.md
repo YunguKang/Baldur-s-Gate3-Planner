@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-This weapon has [Advantage](https://bg3.wiki/wiki/Advantage) against [Wet](https://bg3.wiki/wiki/Wet) creatures.
+This weapon has [Advantage](../../core-rules/advantage.md) against [Wet](../../conditions/wet.md) creatures.
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 Granted by the weapons:
 
-- [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle)
+- [Wavemother's Sickle](../../equipment/weapons/wavemothers-sickle.md)
 
 Used by creatures:
 
-- [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey)
+- [Allandra Grey](../../creatures/allandra-grey.md)
 
 ## Bugs
 
-- Watery Guidance applies to *all* [attack rolls](https://bg3.wiki/wiki/Attack_roll) made by the wielder of this passive.
+- Watery Guidance applies to *all* [attack rolls](../../core-rules/attacks.md) made by the wielder of this passive.

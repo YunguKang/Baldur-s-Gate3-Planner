@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-During combat, when the wearer starts their turn with 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they gain [Wrath](https://bg3.wiki/wiki/Wrath) for 2 turns.
+During combat, when the wearer starts their turn with 50% [Hit Points](../../core-rules/hit-points.md) or less, they gain [Wrath](../../conditions/wrath.md) for 2 turns.
 
 ## Technical details
 
@@ -31,7 +31,7 @@ UID
 
 ## Condition: Wrath
 
-**[Wrath](https://bg3.wiki/wiki/Wrath)**
+**[Wrath](../../conditions/wrath.md)**
 
 Duration: 1 turn
 
@@ -41,11 +41,11 @@ Duration: 1 turn
 
 Granted by the equipment:
 
-- [Cap of Wrath](https://bg3.wiki/wiki/Cap_of_Wrath)
+- [Cap of Wrath](../../equipment/headwear/cap-of-wrath.md)
 
 Used by creatures:
 
-- [Thudd](https://bg3.wiki/wiki/Thudd)
+- [Thudd](../../creatures/thudd.md)
 
 ## Bugs
 

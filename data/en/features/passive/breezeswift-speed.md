@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While using [Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind), your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) has [Advantage](https://bg3.wiki/wiki/Advantage) and deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force) damage.
+While using [Step of the Wind](../../conditions/step-of-the-wind.md), your next [Attack Roll](../../core-rules/attacks.md) has [Advantage](../../core-rules/advantage.md) and deals an additional 1d8 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -37,18 +37,18 @@ Stats functor context: `OnCast`
 
 Duration: 1 turn
 
-- Your next weapon attack has [Advantage](https://bg3.wiki/wiki/Advantage). That attack deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force).
+- Your next weapon attack has [Advantage](../../core-rules/advantage.md). That attack deals an additional 1d8 [Force](../../core-rules/damage-types/force.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Garb of the Land and Sky](https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky)
+- [Garb of the Land and Sky](../../equipment/armour/garb-of-the-land-and-sky.md)
 
 ## Notes
 
 - The effect of Breezeswift Speed is dispelled when landing a successful weapon attack, but can boost attacks other than with proper weapons.
-  - The [Advantage](https://bg3.wiki/wiki/Advantage) component of the effect applies to *all* attack rolls including unarmed attacks, throwing items, and spells. When making one of these (non-weapon) attacks, the effect remains.
+  - The [Advantage](../../core-rules/advantage.md) component of the effect applies to *all* attack rolls including unarmed attacks, throwing items, and spells. When making one of these (non-weapon) attacks, the effect remains.
   - The damage component applies to [thrown](https://bg3.wiki/wiki/Throwing) weapons as well. Again, the effect is not lost when making a throwing attack, so Breezeswift Speed can be used buff the damage of all throwing attacks in a turn.
 
 ## Bugs

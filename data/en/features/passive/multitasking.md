@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You gain [Advantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Gibus of the Worshipful Servant](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant)
+- [Gibus of the Worshipful Servant](../../equipment/headwear/gibus-of-the-worshipful-servant.md)

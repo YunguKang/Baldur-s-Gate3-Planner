@@ -20,7 +20,7 @@ properties:
 
 # Dampen Elements
 
-**Dampen Elements** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric passive feature and reaction. This ability allows the cleric to use a reaction and grant the player or one of their companions receiving elemental damage [Resistance](https://bg3.wiki/wiki/Resistance) to that type.
+**Dampen Elements** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric passive feature and reaction. This ability allows the cleric to use a reaction and grant the player or one of their companions receiving elemental damage [Resistance](../../core-rules/resistances.md) to that type.
 
 ## Description
 
@@ -28,7 +28,7 @@ When you or an ally gets hit with Acid, Cold, Fire, Lightning, or Thunder damage
 
 ## Properties
 
-- **Details**: Cost: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Details**: Cost: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -50,9 +50,9 @@ When you or an ally gets hit with Acid, Cold, Fire, Lightning, or Thunder damage
 
 Classes:
 
-- Class level 6: [Nature Domain](https://bg3.wiki/wiki/Nature_Domain)
+- Class level 6: [Nature Domain](../../classes/subclasses/nature-domain.md)
 
 ## Notes
 
-- This ability halves an attack's damage by granting [resistance](https://bg3.wiki/wiki/Resistance) to elemental damage types. Since sources of resistance do not stack, this will do nothing to help a target that already has resistance to the received damage type.
-- Prior to [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this ability cost a [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge).
+- This ability halves an attack's damage by granting [resistance](../../core-rules/resistances.md) to elemental damage types. Since sources of resistance do not stack, this will do nothing to help a target that already has resistance to the received damage type.
+- Prior to [Patch #7](../../meta/patch-notes.md), this ability cost a [Channel Divinity Charge](../other/channel-divinity-charge.md).

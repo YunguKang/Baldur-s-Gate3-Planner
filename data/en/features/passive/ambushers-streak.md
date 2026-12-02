@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-In combat, you deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage against creatures that haven't taken a turn yet.
+In combat, you deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage against creatures that haven't taken a turn yet.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Granted by the weapons:
 
-- [Ambusher](https://bg3.wiki/wiki/Ambusher)
+- [Ambusher](../../equipment/weapons/ambusher.md)
 
 ## Notes
 

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When a [githyanki](https://bg3.wiki/wiki/Githyanki) casts [Fly](https://bg3.wiki/wiki/Fly), their next melee weapon attack deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+When a [githyanki](../../races/githyanki.md) casts [Fly](../../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -37,17 +37,17 @@ Stats functor context: `OnCast`
 
 Duration: 1 turn
 
-- Affected entity has flown this turn. Its next melee weapon attack deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic).
+- Affected entity has flown this turn. Its next melee weapon attack deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Boots of Psionic Movement](https://bg3.wiki/wiki/Boots_of_Psionic_Movement)
+- [Boots of Psionic Movement](../../equipment/footwear/boots-of-psionic-movement.md)
 
 Used by creatures:
 
-- [Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- [Har'rak](../../creatures/harrak.md)
 
 ## Notes
 
@@ -56,8 +56,8 @@ Used by creatures:
 
 ## Bugs
 
-- Flying Strike does not activate on [Fly (Illithid Power)](https://bg3.wiki/wiki/Fly_(Illithid_Power)), [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form)), [Tempestuous Magic](https://bg3.wiki/wiki/Tempestuous_Magic), or [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide).
+- Flying Strike does not activate on [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md), [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form)), [Tempestuous Magic](tempestuous-magic.md), or [Writhing Tide](../actions/writhing-tide.md).
 
 ## Brief preview
 
-When a [githyanki](https://bg3.wiki/wiki/Githyanki) casts [Fly](https://bg3.wiki/wiki/Fly), their next melee weapon attack deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+When a [githyanki](../../races/githyanki.md) casts [Fly](../../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage.

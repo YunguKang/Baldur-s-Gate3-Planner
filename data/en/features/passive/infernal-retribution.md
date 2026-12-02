@@ -16,13 +16,13 @@ uids:
 
 # Infernal Retribution
 
-> See also: [Lesser Infernal Retribution](https://bg3.wiki/wiki/Lesser_Infernal_Retribution)
+> See also: [Lesser Infernal Retribution](lesser-infernal-retribution.md)
 
 **Infernal Retribution** is a passive feature that burns an attacker whenever the wearer succeeds a Saving Throw.
 
 ## Description
 
-When you succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), the caster receives [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) for 3 turns.
+When you succeed a [Saving Throw](../../core-rules/saving-throws.md), the caster receives [Burning](../../conditions/burning-orthonic.md) for 3 turns.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Burning (Orthonic)
 
-**[Burning](https://bg3.wiki/wiki/Burning_(Orthonic))**
+**[Burning](../../conditions/burning-orthonic.md)**
 
 Duration: 3 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
+- [Helldusk Armour](../../equipment/armour/helldusk-armour.md)
 
 Used by creatures:
 
@@ -52,8 +52,8 @@ Used by creatures:
 
 ## Notes
 
-- Infernal Retribution states it applies [Burning](https://bg3.wiki/wiki/Burning), but it actually applies [Burning (Orthonic)](https://bg3.wiki/wiki/Burning_(Orthonic)).
+- Infernal Retribution states it applies [Burning](../../conditions/burning.md), but it actually applies [Burning (Orthonic)](../../conditions/burning-orthonic.md).
 
 ## Brief preview
 
-On a successful [save](https://bg3.wiki/wiki/Saving_throw), inflicts [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)_(condition)) on the caster that forced the save.
+On a successful [save](../../core-rules/saving-throws.md), inflicts [Burning](../../conditions/burning-orthonic.md) on the caster that forced the save.

@@ -30,7 +30,7 @@ properties:
 
 > This article is about the illithid power. For the action used by Dror Ragzlin, see [Repulsor (Dror Ragzlin)](https://bg3.wiki/wiki/Repulsor_(Dror_Ragzlin)).
 
-**Repulsor** is an action and [illithid power](https://bg3.wiki/wiki/Illithid_power). It damages and pushes back all creatures and objects in range.
+**Repulsor** is an action and [illithid power](illithid-powers.md). It damages and pushes back all creatures and objects in range.
 
 ## Description
 
@@ -38,13 +38,13 @@ Push anything and anyone back 6 m (20 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 6 m (20 ft)
   - Pushes: 6 m (20 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -60,9 +60,9 @@ Spell flags
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_power) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining the following:
-  - [Force Tunnel](https://bg3.wiki/wiki/Force_Tunnel)
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining the following:
+  - [Force Tunnel](force-tunnel.md)
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access), this power was given as a reward for completing [Omeluum's](https://bg3.wiki/wiki/Omeluum) quest, instead of [Survival Instinct](https://bg3.wiki/wiki/Survival_Instinct).
+- In [Early Access](../../meta/early-access.md), this power was given as a reward for completing [Omeluum's](../../creatures/omeluum.md) quest, instead of [Survival Instinct](survival-instinct.md).

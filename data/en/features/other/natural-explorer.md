@@ -13,7 +13,7 @@ wiki_categories:
 
 # Natural Explorer
 
-[Rangers](https://bg3.wiki/wiki/Ranger) are particularly familiar with specific types of natural environments and are adept at traveling and surviving in such regions. They choose one type of favoured terrain at level 1 and while leveling to 6 and 10. They also receive associated enhancements from doing so.
+[Rangers](../../classes/ranger.md) are particularly familiar with specific types of natural environments and are adept at traveling and surviving in such regions. They choose one type of favoured terrain at level 1 and while leveling to 6 and 10. They also receive associated enhancements from doing so.
 
 > *Years of travelling in the wild have made you particularly attuned to beasts or adept at surviving in certain environments.*
 
@@ -23,8 +23,8 @@ wiki_categories:
 
 | Archetypes | Description | Grants |
 |---|---|---|
-| [Beast Tamer](https://bg3.wiki/wiki/Beast_Tamer) | You have cultivated a strong bond with animals. You can cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) as a ritual. | • Cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) once per short rest |
-| [Urban Tracker](https://bg3.wiki/wiki/Urban_Tracker) | An expert at navigating the wild within the city, you gain [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Proficiency](https://bg3.wiki/wiki/Proficiency). | • [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) Proficiency |
-| [Wasteland Wanderer: Cold](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold) | You have spent endless days surviving desolate tundras. Gain resistance to [Cold](https://bg3.wiki/wiki/Cold) damage, taking only half damage from it. | • [Cold](https://bg3.wiki/wiki/Cold) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
-| [Wasteland Wanderer: Fire](https://bg3.wiki/wiki/Wasteland_Wanderer:_Fire) | You have spent endless days surviving forbidding deserts. Gain resistance to [Fire](https://bg3.wiki/wiki/Fire), taking only half damage from it. | • [Fire](https://bg3.wiki/wiki/Fire) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
-| [Wasteland Wanderer: Poison](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison) | You have spent endless days surviving fetid swamps. Gain resistance to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it. | • [Poison](https://bg3.wiki/wiki/Poison) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) |
+| [Beast Tamer](../passive/beast-tamer.md) | You have cultivated a strong bond with animals. You can cast [Find Familiar](../../spells/level-1/find-familiar.md) as a ritual. | • Cast [Find Familiar](../../spells/level-1/find-familiar.md) once per short rest |
+| [Urban Tracker](../passive/urban-tracker.md) | An expert at navigating the wild within the city, you gain [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Proficiency](../../core-rules/proficiency.md). | • [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) Proficiency |
+| [Wasteland Wanderer: Cold](../passive/wasteland-wanderer-cold.md) | You have spent endless days surviving desolate tundras. Gain resistance to [Cold](../../core-rules/damage-types/cold.md) damage, taking only half damage from it. | • [Cold](../../core-rules/damage-types/cold.md) [Resistance](../../core-rules/damage.md) |
+| [Wasteland Wanderer: Fire](../passive/wasteland-wanderer-fire.md) | You have spent endless days surviving forbidding deserts. Gain resistance to [Fire](../../core-rules/damage-types/fire.md), taking only half damage from it. | • [Fire](../../core-rules/damage-types/fire.md) [Resistance](../../core-rules/damage.md) |
+| [Wasteland Wanderer: Poison](../passive/wasteland-wanderer-poison.md) | You have spent endless days surviving fetid swamps. Gain resistance to [Poison](../../core-rules/damage-types/poison.md), taking only half damage from it. | • [Poison](../../core-rules/damage-types/poison.md) [Resistance](../../core-rules/damage.md) |

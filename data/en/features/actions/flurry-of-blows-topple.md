@@ -28,19 +28,19 @@ properties:
 
 # Flurry of Blows: Topple
 
-**Flurry of Blows: Topple** is a [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) monk class action. It is an enhanced variant of [Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows) that can potentially knock a target [Prone](https://bg3.wiki/wiki/Prone).
+**Flurry of Blows: Topple** is a [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) monk class action. It is an enhanced variant of [Flurry of Blows](flurry-of-blows.md) that can potentially knock a target [Prone](../../conditions/prone.md).
 
 ## Description
 
-Punch twice in quick succession and potentially knock the target [Prone](https://bg3.wiki/wiki/Prone).
+Punch twice in quick succession and potentially knock the target [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -55,31 +55,31 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 3: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)
 
 ## Notes
 
-- The [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) for this attack is rolled against the attacker's [Weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) given by:
+- The [Saving Throw](../../core-rules/saving-throws.md) for this attack is rolled against the attacker's [Weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) given by:
 
-- Weapon action DC = 8 + [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) + [Strength](https://bg3.wiki/wiki/Strength) or [Dexterity](https://bg3.wiki/wiki/Dexterity) modifier
+- Weapon action DC = 8 + [Proficiency Bonus](../../core-rules/proficiency.md) + [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md) modifier
 
-- The [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) is rolled when the second punch lands. If it misses, the target cannot be knocked [Prone](https://bg3.wiki/wiki/Prone) even if the first punch lands.
-- This attack is equivalent to two [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) and is affected by [everything that applies to normal unarmed attacks](https://bg3.wiki/wiki/List_of_features_and_items_that_interact_with_unarmed_strikes).
-- This attack does not trigger [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) since it does not use an [Action](https://bg3.wiki/wiki/Resources#Action).
-- Additional sources of [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) such as [Wholeness of Body](https://bg3.wiki/wiki/Wholeness_of_Body) or [Fast Hands](https://bg3.wiki/wiki/Fast_Hands) may be used to execute this attack multiple times per turn.
+- The [Saving Throw](../../core-rules/saving-throws.md) is rolled when the second punch lands. If it misses, the target cannot be knocked [Prone](../../conditions/prone.md) even if the first punch lands.
+- This attack is equivalent to two [Unarmed Strikes](unarmed-strike.md) and is affected by [everything that applies to normal unarmed attacks](../../lists/list-of-features-and-items-that-interact-with-unarmed-strikes.md).
+- This attack does not trigger [Extra Attack](../passive/extra-attack.md) since it does not use an [Action](../../core-rules/resources.md).
+- Additional sources of [Bonus Action](../../core-rules/resources.md) such as [Wholeness of Body](wholeness-of-body.md) or [Fast Hands](../passive/fast-hands.md) may be used to execute this attack multiple times per turn.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You can cast the [Polymorph](https://bg3.wiki/wiki/Shapechanger) spell without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast the [Polymorph](../actions/shapechanger.md) spell without expending a [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Shapechanger](https://bg3.wiki/wiki/Shapechanger)
+- [Shapechanger](../actions/shapechanger.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Transmutation School](https://bg3.wiki/wiki/Transmutation_School)
+- Class level 10: [Transmutation School](../../classes/subclasses/transmutation-school.md)

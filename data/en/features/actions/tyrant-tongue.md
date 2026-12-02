@@ -21,18 +21,18 @@ properties:
 
 # Tyrant Tongue
 
-**Tyrant Tongue** is a class action granted from the [Champion's Chain](https://bg3.wiki/wiki/Champion%27s_Chain) that boosts an ally's Intimidation ability.
+**Tyrant Tongue** is a class action granted from the [Champion's Chain](../../equipment/amulets/champions-chain.md) that boosts an ally's Intimidation ability.
 
 ## Description
 
-Grant an ally a +2 bonus on [Intimidation](https://bg3.wiki/wiki/Intimidation) [Checks](https://bg3.wiki/wiki/Ability_check).
+Grant an ally a +2 bonus on [Intimidation](../../core-rules/skills/intimidation.md) [Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,10 +52,10 @@ Duration: 10 turns
 
 - The Sovereign's spores have infused the vocal cords, instilling fear and doubt in any who listens.
 
-- Has a +2 bonus on [Intimidation](https://bg3.wiki/wiki/Intimidation) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has a +2 bonus on [Intimidation](../../core-rules/skills/intimidation.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Champion's Chain](https://bg3.wiki/wiki/Champion%27s_Chain)
+- [Champion's Chain](../../equipment/amulets/champions-chain.md)

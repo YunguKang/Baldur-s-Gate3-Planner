@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer can't be [Electrocuted](https://bg3.wiki/wiki/Electrocuted).
+The wearer can't be [Electrocuted](../../conditions/electrocuted.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [The Sparkswall](https://bg3.wiki/wiki/The_Sparkswall)
+- [The Sparkswall](../../equipment/rings/the-sparkswall.md)

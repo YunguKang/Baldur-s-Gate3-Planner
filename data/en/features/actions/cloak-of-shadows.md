@@ -20,19 +20,19 @@ properties:
 
 # Cloak of Shadows
 
-> For the similiar [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) cleric action, see [Channel Divinity: Cloak of Shadows](https://bg3.wiki/wiki/Channel_Divinity:_Cloak_of_Shadows).
+> For the similiar [Trickery Domain](../../classes/subclasses/trickery-domain.md) cleric action, see [Channel Divinity: Cloak of Shadows](channel-divinity-cloak-of-shadows.md).
 
-**Cloak of Shadows** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action. It allows a monk to enter the shadows and disappear from sight.
+**Cloak of Shadows** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action. It allows a monk to enter the shadows and disappear from sight.
 
 ## Description
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](https://bg3.wiki/wiki/Obscurity).
+Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](../../core-rules/obscurity.md).
 
 Area must be Lightly or Heavily Obscured.<br>Invisibility ends early if you attack, cast another spell, take an action, or take damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -51,19 +51,19 @@ Spell flags
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 - Attacking, casting spells, or entering a brightly lit area ends this condition.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 5: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)
 
 ## Notes
 
-- The effect is lost when entering a [Clear Area](https://bg3.wiki/wiki/Clear_Area).
+- The effect is lost when entering a [Clear Area](../../conditions/clear-area.md).
 
 ## Bugs
 
-- Due to a poorly coded `RemoveConditions` field, Cloak of Shadows is lost when transitioning from a Lightly [Obscured](https://bg3.wiki/wiki/Obscurity) area to a Heavily Obscured area, and vice versa.
+- Due to a poorly coded `RemoveConditions` field, Cloak of Shadows is lost when transitioning from a Lightly [Obscured](../../core-rules/obscurity.md) area to a Heavily Obscured area, and vice versa.

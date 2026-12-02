@@ -19,11 +19,11 @@ properties:
 
 # Aura of Devotion
 
-**Aura of Devotion** is a [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) paladin class action. This ability allows a paladin to protect their allies from being [Charmed](https://bg3.wiki/wiki/Charmed).
+**Aura of Devotion** is a [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) paladin class action. This ability allows a paladin to protect their allies from being [Charmed](../../conditions/charmed.md).
 
 ## Description
 
-You and any nearby allies can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)). The aura disappears if you fall unconscious.
+You and any nearby allies can't be [Charmed](../../conditions/technical/charmed-status-group.md). The aura disappears if you fall unconscious.
 
 ## Properties
 
@@ -43,10 +43,10 @@ UID
 
 Duration: Permanent
 
-- The paladin and any nearby allies can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)).
+- The paladin and any nearby allies can't be [Charmed](../../conditions/technical/charmed-status-group.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion)
+- Class level 7: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md)

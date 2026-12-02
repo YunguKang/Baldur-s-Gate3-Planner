@@ -17,11 +17,11 @@ uids:
 
 # Grim Harvest
 
-**Grim Harvest** is a [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) Wizard passive feature. It allows the caster to regain hit points every time they kill a creature with a spell. The amount regained is based on the spell slot level used, and is increased if a Necromancy spell is used.
+**Grim Harvest** is a [Necromancy School](../../classes/subclasses/necromancy-school.md) Wizard passive feature. It allows the caster to regain hit points every time they kill a creature with a spell. The amount regained is based on the spell slot level used, and is increased if a Necromancy spell is used.
 
 ## Description
 
-Once per turn, if you kill a creature with a spell, you regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) equal to twice the [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots) level used - thrice if it's a Necromancy spell. [Undead](https://bg3.wiki/wiki/Undead) and [Constructs](https://bg3.wiki/wiki/Constructs) are unaffected.
+Once per turn, if you kill a creature with a spell, you regain [Hit Points](../../core-rules/hit-points.md) equal to twice the [Spell Slot](../../spells/spells.md) level used - thrice if it's a Necromancy spell. [Undead](../../races/undead.md) and [Constructs](https://bg3.wiki/wiki/Constructs) are unaffected.
 
 ## Technical details
 
@@ -37,21 +37,21 @@ Stats functor context: `OnDamage`
 
 Classes:
 
-- Class level 2: [Necromancy School](https://bg3.wiki/wiki/Necromancy_School)
+- Class level 2: [Necromancy School](../../classes/subclasses/necromancy-school.md)
 
 Used by creatures:
 
-- [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius), [Balthazar](https://bg3.wiki/wiki/Balthazar), [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Lucretious](https://bg3.wiki/wiki/Lucretious), [Moorcombe](https://bg3.wiki/wiki/Moorcombe)
+- [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Balthazar](../../creatures/balthazar.md), [Gekh Coal](../../creatures/gekh-coal.md), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Lucretious](https://bg3.wiki/wiki/Lucretious), [Moorcombe](https://bg3.wiki/wiki/Moorcombe)
 
 ## Notes
 
 - Damaging Necromancy wizard spells:
-  - [Blight](https://bg3.wiki/wiki/Blight)
-  - [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death)
-  - [Dethrone](https://bg3.wiki/wiki/Dethrone)
-  - [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-  - [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
-- For [multiclass](https://bg3.wiki/wiki/Multiclass) characters, this passive works with [Necromancy](https://bg3.wiki/wiki/Necromancy) spells from other classes, such as [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds). It also works if [warlock](https://bg3.wiki/wiki/Warlock) spell slots are used.
+  - [Blight](../../spells/level-4/blight.md)
+  - [Circle of Death](../../spells/level-6/circle-of-death.md)
+  - [Dethrone](../../spells/level-5/dethrone.md)
+  - [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
+  - [Vampiric Touch](../../spells/level-3/vampiric-touch.md)
+- For [multiclass](../../classes/classes.md) characters, this passive works with [Necromancy](../../lists/necromancy.md) spells from other classes, such as [Inflict Wounds](../../spells/level-1/inflict-wounds.md). It also works if [warlock](../../classes/warlock.md) spell slots are used.
 
 ## Bugs
 

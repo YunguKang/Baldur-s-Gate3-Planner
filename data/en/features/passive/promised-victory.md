@@ -16,11 +16,11 @@ uids:
 
 # Promised Victory
 
-**Promised Victory** is a passive feature that highlights enemies hit by arrows from [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael).
+**Promised Victory** is a passive feature that highlights enemies hit by arrows from [Gontr Mael](../../equipment/weapons/gontr-mael.md).
 
 ## Description
 
-On a hit, possibly inflict [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)) upon the target.
+On a hit, possibly inflict [Guiding Bolt](../../conditions/guiding-bolt-condition.md) upon the target.
 
 ## Technical details
 
@@ -32,21 +32,21 @@ Stats functor context: `OnDamage`
 
 ## Condition: Guiding Bolt
 
-**[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition))**
+**[Guiding Bolt](../../conditions/guiding-bolt-condition.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- The next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) made against this creature has [Advantage](https://bg3.wiki/wiki/Advantage).
+- The next [Attack Roll](../../core-rules/attacks.md) made against this creature has [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael)
+- [Gontr Mael](../../equipment/weapons/gontr-mael.md)
 
 ## Notes
 
 - Promised Victory only applies 1 turn of Guiding Bolt, differing from the spell which applies 2 turns; as such the condition is lost immediately when the wielder of Gontr Mael ends their turn.
-- [Arrows](https://bg3.wiki/wiki/Arrows) that have an area of effect can trigger Promised Victory on all creatures and objects within the area, spreading [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)) over multiple targets.
+- [Arrows](../../items/consumables/arrows.md) that have an area of effect can trigger Promised Victory on all creatures and objects within the area, spreading [Guiding Bolt](../../conditions/guiding-bolt-condition.md) over multiple targets.

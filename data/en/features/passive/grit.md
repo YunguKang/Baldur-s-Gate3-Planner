@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wearer has 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they have an additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+When the wearer has 50% [Hit Points](../../core-rules/hit-points.md) or less, they have an additional [Bonus Action](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -37,20 +37,20 @@ Stats functor context: `OnDamaged`, `OnHealed`, `OnStatusApplied`, `OnStatusRemo
 
 Duration: 1 turn
 
-- Grants an additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) on this turn.
+- Grants an additional [Bonus Action](../../core-rules/resources.md) on this turn.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Helmet of Grit](https://bg3.wiki/wiki/Helmet_of_Grit)
+- [Helmet of Grit](../../equipment/headwear/helmet-of-grit.md)
 
 ## Notes
 
-- [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) are included in the calculation of total hit points required to activate Grit, including with the below listed bug.
+- [temporary hit points](../../core-rules/hit-points.md) are included in the calculation of total hit points required to activate Grit, including with the below listed bug.
   - For example, if the wearer has a hit point maximum of 90, Grit activates once their hit points are reduced to 45 or lower. If they are at 45 hit points and then receive 14 temporary hit points, their total hit points are now 59; Grit then deactivates and only reactivates once their total hit points fall to 45 or below once again.
-- The additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) granted by this helmet stacks with those from [other sources](https://bg3.wiki/wiki/List_of_sources_of_additional_resources#Bonus_actions).
+- The additional [Bonus Action](../../core-rules/resources.md) granted by this helmet stacks with those from [other sources](../../lists/list-of-sources-of-additional-resources.md).
 
 ## Bugs
 
-- Rather than only replenishing once per turn, Grit activates each time the wearer's total hit points are reduced to 50% or lower. Thus, it is possible for the wearer to gain multiple additional [bonus actions](https://bg3.wiki/wiki/Bonus_Action) in a turn by being healed above and then reduced again to 50% or less [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+- Rather than only replenishing once per turn, Grit activates each time the wearer's total hit points are reduced to 50% or lower. Thus, it is possible for the wearer to gain multiple additional [bonus actions](../../core-rules/resources.md) in a turn by being healed above and then reduced again to 50% or less [Hit Points](../../core-rules/hit-points.md).

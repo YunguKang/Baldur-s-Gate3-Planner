@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained) targets.
+A [Drow](../../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) against [Restrained](../../conditions/restrained.md) targets.
 
 ## Technical details
 
@@ -34,18 +34,18 @@ Boost context: `OnCreate`
 
 Granted by the weapons:
 
-- [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting)
+- [Cruel Sting](../../equipment/weapons/cruel-sting.md)
 
 Used by creatures:
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
 
 ## Notes
 
-- Being [disguised](https://bg3.wiki/wiki/Disguise_Self) as a Drow when equipping a weapon with Sting The Helpless also activates the effect.
-- Sting The Helpless deals extra poison damage to a creature under any condition in the [Restrained](https://bg3.wiki/wiki/Restrained) status group, which includes (but is not limited to):
-  - [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)), via [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles)
-  - [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)), via [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) and all its variations
-  - [Entangled](https://bg3.wiki/wiki/Entangled), via [Entangle](https://bg3.wiki/wiki/Entangle) or [Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle)
-  - [Enwebbed](https://bg3.wiki/wiki/Enwebbed), via [Web](https://bg3.wiki/wiki/Web) or [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands)
-  - [Hamstrung](https://bg3.wiki/wiki/Hamstrung), via [Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) weapon action, available for [longbows](https://bg3.wiki/wiki/Longbows) and [shortbows](https://bg3.wiki/wiki/Shortbows)
+- Being [disguised](../../spells/level-1/disguise-self.md) as a Drow when equipping a weapon with Sting The Helpless also activates the effect.
+- Sting The Helpless deals extra poison damage to a creature under any condition in the [Restrained](../../conditions/restrained.md) status group, which includes (but is not limited to):
+  - [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)), via [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
+  - [Ensnared](../../conditions/ensnared-ensnaring-strike.md), via [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) and all its variations
+  - [Entangled](../../conditions/entangled.md), via [Entangle](../../spells/level-1/entangle.md) or [Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle)
+  - [Enwebbed](../../conditions/enwebbed.md), via [Web](../../spells/level-2/web.md) or [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
+  - [Hamstrung](../../conditions/hamstrung.md), via [Hamstring Shot](../actions/hamstring-shot.md) weapon action, available for [longbows](../../equipment/other/longbows.md) and [shortbows](../../equipment/other/shortbows.md)

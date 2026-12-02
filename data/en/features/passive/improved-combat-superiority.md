@@ -16,11 +16,11 @@ uids:
 
 # Improved Combat Superiority
 
-**Improved Combat Superiority** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) Fighter passive feature that increases the strength of their Maneuvers.
+**Improved Combat Superiority** is a [Battle Master](../../classes/subclasses/battle-master.md) Fighter passive feature that increases the strength of their Maneuvers.
 
 ## Description
 
-The size of your [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) increases to a d10
+The size of your [Superiority Die](../other/superiority-die.md) increases to a d10
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 10: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 10: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Used by creatures:
 

@@ -14,26 +14,26 @@ wiki_categories:
 
 # Arcane Arrow
 
-> See also: [Arcane Shots](https://bg3.wiki/wiki/Arcane_Shots)
+> See also: [Arcane Shots](arcane-shots.md)
 
-- [Resources](https://bg3.wiki/wiki/Resources)
+- [Resources](../../core-rules/resources.md)
 - Core actions
-- • [Action](https://bg3.wiki/wiki/Action)<br>• [Bonus Action](https://bg3.wiki/wiki/Bonus_Action)<br>• [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)<br>• [Reaction](https://bg3.wiki/wiki/Reaction)
+- • [Action](../../core-rules/resources.md)<br>• [Bonus Action](../../core-rules/resources.md)<br>• [Movement Speed](../../core-rules/resources.md)<br>• [Reaction](../../core-rules/resources.md)
 - Spell slot resources
-- • [Shadow Spell Slot](https://bg3.wiki/wiki/Shadow_Spell_Slot)<br>• [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)<br>• [Warlock Spell Slot](https://bg3.wiki/wiki/Warlock_Spell_Slot)
+- • [Shadow Spell Slot](../../spells/spells.md)<br>• [Spell Slot](../../spells/spells.md)<br>• [Warlock Spell Slot](../../spells/spells.md)
 - Class specific
-- • Arcane Arrow<br>• [Arcane Recovery Charge](https://bg3.wiki/wiki/Arcane_Recovery_Charge)<br>• [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))<br>• [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power)<br>• [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)<br>• [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)<br>• [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen_(resource))<br>• [Fungal Infestation Charge](https://bg3.wiki/wiki/Fungal_Infestation_Charge)<br>• [Ki Point](https://bg3.wiki/wiki/Ki_Point)<br>• [Lay on Hands Charge](https://bg3.wiki/wiki/Lay_on_Hands_Charge)<br>• [Natural Recovery Charge](https://bg3.wiki/wiki/Natural_Recovery_Charge)<br>• [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)<br>• [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)<br>• [Star Map](https://bg3.wiki/wiki/Star_Map)<br>• [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)<br>• [Tides of Chaos Charge](https://bg3.wiki/wiki/Tides_of_Chaos_Charge)<br>• [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge)<br>• [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)<br>• [Writhing Current](https://bg3.wiki/wiki/Writhing_Current)
+- • Arcane Arrow<br>• [Arcane Recovery Charge](arcane-recovery-charge.md)<br>• [Bardic Inspiration](bardic-inspiration-resource.md)<br>• [Bladesong Power](bladesong-power.md)<br>• [Channel Divinity Charge](channel-divinity-charge.md)<br>• [Channel Oath Charge](channel-oath-charge.md)<br>• [Cosmic Omen](cosmic-omen-resource.md)<br>• [Fungal Infestation Charge](fungal-infestation-charge.md)<br>• [Ki Point](ki-point.md)<br>• [Lay on Hands Charge](lay-on-hands-charge.md)<br>• [Natural Recovery Charge](natural-recovery-charge.md)<br>• [Rage Charge](rage-charge.md)<br>• [Sorcery Point](../../core-rules/sorcery-point.md)<br>• [Star Map](star-map.md)<br>• [Superiority Die](superiority-die.md)<br>• [Tides of Chaos Charge](tides-of-chaos-charge.md)<br>• [War Priest Charge](war-priest-charge.md)<br>• [Wild Shape Charge](wild-shape-charge.md)<br>• [Writhing Current](writhing-current.md)
 - Other
-- • [Eyestalk Action](https://bg3.wiki/wiki/Eyestalk_Action)<br>• [Inspiration Point](https://bg3.wiki/wiki/Inspiration)<br>• [Luck Point](https://bg3.wiki/wiki/Luck_Point)
+- • [Eyestalk Action](../../core-rules/eyestalk-action.md)<br>• [Inspiration Point](../../core-rules/inspiration.md)<br>• [Luck Point](../../core-rules/luck-point.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Resources)<br>• e
 
-Arcane Arrow **Arcane Arrow** is a subclass-specific resource for [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer).
+Arcane Arrow **Arcane Arrow** is a subclass-specific resource for [Arcane Archers](../../classes/subclasses/arcane-archer.md).
 
 ## Overview
 
-Arcane Arrows are a limited resource that allow arcane archers to use powerful ranged attacks like [Arcane Shot: Banishing Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Banishing_Arrow). These attacks add additional effects or damage.
+Arcane Arrows are a limited resource that allow arcane archers to use powerful ranged attacks like [Arcane Shot: Banishing Arrow](../actions/arcane-shot-banishing-arrow.md). These attacks add additional effects or damage.
 
-Like all resources, they are displayed above a character's hotbar next to their other resources such as [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), and Level 5 Spell SlotSpell Slots.
+Like all resources, they are displayed above a character's hotbar next to their other resources such as [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), and Level 5 Spell SlotSpell Slots.
 
 ## Gaining Arcane Arrows
 
@@ -47,17 +47,17 @@ As the Arcane Archer's level increases both the number of Arcane Arrows availabl
 
 ## Recovering Arcane Arrows
 
-Arcane Arrows are fully replenished on [Short Rest](https://bg3.wiki/wiki/Short_Rest), [Long Rest](https://bg3.wiki/wiki/Long_Rest), or respeccing with [Withers](https://bg3.wiki/wiki/Withers#Bugs).
+Arcane Arrows are fully replenished on [Short Rest](../../core-rules/resting.md), [Long Rest](../../core-rules/resting.md), or respeccing with [Withers](../../creatures/withers.md).
 
 ## Actions using Arcane Arrows
 
 | Name | Area of Effect | Roll | Damage | Condition |
 |---|---|---|---|---|
-| [Arcane Shot: Banishing Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Banishing_Arrow) | - | Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage | [Banished](https://bg3.wiki/wiki/Banished) |
-| [Arcane Shot: Beguiling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow) | - | Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage+ 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) | [Charmed](https://bg3.wiki/wiki/Charmed) |
-| [Arcane Shot: Bursting Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Bursting_Arrow) | 5 m (17 ft) (Radius) | Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) | Normal weapon damage+ 2d6 [Force](https://bg3.wiki/wiki/Force) | - |
-| [Arcane Shot: Enfeebling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Enfeebling_Arrow) | - | Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage+ 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) | [Feeble](https://bg3.wiki/wiki/Feeble) |
-| [Arcane Shot: Grasping Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Grasping_Arrow) | - | Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage+ 2d6 [Poison](https://bg3.wiki/wiki/Poison)+ 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) (Per turn when moving) | [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled) |
-| [Arcane Shot: Piercing Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Piercing_Arrow) | 10 m (33 ft) (Line) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage+ 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) | - |
-| [Arcane Shot: Seeking Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Seeking_Arrow) | - | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage+ 1d6 [Force](https://bg3.wiki/wiki/Force) | [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)) |
-| [Arcane Shot: Shadow Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Shadow_Arrow) | - | Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage+ 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) | [Blinded](https://bg3.wiki/wiki/Blinded) |
+| [Arcane Shot: Banishing Arrow](../actions/arcane-shot-banishing-arrow.md) | - | Ranged Weapon [Attack Roll](../../core-rules/attacks.md)[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage | [Banished](../../conditions/banished.md) |
+| [Arcane Shot: Beguiling Arrow](../actions/arcane-shot-beguiling-arrow.md) | - | Ranged Weapon [Attack Roll](../../core-rules/attacks.md)[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage+ 2d6 [Psychic](../../core-rules/damage-types/psychic.md) | [Charmed](../../conditions/charmed.md) |
+| [Arcane Shot: Bursting Arrow](../actions/arcane-shot-bursting-arrow.md) | 5 m (17 ft) (Radius) | Ranged Weapon [Attack Roll](../../core-rules/attacks.md) | Normal weapon damage+ 2d6 [Force](../../core-rules/damage-types/force.md) | - |
+| [Arcane Shot: Enfeebling Arrow](../actions/arcane-shot-enfeebling-arrow.md) | - | Ranged Weapon [Attack Roll](../../core-rules/attacks.md)[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage+ 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md) | [Feeble](https://bg3.wiki/wiki/Feeble) |
+| [Arcane Shot: Grasping Arrow](../actions/arcane-shot-grasping-arrow.md) | - | Ranged Weapon [Attack Roll](../../core-rules/attacks.md)[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage+ 2d6 [Poison](../../core-rules/damage-types/poison.md)+ 2d6 [Slashing](../../core-rules/damage-types/slashing.md) (Per turn when moving) | [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled) |
+| [Arcane Shot: Piercing Arrow](../actions/arcane-shot-piercing-arrow.md) | 10 m (33 ft) (Line) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage+ 1d6 [Weapon](../../equipment/weapons/weapons.md) | - |
+| [Arcane Shot: Seeking Arrow](../actions/arcane-shot-seeking-arrow.md) | - | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage+ 1d6 [Force](../../core-rules/damage-types/force.md) | [Faerie Fire](../../conditions/faerie-fire-condition.md) |
+| [Arcane Shot: Shadow Arrow](../actions/arcane-shot-shadow-arrow.md) | - | Ranged Weapon [Attack Roll](../../core-rules/attacks.md)[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage+ 2d6 [Psychic](../../core-rules/damage-types/psychic.md) | [Blinded](../../conditions/blinded.md) |

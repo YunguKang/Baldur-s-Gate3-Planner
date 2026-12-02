@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) while [obscured](https://bg3.wiki/wiki/Obscured).
+You gain a +1 bonus to [Armour Class](../../core-rules/armour-class.md) while [obscured](../../core-rules/obscurity.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 **[Treading Twilight](https://bg3.wiki/wiki/Treading_Twilight)**
 
-- While remaining obscured, affected entity has a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- While remaining obscured, affected entity has a +1 bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Ring of Twilight](https://bg3.wiki/wiki/Ring_of_Twilight)
+- [Ring of Twilight](../../equipment/rings/ring-of-twilight.md)

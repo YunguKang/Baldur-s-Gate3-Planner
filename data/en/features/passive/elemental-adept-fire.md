@@ -16,11 +16,11 @@ uids:
 
 # Elemental Adept: Fire
 
-**Elemental Adept: Fire** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept) feat. It allows spells and attacks to ignore [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage. It also prevents the damage dice of Fire spells and attacks from rolling a 1.
+**Elemental Adept: Fire** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Elemental Adept](../../feats/feats.md) feat. It allows spells and attacks to ignore [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage. It also prevents the damage dice of Fire spells and attacks from rolling a 1.
 
 ## Description
 
-Spells you cast and attacks you make ignore [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage. In addition, when you deal Fire damage with a spell, you cannot roll a 1.*[See: Bugs]*
+Spells you cast and attacks you make ignore [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage. In addition, when you deal Fire damage with a spell, you cannot roll a 1.*[See: Bugs]*
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept)
+Granted by the feats: [Elemental Adept](../../feats/feats.md)
 
 Used by creatures:
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../../creatures/lorroakan.md)
 
 ## Notes
 
@@ -44,4 +44,4 @@ Used by creatures:
 
 ## Bugs
 
-- The passive prevents not only spells, but also any attacks dealing primarily Fire damage from rolling a 1 on damage dice, such as a dragonborn's [Fire Breath (Cone)](https://bg3.wiki/wiki/Fire_Breath_(Cone)).
+- The passive prevents not only spells, but also any attacks dealing primarily Fire damage from rolling a 1 on damage dice, such as a dragonborn's [Fire Breath (Cone)](../actions/fire-breath-cone.md).

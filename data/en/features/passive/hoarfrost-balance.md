@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You cannot fall [Prone](https://bg3.wiki/wiki/Prone) while traversing [Icy](https://bg3.wiki/wiki/Ice) terrain.
+You cannot fall [Prone](../../conditions/prone.md) while traversing [Icy](../../core-rules/surfaces/ice.md) terrain.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Hoarfrost Boots](https://bg3.wiki/wiki/Hoarfrost_Boots)
+- [Hoarfrost Boots](../../equipment/footwear/hoarfrost-boots.md)

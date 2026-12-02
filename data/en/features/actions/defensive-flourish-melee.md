@@ -26,29 +26,29 @@ properties:
 
 # Defensive Flourish (Melee)
 
-> "Defensive Flourish" redirects here. For the ranged version, see, see [Defensive Flourish (Ranged)](https://bg3.wiki/wiki/Defensive_Flourish_(Ranged)).
+> "Defensive Flourish" redirects here. For the ranged version, see, see [Defensive Flourish (Ranged)](defensive-flourish-ranged.md).
 
-**Defensive Flourish (Melee)** is a [College of Swords](https://bg3.wiki/wiki/College_of_Swords) bard weapon action. This flourish manoeuvre allows the bard to spend [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) to enter a defensive stance after making a melee weapon attack which increases Armour Class by 4.
+**Defensive Flourish (Melee)** is a [College of Swords](../../classes/subclasses/college-of-swords.md) bard weapon action. This flourish manoeuvre allows the bard to spend [Bardic Inspiration](../other/bardic-inspiration-resource.md) to enter a defensive stance after making a melee weapon attack which increases Armour Class by 4.
 
 ## Description
 
-Attack defensively, increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 4 if you hit.
+Attack defensively, increasing your [Armour Class](../../core-rules/armour-class.md) by 4 if you hit.
 
 You must be wielding a melee weapon
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))
-- **Damage: 1~6**: Normal weapon damage+ 1d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bardic Inspiration](../other/bardic-inspiration-resource.md)
+- **Damage: 1~6**: Normal weapon damage+ 1d6 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
 
 ## At higher levels
 
-- At level 5 with [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature)) the bonus damage increases to 1d8.
-- At level 10 with [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature)) the bonus damage increases to 1d10.
+- At level 5 with [Improved Bardic Inspiration](../passive/improved-bardic-inspiration-passive-feature.md) the bonus damage increases to 1d8.
+- At level 10 with [Improved Bardic Inspiration](../passive/improved-bardic-inspiration-passive-feature.md) the bonus damage increases to 1d10.
 
 ## Technical details
 
@@ -62,7 +62,7 @@ Spell flags
 
 ## Variants
 
-- [Defensive Flourish (Ranged)](https://bg3.wiki/wiki/Defensive_Flourish_(Ranged))
+- [Defensive Flourish (Ranged)](defensive-flourish-ranged.md)
 
 ## Condition: Defensive Flourish
 
@@ -70,10 +70,10 @@ Spell flags
 
 Duration: 1 turn
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 4
+- [Armour Class](../../core-rules/armour-class.md) increased by 4
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [College of Swords](https://bg3.wiki/wiki/College_of_Swords)
+- Class level 3: [College of Swords](../../classes/subclasses/college-of-swords.md)

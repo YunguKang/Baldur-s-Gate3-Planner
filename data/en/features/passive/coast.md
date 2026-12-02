@@ -20,25 +20,25 @@ uids:
 
 # Coast
 
-**Coast** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels
+**Coast** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 
 ## Description
 
-You can cast [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) and [Misty Step](https://bg3.wiki/wiki/Misty_Step).
+You can cast [Mirror Image](../../spells/level-2/mirror-image.md) and [Misty Step](../../spells/level-2/misty-step.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm) and [Call Lightning](https://bg3.wiki/wiki/Call_Lightning).
+You can cast [Sleet Storm](../../spells/level-3/sleet-storm.md) and [Call Lightning](../../spells/level-3/call-lightning.md).
 
 ### Level 7
 
-You can cast [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) and [Confusion](https://bg3.wiki/wiki/Confusion).
+You can cast [Freedom of Movement](../../spells/level-4/freedom-of-movement.md) and [Confusion](../../spells/level-4/confusion.md).
 
 ### Level 9
 
-You can cast [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) and [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration).
+You can cast [Conjure Elemental](../../spells/level-5/conjure-elemental.md) and [Greater Restoration](../../spells/level-5/greater-restoration.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-- [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
-- [Confusion](https://bg3.wiki/wiki/Confusion)
-- [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
-- [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
+- [Mirror Image](../../spells/level-2/mirror-image.md)
+- [Misty Step](../../spells/level-2/misty-step.md)
+- [Sleet Storm](../../spells/level-3/sleet-storm.md)
+- [Call Lightning](../../spells/level-3/call-lightning.md)
+- [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)
+- [Confusion](../../spells/level-4/confusion.md)
+- [Conjure Elemental](../../spells/level-5/conjure-elemental.md)
+- [Greater Restoration](../../spells/level-5/greater-restoration.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

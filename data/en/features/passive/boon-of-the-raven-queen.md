@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While wearing the amulet, the wearer's jump and flying speed increase by 1.5 m (5 ft), and they gain the [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition)) condition. Feather Fall's effect will persist while the wearer is [Polymorphed](https://bg3.wiki/wiki/Polymorphed) or [Wild-Shaped](https://bg3.wiki/wiki/Wild_Shape).
+While wearing the amulet, the wearer's jump and flying speed increase by 1.5 m (5 ft), and they gain the [Feather Fall](../../conditions/feather-fall-condition.md) condition. Feather Fall's effect will persist while the wearer is [Polymorphed](../../conditions/polymorphed.md) or [Wild-Shaped](../actions/wild-shape.md).
 
 ## Technical details
 
@@ -33,17 +33,17 @@ Stats functor context: `OnStatusApplied`
 
 ## Condition: Feather Fall
 
-**[Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))**
+**[Feather Fall](../../conditions/feather-fall-condition.md)**
 
 Duration: Permanent
 
-- Rate of falling is slowed, granting [Immunity](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- Rate of falling is slowed, granting [Immunity](../../core-rules/damage.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Corvid Token](https://bg3.wiki/wiki/Corvid_Token)
+- [Corvid Token](../../equipment/amulets/corvid-token.md)
 
 ## Notes
 
@@ -51,4 +51,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- The jumping distance increase applies *twice* when affected by any of the [Starry Form](https://bg3.wiki/wiki/Starry_Form) Wild Shapes, providing an increase of 3 m (10 ft).
+- The jumping distance increase applies *twice* when affected by any of the [Starry Form](starry-form.md) Wild Shapes, providing an increase of 3 m (10 ft).

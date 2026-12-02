@@ -17,7 +17,7 @@ uids:
 
 # Twinkling Constellations
 
-**Twinkling Constellations** is a passive feature that improves the starry forms of [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids.
+**Twinkling Constellations** is a passive feature that improves the starry forms of [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids.
 
 ## Description
 
@@ -39,4 +39,4 @@ Stats functor context: `OnCreate`
 
 Classes:
 
-- Class level 10: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 10: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)

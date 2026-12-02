@@ -16,13 +16,13 @@ uids:
 
 # Aspect of the Beast: Eagle
 
-**Aspect of the Beast: Eagle** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with eyesight of an eagle.
+**Aspect of the Beast: Eagle** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with eyesight of an eagle.
 
 ## Description
 
 The Aspect of the Eagle enhances your eyesight.
 
-You can see in the dark up to 12 m (40 ft), and gain [Advantage](https://bg3.wiki/wiki/Advantage) on Perception [Checks](https://bg3.wiki/wiki/Ability_Check).
+You can see in the dark up to 12 m (40 ft), and gain [Advantage](../../core-rules/advantage.md) on Perception [Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -36,4 +36,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)

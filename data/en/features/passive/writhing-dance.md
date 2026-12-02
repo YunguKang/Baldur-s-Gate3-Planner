@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer has 50% hit points or less, they don't provoke [Attacks of Opportunity](https://bg3.wiki/wiki/Attack_of_Opportunity).
+When the wearer has 50% hit points or less, they don't provoke [Attacks of Opportunity](opportunity-attack.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Boost context: `OnDamaged`, `OnHealed`
 
 Granted by the equipment:
 
-- [Moondrop Pendant](https://bg3.wiki/wiki/Moondrop_Pendant)
+- [Moondrop Pendant](../../equipment/amulets/moondrop-pendant.md)
 
 ## Notes
 

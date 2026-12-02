@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While its wielder is hidden, this weapon deals an extra 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+While its wielder is hidden, this weapon deals an extra 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Technical details
 
@@ -35,13 +35,13 @@ Stats functor context: `OnStatusApplied`
 
 **[Lethal Concealment](https://bg3.wiki/wiki/Lethal_Concealment)**
 
-- Deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) while [Hidden](https://bg3.wiki/wiki/Hiding).
+- Deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) while [Hidden](../../conditions/hiding.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Dread Iron Dagger](https://bg3.wiki/wiki/Dread_Iron_Dagger)
+- [Dread Iron Dagger](../../equipment/weapons/dread-iron-dagger.md)
 
 ## Bugs
 

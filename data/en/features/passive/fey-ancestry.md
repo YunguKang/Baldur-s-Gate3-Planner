@@ -16,11 +16,11 @@ uids:
 
 # Fey Ancestry
 
-**Fey Ancestry** is a passive feature that grants immunity to [Sleep](https://bg3.wiki/wiki/Sleeping) effects and [Advantage](https://bg3.wiki/wiki/Advantage) against [Charm](https://bg3.wiki/wiki/Charmed) effects.
+**Fey Ancestry** is a passive feature that grants immunity to [Sleep](../../conditions/sleeping.md) effects and [Advantage](../../core-rules/advantage.md) against [Charm](../../conditions/charmed.md) effects.
 
 ## Description
 
-The Feywild casts a veil over your mind. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed), and magic can't put you to [Sleep](https://bg3.wiki/wiki/Sleeping).
+The Feywild casts a veil over your mind. You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/charmed.md), and magic can't put you to [Sleep](../../conditions/sleeping.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Elf](https://bg3.wiki/wiki/Elf), [Half-Elf](https://bg3.wiki/wiki/Half-Elf), and [Drow](https://bg3.wiki/wiki/Drow)
+- Character level 1: [Elf](../../races/elf.md), [Half-Elf](../../races/half-elf.md), and [Drow](../../races/drow.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 ## Brief preview
 
-Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+Advantage on [saving throws](../../core-rules/saving-throws.md) against being [charmed](../../conditions/charmed.md); can't be put to [sleep](../../conditions/sleeping.md) by magic.

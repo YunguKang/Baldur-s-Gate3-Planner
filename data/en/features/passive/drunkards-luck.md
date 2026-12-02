@@ -19,11 +19,11 @@ uids:
 
 # Drunkard's Luck
 
-**Drunkard's Luck** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk passive feature/reaction that allows them to succeed difficult rolls.
+**Drunkard's Luck** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk passive feature/reaction that allows them to succeed difficult rolls.
 
 ## Description
 
-When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check), [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the roll, you can spend 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point) to negate the Disadvantage for that roll.
+When you make an [Ability Check](../../core-rules/abilities.md), [Attack Roll](../../core-rules/attacks.md), or [Saving Throw](../../core-rules/saving-throws.md) and have [Disadvantage](../../core-rules/advantage.md) on the roll, you can spend 2 [Ki Points](../other/ki-point.md) to negate the Disadvantage for that roll.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Drunkard's Luck (2 Ki Point)
 
-When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check), [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the roll, you can spend 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point) to negate the Disadvantage for that roll.
+When you make an [Ability Check](../../core-rules/abilities.md), [Attack Roll](../../core-rules/attacks.md), or [Saving Throw](../../core-rules/saving-throws.md) and have [Disadvantage](../../core-rules/advantage.md) on the roll, you can spend 2 [Ki Points](../other/ki-point.md) to negate the Disadvantage for that roll.
 
 - Recharge: Per turn
 - Ask
@@ -47,4 +47,4 @@ When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check), [Attack R
 
 Classes:
 
-- Class level 11: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 11: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)

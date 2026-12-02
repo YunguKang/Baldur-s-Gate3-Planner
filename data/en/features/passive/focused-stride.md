@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you cast a spell that requires [Concentration](https://bg3.wiki/wiki/Concentration), you gain [Momentum](https://bg3.wiki/wiki/Momentum) for 1 turn. While you are concentrating, you cannot be knocked [Prone](https://bg3.wiki/wiki/Prone) or moved against your will.
+When you cast a spell that requires [Concentration](../../core-rules/concentration.md), you gain [Momentum](../../conditions/momentum.md) for 1 turn. While you are concentrating, you cannot be knocked [Prone](../../conditions/prone.md) or moved against your will.
 
 ## Technical details
 
@@ -32,30 +32,30 @@ Stats functor context: `OnCast`
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
 Duration: 1 turn
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## Condition: Unmovable
 
 **[Unmovable](https://bg3.wiki/wiki/Unmovable)**
 
-- While concentrating on a spell, you can't be knocked [Prone](https://bg3.wiki/wiki/Prone) or moved against your will.
+- While concentrating on a spell, you can't be knocked [Prone](../../conditions/prone.md) or moved against your will.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Boots of Striding](https://bg3.wiki/wiki/Boots_of_Striding)
+- [Boots of Striding](../../equipment/footwear/boots-of-striding.md)
 
 Used by creatures:
 
-- [Minthara](https://bg3.wiki/wiki/Minthara)
+- [Minthara](../../creatures/minthara.md)
 
 ## Brief preview
 
-Upon casting a [concentration](https://bg3.wiki/wiki/Concentration) spell, gains [momentum](https://bg3.wiki/wiki/Momentum) for 1 turn. While concentrating, can't be knocked [prone](https://bg3.wiki/wiki/Prone) or moved by force.
+Upon casting a [concentration](../../core-rules/concentration.md) spell, gains [momentum](../../conditions/momentum.md) for 1 turn. While concentrating, can't be knocked [prone](../../conditions/prone.md) or moved by force.

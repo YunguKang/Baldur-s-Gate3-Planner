@@ -17,11 +17,11 @@ uids:
 
 # Bounty Hunter
 
-**Bounty Hunter** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive effect of [Favoured Enemy](https://bg3.wiki/wiki/Favoured_Enemy). Your mastery at hunting bounties shines through. You gain proficiency in Investigation and enemies have Disadvantage on their saving throw vs Ensnaring Strike.
+**Bounty Hunter** is a [Ranger](../../classes/ranger.md) passive effect of [Favoured Enemy](../other/favoured-enemy.md). Your mastery at hunting bounties shines through. You gain proficiency in Investigation and enemies have Disadvantage on their saving throw vs Ensnaring Strike.
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Investigation](https://bg3.wiki/wiki/Investigation). Creatures you hit with [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (either ranged or melee) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Gain [Proficiency](../../core-rules/proficiency.md) in [Investigation](../../core-rules/skills/investigation.md). Creatures you hit with [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) (either ranged or melee) have [Disadvantage](../../core-rules/advantage.md) on their [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -35,8 +35,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)
 
 ## Bugs
 
-- Due to the `DisadvantageOnRestrained()` function, Bounty Hunter affects the same spells/effects that [Sharpened Snare](https://bg3.wiki/wiki/Sharpened_Snare) does.
+- Due to the `DisadvantageOnRestrained()` function, Bounty Hunter affects the same spells/effects that [Sharpened Snare](sharpened-snare.md) does.

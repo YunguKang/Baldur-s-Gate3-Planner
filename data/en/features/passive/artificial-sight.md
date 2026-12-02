@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-The wearer can see in the dark up to 12 m (40 ft) and cannot be [Blinded](https://bg3.wiki/wiki/Blinded).
+The wearer can see in the dark up to 12 m (40 ft) and cannot be [Blinded](../../conditions/blinded.md).
 
 ## Technical details
 
@@ -35,12 +35,12 @@ Stats functor context: `OnEquip`
 
 Granted by the equipment:
 
-- [Steel Watcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet)
+- [Steel Watcher Helmet](../../equipment/headwear/steelwatcher-helmet.md)
 
 ## Notes
 
-- Artificial Sight blocks any condition under the [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) status group, not just Blinded.
+- Artificial Sight blocks any condition under the [Blinded](../../conditions/technical/blinded-status-group.md) status group, not just Blinded.
 
 ## Bugs
 
-- Artificial Sight does not provide the cone of light one would otherwise get by obtaining the Darkvision effect from a different source, such as a spell or having the passive innately through race. It also allows the wearer to see through [magical darkness](https://bg3.wiki/wiki/Darkness_(cloud)), despite not stating such in the description.
+- Artificial Sight does not provide the cone of light one would otherwise get by obtaining the Darkvision effect from a different source, such as a spell or having the passive innately through race. It also allows the wearer to see through [magical darkness](../../core-rules/surfaces/darkness-cloud.md), despite not stating such in the description.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your nimble nature makes you skilled at concealment. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Your nimble nature makes you skilled at concealment. You have [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) [Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Lightfoot Halfling](https://bg3.wiki/wiki/Lightfoot_Halfling)
+- Character level 1: [Lightfoot Halfling](../../races/halfling.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
-- [Brinna Brightsong](https://bg3.wiki/wiki/Brinna_Brightsong)
+- [Brinna Brightsong](../../creatures/brinna-brightsong.md)

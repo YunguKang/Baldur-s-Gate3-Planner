@@ -23,15 +23,15 @@ properties:
 
 # Step of the Wind: Dash
 
-**Step of the Wind: Dash** is a [Monk](https://bg3.wiki/wiki/Monk) bonus action gained at level 2. It allows the monk to spend a bonus action and a [Ki Point](https://bg3.wiki/wiki/Ki_Point) to [Dash](https://bg3.wiki/wiki/Dash) and remove the [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) cost of [Jump](https://bg3.wiki/wiki/Jump) for the rest of the turn.
+**Step of the Wind: Dash** is a [Monk](../../classes/monk.md) bonus action gained at level 2. It allows the monk to spend a bonus action and a [Ki Point](../other/ki-point.md) to [Dash](dash.md) and remove the [Bonus Action](../../core-rules/resources.md) cost of [Jump](jump.md) for the rest of the turn.
 
 ## Description
 
-Double your movement speed. Jump no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Double your movement speed. Jump no longer requires a [Bonus Action](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
 - **Details**
   - Range: Self
   - Duration: 1 turn
@@ -52,26 +52,26 @@ Spell flags
 
 Duration: 1 turn
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled.
+- [Movement Speed](../../core-rules/resources.md) is doubled.
 
 ## Condition: Step of the Wind
 
-**[Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind)**
+**[Step of the Wind](../../conditions/step-of-the-wind.md)**
 
 Duration: 1 turn
 
-- [Jumping](https://bg3.wiki/wiki/Jump) no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- [Jumping](jump.md) no longer requires a [Bonus Action](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 2: [Monk](../../classes/monk.md)
 
 ## Notes
 
-- Because Jump no longer requires a bonus action, Step of the Wind has great synergy with [Hamarhraft](https://bg3.wiki/wiki/Hamarhraft).
-- See [Dash](https://bg3.wiki/wiki/Dash) for general information about dashes that applies to this action as well.
+- Because Jump no longer requires a bonus action, Step of the Wind has great synergy with [Hamarhraft](../../equipment/weapons/hamarhraft.md).
+- See [Dash](dash.md) for general information about dashes that applies to this action as well.
 
 ## Bugs
 

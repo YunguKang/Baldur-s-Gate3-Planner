@@ -17,13 +17,13 @@ uids:
 
 # Hex Warrior
 
-**Hex Warrior** is a passive feature granted to [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) warlocks at level 1.
+**Hex Warrior** is a passive feature granted to [The Hexblade](../../classes/subclasses/the-hexblade.md) warlocks at level 1.
 
 ## Description
 
-You gain proficiency with [Medium Armour](https://bg3.wiki/wiki/Medium_Armour), [Shields](https://bg3.wiki/wiki/Shields), and [Martial weapons](https://bg3.wiki/wiki/Martial_weapons).
+You gain proficiency with [Medium Armour](../../equipment/armour/armour.md), [Shields](../../equipment/other/shields-equipment.md), and [Martial weapons](../../equipment/weapons/weapons.md).
 
-You gain [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon), which lets you use your [Charisma](https://bg3.wiki/wiki/Charisma) modifier instead of Strength or Dexterity when attacking with weapons that you are proficient with.
+You gain [Bind Hexed Weapon](../actions/bind-hexed-weapon.md), which lets you use your [Charisma](../../core-rules/abilities/charisma.md) modifier instead of Strength or Dexterity when attacking with weapons that you are proficient with.
 
 ## Technical details
 
@@ -37,8 +37,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
+- Class level 1: [The Hexblade](../../classes/subclasses/the-hexblade.md)
 
 ## Notes
 
-- Although the description may imply otherwise, [binding](https://bg3.wiki/wiki/Bind_Hexed_Weapon) a weapon causes the user of this passive to attack with their [Charisma](https://bg3.wiki/wiki/Charisma) modifier, even if lower.
+- Although the description may imply otherwise, [binding](../actions/bind-hexed-weapon.md) a weapon causes the user of this passive to attack with their [Charisma](../../core-rules/abilities/charisma.md) modifier, even if lower.

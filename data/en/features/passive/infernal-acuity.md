@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain +1 bonus to [Spell Attack Rolls](https://bg3.wiki/wiki/Spell_Attack_Roll) and [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+You gain +1 bonus to [Spell Attack Rolls](../../core-rules/attacks.md) and [Spell Save DC](../../core-rules/dice-rolls.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves)
+- [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md)
 
 ## Bugs
 

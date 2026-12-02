@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer has a +2 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) Rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The wearer has a +2 bonus to [Initiative](../../core-rules/initiative.md) Rolls and [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Elven Chain](https://bg3.wiki/wiki/Elven_Chain)
+- [Elven Chain](../../equipment/armour/elven-chain.md)

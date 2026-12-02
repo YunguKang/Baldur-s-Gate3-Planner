@@ -16,11 +16,11 @@ uids:
 
 # Draconic Ancestry: Copper (Acid)
 
-**Draconic Ancestry: Copper (Acid)** is a passive feature available to [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) Sorcerers. The Acid damage type associated with your ancestry is used by features that you gain later.
+**Draconic Ancestry: Copper (Acid)** is a passive feature available to [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) Sorcerers. The Acid damage type associated with your ancestry is used by features that you gain later.
 
 ## Description
 
-Starting at Level 6, spells that deal [Acid](https://bg3.wiki/wiki/Acid) damage deal additional damage equal to your [Charisma](https://bg3.wiki/wiki/Charisma) modifier, and you can become [resistant](https://bg3.wiki/wiki/Resistant) to acid via [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
+Starting at Level 6, spells that deal [Acid](../../core-rules/damage-types/acid.md) damage deal additional damage equal to your [Charisma](../../core-rules/abilities/charisma.md) modifier, and you can become [resistant](../../core-rules/resistances.md) to acid via [Elemental Affinity: Resistance](elemental-affinity-resistance.md).
 
 ## Technical details
 
@@ -32,18 +32,18 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter)
+- [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+- Class level 1: [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md)
 
 Used by creatures:
 
-- [Jacelyn](https://bg3.wiki/wiki/Jacelyn), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
+- [Jacelyn](../../creatures/jacelyn.md), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
 
 ## Brief preview
 
-At Level 6: [Acid](https://bg3.wiki/wiki/Acid) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
+At Level 6: [Acid](../../core-rules/damage-types/acid.md) spells deal more damage; gain [Elemental Affinity: Resistance](elemental-affinity-resistance.md).

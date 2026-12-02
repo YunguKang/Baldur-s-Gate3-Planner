@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-This weapon deals an additional 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+This weapon deals an additional 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 **[Galvanic Currents](https://bg3.wiki/wiki/Galvanic_Currents_(condition))**
 
-- Blue lightning flits across the weapon's surface. Deals an additional 1d6 [Lightning](https://bg3.wiki/wiki/Lightning).
+- Blue lightning flits across the weapon's surface. Deals an additional 1d6 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Charge-Bound Warhammer](https://bg3.wiki/wiki/Charge-Bound_Warhammer)
+- [Charge-Bound Warhammer](../../equipment/weapons/charge-bound-warhammer.md)

@@ -17,11 +17,11 @@ uids:
 
 # Lunar Bestial Fortitude
 
-**Lunar Bestial Fortitude** is a passive feature granted by [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking).
+**Lunar Bestial Fortitude** is a passive feature granted by [Armour of Moonbasking](../../equipment/armour/armour-of-moonbasking.md).
 
 ## Description
 
-You have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class). You also have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells. This effect persists while using your druidic [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) ability.
+You have a +2 bonus to [Armour Class](../../core-rules/armour-class.md). You also have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells. This effect persists while using your druidic [Wild Shape](../actions/wild-shape.md) ability.
 
 ## Technical details
 
@@ -35,17 +35,17 @@ Stats functor context: `OnStatusApplied`
 
 **[Lunar Protection](https://bg3.wiki/wiki/Lunar_Protection)**
 
-- You have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells - even when Wild-Shaped.
+- You have a +2 bonus to [Armour Class](../../core-rules/armour-class.md) and [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells - even when Wild-Shaped.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking)
+- [Armour of Moonbasking](../../equipment/armour/armour-of-moonbasking.md)
 
 ## Notes
 
-- Circle of the Stars [Starry Form](https://bg3.wiki/wiki/Starry_Form) counts as [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) for the purposes of **Lunar Bestial Fortitude**.
+- Circle of the Stars [Starry Form](starry-form.md) counts as [Wild Shape](../actions/wild-shape.md) for the purposes of **Lunar Bestial Fortitude**.
 
 ## Bugs
 

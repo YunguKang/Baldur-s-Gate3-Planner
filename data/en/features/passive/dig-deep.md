@@ -16,13 +16,13 @@ uids:
 
 # Dig Deep
 
-**Dig Deep** is a passive feature that adds extra 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage to targets previously hit by Deep Delver.
+**Dig Deep** is a passive feature that adds extra 1d4 [Piercing](../../core-rules/damage-types/piercing.md) damage to targets previously hit by Deep Delver.
 
 ## Description
 
-Inflicts [Shattered](https://bg3.wiki/wiki/Shattered) on hit.
+Inflicts [Shattered](../../conditions/shattered.md) on hit.
 
-Deep Delver deals an additional 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) against shattered targets.
+Deep Delver deals an additional 1d4 [Piercing](../../core-rules/damage-types/piercing.md) against shattered targets.
 
 ## Technical details
 
@@ -34,20 +34,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Shattered
 
-**[Shattered](https://bg3.wiki/wiki/Shattered)**
+**[Shattered](../../conditions/shattered.md)**
 
 Duration: 3 turns
 
 - Imbued with the gnawing exhaustion of endless labour.
 
-- Receives an additional 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) when struck by the war pick [Deep Delver](https://bg3.wiki/wiki/Deep_Delver).
+- Receives an additional 1d4 [Piercing](../../core-rules/damage-types/piercing.md) when struck by the war pick [Deep Delver](../../equipment/weapons/deep-delver.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Deep Delver](https://bg3.wiki/wiki/Deep_Delver)
+- [Deep Delver](../../equipment/weapons/deep-delver.md)
 
 Used by creatures:
 
-- [Brithvar](https://bg3.wiki/wiki/Brithvar)
+- [Brithvar](../../creatures/brithvar.md)

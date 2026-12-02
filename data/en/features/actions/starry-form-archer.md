@@ -23,23 +23,23 @@ properties:
 
 # Starry Form: Archer
 
-**Starry Form: Archer** is a bonus action available to [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids. It lets them enter a [Starry Form](https://bg3.wiki/wiki/Starry_Form) where they can shoot arrows made of light.
+**Starry Form: Archer** is a bonus action available to [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids. It lets them enter a [Starry Form](../passive/starry-form.md) where they can shoot arrows made of light.
 
 ## Description
 
-A constellation of an archer appears on you. As a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) while in this Starry Form, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow).
+A constellation of an archer appears on you. As a [Bonus Action](../../core-rules/resources.md) while in this Starry Form, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 - **Details**
   - Range: Self
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
-- At level 2, Luminous Arrow deals 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Radiant](https://bg3.wiki/wiki/Radiant) damage.
-- At level 10 with [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations), Luminous Arrow deals 2d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- At level 2, Luminous Arrow deals 1d8 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md) damage.
+- At level 10 with [Twinkling Constellations](../passive/twinkling-constellations.md), Luminous Arrow deals 2d8 + [Spellcasting modifier](../../spells/spells.md) [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -55,7 +55,7 @@ Spell flags
 
 **[Starry Form: Archer](https://bg3.wiki/wiki/Starry_Form:_Archer_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - In Starry Form. As a Bonus Action, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow).
 
@@ -63,10 +63,10 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
-This spell is a variation of:<br>[Starry Form](https://bg3.wiki/wiki/Starry_Form)
+This spell is a variation of:<br>[Starry Form](../passive/starry-form.md)
 
 ## Notes
 
-- This action is listed in the [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) container ability along with the normal wild shape forms.
+- This action is listed in the [Wild Shape](wild-shape.md) container ability along with the normal wild shape forms.

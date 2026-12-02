@@ -26,18 +26,18 @@ properties:
 
 # Spiteful Suffering
 
-**Spiteful Suffering** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) paladins. This ability allows these paladins to steep their enemies in darkness, causing necrotic damage and leaving them susceptible to attacks.
+**Spiteful Suffering** is a [Channel Oath](../other/channel-oath-charge.md) action available to [Oathbreaker](../../classes/subclasses/oathbreaker.md) paladins. This ability allows these paladins to steep their enemies in darkness, causing necrotic damage and leaving them susceptible to attacks.
 
 ## Description
 
-Steep an enemy in the darkness that churns within you. The target takes 1d4 + [Charisma Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage).
+Steep an enemy in the darkness that churns within you. The target takes 1d4 + [Charisma Modifier](../../core-rules/abilities.md) [Necrotic](../../core-rules/damage-types/necrotic.md) damage each turn and [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
-- **Damage: 1~4 + modifiers**: 1d4 + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Necrotic](https://bg3.wiki/wiki/Necrotic) (per turn)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Charisma modifier](../../core-rules/abilities/charisma.md) [Necrotic](../../core-rules/damage-types/necrotic.md) (per turn)
 - **Details**
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 3 m (10 ft)
   - Duration: 3 turns
 
@@ -57,16 +57,16 @@ Spell flags
 
 Duration: 3 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity takes 1d4 + [Charisma Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage).
-- At the start of each turn, the affected entity makes a [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to remove this effect.
+- Affected entity takes 1d4 + [Charisma Modifier](../../core-rules/abilities.md) [Necrotic](../../core-rules/damage-types/necrotic.md) damage each turn and [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md).
+- At the start of each turn, the affected entity makes a [Charisma](../../core-rules/abilities/charisma.md) [Saving Throw](../../core-rules/saving-throws.md) to remove this effect.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker)
+- Class level 1: [Oathbreaker](../../classes/subclasses/oathbreaker.md)
 
 ## Notes
 

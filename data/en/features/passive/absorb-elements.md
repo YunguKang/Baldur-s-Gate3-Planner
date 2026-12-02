@@ -23,7 +23,7 @@ uids:
 
 ## Description
 
-Absorb elemental damage once per [Short Rest](https://bg3.wiki/wiki/Short_Rest). Take half damage from the next elemental attack targeting you, and deal an additional 1d6 of that element type on your next attack.
+Absorb elemental damage once per [Short Rest](../../core-rules/resting.md). Take half damage from the next elemental attack targeting you, and deal an additional 1d6 of that element type on your next attack.
 
 ## Technical details
 
@@ -35,10 +35,10 @@ UID
 
 Absorb Elements (Reaction)
 
-Absorb elemental damage once per [Short Rest](https://bg3.wiki/wiki/Short_Rest). Take half damage from the next elemental attack targetting you, and deal an additional 1d6 of that element type on your next attack.
+Absorb elemental damage once per [Short Rest](../../core-rules/resting.md). Take half damage from the next elemental attack targetting you, and deal an additional 1d6 of that element type on your next attack.
 
 - Targets: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_AbsorbElements`
 
@@ -48,7 +48,7 @@ Absorb elemental damage once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d6 [Acid](https://bg3.wiki/wiki/Acid) damage the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d6 [Acid](../../core-rules/damage-types/acid.md) damage the next time it deals damage with a weapon.
 
 ## Condition: Absorb Elements: Cold Damage
 
@@ -56,7 +56,7 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d6 [Cold](https://bg3.wiki/wiki/Cold) damage the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d6 [Cold](../../core-rules/damage-types/cold.md) damage the next time it deals damage with a weapon.
 
 ## Condition: Absorb Elements: Fire Damage
 
@@ -64,7 +64,7 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage the next time it deals damage with a weapon.
 
 ## Condition: Absorb Elements: Lightning Damage
 
@@ -72,7 +72,7 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage the next time it deals damage with a weapon.
 
 ## Condition: Absorb Elements: Thunder Damage
 
@@ -80,20 +80,20 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d6 [Thunder](https://bg3.wiki/wiki/Thunder) damage the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d6 [Thunder](../../core-rules/damage-types/thunder.md) damage the next time it deals damage with a weapon.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Cloak of Elemental Absorption](https://bg3.wiki/wiki/Cloak_of_Elemental_Absorption)
-- [Cloak of the Weave](https://bg3.wiki/wiki/Cloak_of_the_Weave)
+- [Cloak of Elemental Absorption](../../equipment/cloaks/cloak-of-elemental-absorption.md)
+- [Cloak of the Weave](../../equipment/cloaks/cloak-of-the-weave.md)
 
 ## Notes
 
-- This reaction halves damage by granting [resistance](https://bg3.wiki/wiki/Resistance) to the elemental damage type when triggered. Since resistances do not stack, this will not reduce the damage further if the user already has the applicable resistances.
-- Absorb Elements can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single weapon attack.
+- This reaction halves damage by granting [resistance](../../core-rules/resistances.md) to the elemental damage type when triggered. Since resistances do not stack, this will not reduce the damage further if the user already has the applicable resistances.
+- Absorb Elements can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single weapon attack.
 
 ## Bugs
 
-- This reaction cannot be used while affected by [Starry Form](https://bg3.wiki/wiki/Starry_Form).
+- This reaction cannot be used while affected by [Starry Form](starry-form.md).

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The helmet heals you 2 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the beginning of every turn.
+The helmet heals you 2 [Hit Points](../../core-rules/hit-points.md) at the beginning of every turn.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the equipment:
 
-- [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran)
+- [Helm of Balduran](../../equipment/headwear/helm-of-balduran.md)
 
 ## Notes
 
@@ -40,14 +40,14 @@ Granted by the equipment:
 - The healing effect still triggers even if the wearer has full hit points.
 
 - Balduran's Vitality pairs well with items and passives that trigger on-heal effects. Particularly:
-  - [Blessed Healer](https://bg3.wiki/wiki/Blessed_Healer) for an additional 3 [Hit Points](https://bg3.wiki/wiki/Hit_points)
-  - [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort) for an additional 3 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points)
-  - [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother%27s_Revenge) for an additional 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage on weapon attacks
-  - [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist%27s_Gloves) to remove the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition
-  - [Slippery Chain Shirt](https://bg3.wiki/wiki/Slippery_Chain_Shirt) to automatically [Disengage](https://bg3.wiki/wiki/Disengage)
-  - [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) for [resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage
-  - [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) for [Bless](https://bg3.wiki/wiki/Bless)
+  - [Blessed Healer](blessed-healer.md) for an additional 3 [Hit Points](../../core-rules/hit-points.md)
+  - [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md) for an additional 3 [temporary hit points](../../core-rules/hit-points.md)
+  - [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md) for an additional 1d6 [Poison](../../core-rules/damage-types/poison.md) damage on weapon attacks
+  - [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist's_Gloves) to remove the [Poisoned](../../conditions/poisoned.md) condition
+  - [Slippery Chain Shirt](../../equipment/armour/slippery-chain-shirt.md) to automatically [Disengage](../actions/disengage.md)
+  - [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) for [resistance](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage
+  - [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) for [Bless](../../spells/level-1/bless.md)
 
 - The passive effects of the following items are not triggered by Balduran's Vitality:
-  - [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume) if the wearer [Disengaged](https://bg3.wiki/wiki/Disengage) as a result of the helm activating [Slippery Chain Shirt](https://bg3.wiki/wiki/Slippery_Chain_Shirt)
-  - [Ring of Salving](https://bg3.wiki/wiki/Ring_of_Salving)
+  - [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md) if the wearer [Disengaged](../actions/disengage.md) as a result of the helm activating [Slippery Chain Shirt](../../equipment/armour/slippery-chain-shirt.md)
+  - [Ring of Salving](../../equipment/rings/ring-of-salving.md)

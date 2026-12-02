@@ -16,13 +16,13 @@ uids:
 
 # Aspect of the Beast: Wolf
 
-**Aspect of the Beast: Wolf** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with the stealthiness of a wolf.
+**Aspect of the Beast: Wolf** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with the stealthiness of a wolf.
 
 ## Description
 
 The Aspect of the Wolf boosts your stealthiness.
 
-You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Stealth](https://bg3.wiki/wiki/Stealth), and can use [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf).
+You gain [Proficiency](../../core-rules/proficiency.md) in [Stealth](../../core-rules/skills/stealth.md), and can use [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf).
 
 ## Technical details
 
@@ -40,4 +40,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)

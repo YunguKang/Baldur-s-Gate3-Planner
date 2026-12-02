@@ -25,7 +25,7 @@ properties:
 
 # Chill of the Mountain
 
-**Chill of the Mountain** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to hit with cold damage and reduce the movement speed of their opponent. This action is the monk's equivalent of [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost).
+**Chill of the Mountain** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to hit with cold damage and reduce the movement speed of their opponent. This action is the monk's equivalent of [Ray of Frost](../../spells/level-0/ray-of-frost.md).
 
 ## Description
 
@@ -33,15 +33,15 @@ Call forth the cold mountain winds and reduce the target's movement speed by 3 m
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 1~10**: 1d10 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage: 1~10**: 1d10 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-At level 9 with [Improved Elemental Casting](https://bg3.wiki/wiki/Improved_Elemental_Casting), the damage increases to 2d10 [Cold](https://bg3.wiki/wiki/Cold).
+At level 9 with [Improved Elemental Casting](../passive/improved-elemental-casting.md), the damage increases to 2d10 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Technical details
 
@@ -55,7 +55,7 @@ Spell flags
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## Condition: Ray of Frost
 
@@ -63,10 +63,10 @@ Spell flags
 
 Duration: 1 turn
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 3 m (10 ft).
+- [Movement Speed](../../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 3: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Deception](https://bg3.wiki/wiki/Deception) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Persuasion](https://bg3.wiki/wiki/Persuasion) [Checks](https://bg3.wiki/wiki/Ability_Check).
+You have [Advantage](../../core-rules/advantage.md) on [Deception](../../core-rules/skills/deception.md) [Checks](../../core-rules/abilities.md) and [Persuasion](../../core-rules/skills/persuasion.md) [Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Mutilated Carapace](https://bg3.wiki/wiki/Mutilated_Carapace)
+- [Mutilated Carapace](../../equipment/armour/mutilated-carapace.md)

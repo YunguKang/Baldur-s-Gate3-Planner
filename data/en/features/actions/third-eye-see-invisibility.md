@@ -24,19 +24,19 @@ properties:
 
 > This article is about the Divination wizard class action. For other uses, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
 
-**Third Eye: See Invisibility** is a [Divination School](https://bg3.wiki/wiki/Divination_School) wizard class action that gives you the ability to see invisible creatures nearby until Long Rest. It is akin to the spell [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+**Third Eye: See Invisibility** is a [Divination School](../../classes/subclasses/divination-school.md) wizard class action that gives you the ability to see invisible creatures nearby until Long Rest. It is akin to the spell [See Invisibility](../../spells/level-2/see-invisibility.md).
 
 ## Description
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../../conditions/invisible.md) creatures, and possibly reveal them to others.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,15 +50,15 @@ Spell flags
 
 ## Condition: See Invisibility
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))**
+**[See Invisibility](../../conditions/see-invisibility-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Divination School](https://bg3.wiki/wiki/Divination_School)
+- Class level 10: [Divination School](../../classes/subclasses/divination-school.md)

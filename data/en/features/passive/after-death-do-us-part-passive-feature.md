@@ -23,13 +23,13 @@ properties:
 
 ## Description
 
-When the wearer is [Downed](https://bg3.wiki/wiki/Downed), they rise once more with half their [Hit Points](https://bg3.wiki/wiki/Hit_Points) restored, but are gripped by [Shadow Possession](https://bg3.wiki/wiki/Shadow_Possession).
+When the wearer is [Downed](../../conditions/downed.md), they rise once more with half their [Hit Points](../../core-rules/hit-points.md) restored, but are gripped by [Shadow Possession](../../conditions/shadow-possession.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -43,16 +43,16 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Shadow Possession
 
-**[Shadow Possession](https://bg3.wiki/wiki/Shadow_Possession)**
+**[Shadow Possession](../../conditions/shadow-possession.md)**
 
-- Affected entity is possessed by frenzied shadows and will attack the nearest creature. Its weapon attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- Affected entity is possessed by frenzied shadows and will attack the nearest creature. Its weapon attacks deal an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [After Death Do Us Part](https://bg3.wiki/wiki/After_Death_Do_Us_Part)
+- [After Death Do Us Part](../../equipment/rings/after-death-do-us-part.md)
 
 ## Bugs
 
-- When revived, the [Shadow Possession](https://bg3.wiki/wiki/Shadow_Possession) condition *should* force the affected character to spend each turn attacking the nearest creature (friend or foe). However, Shadow Possession is instantly removed from the wearer upon leaving the [Downed](https://bg3.wiki/wiki/Downed) state.
+- When revived, the [Shadow Possession](../../conditions/shadow-possession.md) condition *should* force the affected character to spend each turn attacking the nearest creature (friend or foe). However, Shadow Possession is instantly removed from the wearer upon leaving the [Downed](../../conditions/downed.md) state.

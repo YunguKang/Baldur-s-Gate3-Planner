@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wearer takes damage while having [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges), the attacker must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Shocked](https://bg3.wiki/wiki/Shocked).
+When the wearer takes damage while having [Lightning Charges](../../conditions/lightning-charges.md), the attacker must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Shocked](../../conditions/shocked.md).
 
 ## Technical details
 
@@ -35,20 +35,20 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Shocked
 
-**[Shocked](https://bg3.wiki/wiki/Shocked)**
+**[Shocked](../../conditions/shocked.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction) and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using [Dexterity](https://bg3.wiki/wiki/Dexterity).
+- Cannot take [Reactions](../../core-rules/resources.md) and has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Dexterity](../../core-rules/abilities/dexterity.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [The Jolty Vest](https://bg3.wiki/wiki/The_Jolty_Vest)
+- [The Jolty Vest](../../equipment/armour/the-jolty-vest.md)
 
 ## Bugs
 
-- **Countershock** displays a saving throw in the combat log even when the wearer is without Lightning Charges, but [Shocked](https://bg3.wiki/wiki/Shocked) is not applied in this case.
+- **Countershock** displays a saving throw in the combat log even when the wearer is without Lightning Charges, but [Shocked](../../conditions/shocked.md) is not applied in this case.

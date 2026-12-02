@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you inspire an ally using [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), you gain 4 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+When you inspire an ally using [Bardic Inspiration](../actions/bardic-inspiration-class-action.md), you gain 4 [temporary hit points](../../core-rules/hit-points.md).
 
 Can only have temporary hit points from one source.
 
@@ -36,15 +36,15 @@ Stats functor context: `OnCast`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Remedial_Rhymes))**
 
-- Gained 4 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Gained 4 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Blazer of Benevolence](https://bg3.wiki/wiki/Blazer_of_Benevolence)
+- [Blazer of Benevolence](../../equipment/armour/blazer-of-benevolence.md)
 
 ## Notes
 
-- **Remedial Rhymes** is only triggered by [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) or [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration).
-  - The [Improved Bardic Inspiration (class action)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) provided by [Alfira](https://bg3.wiki/wiki/Alfira) does not trigger the healing, nor does [College of Glamour's](https://bg3.wiki/wiki/College_of_Glamour) [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration).
+- **Remedial Rhymes** is only triggered by [Bardic Inspiration](../actions/bardic-inspiration-class-action.md) or [Combat Inspiration](../actions/combat-inspiration.md).
+  - The [Improved Bardic Inspiration (class action)](../actions/improved-bardic-inspiration-class-action.md) provided by [Alfira](../../creatures/alfira.md) does not trigger the healing, nor does [College of Glamour's](../../classes/subclasses/college-of-glamour.md) [Mantle of Inspiration](../actions/mantle-of-inspiration.md).

@@ -16,11 +16,11 @@ uids:
 
 # Second-Story Work: Falling
 
-**Second-Story Work: Falling** is a [Thief](https://bg3.wiki/wiki/Thief) Rogue passive feature that grants Resistance against [falling damage](https://bg3.wiki/wiki/Falling_damage).
+**Second-Story Work: Falling** is a [Thief](../../classes/subclasses/thief.md) Rogue passive feature that grants Resistance against [falling damage](../../core-rules/falling-damage.md).
 
 ## Description
 
-You've mastered the art of falling and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+You've mastered the art of falling and gain [Resistance](../../core-rules/resistances.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## Technical details
 
@@ -34,11 +34,11 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Thief](https://bg3.wiki/wiki/Thief)
+- Class level 3: [Thief](../../classes/subclasses/thief.md)
 
 Used by creatures:
 
-- [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg)
+- [Zenovia Dawg](../../creatures/zenovia-dawg.md)
 
 ## Notes
 

@@ -18,11 +18,11 @@ properties:
 
 # Assassin's Alacrity
 
-**Assassin's Alacrity** is an [Assassin](https://bg3.wiki/wiki/Assassin) Rogue passive feature that greatly enhances your first turn in combat
+**Assassin's Alacrity** is an [Assassin](../../classes/subclasses/assassin.md) Rogue passive feature that greatly enhances your first turn in combat
 
 ## Description
 
-Quick as an alley cat in a rain-dark city, you immediately restore your [Action](https://bg3.wiki/wiki/Resources#Action) and [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) at the start of combat
+Quick as an alley cat in a rain-dark city, you immediately restore your [Action](../../core-rules/resources.md) and [Bonus Action](../../core-rules/resources.md) at the start of combat
 
 ## Properties
 
@@ -44,9 +44,9 @@ Stats functor context: `OnTurn`
 
 Classes:
 
-- Class level 3: [Assassin](https://bg3.wiki/wiki/Assassin)
+- Class level 3: [Assassin](../../classes/subclasses/assassin.md)
 
 ## Notes
 
-- This ability triggers after an Assassin uses their Action or Bonus Action to attack an opponent and initiate combat. Normally, this resource cost would carry over into the combat and would be depleted for the first round of combat; however, this feature allows Assassins to refresh their used resource. The target does not need to be [Surprised](https://bg3.wiki/wiki/Surprised) for the effect to trigger.
+- This ability triggers after an Assassin uses their Action or Bonus Action to attack an opponent and initiate combat. Normally, this resource cost would carry over into the combat and would be depleted for the first round of combat; however, this feature allows Assassins to refresh their used resource. The target does not need to be [Surprised](../../conditions/surprised.md) for the effect to trigger.
   - Note that this ability does not always activate, presumably due to incorrect interactions with initiative and what is considered part of a given combat.

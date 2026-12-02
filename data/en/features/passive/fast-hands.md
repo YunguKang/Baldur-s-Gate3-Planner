@@ -16,11 +16,11 @@ uids:
 
 # Fast Hands
 
-**Fast Hands** is a [Thief](https://bg3.wiki/wiki/Thief) Rogue passive feature that grants an extra Bonus Action
+**Fast Hands** is a [Thief](../../classes/subclasses/thief.md) Rogue passive feature that grants an extra Bonus Action
 
 ## Description
 
-You gain an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), which you can use with any of your existing Bonus Actions.
+You gain an extra [Bonus Action](../../core-rules/resources.md), which you can use with any of your existing Bonus Actions.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Thief](https://bg3.wiki/wiki/Thief)
+- Class level 3: [Thief](../../classes/subclasses/thief.md)
 
 Used by creatures:
 
-- [Assassin's Folly](https://bg3.wiki/wiki/Assassin%27s_Folly), [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno), [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm), [Lady Ague](https://bg3.wiki/wiki/Lady_Ague), [Lady Croup](https://bg3.wiki/wiki/Lady_Croup), [Lady Flux](https://bg3.wiki/wiki/Lady_Flux), [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw), [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy), [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), [Orin](https://bg3.wiki/wiki/Orin), [Phase](https://bg3.wiki/wiki/Phase), [Rycke](https://bg3.wiki/wiki/Rycke)
+- [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly), [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno), [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), [Lady Ague](https://bg3.wiki/wiki/Lady_Ague), [Lady Croup](../../creatures/lady-croup.md), [Lady Flux](../../creatures/lady-flux.md), [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw), [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy), [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), [Orin](../../creatures/orin.md), [Phase](../../creatures/phase.md), [Rycke](../../creatures/rycke.md)
 
 ## Notes
 
-- Fast Hands is an extraordinarily versatile class feature, as it can be paired with bonus actions from items ([Sorrowful Lash](https://bg3.wiki/wiki/Sorrowful_Lash)), weapon actions ([Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))) and other classes ([War Magic](https://bg3.wiki/wiki/War_Magic)).
-- This feature is **significantly** stronger than its tabletop equivalent, which allows adding only a few Bonus Actions: making [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) checks, using [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools), or the *Use an Object* action.
+- Fast Hands is an extraordinarily versatile class feature, as it can be paired with bonus actions from items ([Sorrowful Lash](../../spells/level-0/sorrowful-lash.md)), weapon actions ([Off-Hand Attack (Melee)](../actions/off-hand-attack-melee.md)) and other classes ([War Magic](war-magic.md)).
+- This feature is **significantly** stronger than its tabletop equivalent, which allows adding only a few Bonus Actions: making [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) checks, using [Thieves' Tools](../../items/consumables/thieves-tools.md), or the *Use an Object* action.
 
 ## Brief preview
 
-Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
+Gain an extra [bonus action](../../core-rules/resources.md).

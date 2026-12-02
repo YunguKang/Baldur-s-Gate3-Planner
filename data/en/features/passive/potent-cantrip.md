@@ -16,13 +16,13 @@ uids:
 
 # Potent Cantrip
 
-**Potent Cantrip** is an [Evocation School](https://bg3.wiki/wiki/Evocation_School) Wizard passive feature increases the reliability of your damaging [Cantrips](https://bg3.wiki/wiki/Cantrip) such that even a miss hurts your target.
+**Potent Cantrip** is an [Evocation School](../../classes/subclasses/evocation-school.md) Wizard passive feature increases the reliability of your damaging [Cantrips](../../spells/lists/list-of-cantrips.md) such that even a miss hurts your target.
 
 ## Description
 
-Your [cantrips](https://bg3.wiki/wiki/Cantrip) become harder to evade entirely.
+Your [cantrips](../../spells/lists/list-of-cantrips.md) become harder to evade entirely.
 
-When a creature succeeds its [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against one of your cantrips, it still takes half the cantrip's damage, but suffers no additional effects.
+When a creature succeeds its [Saving Throw](../../core-rules/saving-throws.md) against one of your cantrips, it still takes half the cantrip's damage, but suffers no additional effects.
 
 ## Technical details
 
@@ -36,17 +36,17 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Evocation School](https://bg3.wiki/wiki/Evocation_School)
+- Class level 6: [Evocation School](../../classes/subclasses/evocation-school.md)
 
 Used by creatures:
 
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher), [G'nuril](https://bg3.wiki/wiki/G%27nuril), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath), [Kur'ashk](https://bg3.wiki/wiki/Kur%27ashk), [Lin'a'an](https://bg3.wiki/wiki/Lin%27a%27an), [Lorroakan](https://bg3.wiki/wiki/Lorroakan), [Qu'th](https://bg3.wiki/wiki/Qu%27th), [Vraalsith](https://bg3.wiki/wiki/Vraalsith)
+- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher), [G'nuril](https://bg3.wiki/wiki/G'nuril), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Jhe'rezath](https://bg3.wiki/wiki/Jhe'rezath), [Kur'ashk](https://bg3.wiki/wiki/Kur'ashk), [Lin'a'an](https://bg3.wiki/wiki/Lin'a'an), [Lorroakan](../../creatures/lorroakan.md), [Qu'th](https://bg3.wiki/wiki/Qu'th), [Vraalsith](https://bg3.wiki/wiki/Vraalsith)
 
 ## Notes
 
-- This feature only affects cantrips that have a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid damage, such as [Acid Splash](https://bg3.wiki/wiki/Acid_Splash) or [Poison Spray](https://bg3.wiki/wiki/Poison_Spray). It does not have any effect on cantrips that use an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), such as [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) or [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost).
-- The exhaustive list of cantrips affected by this passive is as follows: [Acid Splash](https://bg3.wiki/wiki/Acid_Splash), [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew), [Poison Spray](https://bg3.wiki/wiki/Poison_Spray), [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend), [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame), [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead), and [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery).
+- This feature only affects cantrips that have a [Saving Throw](../../core-rules/saving-throws.md) to avoid damage, such as [Acid Splash](../../spells/level-0/acid-splash.md) or [Poison Spray](../../spells/level-0/poison-spray.md). It does not have any effect on cantrips that use an [Attack Roll](../../core-rules/attacks.md), such as [Fire Bolt](../../spells/level-0/fire-bolt.md) or [Ray of Frost](../../spells/level-0/ray-of-frost.md).
+- The exhaustive list of cantrips affected by this passive is as follows: [Acid Splash](../../spells/level-0/acid-splash.md), [Bursting Sinew](../../spells/level-0/bursting-sinew.md), [Poison Spray](../../spells/level-0/poison-spray.md), [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend), [Sacred Flame](../../spells/level-0/sacred-flame.md), [Toll the Dead](../../spells/level-0/toll-the-dead.md), and [Vicious Mockery](../../spells/level-0/vicious-mockery.md).
 
 ## Brief preview
 
-Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
+Enemies succeeding a [saving throw](../../core-rules/saving-throws.md) against a cantrip still take half the damage.

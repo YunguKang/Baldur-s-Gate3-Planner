@@ -16,11 +16,11 @@ uids:
 
 # Eagle Heart
 
-**Eagle Heart** is a passive feature that grants a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian a special version of Rage and another ability.
+**Eagle Heart** is a passive feature that grants a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian a special version of Rage and another ability.
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), you can use [Diving Strike](https://bg3.wiki/wiki/Diving_Strike). Foes also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) against you, and you can use [Dash](https://bg3.wiki/wiki/Dash_(Bonus_Action)) as a bonus action.
+While [Raging](../../conditions/rage-condition.md), you can use [Diving Strike](../actions/diving-strike.md). Foes also have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](opportunity-attack.md) against you, and you can use [Dash](https://bg3.wiki/wiki/Dash_(Bonus_Action)) as a bonus action.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart)
-- [Diving Strike](https://bg3.wiki/wiki/Diving_Strike)
+- [Rage: Eagle Heart](../actions/rage-eagle-heart.md)
+- [Diving Strike](../actions/diving-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)
 
 Used by creatures:
 

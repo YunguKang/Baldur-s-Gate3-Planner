@@ -17,11 +17,11 @@ uids:
 
 # Thought Shield: Psychic Resistance
 
-**Thought Shield: Psychic Resistance** is a passive feature unique to [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One) Warlock subclass that grants [Resistance](https://bg3.wiki/wiki/Resistance) to Psychic damage.
+**Thought Shield: Psychic Resistance** is a passive feature unique to [The Great Old One](../../classes/subclasses/the-great-old-one.md) Warlock subclass that grants [Resistance](../../core-rules/resistances.md) to Psychic damage.
 
 ## Description
 
-An elder being shields your brain. You gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+An elder being shields your brain. You gain [Resistance](../../core-rules/resistances.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -37,8 +37,8 @@ Stats functor context: `OnDamage`
 
 Classes:
 
-- Class level 10: [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+- Class level 10: [The Great Old One](../../classes/subclasses/the-great-old-one.md)
 
 ## Bugs
 
-- The in-game icon is swapped with [Thought Shield: Psychic Reflection](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Reflection).
+- The in-game icon is swapped with [Thought Shield: Psychic Reflection](thought-shield-psychic-reflection.md).

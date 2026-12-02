@@ -20,17 +20,17 @@ properties:
 
 # Lay on Hands
 
-**Lay on Hands** is a class action available to [Paladins](https://bg3.wiki/wiki/Paladin) which allows them to heal creatures or cure them of diseases and poisons. This consumes [Lay on Hands Charges](https://bg3.wiki/wiki/Lay_on_Hands_Charge) and heals an amount equal to 2 × (Paladin level) per charge used. Curing disease and poisons consumes 2 charges.
+**Lay on Hands** is a class action available to [Paladins](../../classes/paladin.md) which allows them to heal creatures or cure them of diseases and poisons. This consumes [Lay on Hands Charges](../other/lay-on-hands-charge.md) and heals an amount equal to 2 × (Paladin level) per charge used. Curing disease and poisons consumes 2 charges.
 
 ## Description
 
-Use your blessed touch to heal a creature or cure it of all [diseases](https://bg3.wiki/wiki/Diseases) and [poisons](https://bg3.wiki/wiki/Poisoned_(status_group)).
+Use your blessed touch to heal a creature or cure it of all [diseases](../../conditions/technical/diseased-status-group.md) and [poisons](../../conditions/technical/poisoned-status-group.md).
 
-No effect on [undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs).
+No effect on [undead](../../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Lay on Hands Charge](https://bg3.wiki/wiki/Lay_on_Hands_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Lay on Hands Charge](../other/lay-on-hands-charge.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -53,8 +53,8 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 1: [Paladin](../../classes/paladin.md)
 
 ## Notes
 
-- Paladins have 3-5 [Lay on Hands Charges](https://bg3.wiki/wiki/Lay_on_Hands_Charge). They start with 3 charges at level 1 and gain a charge at paladin levels 4 and 10. These charges are replenished after a long rest.
+- Paladins have 3-5 [Lay on Hands Charges](../other/lay-on-hands-charge.md). They start with 3 charges at level 1 and gain a charge at paladin levels 4 and 10. These charges are replenished after a long rest.

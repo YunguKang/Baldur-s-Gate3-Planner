@@ -20,9 +20,9 @@ properties:
 
 # Levitate (Illithid Power)
 
-> This article is about the full-illithid power. For the partial-illithid version, see [Fly (Illithid Power)](https://bg3.wiki/wiki/Fly_(Illithid_Power)).
+> This article is about the full-illithid power. For the partial-illithid version, see [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md).
 
-**Levitate** is a movement action and [illithid power](https://bg3.wiki/wiki/Illithid_power) available to [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid) and other [mind flayers](https://bg3.wiki/wiki/Mind_flayer). It allows them to fly to distant location with a small, fixed movement cost.
+**Levitate** is a movement action and [illithid power](../illithid-powers/illithid-powers.md) available to [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid) and other [mind flayers](../../races/mind-flayer.md). It allows them to fly to distant location with a small, fixed movement cost.
 
 ## Description
 
@@ -30,7 +30,7 @@ Float effortlessly to a destination.
 
 ## Properties
 
-- **Cost**: 4 m (13 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: 4 m (13 ft) [Movement Speed](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -51,8 +51,8 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## How to learn
 
-Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid), [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer), [Omeluum](https://bg3.wiki/wiki/Omeluum), [The Emperor](https://bg3.wiki/wiki/The_Emperor), and [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
+Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid), [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer), [Omeluum](../../creatures/omeluum.md), [The Emperor](../../creatures/the-emperor.md), and [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
 
 ## Notes
 
-- Partial-Illithids have the similar ability [Fly](https://bg3.wiki/wiki/Fly_(Illithid_Power)). This upgraded version has a fixed [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) cost that does not scale with distance travelled.
+- Partial-Illithids have the similar ability [Fly](../illithid-powers/fly-illithid-power.md). This upgraded version has a fixed [Movement Speed](../../core-rules/resources.md) cost that does not scale with distance travelled.

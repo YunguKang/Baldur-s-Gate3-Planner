@@ -16,13 +16,13 @@ uids:
 
 # Expertise (passive feature)
 
-> See also: [Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge)
+> See also: [Blessings of Knowledge](blessings-of-knowledge.md)
 
-[Expertise](https://bg3.wiki/wiki/Expertise) is a passive feature that allows a character to **double** their [Proficiency](https://bg3.wiki/wiki/Proficiency) bonus on [Skills](https://bg3.wiki/wiki/Skill).
+[Expertise](../../core-rules/proficiency.md) is a passive feature that allows a character to **double** their [Proficiency](../../core-rules/proficiency.md) bonus on [Skills](../../core-rules/abilities.md).
 
 ## Description
 
-Choose two [Skills](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) in. Your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is doubled for any [Ability Check](https://bg3.wiki/wiki/Ability_Check) you make that uses either Skill.
+Choose two [Skills](../../core-rules/abilities.md) you are [Proficient](../../core-rules/proficiency.md) in. Your [Proficiency Bonus](../../core-rules/proficiency.md) is doubled for any [Ability Check](../../core-rules/abilities.md) you make that uses either Skill.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ UID
 
 Classes:
 
-- Class level 1: [Rogue](https://bg3.wiki/wiki/Rogue)
-- Class level 3: [Bard](https://bg3.wiki/wiki/Bard)
-- Class level 6: [Rogue](https://bg3.wiki/wiki/Rogue)
-- Class level 10: [Bard](https://bg3.wiki/wiki/Bard)
+- Class level 1: [Rogue](../../classes/rogue.md)
+- Class level 3: [Bard](../../classes/bard.md)
+- Class level 6: [Rogue](../../classes/rogue.md)
+- Class level 10: [Bard](../../classes/bard.md)

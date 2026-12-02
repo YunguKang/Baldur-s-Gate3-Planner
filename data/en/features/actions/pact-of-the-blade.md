@@ -21,19 +21,19 @@ properties:
 
 # Pact of the Blade
 
-> This article is about the action to summon a new pact weapon. For the action to bind an existing weapon, see [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon). For the Pact Boon, see [Pact of the Blade (passive feature)](https://bg3.wiki/wiki/Pact_of_the_Blade_(passive_feature)).
+> This article is about the action to summon a new pact weapon. For the action to bind an existing weapon, see [Bind Pact Weapon](bind-pact-weapon.md). For the Pact Boon, see [Pact of the Blade (passive feature)](../passive/pact-of-the-blade-passive-feature.md).
 
-**Pact of the Blade** is a class action available to [Warlocks](https://bg3.wiki/wiki/Warlock) that choose [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade_(passive_feature)) at level 3. It allows the warlock to conjure a magical weapon of a chosen type. Alternative, warlocks may bind an existing weapon with [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon).
+**Pact of the Blade** is a class action available to [Warlocks](../../classes/warlock.md) that choose [Pact of the Blade](../passive/pact-of-the-blade-passive-feature.md) at level 3. It allows the warlock to conjure a magical weapon of a chosen type. Alternative, warlocks may bind an existing weapon with [Bind Pact Weapon](bind-pact-weapon.md).
 
 ## Description
 
-Summon a weapon to your hand. It uses the wielder's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers), and its damage is magical.
+Summon a weapon to your hand. It uses the wielder's [Charisma modifier](../../core-rules/abilities.md), and its damage is magical.
 
-You are [Proficient](https://bg3.wiki/wiki/Proficient) with the weapon. You can only have one at a time. The weapon disappears if you are more than 1.5 m (5 ft) away from it for more than 10 rounds.
+You are [Proficient](../../core-rules/proficiency.md) with the weapon. You can only have one at a time. The weapon disappears if you are more than 1.5 m (5 ft) away from it for more than 10 rounds.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - Recharge: Per combat
@@ -64,9 +64,9 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 3: [Warlock](../../classes/warlock.md)
 
 ## Notes
 
-- The [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) of the summoned Pact Weapon still uses [Strength](https://bg3.wiki/wiki/Strength) or [Dexterity](https://bg3.wiki/wiki/Dexterity) instead of [Charisma](https://bg3.wiki/wiki/Charisma).
-- The last three variants, [Flail](https://bg3.wiki/wiki/Pact_of_the_Blade:_Flail), [Maul](https://bg3.wiki/wiki/Pact_of_the_Blade:_Maul), and [Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle), are exclusive to [Hexblades](https://bg3.wiki/wiki/Hexblade) who choose Pact of the Blade. Other warlock subclasses will not have access to them.
+- The [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) of the summoned Pact Weapon still uses [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md) instead of [Charisma](../../core-rules/abilities/charisma.md).
+- The last three variants, [Flail](https://bg3.wiki/wiki/Pact_of_the_Blade:_Flail), [Maul](https://bg3.wiki/wiki/Pact_of_the_Blade:_Maul), and [Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle), are exclusive to [Hexblades](../../classes/subclasses/the-hexblade.md) who choose Pact of the Blade. Other warlock subclasses will not have access to them.

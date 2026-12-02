@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +1 bonus to your [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and also increase your [Jump](https://bg3.wiki/wiki/Jump) distance by 1.5 m (5 ft).
+You gain a +1 bonus to your [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and also increase your [Jump](../actions/jump.md) distance by 1.5 m (5 ft).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth)
+- [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](../../core-rules/armour-class.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the weapons:
 
-- [Gleamdance Dagger](https://bg3.wiki/wiki/Gleamdance_Dagger)
+- [Gleamdance Dagger](../../equipment/weapons/gleamdance-dagger.md)
 
 Used by creatures:
 
-- [Farlin](https://bg3.wiki/wiki/Farlin)
+- [Farlin](../../creatures/farlin.md)

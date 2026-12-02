@@ -15,11 +15,11 @@ uids:
 
 # Shield Master
 
-**Shield Master** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants a bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while wielding a [Shield](https://bg3.wiki/wiki/Shields).
+**Shield Master** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants a bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) while wielding a [Shield](../../equipment/other/shields-equipment.md).
 
 ## Description
 
-While you are wearing a shield, you have a +2 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+While you are wearing a shield, you have a +2 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -31,4 +31,4 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Shield Master (feat)](https://bg3.wiki/wiki/Shield_Master_(feat))
+Granted by the feats: [Shield Master (feat)](../../feats/feats.md)

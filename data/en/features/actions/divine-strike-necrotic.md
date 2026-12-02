@@ -28,33 +28,33 @@ properties:
 
 # Divine Strike: Necrotic
 
-> This article is about the Death Domain versions of actions. For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the Death Domain versions of actions. For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Necrotic** is a [Death Domain](https://bg3.wiki/wiki/Death_Domain) cleric weapon action and reaction that deals extra necrotic damage upon a weapon strike (either melee or ranged).
+**Divine Strike: Necrotic** is a [Death Domain](../../classes/subclasses/death-domain.md) cleric weapon action and reaction that deals extra necrotic damage upon a weapon strike (either melee or ranged).
 
 ## Description
 
-Once per turn deal 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) in addition to your weapon's damage when you make a melee attack.
+Once per turn deal 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) in addition to your weapon's damage when you make a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
 ## Variants
 
-- [Divine Strike: Necrotic (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Melee))
-- [Divine Strike: Necrotic (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Ranged))
+- [Divine Strike: Necrotic (Melee)](divine-strike-necrotic-melee.md)
+- [Divine Strike: Necrotic (Ranged)](divine-strike-necrotic-ranged.md)
 
 ## Reaction: Divine Strike: Necrotic
 
 Divine Strike: Necrotic
 
-Deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+Deal an additional 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 - Recharge: Per turn
 - Ask
@@ -64,7 +64,7 @@ Deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
 
 [Divine Strike on Critical: Necrotic](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Necrotic)
 
-Deal an additional 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+Deal an additional 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 - Recharge: Per turn
 - Ask
@@ -74,9 +74,9 @@ Deal an additional 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
 
 Classes:
 
-- Class level 8: [Death Domain](https://bg3.wiki/wiki/Death_Domain)
+- Class level 8: [Death Domain](../../classes/subclasses/death-domain.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.

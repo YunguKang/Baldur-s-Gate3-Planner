@@ -17,11 +17,11 @@ uids:
 
 # Aberration Hunter
 
-**Aberration Hunter** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) that grants [advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) using [Intelligence](https://bg3.wiki/wiki/Intelligence).
+**Aberration Hunter** is a [passive feature](../../core-rules/passive-feature.md) that grants [advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) using [Intelligence](../../core-rules/abilities/intelligence.md).
 
 ## Description
 
-A [githyanki](https://bg3.wiki/wiki/Githyanki) wearing this amulet has [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). [Aberrations](https://bg3.wiki/wiki/Aberration) also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them.*[See: Bugs]*
+A [githyanki](../../races/githyanki.md) wearing this amulet has [Advantage](../../core-rules/advantage.md) on Intelligence [Saving Throws](../../core-rules/saving-throws.md). [Aberrations](../../races/aberration.md) also have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against them.*[See: Bugs]*
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Boost context: `OnCreate`
 
 Granted by the equipment:
 
-- [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet)
+- [Aberration Hunters' Amulet](../../equipment/amulets/aberration-hunters-amulet.md)
 
 Used by creatures:
 
@@ -43,7 +43,7 @@ Used by creatures:
 
 ## Notes
 
-- Aberration Hunter also activates if equipped by a non-Githyanki character using [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) or a similar effect to appear as a Githyanki.
+- Aberration Hunter also activates if equipped by a non-Githyanki character using [Disguise Self](../../spells/level-1/disguise-self.md) or a similar effect to appear as a Githyanki.
 
 ## Bugs
 

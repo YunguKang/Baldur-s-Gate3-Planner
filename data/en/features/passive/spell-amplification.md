@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain an additional [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+You gain an additional [Level 2 Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Stats functor context: `OnAttack`, `OnCast`
 
 Granted by the equipment:
 
-- [Spell Savant Amulet](https://bg3.wiki/wiki/Spell_Savant_Amulet)
+- [Spell Savant Amulet](../../equipment/amulets/spell-savant-amulet.md)
 
 ## Bugs
 

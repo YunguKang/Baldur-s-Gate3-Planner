@@ -16,13 +16,13 @@ uids:
 
 # Aspect of the Beast: Elk
 
-**Aspect of the Beast: Elk** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with the agility of an elk.
+**Aspect of the Beast: Elk** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with the agility of an elk.
 
 ## Description
 
 The Aspect of the Elk grants you astounding swiftness.
 
-You can use [Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk), giving yourself and nearby allies extra [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+You can use [Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk), giving yourself and nearby allies extra [Movement Speed](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -40,4 +40,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +1 bonus to Melee Unarmed [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and damage.
+You gain a +1 bonus to Melee Unarmed [Attack Rolls](../../core-rules/attacks.md) and damage.
 
 ## Technical details
 
@@ -32,21 +32,21 @@ UID
 
 Granted by the weapons:
 
-- [Corellon's Grace](https://bg3.wiki/wiki/Corellon%27s_Grace)
+- [Corellon's Grace](../../equipment/weapons/corellons-grace.md)
 
 ## Notes
 
-- Unarmed attack bonuses granted by Natural Pugilist can improve [monk](https://bg3.wiki/wiki/Monk) unarmed attack actions:
-  - [Deflect Missiles: Redirect](https://bg3.wiki/wiki/Deflect_Missiles:_Redirect)
-  - [Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake)
-  - [Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows)
-  - [Flurry of Blows: Push](https://bg3.wiki/wiki/Flurry_of_Blows:_Push)
-  - [Flurry of Blows: Stagger](https://bg3.wiki/wiki/Flurry_of_Blows:_Stagger)
-  - [Flurry of Blows: Topple](https://bg3.wiki/wiki/Flurry_of_Blows:_Topple)
-  - [Ki Resonation: Punch](https://bg3.wiki/wiki/Ki_Resonation:_Punch)
-  - [Ki Resonation: Punch (Bonus Action)](https://bg3.wiki/wiki/Ki_Resonation:_Punch_(Bonus_Action))
-  - [Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike)
-  - [Sobering Realisation](https://bg3.wiki/wiki/Sobering_Realisation)
-  - [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed))
+- Unarmed attack bonuses granted by Natural Pugilist can improve [monk](../../classes/monk.md) unarmed attack actions:
+  - [Deflect Missiles: Redirect](../actions/deflect-missiles-redirect.md)
+  - [Fangs of the Fire Snake](../actions/fangs-of-the-fire-snake.md)
+  - [Flurry of Blows](../actions/flurry-of-blows.md)
+  - [Flurry of Blows: Push](../actions/flurry-of-blows-push.md)
+  - [Flurry of Blows: Stagger](../actions/flurry-of-blows-stagger.md)
+  - [Flurry of Blows: Topple](../actions/flurry-of-blows-topple.md)
+  - [Ki Resonation: Punch](../actions/ki-resonation-punch.md)
+  - [Ki Resonation: Punch (Bonus Action)](../actions/ki-resonation-punch-bonus-action.md)
+  - [Intoxicating Strike](../actions/intoxicating-strike.md)
+  - [Sobering Realisation](../actions/sobering-realisation.md)
+  - [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md)
   - [Unarmed Strike (Monk)](https://bg3.wiki/wiki/Unarmed_Strike_(Monk))
-- Natural Pugilist grants only the +1 bonus to attack roll for both [Primal Stampede](https://bg3.wiki/wiki/Primal_Stampede) and [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon).
+- Natural Pugilist grants only the +1 bonus to attack roll for both [Primal Stampede](../actions/primal-stampede.md) and [Improvised Melee Weapon](../actions/improvised-melee-weapon.md).

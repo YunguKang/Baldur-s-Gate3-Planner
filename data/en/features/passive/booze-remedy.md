@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While wearing this amulet, regain 2d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn while [Drunk](https://bg3.wiki/wiki/Alcohol_(condition)). Additionally, increase the duration of your inebriation by 5 rounds.
+While wearing this amulet, regain 2d4 [Hit Points](../../core-rules/hit-points.md) per turn while [Drunk](../../conditions/alcohol-condition.md). Additionally, increase the duration of your inebriation by 5 rounds.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ Stats functor context: `OnStatusApplied`
 
 Granted by the equipment:
 
-- [Amulet of the Drunkard](https://bg3.wiki/wiki/Amulet_of_the_Drunkard)
+- [Amulet of the Drunkard](../../equipment/amulets/amulet-of-the-drunkard.md)
 
 ## Notes
 
 - The initial tick of healing applies immediately, in or out of combat; healing over time only applies in combat.
-- Booze Remedy also works with the unique [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) version of [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)). With the duration increase from [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple) and this passive, a single alcohol consumable lasts for 10 rounds.
+- Booze Remedy also works with the unique [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) version of [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)). With the duration increase from [Cheeky Tipple](cheeky-tipple.md) and this passive, a single alcohol consumable lasts for 10 rounds.

@@ -24,7 +24,7 @@ properties:
 
 # Dancing Lights (Deep Rothé)
 
-**Dancing Lights** is a class action available to [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) which creates magical orbs of light that brighten an area. This version differs from the regular version of Dancing Lights in that it uses a bonus action instead.
+**Dancing Lights** is a class action available to [Deep Rothé](../../creatures/deep-rothe.md) which creates magical orbs of light that brighten an area. This version differs from the regular version of Dancing Lights in that it uses a bonus action instead.
 
 ## Description
 
@@ -32,12 +32,12 @@ Illuminate a 9 m (30 ft) radius.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 9 m (30 ft) Radius
   - Creates Area: Dancing Lights
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -59,8 +59,8 @@ Duration: 10 turns
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned)
+**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
-Used by creatures: [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9)
+Used by creatures: [Deep Rothé](../../creatures/deep-rothe.md)

@@ -23,7 +23,7 @@ properties:
 
 > This article is about the action learned by Circle of the Spores druids. For the similar action used by Spaw, see [Animating Spores](https://bg3.wiki/wiki/Animating_Spores). For the reaction that triggers automatically, see [Fungal Infestation (reaction)](https://bg3.wiki/wiki/Fungal_Infestation_(reaction)).
 
-**Fungal Infestation** is a action gained by [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) druids at level 6 that allows them to raise a [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie) from a nearby corpse using a resource exclusive to this action.
+**Fungal Infestation** is a action gained by [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druids at level 6 that allows them to raise a [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie) from a nearby corpse using a resource exclusive to this action.
 
 ## Description
 
@@ -33,7 +33,7 @@ Target must be a beast or humanoid corpse.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction) + [Fungal Infestation Charge](https://bg3.wiki/wiki/Fungal_Infestation_Charge)
+- **Cost**: [Reaction](../../core-rules/resources.md) + [Fungal Infestation Charge](../other/fungal-infestation-charge.md)
 - **Details**: Range: 3 m (10 ft)
 
 ## Technical details
@@ -48,9 +48,9 @@ Spell flags
 
 ## Creature: Fungal Zombie
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **6** (-2) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **6** (-2) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **6** (-2) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **6** (-2) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 9 | 9 | 9 |
 | Armour Class | Armour Class | Armour Class | 8 | 8 | 8 |
 
@@ -60,13 +60,13 @@ Spell flags
 
 Classes:
 
-- Class level 6: [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores)
+- Class level 6: [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md)
 
 ## Notes
 
-- [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) druids get 4 [Fungal Infestation Charges](https://bg3.wiki/wiki/Fungal_Infestation_Charge) at class level 6. These recharge on a long rest.
+- [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druids get 4 [Fungal Infestation Charges](../other/fungal-infestation-charge.md) at class level 6. These recharge on a long rest.
 - As of Patch 8, corpses can be reused for Fungal Infestation.
 
 ## Bugs
 
-- Fungal Infestation can create infinite zombies at the end of [Act Two](https://bg3.wiki/wiki/Act_Two) using the recovery station before the boss fight to regain charges paired with being able to raise an [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer) even after their corpse has been used.
+- Fungal Infestation can create infinite zombies at the end of [Act Two](../../quests/acts/act-two.md) using the recovery station before the boss fight to regain charges paired with being able to raise an [Intellect Devourer](../../creatures/intellect-devourer.md) even after their corpse has been used.

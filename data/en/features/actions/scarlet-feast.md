@@ -20,16 +20,16 @@ properties:
 
 # Scarlet Feast
 
-**Scarlet Feast** is a special class action available to the wielder of [Rhapsody](https://bg3.wiki/wiki/Rhapsody). After killing three creatures, the wielder can expend all three [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3)) charges to cast one of three actions which can heal the wielder, guarantee a [critical hit](https://bg3.wiki/wiki/Critical_hit), or impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on a target's [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+**Scarlet Feast** is a special class action available to the wielder of [Rhapsody](../../equipment/weapons/rhapsody.md). After killing three creatures, the wielder can expend all three [Scarlet Remittance](../../conditions/scarlet-remittance-plus-3.md) charges to cast one of three actions which can heal the wielder, guarantee a [critical hit](../../core-rules/critical-hit.md), or impose [Disadvantage](../../core-rules/advantage.md) on a target's [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
-If you have a +3 bonus from [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3)), consume it to empower yourself in combat.
+If you have a +3 bonus from [Scarlet Remittance](../../conditions/scarlet-remittance-plus-3.md), consume it to empower yourself in combat.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -44,14 +44,14 @@ Spell flags
 ## Variants
 
 - [Scarlet Regeneration](https://bg3.wiki/wiki/Scarlet_Regeneration)
-- [Scarlet Saturation](https://bg3.wiki/wiki/Scarlet_Saturation)
+- [Scarlet Saturation](scarlet-saturation.md)
 - [Scarlet Stupor](https://bg3.wiki/wiki/Scarlet_Stupor)
 
 ## How to learn
 
 Granted by items:
 
-- [Rhapsody](https://bg3.wiki/wiki/Rhapsody)
+- [Rhapsody](../../equipment/weapons/rhapsody.md)
 
 ## Bugs
 

@@ -24,20 +24,20 @@ properties:
 
 > See also: [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation))
 
-> Not to be confused with [Ride the Winds](https://bg3.wiki/wiki/Ride_the_Winds)
+> Not to be confused with [Ride the Winds](../../spells/level-3/ride-the-winds.md)
 
-**Ride the Wind** is a class action that allows a monk following the [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) to fly.
+**Ride the Wind** is a class action that allows a monk following the [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) to fly.
 
 ## Description
 
-Gain the ability to [Fly](https://bg3.wiki/wiki/Fly_(class_action)).
+Gain the ability to [Fly](fly-class-action.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 4 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 4 [Ki Points](../other/ki-point.md)
 - **Details**
   - Range: Self
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -51,19 +51,19 @@ Spell flags
 
 ## Grants:
 
-- [Fly (class action)](https://bg3.wiki/wiki/Fly_(class_action))
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Fly (class action)](fly-class-action.md)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## Condition: Flight
 
 **[Flight](https://bg3.wiki/wiki/Flight)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 11: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)

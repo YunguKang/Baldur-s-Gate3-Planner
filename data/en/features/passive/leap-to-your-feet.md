@@ -17,11 +17,11 @@ uids:
 
 # Leap to Your Feet
 
-**Leap to Your Feet** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk passive feature that helps them get up quicker from being prone.
+**Leap to Your Feet** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk passive feature that helps them get up quicker from being prone.
 
 ## Description
 
-When you are [Prone](https://bg3.wiki/wiki/Prone), standing up uses only 1.5 m (5 ft) of your [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) speed.
+When you are [Prone](../../conditions/prone.md), standing up uses only 1.5 m (5 ft) of your [Movement Speed](../../core-rules/resources.md) speed.
 
 ## Technical details
 
@@ -35,8 +35,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 6: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)
 
 ## Notes
 
-- A creature that possesses this passive and starts its turn with less than 3 m (10 ft) of movement speed consumes more of its movement speed to stand up from [Prone](https://bg3.wiki/wiki/Prone) than it would have if it did not have the passive.
+- A creature that possesses this passive and starts its turn with less than 3 m (10 ft) of movement speed consumes more of its movement speed to stand up from [Prone](../../conditions/prone.md) than it would have if it did not have the passive.

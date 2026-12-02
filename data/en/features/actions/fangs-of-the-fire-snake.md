@@ -27,18 +27,18 @@ properties:
 
 # Fangs of the Fire Snake
 
-**Fangs of the Fire Snake** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to hit an enemy with an unarmed strike from range, dealing bonus 1d10 [Fire](https://bg3.wiki/wiki/Fire) damage and buffing subsequent attacks with 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+**Fangs of the Fire Snake** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to hit an enemy with an unarmed strike from range, dealing bonus 1d10 [Fire](../../core-rules/damage-types/fire.md) damage and buffing subsequent attacks with 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Description
 
-Hit foes from afar. Your next melee attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hit foes from afar. Your next melee attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 1~10 + modifiers**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 1d10 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage: 1~10 + modifiers**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 1d10 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 6 m (20 ft)
 
 ## Technical details
@@ -57,18 +57,18 @@ Spell flags
 
 Duration: 1 turn
 
-- Affected entity's fists are flickering with flame. Its melee attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Affected entity's fists are flickering with flame. Its melee attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 3: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)
 
 ## Notes
 
-- This action counts as an unarmed attack, meaning that it benefits from everything that applies to unarmed strikes, most notably [Extra Attack](https://bg3.wiki/wiki/Extra_Attack). This is not true of any other Way of the Four Elements spell.
+- This action counts as an unarmed attack, meaning that it benefits from everything that applies to unarmed strikes, most notably [Extra Attack](../passive/extra-attack.md). This is not true of any other Way of the Four Elements spell.
 
 ## Bugs
 
-- Despite the description, ranged weapon attacks are also increased in damage for the duration but not any spells which are also melee attacks, such as [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm).
+- Despite the description, ranged weapon attacks are also increased in damage for the duration but not any spells which are also melee attacks, such as [Touch of the Storm](touch-of-the-storm.md).

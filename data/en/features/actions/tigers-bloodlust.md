@@ -26,20 +26,20 @@ properties:
 
 # Tiger's Bloodlust
 
-**Tiger's Bloodlust** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) [Barbarian](https://bg3.wiki/wiki/Barbarian) weapon action only available while using [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart), allowing you to attack multiple nearby enemies at once.
+**Tiger's Bloodlust** is a [Wildheart](../../classes/subclasses/wildheart.md) [Barbarian](../../classes/barbarian.md) weapon action only available while using [Rage: Tiger Heart](rage-tiger-heart.md), allowing you to attack multiple nearby enemies at once.
 
 ## Description
 
-Lash out to attack up to 3 enemies at once. They each take half the damage your weapon usually deals and start to [Bleed](https://bg3.wiki/wiki/Bleeding).
+Lash out to attack up to 3 enemies at once. They each take half the damage your weapon usually deals and start to [Bleed](../../conditions/bleeding.md).
 
 Must be Enraged.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: 1/2 Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - AoE: 2 m (7 ft) Cone
   - Targets: Up to 3 non-allied creatures in the cone
 
@@ -55,18 +55,18 @@ Spell flags
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)
 
 Granted by conditions:
 
@@ -75,7 +75,7 @@ Granted by conditions:
 ## Notes
 
 - The bleeding condition has no saving throw, and applies as long as the attack hits.
-- Like the normal [Cleave](https://bg3.wiki/wiki/Cleave), many damage bonuses applied to the attack are not halved along with the weapon damage. Most notably, this includes damage from [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In) and Rage.
+- Like the normal [Cleave](cleave.md), many damage bonuses applied to the attack are not halved along with the weapon damage. Most notably, this includes damage from [Great Weapon Master: All In](../passive/great-weapon-master-all-in.md) and Rage.
 
 ## Bugs
 

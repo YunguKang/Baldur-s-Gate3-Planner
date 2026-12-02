@@ -22,7 +22,7 @@ properties:
 
 ## Description
 
-Once per turn, the blow possibly knocks a foe back 2 m (7 ft) and [Stuns](https://bg3.wiki/wiki/Stunned) them. This has no effect on dragons or Huge creatures.
+Once per turn, the blow possibly knocks a foe back 2 m (7 ft) and [Stuns](../../conditions/stunned.md) them. This has no effect on dragons or Huge creatures.
 
 ## Properties
 
@@ -42,24 +42,24 @@ Stats functor context: `OnAttack`
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](../actions/unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Staff of the Ram](https://bg3.wiki/wiki/Staff_of_the_Ram)
+- [Staff of the Ram](../../equipment/weapons/staff-of-the-ram.md)
 
 ## Notes
 
-- Staff of the Ram does not actually require a hit to trigger, and displays a saving throw roll in the combat log after every attack (and many actions) made by the wielder of this weapon. Casting [Shillelagh](https://bg3.wiki/wiki/Shillelagh) while wielding it causes the effect to target the wielder, but it does nothing on a failed save.
+- Staff of the Ram does not actually require a hit to trigger, and displays a saving throw roll in the combat log after every attack (and many actions) made by the wielder of this weapon. Casting [Shillelagh](../../spells/level-0/shillelagh.md) while wielding it causes the effect to target the wielder, but it does nothing on a failed save.

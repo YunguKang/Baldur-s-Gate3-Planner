@@ -22,7 +22,7 @@ properties:
 
 # Third Eye: Darkvision
 
-**Third Eye: Darkvision** is a [Divination School](https://bg3.wiki/wiki/Divination_School) wizard class action that gives you the ability to see in the darkness all the way up to 24 m (80 ft) (akin to [Superior Darkvision](https://bg3.wiki/wiki/Superior_Darkvision)) until the next day.
+**Third Eye: Darkvision** is a [Divination School](../../classes/subclasses/divination-school.md) wizard class action that gives you the ability to see in the darkness all the way up to 24 m (80 ft) (akin to [Superior Darkvision](../passive/superior-darkvision.md)) until the next day.
 
 ## Description
 
@@ -30,11 +30,11 @@ You gain the ability to see in the dark out to a range of 24 m (80 ft)
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -46,7 +46,7 @@ UID
 
 **[Darkvision](https://bg3.wiki/wiki/Darkvision_(Third_Eye))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Can see in the dark out to the range of 24 m (80 ft).
 
@@ -54,4 +54,4 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 10: [Divination School](https://bg3.wiki/wiki/Divination_School)
+- Class level 10: [Divination School](../../classes/subclasses/divination-school.md)

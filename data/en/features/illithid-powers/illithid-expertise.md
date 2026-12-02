@@ -36,9 +36,9 @@ Boost context: `OnCreate`, `OnEquip`
 
 Other ways to learn:
 
-- After becoming a [Partial-Illithid](https://bg3.wiki/wiki/Partial-Illithid), unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining one of the following:
-  - [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms)
-  - [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche)
+- After becoming a [Partial-Illithid](https://bg3.wiki/wiki/Partial-Illithid), unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining one of the following:
+  - [Luck of the Far Realms](luck-of-the-far-realms.md)
+  - [Fracture Psyche](fracture-psyche.md)
 
 ## Notes
 

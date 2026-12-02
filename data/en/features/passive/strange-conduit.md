@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When [Concentrating](https://bg3.wiki/wiki/Concentration) on a spell, the wearer's weapon attacks deal an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+When [Concentrating](../../core-rules/concentration.md) on a spell, the wearer's weapon attacks deal an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Boost context: `OnCreate`
 
 Granted by the equipment:
 
-- [Strange Conduit Ring](https://bg3.wiki/wiki/Strange_Conduit_Ring)
+- [Strange Conduit Ring](../../equipment/rings/strange-conduit-ring.md)
 
 ## Notes
 
-- The 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage from Strange Conduit applies to all weapon attacks: [melee](https://bg3.wiki/wiki/Main_Hand_Attack), [ranged](https://bg3.wiki/wiki/Ranged_Attack) and [Thrown](https://bg3.wiki/wiki/Thrown), but not [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike).
+- The 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage from Strange Conduit applies to all weapon attacks: [melee](../actions/main-hand-attack.md), [ranged](../actions/ranged-attack.md) and [Thrown](../../equipment/weapon-properties/thrown.md), but not [Unarmed Strike](../actions/unarmed-strike.md).

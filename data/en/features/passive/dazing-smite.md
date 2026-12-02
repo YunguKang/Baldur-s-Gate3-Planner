@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-On a hit infused with one of your [Smites](https://bg3.wiki/wiki/Divine_Smite), the target must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed).
+On a hit infused with one of your [Smites](../actions/divine-smite.md), the target must succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Dazed](../../conditions/dazed.md).
 
 ## Technical details
 
@@ -33,20 +33,20 @@ Stats functor context: `OnDamage`, `OnStatusApply`
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](../actions/help.md) this creature.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Blackguard's Sword](https://bg3.wiki/wiki/Blackguard%27s_Sword)
+- [Blackguard's Sword](../../equipment/weapons/blackguards-sword.md)
 
 Used by creatures:
 
@@ -61,7 +61,7 @@ Used by creatures:
 
 - Dazing Smite will not activate when used with the following smites:
   - [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) when cast at level 6
-  - [Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite) when cast at level 4, 5, and 6
+  - [Blinding Smite](../../spells/level-3/blinding-smite.md) when cast at level 4, 5, and 6
   - [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged)) when cast at level 4, 5, and 6
-  - [Divine Smite (reaction)](https://bg3.wiki/wiki/Divine_Smite_(reaction)) when cast as an interrupt to a non-smite attack (including the smites mentioned in this list)
-  - [Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite) when cast at level 5 and 6
+  - [Divine Smite (reaction)](../actions/divine-smite-reaction.md) when cast as an interrupt to a non-smite attack (including the smites mentioned in this list)
+  - [Staggering Smite](../../spells/level-4/staggering-smite.md) when cast at level 5 and 6

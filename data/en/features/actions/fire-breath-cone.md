@@ -27,9 +27,9 @@ properties:
 
 # Fire Breath (Cone)
 
-> This article is about the fire breath weapon used by Red and Gold Dragonborn. For the version used by Brass Dragonborn, see [Fire Breath (Line)](https://bg3.wiki/wiki/Fire_Breath_(Line)). For other uses, see [Fire Breath (disambiguation)](https://bg3.wiki/wiki/Fire_Breath_(disambiguation)).
+> This article is about the fire breath weapon used by Red and Gold Dragonborn. For the version used by Brass Dragonborn, see [Fire Breath (Line)](fire-breath-line.md). For other uses, see [Fire Breath (disambiguation)](https://bg3.wiki/wiki/Fire_Breath_(disambiguation)).
 
-**Fire Breath** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) racial [breath weapon](https://bg3.wiki/wiki/Breath_weapon). This action allows them to breathe a cone of damaging flame in a target direction.
+**Fire Breath** is a [dragonborn](../../races/dragonborn.md) racial [breath weapon](../../unsorted/breath-weapon.md). This action allows them to breathe a cone of damaging flame in a target direction.
 
 ## Description
 
@@ -37,18 +37,18 @@ Spew forth a cone of fire.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8 + [Constitution](https://bg3.wiki/wiki/Constitution) modifier + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8 + [Constitution](../../core-rules/abilities/constitution.md) modifier + [proficiency bonus](../../core-rules/proficiency.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 6, the damage increases to 3d6 [Fire](https://bg3.wiki/wiki/Fire).
-- At character level 11, the damage increases to 4d6 [Fire](https://bg3.wiki/wiki/Fire).
+- At [character level](../../core-rules/character-level.md) 6, the damage increases to 3d6 [Fire](../../core-rules/damage-types/fire.md).
+- At character level 11, the damage increases to 4d6 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Technical details
 
@@ -70,4 +70,4 @@ Races:
 
 ## Notes
 
-- Breath weapons use [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) calculated using [Constitution](https://bg3.wiki/wiki/Constitution). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC).
+- Breath weapons use [spell save DC](../../core-rules/dice-rolls.md) calculated using [Constitution](../../core-rules/abilities/constitution.md). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](../../lists/list-of-sources-that-affect-spell-save-dc.md).

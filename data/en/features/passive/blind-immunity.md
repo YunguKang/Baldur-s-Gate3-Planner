@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-The wearer cannot be [Blinded](https://bg3.wiki/wiki/Blinded).
+The wearer cannot be [Blinded](../../conditions/blinded.md).
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 Granted by the weapons:
 
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+- [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md)
 
 Granted by the equipment:
 
-- [Eversight Ring](https://bg3.wiki/wiki/Eversight_Ring)
+- [Eversight Ring](../../equipment/rings/eversight-ring.md)
 
 ## Notes
 
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet) and [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet) provide similar immunity to blindness; however, only the latter allows the wearer to see through [magical darkness](https://bg3.wiki/wiki/Darkness_(cloud)).
+- [Helldusk Helmet](../../equipment/headwear/helldusk-helmet.md) and [Steelwatcher Helmet](../../equipment/headwear/steelwatcher-helmet.md) provide similar immunity to blindness; however, only the latter allows the wearer to see through [magical darkness](../../core-rules/surfaces/darkness-cloud.md).
 
 ## Bugs
 

@@ -16,11 +16,11 @@ uids:
 
 # Beguiling Influence
 
-**Beguiling Influence** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You gain the ability to invoke your patron's charm improve your Deception and Persuasion.
+**Beguiling Influence** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You gain the ability to invoke your patron's charm improve your Deception and Persuasion.
 
 ## Description
 
-You invoke your patron's bewitching charm. You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Deception](https://bg3.wiki/wiki/Deception) and [Persuasion](https://bg3.wiki/wiki/Persuasion).
+You invoke your patron's bewitching charm. You gain [Proficiency](../../core-rules/proficiency.md) in [Deception](../../core-rules/skills/deception.md) and [Persuasion](../../core-rules/skills/persuasion.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)

@@ -17,7 +17,7 @@ uids:
 
 # Pact of the Chain
 
-**Pact of the Chain** is a [Pact Boon](https://bg3.wiki/wiki/Pact_Boon) from the [Warlock](https://bg3.wiki/wiki/Warlock) class.
+**Pact of the Chain** is a [Pact Boon](../other/pact-boon.md) from the [Warlock](../../classes/warlock.md) class.
 
 ## Description
 
@@ -25,7 +25,7 @@ Gain the service of a familiar, a fey spirit that takes a form of your choosing.
 
 ## At higher levels
 
-At level 5, Warlocks gain [Deepened Pact](https://bg3.wiki/wiki/Deepened_Pact) which grants an [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) to your familiars.
+At level 5, Warlocks gain [Deepened Pact](deepened-pact.md) which grants an [Extra Attack](extra-attack.md) to your familiars.
 
 ## Technical details
 
@@ -37,12 +37,12 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
-- [Find Familiar: Imp](https://bg3.wiki/wiki/Find_Familiar:_Imp)
-- [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit)
+- [Find Familiar](../../spells/level-1/find-familiar.md)
+- [Find Familiar: Imp](../../spells/level-1/find-familiar-imp.md)
+- [Find Familiar: Quasit](../../spells/level-1/find-familiar-quasit.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 3: [Warlock](../../classes/warlock.md)

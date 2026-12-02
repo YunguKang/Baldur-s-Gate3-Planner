@@ -15,9 +15,9 @@ uids:
 
 # Monk's Madness (-1)
 
-> See also: [Monk's Madness (-2)](https://bg3.wiki/wiki/Monk%27s_Madness_(-2))
+> See also: [Monk's Madness (-2)](monks-madness-2.md)
 
-*Monk's Madness* is a passive feature that applies a permanent reduction to the character's [Wisdom](https://bg3.wiki/wiki/Wisdom) ability score for failing to resist the monk spirit's curse.
+*Monk's Madness* is a passive feature that applies a permanent reduction to the character's [Wisdom](../../core-rules/abilities/wisdom.md) ability score for failing to resist the monk spirit's curse.
 
 ## Description
 
@@ -35,9 +35,9 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- Fail to resist the Wisdom or Constitution saving throw at least once during the quest [Help the Spirit of the Amulet](https://bg3.wiki/wiki/Help_the_Spirit_of_the_Amulet).
+- Fail to resist the Wisdom or Constitution saving throw at least once during the quest [Help the Spirit of the Amulet](../../quests/help-the-spirit-of-the-amulet.md).
 
 ## Notes
 
 - There is no way to remove this passive once granted.
-- Failing to resist the curse a second time replaces this passive with [Monk's Madness](https://bg3.wiki/wiki/Monk%27s_Madness_(-2)), the version that subtracts 2 from the Wisdom ability score.
+- Failing to resist the curse a second time replaces this passive with [Monk's Madness](monks-madness-2.md), the version that subtracts 2 from the Wisdom ability score.

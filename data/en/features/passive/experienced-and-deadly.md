@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer deals additional damage equal to their [Wisdom](https://bg3.wiki/wiki/Wisdom) Modifier with unarmed strikes.
+The wearer deals additional damage equal to their [Wisdom](../../core-rules/abilities/wisdom.md) Modifier with unarmed strikes.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Boots of Uninhibited Kushigo](https://bg3.wiki/wiki/Boots_of_Uninhibited_Kushigo)
+- [Boots of Uninhibited Kushigo](../../equipment/footwear/boots-of-uninhibited-kushigo.md)
 
 Used by creatures:
 
-- [Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c)
+- [Lir'i'c](../../creatures/liric.md)

@@ -19,15 +19,15 @@ properties:
 
 # Dread Ambusher: Hide
 
-**Dread Ambusher: Hide** is a [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) Ranger bonus action. This ability allows Gloom Stalkers to use their [bonus action](https://bg3.wiki/wiki/Bonus_action) to [Hide](https://bg3.wiki/wiki/Hiding) from view.
+**Dread Ambusher: Hide** is a [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) Ranger bonus action. This ability allows Gloom Stalkers to use their [bonus action](../../core-rules/resources.md) to [Hide](../../conditions/hiding.md) from view.
 
 ## Description
 
-Hide from enemies by succeeding at [Stealth checks](https://bg3.wiki/wiki/Stealth). Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location.
+Hide from enemies by succeeding at [Stealth checks](../../core-rules/skills/stealth.md). Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -42,23 +42,23 @@ AllowMoveAndCast, CombatLogSetSingleLineRoll, ImmediateCast, [Invisible](https:/
 
 ## Condition: Hiding
 
-**[Hiding](https://bg3.wiki/wiki/Hiding)**
+**[Hiding](../../conditions/hiding.md)**
 
 - Affected entity is invisible to enemies until it crosses their cone of sight.
-- The entity has [Advantage](https://bg3.wiki/wiki/Advantage) on all [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The entity has [Advantage](../../core-rules/advantage.md) on all [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 3: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)
 
 ## Notes
 
-See notes for [Hide](https://bg3.wiki/wiki/Hide).
+See notes for [Hide](hide.md).
 
 ## See also
 
-- [Hide](https://bg3.wiki/wiki/Hide)
-- [Cunning Action: Hide](https://bg3.wiki/wiki/Cunning_Action:_Hide)
-- [Shadow Arts: Hide](https://bg3.wiki/wiki/Shadow_Arts:_Hide)
+- [Hide](hide.md)
+- [Cunning Action: Hide](cunning-action-hide.md)
+- [Shadow Arts: Hide](shadow-arts-hide.md)

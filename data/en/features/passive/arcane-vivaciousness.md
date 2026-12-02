@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) after casting a [spell](https://bg3.wiki/wiki/Spells) while in melee.
+You gain 8 [temporary hit points](../../core-rules/hit-points.md) after casting a [spell](../../spells/spells.md) while in melee.
 
 Can only have temporary hit points from one source.
 
@@ -36,15 +36,15 @@ Stats functor context: `OnAttack`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(8))**
 
-- Kept from death's door by a brief magical boost. Gained 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 8 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Vivacious Cloak](https://bg3.wiki/wiki/Vivacious_Cloak)
+- [Vivacious Cloak](../../equipment/cloaks/vivacious-cloak.md)
 
 ## Notes
 
 - Spells with attack rolls or saving throws will trigger Arcane Vivaciousness if they miss/fail.
-- *In melee* means that the wearer must be in range of a melee enemy and under the [Threatened](https://bg3.wiki/wiki/Threatened) condition. Enemies wielding ranged weapons do not impose this condition and thus do not trigger Arcane Vivaciousness.
+- *In melee* means that the wearer must be in range of a melee enemy and under the [Threatened](../../conditions/threatened.md) condition. Enemies wielding ranged weapons do not impose this condition and thus do not trigger Arcane Vivaciousness.

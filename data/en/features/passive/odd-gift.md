@@ -18,15 +18,15 @@ wiki_categories:
 
 ## Description
 
-While wearing Khalid's Gift, [Jaheira](https://bg3.wiki/wiki/Jaheira) cannot be [Cursed](https://bg3.wiki/wiki/Cursed_(status_group)).
+While wearing Khalid's Gift, [Jaheira](../../creatures/jaheira.md) cannot be [Cursed](../../conditions/technical/cursed-status-group.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Khalid's Gift](https://bg3.wiki/wiki/Khalid%27s_Gift)
+- [Khalid's Gift](../../equipment/amulets/khalids-gift.md)
 
 ## Notes
 
-- If Jaheira is [Cursed](https://bg3.wiki/wiki/Cursed_(status_group)) and puts on [Khalid's Gift](https://bg3.wiki/wiki/Khalid%27s_Gift), it instantly removes them all.
+- If Jaheira is [Cursed](../../conditions/technical/cursed-status-group.md) and puts on [Khalid's Gift](../../equipment/amulets/khalids-gift.md), it instantly removes them all.
 - The Odd Gift passive is unique both in granting blanket immunity to the cursed status group and in applying only to Jaheira.

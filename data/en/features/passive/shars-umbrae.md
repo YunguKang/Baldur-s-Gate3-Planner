@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While [obscured](https://bg3.wiki/wiki/Obscured), the wearer has [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth Checks](https://bg3.wiki/wiki/Stealth).
+While [obscured](../../core-rules/obscurity.md), the wearer has [Advantage](../../core-rules/advantage.md) on [Stealth Checks](../../core-rules/skills/stealth.md).
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 Granted by the equipment:
 
-- [Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare))
-- [Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare))
-- [Viconia's Priestess Robe](https://bg3.wiki/wiki/Viconia%27s_Priestess_Robe)
+- [Dark Justiciar Half-Plate](../../equipment/armour/dark-justiciar-half-plate-rare.md)
+- [Dark Justiciar Half-Plate](../../equipment/armour/dark-justiciar-half-plate-very-rare.md)
+- [Viconia's Priestess Robe](../../equipment/armour/viconias-priestess-robe.md)
 
 ## Bugs
 
-- Shar's Umbrae applies its Advantage on Stealth checks without any obscurity level checks, even if in a [Clear Area](https://bg3.wiki/wiki/Clear_Area).
+- Shar's Umbrae applies its Advantage on Stealth checks without any obscurity level checks, even if in a [Clear Area](../../conditions/clear-area.md).

@@ -29,22 +29,22 @@ properties:
 
 # Gargantuan Cleave
 
-**Gargantuan Cleave** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe).
+**Gargantuan Cleave** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Very Heavy Greataxe](../../equipment/weapons/very-heavy-greataxe.md).
 
 ## Description
 
-Swing your weapon with all your might. You can attack multiple targets, dealing bonus 1d6 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, but become [Off Balanced](https://bg3.wiki/wiki/Off_Balance_(Gargantuan_Cleave)).
+Swing your weapon with all your might. You can attack multiple targets, dealing bonus 1d6 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage, but become [Off Balanced](../../conditions/off-balance-gargantuan-cleave.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: 1/2 Normal weapon damage+ 1d6 [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1/2 Normal weapon damage+ 1d6 [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - AoE: 1.5 m (5 ft) Cone
   - Targets: Up to 3 non-allied creatures or items in the cone
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -58,23 +58,23 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Off Balance (Gargantuan Cleave)
 
-**[Off Balance](https://bg3.wiki/wiki/Off_Balance_(Gargantuan_Cleave))**
+**[Off Balance](../../conditions/off-balance-gargantuan-cleave.md)**
 
 Duration: 1 turn
 
-- When hit, must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 8 [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone).
+- When hit, must succeed a [DC](../../core-rules/dice-rolls.md) 8 [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe)
+- [Very Heavy Greataxe](../../equipment/weapons/very-heavy-greataxe.md)
 
 ## Notes
 
-- As with the regular [Cleave](https://bg3.wiki/wiki/Cleave), the maximum number of targets hit by this action is 3, targeting the closest ones first.
-- The 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) weapon action bonus damage is dealt whether or not the attack hits.
-- The Off Balance condition applied by this weapon is different from the regular [Off Balance](https://bg3.wiki/wiki/Off_Balance) with the same name. It is applied to the attacker, not the targets of the attack.
+- As with the regular [Cleave](cleave.md), the maximum number of targets hit by this action is 3, targeting the closest ones first.
+- The 1d6 [Slashing](../../core-rules/damage-types/slashing.md) weapon action bonus damage is dealt whether or not the attack hits.
+- The Off Balance condition applied by this weapon is different from the regular [Off Balance](../../conditions/off-balance.md) with the same name. It is applied to the attacker, not the targets of the attack.
 
 ## Bugs
 

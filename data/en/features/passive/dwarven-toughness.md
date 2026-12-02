@@ -14,16 +14,16 @@ wiki_categories:
 
 # Dwarven Toughness
 
-**Dwarven Toughness** is a passive feature that increases a creature's [Hit Point](https://bg3.wiki/wiki/Hit_Points) maximum by 1, and again by 1 every time they gain a level. It is a Subrace Trait for all [Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf) characters.
+**Dwarven Toughness** is a passive feature that increases a creature's [Hit Point](../../core-rules/hit-points.md) maximum by 1, and again by 1 every time they gain a level. It is a Subrace Trait for all [Gold Dwarf](../../races/dwarf.md) characters.
 
 ## Description
 
-You have 1 extra maximum [hit points](https://bg3.wiki/wiki/Hit_points) per level.
+You have 1 extra maximum [hit points](../../core-rules/hit-points.md) per level.
 
 ## How to learn
 
 Races:
 
-- Character level 1: [Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+- Character level 1: [Gold Dwarf](../../races/dwarf.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)

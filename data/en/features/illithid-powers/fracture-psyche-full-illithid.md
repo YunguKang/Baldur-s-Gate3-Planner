@@ -24,23 +24,23 @@ properties:
 
 # Fracture Psyche (Full-illithid)
 
-> This article is about the improved full-illithid power. For the normal version, see [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche).
+> This article is about the improved full-illithid power. For the normal version, see [Fracture Psyche](fracture-psyche.md).
 
-**Fracture Psyche** is an action and [illithid power](https://bg3.wiki/wiki/Illithid_power) available to [Full-illithids](https://bg3.wiki/wiki/Full-illithid). This ability allows them to reduce an enemy's Armour Class and saving throws.
+**Fracture Psyche** is an action and [illithid power](illithid-powers.md) available to [Full-illithids](../../races/full-illithid.md). This ability allows them to reduce an enemy's Armour Class and saving throws.
 
 ## Description
 
-Invade a target's mind and disrupt its defences. The target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 5.
+Invade a target's mind and disrupt its defences. The target's [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) are reduced by 5.
 
-If the target dies while its psyche is fractured, you can cast [Shatter Psyche](https://bg3.wiki/wiki/Shatter_Psyche_(Full-illithid)) on another target.
+If the target dies while its psyche is fractured, you can cast [Shatter Psyche](shatter-psyche-full-illithid.md) on another target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,7 +54,7 @@ CannotTargetItems, CannotTargetTerrain, Wildshape
 
 ## Grants:
 
-- [Shatter Psyche (Full-illithid)](https://bg3.wiki/wiki/Shatter_Psyche_(Full-illithid))
+- [Shatter Psyche (Full-illithid)](shatter-psyche-full-illithid.md)
 
 ## Condition: Fractured Psyche (full-illithid, condition)
 
@@ -62,15 +62,15 @@ CannotTargetItems, CannotTargetTerrain, Wildshape
 
 Duration: 5 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 5 and you have a -5 penalty to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Your [Armour Class](../../core-rules/armour-class.md) is reduced by 5 and you have a -5 penalty to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-Other ways to learn:<br>Becoming a [Full-illithid](https://bg3.wiki/wiki/Full-illithid).
+Other ways to learn:<br>Becoming a [Full-illithid](../../races/full-illithid.md).
 
 ## Notes
 
-- This is the more powerful full-illithid version of the ability [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche).
+- This is the more powerful full-illithid version of the ability [Fracture Psyche](fracture-psyche.md).
 - Despite not being mentioned in the ability's tooltip, Fracture Psyche also reduces the saving throws of the target by 5. It is mentioned in the debuff's tooltip, however

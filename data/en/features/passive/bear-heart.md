@@ -16,11 +16,11 @@ uids:
 
 # Bear Heart
 
-**Bear Heart** is a passive feature that grants a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian a special version of Rage and another ability.
+**Bear Heart** is a passive feature that grants a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian a special version of Rage and another ability.
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), you can use [Unrelenting Ferocity](https://bg3.wiki/wiki/Unrelenting_Ferocity), and have Resistance to all damage except Psychic damage.
+While [Raging](../../conditions/rage-condition.md), you can use [Unrelenting Ferocity](../actions/unrelenting-ferocity.md), and have Resistance to all damage except Psychic damage.
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart)
-- [Unrelenting Ferocity](https://bg3.wiki/wiki/Unrelenting_Ferocity)
+- [Rage: Bear Heart](../actions/rage-bear-heart.md)
+- [Unrelenting Ferocity](../actions/unrelenting-ferocity.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)

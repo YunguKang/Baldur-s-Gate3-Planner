@@ -22,7 +22,7 @@ properties:
 
 # Writhing Tide
 
-**Writhing Tide** is a class action available to [Swarmkeepers](https://bg3.wiki/wiki/Swarmkeeper) which lets them use their swarm to fly a short distance and hover to avoid ground-based hazards. This state lasts for 10 turns during which the Swarmkeeper can reuse this ability each turn without consuming additional resources.
+**Writhing Tide** is a class action available to [Swarmkeepers](../../classes/subclasses/swarmkeeper.md) which lets them use their swarm to fly a short distance and hover to avoid ground-based hazards. This state lasts for 10 turns during which the Swarmkeeper can reuse this ability each turn without consuming additional resources.
 
 ## Description
 
@@ -30,14 +30,14 @@ Condense part of your swarm into a mass that lifts you up. Gain a flying speed o
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Writhing Current](https://bg3.wiki/wiki/Writhing_Current)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Writhing Current](../other/writhing-current.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## At higher levels
 
-At Level 7 you are granted 3 [Writhing Currents](https://bg3.wiki/wiki/Writhing_Current).
+At Level 7 you are granted 3 [Writhing Currents](../other/writhing-current.md).
 
-At Level 9 this is increased to 4 [Writhing Currents](https://bg3.wiki/wiki/Writhing_Current).
+At Level 9 this is increased to 4 [Writhing Currents](../other/writhing-current.md).
 
 ## Technical details
 
@@ -65,10 +65,10 @@ Duration: 10 turns
 
 Classes:
 
-- Class level 7: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 7: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
 ## Notes
 
-- This the only use for [Writhing Currents](https://bg3.wiki/wiki/Writhing_Current) charges.
+- This the only use for [Writhing Currents](../other/writhing-current.md) charges.
 
 - The immunity to surface effects is not applied until *after* landing, so users are not protected from surface effects when they initially fly into them. However, once the [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide_(condition)) condition is active, it is safe to walk over or fly into such surfaces.

@@ -16,13 +16,13 @@ uids:
 
 # Superior Plate (-1)
 
-> Not to be confused with [Superior Plate (-2)](https://bg3.wiki/wiki/Superior_Plate_(-2))
+> Not to be confused with [Superior Plate (-2)](superior-plate-2.md)
 
 **Superior Plate** is a passive feature that lets the owner take less piercing damage.
 
 ## Description
 
-You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+You take 1 less [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 Granted by the equipment:
 
-- [Breastplate +1](https://bg3.wiki/wiki/Breastplate_%2B1)
-- [Breastplate +2](https://bg3.wiki/wiki/Breastplate_%2B2)
-- [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail)
-- [Flawed Helldusk Armour](https://bg3.wiki/wiki/Flawed_Helldusk_Armour)
-- [Half Plate Armour +1](https://bg3.wiki/wiki/Half_Plate_Armour_%2B1)
-- [Half Plate Armour +1](https://bg3.wiki/wiki/Half_Plate_Armour_%2B1)
-- [Nightsong's Armour](https://bg3.wiki/wiki/Nightsong%27s_Armour) *(inaccessible)*
-- [Plate Armour +1](https://bg3.wiki/wiki/Plate_Armour_%2B1)
-- [Splint Armour +1](https://bg3.wiki/wiki/Splint_Armour_%2B1)
-- [Splint Armour +2](https://bg3.wiki/wiki/Splint_Armour_%2B2)
+- [Breastplate +1](../../equipment/armour/breastplate-plus-1.md)
+- [Breastplate +2](../../equipment/armour/breastplate-plus-2.md)
+- [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md)
+- [Flawed Helldusk Armour](../../equipment/armour/flawed-helldusk-armour.md)
+- [Half Plate Armour +1](../../equipment/armour/half-plate-armour-plus-1.md)
+- [Half Plate Armour +1](../../equipment/armour/half-plate-armour-plus-1.md)
+- [Nightsong's Armour](../../equipment/armour/nightsongs-armour.md) *(inaccessible)*
+- [Plate Armour +1](../../equipment/armour/plate-armour-plus-1.md)
+- [Splint Armour +1](../../equipment/armour/splint-armour-plus-1.md)
+- [Splint Armour +2](../../equipment/armour/splint-armour-plus-2.md)
 
 Used by creatures:
 
-- [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan), [Faril](https://bg3.wiki/wiki/Faril), [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric), [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin), [Lord Shattershield's Attendant](https://bg3.wiki/wiki/Lord_Shattershield%27s_Attendant)
+- [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan), [Faril](https://bg3.wiki/wiki/Faril), [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric), [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin), [Lord Shattershield's Attendant](https://bg3.wiki/wiki/Lord_Shattershield's_Attendant)

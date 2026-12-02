@@ -20,17 +20,17 @@ properties:
 
 # Paralysing Critical
 
-**Paralysing Critical** is a passive feature/reaction granted by the [Surgeon's Subjugation Amulet](https://bg3.wiki/wiki/Surgeon%27s_Subjugation_Amulet) that allows the wearer to paralyse a humanoid after landing a critical hit.
+**Paralysing Critical** is a passive feature/reaction granted by the [Surgeon's Subjugation Amulet](../../equipment/amulets/surgeons-subjugation-amulet.md) that allows the wearer to paralyse a humanoid after landing a critical hit.
 
 ## Description
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) on a [humanoid](https://bg3.wiki/wiki/List_of_Creature_Types#Humanoid), the wearer can [Paralyse](https://bg3.wiki/wiki/Paralysed) the target for 2 turns.
+Once per [Long Rest](../../core-rules/resting.md), when scoring a [Critical Hit](../../core-rules/critical-hit.md) on a [humanoid](../../lists/list-of-creature-types.md), the wearer can [Paralyse](../../conditions/paralysed.md) the target for 2 turns.
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -46,26 +46,26 @@ Stats functor context: `OnCreate;OnLongRest`
 
 Paralysing Critical
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when scoring a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) on a humanoid, you can [Paralyse](https://bg3.wiki/wiki/Paralysed) the target for 2 turns.
+Once per [Long Rest](../../core-rules/resting.md), when scoring a [Critical Hit](../../core-rules/critical-hit.md) on a humanoid, you can [Paralyse](../../conditions/paralysed.md) the target for 2 turns.
 
 - Targets: Enemy
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_MAG_ParalyzingCritical`
 
 ## Condition: Paralysed
 
-**[Paralysed](https://bg3.wiki/wiki/Paralysed)**
+**[Paralysed](../../conditions/paralysed.md)**
 
 Duration: 2 turns
 
-- Affected entity can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Attacks against the entity are always [critical hits](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 3 m (10 ft).
-- Attack rolls against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity are always [critical hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
+- Attack rolls against the entity have [Advantage](../../core-rules/advantage.md).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Surgeon's Subjugation Amulet](https://bg3.wiki/wiki/Surgeon%27s_Subjugation_Amulet)
+- [Surgeon's Subjugation Amulet](../../equipment/amulets/surgeons-subjugation-amulet.md)

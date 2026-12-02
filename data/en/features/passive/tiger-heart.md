@@ -16,11 +16,11 @@ uids:
 
 # Tiger Heart
 
-**Tiger Heart** is a passive feature that grants a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian a special version of Rage and another ability.
+**Tiger Heart** is a passive feature that grants a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian a special version of Rage and another ability.
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), you can use [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust), and your jump distance increases by 4.5 m (15 ft).
+While [Raging](../../conditions/rage-condition.md), you can use [Tiger's Bloodlust](../actions/tigers-bloodlust.md), and your jump distance increases by 4.5 m (15 ft).
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart)
-- [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust)
+- [Rage: Tiger Heart](../actions/rage-tiger-heart.md)
+- [Tiger's Bloodlust](../actions/tigers-bloodlust.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)

@@ -24,7 +24,7 @@ properties:
 
 # Perfectly Balanced Strike
 
-**Perfectly Balanced Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Belm](https://bg3.wiki/wiki/Belm).
+**Perfectly Balanced Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Belm](../../equipment/weapons/belm.md).
 
 ## Description
 
@@ -32,10 +32,10 @@ Send Belm snaking out with an adder's speed, the very exemplar of swiftness embo
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -53,9 +53,9 @@ Spell flags
 
 Granted by items:
 
-- [Belm](https://bg3.wiki/wiki/Belm)
+- [Belm](../../equipment/weapons/belm.md)
 
 ## Notes
 
-- Perfectly Balanced Strike is a variation of [Dueller's Enthusiasm](https://bg3.wiki/wiki/Dueller%27s_Enthusiasm), allowing the wielder to make an "offhand-like" attack with Belm while it is in their main hand. The difference is that there are no restrictions on [Belm's](https://bg3.wiki/wiki/Belm) variation – shields and offhand weapons do not disable the weapon action.
-- When Belm is equipped in the *offhand*, Perfectly Balanced Strike functions as an additional *main-hand* weapon attack. This attack uses all the stats and on-hit effects of the equipped main-hand weapon, including adding the wielder's ability modifier to the damage without the need of [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting). This effect mimics how additional attacks worked in Baldur's Gate 1 and 2 which used AD&D (i.e., 2e) rules.
+- Perfectly Balanced Strike is a variation of [Dueller's Enthusiasm](duellers-enthusiasm.md), allowing the wielder to make an "offhand-like" attack with Belm while it is in their main hand. The difference is that there are no restrictions on [Belm's](../../equipment/weapons/belm.md) variation – shields and offhand weapons do not disable the weapon action.
+- When Belm is equipped in the *offhand*, Perfectly Balanced Strike functions as an additional *main-hand* weapon attack. This attack uses all the stats and on-hit effects of the equipped main-hand weapon, including adding the wielder's ability modifier to the damage without the need of [Two-Weapon Fighting](../passive/two-weapon-fighting.md). This effect mimics how additional attacks worked in Baldur's Gate 1 and 2 which used AD&D (i.e., 2e) rules.

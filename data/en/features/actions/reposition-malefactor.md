@@ -26,7 +26,7 @@ properties:
 
 > This article is about the version granted by the Hellfire Engine Crossbow. For the class action used by Steel Watchers, see [Reposition Malefactor (Steel Watcher)](https://bg3.wiki/wiki/Reposition_Malefactor_(Steel_Watcher)).
 
-**Reposition Malefactor** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to users of the [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow) that deals damage and pulls enemies closer to the user.
+**Reposition Malefactor** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to users of the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md) that deals damage and pulls enemies closer to the user.
 
 ## Description
 
@@ -34,10 +34,10 @@ Pulls the creature 9 m (30 ft) closer to you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: 1/2 Normal weapon damage
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - Range: Normal weapon range
 
 ## Technical details
@@ -54,18 +54,18 @@ Spell flags
 
 Granted by items:
 
-- [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow)
+- [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md)
 
 ## Notes
 
-- Reposition Malefactor does not use an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) to determine if it hits. As a consequence, it does not qualify for [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+- Reposition Malefactor does not use an [Attack Roll](../../core-rules/attacks.md) to determine if it hits. As a consequence, it does not qualify for [Extra Attack](../passive/extra-attack.md).
 - Unlike most weapon actions, Reposition Malefactor does not have a cooldown.
 
 ## Bugs
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
-  - [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy)
+  - [Arcane Synergy](../../conditions/arcane-synergy.md)
   - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
-  - [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
-  - [Sharpshooter: All In](https://bg3.wiki/wiki/Sharpshooter:_All_In)
-  - [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow)
+  - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
+  - [Sharpshooter: All In](../passive/sharpshooter-all-in.md)
+  - [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)

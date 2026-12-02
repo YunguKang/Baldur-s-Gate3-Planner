@@ -27,20 +27,20 @@ properties:
 
 # Spreading Spores
 
-**Spreading Spores** is a [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) druid class action unlocked at level 10. With [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) active, these druids can create lingering clouds of spores that deal necrotic damage to any creatures within.
+**Spreading Spores** is a [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druid class action unlocked at level 10. With [Symbiotic Entity](symbiotic-entity.md) active, these druids can create lingering clouds of spores that deal necrotic damage to any creatures within.
 
 ## Description
 
-Seed an area in deadly spores that deal 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn to all creatures that inhale them, except you and your allies.
+Seed an area in deadly spores that deal 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per turn to all creatures that inhale them, except you and your allies.
 
-The spores disappear when [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) ends.
+The spores disappear when [Symbiotic Entity](symbiotic-entity.md) ends.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~16**: 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
   - AoE: 3 m (10 ft) Radius
   - Targets: Non-ally creatures in the cloud
@@ -58,16 +58,16 @@ Spell flags
 
 ## Area: Spreading Spores
 
-**[Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(area))**Duration: 10 turnsAoE: 3 m (10 ft) Radius Beautiful as suspended snow, these spores sting your cheeks, set fire to your trachea, and putrefy your lungs. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Spreading Spores **[Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(condition))**[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Affected entity is inhaling dry, throat-closing spores that deal 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn.
+**[Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(area))**Duration: 10 turnsAoE: 3 m (10 ft) Radius Beautiful as suspended snow, these spores sting your cheeks, set fire to your trachea, and putrefy your lungs. Type: [Summoned](../../core-rules/areas.md) Condition: Spreading Spores **[Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(condition))**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity is inhaling dry, throat-closing spores that deal 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores)
+- Class level 10: [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md)
 
 ## Notes
 
-- Similar to [Cloudkill](https://bg3.wiki/wiki/Cloudkill), the initial use applies the condition dealing 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and the enemy takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) at the beginning of their turn.
-- The Spreading Spore area is not treated as as a regular cloud layer, and stacks with other clouds such as [Cloudkill](https://bg3.wiki/wiki/Cloudkill) or [Darkness](https://bg3.wiki/wiki/Darkness).
-- Spreading Spore works neither with [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), nor with [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy), except on a successful save due to a buggy interaction, and [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage%27s_Power). This is unlike [Cloudkill](https://bg3.wiki/wiki/Cloudkill) or [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire), which both have a bug that allows them to proc Arcane Synergy and Arcane Acuity.
+- Similar to [Cloudkill](../../spells/level-5/cloudkill.md), the initial use applies the condition dealing 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and the enemy takes 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) at the beginning of their turn.
+- The Spreading Spore area is not treated as as a regular cloud layer, and stacks with other clouds such as [Cloudkill](../../spells/level-5/cloudkill.md) or [Darkness](../../spells/level-2/darkness.md).
+- Spreading Spore works neither with [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), nor with [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md), except on a successful save due to a buggy interaction, and [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage's_Power). This is unlike [Cloudkill](../../spells/level-5/cloudkill.md) or [Wall of Fire](../../spells/level-4/wall-of-fire.md), which both have a bug that allows them to proc Arcane Synergy and Arcane Acuity.

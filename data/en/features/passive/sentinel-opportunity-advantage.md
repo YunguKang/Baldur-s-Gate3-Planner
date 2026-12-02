@@ -16,11 +16,11 @@ uids:
 
 # Sentinel: Opportunity Advantage
 
-**Sentinel: Opportunity Advantage** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Sentinel](https://bg3.wiki/wiki/Sentinel) feat. It grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+**Sentinel: Opportunity Advantage** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Sentinel](../../feats/feats.md) feat. It grants [Advantage](../../core-rules/advantage.md) on [Opportunity Attacks](opportunity-attack.md).
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+You have [Advantage](../../core-rules/advantage.md) on [Opportunity Attacks](opportunity-attack.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Sentinel](https://bg3.wiki/wiki/Sentinel)
+Granted by the feats: [Sentinel](../../feats/feats.md)
 
 Used by creatures:
 
-- [Blythe](https://bg3.wiki/wiki/Blythe), [Cirian](https://bg3.wiki/wiki/Cirian), [Derysia](https://bg3.wiki/wiki/Derysia), [Eni](https://bg3.wiki/wiki/Eni), [Feona](https://bg3.wiki/wiki/Feona), [Fustian](https://bg3.wiki/wiki/Fustian), [Glyria](https://bg3.wiki/wiki/Glyria), [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge), [Luke](https://bg3.wiki/wiki/Luke), [M'alice](https://bg3.wiki/wiki/M%27alice), [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire), [Mitchia](https://bg3.wiki/wiki/Mitchia), [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz), [Rycke](https://bg3.wiki/wiki/Rycke), [Spaulder](https://bg3.wiki/wiki/Spaulder), [Vengeful Merregon](https://bg3.wiki/wiki/Vengeful_Merregon)
+- [Blythe](https://bg3.wiki/wiki/Blythe), [Cirian](https://bg3.wiki/wiki/Cirian), [Derysia](https://bg3.wiki/wiki/Derysia), [Eni](https://bg3.wiki/wiki/Eni), [Feona](https://bg3.wiki/wiki/Feona), [Fustian](https://bg3.wiki/wiki/Fustian), [Glyria](https://bg3.wiki/wiki/Glyria), [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge), [Luke](https://bg3.wiki/wiki/Luke), [M'alice](https://bg3.wiki/wiki/M'alice), [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire), [Mitchia](../../creatures/mitchia.md), [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz), [Rycke](../../creatures/rycke.md), [Spaulder](https://bg3.wiki/wiki/Spaulder), [Vengeful Merregon](../../creatures/vengeful-merregon.md)

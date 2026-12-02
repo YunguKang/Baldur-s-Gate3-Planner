@@ -18,11 +18,11 @@ uids:
 
 # Polearm Master: Opportunity Attack
 
-**Polearm Master: Opportunity Attack** is a [passive feature](https://bg3.wiki/wiki/Passive_feature)/reaction granted by the [Polearm Master](https://bg3.wiki/wiki/Polearm_Master) feat. It grants the ability to spend a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to attack an enemy when they come within melee range.
+**Polearm Master: Opportunity Attack** is a [passive feature](../../core-rules/passive-feature.md)/reaction granted by the [Polearm Master](../../feats/feats.md) feat. It grants the ability to spend a [Reaction](../../core-rules/resources.md) to attack an enemy when they come within melee range.
 
 ## Description
 
-When wielding a [Glaive](https://bg3.wiki/wiki/Glaives), [Halberd](https://bg3.wiki/wiki/Halberds), [Pike](https://bg3.wiki/wiki/Pikes),*[See: Bugs]* [Quarterstaff](https://bg3.wiki/wiki/Quarterstaves), or [Spear](https://bg3.wiki/wiki/Spears), you can make an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) when a target comes within range.
+When wielding a [Glaive](../../equipment/other/glaives.md), [Halberd](../../equipment/other/halberds.md), [Pike](../../equipment/other/pikes.md),*[See: Bugs]* [Quarterstaff](../../equipment/other/quarterstaves.md), or [Spear](../../equipment/other/spears.md), you can make an [Opportunity Attack](opportunity-attack.md) when a target comes within range.
 
 Prerequisite: Must be wielding a glaive, halberd, pike,*[See: Bugs]* quarterstaff, or spear.
 
@@ -36,7 +36,7 @@ UID
 
 Polearm Master: Opportunity Attack (Reaction)
 
-Make an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) whenever a creature enters your reach.
+Make an [Opportunity Attack](opportunity-attack.md) whenever a creature enters your reach.
 
 Prerequisite: Must be wielding a glaive, halberd, pike,*[See: Bugs]* quarterstaff, or spear.
 
@@ -46,16 +46,16 @@ Prerequisite: Must be wielding a glaive, halberd, pike,*[See: Bugs]* quarterstaf
 
 ## How to learn
 
-Granted by the feats: [Polearm Master](https://bg3.wiki/wiki/Polearm_Master)
+Granted by the feats: [Polearm Master](../../feats/feats.md)
 
 ## Notes
 
 - Cannot be triggered by moving forcibly an enemy into the range, for example, by shoving.
-- Unlike the regular [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), this reaction is able to be used while under the protection of [Sanctuary](https://bg3.wiki/wiki/Sanctuary) but will immediately break the effect.
+- Unlike the regular [Opportunity Attack](opportunity-attack.md), this reaction is able to be used while under the protection of [Sanctuary](../../spells/level-1/sanctuary.md) but will immediately break the effect.
 - This passive is not listed on character sheets.
 
 ## Bugs
 
-- This reaction is still able to attack targets that have either [Panache](https://bg3.wiki/wiki/Panache) or [Fancy Footwork](https://bg3.wiki/wiki/Fancy_Footwork).
-- Due to a reaction timing issue, this reaction does not function with [Sentinel: Snare](https://bg3.wiki/wiki/Sentinel:_Snare) and a weapon with [Extra Reach](https://bg3.wiki/wiki/Extra_Reach) to stop creatures from entering within their 1.5 m (5 ft) melee range. The Opportunity Attack reaction window will prompt at 2.5 m (8 ft), but the attack will not be made until the creature has already moved to within 1.5 m (5 ft).
-- The descriptions omit that Polearm Mastery works with [Pikes](https://bg3.wiki/wiki/Pikes) too. Polearm Master is coded to work with any weapon that is tagged as a SPEAR or STAVE (quarterstaffs), and weapons with [Extra Reach](https://bg3.wiki/wiki/Extra_Reach) (Glaives, Halberds and **Pikes**).
+- This reaction is still able to attack targets that have either [Panache](../actions/panache.md) or [Fancy Footwork](fancy-footwork.md).
+- Due to a reaction timing issue, this reaction does not function with [Sentinel: Snare](sentinel-snare.md) and a weapon with [Extra Reach](../../equipment/weapon-properties/extra-reach.md) to stop creatures from entering within their 1.5 m (5 ft) melee range. The Opportunity Attack reaction window will prompt at 2.5 m (8 ft), but the attack will not be made until the creature has already moved to within 1.5 m (5 ft).
+- The descriptions omit that Polearm Mastery works with [Pikes](../../equipment/other/pikes.md) too. Polearm Master is coded to work with any weapon that is tagged as a SPEAR or STAVE (quarterstaffs), and weapons with [Extra Reach](../../equipment/weapon-properties/extra-reach.md) (Glaives, Halberds and **Pikes**).

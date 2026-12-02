@@ -16,7 +16,7 @@ uids:
 
 # Devil's Sight
 
-**Devil's Sight** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows the wearer to see through both natural and magical darkness.
+**Devil's Sight** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows the wearer to see through both natural and magical darkness.
 
 ## Description
 
@@ -34,18 +34,18 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)
 
 Used by creatures:
 
-- [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp), [Cruor](https://bg3.wiki/wiki/Cruor), [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp), [Gilded Imp](https://bg3.wiki/wiki/Gilded_Imp), [Helsik](https://bg3.wiki/wiki/Helsik), [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), [Lesser Imp](https://bg3.wiki/wiki/Lesser_Imp), [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Raphael](https://bg3.wiki/wiki/Raphael), [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel), [Tska'an](https://bg3.wiki/wiki/Tska%27an), [Vengeful Imp (creature)](https://bg3.wiki/wiki/Vengeful_Imp_(creature)), [Vengeful Merregon](https://bg3.wiki/wiki/Vengeful_Merregon), [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp), [Cruor](https://bg3.wiki/wiki/Cruor), [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp), [Gilded Imp](../../creatures/gilded-imp.md), [Helsik](../../creatures/helsik.md), [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon), [Lesser Imp](../../creatures/lesser-imp.md), [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Raphael](https://bg3.wiki/wiki/Raphael), [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md), [Vengeful Merregon](../../creatures/vengeful-merregon.md), [Yurgir](https://bg3.wiki/wiki/Yurgir)
 
 ## Notes
 
 - Devil's Sight negates most effects of magical darkness clouds at all ranges. Only the obscuration effect remains past 24 m (80 ft).
-- Devil's Sight grants immunity to being [Blinded](https://bg3.wiki/wiki/Blinded) by [Darkness](https://bg3.wiki/wiki/Darkness), but not other sources, such as [Blindness](https://bg3.wiki/wiki/Blindness), [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud), or [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar). The in-game tooltip for being Blinded by Darkness shows a duration of "*Whilst on surface*", while for Blindness and Hunger of Hadar it shows "*Until long rest*".
+- Devil's Sight grants immunity to being [Blinded](../../conditions/blinded.md) by [Darkness](../../spells/level-2/darkness.md), but not other sources, such as [Blindness](../../spells/level-2/blindness.md), [Fog Cloud](../../spells/level-1/fog-cloud.md), or [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md). The in-game tooltip for being Blinded by Darkness shows a duration of "*Whilst on surface*", while for Blindness and Hunger of Hadar it shows "*Until long rest*".
 - Fog is treated as magical darkness for the purposes of this feature. Creatures with Devil's Sight treat Fog and other magical darkness as lightly obscured areas.
-- For more information on Darkvision mechanics and its potential combat implications, see [Darkvision mechanics](https://bg3.wiki/wiki/Darkvision_mechanics).
+- For more information on Darkvision mechanics and its potential combat implications, see [Darkvision mechanics](../../core-rules/darkvision-mechanics.md).
 
 ## Brief preview
 

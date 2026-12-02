@@ -40,7 +40,7 @@ Classes:
 
 Used by creatures:
 
-- [Hope](https://bg3.wiki/wiki/Hope)
+- [Hope](../../creatures/hope.md)
 
 ## Notes
 

@@ -30,7 +30,7 @@ properties:
 
 > This article is about the lightning breath weapon used by Blue and Bronze Dragonborn. For the attack used by Ansur, see [Lightning Breath (Ansur)](https://bg3.wiki/wiki/Lightning_Breath_(Ansur)).
 
-**Lightning Breath** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) racial [breath weapon](https://bg3.wiki/wiki/Breath_weapon). This action allows them to breathe a column of damaging lightning in a target direction.
+**Lightning Breath** is a [dragonborn](../../races/dragonborn.md) racial [breath weapon](../../unsorted/breath-weapon.md). This action allows them to breathe a column of damaging lightning in a target direction.
 
 ## Description
 
@@ -38,18 +38,18 @@ Spew forth a column of lightning.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8 + [Constitution](https://bg3.wiki/wiki/Constitution) modifier + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus)) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8 + [Constitution](../../core-rules/abilities/constitution.md) modifier + [proficiency bonus](../../core-rules/proficiency.md)) (On Save: Target still takes half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Line
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 6, the damage increases to 3d6 [Lightning](https://bg3.wiki/wiki/Lightning).
-- At character level 11, the damage increases to 4d6 [Lightning](https://bg3.wiki/wiki/Lightning).
+- At [character level](../../core-rules/character-level.md) 6, the damage increases to 3d6 [Lightning](../../core-rules/damage-types/lightning.md).
+- At character level 11, the damage increases to 4d6 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## Technical details
 
@@ -71,7 +71,7 @@ Races:
 
 ## Notes
 
-- Breath weapons use [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) calculated using [Constitution](https://bg3.wiki/wiki/Constitution). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC).
+- Breath weapons use [spell save DC](../../core-rules/dice-rolls.md) calculated using [Constitution](../../core-rules/abilities/constitution.md). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](../../lists/list-of-sources-that-affect-spell-save-dc.md).
 
 ## Bugs
 

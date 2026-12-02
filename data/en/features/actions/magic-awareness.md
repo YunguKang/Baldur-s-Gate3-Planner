@@ -24,20 +24,20 @@ properties:
 
 # Magic Awareness
 
-**Magic Awareness** is a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) barbarian bonus action which gives a brief bonus to saving throws for barbarian and nearby creatures.
+**Magic Awareness** is a [Wild Magic](../../classes/subclasses/wild-magic-barbarian-subclass.md) barbarian bonus action which gives a brief bonus to saving throws for barbarian and nearby creatures.
 
 ## Description
 
-Anyone within range adds a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Anyone within range adds a 1d4 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 3 m (10 ft) Radius
   - Targets: All creatures in range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,13 +51,13 @@ UID
 
 Duration: 1 turn
 
-- The barbarian and all creatures within 3 m (10 ft) add a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The barbarian and all creatures within 3 m (10 ft) add a 1d4 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 3: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Notes
 

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Deals an additional 1d8 [Piercing](https://bg3.wiki/wiki/Piercing) to targets that still have all their [hit points](https://bg3.wiki/wiki/Hit_Points).
+Deals an additional 1d8 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Stats functor context: `OnAttack`
 
 Granted by the weapons:
 
-- [Shortsword of First Blood](https://bg3.wiki/wiki/Shortsword_of_First_Blood)
+- [Shortsword of First Blood](../../equipment/weapons/shortsword-of-first-blood.md)
 
 ## Notes
 

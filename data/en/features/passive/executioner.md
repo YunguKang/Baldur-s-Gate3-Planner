@@ -23,13 +23,13 @@ properties:
 
 ## Description
 
-When you kill a creature, your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit). Once spent, this effect refreshes after a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+When you kill a creature, your next [Attack Roll](../../core-rules/attacks.md) will be a [Critical Hit](../../core-rules/critical-hit.md). Once spent, this effect refreshes after a [Long Rest](../../core-rules/resting.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -43,23 +43,23 @@ Property flags: OncePerLongRest
 
 **[Executioner](https://bg3.wiki/wiki/Executioner_(condition))**
 
-- Spurred on by bloodlust. Next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+- Spurred on by bloodlust. Next [Attack Roll](../../core-rules/attacks.md) will be a [Critical Hit](../../core-rules/critical-hit.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Killer's Sweetheart](https://bg3.wiki/wiki/Killer%27s_Sweetheart)
+- [Killer's Sweetheart](../../equipment/rings/killers-sweetheart.md)
 
 ## Notes
 
-- After a creature is killed, the Executioner critical hit can be set to 'Ask' or disabled entirely in the [Reactions tab](https://bg3.wiki/wiki/Reactions_tab), allowing it to be saved for later. Using it does not consume a [Reaction resource](https://bg3.wiki/wiki/Resources#Reaction).
-- The automatic critical hit from Executioner can be applied to every target hit by a single AOE attack, such as [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack) or [Razor Gale](https://bg3.wiki/wiki/Razor_Gale).
+- After a creature is killed, the Executioner critical hit can be set to 'Ask' or disabled entirely in the [Reactions tab](https://bg3.wiki/wiki/Reactions_tab), allowing it to be saved for later. Using it does not consume a [Reaction resource](../../core-rules/resources.md).
+- The automatic critical hit from Executioner can be applied to every target hit by a single AOE attack, such as [Whirlwind Attack](../actions/whirlwind-attack.md) or [Razor Gale](../actions/razor-gale.md).
 
 ## Bugs
 
-- Despite the tooltip suggesting otherwise, Executioner only applies to *[weapon](https://bg3.wiki/wiki/Weapon)* attack rolls.
-- When using weapon specific abilities that impose a [saving throw](https://bg3.wiki/wiki/Saving_throws) such as [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) and [Lacerate](https://bg3.wiki/wiki/Lacerate), **Executioner** attempts to apply its 'Natural 20' effect to the *enemy's* saving throw as well as the character's attack. This creates a risk of wasting the [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) condition to help the enemy.
+- Despite the tooltip suggesting otherwise, Executioner only applies to *[weapon](../../equipment/weapons/weapons.md)* attack rolls.
+- When using weapon specific abilities that impose a [saving throw](../../core-rules/saving-throws.md) such as [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) and [Lacerate](../actions/lacerate.md), **Executioner** attempts to apply its 'Natural 20' effect to the *enemy's* saving throw as well as the character's attack. This creates a risk of wasting the [Executioner](https://bg3.wiki/wiki/Executioner_(condition)) condition to help the enemy.
 - If the Executioner reaction is set to 'Automatic': the game forces the character's attack roll to a 20 (a Critical Hit) but *also* forces the target’s *Saving Throw* to a 20. This grants the enemy a high probability of resisting the secondary effect (e.g., they take the damage but are not pushed).
   - If the Executioner reaction is set to 'Ask': The game triggers two separate prompts:
     - *First Prompt*: asks to turn the character's attack roll into a 20. (Recommend: *Yes*)

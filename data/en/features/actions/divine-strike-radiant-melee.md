@@ -26,9 +26,9 @@ properties:
 
 # Divine Strike: Radiant (Melee)
 
-> This article is about the melee version. For the ranged version, see [Divine Strike: Radiant (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Radiant_(Ranged)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the melee version. For the ranged version, see [Divine Strike: Radiant (Ranged)](divine-strike-radiant-ranged.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Radiant (Melee)** is a [Life Domain](https://bg3.wiki/wiki/Life_Domain) cleric weapon action and reaction that deals extra radiant damage upon a melee weapon strike.
+**Divine Strike: Radiant (Melee)** is a [Life Domain](../../classes/subclasses/life-domain.md) cleric weapon action and reaction that deals extra radiant damage upon a melee weapon strike.
 
 ## Description
 
@@ -36,10 +36,10 @@ Hew into a foe with your weapon as it flames with an exquisite radiance.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -55,12 +55,12 @@ Spell flags
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Radiant](https://bg3.wiki/wiki/Divine_Strike:_Radiant)
+This spell is a variation of:<br>[Divine Strike: Radiant](divine-strike-radiant.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 

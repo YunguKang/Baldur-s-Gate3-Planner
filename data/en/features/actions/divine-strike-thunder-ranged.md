@@ -26,20 +26,20 @@ properties:
 
 # Divine Strike: Thunder (Ranged)
 
-> This article is about the ranged version. For the melee version, see [Divine Strike: Thunder (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Melee)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the ranged version. For the melee version, see [Divine Strike: Thunder (Melee)](divine-strike-thunder-melee.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Thunder (Ranged)** is a [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) cleric weapon action and reaction that deals extra thunder damage upon a ranged weapon strike.
+**Divine Strike: Thunder (Ranged)** is a [Tempest Domain](../../classes/subclasses/tempest-domain.md) cleric weapon action and reaction that deals extra thunder damage upon a ranged weapon strike.
 
 ## Description
 
-Deal an additional 1d8 [Thunder](https://bg3.wiki/wiki/Thunder).
+Deal an additional 1d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -55,13 +55,13 @@ CanDualWield, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundR
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Thunder](https://bg3.wiki/wiki/Divine_Strike:_Thunder)
+This spell is a variation of:<br>[Divine Strike: Thunder](divine-strike-thunder.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 
-- When wielding two [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows) and Dual Wielding toggle enabled, this attack will consume both an [Action](https://bg3.wiki/wiki/Resources#Action) and [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), but the offhand attack will not be performed.
+- When wielding two [Hand Crossbows](../../equipment/other/hand-crossbows.md) and Dual Wielding toggle enabled, this attack will consume both an [Action](../../core-rules/resources.md) and [Bonus Action](../../core-rules/resources.md), but the offhand attack will not be performed.

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-At the beginning of the wearer's turn, the robe activates, granting them [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to their [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+At the beginning of the wearer's turn, the robe activates, granting them [Temporary Hit Points](../../core-rules/hit-points.md) equal to their [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Well-Liked_and_Well-Fortified))**
 
-- Well-Liked and Well-Fortified: instead of dying, you have gained [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your Charisma modifier.
+- Well-Liked and Well-Fortified: instead of dying, you have gained [temporary hit points](../../core-rules/hit-points.md) equal to your Charisma modifier.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Potent Robe](https://bg3.wiki/wiki/Potent_Robe)
+- [Potent Robe](../../equipment/armour/potent-robe.md)
 
 ## Bugs
 

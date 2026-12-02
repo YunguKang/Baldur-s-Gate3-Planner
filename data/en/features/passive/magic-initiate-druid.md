@@ -15,13 +15,13 @@ uids:
 
 # Magic Initiate: Druid
 
-**Magic Initiate: Druid** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants you cantrips and a spell from the [Druid](https://bg3.wiki/wiki/Druid) class.
+**Magic Initiate: Druid** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants you cantrips and a spell from the [Druid](../../classes/druid.md) class.
 
 ## Description
 
-You have learnt 2 [cantrips](https://bg3.wiki/wiki/Cantrip) and a Level 1 spell from the [Druid spell list](https://bg3.wiki/wiki/List_of_Druid_spells).
+You have learnt 2 [cantrips](../../spells/lists/list-of-cantrips.md) and a Level 1 spell from the [Druid spell list](../../spells/lists/list-of-druid-spells.md).
 
-You can cast the Level 1 spell once per [long rest](https://bg3.wiki/wiki/Long_rest). Your [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) for all 3 spells is [Wisdom](https://bg3.wiki/wiki/Wisdom).
+You can cast the Level 1 spell once per [long rest](../../core-rules/resting.md). Your [spellcasting modifier](../../spells/spells.md) for all 3 spells is [Wisdom](../../core-rules/abilities/wisdom.md).
 
 ## Technical details
 

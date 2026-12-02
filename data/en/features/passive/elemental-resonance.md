@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-If the wielder deals [Acid](https://bg3.wiki/wiki/Acid), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), [Radiant](https://bg3.wiki/wiki/Radiant), or [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, it becomes resistant to that damage type for 2 turns.
+If the wielder deals [Acid](../../core-rules/damage-types/acid.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), [Radiant](../../core-rules/damage-types/radiant.md), or [Necrotic](../../core-rules/damage-types/necrotic.md) damage, it becomes resistant to that damage type for 2 turns.
 
 ## Properties
 
@@ -43,7 +43,7 @@ Stats functor context: `OnDamage`
 
 ## Condition: Resistant to Acid Damage (Creation's Echo)
 
-**[Resistant to Acid Damage](https://bg3.wiki/wiki/Resistant_to_Acid_Damage_(Creation%27s_Echo))**
+**[Resistant to Acid Damage](https://bg3.wiki/wiki/Resistant_to_Acid_Damage_(Creation's_Echo))**
 
 Duration: 2 turns
 
@@ -51,7 +51,7 @@ Duration: 2 turns
 
 ## Condition: Resistant to Fire Damage (Creation's Echo)
 
-**[Resistant to Fire Damage](https://bg3.wiki/wiki/Resistant_to_Fire_Damage_(Creation%27s_Echo))**
+**[Resistant to Fire Damage](https://bg3.wiki/wiki/Resistant_to_Fire_Damage_(Creation's_Echo))**
 
 Duration: 2 turns
 
@@ -59,7 +59,7 @@ Duration: 2 turns
 
 ## Condition: Resistant to Lightning Damage (Creation's Echo)
 
-**[Resistant to Lightning Damage](https://bg3.wiki/wiki/Resistant_to_Lightning_Damage_(Creation%27s_Echo))**
+**[Resistant to Lightning Damage](https://bg3.wiki/wiki/Resistant_to_Lightning_Damage_(Creation's_Echo))**
 
 Duration: 2 turns
 
@@ -85,7 +85,7 @@ Duration: 2 turns
 
 Granted by the weapons:
 
-- [Creation's Echo](https://bg3.wiki/wiki/Creation%27s_Echo)
+- [Creation's Echo](../../equipment/weapons/creations-echo.md)
 
 ## Notes
 
@@ -93,4 +93,4 @@ Granted by the weapons:
 
 ## Bugs
 
-- The resistance effect from Elemental Resonance overwrites and replaces any existing [elixir](https://bg3.wiki/wiki/Elixir) effect on the character due to having the same [stack ID](https://bg3.wiki/wiki/Stack_ID).
+- The resistance effect from Elemental Resonance overwrites and replaces any existing [elixir](../../items/consumables/elixirs.md) effect on the character due to having the same [stack ID](../../core-rules/conditions.md).

@@ -16,11 +16,11 @@ uids:
 
 # Tempestuous Magic
 
-**Tempestuous Magic** is a [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) Sorcerer passive feature that enables you to safely disengage from enemies after casting a leveled spell.
+**Tempestuous Magic** is a [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) Sorcerer passive feature that enables you to safely disengage from enemies after casting a leveled spell.
 
 ## Description
 
-After you cast a Level 1 [Spell](https://bg3.wiki/wiki/Spell) or higher you can [Fly](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action) up to 9 m (30 ft) until the end of your turn without receiving [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks).
+After you cast a Level 1 [Spell](../../spells/spells.md) or higher you can [Fly](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) as a [Bonus Action](../../core-rules/resources.md) up to 9 m (30 ft) until the end of your turn without receiving [Opportunity Attacks](opportunity-attack.md).
 
 ## Technical details
 
@@ -44,4 +44,4 @@ Duration: 1 turn
 
 Classes:
 
-- Class level 1: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 1: [Sorcerer](../../classes/sorcerer.md)

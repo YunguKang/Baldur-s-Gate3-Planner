@@ -16,11 +16,11 @@ uids:
 
 # Elemental Adept: Acid
 
-**Elemental Adept: Acid** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept) feat. It allows spells and attacks to ignore [resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage. It also prevents the damage dice of Acid spells and attacks from rolling a 1.
+**Elemental Adept: Acid** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Elemental Adept](../../feats/feats.md) feat. It allows spells and attacks to ignore [resistance](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage. It also prevents the damage dice of Acid spells and attacks from rolling a 1.
 
 ## Description
 
-Spells you cast and attacks you make ignore [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage. In addition, when you deal Acid damage with a spell, you cannot roll a 1.*[See: Bugs]*
+Spells you cast and attacks you make ignore [Resistance](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage. In addition, when you deal Acid damage with a spell, you cannot roll a 1.*[See: Bugs]*
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept)
+Granted by the feats: [Elemental Adept](../../feats/feats.md)
 
 Used by creatures:
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../../creatures/lorroakan.md)
 
 ## Notes
 
@@ -44,4 +44,4 @@ Used by creatures:
 
 ## Bugs
 
-- The passive prevents not only spells, but also any attacks dealing primarily Acid damage from rolling a 1 on damage dice, such as a dragonborn's [Acid Breath](https://bg3.wiki/wiki/Acid_Breath).
+- The passive prevents not only spells, but also any attacks dealing primarily Acid damage from rolling a 1 on damage dice, such as a dragonborn's [Acid Breath](../actions/acid-breath.md).

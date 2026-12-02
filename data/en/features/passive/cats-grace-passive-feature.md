@@ -16,13 +16,13 @@ uids:
 
 # Cat's Grace (passive feature)
 
-> This article is about the passive granted by [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth). For the variant of Enhance Ability, see [Cat's Grace](https://bg3.wiki/wiki/Cat%27s_Grace).
+> This article is about the passive granted by [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md). For the variant of Enhance Ability, see [Cat's Grace](../../spells/level-2/cats-grace.md).
 
 **Cat's Grace** is a passive feature that enhances your dexterity as well as others.
 
 ## Description
 
-You gain [Cat's Grace](https://bg3.wiki/wiki/Cat%27s_Grace) and increase your [Dexterity](https://bg3.wiki/wiki/Dexterity) by 2, to a maximum of 20.
+You gain [Cat's Grace](../../spells/level-2/cats-grace.md) and increase your [Dexterity](../../core-rules/abilities/dexterity.md) by 2, to a maximum of 20.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 Granted by the equipment:
 
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth)
+- [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md)
 
 ## Notes
 
-- Because this passive has a cap of 20 Dexterity, it does not stack with most other bonuses to increase Dexterity above 20, except for the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss) bonus. For a detailed explanation of ability score stacking behaviour, see [Abilities](https://bg3.wiki/wiki/Abilities#Priority).
-- The +2 Dexterity bonus from Cat's Grace does not stack with the [Gloves of Dexterity](https://bg3.wiki/wiki/Gloves_of_Dexterity), as the gloves set Dexterity to a fixed value rather than granting a bonus.
+- Because this passive has a cap of 20 Dexterity, it does not stack with most other bonuses to increase Dexterity above 20, except for the [Mirror of Loss](../../meta/mirror-of-loss.md) bonus. For a detailed explanation of ability score stacking behaviour, see [Abilities](../../core-rules/abilities.md).
+- The +2 Dexterity bonus from Cat's Grace does not stack with the [Gloves of Dexterity](../../equipment/handwear/gloves-of-dexterity.md), as the gloves set Dexterity to a fixed value rather than granting a bonus.

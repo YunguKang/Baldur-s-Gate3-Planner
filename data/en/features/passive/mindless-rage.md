@@ -16,13 +16,13 @@ uids:
 
 # Mindless Rage
 
-**Mindless Rage** is a [Berserker](https://bg3.wiki/wiki/Berserker) Barbarian passive feature. While raging, these barbarians cannot be Charmed or Frightened.
+**Mindless Rage** is a [Berserker](../../classes/subclasses/berserker.md) Barbarian passive feature. While raging, these barbarians cannot be Charmed or Frightened.
 
 ## Description
 
 Your rage becomes all-consuming, repelling outside influence.
 
-While [Frenzied](https://bg3.wiki/wiki/Frenzied), you can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)), and [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) no longer ends your rage.
+While [Frenzied](https://bg3.wiki/wiki/Frenzied), you can't be [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md), and [Calm Emotions](../../spells/level-2/calm-emotions.md) no longer ends your rage.
 
 ## Technical details
 
@@ -36,4 +36,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Berserker](https://bg3.wiki/wiki/Berserker)
+- Class level 6: [Berserker](../../classes/subclasses/berserker.md)

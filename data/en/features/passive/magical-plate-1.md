@@ -16,7 +16,7 @@ uids:
 
 # Magical Plate (-1)
 
-> See also: [Magical Plate (-2)](https://bg3.wiki/wiki/Magical_Plate_(-2))
+> See also: [Magical Plate (-2)](magical-plate-2.md)
 
 **Magical Plate** is a passive feature that reduces incoming damage by 1.
 
@@ -34,8 +34,8 @@ UID
 
 Granted by the equipment:
 
-- [Adamantine Scale Mail](https://bg3.wiki/wiki/Adamantine_Scale_Mail)
-- [Blackguard's Plate](https://bg3.wiki/wiki/Blackguard%27s_Plate)
+- [Adamantine Scale Mail](../../equipment/armour/adamantine-scale-mail.md)
+- [Blackguard's Plate](../../equipment/armour/blackguards-plate.md)
 
 Used by creatures:
 

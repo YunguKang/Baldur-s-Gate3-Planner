@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While the wearer has [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)), each successful [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) causes the source of the Saving Throw to take 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+While the wearer has [Mage Armour](../../conditions/mage-armour-condition.md), each successful [Saving Throw](../../core-rules/saving-throws.md) causes the source of the Saving Throw to take 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -35,13 +35,13 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe)
+- [Moon Devotion Robe](../../equipment/armour/moon-devotion-robe.md)
 
 Used by creatures:
 
-- [Isobel](https://bg3.wiki/wiki/Isobel)
+- [Isobel](../../creatures/isobel.md)
 
 ## Bugs
 
-- Selûne's Protection is not activated by [Lunar Bulwark](https://bg3.wiki/wiki/Lunar_Bulwark), despite both being granted by the Moon Devotion Robe. The wearer must instead have the regular version of [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) cast on them for the passive's Radiant damage to function.
+- Selûne's Protection is not activated by [Lunar Bulwark](../../spells/level-1/lunar-bulwark.md), despite both being granted by the Moon Devotion Robe. The wearer must instead have the regular version of [Mage Armour](../../spells/level-1/mage-armour.md) cast on them for the passive's Radiant damage to function.
 - Selûne's Protection does not work for saving throws made against non-spell effects, such as weapon actions.

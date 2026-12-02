@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) also grants you a +2 to all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+[Shield of Faith](../../spells/level-1/shield-of-faith.md) also grants you a +2 to all [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnStatusApplied`
 
 Granted by the equipment:
 
-- [Viconia's Priestess Robe](https://bg3.wiki/wiki/Viconia%27s_Priestess_Robe)
+- [Viconia's Priestess Robe](../../equipment/armour/viconias-priestess-robe.md)

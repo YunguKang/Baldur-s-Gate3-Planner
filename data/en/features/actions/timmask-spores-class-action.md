@@ -30,23 +30,23 @@ properties:
 
 > This article is about the action granted by the Armour of the Sporekeeper. For other uses, see [Timmask Spores (disambiguation)](https://bg3.wiki/wiki/Timmask_Spores_(disambiguation)).
 
-**Timmask Spores** is a special class action available while equipping the [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper) as a [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) druid with [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity_(condition)) active.
+**Timmask Spores** is a special class action available while equipping the [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md) as a [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) druid with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md) active.
 
 ## Description
 
-Eject timmask spores that can [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures.
+Eject timmask spores that can [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~9**: 2d4 + 1 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~9**: 2d4 + 1 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - AoE: 2 m (7 ft) Radius
   - Targets: Everything in the radius
   - Creates Area: Timmask Spores
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -60,7 +60,7 @@ Spell flags
 
 ## Condition: Befuddled (Timmask Spores)
 
-**[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**
+**[Befuddled](../../conditions/befuddled-timmask-spores.md)**
 
 Duration: 1 turn
 
@@ -68,10 +68,10 @@ Duration: 1 turn
 
 ## Area: Timmask Spores
 
-**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Befuddled (Timmask Spores) **[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Affected entity can't control its actions and wanders around without direction.
+**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity can't control its actions and wanders around without direction.
 
 ## How to learn
 
 Other ways to learn:
 
-- Granted by the [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper) for a [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) druid with [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity_(condition)) active
+- Granted by the [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md) for a [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) druid with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md) active

@@ -23,17 +23,17 @@ properties:
 
 # Divine Intervention: Opulent Revival
 
-**Divine Intervention: Opulent Revival** is a [Cleric](https://bg3.wiki/wiki/Cleric) one-time class action that can perform a [Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention).
+**Divine Intervention: Opulent Revival** is a [Cleric](../../classes/cleric.md) one-time class action that can perform a [Divine Intervention](divine-intervention.md).
 
 ## Description
 
-Resurrect fallen companions with half their hit points, and restore all nearby allies as if they had [Long Rested](https://bg3.wiki/wiki/Long_Rest).
+Resurrect fallen companions with half their hit points, and restore all nearby allies as if they had [Long Rested](../../core-rules/resting.md).
 
 The caster can only use this feature once in their adventure.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 18 m (60 ft) Radius
@@ -49,17 +49,17 @@ UID
 
 Classes:
 
-- Class level 10: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 10: [Cleric](../../classes/cleric.md)
 
-This spell is a variation of:<br>[Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention)
+This spell is a variation of:<br>[Divine Intervention](divine-intervention.md)
 
 ## Bugs
 
 - This does not restore many abilities that should recharge after a long rest, such as:
   - Any of the new class resources added in Patch 8
-  - [Freecast](https://bg3.wiki/wiki/Freecast)
-  - [Indomitable](https://bg3.wiki/wiki/Indomitable)
-  - [Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms)
-  - [Portent](https://bg3.wiki/wiki/Portent)
-  - [Psionic Dominance](https://bg3.wiki/wiki/Psionic_Dominance)
+  - [Freecast](../illithid-powers/freecast.md)
+  - [Indomitable](../passive/indomitable.md)
+  - [Luck of the Far Realms](../illithid-powers/luck-of-the-far-realms.md)
+  - [Portent](../passive/portent.md)
+  - [Psionic Dominance](../illithid-powers/psionic-dominance.md)
 - Hit points are restored to characters based on the maximum hit points of *the caster*, not the affected character.

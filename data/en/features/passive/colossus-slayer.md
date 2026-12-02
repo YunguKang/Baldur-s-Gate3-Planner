@@ -19,11 +19,11 @@ properties:
 
 # Colossus Slayer
 
-**Colossus Slayer** is a [Hunter](https://bg3.wiki/wiki/Hunter) [Ranger](https://bg3.wiki/wiki/Ranger) passive feature. This ability allows them to deal extra damage to targets whose [Hit Points](https://bg3.wiki/wiki/Hit_Points) are below the maximum value.
+**Colossus Slayer** is a [Hunter](../../classes/subclasses/hunter.md) [Ranger](../../classes/ranger.md) passive feature. This ability allows them to deal extra damage to targets whose [Hit Points](../../core-rules/hit-points.md) are below the maximum value.
 
 ## Description
 
-Once per turn, your weapon attack deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage if the target is below its hit point maximum.
+Once per turn, your weapon attack deals an extra 1d8 [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage if the target is below its hit point maximum.
 
 ## Properties
 
@@ -45,8 +45,8 @@ Stats functor context: `OnDamage`
 
 Classes:
 
-- Class level 3: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 3: [Hunter](../../classes/subclasses/hunter.md)
 
 Used by creatures:
 
-- [Agile Guardian](https://bg3.wiki/wiki/Agile_Guardian), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [The Warden](https://bg3.wiki/wiki/The_Warden), [Vharranne](https://bg3.wiki/wiki/Vharranne)
+- [Agile Guardian](../../creatures/agile-guardian.md), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [The Warden](../../creatures/the-warden.md), [Vharranne](https://bg3.wiki/wiki/Vharranne)

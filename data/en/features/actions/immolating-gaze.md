@@ -26,22 +26,22 @@ properties:
 
 # Immolating Gaze
 
-**Immolating Gaze** is a class action granted by the [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet) that deals fire damage and potentially frightens the target.
+**Immolating Gaze** is a class action granted by the [Helldusk Helmet](../../equipment/headwear/helldusk-helmet.md) that deals fire damage and potentially frightens the target.
 
 ## Description
 
-Sear and [Frighten](https://bg3.wiki/wiki/Fearful) a target with nothing but your glower.
+Sear and [Frighten](../../conditions/fearful.md) a target with nothing but your glower.
 
-You deal an additional 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage against [Burning](https://bg3.wiki/wiki/Burning) creatures.
+You deal an additional 2d8 [Fire](../../core-rules/damage-types/fire.md) damage against [Burning](../../conditions/burning.md) creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -55,26 +55,26 @@ Spell flags
 
 ## Condition: Fearful
 
-**[Fearful](https://bg3.wiki/wiki/Fearful)**
+**[Fearful](../../conditions/fearful.md)**
 
 Duration: 3 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 - It must run from the source of its fear and cannot take any additional actions.
-- Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
+- Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
 ## How to learn
 
 Granted by items:
 
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet)
+- [Helldusk Helmet](../../equipment/headwear/helldusk-helmet.md)
 
 ## Notes
 
-- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](https://bg3.wiki/wiki/Frightened), such as [Countercharm](https://bg3.wiki/wiki/Countercharm) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
 
 ## Bugs
 
-- The additional damage against [Burning](https://bg3.wiki/wiki/Burning) creatures only applies on a successful saving throw in which case it deals (4d8)/2 [Fire](https://bg3.wiki/wiki/Fire) damage. On a failed save, the damage is still 2d8 [Fire](https://bg3.wiki/wiki/Fire).
+- The additional damage against [Burning](../../conditions/burning.md) creatures only applies on a successful saving throw in which case it deals (4d8)/2 [Fire](../../core-rules/damage-types/fire.md) damage. On a failed save, the damage is still 2d8 [Fire](../../core-rules/damage-types/fire.md).

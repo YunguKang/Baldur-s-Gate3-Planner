@@ -19,11 +19,11 @@ properties:
 
 # Aura of Protection
 
-**Aura of Protection** is a [Paladin](https://bg3.wiki/wiki/Paladin) class action which improves the Paladin's and all nearby allies' [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+**Aura of Protection** is a [Paladin](../../classes/paladin.md) class action which improves the Paladin's and all nearby allies' [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
-You and nearby allies gain a bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) equal to your [Charisma](https://bg3.wiki/wiki/Charisma) modifier. The aura disappears if you fall Unconscious.
+You and nearby allies gain a bonus to [Saving Throws](../../core-rules/saving-throws.md) equal to your [Charisma](../../core-rules/abilities/charisma.md) modifier. The aura disappears if you fall Unconscious.
 
 ## Properties
 
@@ -43,13 +43,13 @@ UID
 
 Duration: Permanent
 
-- The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 6: [Paladin](../../classes/paladin.md)
 
 ## Notes
 

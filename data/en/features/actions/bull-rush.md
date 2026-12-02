@@ -29,7 +29,7 @@ properties:
 
 # Bull Rush
 
-**Bull Rush** is a special class action granted by [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth) that lets the wearer charge forward and potentially knock over all enemies along the path.
+**Bull Rush** is a special class action granted by [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md) that lets the wearer charge forward and potentially knock over all enemies along the path.
 
 ## Description
 
@@ -39,9 +39,9 @@ Doesn't provoke Opportunity Attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: [Action](../../core-rules/resources.md) + [Movement Speed](../../core-rules/resources.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - AoE: 9 m (30 ft) Line
   - Pushes: 3 m (10 ft)
   - Recharge: Per turn
@@ -60,7 +60,7 @@ Spell flags
 
 Granted by items:
 
-- [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth)
+- [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md)
 
 ## Notes
 
@@ -69,5 +69,5 @@ Granted by items:
 
 ## Bugs
 
-- The in-game tooltip is not accurate. It is duplicated from the similar [Primal Stampede](https://bg3.wiki/wiki/Primal_Stampede) ability. In particular, the tooltip says Bull Rush does damage, knocks targets prone, and is only available while [Raging](https://bg3.wiki/wiki/Rage), none of which are true.
-- The combat log erroneously shows the formula for [spell save DC](https://bg3.wiki/wiki/Spell_save_DC), often showing a calculation that does not add up to the final DC. The actual value is calculated using [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
+- The in-game tooltip is not accurate. It is duplicated from the similar [Primal Stampede](primal-stampede.md) ability. In particular, the tooltip says Bull Rush does damage, knocks targets prone, and is only available while [Raging](rage.md), none of which are true.
+- The combat log erroneously shows the formula for [spell save DC](../../core-rules/dice-rolls.md), often showing a calculation that does not add up to the final DC. The actual value is calculated using [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).

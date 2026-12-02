@@ -16,13 +16,13 @@ uids:
 
 # Ambusher (+2)
 
-> Not to be confused with [Ambusher](https://bg3.wiki/wiki/Ambusher) and [Ambusher (+1)](https://bg3.wiki/wiki/Ambusher_(%2B1))
+> Not to be confused with [Ambusher](../../equipment/weapons/ambusher.md) and [Ambusher (+1)](ambusher-plus-1.md)
 
 **Ambusher** is a passive feature that enhances the user's initiative in combat.
 
 ## Description
 
-Gain a +2 bonus to [Initiative Rolls](https://bg3.wiki/wiki/Initiative).
+Gain a +2 bonus to [Initiative Rolls](../../core-rules/initiative.md).
 
 ## Technical details
 
@@ -34,5 +34,5 @@ UID
 
 Granted by the equipment:
 
-- [Bhaalist Armour](https://bg3.wiki/wiki/Bhaalist_Armour)
-- [Elegant Studded Leather](https://bg3.wiki/wiki/Elegant_Studded_Leather)
+- [Bhaalist Armour](../../equipment/armour/bhaalist-armour.md)
+- [Elegant Studded Leather](../../equipment/armour/elegant-studded-leather.md)

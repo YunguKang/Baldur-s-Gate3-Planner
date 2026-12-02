@@ -23,21 +23,21 @@ properties:
 
 # Shrouded in Shadow
 
-**Shrouded in Shadow** is a class action granted by the [Shadow of Menzoberranzan](https://bg3.wiki/wiki/Shadow_of_Menzoberranzan). It allows the wearer to become briefly [Invisible](https://bg3.wiki/wiki/Invisible) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+**Shrouded in Shadow** is a class action granted by the [Shadow of Menzoberranzan](../../equipment/headwear/shadow-of-menzoberranzan.md). It allows the wearer to become briefly [Invisible](../../conditions/invisible.md) once per [Short Rest](../../core-rules/resting.md).
 
 ## Description
 
-Become [Invisible](https://bg3.wiki/wiki/Invisible).
+Become [Invisible](../../conditions/invisible.md).
 
 Invisibilility ends early if you attack, cast another spell, take an action, or take damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 2 turns
 
 ## Technical details
@@ -52,11 +52,11 @@ Spell flags
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
 Duration: 2 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
@@ -64,4 +64,4 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 Granted by items:
 
-- [Shadow of Menzoberranzan](https://bg3.wiki/wiki/Shadow_of_Menzoberranzan)
+- [Shadow of Menzoberranzan](../../equipment/headwear/shadow-of-menzoberranzan.md)

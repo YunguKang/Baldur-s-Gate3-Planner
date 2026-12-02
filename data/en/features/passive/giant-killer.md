@@ -20,7 +20,7 @@ properties:
 
 # Giant Killer
 
-**Giant Killer** is a [Hunter](https://bg3.wiki/wiki/Hunter) ranger passive feature and reaction. This ability allows rangers to retaliate with a melee attack using their reactions when attacked by a large creature.
+**Giant Killer** is a [Hunter](../../classes/subclasses/hunter.md) ranger passive feature and reaction. This ability allows rangers to retaliate with a melee attack using their reactions when attacked by a large creature.
 
 ## Description
 
@@ -30,7 +30,7 @@ Prerequisite: You must be able to see the creature, and it must be within 1.5 m 
 
 ## Properties
 
-- **Details**: Cost: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Details**: Cost: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -53,8 +53,8 @@ If a Large or bigger creature attacks you, you can retaliate with a melee attack
 
 Classes:
 
-- Class level 3: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 3: [Hunter](../../classes/subclasses/hunter.md)
 
 ## Notes
 
-- Many larger creatures have attack ranges greater than 2 m (7 ft). As a result, these creatures will often attack from too far away to trigger this reaction. This range cannot be improved by equipping an [Extra Reach](https://bg3.wiki/wiki/Extra_Reach) weapon.
+- Many larger creatures have attack ranges greater than 2 m (7 ft). As a result, these creatures will often attack from too far away to trigger this reaction. This range cannot be improved by equipping an [Extra Reach](../../equipment/weapon-properties/extra-reach.md) weapon.

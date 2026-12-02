@@ -19,15 +19,15 @@ properties:
 
 # Channel Divinity: War God's Blessing
 
-**Channel Divinity: War God's Blessing** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) that allows the user to guide an ally's attacks.
+**Channel Divinity: War God's Blessing** is a [passive feature](../../core-rules/passive-feature.md) that allows the user to guide an ally's attacks.
 
 ## Description
 
-Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Details**: Cost: [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Details**: Cost: [Channel Divinity Charge](../other/channel-divinity-charge.md)
 
 ## Technical details
 
@@ -39,9 +39,9 @@ Property flags: Highlighted
 
 ## Reaction: War God's Blessing
 
-[War God's Blessing](https://bg3.wiki/wiki/War_God%27s_Blessing) (Reaction + Channel Divinity Charge)
+[War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) (Reaction + Channel Divinity Charge)
 
-Grant a nearby ally a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Grant a nearby ally a +10 bonus to their [Attack Roll](../../core-rules/attacks.md).
 
 - Targets: Nearby ally
 - Ask
@@ -51,8 +51,8 @@ Grant a nearby ally a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Att
 
 Classes:
 
-- Class level 6: [War Domain](https://bg3.wiki/wiki/War_Domain)
+- Class level 6: [War Domain](../../classes/subclasses/war-domain.md)
 
 Used by creatures:
 
-- [Adrielle](https://bg3.wiki/wiki/Adrielle), [Bel](https://bg3.wiki/wiki/Bel), [Dorikel](https://bg3.wiki/wiki/Dorikel), [Furek](https://bg3.wiki/wiki/Furek), [Ghulen](https://bg3.wiki/wiki/Ghulen), [Keris](https://bg3.wiki/wiki/Keris), [Merim](https://bg3.wiki/wiki/Merim), [Mola](https://bg3.wiki/wiki/Mola), [Nola](https://bg3.wiki/wiki/Nola)
+- [Adrielle](../../creatures/adrielle.md), [Bel](https://bg3.wiki/wiki/Bel), [Dorikel](https://bg3.wiki/wiki/Dorikel), [Furek](https://bg3.wiki/wiki/Furek), [Ghulen](https://bg3.wiki/wiki/Ghulen), [Keris](https://bg3.wiki/wiki/Keris), [Merim](../../creatures/merim.md), [Mola](https://bg3.wiki/wiki/Mola), [Nola](https://bg3.wiki/wiki/Nola)

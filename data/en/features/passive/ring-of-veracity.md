@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain an [Advantage](https://bg3.wiki/wiki/Advantage) on [Insight Checks](https://bg3.wiki/wiki/Insight).
+You gain an [Advantage](../../core-rules/advantage.md) on [Insight Checks](../../core-rules/skills/insight.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Truthfulness](https://bg3.wiki/wiki/Ring_of_Truthfulness)
+- [Ring of Truthfulness](../../equipment/rings/ring-of-truthfulness.md)

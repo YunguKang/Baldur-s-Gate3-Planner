@@ -17,13 +17,13 @@ uids:
 
 # Brutal Critical
 
-> See also: [Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks)
+> See also: [Savage Attacks](savage-attacks.md)
 
-**Brutal Critical** is a [Barbarian](https://bg3.wiki/wiki/Barbarian) passive feature. The barbarian makes their critical hits even deadlier.
+**Brutal Critical** is a [Barbarian](../../classes/barbarian.md) passive feature. The barbarian makes their critical hits even deadlier.
 
 ## Description
 
-You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
+You've trained to strike swift and true. When you land a [Critical Hit](../../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 
 ## Technical details
 
@@ -37,17 +37,17 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 9: [Barbarian](https://bg3.wiki/wiki/Barbarian)
+- Class level 9: [Barbarian](../../classes/barbarian.md)
 
 Used by creatures:
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Gilded Minotaur](https://bg3.wiki/wiki/Gilded_Minotaur), [Lady Flux](https://bg3.wiki/wiki/Lady_Flux), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard), [Minotaur](https://bg3.wiki/wiki/Minotaur), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma)
+- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Gilded Minotaur](../../creatures/gilded-minotaur.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Minotaur](../../creatures/minotaur.md), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma)
 
 ## Notes
 
-- This feature only applies to main hand melee weapon attacks or unarmed melee attacks. For comparison, [Savage Attacks](https://bg3.wiki/wiki/Savage_Attacks), a similar racial feature, only applies to melee weapon attacks (main hand or offhand) and not unarmed attacks.
-- Weapons that deal multiple damage dice like [greatswords](https://bg3.wiki/wiki/Greatswords) or [mauls](https://bg3.wiki/wiki/Mauls) will only receive a single extra damage die from this feature. For example, this feature will add only 1d6 damage to a greatsword critical hit (2d6 base damage), but 1d12 damage to a greataxe critical hit (1d12 base damage).
+- This feature only applies to main hand melee weapon attacks or unarmed melee attacks. For comparison, [Savage Attacks](savage-attacks.md), a similar racial feature, only applies to melee weapon attacks (main hand or offhand) and not unarmed attacks.
+- Weapons that deal multiple damage dice like [greatswords](../../equipment/other/greatswords.md) or [mauls](../../equipment/other/mauls.md) will only receive a single extra damage die from this feature. For example, this feature will add only 1d6 damage to a greatsword critical hit (2d6 base damage), but 1d12 damage to a greataxe critical hit (1d12 base damage).
 
 ## Bugs
 
-- If the creature with this passive has a passive that deals damage back to attackers, such as [Caustic Reprisal](https://bg3.wiki/wiki/Caustic_Reprisal) or [Exoskeletal Endurance](https://bg3.wiki/wiki/Exoskeletal_Endurance), then being *hit* by a critical hit adds another die to the damage dealt back to the attacker.[*verify*]
+- If the creature with this passive has a passive that deals damage back to attackers, such as [Caustic Reprisal](caustic-reprisal.md) or [Exoskeletal Endurance](exoskeletal-endurance.md), then being *hit* by a critical hit adds another die to the damage dealt back to the attacker.[*verify*]

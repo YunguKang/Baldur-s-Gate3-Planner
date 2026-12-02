@@ -19,11 +19,11 @@ uids:
 
 # Unstable Backlash
 
-**Unstable Backlash** is a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) barbarian passive feature/reaction. While [raging](https://bg3.wiki/wiki/Rage:_Wild_Magic), receiving damage triggers the effects of Wild Magic.
+**Unstable Backlash** is a [Wild Magic](../../classes/subclasses/wild-magic-barbarian-subclass.md) barbarian passive feature/reaction. While [raging](../actions/rage-wild-magic.md), receiving damage triggers the effects of Wild Magic.
 
 ## Description
 
-While enraged, when you take damage or fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you trigger another Wild Magic effect that replaces the current one.
+While enraged, when you take damage or fail a [Saving Throw](../../core-rules/saving-throws.md), you trigger another Wild Magic effect that replaces the current one.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Unstable Backlash (Reaction)
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), when you take damage or fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you trigger another [Wild Magic effect](https://bg3.wiki/wiki/Wild_Magic_table_(barbarian)). This replaces your current Wild Magic effect.
+While [Raging](../../conditions/rage-condition.md), when you take damage or fail a [Saving Throw](../../core-rules/saving-throws.md), you trigger another [Wild Magic effect](https://bg3.wiki/wiki/Wild_Magic_table_(barbarian)). This replaces your current Wild Magic effect.
 
 - Ask
 - UID `Interrupt_Unstable_Backlash`
@@ -46,7 +46,7 @@ While [Raging](https://bg3.wiki/wiki/Rage_(condition)), when you take damage or 
 
 Classes:
 
-- Class level 10: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 10: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Bugs
 

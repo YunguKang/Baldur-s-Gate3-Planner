@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While [Drunk](https://bg3.wiki/wiki/Drunk) you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and you gain [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your [Constitution](https://bg3.wiki/wiki/Constitution) Modifier at the start of your turn.
+While [Drunk](../../conditions/drunk.md) you have [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md), and you gain [Temporary Hit Points](../../core-rules/hit-points.md) equal to your [Constitution](../../core-rules/abilities/constitution.md) Modifier at the start of your turn.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth)
+- [Drunken Cloth](../../equipment/armour/drunken-cloth.md)
 
 ## Notes
 
-- Snowy Liver works with [Drunk](https://bg3.wiki/wiki/Drunk), [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) or [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) conditions
+- Snowy Liver works with [Drunk](../../conditions/drunk.md), [Alcohol](../../conditions/alcohol-condition.md) or [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) conditions

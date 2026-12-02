@@ -15,11 +15,11 @@ uids:
 
 # War Caster: Concentration
 
-**War Caster: Concentration** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [War Caster](https://bg3.wiki/wiki/War_Caster) feat. It grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) saving throws.
+**War Caster: Concentration** is a [passive feature](../../core-rules/passive-feature.md) granted by the [War Caster](../../feats/feats.md) feat. It grants [Advantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) saving throws.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
+You have [Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) to maintain [Concentration](../../core-rules/concentration.md) on a spell.
 
 ## Technical details
 
@@ -31,12 +31,12 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [War Caster](https://bg3.wiki/wiki/War_Caster)
+Granted by the feats: [War Caster](../../feats/feats.md)
 
 Used by creatures:
 
-- [Bert Adams](https://bg3.wiki/wiki/Bert_Adams), [Blunder Bob](https://bg3.wiki/wiki/Blunder_Bob), [Far'aag](https://bg3.wiki/wiki/Far%27aag), [For'reth](https://bg3.wiki/wiki/For%27reth), [Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Jeera](https://bg3.wiki/wiki/Jeera), [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver), [Redcap Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage), [Redcap Mystic Cannoneer](https://bg3.wiki/wiki/Redcap_Mystic_Cannoneer), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Tska'an](https://bg3.wiki/wiki/Tska%27an), [Two-Toes Rischer](https://bg3.wiki/wiki/Two-Toes_Rischer), [Umr'a'ac](https://bg3.wiki/wiki/Umr%27a%27ac), [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor), [Yy'rul](https://bg3.wiki/wiki/Yy%27rul), [Zhendila](https://bg3.wiki/wiki/Zhendila)
+- [Bert Adams](https://bg3.wiki/wiki/Bert_Adams), [Blunder Bob](https://bg3.wiki/wiki/Blunder_Bob), [Far'aag](../../creatures/faraag.md), [For'reth](https://bg3.wiki/wiki/For'reth), [Ghush'ins](https://bg3.wiki/wiki/Ghush'ins), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Jeera](https://bg3.wiki/wiki/Jeera), [Moonlight Sliver](../../creatures/moonlight-sliver.md), [Redcap Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage), [Redcap Mystic Cannoneer](https://bg3.wiki/wiki/Redcap_Mystic_Cannoneer), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Tska'an](../../creatures/tskaan.md), [Two-Toes Rischer](https://bg3.wiki/wiki/Two-Toes_Rischer), [Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac), [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor), [Yy'rul](https://bg3.wiki/wiki/Yy'rul), [Zhendila](https://bg3.wiki/wiki/Zhendila)
 
 ## Brief preview
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
+You have [Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) to maintain [Concentration](../../core-rules/concentration.md) on a spell.

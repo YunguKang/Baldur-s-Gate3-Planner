@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When this weapon lands a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), it also [Slows](https://bg3.wiki/wiki/Slowed) the target creature.
+When this weapon lands a [Critical Hit](../../core-rules/critical-hit.md), it also [Slows](../../conditions/slowed.md) the target creature.
 
 ## Technical details
 
@@ -32,19 +32,19 @@ Stats functor context: `OnDamage`
 
 ## Condition: Slowed
 
-**[Slowed](https://bg3.wiki/wiki/Slowed)**
+**[Slowed](../../conditions/slowed.md)**
 
 Duration: 2 turns
 
-- Affected entity's [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) is halved, and its [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
-- The entity can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction)*[[See Notes](https://bg3.wiki/wiki/Slowed#Notes)]* or make more than 1 attack per turn,*[[See: Bugs](https://bg3.wiki/wiki/Slowed#Bugs)]* and can only take either an [Action](https://bg3.wiki/wiki/Resources#Action) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
-- Spells cast might be delayed for 1 turn.*[[See: Bugs](https://bg3.wiki/wiki/Slowed#Bugs)]*
+- Affected entity's [Movement Speed](../../core-rules/resources.md) is halved, and its [Armour Class](../../core-rules/armour-class.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
+- The entity can't take [Reactions](../../core-rules/resources.md)*[[See Notes](../../conditions/slowed.md)]* or make more than 1 attack per turn,*[[See: Bugs](../../conditions/slowed.md)]* and can only take either an [Action](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
+- Spells cast might be delayed for 1 turn.*[[See: Bugs](../../conditions/slowed.md)]*
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Blightbringer](https://bg3.wiki/wiki/Blightbringer)
+- [Blightbringer](../../equipment/weapons/blightbringer.md)
 
 ## Notes
 

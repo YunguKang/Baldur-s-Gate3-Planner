@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you deal damage with a [Cantrip](https://bg3.wiki/wiki/Cantrip), you gain [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy) for 2 turns.
+When you deal damage with a [Cantrip](../../spells/lists/list-of-cantrips.md), you gain [Arcane Synergy](../../conditions/arcane-synergy.md) for 2 turns.
 
 ## Technical details
 
@@ -34,18 +34,18 @@ Stats functor context: `OnDamage`
 
 ## Condition: Arcane Synergy
 
-**[Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy)**
+**[Arcane Synergy](../../conditions/arcane-synergy.md)**
 
 Duration: 2 turns
 
-- Weapon attacks deal additional damage equal to affected entity's [Spell Casting Ability Modifier](https://bg3.wiki/wiki/Spells#Spellcasting_Ability_and_Proficiency).
+- Weapon attacks deal additional damage equal to affected entity's [Spell Casting Ability Modifier](../../spells/spells.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Ring of Arcane Synergy](https://bg3.wiki/wiki/Ring_of_Arcane_Synergy)
+- [Ring of Arcane Synergy](../../equipment/rings/ring-of-arcane-synergy.md)
 
 Used by creatures:
 
-- [Far'aag](https://bg3.wiki/wiki/Far%27aag)
+- [Far'aag](../../creatures/faraag.md)

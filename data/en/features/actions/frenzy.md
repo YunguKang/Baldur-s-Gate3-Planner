@@ -21,19 +21,19 @@ properties:
 
 # Frenzy
 
-**Frenzy** is a [Berserker](https://bg3.wiki/wiki/Berserker) [barbarian](https://bg3.wiki/wiki/Barbarian) bonus action that is a variant of [Rage](https://bg3.wiki/wiki/Rage). It turns the Berserker's anger into an uncontrollable fury and grants additional abilities in addition to those from Rage. Wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) triggers the [Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded) condition, removing some benefits of Frenzy.
+**Frenzy** is a [Berserker](../../classes/subclasses/berserker.md) [barbarian](../../classes/barbarian.md) bonus action that is a variant of [Rage](rage.md). It turns the Berserker's anger into an uncontrollable fury and grants additional abilities in addition to those from Rage. Wearing [Heavy Armour](../../equipment/armour/armour.md) triggers the [Rage Impeded](https://bg3.wiki/wiki/Rage_Impeded) condition, removing some benefits of Frenzy.
 
 ## Description
 
-Your [Rage](https://bg3.wiki/wiki/Rage_(condition)) turns into a frenzy! You gain [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) and [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](frenzied-strike.md) and [Enraged Throw](enraged-throw.md). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
 
-Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../../core-rules/resistances.md) to physical damage, and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 Available only in combat.<br>Rage ends early if you don't attack an enemy or take damage each turn.<br>You can't cast or concentrate on spells while raging.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Rage Charge](../other/rage-charge.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -48,8 +48,8 @@ UID
 
 ## Grants:
 
-- [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike)
-- [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw)
+- [Frenzied Strike](frenzied-strike.md)
+- [Enraged Throw](enraged-throw.md)
 - [Improvised Melee Weapon (Bonus Action)](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action))
 
 ## Condition: Frenzied
@@ -59,8 +59,8 @@ UID
 Duration: 10 turns
 
 - Deal an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.
-- Also has Resistance to [physical damage](https://bg3.wiki/wiki/Damage_Types), and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).
-- Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells).
+- Also has Resistance to [physical damage](../../core-rules/damage.md), and [Advantage](../../core-rules/advantage.md) on Strength [checks](../../core-rules/abilities.md) and [saving throws](../../core-rules/saving-throws.md).
+- Cannot cast or concentrate on [spells](../../spells/spells.md).
 
 ## Condition: Rage Impeded
 
@@ -68,15 +68,15 @@ Duration: 10 turns
 
 Duration: Permanent
 
-- Weighed down by [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour). Until the armour is removed, [Raging](https://bg3.wiki/wiki/Rage) won't grant extra damage, [resistance](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to physical damage, or [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Weighed down by [Heavy Armour](../../equipment/armour/armour.md). Until the armour is removed, [Raging](rage.md) won't grant extra damage, [resistance](../../core-rules/damage.md) to physical damage, or [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Berserker](https://bg3.wiki/wiki/Berserker)
+- Class level 3: [Berserker](../../classes/subclasses/berserker.md)
 
-Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard), and [Morgya](https://bg3.wiki/wiki/Morgya)
+Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), and [Morgya](../../creatures/morgya.md)
 
 ## Bugs
 

@@ -16,11 +16,11 @@ uids:
 
 # Primal Strike
 
-**Primal Strike** is a [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druid passive feature that makes their beast form attacks count as magical damage.
+**Primal Strike** is a [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) Druid passive feature that makes their beast form attacks count as magical damage.
 
 ## Description
 
-While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to non-magical damage.
+While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](../../core-rules/resistances.md) and [Immunity](../../core-rules/damage.md) to non-magical damage.
 
 ## Technical details
 
@@ -36,7 +36,7 @@ Boost context: `OnAttack`
 
 Classes:
 
-- Class level 6: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 6: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
 Used by creatures:
 

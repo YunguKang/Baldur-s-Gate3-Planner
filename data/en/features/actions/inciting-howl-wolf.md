@@ -23,9 +23,9 @@ properties:
 
 # Inciting Howl (Wolf)
 
-> This article is about the dire wolf action. For the Wolf Heart barbarian action, see [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl). For a stronger version used by some dire wolves, see [Savage Howl](https://bg3.wiki/wiki/Savage_Howl).
+> This article is about the dire wolf action. For the Wolf Heart barbarian action, see [Inciting Howl](inciting-howl.md). For a stronger version used by some dire wolves, see [Savage Howl](https://bg3.wiki/wiki/Savage_Howl).
 
-**Inciting Howl** is a [Wild Shape: Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf) Action. Wolves use this ability to increase their allies' [movement speed](https://bg3.wiki/wiki/Movement_speed).
+**Inciting Howl** is a [Wild Shape: Wolf](wild-shape-wolf.md) Action. Wolves use this ability to increase their allies' [movement speed](../../core-rules/resources.md).
 
 ## Description
 
@@ -33,7 +33,7 @@ Gather your pack. Each ally within earshot can move an additional 3 m (10 ft) du
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
@@ -56,4 +56,4 @@ Duration: 1 turn
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf)
+Used by creatures: [Wild Shape: Wolf](wild-shape-wolf.md)

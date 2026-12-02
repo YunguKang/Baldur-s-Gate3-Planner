@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer [Disengages](https://bg3.wiki/wiki/Disengage), they also create a foggy cloud with 2 m (7 ft) radius that lasts for 1 turn.
+When the wearer [Disengages](../actions/disengage.md), they also create a foggy cloud with 2 m (7 ft) radius that lasts for 1 turn.
 
 ## Technical details
 
@@ -32,23 +32,23 @@ Stats functor context: `OnCast`
 
 ## Area: Fog
 
-**[Fog](https://bg3.wiki/wiki/Fog)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Heavily Obscures and Blinds creatures within. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Blinded **[Blinded](https://bg3.wiki/wiki/Blinded)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+**[Fog](https://bg3.wiki/wiki/Fog)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Heavily Obscures and Blinds creatures within. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume)
+- [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md)
 
 ## Notes
 
-- The effect produces a miniature [fog cloud](https://bg3.wiki/wiki/Fog), obscuring and [blinding](https://bg3.wiki/wiki/Blinded) all creatures within. This makes it very useful for thievery and getting [Advantage](https://bg3.wiki/wiki/Advantage) on enemies threatening the user.
+- The effect produces a miniature [fog cloud](https://bg3.wiki/wiki/Fog), obscuring and [blinding](../../conditions/blinded.md) all creatures within. This makes it very useful for thievery and getting [Advantage](../../core-rules/advantage.md) on enemies threatening the user.
 - This effect triggers when using one of the disengage actions:
-  - [Cunning Action: Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage)
-  - [Disengage](https://bg3.wiki/wiki/Disengage)
+  - [Cunning Action: Disengage](../actions/cunning-action-disengage.md)
+  - [Disengage](../actions/disengage.md)
   - [Disengage: Bonus Action](https://bg3.wiki/wiki/Disengage:_Bonus_Action)
-  - [Step of the Wind: Disengage](https://bg3.wiki/wiki/Step_of_the_Wind:_Disengage)
-- It *does not* trigger when disengaging through [Cautious Healer](https://bg3.wiki/wiki/Cautious_Healer)
+  - [Step of the Wind: Disengage](../actions/step-of-the-wind-disengage.md)
+- It *does not* trigger when disengaging through [Cautious Healer](cautious-healer.md)
 - The cloud's area can be expanded each turn if disengaging in a spot which adds any amount of *new* area to the cloud's existing mass, and given some portion of the new cloud overlaps a section of the current cloud's mass. In this way, the whole of the mass's duration is reset with each addition, and may be expanded indefinitely.
 - Within the cloud, a wearer illuminated by an effect will meet both the requirements for "obscured" and "illuminated" equipment.
 - While the cloud will not block line of sight for enemy ranged attacks once in combat, it does block vision for enemies into and behind the cloud for characters in stealth, bypassing the stealth check.

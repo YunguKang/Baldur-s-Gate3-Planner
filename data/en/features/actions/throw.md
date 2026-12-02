@@ -22,7 +22,7 @@ properties:
 
 # Throw
 
-**Throw** is a common [Action](../../core-rules/resources.md) which allows the user to throw certain [Weapons](https://bg3.wiki/wiki/Weapon), [Consumables](../../items/consumables/consumables.md), environmental objects, and even other creatures.
+**Throw** is a common [Action](../../core-rules/resources.md) which allows the user to throw certain [Weapons](../../equipment/weapons/weapons.md), [Consumables](../../items/consumables/consumables.md), environmental objects, and even other creatures.
 
 ## Description
 
@@ -45,9 +45,9 @@ The range depends on the weight of the object, see below. Range for picking up o
 - Damage:
   - For weapons with the [Thrown](../../unsorted/thrown.md) property, the damage and damage type are the same as the weapon's melee damage.
   - For other objects and creatures, damage is determined by the weight[1] of the object being thrown:
-    - Light objects, under Weight: 10 kg (20 lb):<br>1 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage
-    - Medium objects, Weight: 10 kg (20 lb) - 50 kg / 100 lb:<br>1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage
-    - Heavy objects, over Weight: 50 kg (100 lb):<br>2d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage
+    - Light objects, under Weight: 10 kg (20 lb):<br>1 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage
+    - Medium objects, Weight: 10 kg (20 lb) - 50 kg / 100 lb:<br>1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage
+    - Heavy objects, over Weight: 50 kg (100 lb):<br>2d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage
 - If the thrown object or creature is over half the target's weight, the target is knocked back 2 m (7 ft).[1]
 - If the thrown object or creature is heavier than the target, the target becomes [Prone](../../conditions/prone.md) (*no* saving throw).[1]
 - A thrown creature always lands [Prone](../../conditions/prone.md) (*no* saving throw).
@@ -67,7 +67,7 @@ The formula's output is adjusted to 3 meters if it would have been lower and 18 
 
 Duration: 1 turn
 
-- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
 - A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
 - Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
@@ -75,32 +75,32 @@ Duration: 1 turn
 
 ## Notes
 
-- Throw is an explicitly defined action with an exhaustive list of interactions in the game's code. Throw is its own type of action, separate from weapon attacks, even when used with [Thrown](../../unsorted/thrown.md) weapons. [Weapon actions](weapon-actions.md) are explicitly defined to work with weapon attacks, and so cannot be used with Throw. Another major consequence of this is that thrown weapons do not trigger most 'on-hit' passives, except for those mentioned below. In addition, thrown weapons do not apply any innate extra damage (e.g., the 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage from the [Shining Staver-of-Skulls](https://bg3.wiki/wiki/Shining_Staver-of-Skulls)) or any damage from [coatings](../../items/consumables/coatings.md) or [dipping](dip.md).
+- Throw is an explicitly defined action with an exhaustive list of interactions in the game's code. Throw is its own type of action, separate from weapon attacks, even when used with [Thrown](../../unsorted/thrown.md) weapons. [Weapon actions](weapon-actions.md) are explicitly defined to work with weapon attacks, and so cannot be used with Throw. Another major consequence of this is that thrown weapons do not trigger most 'on-hit' passives, except for those mentioned below. In addition, thrown weapons do not apply any innate extra damage (e.g., the 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage from the [Shining Staver-of-Skulls](../../equipment/weapons/shining-staver-of-skulls.md)) or any damage from [coatings](../../items/consumables/coatings.md) or [dipping](dip.md).
   - The following interactions are explicitly coded to work with Throw:
-    - [Slinging Shoes](https://bg3.wiki/wiki/Slinging_Shoes) deal an additional 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage when thrown, even on a miss.
-    - [Nyrulna](https://bg3.wiki/wiki/Nyrulna) deals 3d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage in a 6 m (20 ft) blast when thrown, even on a miss.
-    - [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber) deals an additional 1d4 [Lightning](../../unsorted/lightning.md) damage when thrown, even on a miss.
-    - [Boo](https://bg3.wiki/wiki/Boo) can [Blind](../../conditions/blinded.md) a target that fails a [DC](../../core-rules/dice-rolls.md) 15 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) when thrown, though the duration lasts for less than one full combat round, ending at the start of the Blinded target's [turn](../../core-rules/turn-based-mode.md).
-    - A [dwarf](../../races/dwarf.md) throwing the [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower) deals an additional 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage to targets of Medium [size](https://bg3.wiki/wiki/Size) or smaller. For targets larger than Medium, this damage increases to 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
-    - Creatures marked with [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) take an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage when hit by a thrown weapon from the spell's caster.
-    - All variants of [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver) infuse a weapon so that it deals an additional 1d6 of the chosen elemental damage type when thrown.
+    - [Slinging Shoes](../../equipment/footwear/slinging-shoes.md) deal an additional 2d4 [Psychic](../../core-rules/damage-types/psychic.md) damage when thrown, even on a miss.
+    - [Nyrulna](../../equipment/weapons/nyrulna.md) deals 3d4 [Thunder](../../core-rules/damage-types/thunder.md) damage in a 6 m (20 ft) blast when thrown, even on a miss.
+    - [Lightning Jabber](../../equipment/weapons/lightning-jabber.md) deals an additional 1d4 [Lightning](../../unsorted/lightning.md) damage when thrown, even on a miss.
+    - [Boo](https://bg3.wiki/wiki/Boo) can [Blind](../../conditions/blinded.md) a target that fails a [DC](../../core-rules/dice-rolls.md) 15 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) when thrown, though the duration lasts for less than one full combat round, ending at the start of the Blinded target's [turn](../../core-rules/turn-based-mode.md).
+    - A [dwarf](../../races/dwarf.md) throwing the [Dwarven Thrower](../../equipment/weapons/dwarven-thrower.md) deals an additional 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage to targets of Medium [size](../../core-rules/creature-size.md) or smaller. For targets larger than Medium, this damage increases to 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
+    - Creatures marked with [Hunter's Mark](../../spells/level-1/hunters-mark.md) take an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage when hit by a thrown weapon from the spell's caster.
+    - All variants of [Elemental Cleaver](elemental-cleaver.md) infuse a weapon so that it deals an additional 1d6 of the chosen elemental damage type when thrown.
     - Throwing a [Burning](../../conditions/burning.md) object at a target sets the thrower on fire, even on a miss. However, this does not occur if the thrown object impacts only the ground.
-  - The [Ring of Flinging](https://bg3.wiki/wiki/Ring_of_Flinging) and [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo) provide an additional 1d4 [Weapon](https://bg3.wiki/wiki/Weapon) damage to all Throw attacks.
-  - Any boosts to weapon damage that do *not* check for melee or weapon attack rolls *are* applied to thrown weapon attacks. Examples include the [Caustic Band](https://bg3.wiki/wiki/Caustic_Band), [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves), [Rage](https://bg3.wiki/wiki/Rage), [Crusader's Mantle](https://bg3.wiki/wiki/Crusader's_Mantle), etc.
+  - The [Ring of Flinging](../../equipment/rings/ring-of-flinging.md) and [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo) provide an additional 1d4 [Weapon](../../equipment/weapons/weapons.md) damage to all Throw attacks.
+  - Any boosts to weapon damage that do *not* check for melee or weapon attack rolls *are* applied to thrown weapon attacks. Examples include the [Caustic Band](../../equipment/rings/caustic-band.md), [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md), [Rage](rage.md), [Crusader's Mantle](../../spells/level-3/crusaders-mantle.md), etc.
 - A creature can throw items and other creatures weighing up to 0.2⋅STR2 kg.[3] For example, with a [Strength](../../core-rules/abilities/strength.md) score of 18, the weight limit for Throw is 64.8 kg (129.6 lb).
   - It requires a Strength of at least 20 to pick up a Medium humanoid (75 kg (150 lb)).
-- Throw triggers [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) and can be used without an [Action](../../core-rules/resources.md) after triggering Extra Attack.
-- [Berserker](https://bg3.wiki/wiki/Berserker) Barbarians have the improved throwing ability [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw).
-- The [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler) feat significantly improves throwing damage.
-- Throw can trigger a [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(reaction)) reaction when using weapons with the [Finesse](../../unsorted/finesse.md) property. The damage type is that of the ranged weapon equipped in the main hand (usually [Piercing](https://bg3.wiki/wiki/Piercing)). It does not trigger if no ranged weapon is equipped.
+- Throw triggers [Extra Attack](../passive/extra-attack.md) and can be used without an [Action](../../core-rules/resources.md) after triggering Extra Attack.
+- [Berserker](../../classes/subclasses/berserker.md) Barbarians have the improved throwing ability [Enraged Throw](enraged-throw.md).
+- The [Tavern Brawler](../passive/tavern-brawler.md) feat significantly improves throwing damage.
+- Throw can trigger a [Sneak Attack](sneak-attack-reaction.md) reaction when using weapons with the [Finesse](../../unsorted/finesse.md) property. The damage type is that of the ranged weapon equipped in the main hand (usually [Piercing](../../core-rules/damage-types/piercing.md)). It does not trigger if no ranged weapon is equipped.
 - Thrown objects and creatures take [falling damage](../../core-rules/falling-damage.md) (and can inflict crushing damage) if thrown from a sufficient height.
 - [Bound Weapons](../../conditions/bound-weapon.md) return to their wielder when thrown, but do *not* receive the Thrown property if they do not already have it.
-- Throwing a [homing weapon](https://bg3.wiki/wiki/Homing_weapon) or Bound Weapon from a character's inventory causes them to equip it to their main hand without expending an action.
+- Throwing a [homing weapon](../../equipment/sets/homing-weapons.md) or Bound Weapon from a character's inventory causes them to equip it to their main hand without expending an action.
 
 ## Bugs
 
 - A creature killed by a Thrown weapon on high ground may not grant experience upon their death if they do not die from the Throw attack itself, but instead from the crushing damage of the weapon falling; in this case, the game treats the killed target as if they were killed by a neutral entity rather than the attacker.
-  - This also applies to thrown [Torchs](https://bg3.wiki/wiki/Torch).
+  - This also applies to thrown [Torchs](../../equipment/weapons/torch.md).
 
 ## Footnotes
 

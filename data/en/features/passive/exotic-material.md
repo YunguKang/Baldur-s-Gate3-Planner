@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-Add your full Dexterity [Modifier](https://bg3.wiki/wiki/Ability_Modifier) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class). Additionally, this armour does not impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Stealth [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Add your full Dexterity [Modifier](../../core-rules/abilities.md) to your [Armour Class](../../core-rules/armour-class.md). Additionally, this armour does not impose [Disadvantage](../../core-rules/advantage.md) on Stealth [Ability Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -40,12 +40,12 @@ The version used by the other armours
 
 Granted by the equipment:
 
-- [Armour of Agility](https://bg3.wiki/wiki/Armour_of_Agility)
-- [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass)
-- [Unwanted Masterwork Scalemail](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail)
-- [Yuan-Ti Scale Mail](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail)
+- [Armour of Agility](../../equipment/armour/armour-of-agility.md)
+- [Sharpened Snare Cuirass](../../equipment/armour/sharpened-snare-cuirass.md)
+- [Unwanted Masterwork Scalemail](../../equipment/armour/unwanted-masterwork-scalemail.md)
+- [Yuan-Ti Scale Mail](../../equipment/armour/yuan-ti-scale-mail.md)
 
 ## Bugs
 
-- Exotic Material does not work if [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
-- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass) does not work with [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master).
+- Exotic Material does not work if [Magic Initiate: Cleric](magic-initiate-cleric.md) is gained due to an unlisted effect that increases the maximum AC bonus from Dexterity while wearing Medium Armour from +2 to +3.
+- Due to a coding error, Exotic Material from [Sharpened Snare Cuirass](../../equipment/armour/sharpened-snare-cuirass.md) does not work with [Medium Armour Master](medium-armour-master.md).

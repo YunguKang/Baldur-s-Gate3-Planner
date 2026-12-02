@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When an enemy fails a [Charisma](https://bg3.wiki/wiki/Charisma), [Intelligence](https://bg3.wiki/wiki/Intelligence), or [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against one of your spells or cantrips, you regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+When an enemy fails a [Charisma](../../core-rules/abilities/charisma.md), [Intelligence](../../core-rules/abilities/intelligence.md), or [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) against one of your spells or cantrips, you regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Stats functor context: `OnAttack`
 
 Granted by the equipment:
 
-- [Circlet of Mental Anguish](https://bg3.wiki/wiki/Circlet_of_Mental_Anguish)
+- [Circlet of Mental Anguish](../../equipment/headwear/circlet-of-mental-anguish.md)
 
 ## Notes
 

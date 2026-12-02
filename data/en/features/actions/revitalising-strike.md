@@ -27,24 +27,24 @@ properties:
 
 # Revitalising Strike
 
-**Revitalising Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Hoppy](https://bg3.wiki/wiki/Hoppy).
+**Revitalising Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Hoppy](../../equipment/weapons/hoppy.md).
 
 ## Description
 
 Smash into a foe, wounding them and healing your own injuries.
 
-On a hit, heal 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points). You deal additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+On a hit, heal 1d6 [Hit Points](../../core-rules/hit-points.md). You deal additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Necrotic](https://bg3.wiki/wiki/Necrotic)
-- **Healing: 1~6**: 1d6 [Healing](https://bg3.wiki/wiki/Healing) (To self)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Necrotic](../../core-rules/damage-types/necrotic.md)
+- **Healing: 1~6**: 1d6 [Healing](../../core-rules/healing.md) (To self)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -60,4 +60,4 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 Granted by items:
 
-- [Hoppy](https://bg3.wiki/wiki/Hoppy)
+- [Hoppy](../../equipment/weapons/hoppy.md)

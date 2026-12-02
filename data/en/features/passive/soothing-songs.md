@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you inspire an ally using [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), they also regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+When you inspire an ally using [Bardic Inspiration](../actions/bardic-inspiration-class-action.md), they also regain 1d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnAttack`
 
 Granted by the equipment:
 
-- [Cap of Curing](https://bg3.wiki/wiki/Cap_of_Curing)
+- [Cap of Curing](../../equipment/headwear/cap-of-curing.md)
 
 ## Notes
 
-- When a creature is healed by [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), the game does not equate this with the wearer of the Cap of Curing directly healing the creature. As such, it does not trigger effects like [Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy) from [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise).
+- When a creature is healed by [Bardic Inspiration](../actions/bardic-inspiration-class-action.md), the game does not equate this with the wearer of the Cap of Curing directly healing the creature. As such, it does not trigger effects like [Blessed Mercy](blessed-mercy.md) from [The Whispering Promise](../../equipment/rings/the-whispering-promise.md).
 - The healing occurs when Bardic Inspiration is given to a creature, not when they actually use it.
-- This effect is only triggered by [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) or [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration). The special [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) granted by [Alfira](https://bg3.wiki/wiki/Alfira) does not trigger the healing, nor does [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration) from the [College of Glamour](https://bg3.wiki/wiki/College_of_Glamour).
+- This effect is only triggered by [Bardic Inspiration](../actions/bardic-inspiration-class-action.md) or [Combat Inspiration](../actions/combat-inspiration.md). The special [Improved Bardic Inspiration](../actions/improved-bardic-inspiration-class-action.md) granted by [Alfira](../../creatures/alfira.md) does not trigger the healing, nor does [Mantle of Inspiration](../actions/mantle-of-inspiration.md) from the [College of Glamour](../../classes/subclasses/college-of-glamour.md).

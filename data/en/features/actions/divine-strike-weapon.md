@@ -24,20 +24,20 @@ properties:
 
 # Divine Strike: Weapon
 
-> This article is about the War Domain versions of actions. For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the War Domain versions of actions. For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Weapon** is a [War Domain](https://bg3.wiki/wiki/War_Domain) cleric weapon action and reaction that deals extra damage upon a weapon strike (either melee or ranged).
+**Divine Strike: Weapon** is a [War Domain](../../classes/subclasses/war-domain.md) cleric weapon action and reaction that deals extra damage upon a weapon strike (either melee or ranged).
 
 ## Description
 
-Once per turn deal 1d8 [Weapon](https://bg3.wiki/wiki/Weapon) damage in addition to your weapon damage.
+Once per turn deal 1d8 [Weapon](../../equipment/weapons/weapons.md) damage in addition to your weapon damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -53,17 +53,17 @@ Spell flags
 
 ## Variants
 
-- [Divine Strike: Weapon (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Melee))
-- [Divine Strike: Weapon (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Ranged))
+- [Divine Strike: Weapon (Melee)](divine-strike-weapon-melee.md)
+- [Divine Strike: Weapon (Ranged)](divine-strike-weapon-ranged.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 8: [War Domain](https://bg3.wiki/wiki/War_Domain)
+- Class level 8: [War Domain](../../classes/subclasses/war-domain.md)
 
 ## Notes
 
-- The bonus damage of this attack matches the main-hand weapon damage so it can deal a wide variety of damage types such as [Force](https://bg3.wiki/wiki/Force) with the [Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser) or [Psychic](https://bg3.wiki/wiki/Psychic) with a [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade). The main-hand weapon's damage type is used even if the triggering attack was made with an off-hand weapon.
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- The bonus damage of this attack matches the main-hand weapon damage so it can deal a wide variety of damage types such as [Force](../../core-rules/damage-types/force.md) with the [Ne'er Misser](../../equipment/weapons/neer-misser.md) or [Psychic](../../core-rules/damage-types/psychic.md) with a [Shadow Blade](../../spells/level-2/shadow-blade.md). The main-hand weapon's damage type is used even if the triggering attack was made with an off-hand weapon.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.

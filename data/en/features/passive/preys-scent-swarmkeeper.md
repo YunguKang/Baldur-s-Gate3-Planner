@@ -20,13 +20,13 @@ uids:
 
 # Prey's Scent (Swarmkeeper)
 
-> This article is about the Swarmkeeper passive feature. For the Beastmaster passive feature, see [Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent).
+> This article is about the Swarmkeeper passive feature. For the Beastmaster passive feature, see [Prey's Scent](preys-scent.md).
 
-**Prey's Scent** is passive feature available to [Swarmkeepers](https://bg3.wiki/wiki/Swarmkeeper) which lets their swarms benefit from [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
+**Prey's Scent** is passive feature available to [Swarmkeepers](../../classes/subclasses/swarmkeeper.md) which lets their swarms benefit from [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
 ## Description
 
-Your swarm deals additional damage to creatures marked by [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
+Your swarm deals additional damage to creatures marked by [Hunter's Mark](../../spells/level-1/hunters-mark.md)
 
 ## Technical details
 
@@ -44,17 +44,17 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 3: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
 ## Notes
 
 - This effect is only triggered when using the attack ability for the chosen swarm. Other abilities such as [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm) *will not* deal damage from Prey's Scent.
 - The damage type depends on the Gathered Swarm type and matches the damage that it normally deals.
-  - Legion of Bees: Attack gets 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) bonus damage.
-  - Cloud of Jellyfish: Attack gets 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) bonus damage.
-  - Flurry of Moths: Attack gets 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) bonus damage.
-- [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) increases the damage of these attacks from 1d6 to 1d8, but the bonus damage from Prey's Scent remains 1d6.
-- On a [critical hit](https://bg3.wiki/wiki/Critical_hit), the damage of the swarm attack is doubled to 2d6, but Prey's Scent still only deals 1d6 damage.
+  - Legion of Bees: Attack gets 1d6 [Piercing](../../core-rules/damage-types/piercing.md) bonus damage.
+  - Cloud of Jellyfish: Attack gets 1d6 [Lightning](../../core-rules/damage-types/lightning.md) bonus damage.
+  - Flurry of Moths: Attack gets 1d6 [Psychic](../../core-rules/damage-types/psychic.md) bonus damage.
+- [Mighty Swarm](mighty-swarm.md) increases the damage of these attacks from 1d6 to 1d8, but the bonus damage from Prey's Scent remains 1d6.
+- On a [critical hit](../../core-rules/critical-hit.md), the damage of the swarm attack is doubled to 2d6, but Prey's Scent still only deals 1d6 damage.
 
 ## Bugs
 

@@ -21,19 +21,19 @@ properties:
 
 > Not to be confused with [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear)
 
-**Wild Shape: Bear** is a [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Bear** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) [Druids](../../classes/druid.md).
 
 ## Description
 
-Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -60,15 +60,15 @@ Spell flags
 
 ## Condition: Wild Shape: Polar Bear
 
-**[Wild Shape: Polar Bear](https://bg3.wiki/wiki/Wild_Shape:_Polar_Bear_(condition))**
+**[Wild Shape: Polar Bear](../../conditions/wild-shape-polar-bear-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Polar Bear
 
 ### Creature: Bear (wild shape)
 
-| [STR](https://bg3.wiki/wiki/Strength) **19** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **19** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **16** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 30 |
 | Armour Class | Armour Class | 12 |
@@ -80,12 +80,12 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Goading Roar](https://bg3.wiki/wiki/Goading_Roar) (Action)**: Roar at nearby enemies to goad them into attacking you.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 2: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)

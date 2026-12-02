@@ -16,23 +16,23 @@ uids:
 
 # Focused Conjuration
 
-**Focused Conjuration** is a [Conjuration School](https://bg3.wiki/wiki/Conjuration_School) Wizard passive feature that prevents the caster from losing concentration on [Conjuration](https://bg3.wiki/wiki/Conjuration) spells.
+**Focused Conjuration** is a [Conjuration School](../../classes/subclasses/conjuration-school.md) Wizard passive feature that prevents the caster from losing concentration on [Conjuration](../../lists/conjuration.md) spells.
 
 ## Description
 
-Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
+Damage taken while you are [Concentrating](../../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../../core-rules/concentration.md).
 
 Conjuration Wizard Spells that require Concentrating:
 
-- [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate)
-- [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers)
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill)
-- [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles)
-- [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)
-- [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)
-- [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-- [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud)
-- [Web](https://bg3.wiki/wiki/Web)
+- [Arcane Gate](../../spells/level-6/arcane-gate.md)
+- [Cloud of Daggers](../../spells/level-2/cloud-of-daggers.md)
+- [Cloudkill](../../spells/level-5/cloudkill.md)
+- [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
+- [Flaming Sphere](../../spells/level-2/flaming-sphere.md)
+- [Fog Cloud](../../spells/level-1/fog-cloud.md)
+- [Sleet Storm](../../spells/level-3/sleet-storm.md)
+- [Stinking Cloud](../../spells/level-3/stinking-cloud.md)
+- [Web](../../spells/level-2/web.md)
 
 ## Technical details
 
@@ -46,8 +46,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 10: [Conjuration School](https://bg3.wiki/wiki/Conjuration_School)
+- Class level 10: [Conjuration School](../../classes/subclasses/conjuration-school.md)
 
 Used by creatures:
 
-- [Ellice](https://bg3.wiki/wiki/Ellice), [Elminster](https://bg3.wiki/wiki/Elminster), [Ghislev](https://bg3.wiki/wiki/Ghislev), [Grice](https://bg3.wiki/wiki/Grice), [Grimlark](https://bg3.wiki/wiki/Grimlark), [Hivune](https://bg3.wiki/wiki/Hivune), [Horriss](https://bg3.wiki/wiki/Horriss), [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
+- [Ellice](https://bg3.wiki/wiki/Ellice), [Elminster](../../creatures/elminster.md), [Ghislev](https://bg3.wiki/wiki/Ghislev), [Grice](https://bg3.wiki/wiki/Grice), [Grimlark](https://bg3.wiki/wiki/Grimlark), [Hivune](https://bg3.wiki/wiki/Hivune), [Horriss](https://bg3.wiki/wiki/Horriss), [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)

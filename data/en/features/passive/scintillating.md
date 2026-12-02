@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +1 bonus to [Charisma](https://bg3.wiki/wiki/Charisma) [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You gain a +1 bonus to [Charisma](../../core-rules/abilities/charisma.md) [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 Granted by the equipment:
 
-- [Tyrannical Jackboots](https://bg3.wiki/wiki/Tyrannical_Jackboots)
+- [Tyrannical Jackboots](../../equipment/footwear/tyrannical-jackboots.md)
 
 Used by creatures:
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Brief preview
 
-+1 to [Charisma](https://bg3.wiki/wiki/Charisma) [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throw).
++1 to [Charisma](../../core-rules/abilities/charisma.md) [ability checks](../../core-rules/abilities.md) and [saving throws](../../core-rules/saving-throws.md).

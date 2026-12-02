@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You take 2 less damage from [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing) and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) sources.
+You take 2 less damage from [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md) and [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) sources.
 
 ## Technical details
 
@@ -32,11 +32,11 @@ UID
 
 Granted by the equipment:
 
-- [Plate Armour +2](https://bg3.wiki/wiki/Plate_Armour_%2B2)
+- [Plate Armour +2](../../equipment/armour/plate-armour-plus-2.md)
 
 Used by creatures:
 
-- [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Brief preview
 

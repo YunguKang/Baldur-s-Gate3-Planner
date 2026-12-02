@@ -16,11 +16,11 @@ uids:
 
 # Fast Movement
 
-**Fast Movement** is a [Barbarian](https://bg3.wiki/wiki/Barbarian) passive feature that increases your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3m / 10ft while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
+**Fast Movement** is a [Barbarian](../../classes/barbarian.md) passive feature that increases your [Movement Speed](../../core-rules/resources.md) by 3m / 10ft while not wearing [Heavy Armour](../../equipment/armour/armour.md).
 
 ## Description
 
-Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
+Your [Movement Speed](../../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../../equipment/armour/armour.md).
 
 ## Technical details
 
@@ -36,8 +36,8 @@ Boost context: `OnCreate`, `OnEquip`
 
 Classes:
 
-- Class level 5: [Barbarian](https://bg3.wiki/wiki/Barbarian)
+- Class level 5: [Barbarian](../../classes/barbarian.md)
 
 Used by creatures:
 
-- [Abby](https://bg3.wiki/wiki/Abby), [Agile Guardian](https://bg3.wiki/wiki/Agile_Guardian), [Arthus](https://bg3.wiki/wiki/Arthus), [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Bedi](https://bg3.wiki/wiki/Bedi), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Bor](https://bg3.wiki/wiki/Bor), [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin), [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard), [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia), [Thudd](https://bg3.wiki/wiki/Thudd), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma), [Vharranne](https://bg3.wiki/wiki/Vharranne)
+- [Abby](https://bg3.wiki/wiki/Abby), [Agile Guardian](../../creatures/agile-guardian.md), [Arthus](https://bg3.wiki/wiki/Arthus), [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Bedi](../../creatures/bedi.md), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Bor](https://bg3.wiki/wiki/Bor), [Dror Ragzlin](../../creatures/dror-ragzlin.md), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller), [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia), [Thudd](../../creatures/thudd.md), [Tusgront](https://bg3.wiki/wiki/Tusgront), [Ulma](https://bg3.wiki/wiki/Ulma), [Vharranne](https://bg3.wiki/wiki/Vharranne)

@@ -16,13 +16,13 @@ uids:
 
 # Aspect of the Beast: Bear
 
-**Aspect of the Beast: Bear** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with the strength of a bear.
+**Aspect of the Beast: Bear** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with the strength of a bear.
 
 ## Description
 
 The Aspect of the Bear infuses you with strength.
 
-Your [Carrying Capacity](https://bg3.wiki/wiki/Carrying_Capacity) is doubled, and you have [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Ability_Check).
+Your [Carrying Capacity](../../core-rules/carrying-capacity.md) is doubled, and you have [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -36,8 +36,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)
 
 ## Notes
 
-- Functionally equivalent to [Bull's Strength](https://bg3.wiki/wiki/Bull%27s_Strength_(condition)), and does not stack.
+- Functionally equivalent to [Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(condition)), and does not stack.

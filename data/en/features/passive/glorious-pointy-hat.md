@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a bonus to your [Persuasion](https://bg3.wiki/wiki/Persuasion) [Checks](https://bg3.wiki/wiki/Ability_check) equal to your [Intelligence](https://bg3.wiki/wiki/Intelligence) Modifier.
+You gain a bonus to your [Persuasion](../../core-rules/skills/persuasion.md) [Checks](../../core-rules/abilities.md) equal to your [Intelligence](../../core-rules/abilities/intelligence.md) Modifier.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [The Pointy Hat](https://bg3.wiki/wiki/The_Pointy_Hat)
+- [The Pointy Hat](../../equipment/headwear/the-pointy-hat.md)

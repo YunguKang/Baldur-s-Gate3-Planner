@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wielder attacks with [Advantage](https://bg3.wiki/wiki/Advantage), they deal an additional 1d8 [Psychic](https://bg3.wiki/wiki/Psychic).
+When the wielder attacks with [Advantage](../../core-rules/advantage.md), they deal an additional 1d8 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## Technical details
 
@@ -34,9 +34,9 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Render of Mind and Body](https://bg3.wiki/wiki/Render_of_Mind_and_Body)
+- [Render of Mind and Body](../../equipment/weapons/render-of-mind-and-body.md)
 
 ## Notes
 
 - Psychic Steel Virtuoso only applies to attacks made by a weapon with the passive.
-- Psychic Steel Virtuoso requires an attack to have [Advantage](https://bg3.wiki/wiki/Advantage) prior to the attack being made, and as such does not work with [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack).
+- Psychic Steel Virtuoso requires an attack to have [Advantage](../../core-rules/advantage.md) prior to the attack being made, and as such does not work with [Reckless Attack](../actions/reckless-attack.md).

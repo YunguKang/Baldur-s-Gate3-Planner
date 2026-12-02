@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While [obscured](https://bg3.wiki/wiki/Obscured), the wearer has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+While [obscured](../../core-rules/obscurity.md), the wearer has [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 **[Clinging Shadows](https://bg3.wiki/wiki/Clinging_Shadows)**
 
-- While remaining obscured, affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- While remaining obscured, affected entity has [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Shadeclinger Armour](https://bg3.wiki/wiki/Shadeclinger_Armour)
+- [Shadeclinger Armour](../../equipment/armour/shadeclinger-armour.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While [obscured](https://bg3.wiki/wiki/Obscured) by shadow, the wearer deals 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to attackers that hit them with a melee attack.
+While [obscured](../../core-rules/obscurity.md) by shadow, the wearer deals 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to attackers that hit them with a melee attack.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnDamaged`
 
 Granted by the equipment:
 
-- [Dark Justiciar Mail](https://bg3.wiki/wiki/Dark_Justiciar_Mail)
+- [Dark Justiciar Mail](../../equipment/armour/dark-justiciar-mail.md)

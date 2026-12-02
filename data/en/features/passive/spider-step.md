@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Immune to being [Enwebbed](https://bg3.wiki/wiki/Enwebbed). Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is not affected by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces.
+Immune to being [Enwebbed](../../conditions/enwebbed.md). Your [Movement Speed](../../core-rules/resources.md) is not affected by [Web](../../core-rules/surfaces/web-surface.md) surfaces.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 Granted by the weapons:
 
-- [Spiderstep Staff](https://bg3.wiki/wiki/Spiderstep_Staff) *(unobtainable)*
+- [Spiderstep Staff](../../equipment/weapons/spiderstep-staff.md) *(unobtainable)*
 
 Granted by the equipment:
 
-- [Spiderstep Boots](https://bg3.wiki/wiki/Spiderstep_Boots)
+- [Spiderstep Boots](../../equipment/footwear/spiderstep-boots.md)
 
 ## Notes
 
-- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) instead of the usual [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) condition.
+- Blocks [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.

@@ -30,7 +30,7 @@ properties:
 
 # Part the Flesh
 
-**Part the Flesh** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Fleshrender](https://bg3.wiki/wiki/Fleshrender).
+**Part the Flesh** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Fleshrender](../../equipment/weapons/fleshrender.md).
 
 ## Description
 
@@ -38,14 +38,14 @@ Thrust forward with diabolical precision, possibly stymying your target's abilit
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,11 +59,11 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Rended Flesh
 
-**[Rended Flesh](https://bg3.wiki/wiki/Rended_Flesh)**
+**[Rended Flesh](../../conditions/rended-flesh.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
 - Affected entity can't be healed.
 
@@ -71,8 +71,8 @@ Duration: 3 turns
 
 Granted by items:
 
-- [Fleshrender](https://bg3.wiki/wiki/Fleshrender)
+- [Fleshrender](../../equipment/weapons/fleshrender.md)
 
 ## Bugs
 
-- The tooltip incorrectly states that this weapon action deals proficicency bonus of both [Weapon](https://bg3.wiki/wiki/Weapon) damage, as well as [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, but it only deals the Necrotic damage.
+- The tooltip incorrectly states that this weapon action deals proficicency bonus of both [Weapon](../../equipment/weapons/weapons.md) damage, as well as [Necrotic](../../core-rules/damage-types/necrotic.md) damage, but it only deals the Necrotic damage.

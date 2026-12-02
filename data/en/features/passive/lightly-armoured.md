@@ -15,11 +15,11 @@ uids:
 
 # Lightly Armoured
 
-**Lightly Armoured** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants Light Armour proficiency.
+**Lightly Armoured** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants Light Armour proficiency.
 
 ## Description
 
-You have armour [proficiency](https://bg3.wiki/wiki/Proficiency) with [Light Armour](https://bg3.wiki/wiki/Light_Armour).
+You have armour [proficiency](../../core-rules/proficiency.md) with [Light Armour](../../equipment/armour/armour.md).
 
 ## Technical details
 
@@ -31,4 +31,4 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Lightly Armoured (feat)](https://bg3.wiki/wiki/Lightly_Armoured_(feat))
+Granted by the feats: [Lightly Armoured (feat)](../../feats/feats.md)

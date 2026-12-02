@@ -28,22 +28,22 @@ properties:
 
 # Stunning Strike (Melee)
 
-> This article is about the version of the attack made with a weapon. For the unarmed version, see [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)).
+> This article is about the version of the attack made with a weapon. For the unarmed version, see [Stunning Strike (Unarmed)](stunning-strike-unarmed.md).
 
-**Stunning Strike (Melee)** is a [Monk](https://bg3.wiki/wiki/Monk) weapon action. It allows a monk to attempt to stun a target with a melee weapon attack.
+**Stunning Strike (Melee)** is a [Monk](../../classes/monk.md) weapon action. It allows a monk to attempt to stun a target with a melee weapon attack.
 
 ## Description
 
-Spend a [Ki Point](https://bg3.wiki/wiki/Ki_Point) to deal normal weapon damage and possibly [Stun](https://bg3.wiki/wiki/Stunned) the target.
+Spend a [Ki Point](../other/ki-point.md) to deal normal weapon damage and possibly [Stun](../../conditions/stunned.md) the target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Ki Point](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Ki Point](../other/ki-point.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
 
 ## Technical details
@@ -58,30 +58,30 @@ Spell flags
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 5: [Monk](../../classes/monk.md)
 
-Used by creatures: [Orpheus](https://bg3.wiki/wiki/Orpheus)
+Used by creatures: [Orpheus](../../creatures/orpheus.md)
 
 ## Notes
 
-- The [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) for this attack is rolled against the attacker's [weapon action DC](https://bg3.wiki/wiki/Difficulty_Class#Weapon_Action_DC) given by:
+- The [Saving Throw](../../core-rules/saving-throws.md) for this attack is rolled against the attacker's [weapon action DC](../../core-rules/dice-rolls.md) given by:
 
-- Weapon action DC = 8 + [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) + [Strength](https://bg3.wiki/wiki/Strength) or [Dexterity](https://bg3.wiki/wiki/Dexterity) modifier
+- Weapon action DC = 8 + [Proficiency Bonus](../../core-rules/proficiency.md) + [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md) modifier
 
-- The DC in the tooltip incorrectly shows the [Spellcasting DC](https://bg3.wiki/wiki/Difficulty_Class#Spellcasting_DC) which is determined by the [Wisdom](https://bg3.wiki/wiki/Wisdom) modifier instead.
+- The DC in the tooltip incorrectly shows the [Spellcasting DC](../../core-rules/dice-rolls.md) which is determined by the [Wisdom](../../core-rules/abilities/wisdom.md) modifier instead.

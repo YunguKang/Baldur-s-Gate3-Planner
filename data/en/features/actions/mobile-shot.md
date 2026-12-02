@@ -27,21 +27,21 @@ properties:
 
 # Mobile Shot
 
-**Mobile Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [hand crossbow](https://bg3.wiki/wiki/Hand_Crossbows) in their main hand.
+**Mobile Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [hand crossbow](../../equipment/other/hand-crossbows.md) in their main hand.
 
 ## Description
 
-After using [Dash](https://bg3.wiki/wiki/Dash) or [Disengage](https://bg3.wiki/wiki/Disengage) this turn, you can make a ranged attack as a bonus action.
+After using [Dash](dash.md) or [Disengage](disengage.md) this turn, you can make a ranged attack as a bonus action.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6 + modifiers**: 1d6 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: 1d6 + [Dexterity modifier](../../core-rules/abilities/dexterity.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 15 m (50 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -55,9 +55,9 @@ Spell flags
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
+- [Hand Crossbows](../../equipment/other/hand-crossbows.md)
 
 ## Bugs
 

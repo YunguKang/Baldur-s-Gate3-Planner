@@ -16,11 +16,11 @@ uids:
 
 # Thief of Five Fates
 
-**Thief of Five Fates** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows you to cast **[Bane (spell)](https://bg3.wiki/wiki/Bane_(spell))** once per Long Rest.
+**Thief of Five Fates** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to cast **[Bane (spell)](../../spells/level-1/bane-spell.md)** once per Long Rest.
 
 ## Description
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can cast [Bane](https://bg3.wiki/wiki/Bane_(spell)) using a Warlock [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
+Once per [Long Rest](../../core-rules/resting.md), you can cast [Bane](../../spells/level-1/bane-spell.md) using a Warlock [Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,14 +30,14 @@ UID
 
 ## Grants:
 
-- [Bane (spell)](https://bg3.wiki/wiki/Bane_(spell))
+- [Bane (spell)](../../spells/level-1/bane-spell.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)
 
 ## Notes
 
-- As with other warlock spells, this invocation casts [Bane](https://bg3.wiki/wiki/Bane_(spell)) as if using a spell slot of the highest level available to the warlock. For example, a level 7 warlock casts it with a 4th-level spell slot, targeting up to 6 enemies.
+- As with other warlock spells, this invocation casts [Bane](../../spells/level-1/bane-spell.md) as if using a spell slot of the highest level available to the warlock. For example, a level 7 warlock casts it with a 4th-level spell slot, targeting up to 6 enemies.

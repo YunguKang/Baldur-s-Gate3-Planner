@@ -20,11 +20,11 @@ uids:
 
 # Deflect Missiles
 
-**Deflect Missiles** is a [Monk](https://bg3.wiki/wiki/Monk) passive feature/reaction that allows them to reduce the damage of an incoming ranged attack and potentially return it to the attacker.
+**Deflect Missiles** is a [Monk](../../classes/monk.md) passive feature/reaction that allows them to reduce the damage of an incoming ranged attack and potentially return it to the attacker.
 
 ## Description
 
-Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
+Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../../core-rules/abilities.md) + your monk level.
 
 ## Technical details
 
@@ -40,9 +40,9 @@ Stats functor context: `OnCreate`, `OnLongRest`
 
 Deflect Missiles (Reaction)
 
-Reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
+Reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [modifier](../../core-rules/abilities.md) + your monk level.
 
-If the damage is reduced to 0, you can use a [Ki Point](https://bg3.wiki/wiki/Ki_Point) to [Deflect the Missile](https://bg3.wiki/wiki/Deflect_Missiles:_Redirect).
+If the damage is reduced to 0, you can use a [Ki Point](../other/ki-point.md) to [Deflect the Missile](../actions/deflect-missiles-redirect.md).
 
 You can only reduce damage from the attack - any additional effects can't be negated.
 
@@ -53,7 +53,7 @@ You can only reduce damage from the attack - any additional effects can't be neg
 
 Deflect Missiles: Redirect (Ki Point)
 
-Catch a projectile from a ranged weapon attack and shoot it back at your attacker using [Deflect Missiles: Redirect](https://bg3.wiki/wiki/Deflect_Missiles:_Redirect).
+Catch a projectile from a ranged weapon attack and shoot it back at your attacker using [Deflect Missiles: Redirect](../actions/deflect-missiles-redirect.md).
 
 - Ask
 - UID `Interrupt_DeflectMissiles_Return`
@@ -62,18 +62,18 @@ Catch a projectile from a ranged weapon attack and shoot it back at your attacke
 
 Classes:
 
-- Class level 3: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 3: [Monk](../../classes/monk.md)
 
 Used by creatures:
 
-- [G'imre](https://bg3.wiki/wiki/G%27imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik%27lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr%27ack%27la), [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27), [K'i'lar](https://bg3.wiki/wiki/K%27i%27lar), [Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber%27s_Bodyguard), [Luke](https://bg3.wiki/wiki/Luke), [M'i'hayk](https://bg3.wiki/wiki/M%27i%27hayk), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mir'ic](https://bg3.wiki/wiki/Mir%27ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](https://bg3.wiki/wiki/Orpheus), [Phase](https://bg3.wiki/wiki/Phase), [Sh'ari](https://bg3.wiki/wiki/Sh%27ari), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [G'imre](https://bg3.wiki/wiki/G'imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik'lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr'ack'la), [Jyd'i'](https://bg3.wiki/wiki/Jyd'i'), [K'i'lar](https://bg3.wiki/wiki/K'i'lar), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [Luke](https://bg3.wiki/wiki/Luke), [M'i'hayk](https://bg3.wiki/wiki/M'i'hayk), [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), [Mir'ic](https://bg3.wiki/wiki/Mir'ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](https://bg3.wiki/wiki/Sh'ari), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
 
 ## Notes
 
-- Reducing damage does not negate any other effects of the attack. Conditions such as [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) from [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) are still applied, even if the damage is reduced to 0.
+- Reducing damage does not negate any other effects of the attack. Conditions such as [Gaping Wounds](../../conditions/gaping-wounds.md) from [Piercing Strike](../actions/piercing-strike.md) are still applied, even if the damage is reduced to 0.
 - This reaction works against any attack that uses a ranged weapon attack roll.
 
 ## Bugs
 
 - Damage does *not* need to be reduced to 0 in order to redirect the attack.
-- Against ranged attacks that fire multiple projectiles, such as [Multiattack (Ranged)](https://bg3.wiki/wiki/Multiattack_(Ranged)) or dual wielded [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows), only the last attack can be deflected to reduce its damage. None of the projectiles can be thrown back with [Deflect Missiles: Redirect](https://bg3.wiki/wiki/Deflect_Missiles:_Redirect).
+- Against ranged attacks that fire multiple projectiles, such as [Multiattack (Ranged)](https://bg3.wiki/wiki/Multiattack_(Ranged)) or dual wielded [Hand Crossbows](../../equipment/other/hand-crossbows.md), only the last attack can be deflected to reduce its damage. None of the projectiles can be thrown back with [Deflect Missiles: Redirect](../actions/deflect-missiles-redirect.md).

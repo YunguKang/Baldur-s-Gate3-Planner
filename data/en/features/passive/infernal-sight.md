@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You can see in magical*[See: Bugs]* and ordinary darkness up to a range of 12 m (40 ft). You cannot be [Blinded](https://bg3.wiki/wiki/Blinded).
+You can see in magical*[See: Bugs]* and ordinary darkness up to a range of 12 m (40 ft). You cannot be [Blinded](../../conditions/blinded.md).
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 Granted by the equipment:
 
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet)
+- [Helldusk Helmet](../../equipment/headwear/helldusk-helmet.md)
 
 ## Notes
 
-- Infernal Sight prevents all conditions in the [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) status group, in addition to [Blinded](https://bg3.wiki/wiki/Blinded).
+- Infernal Sight prevents all conditions in the [Blinded](../../conditions/technical/blinded-status-group.md) status group, in addition to [Blinded](../../conditions/blinded.md).
 
 ## Bugs
 
-- Infernal Sight does not see through [magical darkness](https://bg3.wiki/wiki/Darkness_(cloud)) and does not provide the cone of light that is otherwise present with the Darkvision effect from a different source, such as the [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell)) spell, an [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision), or from having the [Darkvision](https://bg3.wiki/wiki/Darkvision) passive innately via [race](https://bg3.wiki/wiki/Race).
+- Infernal Sight does not see through [magical darkness](../../core-rules/surfaces/darkness-cloud.md) and does not provide the cone of light that is otherwise present with the Darkvision effect from a different source, such as the [Darkvision](../../spells/level-2/darkvision-spell.md) spell, an [Elixir of Darkvision](../../items/consumables/elixir-of-darkvision.md), or from having the [Darkvision](darkvision.md) passive innately via [race](../../races/races.md).

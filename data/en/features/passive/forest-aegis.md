@@ -16,11 +16,11 @@ uids:
 
 # Forest Aegis
 
-**Forest Aegis** is a passive feature that grants the user [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)), setting their AC to 16.
+**Forest Aegis** is a passive feature that grants the user [Barkskin](../../conditions/barkskin-condition.md), setting their AC to 16.
 
 ## Description
 
-You are invested with the power of the meadows and woods of the land, and have the effect of [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)), increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) to 16.
+You are invested with the power of the meadows and woods of the land, and have the effect of [Barkskin](../../conditions/barkskin-condition.md), increasing your [Armour Class](../../core-rules/armour-class.md) to 16.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Barkskin Armour](https://bg3.wiki/wiki/Barkskin_Armour)
+- [Barkskin Armour](../../equipment/armour/barkskin-armour.md)
 
 ## Notes
 
-- [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)) from **Forest Aegis** does not remain active while in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
+- [Barkskin](../../conditions/barkskin-condition.md) from **Forest Aegis** does not remain active while in [Wild Shape](../actions/wild-shape.md).

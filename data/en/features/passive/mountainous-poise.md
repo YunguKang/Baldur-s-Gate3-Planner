@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While using [Patient Defence](https://bg3.wiki/wiki/Patient_Defence), you also benefit from the effect of [Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition)).
+While using [Patient Defence](../actions/patient-defence.md), you also benefit from the effect of [Blade Ward](../../conditions/blade-ward-condition.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ Stats functor context: `OnCast`
 
 ## Condition: Blade Ward
 
-**[Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition))**
+**[Blade Ward](../../conditions/blade-ward-condition.md)**
 
 Duration: 1 turn
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) against [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- Has [Resistance](../../core-rules/damage.md) against [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Garb of the Land and Sky](https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky)
+- [Garb of the Land and Sky](../../equipment/armour/garb-of-the-land-and-sky.md)

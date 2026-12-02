@@ -25,21 +25,21 @@ properties:
 
 # Turn the Unholy
 
-> See also: [Turn the Faithless](https://bg3.wiki/wiki/Turn_the_Faithless) and [Turn Undead](https://bg3.wiki/wiki/Turn_Undead)
+> See also: [Turn the Faithless](turn-the-faithless.md) and [Turn Undead](turn-undead.md)
 
-**Turn the Unholy** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath) action available to [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) paladins. This ability allows these paladins to make undead and fiends flee from them.
+**Turn the Unholy** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath) action available to [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) paladins. This ability allows these paladins to make undead and fiends flee from them.
 
 ## Description
 
-[Turn](https://bg3.wiki/wiki/Turned) nearby [undead](https://bg3.wiki/wiki/Undead) and [fiends](https://bg3.wiki/wiki/Fiend). They are forced to flee and cannot come close to you.
+[Turn](../../conditions/turned.md) nearby [undead](../../races/undead.md) and [fiends](../../races/fiend.md). They are forced to flee and cannot come close to you.
 
 The condition ends upon taking damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 9 m (30 ft) Radius
   - Targets: Any undead or fiend in the radius
@@ -56,23 +56,23 @@ Spell flags
 
 ## Condition: Turned
 
-**[Turned](https://bg3.wiki/wiki/Turned)**
+**[Turned](../../conditions/turned.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - A turned creature must spend its turns trying to move as far away from the creature which turned it as possible.
 - It cannot willingly move to a space within 9 m (30 ft) of that creature.
-- It also cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- For its [Actions](https://bg3.wiki/wiki/Action), it can use only the [Dash](https://bg3.wiki/wiki/Dash) action or try to escape from an effect that prevents it from moving.
+- It also cannot take [Reactions](../../core-rules/resources.md).
+- For its [Actions](../../core-rules/resources.md), it can use only the [Dash](dash.md) action or try to escape from an effect that prevents it from moving.
 - **The condition ends upon taking damage.**
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion)
+- Class level 3: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md)
 
 ## Notes
 

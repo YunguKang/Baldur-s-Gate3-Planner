@@ -22,15 +22,15 @@ properties:
 
 # Righteous Clarity
 
-**Righteous Clarity** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) paladins which grants the paladin or an ally a bonus to attack rolls equal to their proficiency bonus.
+**Righteous Clarity** is a [Channel Oath](../other/channel-oath-charge.md) action available to [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) paladins which grants the paladin or an ally a bonus to attack rolls equal to their proficiency bonus.
 
 ## Description
 
-Target yourself or an ally to additionally grant the target's [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to their [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+Target yourself or an ally to additionally grant the target's [proficiency bonus](../../core-rules/proficiency.md) to their [Attack Rolls](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: Self or ally
@@ -42,10 +42,10 @@ Target yourself or an ally to additionally grant the target's [proficiency bonus
 
 Duration: 10 turns
 
-- Has their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) added to their [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has their [Proficiency Bonus](../../core-rules/proficiency.md) added to their [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown)
+- Class level 1: [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md)

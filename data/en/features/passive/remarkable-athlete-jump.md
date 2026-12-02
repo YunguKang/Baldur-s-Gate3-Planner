@@ -16,7 +16,7 @@ uids:
 
 # Remarkable Athlete: Jump
 
-**Remarkable Athlete: Jump** is a [Champion](https://bg3.wiki/wiki/Champion) Fighter passive feature that increases their jump distance by 3 m (10 ft).
+**Remarkable Athlete: Jump** is a [Champion](../../classes/subclasses/champion.md) Fighter passive feature that increases their jump distance by 3 m (10 ft).
 
 ## Description
 
@@ -36,4 +36,4 @@ Boost context: `OnCreate`
 
 Classes:
 
-- Class level 7: [Champion](https://bg3.wiki/wiki/Champion)
+- Class level 7: [Champion](../../classes/subclasses/champion.md)

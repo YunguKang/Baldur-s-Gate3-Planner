@@ -27,7 +27,7 @@ properties:
 
 > This article is about the version of the ability available to Berserkers. For the version used by Boar companions, see [Frenzied Strike (Boar)](https://bg3.wiki/wiki/Frenzied_Strike_(Boar)).
 
-**Frenzied Strike** is a [Berserker](https://bg3.wiki/wiki/Berserker) [barbarian](https://bg3.wiki/wiki/Barbarian) bonus action. This ability allows the Berserker to make a melee attack as a bonus action once per turn while frenzied.
+**Frenzied Strike** is a [Berserker](../../classes/subclasses/berserker.md) [barbarian](../../classes/barbarian.md) bonus action. This ability allows the Berserker to make a melee attack as a bonus action once per turn while frenzied.
 
 ## Description
 
@@ -39,10 +39,10 @@ Must be Enraged.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -62,16 +62,16 @@ Spell flags
 
 Duration: 1 turn
 
-- Using Frenzied Strike adds a stack of Frenzied Strain. The barbarian takes a **-1** penalty on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every stack.
-- All stacks are removed when [Frenzy](https://bg3.wiki/wiki/Frenzy) ends.
+- Using Frenzied Strike adds a stack of Frenzied Strain. The barbarian takes a **-1** penalty on [Attack Rolls](../../core-rules/attacks.md) for every stack.
+- All stacks are removed when [Frenzy](frenzy.md) ends.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Berserker](https://bg3.wiki/wiki/Berserker)
+- Class level 3: [Berserker](../../classes/subclasses/berserker.md)
 
-Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), and [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard)
+Used by creatures: [Abby](https://bg3.wiki/wiki/Abby), [Bombasto](https://bg3.wiki/wiki/Bombasto), [Gleeful Clong](../../creatures/gleeful-clong.md), [Inku Neza](https://bg3.wiki/wiki/Inku_Neza), and [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard)
 
 ## Bugs
 

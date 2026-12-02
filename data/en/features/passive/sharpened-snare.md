@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) when resisting your attacks and spells that inflict [Restrained](https://bg3.wiki/wiki/Restrained).
+Creatures have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) when resisting your attacks and spells that inflict [Restrained](../../conditions/restrained.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 Granted by the equipment:
 
-- [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass)
+- [Sharpened Snare Cuirass](../../equipment/armour/sharpened-snare-cuirass.md)
 
 ## Notes
 
-- Sharpened Snare only functions as described with [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike), [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands), and [Garrotte](https://bg3.wiki/wiki/Garrotte).
+- Sharpened Snare only functions as described with [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md), [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md), and [Garrotte](https://bg3.wiki/wiki/Garrotte).
 
 ## Bugs
 
-- Sharpened Snare does not affect [Fly Trap](https://bg3.wiki/wiki/Fly_Trap) and [Entangle](https://bg3.wiki/wiki/Entangle) when trying to apply them for the first time, it only affects when the target tries to shake off their effects.
-- No other attacks or spells work with this passive, including [Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot), [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles), and [Nature's Wrath](https://bg3.wiki/wiki/Nature%27s_Wrath).
+- Sharpened Snare does not affect [Fly Trap](fly-trap.md) and [Entangle](../../spells/level-1/entangle.md) when trying to apply them for the first time, it only affects when the target tries to shake off their effects.
+- No other attacks or spells work with this passive, including [Hamstring Shot](../actions/hamstring-shot.md), [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md), and [Nature's Wrath](../actions/natures-wrath.md).

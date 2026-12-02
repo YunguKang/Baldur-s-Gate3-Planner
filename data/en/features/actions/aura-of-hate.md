@@ -20,11 +20,11 @@ properties:
 
 # Aura of Hate
 
-**Aura of Hate** is a class action of [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) paladins. It gives bonus damage to the paladin and any nearby weapon-using fiends or undead.
+**Aura of Hate** is a class action of [Oathbreaker](../../classes/subclasses/oathbreaker.md) paladins. It gives bonus damage to the paladin and any nearby weapon-using fiends or undead.
 
 ## Description
 
-You and any nearby [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) gain additional damage to melee weapon attacks equal to your [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+You and any nearby [fiends](../../races/fiend.md) and [undead](../../races/undead.md) gain additional damage to melee weapon attacks equal to your [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ## Properties
 
@@ -44,20 +44,20 @@ UID
 
 Duration: Permanent
 
-- This creature and **all** [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) within 3 m (10 ft) gain this creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their melee weapon damage.
+- This creature and **all** [fiends](../../races/fiend.md) and [undead](../../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker)
+- Class level 7: [Oathbreaker](../../classes/subclasses/oathbreaker.md)
 
 ## Notes
 
 - The effect applies to weapon attacks made by *all* nearby fiends and undead, including enemies.
-- For allies, this mainly only affects the Paladin triggering the aura, as no undead summons in the game have melee weapons. However, [Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion), [Planar Binding](https://bg3.wiki/wiki/Planar_Binding), and [Control Undead](https://bg3.wiki/wiki/Control_Undead), while all somewhat situational, can be used to gain allies affected by the buff.
-- Despite being a categorised as undead for the purposes of some effects and spells, [Astarion](https://bg3.wiki/wiki/Astarion) is listed as a [humanoid](https://bg3.wiki/wiki/Humanoid) within Baldur's Gate 3, and as such his attacks are unaffected by this buff.
-- Despite the fact that he is transformed into a fiend upon refusing to slay [Karlach](https://bg3.wiki/wiki/Karlach), [Wyll](https://bg3.wiki/wiki/Wyll)'s attacks are unaffected by this buff.
+- For allies, this mainly only affects the Paladin triggering the aura, as no undead summons in the game have melee weapons. However, [Planar Ally: Cambion](../../spells/level-6/planar-ally-cambion.md), [Planar Binding](../../spells/level-5/planar-binding.md), and [Control Undead](control-undead.md), while all somewhat situational, can be used to gain allies affected by the buff.
+- Despite being a categorised as undead for the purposes of some effects and spells, [Astarion](../../creatures/astarion.md) is listed as a [humanoid](../../races/humanoid.md) within Baldur's Gate 3, and as such his attacks are unaffected by this buff.
+- Despite the fact that he is transformed into a fiend upon refusing to slay [Karlach](../../creatures/karlach.md), [Wyll](../../creatures/wyll.md)'s attacks are unaffected by this buff.
 
 ## Bugs
 

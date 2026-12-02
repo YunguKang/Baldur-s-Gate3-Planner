@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While you are [Drunk](https://bg3.wiki/wiki/Drunk), you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself.
+While you are [Drunk](../../conditions/drunk.md), you have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself.
 
 ## Technical details
 
@@ -33,22 +33,22 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 ## Condition: Tippler's Rage
 
-**[Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage_(condition))**
+**[Tippler's Rage](https://bg3.wiki/wiki/Tippler's_Rage_(condition))**
 
-- While the affected entity is [Drunk](https://bg3.wiki/wiki/Alcohol_(condition)), it has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It also creates a blast with each melee hit landed, dealing 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage to all creatures and objects in a radius of 3 m (10 ft), excluding the wielder.
+- While the affected entity is [Drunk](../../conditions/alcohol-condition.md), it has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It also creates a blast with each melee hit landed, dealing 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding the wielder.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard)
+- [Punch-Drunk Bastard](../../equipment/weapons/punch-drunk-bastard.md)
 
 ## Notes
 
-- When the in-game description of Tippler's Rage mentions being drunk, it is referring to the [Drunk](https://bg3.wiki/wiki/Drunk), [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)), and [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) conditions.
-- Although not specified with the in-game description, the [Thunder](https://bg3.wiki/wiki/Thunder) damage from Tippler's Rage only triggers on melee weapon attacks.
+- When the in-game description of Tippler's Rage mentions being drunk, it is referring to the [Drunk](../../conditions/drunk.md), [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)), and [Alcohol](../../conditions/alcohol-condition.md) conditions.
+- Although not specified with the in-game description, the [Thunder](../../core-rules/damage-types/thunder.md) damage from Tippler's Rage only triggers on melee weapon attacks.
 
 ## Bugs
 
-- While 'drunk', [Advantage](https://bg3.wiki/wiki/Advantage) from Tippler's Rage applies to *any* attack roll made by the wielder – including [throw](https://bg3.wiki/wiki/Throw), and spell attack rolls.
-- Attacks which deal multiple instances of damage (e.g., the various [Smite](https://bg3.wiki/wiki/Smite) spells or [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)) will also trigger multiple instances of Tippler's Rage.
+- While 'drunk', [Advantage](../../core-rules/advantage.md) from Tippler's Rage applies to *any* attack roll made by the wielder – including [throw](../actions/throw.md), and spell attack rolls.
+- Attacks which deal multiple instances of damage (e.g., the various [Smite](../../spells/other/smite.md) spells or [Booming Blade](../../spells/level-0/booming-blade.md)) will also trigger multiple instances of Tippler's Rage.

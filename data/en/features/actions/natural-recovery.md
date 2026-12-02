@@ -25,27 +25,27 @@ properties:
 
 # Natural Recovery
 
-> See also: [Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery) and [Create Spell Slot](https://bg3.wiki/wiki/Create_Spell_Slot)
+> See also: [Arcane Recovery](arcane-recovery.md) and [Create Spell Slot](create-spell-slot.md)
 
-**Natural Recovery** is a [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) druid class action. This ability allows these druids to replenish a number of spell slots each long rest.
+**Natural Recovery** is a [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) druid class action. This ability allows these druids to replenish a number of spell slots each long rest.
 
 ## Description
 
-Replenish expended [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_slots) while out of combat.
+Replenish expended [Spell Slots](../../spells/spells.md) while out of combat.
 
 Available only out of combat.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Natural Recovery Charge](https://bg3.wiki/wiki/Natural_Recovery_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Natural Recovery Charge](../other/natural-recovery-charge.md)
 - **Details**: Range: Self
 
 ## At higher levels
 
-- At level 3, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge) to replenish a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- At level 5, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 3 [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge) to replenish a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- At level 7, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 4 [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge) to replenish a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- At level 9, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 5 [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge) to replenish a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- At level 3, unlock the ability to spend an [Action](../../core-rules/resources.md) + 2 [Natural Recovery Charges](../other/natural-recovery-charge.md) to replenish a [Level 2 Spell Slot](../../spells/spells.md).
+- At level 5, unlock the ability to spend an [Action](../../core-rules/resources.md) + 3 [Natural Recovery Charges](../other/natural-recovery-charge.md) to replenish a [Level 3 Spell Slot](../../spells/spells.md).
+- At level 7, unlock the ability to spend an [Action](../../core-rules/resources.md) + 4 [Natural Recovery Charges](../other/natural-recovery-charge.md) to replenish a [Level 4 Spell Slot](../../spells/spells.md).
+- At level 9, unlock the ability to spend an [Action](../../core-rules/resources.md) + 5 [Natural Recovery Charges](../other/natural-recovery-charge.md) to replenish a [Level 5 Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -83,12 +83,12 @@ Spell flags
 
 Classes:
 
-- Class level 2: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 2: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)
 
 ## Notes
 
-- A Circle of the Land druid receives a number of [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge) equal to class level divided by two, rounded up. For example, a level 5 druid will have 3 [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge) total.
+- A Circle of the Land druid receives a number of [Natural Recovery Charges](../other/natural-recovery-charge.md) equal to class level divided by two, rounded up. For example, a level 5 druid will have 3 [Natural Recovery Charges](../other/natural-recovery-charge.md) total.
 - These charges replenish after a long rest.
-- Recovering a spell slot costs a number of charges equal to the spell level. For example, recovering a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) costs 3 [Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge).
+- Recovering a spell slot costs a number of charges equal to the spell level. For example, recovering a [Level 3 Spell Slot](../../spells/spells.md) costs 3 [Natural Recovery Charges](../other/natural-recovery-charge.md).
 - The maximum spell level that can be replenished is capped at level 5 even though a level 11 or 12 druid will have 6 total charges.
-- Unlike [Create Spell Slot](https://bg3.wiki/wiki/Create_Spell_Slot), this action cannot add new spell slots, only replenish expended slots.
+- Unlike [Create Spell Slot](create-spell-slot.md), this action cannot add new spell slots, only replenish expended slots.

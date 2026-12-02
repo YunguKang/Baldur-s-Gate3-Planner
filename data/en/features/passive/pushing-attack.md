@@ -16,11 +16,11 @@ uids:
 
 # Pushing Attack
 
-**Pushing Attack** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants two weapon actions.
+**Pushing Attack** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants two weapon actions.
 
 ## Description
 
-Spend a superiority die to make an attack that deals an additional [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) damage and possibly pushes the target back 4.5 m (15 ft).
+Spend a superiority die to make an attack that deals an additional [Superiority Die](../other/superiority-die.md) damage and possibly pushes the target back 4.5 m (15 ft).
 
 ## Technical details
 
@@ -37,6 +37,6 @@ UID
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

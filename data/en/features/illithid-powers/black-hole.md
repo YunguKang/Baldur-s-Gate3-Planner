@@ -29,26 +29,26 @@ properties:
 
 # Black Hole
 
-> This article is about the normal illithid power. For the improved full-illithid version, see [Nebulous Black Hole](https://bg3.wiki/wiki/Nebulous_Black_Hole).
+> This article is about the normal illithid power. For the improved full-illithid version, see [Nebulous Black Hole](nebulous-black-hole.md).
 
-**Black Hole** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This ability creates a black hole which pulls in nearby enemies and possibly [Slows](https://bg3.wiki/wiki/Slow) them.
+**Black Hole** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This ability creates a black hole which pulls in nearby enemies and possibly [Slows](../../spells/level-3/slow.md) them.
 
 ## Description
 
-Create a point of intense gravity that pulls in all nearby enemies and possibly [Slows](https://bg3.wiki/wiki/Slowed) them.
+Create a point of intense gravity that pulls in all nearby enemies and possibly [Slows](../../conditions/slowed.md) them.
 
-Five more black holes can be summoned after this spell's initial casting.*[See Notes]* Afterwards, you must [Short Rest](https://bg3.wiki/wiki/Short_Rest) before casting it again.
+Five more black holes can be summoned after this spell's initial casting.*[See Notes]* Afterwards, you must [Short Rest](../../core-rules/resting.md) before casting it again.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - AoE: 9 m (30 ft) Radius
   - Pulls: 6 m (20 ft) (Towards AoE center, no saving throw)
   - Targets: All enemies in AoE
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 5 turns
 
 ## Technical details
@@ -67,21 +67,21 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity's [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) is halved, and its [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
-- The entity can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction) or make more than 1 attack per turn,*[[See: Bugs](https://bg3.wiki/wiki/Slowed_(Black_Hole)#Bugs)]* and can only take either an [Action](https://bg3.wiki/wiki/Resources#Action) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- Affected entity's [Movement Speed](../../core-rules/resources.md) is halved, and its [Armour Class](../../core-rules/armour-class.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
+- The entity can't take [Reactions](../../core-rules/resources.md) or make more than 1 attack per turn,*[[See: Bugs](https://bg3.wiki/wiki/Slowed_(Black_Hole)#Bugs)]* and can only take either an [Action](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
 - Spells cast might be delayed for 1 turn.*[[See: Bugs](https://bg3.wiki/wiki/Slowed_(Black_Hole)#Bugs)]*
 
 ## How to learn
 
-Used by creatures: [Disciple Z'rell](https://bg3.wiki/wiki/Disciple_Z%27rell) and [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor)
+Used by creatures: [Disciple Z'rell](https://bg3.wiki/wiki/Disciple_Z'rell) and [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor)
 
 Other ways to learn:
 
-- Unlock with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining one of the following [illithid powers](https://bg3.wiki/wiki/Illithid_powers):
-  - [Displace](https://bg3.wiki/wiki/Displace)
-  - [Psionic Dominance](https://bg3.wiki/wiki/Psionic_Dominance)
+- Unlock with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining one of the following [illithid powers](illithid-powers.md):
+  - [Displace](displace.md)
+  - [Psionic Dominance](psionic-dominance.md)
 
 ## Notes
 

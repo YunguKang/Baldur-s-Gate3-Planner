@@ -20,16 +20,16 @@ properties:
 
 # Knowledge of the Ages
 
-**Knowledge of the Ages** is a [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge) action available to [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) clerics. It allows these clerics to channel divine power, gaining [proficiency](https://bg3.wiki/wiki/Proficiency) in all [skills](https://bg3.wiki/wiki/Skills) of a chosen ability score.
+**Knowledge of the Ages** is a [Channel Divinity](../other/channel-divinity-charge.md) action available to [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics. It allows these clerics to channel divine power, gaining [proficiency](../../core-rules/proficiency.md) in all [skills](../../core-rules/abilities.md) of a chosen ability score.
 
 ## Description
 
-Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in all [Skills](https://bg3.wiki/wiki/Skills) of a chosen [Ability](https://bg3.wiki/wiki/Ability_Score).
+Gain [Proficiency](../../core-rules/proficiency.md) in all [Skills](../../core-rules/abilities.md) of a chosen [Ability](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
-- **Details**: Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
+- **Details**: Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,7 +53,7 @@ Spell flags
 
 Classes:
 
-- Class level 2: [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain)
+- Class level 2: [Knowledge Domain](../../classes/subclasses/knowledge-domain.md)
 
 ## Notes
 

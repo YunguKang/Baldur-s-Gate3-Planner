@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While your sorcerous [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos) feature is active, you will always trigger [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) when casting spells.
+While your sorcerous [Tides of Chaos](tides-of-chaos.md) feature is active, you will always trigger [Wild Magic](wild-magic-passive-feature.md) when casting spells.
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 **[Feywild Sparks](https://bg3.wiki/wiki/Feywild_Sparks_(condition))**
 
-- While [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos_(condition)) is active, the affected entity will always trigger its [Wild Magic Surge](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) when casting spells.
+- While [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos_(condition)) is active, the affected entity will always trigger its [Wild Magic Surge](wild-magic-passive-feature.md) when casting spells.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Ring of Feywild Sparks](https://bg3.wiki/wiki/Ring_of_Feywild_Sparks)
+- [Ring of Feywild Sparks](../../equipment/rings/ring-of-feywild-sparks.md)

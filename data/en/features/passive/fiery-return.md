@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When you deal [Fire](https://bg3.wiki/wiki/Fire) damage with a levelled spell, you [Burn](https://bg3.wiki/wiki/Burning) yourself and gain an additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) this round.
+When you deal [Fire](../../core-rules/damage-types/fire.md) damage with a levelled spell, you [Burn](../../conditions/burning.md) yourself and gain an additional [Bonus Action](../../core-rules/resources.md) this round.
 
 ## Properties
 
@@ -47,31 +47,31 @@ Stats functor context: `OnDamage`
 
 Duration: 1 turn
 
-- Grants an additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) on this turn.
+- Grants an additional [Bonus Action](../../core-rules/resources.md) on this turn.
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by the equipment:
 
 - [Circlet of Fire](https://bg3.wiki/wiki/Circlet_of_Fire) *(legacy)*
-- [Pyroquickness Hat](https://bg3.wiki/wiki/Pyroquickness_Hat)
+- [Pyroquickness Hat](../../equipment/headwear/pyroquickness-hat.md)
 
 ## Notes
 
 - The conditions for activating Fiery Return are to deal fire damage with a non-cantrip spell *or* a melee spell attack roll.
-  - Attacks with a [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) conjured by the druid spell count as melee spell attacks, so they trigger Fiery Return. However, this is not true of a Flame Blade summoned by a [mephistopheles tiefling's](https://bg3.wiki/wiki/Mephistopheles_tiefling) racial feature or a permanent Flame Blade acquired through the exploit described [here](https://bg3.wiki/wiki/Flame_Blade#Bugs).
-  - The [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) can turn ranged spell attacks into melee spell attacks, so cantrips like [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) *can* trigger Fiery Return when paired with the gloves.
+  - Attacks with a [Flame Blade](../../spells/level-2/flame-blade.md) conjured by the druid spell count as melee spell attacks, so they trigger Fiery Return. However, this is not true of a Flame Blade summoned by a [mephistopheles tiefling's](https://bg3.wiki/wiki/Mephistopheles_tiefling) racial feature or a permanent Flame Blade acquired through the exploit described [here](../../spells/level-2/flame-blade.md).
+  - The [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) can turn ranged spell attacks into melee spell attacks, so cantrips like [Fire Bolt](../../spells/level-0/fire-bolt.md) *can* trigger Fiery Return when paired with the gloves.
 
 ## Bugs
 
-- If Fiery Return is triggered with a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) (for example, with [Metamagic: Quickened Spell](https://bg3.wiki/wiki/Metamagic:_Quickened_Spell)), the extra bonus action granted by this passive is wasted and consumed immediately.
-- [Hellcrawler](https://bg3.wiki/wiki/Hellcrawler), a class action granted by the [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots), triggers Fiery Return, essentially negating the bonus action cost.
-- [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) does not trigger Fiery Return.
+- If Fiery Return is triggered with a [Bonus Action](../../core-rules/resources.md) (for example, with [Metamagic: Quickened Spell](metamagic-quickened-spell.md)), the extra bonus action granted by this passive is wasted and consumed immediately.
+- [Hellcrawler](../actions/hellcrawler.md), a class action granted by the [Helldusk Boots](../../equipment/footwear/helldusk-boots.md), triggers Fiery Return, essentially negating the bonus action cost.
+- [Searing Smite](../../spells/level-1/searing-smite.md) does not trigger Fiery Return.

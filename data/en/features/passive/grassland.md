@@ -20,25 +20,25 @@ uids:
 
 # Grassland
 
-**Grassland** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels
+**Grassland** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 
 ## Description
 
-You can cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) and [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace).
+You can cast [Invisibility](../../spells/level-2/invisibility-spell.md) and [Pass Without Trace](../../spells/level-2/pass-without-trace.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Daylight](https://bg3.wiki/wiki/Daylight) and [Haste](https://bg3.wiki/wiki/Haste).
+You can cast [Daylight](../../spells/level-3/daylight.md) and [Haste](../../spells/level-3/haste.md).
 
 ### Level 7
 
-You can cast [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) and [Polymorph](https://bg3.wiki/wiki/Polymorph).
+You can cast [Freedom of Movement](../../spells/level-4/freedom-of-movement.md) and [Polymorph](../../spells/level-4/polymorph.md).
 
 ### Level 9
 
-You can cast [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) and [Insect Plague](https://bg3.wiki/wiki/Insect_Plague).
+You can cast [Greater Restoration](../../spells/level-5/greater-restoration.md) and [Insect Plague](../../spells/level-5/insect-plague.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Invisibility (spell)](https://bg3.wiki/wiki/Invisibility_(spell))
-- [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace)
-- [Daylight](https://bg3.wiki/wiki/Daylight)
-- [Haste](https://bg3.wiki/wiki/Haste)
-- [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
-- [Polymorph](https://bg3.wiki/wiki/Polymorph)
-- [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
-- [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
+- [Invisibility (spell)](../../spells/level-2/invisibility-spell.md)
+- [Pass Without Trace](../../spells/level-2/pass-without-trace.md)
+- [Daylight](../../spells/level-3/daylight.md)
+- [Haste](../../spells/level-3/haste.md)
+- [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)
+- [Polymorph](../../spells/level-4/polymorph.md)
+- [Greater Restoration](../../spells/level-5/greater-restoration.md)
+- [Insect Plague](../../spells/level-5/insect-plague.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

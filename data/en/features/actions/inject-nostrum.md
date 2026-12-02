@@ -30,22 +30,22 @@ properties:
 
 # Inject Nostrum
 
-**Inject Nostrum** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Syringe (+1)](https://bg3.wiki/wiki/Syringe_(%2B1)) that deals additional necrotic damage, and possibly [poisons](https://bg3.wiki/wiki/Poisoned_(condition)) the target. It cannot be used by player characters, even with the weapon equipped.
+**Inject Nostrum** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Syringe (+1)](../../equipment/weapons/syringe-plus-1.md) that deals additional necrotic damage, and possibly [poisons](../../conditions/poisoned.md) the target. It cannot be used by player characters, even with the weapon equipped.
 
 ## Description
 
-Inject an enemy with the mysterious liquid in your syringe and possibly [Poison](https://bg3.wiki/wiki/Poisoned) them.
+Inject an enemy with the mysterious liquid in your syringe and possibly [Poison](../../conditions/poisoned.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Piercing](https://bg3.wiki/wiki/Piercing)+ 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,16 +59,16 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Syringe (+1)](https://bg3.wiki/wiki/Syringe_(%2B1))
+- [Syringe (+1)](../../equipment/weapons/syringe-plus-1.md)

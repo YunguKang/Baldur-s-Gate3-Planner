@@ -17,11 +17,11 @@ uids:
 
 # Eldritch Strike
 
-**Eldritch Strike** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) available to [Eldritch Knights](https://bg3.wiki/wiki/Eldritch_Knight). It causes a creature to have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against the Eldritch Knight, whenever the Eldritch Knight hits it with a weapon attack.
+**Eldritch Strike** is a [passive feature](../../core-rules/passive-feature.md) available to [Eldritch Knights](../../classes/subclasses/eldritch-knight.md). It causes a creature to have [Disadvantage](../../core-rules/advantage.md) on its next [Saving Throw](../../core-rules/saving-throws.md) against the Eldritch Knight, whenever the Eldritch Knight hits it with a weapon attack.
 
 ## Description
 
-When you hit a creature with a weapon attack, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell you cast before the end of your next turn.
+When you hit a creature with a weapon attack, it has [Disadvantage](../../core-rules/advantage.md) on its next [Saving Throw](../../core-rules/saving-throws.md) against a spell you cast before the end of your next turn.
 
 ## Technical details
 
@@ -39,14 +39,14 @@ Stats functor context: `OnAttack`
 
 Duration: 2 turns
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell cast by the source of the condition.
+- Affected entity has [Disadvantage](../../core-rules/advantage.md) on its next [Saving Throw](../../core-rules/saving-throws.md) against a spell cast by the source of the condition.
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+- Class level 10: [Eldritch Knight](../../classes/subclasses/eldritch-knight.md)
 
 ## Bugs
 
-- Despite the description stating it affects the "next spell", this condition affects *all* saving throws caused by the Eldritch Knight until it expires. This applies also to non-spell sources such as [weapon actions](https://bg3.wiki/wiki/Weapon_actions), weapon passives like [Blood-Curdling Emission](https://bg3.wiki/wiki/Blood-Curdling_Emission), [illithid powers](https://bg3.wiki/wiki/Illithid_powers), etc.
+- Despite the description stating it affects the "next spell", this condition affects *all* saving throws caused by the Eldritch Knight until it expires. This applies also to non-spell sources such as [weapon actions](../actions/weapon-actions.md), weapon passives like [Blood-Curdling Emission](blood-curdling-emission.md), [illithid powers](../illithid-powers/illithid-powers.md), etc.

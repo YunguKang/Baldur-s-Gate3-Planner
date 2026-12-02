@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you make an attack with your off-hand weapon, you can add your [Ability Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+When you make an attack with your off-hand weapon, you can add your [Ability Modifier](../../core-rules/abilities.md) to the damage of the attack.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ Property flags: Highlighted
 
 Granted by the weapons:
 
-- [Crimson Mischief](https://bg3.wiki/wiki/Crimson_Mischief)
+- [Crimson Mischief](../../equipment/weapons/crimson-mischief.md)
 
 Used by creatures:
 
-- [Orin](https://bg3.wiki/wiki/Orin)
+- [Orin](../../creatures/orin.md)
 
 ## Notes
 
-- Crimson Weapon also applies to attacks made with an off-hand [hand crossbow](https://bg3.wiki/wiki/Hand_Crossbows).
-- Crimson Weapon does not stack with other sources of [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting).
+- Crimson Weapon also applies to attacks made with an off-hand [hand crossbow](../../equipment/other/hand-crossbows.md).
+- Crimson Weapon does not stack with other sources of [Two-Weapon Fighting](two-weapon-fighting.md).
 
 ## Brief preview
 
-[Ability modifier](https://bg3.wiki/wiki/Ability_score_modifier) added to off-hand attacks.
+[Ability modifier](../../core-rules/abilities.md) added to off-hand attacks.

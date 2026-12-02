@@ -22,9 +22,9 @@ properties:
 
 # Speak with Animals (cleric)
 
-> This article is about the Knowledge cleric action. For the spell, see [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+> This article is about the Knowledge cleric action. For the spell, see [Speak with Animals](../../spells/level-1/speak-with-animals.md).
 
-**Speak with Animals** is a [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge) action available to [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) clerics. This ability allows the cleric to channel divine power and comprehend and communicate with beasts. It is equivalent to the [spell of the same name](https://bg3.wiki/wiki/Speak_with_Animals).
+**Speak with Animals** is a [Channel Divinity](../other/channel-divinity-charge.md) action available to [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) clerics. This ability allows the cleric to channel divine power and comprehend and communicate with beasts. It is equivalent to the [spell of the same name](../../spells/level-1/speak-with-animals.md).
 
 ## Description
 
@@ -32,10 +32,10 @@ Gain the ability to comprehend and communicate with beasts.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 - **Details**
   - Range: Self
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,12 +51,12 @@ Spell flags
 
 **[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts).
+- Can comprehend and communicate with [beasts](../../creatures/beast.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain)
+- Class level 6: [Knowledge Domain](../../classes/subclasses/knowledge-domain.md)

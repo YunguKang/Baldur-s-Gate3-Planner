@@ -27,22 +27,22 @@ properties:
 
 # Poison Mist
 
-**Poison Mist** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Argument Solver](https://bg3.wiki/wiki/Argument_Solver).
+**Poison Mist** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Argument Solver](../../equipment/weapons/argument-solver.md).
 
 ## Description
 
-On a hit, deal extra [Poison](https://bg3.wiki/wiki/Poison) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) and surround the target in a [noxious cloud](https://bg3.wiki/wiki/Poison_Cloud) that possibly [Poisons](https://bg3.wiki/wiki/Poisoned) those within it.
+On a hit, deal extra [Poison](../../core-rules/damage-types/poison.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md) and surround the target in a [noxious cloud](../../core-rules/surfaces/poison-cloud.md) that possibly [Poisons](../../conditions/poisoned.md) those within it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Creates Area: Poison Cloud
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -56,15 +56,15 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Area: Poison Cloud
 
-**[Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud)**Duration: 3 turnsAoE: 1.5 m (5 ft) Radius Chance to set Poisoned. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Poisoned **[Poisoned](https://bg3.wiki/wiki/Poisoned)**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+**[Poison Cloud](../../core-rules/surfaces/poison-cloud.md)**Duration: 3 turnsAoE: 1.5 m (5 ft) Radius Chance to set Poisoned. Type: [Cloud](../../core-rules/areas.md) Condition: Poisoned **[Poisoned](../../conditions/poisoned.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Argument Solver](https://bg3.wiki/wiki/Argument_Solver)
+- [Argument Solver](../../equipment/weapons/argument-solver.md)
 
 ## Notes
 
-- Targets inside the [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud) created by Poison Mist roll their saving throws against your [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) rather than your [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
+- Targets inside the [Poison Cloud](../../core-rules/surfaces/poison-cloud.md) created by Poison Mist roll their saving throws against your [spell save DC](../../core-rules/dice-rolls.md) rather than your [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
 - This action is actually an AoE attack. After striking the main target, an additional attack is made against *every* creature and object within the 1.5 m (5 ft) cloud radius around that target, including allies. Additional poison clouds are then spawned for each creature and object struck this way.

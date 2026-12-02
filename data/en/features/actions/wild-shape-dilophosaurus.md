@@ -19,23 +19,23 @@ properties:
 
 # Wild Shape: Dilophosaurus
 
-**Wild Shape: Dilophosaurus** is a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available to [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Dilophosaurus** is a [Wild Shape](wild-shape.md) form available to [Druids](../../classes/druid.md).
 
 ## Description
 
-Take the shape of a dilophosaurus whose [Corrosive Spit](https://bg3.wiki/wiki/Corrosive_Spit) can dissolve a target's [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Take the shape of a dilophosaurus whose [Corrosive Spit](corrosive-spit.md) can dissolve a target's [Armour Class](../../core-rules/armour-class.md).
 
-Your dilophosaurus shape has a starting health of 74 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Your dilophosaurus shape has a starting health of 74 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
 The hit points and damage of the dilophosaurus form increase with druid levels, as shown in the table below:
 
-| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) | [Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) | [Corrosive Spit](https://bg3.wiki/wiki/Corrosive_Spit) |
+| Druid level | Hit points | [Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) | [Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) | [Corrosive Spit](corrosive-spit.md) |
 |---|---|---|---|---|
 | 10 | 74 | +1d8 | +1d8 | +1d8 |
 | 12 | 96 | +1d10 | +1d10 | +1d10 |
@@ -52,15 +52,15 @@ Spell flags
 
 ## Condition: Wild Shape: Dilophosaurus
 
-**[Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus_(condition))**
+**[Wild Shape: Dilophosaurus](../../conditions/wild-shape-dilophosaurus-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Dilophosaurus
 
 ### Creature: Dilophosaurus
 
-| [STR](https://bg3.wiki/wiki/Strength) **19** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **13** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **17** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **19** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **13** (+1) | [CON](../../core-rules/abilities/constitution.md) **17** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 74 |
 | Armour Class | Armour Class | 14 |
@@ -68,21 +68,21 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) (Action)**: Bite a target.
 
-- **[Corrosive Spit](https://bg3.wiki/wiki/Corrosive_Spit) (Action)**: Spray a target with corrosive fluids that slowly melt away its [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- **[Corrosive Spit](corrosive-spit.md) (Action)**: Spray a target with corrosive fluids that slowly melt away its [Armour Class](../../core-rules/armour-class.md).
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) (Bonus Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)).
+- **[Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) (Bonus Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 10: [Druid](../../classes/druid.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 

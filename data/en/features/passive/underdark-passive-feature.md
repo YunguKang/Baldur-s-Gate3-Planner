@@ -20,25 +20,25 @@ uids:
 
 # Underdark (passive feature)
 
-**Underdark** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels
+**Underdark** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 
 ## Description
 
-You can cast [Web](https://bg3.wiki/wiki/Web) and [Misty Step](https://bg3.wiki/wiki/Misty_Step).
+You can cast [Web](../../spells/level-2/web.md) and [Misty Step](../../spells/level-2/misty-step.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) and [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud).
+You can cast [Gaseous Form](../../spells/level-3/gaseous-form.md) and [Stinking Cloud](../../spells/level-3/stinking-cloud.md).
 
 ### Level 7
 
-You can cast [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) and [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast).
+You can cast [Greater Invisibility](../../spells/level-4/greater-invisibility.md) and [Dominate Beast](../../spells/level-4/dominate-beast.md).
 
 ### Level 9
 
-You can cast [Contagion](https://bg3.wiki/wiki/Contagion) and [Cloudkill](https://bg3.wiki/wiki/Cloudkill).
+You can cast [Contagion](../../spells/level-5/contagion.md) and [Cloudkill](../../spells/level-5/cloudkill.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Web](https://bg3.wiki/wiki/Web)
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-- [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form)
-- [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud)
-- [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility)
-- [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)
-- [Contagion](https://bg3.wiki/wiki/Contagion)
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill)
+- [Web](../../spells/level-2/web.md)
+- [Misty Step](../../spells/level-2/misty-step.md)
+- [Gaseous Form](../../spells/level-3/gaseous-form.md)
+- [Stinking Cloud](../../spells/level-3/stinking-cloud.md)
+- [Greater Invisibility](../../spells/level-4/greater-invisibility.md)
+- [Dominate Beast](../../spells/level-4/dominate-beast.md)
+- [Contagion](../../spells/level-5/contagion.md)
+- [Cloudkill](../../spells/level-5/cloudkill.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

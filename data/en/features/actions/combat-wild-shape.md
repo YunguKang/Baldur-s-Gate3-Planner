@@ -20,27 +20,27 @@ properties:
 
 # Combat Wild Shape
 
-> This article is about the upgraded version of Wild Shape available to Circle of the Moon druids. For the base druid ability, see [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
+> This article is about the upgraded version of Wild Shape available to Circle of the Moon druids. For the base druid ability, see [Wild Shape](wild-shape.md).
 
-**Combat Wild Shape** is a [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) druid bonus action that allows them to [Wild Shape](https://bg3.wiki/wiki/Wild_Shape). They gain access to all base druid wild shape forms as well as their own exclusive forms.
+**Combat Wild Shape** is a [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) druid bonus action that allows them to [Wild Shape](wild-shape.md). They gain access to all base druid wild shape forms as well as their own exclusive forms.
 
 ## Description
 
-As a bonus action, you can assume the form of a beast. You can transform twice per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+As a bonus action, you can assume the form of a beast. You can transform twice per [Short Rest](../../core-rules/resting.md).
 
-This ability otherwise acts as [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
+This ability otherwise acts as [Wild Shape](wild-shape.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 - **Details**: Range: Self
 
 ## At higher levels
 
-- At 2nd level, grants access to exclusive wild shape form [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear).
-- At 4th level, grants access to exclusive wild shape form [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven).
-- At 8th level, grants access to exclusive wild shape form [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger).
-- At 10th level, grants access to the exclusive wild shape forms [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon), [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon), [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon), and [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon).
+- At 2nd level, grants access to exclusive wild shape form [Wild Shape: Bear](wild-shape-bear.md).
+- At 4th level, grants access to exclusive wild shape form [Wild Shape: Dire Raven](wild-shape-dire-raven.md).
+- At 8th level, grants access to exclusive wild shape form [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md).
+- At 10th level, grants access to the exclusive wild shape forms [Wild Shape: Air Myrmidon](wild-shape-air-myrmidon.md), [Wild Shape: Earth Myrmidon](wild-shape-earth-myrmidon.md), [Wild Shape: Fire Myrmidon](wild-shape-fire-myrmidon.md), and [Wild Shape: Water Myrmidon](wild-shape-water-myrmidon.md).
 
 ## All wild shape forms
 
@@ -48,30 +48,30 @@ This ability otherwise acts as [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
 
 | Creature | Level<br>Learned | Base<br>AC | Dex Mod<br> to AC | AC | HP<br>(Base) | HP<br>(Level 12) | STR | DEX | CON |
 |---|---|---|---|---|---|---|---|---|---|
-| [Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger) | 2 | 10 | +0 | 10 | 13 | 48 | 14 | 10 | 15 |
-| [Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear) | 2* | 12 | +0 | 12 | 30 | 111 | 19 | 10 | 16 |
-| [Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat) | 2 | 10 | +2 | 12 | 2 | 2 | 6 | 15 | 10 |
+| [Badger](wild-shape-badger.md) | 2 | 10 | +0 | 10 | 13 | 48 | 14 | 10 | 15 |
+| [Bear](wild-shape-bear.md) | 2* | 12 | +0 | 12 | 30 | 111 | 19 | 10 | 16 |
+| [Cat](wild-shape-cat.md) | 2 | 10 | +2 | 12 | 2 | 2 | 6 | 15 | 10 |
 | [Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear) | 2** | 10 | +0 | 10 | 30 | 117 | 20 | 10 | 16 |
-| [Spider](https://bg3.wiki/wiki/Wild_Shape:_Spider) | 2 | 11 | +3 | 14 | 20 | 74 | 14 | 16 | 12 |
-| [Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf) | 2 | 12 | +2 | 14 | 18 | 97 | 17 | 15 | 15 |
-| [Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9) | 4 | 10 | +0 | 10 | 23 | 48 | 18 | 10 | 14 |
-| [Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven) | 4* | 14 | +2 | 16 | 13 | 13 | 6 | 14 | 8 |
-| [Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther) | 6 | 12 | +2 | 14 | 45 | 68 | 14 | 15 | 10 |
-| [Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) | 6 | 14 | +1 | 15 | 65 | 112 | 20 | 12 | 17 |
-| [Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger) | 8* | 12 | +1 | 13 | 67 | 89 | 18 | 13 | 15 |
-| [Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus) | 10 | 13 | +1 | 14 | 74 | 96 | 19 | 13 | 17 |
+| [Spider](wild-shape-spider.md) | 2 | 11 | +3 | 14 | 20 | 74 | 14 | 16 | 12 |
+| [Wolf](wild-shape-wolf.md) | 2 | 12 | +2 | 14 | 18 | 97 | 17 | 15 | 15 |
+| [Deep Rothé](wild-shape-deep-rothe.md) | 4 | 10 | +0 | 10 | 23 | 48 | 18 | 10 | 14 |
+| [Dire Raven](wild-shape-dire-raven.md) | 4* | 14 | +2 | 16 | 13 | 13 | 6 | 14 | 8 |
+| [Panther](wild-shape-panther.md) | 6 | 12 | +2 | 14 | 45 | 68 | 14 | 15 | 10 |
+| [Owlbear](wild-shape-owlbear.md) | 6 | 14 | +1 | 15 | 65 | 112 | 20 | 12 | 17 |
+| [Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md) | 8* | 12 | +1 | 13 | 67 | 89 | 18 | 13 | 15 |
+| [Dilophosaurus](wild-shape-dilophosaurus.md) | 10 | 13 | +1 | 14 | 74 | 96 | 19 | 13 | 17 |
 
 ### Myrmidons
 
 | Creature | Level<br>Learned | Base<br>AC | Dex Mod<br>to AC | AC | HP<br>(Base) | HP<br>(Level 12) | STR | DEX | CON |
 |---|---|---|---|---|---|---|---|---|---|
-| [Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon) | 10* | 16 | +2 | 18 | 90 | 108 | 18 | 14 | 14 |
-| [Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon) | 10* | 18 | +0 | 18 | 103 | 124 | 18 | 10 | 17 |
-| [Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon) | 10* | 14 | +4 | 18 | 90 | 108 | 13 | 18 | 15 |
-| [Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) | 10* | 16 | +2 | 18 | 90 | 108 | 18 | 14 | 16 |
+| [Air Myrmidon](wild-shape-air-myrmidon.md) | 10* | 16 | +2 | 18 | 90 | 108 | 18 | 14 | 14 |
+| [Earth Myrmidon](wild-shape-earth-myrmidon.md) | 10* | 18 | +0 | 18 | 103 | 124 | 18 | 10 | 17 |
+| [Fire Myrmidon](wild-shape-fire-myrmidon.md) | 10* | 14 | +4 | 18 | 90 | 108 | 13 | 18 | 15 |
+| [Water Myrmidon](wild-shape-water-myrmidon.md) | 10* | 16 | +2 | 18 | 90 | 108 | 18 | 14 | 16 |
 
-- * *Only available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) [Druids](https://bg3.wiki/wiki/Druid).*
-- ** *Only available to [Halsin](https://bg3.wiki/wiki/Halsin) who always knows it, but still requires a [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge) to use it which Druid level 2 provides.*
+- * *Only available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) [Druids](../../classes/druid.md).*
+- ** *Only available to [Halsin](../../creatures/halsin.md) who always knows it, but still requires a [Wild Shape Charge](../other/wild-shape-charge.md) to use it which Druid level 2 provides.*
 
 ## Technical details
 
@@ -85,29 +85,29 @@ Spell flags
 
 ## Variants
 
-- [Wild Shape: Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger)
-- [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear)
-- [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat)
-- [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus)
-- [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven)
-- [Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9)
-- [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther)
-- [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear)
-- [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger)
-- [Wild Shape: Spider](https://bg3.wiki/wiki/Wild_Shape:_Spider)
-- [Wild Shape: Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf)
-- [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)
-- [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)
-- [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon)
-- [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon)
+- [Wild Shape: Badger](wild-shape-badger.md)
+- [Wild Shape: Bear](wild-shape-bear.md)
+- [Wild Shape: Cat](wild-shape-cat.md)
+- [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md)
+- [Wild Shape: Dire Raven](wild-shape-dire-raven.md)
+- [Wild Shape: Deep Rothé](wild-shape-deep-rothe.md)
+- [Wild Shape: Panther](wild-shape-panther.md)
+- [Wild Shape: Owlbear](wild-shape-owlbear.md)
+- [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger.md)
+- [Wild Shape: Spider](wild-shape-spider.md)
+- [Wild Shape: Wolf](wild-shape-wolf.md)
+- [Wild Shape: Air Myrmidon](wild-shape-air-myrmidon.md)
+- [Wild Shape: Earth Myrmidon](wild-shape-earth-myrmidon.md)
+- [Wild Shape: Fire Myrmidon](wild-shape-fire-myrmidon.md)
+- [Wild Shape: Water Myrmidon](wild-shape-water-myrmidon.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 2: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
 ## Notes
 
-- Myrmidon forms consume 2 [Wild Shape Charges](https://bg3.wiki/wiki/Wild_Shape_Charge) as opposed to the normal 1.
-- Many items, feats, and class features do not work while in wild shape. See [List of features that work in Wild Shape](https://bg3.wiki/wiki/List_of_features_that_work_in_Wild_Shape) for an extensive list of what does and does not work.
+- Myrmidon forms consume 2 [Wild Shape Charges](../other/wild-shape-charge.md) as opposed to the normal 1.
+- Many items, feats, and class features do not work while in wild shape. See [List of features that work in Wild Shape](../../lists/list-of-features-that-work-in-wild-shape.md) for an extensive list of what does and does not work.

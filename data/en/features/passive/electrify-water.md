@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer stands in [Water](https://bg3.wiki/wiki/Water_(surface)) during combat, it becomes [Electrified Water](https://bg3.wiki/wiki/Electrified_Water).
+When the wearer stands in [Water](../../core-rules/surfaces/water-surface.md) during combat, it becomes [Electrified Water](../../core-rules/surfaces/electrified-water.md).
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the equipment:
 
-- [The Watersparkers](https://bg3.wiki/wiki/The_Watersparkers)
+- [The Watersparkers](../../equipment/footwear/the-watersparkers.md)
 
 ## Notes
 

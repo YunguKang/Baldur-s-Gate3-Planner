@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When launched at a target, deal an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+When launched at a target, deal an additional 1d4 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the weapons:
 
-- [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber)
+- [Lightning Jabber](../../equipment/weapons/lightning-jabber.md)
 
 Used by creatures:
 
@@ -40,4 +40,4 @@ Used by creatures:
 
 ## Notes
 
-- This 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) bonus damage is dealt when thrown even on miss.
+- This 1d4 [Lightning](../../core-rules/damage-types/lightning.md) bonus damage is dealt when thrown even on miss.

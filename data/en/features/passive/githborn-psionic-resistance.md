@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-A githyanki holding this weapon has [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), [resistance](https://bg3.wiki/wiki/Resistance) to Psychic damage, and cannot be [Charmed](https://bg3.wiki/wiki/Charmed).
+A githyanki holding this weapon has [Advantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) [Saving Throws](../../core-rules/saving-throws.md), [resistance](../../core-rules/resistances.md) to Psychic damage, and cannot be [Charmed](../../conditions/charmed.md).
 
 ## Technical details
 
@@ -34,16 +34,16 @@ Boost context: `OnCreate`
 
 Granted by the weapons:
 
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane)
+- [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md)
 
 Used by creatures:
 
-- [Voss](https://bg3.wiki/wiki/Voss)
+- [Voss](../../creatures/voss.md)
 
 ## Notes
 
-- In addition to Charmed, Githborn Psionic Resistance blocks all (eighteen) conditions in the [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) status group.
+- In addition to Charmed, Githborn Psionic Resistance blocks all (eighteen) conditions in the [Charmed](../../conditions/technical/charmed-status-group.md) status group.
 
 ## Brief preview
 
-A githyanki holding this weapon has Advantage on Intelligence, Wisdom, and Charisma saving throws, [resistance](https://bg3.wiki/wiki/Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage, and cannot be [Charmed](https://bg3.wiki/wiki/Charmed).
+A githyanki holding this weapon has Advantage on Intelligence, Wisdom, and Charisma saving throws, [resistance](../../core-rules/resistances.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage, and cannot be [Charmed](../../conditions/charmed.md).

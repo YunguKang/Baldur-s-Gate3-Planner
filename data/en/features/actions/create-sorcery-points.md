@@ -27,25 +27,25 @@ properties:
 
 # Create Sorcery Points
 
-**Create Sorcery Points** is a Level 2 [Sorcerer](https://bg3.wiki/wiki/Sorcerer) bonus action. This ability allows sorcerers to transform arcane magic into their innate sorcery powers.
+**Create Sorcery Points** is a Level 2 [Sorcerer](../../classes/sorcerer.md) bonus action. This ability allows sorcerers to transform arcane magic into their innate sorcery powers.
 
 ## Description
 
-Spend [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) to gain Sorcery Points. The level of spell slot spent creates the equivalent number of [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point).
+Spend [Spell Slots](../../spells/spells.md) to gain Sorcery Points. The level of spell slot spent creates the equivalent number of [Sorcery Points](../../core-rules/sorcery-point.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../../spells/spells.md)
 - **Details**: Range: Self
 
 ## At higher levels
 
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) to create [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) to create 2 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) to create 3 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) to create 4 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) to create 5 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) to create 6 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
+- Spend [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../../spells/spells.md) to create [Sorcery Point](../../core-rules/sorcery-point.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../../spells/spells.md) to create 2 [Sorcery Points](../../core-rules/sorcery-point.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../../spells/spells.md) to create 3 [Sorcery Points](../../core-rules/sorcery-point.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../../spells/spells.md) to create 4 [Sorcery Points](../../core-rules/sorcery-point.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../../spells/spells.md) to create 5 [Sorcery Points](../../core-rules/sorcery-point.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../../spells/spells.md) to create 6 [Sorcery Points](../../core-rules/sorcery-point.md)
 
 ## Technical details
 
@@ -87,8 +87,8 @@ Spell flags
 
 Classes:
 
-- Class level 2: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 2: [Sorcerer](../../classes/sorcerer.md)
 
 ## Bugs
 
-- This feature can be used to get nearly unlimited sorcery points using bugs that allow you to obtain infinite uses of [Freecast](https://bg3.wiki/wiki/Freecast) (as detailed on its page).
+- This feature can be used to get nearly unlimited sorcery points using bugs that allow you to obtain infinite uses of [Freecast](../illithid-powers/freecast.md) (as detailed on its page).

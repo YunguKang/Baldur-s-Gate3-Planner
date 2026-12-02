@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [beasts](https://bg3.wiki/wiki/List_of_Creature_Types#Beast) have [Advantage](https://bg3.wiki/wiki/Advantage).
+[Attack Rolls](../../core-rules/attacks.md) against [beasts](../../lists/list-of-creature-types.md) have [Advantage](../../core-rules/advantage.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnAttack`
 
 Granted by the weapons:
 
-- [Rat Bat](https://bg3.wiki/wiki/Rat_Bat)
+- [Rat Bat](../../equipment/weapons/rat-bat.md)

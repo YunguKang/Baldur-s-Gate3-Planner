@@ -16,11 +16,11 @@ uids:
 
 # Distracting Strike
 
-**Distracting Strike** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants two weapon actions.
+**Distracting Strike** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants two weapon actions.
 
 ## Description
 
-[Distract](https://bg3.wiki/wiki/Distracted) your target, giving your allies [Advantage](https://bg3.wiki/wiki/Advantage) on their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against the target.
+[Distract](https://bg3.wiki/wiki/Distracted) your target, giving your allies [Advantage](../../core-rules/advantage.md) on their next [Attack Roll](../../core-rules/attacks.md) against the target.
 
 ## Technical details
 
@@ -37,6 +37,6 @@ UID
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

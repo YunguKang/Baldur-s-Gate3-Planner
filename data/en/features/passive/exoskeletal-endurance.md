@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Reduce all incoming damage by **2**. When the wearer is struck by a melee attack, the attacker takes [Constitution modifier](https://bg3.wiki/wiki/Constitution) [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Reduce all incoming damage by **2**. When the wearer is struck by a melee attack, the attacker takes [Constitution modifier](../../core-rules/abilities/constitution.md) [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Granted by the equipment:
 
-- [Bonespike Garb](https://bg3.wiki/wiki/Bonespike_Garb)
+- [Bonespike Garb](../../equipment/armour/bonespike-garb.md)

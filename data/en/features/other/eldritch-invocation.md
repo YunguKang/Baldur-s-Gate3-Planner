@@ -23,25 +23,25 @@ Once selected, Eldritch Invocations cannot be changed without resetting the char
 
 | Invocation | Level | Description |
 |---|---|---|
-| [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) | 2 | When you cast [Eldritch Blast](../../spells/level-0/eldritch-blast.md), add your [Charisma](../../core-rules/abilities/charisma.md) [modifier](../../core-rules/abilities.md) to the damage it deals, unless the modifier is negative. |
-| [Armour of Shadows](https://bg3.wiki/wiki/Armour_of_Shadows) | 2 | You can cast [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) on yourself at will, without expending a [spell slot](../../spells/spells.md).<br>Mage Armour increases your [Armour Class](../../core-rules/armour-class.md) when you are not wearing armour. |
-| [Beast Speech](https://bg3.wiki/wiki/Beast_Speech) | 2 | You can cast [Speak with Animals](../../spells/level-1/speak-with-animals.md) on yourself at will, without expending a spell slot. |
-| [Beguiling Influence](https://bg3.wiki/wiki/Beguiling_Influence) | 2 | You invoke your patron's bewitching charm. You gain [proficiency](../../core-rules/proficiency.md) in the [Deception](../../core-rules/skills/deception.md) and [Persuasion](../../core-rules/skills/persuasion.md) skills. |
-| [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight) | 2 | You can see normally in darkness, both magical and non-magical, to a distance of 24 m (80 ft). |
-| [Fiendish Vigour](https://bg3.wiki/wiki/Fiendish_Vigour) | 2 | You can cast [False Life](https://bg3.wiki/wiki/False_Life) on yourself at will as a 1st-level spell, without expending a spell slot.<br>False Life grants you 7 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). |
-| [Mask of Many Faces](https://bg3.wiki/wiki/Mask_of_Many_Faces) | 2 | You can cast [Disguise Self](../../spells/level-1/disguise-self.md) on yourself at will, without expending a spell slot. |
-| [One with Shadows](https://bg3.wiki/wiki/One_with_Shadows) | 2 | When you are in an area of dim light or darkness, you can use your action to become [Invisible](https://bg3.wiki/wiki/Invisible). |
-| [Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast) | 2 | When you hit a creature with [Eldritch Blast](../../spells/level-0/eldritch-blast.md), you can push the creature up to 4.5 m (15 ft) away from you. |
-| [Thief of Five Fates](https://bg3.wiki/wiki/Thief_of_Five_Fates) | 2 | You can cast [Bane](../../spells/level-1/bane-spell.md) with a Warlock spell slot once per long rest. |
-| [Mire the Mind](https://bg3.wiki/wiki/Mire_the_Mind) | 5 | You can cast [Slow](https://bg3.wiki/wiki/Slow) with a Warlock spell slot |
-| [Sign of Ill Omen](https://bg3.wiki/wiki/Sign_of_Ill_Omen) | 5 | You can cast [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) with a Warlock spell slot. |
-| [Book of Ancient Secrets](https://bg3.wiki/wiki/Book_of_Ancient_Secrets) | 7 | You can inscribe magical rituals in your Book of Shadows. Gain [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness), [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb), and [Silence](https://bg3.wiki/wiki/Silence) spells.<br>You can cast them once per [long rest](https://bg3.wiki/wiki/Long_rest) and they don't expend spell slots. |
-| [Dreadful Word](https://bg3.wiki/wiki/Dreadful_Word) | 7 | You can cast [Confusion](https://bg3.wiki/wiki/Confusion) with a [Warlock spell slot](../../classes/warlock.md). |
-| [Sculptor of Flesh](https://bg3.wiki/wiki/Sculptor_of_Flesh) | 7 | You can cast [Polymorph](https://bg3.wiki/wiki/Polymorph) with a Warlock spell slot. |
-| [Minions of Chaos](https://bg3.wiki/wiki/Minions_of_Chaos) | 9 | You can cast [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) with a Warlock spell slot. |
-| [Otherworldly Leap](https://bg3.wiki/wiki/Otherworldly_Leap) | 9 | You can cast [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) at will, without expending a spell slot. |
-| [Whispers of the Grave](https://bg3.wiki/wiki/Whispers_of_the_Grave) | 9 | You can cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) at will, without expending a spell slot. |
-| [Lifedrinker](https://bg3.wiki/wiki/Lifedrinker) | 12 | Your melee attacks deal additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage equal to your Charisma modifier. |
+| [Agonising Blast](../passive/agonising-blast.md) | 2 | When you cast [Eldritch Blast](../../spells/level-0/eldritch-blast.md), add your [Charisma](../../core-rules/abilities/charisma.md) [modifier](../../core-rules/abilities.md) to the damage it deals, unless the modifier is negative. |
+| [Armour of Shadows](../passive/armour-of-shadows.md) | 2 | You can cast [Mage Armour](../../spells/level-1/mage-armour.md) on yourself at will, without expending a [spell slot](../../spells/spells.md).<br>Mage Armour increases your [Armour Class](../../core-rules/armour-class.md) when you are not wearing armour. |
+| [Beast Speech](../passive/beast-speech.md) | 2 | You can cast [Speak with Animals](../../spells/level-1/speak-with-animals.md) on yourself at will, without expending a spell slot. |
+| [Beguiling Influence](../passive/beguiling-influence.md) | 2 | You invoke your patron's bewitching charm. You gain [proficiency](../../core-rules/proficiency.md) in the [Deception](../../core-rules/skills/deception.md) and [Persuasion](../../core-rules/skills/persuasion.md) skills. |
+| [Devil's Sight](../passive/devils-sight.md) | 2 | You can see normally in darkness, both magical and non-magical, to a distance of 24 m (80 ft). |
+| [Fiendish Vigour](../passive/fiendish-vigour.md) | 2 | You can cast [False Life](../../spells/level-1/false-life.md) on yourself at will as a 1st-level spell, without expending a spell slot.<br>False Life grants you 7 [temporary hit points](../../core-rules/hit-points.md). |
+| [Mask of Many Faces](../passive/mask-of-many-faces.md) | 2 | You can cast [Disguise Self](../../spells/level-1/disguise-self.md) on yourself at will, without expending a spell slot. |
+| [One with Shadows](../passive/one-with-shadows.md) | 2 | When you are in an area of dim light or darkness, you can use your action to become [Invisible](../../conditions/invisible.md). |
+| [Repelling Blast](../passive/repelling-blast.md) | 2 | When you hit a creature with [Eldritch Blast](../../spells/level-0/eldritch-blast.md), you can push the creature up to 4.5 m (15 ft) away from you. |
+| [Thief of Five Fates](../passive/thief-of-five-fates.md) | 2 | You can cast [Bane](../../spells/level-1/bane-spell.md) with a Warlock spell slot once per long rest. |
+| [Mire the Mind](../passive/mire-the-mind.md) | 5 | You can cast [Slow](../../spells/level-3/slow.md) with a Warlock spell slot |
+| [Sign of Ill Omen](../passive/sign-of-ill-omen.md) | 5 | You can cast [Bestow Curse](../../spells/level-3/bestow-curse.md) with a Warlock spell slot. |
+| [Book of Ancient Secrets](../passive/book-of-ancient-secrets.md) | 7 | You can inscribe magical rituals in your Book of Shadows. Gain [Ray of Sickness](../../spells/level-1/ray-of-sickness.md), [Chromatic Orb](../../spells/level-1/chromatic-orb.md), and [Silence](../../spells/level-2/silence.md) spells.<br>You can cast them once per [long rest](../../core-rules/resting.md) and they don't expend spell slots. |
+| [Dreadful Word](../passive/dreadful-word.md) | 7 | You can cast [Confusion](../../spells/level-4/confusion.md) with a [Warlock spell slot](../../classes/warlock.md). |
+| [Sculptor of Flesh](../passive/sculptor-of-flesh.md) | 7 | You can cast [Polymorph](../../spells/level-4/polymorph.md) with a Warlock spell slot. |
+| [Minions of Chaos](../passive/minions-of-chaos.md) | 9 | You can cast [Conjure Elemental](../../spells/level-5/conjure-elemental.md) with a Warlock spell slot. |
+| [Otherworldly Leap](../passive/otherworldly-leap.md) | 9 | You can cast [Enhance Leap](../../spells/level-1/enhance-leap.md) at will, without expending a spell slot. |
+| [Whispers of the Grave](../passive/whispers-of-the-grave.md) | 9 | You can cast [Speak with Dead](../../spells/level-3/speak-with-dead.md) at will, without expending a spell slot. |
+| [Lifedrinker](../passive/lifedrinker.md) | 12 | Your melee attacks deal additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage equal to your Charisma modifier. |
 
 ## Progression
 

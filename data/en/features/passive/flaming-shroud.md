@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-A creature that damages the wearer within 2 m (7 ft) receives [Burning](https://bg3.wiki/wiki/Burning).
+A creature that damages the wearer within 2 m (7 ft) receives [Burning](../../conditions/burning.md).
 
 ## Properties
 
@@ -43,27 +43,27 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Cindermoth Cloak](https://bg3.wiki/wiki/Cindermoth_Cloak)
+- [Cindermoth Cloak](../../equipment/cloaks/cindermoth-cloak.md)
 
 Used by creatures:
 
-- [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
+- [Aelis Siryasius](../../creatures/aelis-siryasius.md)
 
 ## Bugs
 
-- Despite the tooltip stating that an attacker receives [Burning](https://bg3.wiki/wiki/Burning) upon damaging the wearer, **Flaming Shroud** requires failing a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) before Burning is applied.
+- Despite the tooltip stating that an attacker receives [Burning](../../conditions/burning.md) upon damaging the wearer, **Flaming Shroud** requires failing a [DC](../../core-rules/dice-rolls.md) 12 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) before Burning is applied.
   - The required saving throw is attributed to the *wearer* of the cloak, rather than the attacker, making successful application at higher levels less likely.
   - Though **Flaming Shroud** states an attacker must be within 2 m (7 ft), it only triggers on a melee attack.
 

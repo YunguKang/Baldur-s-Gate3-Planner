@@ -15,11 +15,11 @@ uids:
 
 # Ritual Caster: Free Spells
 
-**Ritual Caster: Free Spells** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Ritual Caster](https://bg3.wiki/wiki/Ritual_Caster) feat. It grants 2 Ritual spells, which you can cast at any time outside of combat.
+**Ritual Caster: Free Spells** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Ritual Caster](../../feats/feats.md) feat. It grants 2 Ritual spells, which you can cast at any time outside of combat.
 
 ## Description
 
-You have learnt two [Ritual Spells](https://bg3.wiki/wiki/Spells#Ritual_spells) of your choice.
+You have learnt two [Ritual Spells](../../spells/spells.md) of your choice.
 
 ## Technical details
 
@@ -29,4 +29,4 @@ UID
 
 ## How to learn
 
-Granted by the feats: [Ritual Caster](https://bg3.wiki/wiki/Ritual_Caster)
+Granted by the feats: [Ritual Caster](../../feats/feats.md)

@@ -16,13 +16,13 @@ uids:
 
 # Mobile: Evade Opportunity Attack
 
-> See also: [Mobile](https://bg3.wiki/wiki/Mobile) and [Mobile: Evade Difficult Terrain](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)
+> See also: [Mobile](mobile.md) and [Mobile: Evade Difficult Terrain](mobile-evade-difficult-terrain.md)
 
-**Mobile: Evade Opportunity Attack** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Mobile](https://bg3.wiki/wiki/Mobile_(feat)) feat. It lets a creature move away from a target without provoking an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), after they have made a melee attack against that target.
+**Mobile: Evade Opportunity Attack** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Mobile](../../feats/feats.md) feat. It lets a creature move away from a target without provoking an [Opportunity Attack](opportunity-attack.md), after they have made a melee attack against that target.
 
 ## Description
 
-If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
+If you move after making a melee attack, you don't provoke [Opportunity Attacks](opportunity-attack.md) from your target.
 
 This effect still works if your attack misses.
 
@@ -42,15 +42,15 @@ Stats functor context: `OnAttack`
 
 Duration: 1 turn
 
-- Can't make an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) against its most recent attacker.
+- Can't make an [Opportunity Attack](opportunity-attack.md) against its most recent attacker.
 
 ## How to learn
 
-Granted by the feats: [Mobile (feat)](https://bg3.wiki/wiki/Mobile_(feat))
+Granted by the feats: [Mobile (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Dadger](https://bg3.wiki/wiki/Dadger), [Erus](https://bg3.wiki/wiki/Erus), [Faona](https://bg3.wiki/wiki/Faona), [Galleass](https://bg3.wiki/wiki/Galleass), [Gurira](https://bg3.wiki/wiki/Gurira), [Heen](https://bg3.wiki/wiki/Heen), [Helenia](https://bg3.wiki/wiki/Helenia), [Jacko](https://bg3.wiki/wiki/Jacko), [Loretta](https://bg3.wiki/wiki/Loretta), [Morra](https://bg3.wiki/wiki/Morra), [Smathers](https://bg3.wiki/wiki/Smathers), [Thamberg](https://bg3.wiki/wiki/Thamberg), [The Warden](https://bg3.wiki/wiki/The_Warden), [Theoda](https://bg3.wiki/wiki/Theoda), [Triava](https://bg3.wiki/wiki/Triava), [Yonni](https://bg3.wiki/wiki/Yonni)
+- [Dadger](https://bg3.wiki/wiki/Dadger), [Erus](https://bg3.wiki/wiki/Erus), [Faona](https://bg3.wiki/wiki/Faona), [Galleass](https://bg3.wiki/wiki/Galleass), [Gurira](https://bg3.wiki/wiki/Gurira), [Heen](https://bg3.wiki/wiki/Heen), [Helenia](https://bg3.wiki/wiki/Helenia), [Jacko](https://bg3.wiki/wiki/Jacko), [Loretta](https://bg3.wiki/wiki/Loretta), [Morra](https://bg3.wiki/wiki/Morra), [Smathers](https://bg3.wiki/wiki/Smathers), [Thamberg](https://bg3.wiki/wiki/Thamberg), [The Warden](../../creatures/the-warden.md), [Theoda](https://bg3.wiki/wiki/Theoda), [Triava](https://bg3.wiki/wiki/Triava), [Yonni](https://bg3.wiki/wiki/Yonni)
 
 ## Notes
 

@@ -22,20 +22,20 @@ properties:
 
 # Supreme Sneak
 
-**Supreme Sneak** is a [Thief](https://bg3.wiki/wiki/Thief) rogue class action. This ability allows the Thieves to become invisible for a limited amount of time.
+**Supreme Sneak** is a [Thief](../../classes/subclasses/thief.md) rogue class action. This ability allows the Thieves to become invisible for a limited amount of time.
 
 ## Description
 
-Blend into the environment so completely that you become [Invisible](https://bg3.wiki/wiki/Invisible).
+Blend into the environment so completely that you become [Invisible](../../conditions/invisible.md).
 
 Invisibility ends early if you attack, cast another spell, take an action, or take damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 10 turns
 
 ## Technical details
@@ -50,11 +50,11 @@ Spell flags
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
@@ -62,8 +62,8 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 Classes:
 
-- Class level 9: [Thief](https://bg3.wiki/wiki/Thief)
+- Class level 9: [Thief](../../classes/subclasses/thief.md)
 
 ## Notes
 
-- This is essentially a powered-up, but less reliable, version of the tabletop Thief's Supreme Sneak, which instead only grants advantage on [Stealth](https://bg3.wiki/wiki/Stealth) checks if no more than half of the character's movement is used in a turn, but works every time the condition is met.
+- This is essentially a powered-up, but less reliable, version of the tabletop Thief's Supreme Sneak, which instead only grants advantage on [Stealth](../../core-rules/skills/stealth.md) checks if no more than half of the character's movement is used in a turn, but works every time the condition is met.

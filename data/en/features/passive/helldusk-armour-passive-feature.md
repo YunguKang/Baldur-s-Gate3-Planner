@@ -16,13 +16,13 @@ uids:
 
 # Helldusk Armour (passive feature)
 
-> For the heavy armor, see [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour).
+> For the heavy armor, see [Helldusk Armour](../../equipment/armour/helldusk-armour.md).
 
 **Helldusk Armour** is a passive feature that enables this piece of equipment to be worn by everybody.
 
 ## Description
 
-You are considered [Proficient](https://bg3.wiki/wiki/Proficient) with this armour while wearing it.
+You are considered [Proficient](../../core-rules/proficiency.md) with this armour while wearing it.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
+- [Helldusk Armour](../../equipment/armour/helldusk-armour.md)

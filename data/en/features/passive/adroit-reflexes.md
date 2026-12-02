@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) as a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), you make it with [Advantage](https://bg3.wiki/wiki/Advantage).
+When you make an [Attack Roll](../../core-rules/attacks.md) as a [Reaction](../../core-rules/resources.md), you make it with [Advantage](../../core-rules/advantage.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the weapons:
 
-- [Halberd of Vigilance](https://bg3.wiki/wiki/Halberd_of_Vigilance)
+- [Halberd of Vigilance](../../equipment/weapons/halberd-of-vigilance.md)

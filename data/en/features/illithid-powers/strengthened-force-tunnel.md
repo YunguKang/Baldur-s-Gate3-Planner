@@ -31,9 +31,9 @@ properties:
 
 # Strengthened Force Tunnel
 
-> This article is about the improved full-illithid power. For the normal partial-illithid version, see [Force Tunnel](https://bg3.wiki/wiki/Force_Tunnel).
+> This article is about the improved full-illithid power. For the normal partial-illithid version, see [Force Tunnel](force-tunnel.md).
 
-**Strengthened Force Tunnel** is an bonus action and [illithid power](https://bg3.wiki/wiki/Illithid_powers) used by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid). This ability allows the character to charge forward and knock back all enemies in their path.
+**Strengthened Force Tunnel** is an bonus action and [illithid power](illithid-powers.md) used by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid). This ability allows the character to charge forward and knock back all enemies in their path.
 
 ## Description
 
@@ -43,11 +43,11 @@ Doesn't provoke Opportunity Attacks.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 7~34**: 3d10 + 4 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 7~34**: 3d10 + 4 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17)
   - AoE: 12 m (40 ft) Line
   - Pushes: 4 m (13 ft)
   - Targets: All enemies in the path
@@ -64,16 +64,16 @@ Spell flags
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
@@ -83,4 +83,4 @@ Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid)
 ## Notes
 
 - Obtained automatically after becoming a [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid).
-- This is a more powerful version of [Force Tunnel](https://bg3.wiki/wiki/Force_Tunnel).
+- This is a more powerful version of [Force Tunnel](force-tunnel.md).

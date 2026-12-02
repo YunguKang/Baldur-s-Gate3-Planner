@@ -17,11 +17,11 @@ uids:
 
 # Scourge of Pests
 
-**Scourge of Pests** is a passive feature found on the [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator%27s_Axe).
+**Scourge of Pests** is a passive feature found on the [Exterminator's Axe](../../equipment/weapons/exterminators-axe.md).
 
 ## Description
 
-Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to [Plants](https://bg3.wiki/wiki/Plant), [Myconids](https://bg3.wiki/wiki/Myconid)*[See: Bugs]*, and [Small](https://bg3.wiki/wiki/Small) creatures.
+Deals an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage to [Plants](../../races/plant.md), [Myconids](../../races/myconid.md)*[See: Bugs]*, and [Small](../../core-rules/creature-size.md) creatures.
 
 ## Technical details
 
@@ -35,11 +35,11 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator%27s_Axe)
+- [Exterminator's Axe](../../equipment/weapons/exterminators-axe.md)
 
 Used by creatures:
 
-- [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
+- [Gekh Coal](../../creatures/gekh-coal.md)
 
 ## Bugs
 

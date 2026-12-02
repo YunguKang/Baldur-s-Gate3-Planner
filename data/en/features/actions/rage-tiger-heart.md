@@ -25,19 +25,19 @@ properties:
 
 > This article is about the Tiger Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
 
-**Rage: Tiger Heart** is a bonus action available to [Wildheart](https://bg3.wiki/wiki/Wildheart) barbarians who have chosen [Tiger Heart](https://bg3.wiki/wiki/Tiger_Heart). It replaces normal [Rage](https://bg3.wiki/wiki/Rage) and allows these barbarians to use their tiger-like anger to increase their jump distance and strike at multiple enemies at once.
+**Rage: Tiger Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Tiger Heart](../passive/tiger-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their tiger-like anger to increase their jump distance and strike at multiple enemies at once.
 
 ## Description
 
 Enter a [Rage](https://bg3.wiki/wiki/Rage:_Tiger_Heart_(condition)) that empowers your leaps.
 
-You can use [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust), and your jump distance is increased by 4.5 m (15 ft).
+You can use [Tiger's Bloodlust](tigers-bloodlust.md), and your jump distance is increased by 4.5 m (15 ft).
 
 Available only in combat.<br>Rage ends early if you don't attack an enemy or take damage each turn.<br>You can't cast or concentrate on spells while raging.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Rage Charge](../other/rage-charge.md)
 - **Details**
   - Range: Self
   - Duration: 10 turns
@@ -54,7 +54,7 @@ UID
 
 ## Grants:
 
-- [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust)
+- [Tiger's Bloodlust](tigers-bloodlust.md)
 - [End Rage](https://bg3.wiki/wiki/End_Rage)
 
 ## Condition: Rage: Tiger Heart
@@ -63,10 +63,10 @@ UID
 
 Duration: 10 turns
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance increased by 4.5 m (15 ft) and can use [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust).
+- [Jump](jump.md) distance increased by 4.5 m (15 ft) and can use [Tiger's Bloodlust](tigers-bloodlust.md).
 - Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.
-- Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).
-- Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells).
+- Also has [resistance](../../core-rules/resistances.md) to [Physical](../../core-rules/damage.md) damage, and [Advantage](../../core-rules/advantage.md) on Strength [checks](../../core-rules/abilities.md) and [saving throws](../../core-rules/saving-throws.md).
+- Cannot cast or concentrate on [spells](../../spells/spells.md).
 
 ## Condition: Rage Impeded
 
@@ -74,13 +74,13 @@ Duration: 10 turns
 
 Duration: Permanent
 
-- Weighed down by [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour). Until the armour is removed, [Raging](https://bg3.wiki/wiki/Rage) won't grant extra damage, [resistance](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to physical damage, or [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Weighed down by [Heavy Armour](../../equipment/armour/armour.md). Until the armour is removed, [Raging](rage.md) won't grant extra damage, [resistance](../../core-rules/damage.md) to physical damage, or [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart) (with Tiger Heart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md) (with Tiger Heart)
 
 ## Bugs
 

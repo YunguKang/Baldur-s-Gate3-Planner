@@ -24,21 +24,21 @@ properties:
 
 # Shapechanger
 
-**Shapechanger** is a [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) wizard class action that allows a wizard to transform into a blue jay at will, without expending any spell slots.
+**Shapechanger** is a [Transmutation School](../../classes/subclasses/transmutation-school.md) wizard class action that allows a wizard to transform into a blue jay at will, without expending any spell slots.
 
 ## Description
 
-Transform into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)).
+Transform into a blue jay, able to [Fly](fly-class-action.md).
 
-If the blue jay's [hit points](https://bg3.wiki/wiki/Hit_Points) drop to 0, the target reverts to its original form with its original hit points.
+If the blue jay's [hit points](../../core-rules/hit-points.md) drop to 0, the target reverts to its original form with its original hit points.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
   - Targets: Self
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 5 turns
 
 ## Technical details
@@ -57,11 +57,11 @@ Spell flags
 
 Duration: 5 turns
 
-- Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds.
+- Transformed into a blue jay, able to [Fly](fly-class-action.md) for 5 rounds.
 
 ### Creature: Blue Jay
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **2** (-4) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) |
 |---|---|---|
 | Hit Points | Hit Points | 5 |
 | Armour Class | Armour Class | 12 |
@@ -69,13 +69,13 @@ Duration: 5 turns
 
 - **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)**: Peck at a target.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- Class level 10: [Transmutation](../../lists/transmutation.md)
 
 ## Notes
 
@@ -83,4 +83,4 @@ Classes:
 
 ## Bugs
 
-- Due to incorrectly coded shapeshift rules, [Beak Attack](https://bg3.wiki/wiki/Beak_Attack) cannot be used as a normal attack and can only be used as an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack).
+- Due to incorrectly coded shapeshift rules, [Beak Attack](https://bg3.wiki/wiki/Beak_Attack) cannot be used as a normal attack and can only be used as an [Opportunity Attack](../passive/opportunity-attack.md).

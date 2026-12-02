@@ -28,20 +28,20 @@ properties:
 
 # Divine Strike: Thunder
 
-> This article is about the Tempest Domain versions of actions. For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the Tempest Domain versions of actions. For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Thunder** is a [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) cleric weapon action and reaction that deals extra thunder damage upon a weapon strike (either melee or ranged).
+**Divine Strike: Thunder** is a [Tempest Domain](../../classes/subclasses/tempest-domain.md) cleric weapon action and reaction that deals extra thunder damage upon a weapon strike (either melee or ranged).
 
 ## Description
 
-Once per turn deal 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) in addition to your weapon's damage when you make a melee attack.
+Once per turn deal 1d8 [Thunder](../../core-rules/damage-types/thunder.md) in addition to your weapon's damage when you make a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -57,14 +57,14 @@ Spell flags
 
 ## Variants
 
-- [Divine Strike: Thunder (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Melee))
-- [Divine Strike: Thunder (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Ranged))
+- [Divine Strike: Thunder (Melee)](divine-strike-thunder-melee.md)
+- [Divine Strike: Thunder (Ranged)](divine-strike-thunder-ranged.md)
 
 ## Reaction: Divine Strike: Thunder
 
 Divine Strike: Thunder
 
-Deal an additional 1d8 [Thunder](https://bg3.wiki/wiki/Thunder).
+Deal an additional 1d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
 - Recharge: Per turn
 - Ask
@@ -74,7 +74,7 @@ Deal an additional 1d8 [Thunder](https://bg3.wiki/wiki/Thunder).
 
 [Divine Strike on Critical: Thunder](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Thunder)
 
-Deal an additional 2d8 [Thunder](https://bg3.wiki/wiki/Thunder).
+Deal an additional 2d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
 - Recharge: Per turn
 - Ask
@@ -84,9 +84,9 @@ Deal an additional 2d8 [Thunder](https://bg3.wiki/wiki/Thunder).
 
 Classes:
 
-- Class level 8: [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain)
+- Class level 8: [Tempest Domain](../../classes/subclasses/tempest-domain.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.

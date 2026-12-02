@@ -22,15 +22,15 @@ properties:
 
 # Blood Sacrifice
 
-**Blood Sacrifice** is a class action available only to wielders of the [Ritual Dagger](https://bg3.wiki/wiki/Ritual_Dagger). Users can cut themselves as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to gain a bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) for 1 turn.
+**Blood Sacrifice** is a class action available only to wielders of the [Ritual Dagger](../../equipment/weapons/ritual-dagger.md). Users can cut themselves as a [Bonus Action](../../core-rules/resources.md) to gain a bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) for 1 turn.
 
 ## Description
 
-Pain is a path to power. Take 1d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage to receive +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Pain is a path to power. Take 1d4 [Slashing](../../core-rules/damage-types/slashing.md) damage to receive +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - Creates Area: Blood
@@ -47,27 +47,27 @@ Spell flags
 
 ## Condition: The Pain Maiden's Blessing
 
-**[The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden%27s_Blessing_(condition))**
+**[The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition))**
 
 Duration: 1 turn
 
-- Gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Area: Blood
 
-**[Blood](https://bg3.wiki/wiki/Blood_(surface))**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Blood](https://bg3.wiki/wiki/Blood_(surface))**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Ritual Dagger](https://bg3.wiki/wiki/Ritual_Dagger)
+- [Ritual Dagger](../../equipment/weapons/ritual-dagger.md)
 
 ## Notes
 
-- Some damage riders such as [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) and radiant damage from the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring) increase the self-damage.
+- Some damage riders such as [Lightning Charges](../../conditions/lightning-charges.md) and radiant damage from the [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md) increase the self-damage.
 - Effects which reduce incoming slashing damage reduce the self-inflicted damage.
 
 ## Bugs
 
-- Even if the user of Blood Sacrifice has [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood), it still generates a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface rather than an [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)) surface.
+- Even if the user of Blood Sacrifice has [Unstable Blood](../passive/unstable-blood.md), it still generates a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface rather than an [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)) surface.

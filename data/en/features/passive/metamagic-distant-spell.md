@@ -22,7 +22,7 @@ properties:
 
 # Metamagic: Distant Spell
 
-**Metamagic: Distant Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This [Metamagic](https://bg3.wiki/wiki/Metamagic) ability allows Sorcerers to increase the range of their [Spells](https://bg3.wiki/wiki/Spells).
+**Metamagic: Distant Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This [Metamagic](../other/metamagic.md) ability allows Sorcerers to increase the range of their [Spells](../../spells/spells.md).
 
 ## Description
 
@@ -31,7 +31,7 @@ Increases the range of the spell by 50%. Melee spells are increased to 9 m (30 f
 ## Properties
 
 - **Details**
-  - Cost: [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)
+  - Cost: [Sorcery Point](../../core-rules/sorcery-point.md)
   - Toggleable
 
 ## Technical details
@@ -48,16 +48,16 @@ Toggle off context: `OnCastResolved`
 
 Classes:
 
-- Class level 2: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 2: [Sorcerer](../../classes/sorcerer.md)
 
 Used by creatures:
 
-- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai), [Klaus](https://bg3.wiki/wiki/Klaus), [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai), [Klaus](../../creatures/klaus.md), [Mizora](../../creatures/mizora.md)
 
 ## Notes
 
 - Only melee spells with a range of 1.5 m (5 ft) count for this. Melee spells with a range of 2 m (7 ft) will only get the 50% increase (now 3 m (10 ft)).
-- Cannot be used on weapon spells (e.g. [Booming Blade](https://bg3.wiki/wiki/Booming_Blade))
+- Cannot be used on weapon spells (e.g. [Booming Blade](../../spells/level-0/booming-blade.md))
 
 ## Brief preview
 

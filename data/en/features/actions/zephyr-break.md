@@ -28,21 +28,21 @@ properties:
 
 # Zephyr Break
 
-**Zephyr Break** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by users of [Nyrulna](https://bg3.wiki/wiki/Nyrulna) that pushes enemies and deals weapon damage.
+**Zephyr Break** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by users of [Nyrulna](../../equipment/weapons/nyrulna.md) that pushes enemies and deals weapon damage.
 
 ## Description
 
-Zephyr Break imitates the effects of the spell [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) while dealing thunder damage.
+Zephyr Break imitates the effects of the spell [Gust of Wind](../../spells/level-2/gust-of-wind.md) while dealing thunder damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~36**: 6d6 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~36**: 6d6 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.*[See: Bugs]*)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.*[See: Bugs]*)
   - Range: 12 m (40 ft)
   - Pushes: 5 m (17 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -56,25 +56,25 @@ Spell flags
 
 ## Condition: Off Balance
 
-**[Off Balance](https://bg3.wiki/wiki/Off_Balance)**
+**[Off Balance](../../conditions/off-balance.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Removed by taking damage or when [Helped](https://bg3.wiki/wiki/Help).
+- The affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Ability Checks](../../core-rules/abilities.md), and [Attack Rolls](../../core-rules/attacks.md) against the entity have [Advantage](../../core-rules/advantage.md).
+- Removed by taking damage or when [Helped](help.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Nyrulna](https://bg3.wiki/wiki/Nyrulna)
+- [Nyrulna](../../equipment/weapons/nyrulna.md)
 
 ## Notes
 
-- Despite Zephyr Break being listed as a "Level 2 Evocation Spell", this ability can be used while [Raging](https://bg3.wiki/wiki/Rage).
+- Despite Zephyr Break being listed as a "Level 2 Evocation Spell", this ability can be used while [Raging](rage.md).
 
 ## Bugs
 
-- Targets take 3d6 [Thunder](https://bg3.wiki/wiki/Thunder) damage on a successful saving throw.
+- Targets take 3d6 [Thunder](../../core-rules/damage-types/thunder.md) damage on a successful saving throw.

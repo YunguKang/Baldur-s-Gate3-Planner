@@ -19,25 +19,25 @@ properties:
 
 # Wild Shape: Deep Rothé
 
-**Wild Shape: Deep Rothé** is a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available to [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Deep Rothé** is a [Wild Shape](wild-shape.md) form available to [Druids](../../classes/druid.md).
 
 ## Description
 
-Assume the shape of a [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) that casts [Dancing Lights (Deep Rothé)](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9)) and [Charges](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9)) its enemies. The deep rothé has a starting health of 23 [hit points](https://bg3.wiki/wiki/Hit_points) that increase every two druid levels.
+Assume the shape of a [Deep Rothé](../../creatures/deep-rothe.md) that casts [Dancing Lights (Deep Rothé)](dancing-lights-deep-rothe.md) and [Charges](charge-deep-rothe.md) its enemies. The deep rothé has a starting health of 23 [hit points](../../core-rules/hit-points.md) that increase every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
 The hit points and damage of the Deep Rothé form increase with druid level, as shown in the table below:
 
-| Druid level | Hit points | [Charge](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9)) | [Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) |
+| Druid level | Hit points | [Charge](charge-deep-rothe.md) | [Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) |
 |---|---|---|---|
 | 4 | 23 | +1d6 | +1d6 |
 | 6 | 28 | +1d6 | +1d6 |
@@ -57,34 +57,34 @@ Spell flags
 
 ## Condition: Wild Shape: Deep Rothé
 
-**[Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9_(condition))**
+**[Wild Shape: Deep Rothé](../../conditions/wild-shape-deep-rothe-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Deep Rothé
 
 ### Creature: Deep Rothé
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **14** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **14** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 13 |
 | Armour Class | Armour Class | 10 |
 | Size | Size | Large |
 
-- **[Charge (Deep Rothé)](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9)) (Action + Movement Speed)**: Charge forward, attacking all enemies in the way and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Charge (Deep Rothé)](charge-deep-rothe.md) (Action + Movement Speed)**: Charge forward, attacking all enemies in the way and possibly knocking them [Prone](../../conditions/prone.md).
 
-- **[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9)) (Bonus Action)**: Illuminate a 9 m / 30 ft radius.
+- **[Dancing Lights](dancing-lights-deep-rothe.md) (Bonus Action)**: Illuminate a 9 m / 30 ft radius.
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
 - **[Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) (Action)**: Impale a target
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
 ## How to learn
 
 Classes:
 
-- Class level 4: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 4: [Druid](../../classes/druid.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)

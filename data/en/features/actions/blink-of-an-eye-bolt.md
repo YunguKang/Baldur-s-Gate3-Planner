@@ -27,7 +27,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Blink-of-an-eye Bolt** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Light Crossbow of Speed](https://bg3.wiki/wiki/Light_Crossbow_of_Speed).
+**Blink-of-an-eye Bolt** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Light Crossbow of Speed](../../equipment/weapons/light-crossbow-of-speed.md).
 
 ## Description
 
@@ -35,10 +35,10 @@ Make a ranged attack with your equipped weapon.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
 
 ## Technical details
@@ -55,4 +55,4 @@ CanDualWield, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundR
 
 Granted by items:
 
-- [Light Crossbow of Speed](https://bg3.wiki/wiki/Light_Crossbow_of_Speed)
+- [Light Crossbow of Speed](../../equipment/weapons/light-crossbow-of-speed.md)

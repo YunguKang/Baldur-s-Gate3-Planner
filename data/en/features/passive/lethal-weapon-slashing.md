@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## Technical details
 
@@ -33,14 +33,14 @@ UID
 
 Granted by the weapons:
 
-- [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword)
-- [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar)
+- [Adamantine Longsword](../../equipment/weapons/adamantine-longsword.md)
+- [Adamantine Scimitar](../../equipment/weapons/adamantine-scimitar.md)
 
 ## Notes
 
 - Immunity to Slashing is not affected by Lethal Weapon.
-- Lethal Weapon works on another equipped slashing weapon while [dual wielding](https://bg3.wiki/wiki/Dual_Wielder).
+- Lethal Weapon works on another equipped slashing weapon while [dual wielding](dual-wielder.md).
 
 ## Bugs
 
-- Lethal Weapon also works on [handaxes](https://bg3.wiki/wiki/Handaxe) [Thrown](https://bg3.wiki/wiki/Thrown) from inventory while an adamantine weapon is equipped.
+- Lethal Weapon also works on [handaxes](../../equipment/weapons/handaxe.md) [Thrown](../../equipment/weapon-properties/thrown.md) from inventory while an adamantine weapon is equipped.

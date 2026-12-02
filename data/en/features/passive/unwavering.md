@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You ignore the effects of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and cannot be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained).
+You ignore the effects of [Difficult Terrain](../../conditions/difficult-terrain.md), and cannot be [Paralysed](../../conditions/paralysed.md) or [Restrained](../../conditions/restrained.md).
 
 ## Technical details
 
@@ -33,24 +33,24 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Free Action](https://bg3.wiki/wiki/Ring_of_Free_Action)
+- [Ring of Free Action](../../equipment/rings/ring-of-free-action.md)
 
 ## Notes
 
 - This passive grants immunity to the following conditions:
-  - All conditions in the [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) status group
-  - All conditions in the [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)) status group
-  - Some conditions in the [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) status group:
-    - [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)
+  - All conditions in the [Paralyzed](../../conditions/technical/paralyzed-status-group.md) status group
+  - All conditions in the [Restrained](../../conditions/technical/restrained-status-group.md) status group
+  - Some conditions in the [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) status group:
+    - [Difficult Terrain](../../conditions/difficult-terrain.md)
     - [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava)
     - [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)
-    - [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)
+    - [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)
     - [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)
     - [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))
-  - [Hamstrung](https://bg3.wiki/wiki/Hamstrung)
-  - [Maimed](https://bg3.wiki/wiki/Maimed)
+  - [Hamstrung](../../conditions/hamstrung.md)
+  - [Maimed](../../conditions/maimed.md)
   - [Pinned Down](https://bg3.wiki/wiki/Pinned_Down_(condition))
-- This passive does not prevent the wearer from slipping on [Ice](https://bg3.wiki/wiki/Ice) or [Grease](https://bg3.wiki/wiki/Grease_(surface)) surfaces.
+- This passive does not prevent the wearer from slipping on [Ice](../../core-rules/surfaces/ice.md) or [Grease](../../core-rules/surfaces/grease-surface.md) surfaces.
 
 ## Bugs
 

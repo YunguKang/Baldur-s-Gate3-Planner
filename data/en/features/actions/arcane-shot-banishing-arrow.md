@@ -27,20 +27,20 @@ properties:
 
 # Arcane Shot: Banishing Arrow
 
-**Arcane Shot: Banishing Arrow** is a special arcane arrow attack available to [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer) which can potentially banish the target temporarily to a different plane of existence.
+**Arcane Shot: Banishing Arrow** is a special arcane arrow attack available to [Arcane Archers](../../classes/subclasses/arcane-archer.md) which can potentially banish the target temporarily to a different plane of existence.
 
 ## Description
 
-Use Abjuration magic to potentially [Banish](https://bg3.wiki/wiki/Banished) your target to the Feywild.
+Use Abjuration magic to potentially [Banish](../../conditions/banished.md) your target to the Feywild.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Arcane Arrow](../other/arcane-arrow.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
 
 ## Technical details
@@ -55,18 +55,18 @@ Spell flags
 
 ## Condition: Banished
 
-**[Banished](https://bg3.wiki/wiki/Banished)**
+**[Banished](../../conditions/banished.md)**
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Banished from this plane of existence.
 - Can't be targeted.
-- Can't move or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction)
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md)

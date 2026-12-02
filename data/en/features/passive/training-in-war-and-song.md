@@ -17,11 +17,11 @@ uids:
 
 # Training in War and Song
 
-**Training in War and Song** is a passive feature of [Bladesinging](https://bg3.wiki/wiki/Bladesinging) [Wizards](https://bg3.wiki/wiki/Wizard) which grants them proficiencies in light armour and one-handed blade weapons.
+**Training in War and Song** is a passive feature of [Bladesinging](../../classes/subclasses/bladesinging.md) [Wizards](../../classes/wizard.md) which grants them proficiencies in light armour and one-handed blade weapons.
 
 ## Description
 
-You gain [proficiency](https://bg3.wiki/wiki/Proficiency) with [Light Armour](https://bg3.wiki/wiki/Light_Armour) and in the [Performance](https://bg3.wiki/wiki/Performance) skill. You also gain proficiency with [Daggers](https://bg3.wiki/wiki/Daggers), [Longswords](https://bg3.wiki/wiki/Longswords), [Rapiers](https://bg3.wiki/wiki/Rapiers), [Scimitars](https://bg3.wiki/wiki/Scimitars), [Shortswords](https://bg3.wiki/wiki/Shortswords), and [Sickles](https://bg3.wiki/wiki/Sickles).
+You gain [proficiency](../../core-rules/proficiency.md) with [Light Armour](../../equipment/armour/armour.md) and in the [Performance](../../core-rules/skills/performance.md) skill. You also gain proficiency with [Daggers](../../equipment/other/daggers.md), [Longswords](../../equipment/other/longswords.md), [Rapiers](../../equipment/other/rapiers.md), [Scimitars](../../equipment/other/scimitars.md), [Shortswords](../../equipment/other/shortswords.md), and [Sickles](../../equipment/other/sickles.md).
 
 ## Technical details
 
@@ -35,4 +35,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 2: [Bladesinging](https://bg3.wiki/wiki/Bladesinging)
+- Class level 2: [Bladesinging](../../classes/subclasses/bladesinging.md)

@@ -17,13 +17,13 @@ uids:
 
 # Aspect of the Beast: Stallion
 
-**Aspect of the Beast: Stallion** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with the steadfastness of a horse.
+**Aspect of the Beast: Stallion** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with the steadfastness of a horse.
 
 ## Description
 
 The Aspect of the Stallion creates safety in movement.
 
-[Dashing](https://bg3.wiki/wiki/Dash) grants you [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to twice your Barbarian level.
+[Dashing](../actions/dash.md) grants you [temporary hit points](../../core-rules/hit-points.md) equal to twice your Barbarian level.
 
 Can only have temporary hit points from one source.
 
@@ -41,17 +41,17 @@ Stats functor context: `OnStatusApplied`
 
 **[Aspect of the Stallion](https://bg3.wiki/wiki/Aspect_of_the_Stallion)**
 
-- Gained `Barbarian Level` * 2 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Gained `Barbarian Level` * 2 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)
 
 ## Notes
 
-- You can not gain these [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points) through [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed).
+- You can not gain these [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points) through [Boots of Speed](../../equipment/footwear/boots-of-speed.md).
 
 ## Bugs
 

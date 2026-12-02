@@ -25,7 +25,7 @@ properties:
 
 # Radiance of the Dawn
 
-**Radiance of the Dawn** is a [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge) action available to [Light Domain](https://bg3.wiki/wiki/Light_Domain) clerics. This ability allows these clerics to channel divine power and deal radiant damage to all nearby enemies.
+**Radiance of the Dawn** is a [Channel Divinity](../other/channel-divinity-charge.md) action available to [Light Domain](../../classes/subclasses/light-domain.md) clerics. This ability allows these clerics to channel divine power and deal radiant damage to all nearby enemies.
 
 ## Description
 
@@ -35,10 +35,10 @@ Doesn't affect creatures that have total cover from you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
-- **Damage: 2~20 + modifiers**: 2d10 [Radiant](https://bg3.wiki/wiki/Radiant)+ Character Level [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
+- **Damage: 2~20 + modifiers**: 2d10 [Radiant](../../core-rules/damage-types/radiant.md)+ Character Level [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - AoE: 9 m (30 ft) Radius
 
 ## Technical details
@@ -51,6 +51,6 @@ UID
 
 Classes:
 
-- Class level 2: [Light Domain](https://bg3.wiki/wiki/Light_Domain)
+- Class level 2: [Light Domain](../../classes/subclasses/light-domain.md)
 
 Used by creatures: [Dain](https://bg3.wiki/wiki/Dain), [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric), and [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz)

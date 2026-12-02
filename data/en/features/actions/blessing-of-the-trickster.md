@@ -21,20 +21,20 @@ properties:
 
 # Blessing of the Trickster
 
-**Blessing of the Trickster** is a [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) class action. This ability allows a cleric to improve the Stealth [Checks](https://bg3.wiki/wiki/Checks) of an allied creature.
+**Blessing of the Trickster** is a [Trickery Domain](../../classes/subclasses/trickery-domain.md) class action. This ability allows a cleric to improve the Stealth [Checks](../../core-rules/abilities.md) of an allied creature.
 
 ## Description
 
-Grant another creature [Advantage](https://bg3.wiki/wiki/Advantage) on Stealth [Checks](https://bg3.wiki/wiki/Checks).
+Grant another creature [Advantage](../../core-rules/advantage.md) on Stealth [Checks](../../core-rules/abilities.md).
 
 Only affects one target at a time.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -50,12 +50,12 @@ Spell flags
 
 **[Blessing of the Trickster](https://bg3.wiki/wiki/Blessing_of_the_Trickster_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-Has [Advantage](https://bg3.wiki/wiki/Advantage) on Stealth [Checks](https://bg3.wiki/wiki/Checks).
+Has [Advantage](../../core-rules/advantage.md) on Stealth [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain)
+- Class level 1: [Trickery Domain](../../classes/subclasses/trickery-domain.md)

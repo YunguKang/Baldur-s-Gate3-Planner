@@ -24,19 +24,19 @@ properties:
 
 # Survival Instinct
 
-**Survival Instinct** is a special [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) granted by completing [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite). This ability allows the character to save an ally from falling unconscious.
+**Survival Instinct** is a special [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) granted by completing [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md). This ability allows the character to save an ally from falling unconscious.
 
 ## Description
 
-Infuse a creature with psionic force. If it reaches 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), it heals instead of falling Unconscious.
+Infuse a creature with psionic force. If it reaches 0 [Hit Points](../../core-rules/hit-points.md), it heals instead of falling Unconscious.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: Ally or self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 3 turns
 
 ## Technical details
@@ -55,15 +55,15 @@ Spell flags
 
 Duration: 3 turns
 
-- If the character reaches 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), it regains 3d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) instead of falling Unconscious.
+- If the character reaches 0 [Hit Points](../../core-rules/hit-points.md), it regains 3d4 [Hit Points](../../core-rules/hit-points.md) instead of falling Unconscious.
 
 ## How to learn
 
 Other ways to learn:
 
-- Reward from [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite).
+- Reward from [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md).
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access), this power was specific to [Clerics](https://bg3.wiki/wiki/Cleric). The quest given by Omeleum granted [Repulsor](https://bg3.wiki/wiki/Repulsor) instead.
-- Though it is not stated in the description, Survival Instinct restores a character's [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), and [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) when it triggers.
+- In [Early Access](../../meta/early-access.md), this power was specific to [Clerics](../../classes/cleric.md). The quest given by Omeleum granted [Repulsor](repulsor-illithid-power.md) instead.
+- Though it is not stated in the description, Survival Instinct restores a character's [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), and [Movement Speed](../../core-rules/resources.md) when it triggers.

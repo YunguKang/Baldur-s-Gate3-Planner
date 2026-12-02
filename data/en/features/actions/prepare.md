@@ -24,19 +24,19 @@ properties:
 
 # Prepare
 
-**Prepare** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [greataxe](https://bg3.wiki/wiki/Greataxes) in their main hand.
+**Prepare** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [greataxe](../../equipment/other/greataxes.md) in their main hand.
 
 ## Description
 
-Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn.
+Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md) to deal an additional Strength modifier [Physical](../../core-rules/damage.md)[DRS](../../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn.
 
 ## Properties
 
-- **Cost**: 6 m (20 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: 6 m (20 ft) [Movement Speed](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
   - Duration: 1 turn
 
 ## Technical details
@@ -51,19 +51,19 @@ IsDefaultWeaponAction
 
 ## Condition: Prepared
 
-**[Prepared](https://bg3.wiki/wiki/Prepared)**
+**[Prepared](../../conditions/prepared.md)**
 
 Duration: 1 turn
 
-- Deals an additional [Strength modifier] [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage with melee attacks.
+- Deals an additional [Strength modifier] [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage with melee attacks.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Greataxes](https://bg3.wiki/wiki/Greataxes)
+- [Greataxes](../../equipment/other/greataxes.md)
 
 ## Notes
 
-- Prepare is not a [damage rider source](https://bg3.wiki/wiki/Damage_rider_source) in [Honour mode](https://bg3.wiki/wiki/Honour_mode).
-- Prepare breaks [Hiding](https://bg3.wiki/wiki/Hiding) and [Invisible](https://bg3.wiki/wiki/Invisible).
+- Prepare is not a [damage rider source](https://bg3.wiki/wiki/Damage_rider_source) in [Honour mode](../../core-rules/difficulty.md).
+- Prepare breaks [Hiding](../../conditions/hiding.md) and [Invisible](../../conditions/invisible.md).

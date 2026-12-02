@@ -17,11 +17,11 @@ uids:
 
 # Resilient: Strength
 
-**Resilient: Strength** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Resilient](https://bg3.wiki/wiki/Resilient) feat. It increases [Strength](https://bg3.wiki/wiki/Strength) by 1, to a maximum of 20, and grants [proficiency](https://bg3.wiki/wiki/Proficiency) in Strength [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+**Resilient: Strength** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Resilient](../../feats/feats.md) feat. It increases [Strength](../../core-rules/abilities/strength.md) by 1, to a maximum of 20, and grants [proficiency](../../core-rules/proficiency.md) in Strength [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 1 and gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in Strength [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Increase your [Strength](../../core-rules/abilities/strength.md) by 1 and gain [Proficiency](../../core-rules/proficiency.md) in Strength [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Resilient](https://bg3.wiki/wiki/Resilient)
+Granted by the feats: [Resilient](../../feats/feats.md)
 
 ## Notes
 
-- The Strength increase's maximum of 20 is not mentioned in this passive's description, but it is mentioned in the description of the [Resilient](https://bg3.wiki/wiki/Resilient) feat that grants this passive and the tooltip for the character's Strength score.
+- The Strength increase's maximum of 20 is not mentioned in this passive's description, but it is mentioned in the description of the [Resilient](../../feats/feats.md) feat that grants this passive and the tooltip for the character's Strength score.
 
 ## Bugs
 
-- This passive's ability score increase follows the [priority order](https://bg3.wiki/wiki/Abilities#Priority) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
-- This passive's ability score increase applies in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and [Slayer Form](https://bg3.wiki/wiki/Slayer_Form).
+- This passive's ability score increase follows the [priority order](../../core-rules/abilities.md) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
+- This passive's ability score increase applies in [Wild Shape](../actions/wild-shape.md) and [Slayer Form](../../conditions/slayer-form.md).

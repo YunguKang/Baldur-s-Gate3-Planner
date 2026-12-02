@@ -15,11 +15,11 @@ uids:
 
 # Martial Adept
 
-**Martial Adept** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die).
+**Martial Adept** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants a [Superiority Die](../other/superiority-die.md).
 
 ## Description
 
-You receive 1 (additional) [Superiority Die](https://bg3.wiki/wiki/Superiority_Die).
+You receive 1 (additional) [Superiority Die](../other/superiority-die.md).
 
 ## Technical details
 
@@ -31,4 +31,4 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Martial Adept (feat)](https://bg3.wiki/wiki/Martial_Adept_(feat))
+Granted by the feats: [Martial Adept (feat)](../../feats/feats.md)

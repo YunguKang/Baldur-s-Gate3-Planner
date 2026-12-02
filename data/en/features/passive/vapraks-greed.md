@@ -18,11 +18,11 @@ uids:
 
 # Vaprak's Greed
 
-**Vaprak's Greed** is a [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarian passive feature that increases carry weight.
+**Vaprak's Greed** is a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarian passive feature that increases carry weight.
 
 ## Description
 
-Your [carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is increased by a quarter.
+Your [carrying capacity](../../core-rules/carrying-capacity.md) is increased by a quarter.
 
 ## Technical details
 
@@ -36,11 +36,11 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+- Class level 3: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
 ## Notes
 
-- This stacks linearly with [Human Versatility](https://bg3.wiki/wiki/Human_Versatility) so the total carrying capacity is 50% higher.
+- This stacks linearly with [Human Versatility](human-versatility.md) so the total carrying capacity is 50% higher.
 
 ## Bugs
 

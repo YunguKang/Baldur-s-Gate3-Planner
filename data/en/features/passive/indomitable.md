@@ -20,7 +20,7 @@ uids:
 
 # Indomitable
 
-**Indomitable** is a [Fighter](https://bg3.wiki/wiki/Fighter) passive feature/reaction that lets them reroll a failed [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). As a free action, it does not consume their [Reaction](https://bg3.wiki/wiki/Resources#Reaction) when used.
+**Indomitable** is a [Fighter](../../classes/fighter.md) passive feature/reaction that lets them reroll a failed [Saving Throw](../../core-rules/saving-throws.md). As a free action, it does not consume their [Reaction](../../core-rules/resources.md) when used.
 
 ## Description
 
@@ -38,9 +38,9 @@ Property flags: Highlighted
 
 Indomitable
 
-Whenever you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can roll again, using the new result instead.
+Whenever you fail a [Saving Throw](../../core-rules/saving-throws.md), you can roll again, using the new result instead.
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_Indomitable`
 
@@ -48,11 +48,11 @@ Whenever you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can 
 
 Classes:
 
-- Class level 9: [Fighter](https://bg3.wiki/wiki/Fighter)
+- Class level 9: [Fighter](../../classes/fighter.md)
 
 Used by creatures:
 
-- [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros), [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Caïros](../../creatures/cairos.md), [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Notes
 
@@ -60,5 +60,5 @@ Used by creatures:
 
 ## Bugs
 
-- This reaction cannot be used while affected by [Starry Form](https://bg3.wiki/wiki/Starry_Form) or when [Disguised](https://bg3.wiki/wiki/Disguise_Self).
-- Indomitable is not reset when consuming a [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber) nor when affected by [Divine Intervention: Opulent Revival](https://bg3.wiki/wiki/Divine_Intervention:_Opulent_Revival).
+- This reaction cannot be used while affected by [Starry Form](starry-form.md) or when [Disguised](../../spells/level-1/disguise-self.md).
+- Indomitable is not reset when consuming a [Potion of Angelic Slumber](../../items/consumables/potion-of-angelic-slumber.md) nor when affected by [Divine Intervention: Opulent Revival](../actions/divine-intervention-opulent-revival.md).

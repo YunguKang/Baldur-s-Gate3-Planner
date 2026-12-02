@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When you make an attack with [Advantage](https://bg3.wiki/wiki/Advantage), the target takes an additional 7 [Piercing](https://bg3.wiki/wiki/Piercing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+When you make an attack with [Advantage](../../core-rules/advantage.md), the target takes an additional 7 [Piercing](../../core-rules/damage-types/piercing.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Crimson Mischief](https://bg3.wiki/wiki/Crimson_Mischief)
+- [Crimson Mischief](../../equipment/weapons/crimson-mischief.md)
 
 ## Notes
 

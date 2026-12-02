@@ -32,9 +32,9 @@ UID
 
 Granted by the weapons:
 
-- [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune)
+- [Twist of Fortune](../../equipment/weapons/twist-of-fortune.md)
 
 ## Notes
 
-- The Twist of Fortune passive affects all melee damage rolls while equipped, not just damage with [Twist of Fortune](https://bg3.wiki/wiki/Twist_of_Fortune) itself.
-- This passive stacks with itself (via a second copy of the weapon using the [Invoke Duplicity](https://bg3.wiki/wiki/Invoke_Duplicity) exploit) or by dual wielding with the [Knife of the Undermountain King](https://bg3.wiki/wiki/Knife_of_the_Undermountain_King). The damage improvement of the second reroll is smaller than the first one.
+- The Twist of Fortune passive affects all melee damage rolls while equipped, not just damage with [Twist of Fortune](../../equipment/weapons/twist-of-fortune.md) itself.
+- This passive stacks with itself (via a second copy of the weapon using the [Invoke Duplicity](../actions/invoke-duplicity.md) exploit) or by dual wielding with the [Knife of the Undermountain King](../../equipment/weapons/knife-of-the-undermountain-king.md). The damage improvement of the second reroll is smaller than the first one.

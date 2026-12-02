@@ -16,11 +16,11 @@ uids:
 
 # Evasive Footwork (passive feature)
 
-**Evasive Footwork** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants the class action [Evasive Footwork](https://bg3.wiki/wiki/Evasive_Footwork).
+**Evasive Footwork** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants the class action [Evasive Footwork](../actions/evasive-footwork.md).
 
 ## Description
 
-You can evade attacks by imposing [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on melee attacks against you for a round.
+You can evade attacks by imposing [Disadvantage](../../core-rules/advantage.md) on melee attacks against you for a round.
 
 ## Technical details
 
@@ -30,12 +30,12 @@ UID
 
 ## Grants:
 
-- [Evasive Footwork](https://bg3.wiki/wiki/Evasive_Footwork)
+- [Evasive Footwork](../actions/evasive-footwork.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

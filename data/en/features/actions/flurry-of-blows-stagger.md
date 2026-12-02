@@ -25,18 +25,18 @@ properties:
 
 # Flurry of Blows: Stagger
 
-**Flurry of Blows: Stagger** is a [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) monk class action. It is an enhanced variant of [Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows) that will stagger the target, preventing it from using [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+**Flurry of Blows: Stagger** is a [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) monk class action. It is an enhanced variant of [Flurry of Blows](flurry-of-blows.md) that will stagger the target, preventing it from using [Reactions](../../core-rules/resources.md).
 
 ## Description
 
-Punch twice in quick succession and [Stagger](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) the target, making it unable to take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+Punch twice in quick succession and [Stagger](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) the target, making it unable to take [Reactions](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -55,18 +55,18 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 Duration: 1 turn
 
-- Took a powerful blow. Can't take [reactions](https://bg3.wiki/wiki/Reaction).
+- Took a powerful blow. Can't take [reactions](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 3: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)
 
 ## Notes
 
-- [Open Hand Technique: Staggered](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) prevents the target from spending [Reactions](https://bg3.wiki/wiki/Resources#Reaction), not from taking reactions entirely. This is important since many of the legendary actions given to bosses in [Honour mode](https://bg3.wiki/wiki/Honour_mode) are reactions which do not cost a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource.
-- This ability is similar to the [Mobile: Evade Opportunity Attack](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack) [feat](https://bg3.wiki/wiki/Feat) since it disables a target's [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) without a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- This attack is equivalent to two [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes), [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), and [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body).
-- This attack does not trigger [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) since it does not use an [Action](https://bg3.wiki/wiki/Resources#Action).
-- Additional sources of [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) such as [Wholeness of Body](https://bg3.wiki/wiki/Wholeness_of_Body) or [Fast Hands](https://bg3.wiki/wiki/Fast_Hands) may be used to execute this attack multiple times per turn.
+- [Open Hand Technique: Staggered](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered) prevents the target from spending [Reactions](../../core-rules/resources.md), not from taking reactions entirely. This is important since many of the legendary actions given to bosses in [Honour mode](../../core-rules/difficulty.md) are reactions which do not cost a [Reaction](../../core-rules/resources.md) resource.
+- This ability is similar to the [Mobile: Evade Opportunity Attack](../passive/mobile-evade-opportunity-attack.md) [feat](../../feats/feats.md) since it disables a target's [Opportunity Attack](../passive/opportunity-attack.md) without a [Saving Throw](../../core-rules/saving-throws.md).
+- This attack is equivalent to two [Unarmed Strikes](unarmed-strike.md) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md), [Martial Arts: Dextrous Attacks](../passive/martial-arts-dextrous-attacks.md), and [Manifestation of Body](../passive/manifestation-of-body.md).
+- This attack does not trigger [Extra Attack](../passive/extra-attack.md) since it does not use an [Action](../../core-rules/resources.md).
+- Additional sources of [Bonus Action](../../core-rules/resources.md) such as [Wholeness of Body](wholeness-of-body.md) or [Fast Hands](../passive/fast-hands.md) may be used to execute this attack multiple times per turn.

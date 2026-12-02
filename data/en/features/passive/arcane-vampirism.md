@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the creatures affected by your spells fail any associated [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), you regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+When the creatures affected by your spells fail any associated [Saving Throws](../../core-rules/saving-throws.md), you regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -35,11 +35,11 @@ Stats functor context: `OnAttack`, `OnStatusApply`
 
 Granted by the weapons:
 
-- [Woe](https://bg3.wiki/wiki/Woe)
+- [Woe](../../equipment/weapons/woe.md)
 
 Used by creatures:
 
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Cazador Szarr](../../creatures/cazador-szarr.md)
 
 ## Notes
 
@@ -47,8 +47,8 @@ Used by creatures:
 
 ## Bugs
 
-- Despite the description, the healing effect is not limited to being triggered solely on [spells](https://bg3.wiki/wiki/Spells). It will trigger on *any* attack that includes a saving throw component, such as [Lacerate](https://bg3.wiki/wiki/Lacerate), even if that attack misses and no saving throw was rolled.
+- Despite the description, the healing effect is not limited to being triggered solely on [spells](../../spells/spells.md). It will trigger on *any* attack that includes a saving throw component, such as [Lacerate](../actions/lacerate.md), even if that attack misses and no saving throw was rolled.
 
 ## Brief preview
 
-[Healed](https://bg3.wiki/wiki/Healing) for 1d4 when a target fails a [save](https://bg3.wiki/wiki/Saving_throw).
+[Healed](../../core-rules/healing.md) for 1d4 when a target fails a [save](../../core-rules/saving-throws.md).

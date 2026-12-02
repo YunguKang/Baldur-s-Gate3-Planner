@@ -15,11 +15,11 @@ uids:
 
 # Sharpshooter: Low Ground
 
-**Sharpshooter: Low Ground** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter) feat. It negates penalties when attacking a target from below.
+**Sharpshooter: Low Ground** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Sharpshooter](../../feats/feats.md) feat. It negates penalties when attacking a target from below.
 
 ## Description
 
-Your ranged weapon attacks do not receive penalties from [High Ground Rules](https://bg3.wiki/wiki/High_Ground_Rules).
+Your ranged weapon attacks do not receive penalties from [High Ground Rules](../../core-rules/high-ground-rules.md).
 
 ## Technical details
 
@@ -31,7 +31,7 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter)
+Granted by the feats: [Sharpshooter](../../feats/feats.md)
 
 Used by creatures:
 

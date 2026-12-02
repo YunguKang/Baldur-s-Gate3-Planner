@@ -19,17 +19,17 @@ properties:
 
 # Wild Shape: Sabre-Toothed Tiger
 
-**Wild Shape: Sabre-Toothed Tiger** is a [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids.
+**Wild Shape: Sabre-Toothed Tiger** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) Druids.
 
 ## Description
 
 Take the shape of a **Sabre-Toothed Tiger** that can [Shred Armour](https://bg3.wiki/wiki/Shred_Armour) and [regenerate](https://bg3.wiki/wiki/Animalistic_Vitality) hit points.
 
-Your sabre-toothed tiger shape has a starting health of 62 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Your sabre-toothed tiger shape has a starting health of 62 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -53,15 +53,15 @@ Spell flags
 
 ## Condition: Wild Shape: Sabre-Toothed Tiger
 
-**[Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger_(condition))**
+**[Wild Shape: Sabre-Toothed Tiger](../../conditions/wild-shape-sabre-toothed-tiger-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Sabre-Toothed Tiger
 
 ### Creature: Sabre-Tooth Tiger
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **13** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **13** (+1) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 62 |
 | Armour Class | Armour Class | 13 |
@@ -71,21 +71,21 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
-- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](https://bg3.wiki/wiki/Prone_(Condition)), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Shred Armour](https://bg3.wiki/wiki/Shred_Armour) (Action)**: Rip into a target's weaknesses, reducing their [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- **[Shred Armour](https://bg3.wiki/wiki/Shred_Armour) (Action)**: Rip into a target's weaknesses, reducing their [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
 Classes:
 
-- Class level 8: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 8: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 

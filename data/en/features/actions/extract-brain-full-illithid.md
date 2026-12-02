@@ -29,21 +29,21 @@ properties:
 
 > This article is about the version of the ability granted to players after undergoing complete ceremorphosis. For the version used by mind flayer NPCs, see [Extract Brain](https://bg3.wiki/wiki/Extract_Brain).
 
-**Extract Brain** is an action action and [illithid power](https://bg3.wiki/wiki/Illithid_power) available to [Full-illithids](https://bg3.wiki/wiki/Full-illithid). This ability lets a mind flayer try to extract the brain of an unconscious or stunned creature, dealing massive damage and healing itself.
+**Extract Brain** is an action action and [illithid power](../illithid-powers/illithid-powers.md) available to [Full-illithids](../../races/full-illithid.md). This ability lets a mind flayer try to extract the brain of an unconscious or stunned creature, dealing massive damage and healing itself.
 
 ## Description
 
-Lobotomize a nearby creature that is [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Sleeping](https://bg3.wiki/wiki/SG_Sleeping), or [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)).
+Lobotomize a nearby creature that is [Stunned](../../conditions/technical/stunned-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), [Sleeping](../../conditions/technical/sg-sleeping.md), or [Unconscious](../../conditions/technical/unconscious-status-group.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 55~100 + modifiers**: 5d10 + 50 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)
-- **Healing: 6~36**: 6d6 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 55~100 + modifiers**: 5d10 + 50 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)
+- **Healing: 6~36**: 6d6 [Healing](../../core-rules/healing.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
-  - Targets: [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)), [prone](https://bg3.wiki/wiki/Prone_(status_group)), [sleeping](https://bg3.wiki/wiki/SG_Sleeping), or [unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature
+  - Targets: [Stunned](../../conditions/technical/stunned-status-group.md), [prone](../../conditions/technical/prone-status-group.md), [sleeping](../../conditions/technical/sg-sleeping.md), or [unconscious](../../conditions/technical/unconscious-status-group.md) creature
   - Recharge: Per turn
 
 ## Technical details
@@ -58,8 +58,8 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Full-illithid](https://bg3.wiki/wiki/Full-illithid)
+Used by creatures: [Full-illithid](../../races/full-illithid.md)
 
 ## Notes
 
-- Compared with [Extract Brain](https://bg3.wiki/wiki/Extract_Brain), the NPC variant of this action, this version can additionally target [Prone](https://bg3.wiki/wiki/Prone) creatures. It also does 5d10 + 50 [Piercing](https://bg3.wiki/wiki/Piercing) instead of 10d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Compared with [Extract Brain](https://bg3.wiki/wiki/Extract_Brain), the NPC variant of this action, this version can additionally target [Prone](../../conditions/prone.md) creatures. It also does 5d10 + 50 [Piercing](../../core-rules/damage-types/piercing.md) instead of 10d10 [Piercing](../../core-rules/damage-types/piercing.md) damage.

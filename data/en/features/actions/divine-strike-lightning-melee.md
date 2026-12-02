@@ -26,20 +26,20 @@ properties:
 
 # Divine Strike: Lightning (Melee)
 
-> This article is about the melee version. For the ranged version, see [Divine Strike: Lightning (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Ranged)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the melee version. For the ranged version, see [Divine Strike: Lightning (Ranged)](divine-strike-lightning-ranged.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Lightning (Melee)** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric weapon action and reaction that deals extra lightning damage upon a melee weapon strike.
+**Divine Strike: Lightning (Melee)** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric weapon action and reaction that deals extra lightning damage upon a melee weapon strike.
 
 ## Description
 
-Once per turn deal 1d8 [Lightning](https://bg3.wiki/wiki/Lightning) in addition to your weapon's damage when you make a melee attack.
+Once per turn deal 1d8 [Lightning](../../core-rules/damage-types/lightning.md) in addition to your weapon's damage when you make a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -55,12 +55,12 @@ Spell flags
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Elemental Fury](https://bg3.wiki/wiki/Divine_Strike:_Elemental_Fury)
+This spell is a variation of:<br>[Divine Strike: Elemental Fury](divine-strike-elemental-fury.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 

@@ -24,17 +24,17 @@ properties:
 
 # Champion Challenge
 
-**Champion Challenge** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) paladins which penalizes the challenged target with [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks when attacking anyone but the paladin.
+**Champion Challenge** is a [Channel Oath](../other/channel-oath-charge.md) action available to [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) paladins which penalizes the challenged target with [Disadvantage](../../core-rules/advantage.md) on attacks when attacking anyone but the paladin.
 
 ## Description
 
-Challenge the enemies around you, compelling them to attack only you. Any attacks they might make against other targets have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Challenge the enemies around you, compelling them to attack only you. Any attacks they might make against other targets have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - AoE: 9 m (30 ft) Radius
 
 ## Technical details
@@ -49,13 +49,13 @@ UID
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity is compelled to attack the paladin that challenged them. Any attacks they might make against targets other than the paladin have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- Affected entity is compelled to attack the paladin that challenged them. Any attacks they might make against targets other than the paladin have [Disadvantage](../../core-rules/advantage.md).
 - Condition ends if the entity moves 9 m (30 ft) away from the paladin.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown)
+- Class level 3: [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md)

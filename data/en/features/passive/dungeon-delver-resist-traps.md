@@ -15,13 +15,13 @@ uids:
 
 # Dungeon Delver: Resist Traps
 
-> See also: [Dungeon Delver: Perception](https://bg3.wiki/wiki/Dungeon_Delver:_Perception)
+> See also: [Dungeon Delver: Perception](dungeon-delver-perception.md)
 
-**Dungeon Delver: Resist Traps** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Dungeon Delver](https://bg3.wiki/wiki/Dungeon_Delver) feat. It makes the user more likely to avoid [traps](https://bg3.wiki/wiki/Traps) and halves their damage.
+**Dungeon Delver: Resist Traps** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Dungeon Delver](../../feats/feats.md) feat. It makes the user more likely to avoid [traps](../../core-rules/trap.md) and halves their damage.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) made to avoid traps and [resistance](https://bg3.wiki/wiki/Resistance) to trap damage.
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) made to avoid traps and [resistance](../../core-rules/resistances.md) to trap damage.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Dungeon Delver](https://bg3.wiki/wiki/Dungeon_Delver)
+Granted by the feats: [Dungeon Delver](../../feats/feats.md)
 
 ## Notes
 

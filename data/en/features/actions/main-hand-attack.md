@@ -29,16 +29,16 @@ Make a melee attack with your equipped weapon.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Notes
 
-- [Extra Reach](https://bg3.wiki/wiki/Extra_Reach) weapons have a range of Range: 2.5 m (8.3 ft)
+- [Extra Reach](../../equipment/weapon-properties/extra-reach.md) weapons have a range of Range: 2.5 m (8.3 ft)
 - See also:
-  - [Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack)
-  - [Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))
-  - [Off-Hand Attack (Ranged)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged))
+  - [Ranged Attack](ranged-attack.md)
+  - [Off-Hand Attack (Melee)](off-hand-attack-melee.md)
+  - [Off-Hand Attack (Ranged)](off-hand-attack-ranged.md)

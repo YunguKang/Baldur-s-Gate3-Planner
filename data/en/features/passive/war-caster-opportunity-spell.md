@@ -18,11 +18,11 @@ uids:
 
 # War Caster: Opportunity Spell
 
-**War Caster: Opportunity Spell** is a [passive feature](https://bg3.wiki/wiki/Passive_feature)/reaction granted by the [War Caster](https://bg3.wiki/wiki/War_Caster) feat. It grants the ability to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at an enemy when they leave melee range. This can be done instead of the usual [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack).
+**War Caster: Opportunity Spell** is a [passive feature](../../core-rules/passive-feature.md)/reaction granted by the [War Caster](../../feats/feats.md) feat. It grants the ability to cast [Shocking Grasp](../../spells/level-0/shocking-grasp.md) at an enemy when they leave melee range. This can be done instead of the usual [Opportunity Attack](opportunity-attack.md).
 
 ## Description
 
-You can use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+You can use a [Reaction](../../core-rules/resources.md) to cast [Shocking Grasp](../../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ UID
 
 War Caster: Opportunity Spell (Reaction)
 
-Cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a creature moving out of range.
+Cast [Shocking Grasp](../../spells/level-0/shocking-grasp.md) at a creature moving out of range.
 
 - Targets: A nearby enemy
 - Ask
@@ -42,24 +42,24 @@ Cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a creature moving
 
 ## How to learn
 
-Granted by the feats: [War Caster](https://bg3.wiki/wiki/War_Caster)
+Granted by the feats: [War Caster](../../feats/feats.md)
 
 Used by creatures:
 
-- [Far'aag](https://bg3.wiki/wiki/Far%27aag), [For'reth](https://bg3.wiki/wiki/For%27reth), [Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Jeera](https://bg3.wiki/wiki/Jeera), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Tska'an](https://bg3.wiki/wiki/Tska%27an), [Umr'a'ac](https://bg3.wiki/wiki/Umr%27a%27ac), [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor), [Yy'rul](https://bg3.wiki/wiki/Yy%27rul), [Zhendila](https://bg3.wiki/wiki/Zhendila)
+- [Far'aag](../../creatures/faraag.md), [For'reth](https://bg3.wiki/wiki/For'reth), [Ghush'ins](https://bg3.wiki/wiki/Ghush'ins), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Jeera](https://bg3.wiki/wiki/Jeera), [Therezzyn](https://bg3.wiki/wiki/Therezzyn), [Tska'an](../../creatures/tskaan.md), [Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac), [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor), [Yy'rul](https://bg3.wiki/wiki/Yy'rul), [Zhendila](https://bg3.wiki/wiki/Zhendila)
 
 ## Notes
 
 - This feat does not give the user the regular Shocking Grasp spell if they do not already have it. Nevertheless, they can still cast this version during an attack of opportunity, but not in any other context.
-- Casting Shocking Grasp as an Attack of Opportunity uses the character's [Spellcasting Ability](https://bg3.wiki/wiki/Spells#Spellcasting_ability). For example, if a [Cleric](https://bg3.wiki/wiki/Cleric) casts Shocking Grasp with this feat, they use their [Wisdom](https://bg3.wiki/wiki/Wisdom) modifier.
-- Unlike the regular spell, this version of Shocking Grasp can be cast even while [Silenced](https://bg3.wiki/wiki/Silenced).
-- Unlike a regular [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), this feature can be used while under the protection of [Sanctuary](https://bg3.wiki/wiki/Sanctuary); doing so immediately ends the effect.
+- Casting Shocking Grasp as an Attack of Opportunity uses the character's [Spellcasting Ability](../../spells/spells.md). For example, if a [Cleric](../../classes/cleric.md) casts Shocking Grasp with this feat, they use their [Wisdom](../../core-rules/abilities/wisdom.md) modifier.
+- Unlike the regular spell, this version of Shocking Grasp can be cast even while [Silenced](../../conditions/silenced.md).
+- Unlike a regular [Opportunity Attack](opportunity-attack.md), this feature can be used while under the protection of [Sanctuary](../../spells/level-1/sanctuary.md); doing so immediately ends the effect.
 
 ## Bugs
 
-- This feature is still able to attack targets that have either [Panache](https://bg3.wiki/wiki/Panache) or [Fancy Footwork](https://bg3.wiki/wiki/Fancy_Footwork).
+- This feature is still able to attack targets that have either [Panache](../actions/panache.md) or [Fancy Footwork](fancy-footwork.md).
 - This feature does not trigger when the user is equipped with only ranged weapons.
 
 ## Brief preview
 
-You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+You can also use a [reaction](../../core-rules/resources.md) to cast [Shocking Grasp](../../spells/level-0/shocking-grasp.md) at a target moving out of melee range.

@@ -20,17 +20,17 @@ properties:
 
 # Click Heels
 
-**Click Heels** is a class action granted by the [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed) that allows you to dash using a bonus action instead of an action.
+**Click Heels** is a class action granted by the [Boots of Speed](../../equipment/footwear/boots-of-speed.md) that allows you to dash using a bonus action instead of an action.
 
 ## Description
 
 Click the heels of your boots to gain speed and freedom of movement.
 
-Your [movement speed](https://bg3.wiki/wiki/Movement_speed) doubles, and enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks) against you.
+Your [movement speed](../../core-rules/resources.md) doubles, and enemies have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](../passive/opportunity-attack.md) against you.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -47,19 +47,19 @@ Spell flags
 
 **[Click Heels](https://bg3.wiki/wiki/Click_Heels_(condition))**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled.
-- Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity) against them.*[[See: Bugs](https://bg3.wiki/wiki/Click_Heels_(condition)#Bugs)]*
+- [Movement Speed](../../core-rules/resources.md) is doubled.
+- Enemies have [Disadvantage](../../core-rules/advantage.md) on [Opportunity Attacks](../passive/opportunity-attack.md) against them.*[[See: Bugs](https://bg3.wiki/wiki/Click_Heels_(condition)#Bugs)]*
 
 ## How to learn
 
 Granted by items:
 
-- [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed)
+- [Boots of Speed](../../equipment/footwear/boots-of-speed.md)
 
 ## Notes
 
-- Unlike [Dash](https://bg3.wiki/wiki/Dash), using Click Heels more than once per round does not increase your movement further.
+- Unlike [Dash](dash.md), using Click Heels more than once per round does not increase your movement further.
 
 ## Bugs
 
-- Due to a scripting error, the [Disadvantage](https://bg3.wiki/wiki/Disadvantage) component of this effect actually applies to the [Reaction](https://bg3.wiki/wiki/Resources#Reaction) attacks performed by the caster, rather than reaction attacks targeting the caster.
+- Due to a scripting error, the [Disadvantage](../../core-rules/advantage.md) component of this effect actually applies to the [Reaction](../../core-rules/resources.md) attacks performed by the caster, rather than reaction attacks targeting the caster.

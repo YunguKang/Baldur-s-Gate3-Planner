@@ -23,7 +23,7 @@ uids:
 
 ## Description
 
-Your weapon attacks deal an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage. Your unarmed attacks deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding).
+Your weapon attacks deal an additional 1d6 [Fire](../../core-rules/damage-types/fire.md) damage. Your unarmed attacks deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
 
 ## Technical details
 
@@ -35,17 +35,17 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves)
+- [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md)

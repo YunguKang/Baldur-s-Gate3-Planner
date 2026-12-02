@@ -30,22 +30,22 @@ properties:
 
 # Incise Ligaments
 
-**Incise Ligaments** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Bonesaw (+1)](https://bg3.wiki/wiki/Bonesaw_(%2B1)) that deals additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and possibly [slows](https://bg3.wiki/wiki/Slowed_(condition)) on the target. It cannot be used by player characters, even with the weapon equipped.
+**Incise Ligaments** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Bonesaw (+1)](../../equipment/weapons/bonesaw-plus-1.md) that deals additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and possibly [slows](../../conditions/slowed.md) on the target. It cannot be used by player characters, even with the weapon equipped.
 
 ## Description
 
-Grind your saw's blackest teeth into an enemy's calves and possibly [Slow](https://bg3.wiki/wiki/Slowed) them.
+Grind your saw's blackest teeth into an enemy's calves and possibly [Slow](../../conditions/slowed.md) them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Slashing](https://bg3.wiki/wiki/Slashing)+ 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,18 +59,18 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Slowed
 
-**[Slowed](https://bg3.wiki/wiki/Slowed)**
+**[Slowed](../../conditions/slowed.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Affected entity's [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) is halved, and its [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
-- The entity can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction)*[[See Notes](https://bg3.wiki/wiki/Slowed#Notes)]* or make more than 1 attack per turn,*[[See: Bugs](https://bg3.wiki/wiki/Slowed#Bugs)]* and can only take either an [Action](https://bg3.wiki/wiki/Resources#Action) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
-- Spells cast might be delayed for 1 turn.*[[See: Bugs](https://bg3.wiki/wiki/Slowed#Bugs)]*
+- Affected entity's [Movement Speed](../../core-rules/resources.md) is halved, and its [Armour Class](../../core-rules/armour-class.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
+- The entity can't take [Reactions](../../core-rules/resources.md)*[[See Notes](../../conditions/slowed.md)]* or make more than 1 attack per turn,*[[See: Bugs](../../conditions/slowed.md)]* and can only take either an [Action](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
+- Spells cast might be delayed for 1 turn.*[[See: Bugs](../../conditions/slowed.md)]*
 
 ## How to learn
 
 Granted by items:
 
-- [Bonesaw (+1)](https://bg3.wiki/wiki/Bonesaw_(%2B1))
+- [Bonesaw (+1)](../../equipment/weapons/bonesaw-plus-1.md)

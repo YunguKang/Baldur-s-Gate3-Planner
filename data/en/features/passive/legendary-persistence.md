@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Resistance](https://bg3.wiki/wiki/Resistance_(condition)) and [Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition)).
+You gain [Resistance](../../conditions/resistance-condition.md) and [Blade Ward](../../conditions/blade-ward-condition.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Armour of Persistence](https://bg3.wiki/wiki/Armour_of_Persistence)
+- [Armour of Persistence](../../equipment/armour/armour-of-persistence.md)

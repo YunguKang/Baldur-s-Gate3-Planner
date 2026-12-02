@@ -16,13 +16,13 @@ uids:
 
 # Magical Durability (+2)
 
-> Not to be confused with [Magical Durability (+1)](https://bg3.wiki/wiki/Magical_Durability_(%2B1))
+> Not to be confused with [Magical Durability (+1)](magical-durability-plus-1.md)
 
 **Magical Durability** is a passive feature that increases the user's defenses against spells.
 
 ## Description
 
-The wielder has a +2 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+The wielder has a +2 bonus to [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 Granted by the weapons:
 
-- [Sword of the Emperor](https://bg3.wiki/wiki/Sword_of_the_Emperor)
+- [Sword of the Emperor](../../equipment/weapons/sword-of-the-emperor.md)
 
 Granted by the equipment:
 
-- [Flawed Helldusk Helmet](https://bg3.wiki/wiki/Flawed_Helldusk_Helmet)
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet)
+- [Flawed Helldusk Helmet](../../equipment/headwear/flawed-helldusk-helmet.md)
+- [Helldusk Helmet](../../equipment/headwear/helldusk-helmet.md)

@@ -16,13 +16,13 @@ uids:
 
 # Ambusher (+1)
 
-> Not to be confused with [Ambusher](https://bg3.wiki/wiki/Ambusher) and [Ambusher (+2)](https://bg3.wiki/wiki/Ambusher_(%2B2))
+> Not to be confused with [Ambusher](../../equipment/weapons/ambusher.md) and [Ambusher (+2)](ambusher-plus-2.md)
 
 **Ambusher** is a passive feature that enhances the user's initiative in combat.
 
 ## Description
 
-Gain a +1 bonus to [Initiative Rolls](https://bg3.wiki/wiki/Initiative).
+Gain a +1 bonus to [Initiative Rolls](../../core-rules/initiative.md).
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 Granted by the equipment:
 
-- [Hide Armour +2](https://bg3.wiki/wiki/Hide_Armour_%2B2)
-- [Scale Mail +2](https://bg3.wiki/wiki/Scale_Mail_%2B2)
-- [Studded Leather Armour +2](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B2)
-- [Yuan-Ti Scale Mail](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail)
+- [Hide Armour +2](../../equipment/armour/hide-armour-plus-2.md)
+- [Scale Mail +2](../../equipment/armour/scale-mail-plus-2.md)
+- [Studded Leather Armour +2](../../equipment/armour/studded-leather-armour-plus-2.md)
+- [Yuan-Ti Scale Mail](../../equipment/armour/yuan-ti-scale-mail.md)
 
 Used by creatures:
 
-- [Orin](https://bg3.wiki/wiki/Orin)
+- [Orin](../../creatures/orin.md)
 
 ## Brief preview
 
-Gain +1 to [initiative](https://bg3.wiki/wiki/Initiative) rolls.
+Gain +1 to [initiative](../../core-rules/initiative.md) rolls.

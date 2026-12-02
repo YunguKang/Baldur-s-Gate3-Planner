@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-If the wearer is infested by a mind flayer tadpole, they gain +1 to [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+If the wearer is infested by a mind flayer tadpole, they gain +1 to [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Boost context: `OnCreate`
 
 Granted by the equipment:
 
-- [Cerebral Citadel Armour](https://bg3.wiki/wiki/Cerebral_Citadel_Armour)
+- [Cerebral Citadel Armour](../../equipment/armour/cerebral-citadel-armour.md)

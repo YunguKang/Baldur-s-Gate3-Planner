@@ -17,13 +17,13 @@ uids:
 
 # Intense Adamantine Backlash
 
-**Intense Adamantine Backlash** is a passive feature that can cause melee attackers to be sent [Reeling](https://bg3.wiki/wiki/Reeling).
+**Intense Adamantine Backlash** is a passive feature that can cause melee attackers to be sent [Reeling](../../conditions/reeling.md).
 
 ## Description
 
-When a melee attack hits you, the Attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling) for 3 turns.
+When a melee attack hits you, the Attacker is sent [Reeling](../../conditions/reeling.md) for 3 turns.
 
-Reeling creatures have a -1 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every turn remaining.
+Reeling creatures have a -1 penalty to [Attack Rolls](../../core-rules/attacks.md) for every turn remaining.
 
 ## Technical details
 
@@ -35,18 +35,18 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Reeling
 
-**[Reeling](https://bg3.wiki/wiki/Reeling)**
+**[Reeling](../../conditions/reeling.md)**
 
 Duration: 3 turns
 
-- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every turn remaining.
+- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](../../core-rules/attacks.md) for every turn remaining.
 - Reeling has a maximum Duration: 10 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour)
+- [Adamantine Splint Armour](../../equipment/armour/adamantine-splint-armour.md)
 
 Used by creatures:
 
@@ -54,7 +54,7 @@ Used by creatures:
 
 ## Notes
 
-- The [Reeling](https://bg3.wiki/wiki/Reeling) condition clears when the reeling creature makes any attack roll, regardless of target or success.
+- The [Reeling](../../conditions/reeling.md) condition clears when the reeling creature makes any attack roll, regardless of target or success.
 
 ## Bugs
 
@@ -62,4 +62,4 @@ Used by creatures:
 
 ## Brief preview
 
-If melee attack hits you, the Attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 3 turns.
+If melee attack hits you, the Attacker is sent [Reeling](../../conditions/reeling.md) for 3 turns.

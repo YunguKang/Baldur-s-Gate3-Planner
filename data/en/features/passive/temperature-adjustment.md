@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) and [Cold](https://bg3.wiki/wiki/Cold) Damage.
+You have [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) and [Cold](../../core-rules/damage-types/cold.md) Damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe)
+- [Wavemother's Robe](../../equipment/armour/wavemothers-robe.md)

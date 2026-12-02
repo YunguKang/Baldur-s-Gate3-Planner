@@ -28,9 +28,9 @@ properties:
 
 # Divine Strike: Radiant
 
-> This article is about the Life Domain versions of actions. For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the Life Domain versions of actions. For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Radiant** is a [Life Domain](https://bg3.wiki/wiki/Life_Domain) cleric weapon action and reaction that deals extra [Radiant](https://bg3.wiki/wiki/Radiant) damage upon a weapon strike (either melee or ranged).
+**Divine Strike: Radiant** is a [Life Domain](../../classes/subclasses/life-domain.md) cleric weapon action and reaction that deals extra [Radiant](../../core-rules/damage-types/radiant.md) damage upon a weapon strike (either melee or ranged).
 
 ## Description
 
@@ -38,10 +38,10 @@ Strike a foe with your weapon as it becomes wreathed in gleaming radiance.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -57,14 +57,14 @@ Spell flags
 
 ## Variants
 
-- [Divine Strike: Radiant (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Radiant_(Melee))
-- [Divine Strike: Radiant (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Radiant_(Ranged))
+- [Divine Strike: Radiant (Melee)](divine-strike-radiant-melee.md)
+- [Divine Strike: Radiant (Ranged)](divine-strike-radiant-ranged.md)
 
 ## Reaction: Divine Strike: Radiant
 
 Divine Strike: Radiant
 
-Deal an additional 1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
+Deal an additional 1d8 [Radiant](../../core-rules/damage-types/radiant.md).
 
 - Recharge: Per turn
 - Ask
@@ -74,7 +74,7 @@ Deal an additional 1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
 
 [Divine Strike on Critical: Radiant](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Radiant)
 
-Deal an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant).
+Deal an additional 2d8 [Radiant](../../core-rules/damage-types/radiant.md).
 
 - Recharge: Per turn
 - Ask
@@ -84,11 +84,11 @@ Deal an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant).
 
 Classes:
 
-- Class level 8: [Life Domain](https://bg3.wiki/wiki/Life_Domain)
+- Class level 8: [Life Domain](../../classes/subclasses/life-domain.md)
 
-Used by creatures: [Hope](https://bg3.wiki/wiki/Hope)
+Used by creatures: [Hope](../../creatures/hope.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.

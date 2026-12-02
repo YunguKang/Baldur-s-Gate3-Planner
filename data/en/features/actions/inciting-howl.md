@@ -22,9 +22,9 @@ properties:
 
 # Inciting Howl
 
-> This article is about the Wolf Heart barbarian action. For the dire wolf action, see [Inciting Howl (Wolf)](https://bg3.wiki/wiki/Inciting_Howl_(Wolf)).
+> This article is about the Wolf Heart barbarian action. For the dire wolf action, see [Inciting Howl (Wolf)](inciting-howl-wolf.md).
 
-**Inciting Howl** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) barbarian class action only usable while using [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart). It allows Wolf Heart barbarians to use their wolf-like anger to increase their allies' movement speed.
+**Inciting Howl** is a [Wildheart](../../classes/subclasses/wildheart.md) barbarian class action only usable while using [Rage: Wolf Heart](rage-wolf-heart.md). It allows Wolf Heart barbarians to use their wolf-like anger to increase their allies' movement speed.
 
 ## Description
 
@@ -34,7 +34,7 @@ Must be Enraged.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
@@ -58,4 +58,4 @@ Duration: 1 turn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)

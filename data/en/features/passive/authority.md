@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) checks and [Insight](https://bg3.wiki/wiki/Insight) checks.
+You have [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) checks and [Insight](../../core-rules/skills/insight.md) checks.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 Granted by the equipment:
 
-- [Cloth of Authority](https://bg3.wiki/wiki/Cloth_of_Authority)
+- [Cloth of Authority](../../equipment/armour/cloth-of-authority.md)
 
 Used by creatures:
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Brief preview
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) and [Insight](https://bg3.wiki/wiki/Insight) checks.
+[Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) and [Insight](../../core-rules/skills/insight.md) checks.

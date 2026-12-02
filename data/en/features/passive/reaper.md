@@ -17,11 +17,11 @@ uids:
 
 # Reaper
 
-**Reaper** is a [Death Domain](https://bg3.wiki/wiki/Death_Domain) cleric passive feature that allows the cleric to target two creatures with Necromancy cantrips.
+**Reaper** is a [Death Domain](../../classes/subclasses/death-domain.md) cleric passive feature that allows the cleric to target two creatures with Necromancy cantrips.
 
 ## Description
 
-Your Necromancy [cantrips](https://bg3.wiki/wiki/Cantrip) that only target 1 creature can target an additional creature.
+Your Necromancy [cantrips](../../spells/lists/list-of-cantrips.md) that only target 1 creature can target an additional creature.
 
 ## Technical details
 
@@ -37,9 +37,9 @@ Boost context: `OnStatusApplied`, `OnStatusRemove`
 
 Classes:
 
-- Class level 1: [Death Domain](https://bg3.wiki/wiki/Death_Domain)
+- Class level 1: [Death Domain](../../classes/subclasses/death-domain.md)
 
 ## Notes
 
-- This effect specifically applies to these cantrips: [Bone Chill](https://bg3.wiki/wiki/Bone_Chill), [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew), and [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead).
-- This effect does not stack with [Adroit Caster](https://bg3.wiki/wiki/Adroit_Caster).
+- This effect specifically applies to these cantrips: [Bone Chill](../../spells/level-0/bone-chill.md), [Bursting Sinew](../../spells/level-0/bursting-sinew.md), and [Toll the Dead](../../spells/level-0/toll-the-dead.md).
+- This effect does not stack with [Adroit Caster](adroit-caster.md).

@@ -23,17 +23,17 @@ properties:
 
 # Bardic Inspiration (class action)
 
-> This article is about the base bard class action. For other uses, see [Bardic Inspiration (disambiguation)](https://bg3.wiki/wiki/Bardic_Inspiration_(disambiguation)). For the unrelated gameplay mechanic that allows rerolling failed skill checks, see [Inspiration](https://bg3.wiki/wiki/Inspiration).
+> This article is about the base bard class action. For other uses, see [Bardic Inspiration (disambiguation)](https://bg3.wiki/wiki/Bardic_Inspiration_(disambiguation)). For the unrelated gameplay mechanic that allows rerolling failed skill checks, see [Inspiration](../../core-rules/inspiration.md).
 
-**Bardic Inspiration** is a [Bard](https://bg3.wiki/wiki/Bard) passive feature and class action. This ability allows a Bard to inspire their allies and influence the outcome of their rolls. At level 5 and onwards this feature is replaced with **Improved Bardic Inspiration**.
+**Bardic Inspiration** is a [Bard](../../classes/bard.md) passive feature and class action. This ability allows a Bard to inspire their allies and influence the outcome of their rolls. At level 5 and onwards this feature is replaced with **Improved Bardic Inspiration**.
 
 ## Description
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), or [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Bardic Inspiration](../other/bardic-inspiration-resource.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: 1 ally that does not already have [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition))
@@ -57,20 +57,20 @@ Spell flags
 
 **[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can use their Bardic Inspiration to add a +1d6 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- Bonus depends on originating [Bard's](https://bg3.wiki/wiki/Bard) level
+- Can use their Bardic Inspiration to add a +1d6 bonus to the next [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), or [Saving Throw](../../core-rules/saving-throws.md).
+- Bonus depends on originating [Bard's](../../classes/bard.md) level
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard)
+- Class level 1: [Bard](../../classes/bard.md)
 
 ## Notes
 
-- Helping [Alfira](https://bg3.wiki/wiki/Alfira) play for the tiefling kids at the end of Act 2 allows the use of the unique **[Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action))** class action once per long rest, costing only a bonus action. This functions similarly to Bardic Inspiration but uses a d12 and triggers via toggled passives, rather than reactions.
+- Helping [Alfira](../../creatures/alfira.md) play for the tiefling kids at the end of Act 2 allows the use of the unique **[Improved Bardic Inspiration](improved-bardic-inspiration-class-action.md)** class action once per long rest, costing only a bonus action. This functions similarly to Bardic Inspiration but uses a d12 and triggers via toggled passives, rather than reactions.
 
 ## Bugs
 
@@ -79,7 +79,7 @@ Classes:
 
 ## Related items
 
-- [Blazer of Benevolence](https://bg3.wiki/wiki/Blazer_of_Benevolence): When you inspire an ally using Bardic Inspiration, you gain 4 temporary hit points.
-- [Boots of Brilliance](https://bg3.wiki/wiki/Boots_of_Brilliance): Play your instrument to restore one of your Bardic Inspiration slots (Recharge: Long Rest).
-- [Cap of Curing](https://bg3.wiki/wiki/Cap_of_Curing): When you inspire an ally using Bardic Inspiration, they also regain 1d6 hit points.
-- [Wondrous Gloves](https://bg3.wiki/wiki/Wondrous_Gloves): Your Armour Class increases by 1. In addition, if you have Bardic Inspiration, you gain 1 more use of it.
+- [Blazer of Benevolence](../../equipment/armour/blazer-of-benevolence.md): When you inspire an ally using Bardic Inspiration, you gain 4 temporary hit points.
+- [Boots of Brilliance](../../equipment/footwear/boots-of-brilliance.md): Play your instrument to restore one of your Bardic Inspiration slots (Recharge: Long Rest).
+- [Cap of Curing](../../equipment/headwear/cap-of-curing.md): When you inspire an ally using Bardic Inspiration, they also regain 1d6 hit points.
+- [Wondrous Gloves](../../equipment/handwear/wondrous-gloves.md): Your Armour Class increases by 1. In addition, if you have Bardic Inspiration, you gain 1 more use of it.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-On dealing damage with this weapon, regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).*[See Notes]*
+On dealing damage with this weapon, regain 1d6 [Hit Points](../../core-rules/hit-points.md).*[See Notes]*
 
 ## Technical details
 
@@ -34,11 +34,11 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Sword of Chaos](https://bg3.wiki/wiki/Sword_of_Chaos)
+- [Sword of Chaos](../../equipment/weapons/sword-of-chaos.md)
 
 ## Notes
 
 - Chaos does not trigger when damaging items.
-- On-heal effects such as [Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy) do not trigger through Chaos either.
-- The wielder is healed upon *each instance* of damage. This means that in the case of attacks which deal multiple damage types, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (as well as other [Smite](https://bg3.wiki/wiki/Smite) spells), or in the case of attacks which damage multiple targets, such as [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee)), the wielder is healed multiple times.
-- The in-game description says "On a hit, regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points)."
+- On-heal effects such as [Blessed Mercy](blessed-mercy.md) do not trigger through Chaos either.
+- The wielder is healed upon *each instance* of damage. This means that in the case of attacks which deal multiple damage types, such as [Booming Blade](../../spells/level-0/booming-blade.md) and [Divine Smite](../actions/divine-smite.md) (as well as other [Smite](../../spells/other/smite.md) spells), or in the case of attacks which damage multiple targets, such as [Slashing Flourish (Melee)](../actions/slashing-flourish-melee.md), the wielder is healed multiple times.
+- The in-game description says "On a hit, regain 1d6 [Hit Points](../../core-rules/hit-points.md)."

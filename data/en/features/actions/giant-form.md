@@ -21,20 +21,20 @@ properties:
 
 # Giant Form
 
-> Not to be confused with [Giant's Rage](https://bg3.wiki/wiki/Giant%27s_Rage)
+> Not to be confused with [Giant's Rage](giants-rage.md)
 
-**Giant Form** is a class action granted by [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran%27s_Giantslayer) that can be used once per [short rest](https://bg3.wiki/wiki/Short_rest).
+**Giant Form** is a class action granted by [Balduran's Giantslayer](../../equipment/weapons/baldurans-giantslayer.md) that can be used once per [short rest](../../core-rules/resting.md).
 
 ## Description
 
-Grow to a fearsome size. Your weapons deal an additional 1d6 damage and you gain 27 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Grow to a fearsome size. Your weapons deal an additional 1d6 damage and you gain 27 [temporary hit points](../../core-rules/hit-points.md) and [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,10 +52,10 @@ Spell flags
 
 Duration: 10 turns
 
-- Affected entity's [size](https://bg3.wiki/wiki/Size) is increased. Its weapon attacks deal an additional 1d6 damage. It gains 27 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points), and has [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Ability_checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity's [size](../../core-rules/creature-size.md) is increased. Its weapon attacks deal an additional 1d6 damage. It gains 27 [temporary hit points](../../core-rules/hit-points.md), and has [Advantage](../../core-rules/advantage.md) on Strength [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran%27s_Giantslayer)
+- [Balduran's Giantslayer](../../equipment/weapons/baldurans-giantslayer.md)

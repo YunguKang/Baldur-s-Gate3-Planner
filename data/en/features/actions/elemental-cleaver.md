@@ -18,11 +18,11 @@ properties:
 
 # Elemental Cleaver
 
-**Elemental Cleaver** is a [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarian class action that allows them to add elemental damage to their weapons and gives them the Thrown property, as well as the ability to return once thrown.
+**Elemental Cleaver** is a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarian class action that allows them to add elemental damage to their weapons and gives them the Thrown property, as well as the ability to return once thrown.
 
 ## Description
 
-Channel primordial might into your weapon. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal 1d6 additional [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), or [Thunder](https://bg3.wiki/wiki/Thunder) damage, and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand.
+Channel primordial might into your weapon. Until the end of your [Rage](../../conditions/rage-condition.md), your weapon will deal 1d6 additional [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage, and gain the [Thrown](../../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand.
 
 Must be Enraged.
 
@@ -52,13 +52,13 @@ Spell flags
 
 Classes:
 
-- Class level 6: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+- Class level 6: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
 ## Notes
 
 - Can be applied to any number of weapons
 - Persists when weapons with this property are sent to other characters
-- This action can even apply the [Thrown](https://bg3.wiki/wiki/Thrown) property to ranged weapons. Equipped ranged weapons will not be shown in [Throw's](https://bg3.wiki/wiki/Throw) item selection menu so an enchanted ranged weapon must be unequipped before it can be thrown.
+- This action can even apply the [Thrown](../../equipment/weapon-properties/thrown.md) property to ranged weapons. Equipped ranged weapons will not be shown in [Throw's](throw.md) item selection menu so an enchanted ranged weapon must be unequipped before it can be thrown.
 - The additional elemental damage dealt when throwing a weapon infused with Elemental Cleaver is non-magical.
 - This is neither an Action nor a Bonus action, and can be used several times in a turn - for example, to apply the condition both to the melee weapon and to the ranged weapon.
-- This effect stacks with [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) and its variants.
+- This effect stacks with [Elemental Weapon](../../spells/level-3/elemental-weapon.md) and its variants.

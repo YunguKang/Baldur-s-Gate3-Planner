@@ -24,11 +24,11 @@ uids:
 
 # Song of Defence
 
-**Song of Defence** is a passive feature/reaction available to [Bladesinging](https://bg3.wiki/wiki/Bladesinging) wizards which lets them expend spell slots to reduce incoming damage.
+**Song of Defence** is a passive feature/reaction available to [Bladesinging](../../classes/subclasses/bladesinging.md) wizards which lets them expend spell slots to reduce incoming damage.
 
 ## Description
 
-When you take damage during your [Bladesong](https://bg3.wiki/wiki/Bladesong), you can expend a spell slot to subtract 5 damage per spell slot.
+When you take damage during your [Bladesong](../actions/bladesong.md), you can expend a spell slot to subtract 5 damage per spell slot.
 
 ## Technical details
 
@@ -98,8 +98,8 @@ Subtract 30 from incoming damage.
 
 Classes:
 
-- Class level 10: [Bladesinger](https://bg3.wiki/wiki/Bladesinger)
+- Class level 10: [Bladesinger](../../classes/subclasses/bladesinging.md)
 
 ## Notes
 
-- This reaction only triggers against attacks which have an [attack roll](https://bg3.wiki/wiki/Attack_roll).
+- This reaction only triggers against attacks which have an [attack roll](../../core-rules/attacks.md).

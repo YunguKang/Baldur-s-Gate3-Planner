@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wielder succeeds a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), the foe that caused the throw needs to make an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned) for 1 turn.
+When the wielder succeeds a [Saving Throw](../../core-rules/saving-throws.md), the foe that caused the throw needs to make an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md) or be [Stunned](../../conditions/stunned.md) for 1 turn.
 
 ## Technical details
 
@@ -32,27 +32,27 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](../actions/unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Staff of the Emperor](https://bg3.wiki/wiki/Staff_of_the_Emperor)
+- [Staff of the Emperor](../../equipment/weapons/staff-of-the-emperor.md)
 
 Used by creatures:
 
-- [The Emperor](https://bg3.wiki/wiki/The_Emperor)
+- [The Emperor](../../creatures/the-emperor.md)
 
 ## Notes
 
@@ -60,4 +60,4 @@ Used by creatures:
 
 ## Brief preview
 
-Upon a successful [save](https://bg3.wiki/wiki/Saving_throw), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](https://bg3.wiki/wiki/Saving_throw) or be [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) for 1 turn.
+Upon a successful [save](../../core-rules/saving-throws.md), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](../../core-rules/saving-throws.md) or be [Stunned](../../conditions/stunned.md) for 1 turn.

@@ -21,18 +21,18 @@ properties:
 
 # Pearlescent Restoration
 
-**Pearlescent Restoration** is a class action granted by [Pearl of Power Amulet](https://bg3.wiki/wiki/Pearl_of_Power_Amulet). This ability allows the wearer to restore a single spell slot up to third level.
+**Pearlescent Restoration** is a class action granted by [Pearl of Power Amulet](../../equipment/amulets/pearl-of-power-amulet.md). This ability allows the wearer to restore a single spell slot up to third level.
 
 ## Description
 
-You can replenish expended [spell slots](https://bg3.wiki/wiki/Spell_Slot) of your choice up to third level.
+You can replenish expended [spell slots](../../spells/spells.md) of your choice up to third level.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,8 +54,8 @@ Spell flags
 
 Granted by items:
 
-- [Pearl of Power Amulet](https://bg3.wiki/wiki/Pearl_of_Power_Amulet)
+- [Pearl of Power Amulet](../../equipment/amulets/pearl-of-power-amulet.md)
 
 ## Notes
 
-- If the wearer has both normal and [warlock spell slots](https://bg3.wiki/wiki/Spells#Pact_Magic) of the appropriate level, this action will restore a single spell slot of both types.
+- If the wearer has both normal and [warlock spell slots](../../spells/spells.md) of the appropriate level, this action will restore a single spell slot of both types.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Creatures who miss their [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the wearer must make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Creatures who miss their [Attack Rolls](../../core-rules/attacks.md) against the wearer must make a [DC](../../core-rules/dice-rolls.md) 14 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or take 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Holy Lance Helm](https://bg3.wiki/wiki/Holy_Lance_Helm)
+- [Holy Lance Helm](../../equipment/headwear/holy-lance-helm.md)

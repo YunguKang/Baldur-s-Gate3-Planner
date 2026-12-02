@@ -16,11 +16,11 @@ uids:
 
 # Iron Mind
 
-**Iron Mind** is a [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) Ranger passive feature that increases your defenses against certain mental attacks.
+**Iron Mind** is a [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) Ranger passive feature that increases your defenses against certain mental attacks.
 
 ## Description
 
-You gain [Proficiency](../../core-rules/proficiency.md) in [Wisdom](../../core-rules/abilities/wisdom.md) and [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You gain [Proficiency](../../core-rules/proficiency.md) in [Wisdom](../../core-rules/abilities/wisdom.md) and [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: ForceShowInCC, Highlighted
 
 Classes:
 
-- Class level 7: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 7: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)

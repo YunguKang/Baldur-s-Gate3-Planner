@@ -22,20 +22,20 @@ properties:
 
 # Ki Restoration (lesser)
 
-> See also: [Ki Restoration (greater)](https://bg3.wiki/wiki/Ki_Restoration_(greater))
+> See also: [Ki Restoration (greater)](ki-restoration-greater.md)
 
-**Ki Restoration** is a class action that allows the wearer of the [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet) to restore 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point).
+**Ki Restoration** is a class action that allows the wearer of the [Sentient Amulet](../../disambiguation/sentient-amulet.md) to restore 2 [Ki Points](../other/ki-point.md).
 
 ## Description
 
-Using the spiritual energy in the amulet, you restore 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point).
+Using the spiritual energy in the amulet, you restore 2 [Ki Points](../other/ki-point.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -47,9 +47,9 @@ UID
 
 Granted by items:
 
-- [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare))
+- [Sentient Amulet (Rare)](../../equipment/amulets/sentient-amulet-rare.md)
 
 ## Notes
 
 - This action is called simply 'Ki Restoration' in-game.
-- See also [Ki Restoration (greater)](https://bg3.wiki/wiki/Ki_Restoration_(greater)), the more powerful version of Ki Restoration granted by the un-cursed amulet, [Sentient Amulet (Very Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Very_Rare)).
+- See also [Ki Restoration (greater)](ki-restoration-greater.md), the more powerful version of Ki Restoration granted by the un-cursed amulet, [Sentient Amulet (Very Rare)](../../equipment/amulets/sentient-amulet-very-rare.md).

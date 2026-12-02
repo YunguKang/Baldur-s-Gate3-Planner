@@ -24,22 +24,22 @@ properties:
 
 # Mantle of Majesty: Command
 
-**Mantle of Majesty: Command** is a [College of Glamour](https://bg3.wiki/wiki/College_of_Glamour) bard class action that commands enemies using a bonus action. It can be used repeatedly for 10 turns or until [concentration](https://bg3.wiki/wiki/Concentration) is broken.
+**Mantle of Majesty: Command** is a [College of Glamour](../../classes/subclasses/college-of-glamour.md) bard class action that commands enemies using a bonus action. It can be used repeatedly for 10 turns or until [concentration](../../core-rules/concentration.md) is broken.
 
 ## Description
 
 Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon.
 
-Targets that are [Charmed](https://bg3.wiki/wiki/Charmed) automatically fail their Saving Throw.
+Targets that are [Charmed](../../conditions/charmed.md) automatically fail their Saving Throw.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Variants
 
@@ -61,12 +61,12 @@ Duration: 10 turns
 
 Classes:
 
-- Class level 6: [College of Glamour](https://bg3.wiki/wiki/College_of_Glamour)
+- Class level 6: [College of Glamour](../../classes/subclasses/college-of-glamour.md)
 
 ## Notes
 
-- Unlike the normal [Command](https://bg3.wiki/wiki/Command) spell, this action can target and command [undead](https://bg3.wiki/wiki/Undead).
-- Due to the nature of it being a [Class Action](https://bg3.wiki/wiki/Actions#Overview) and not a Spell, it works normally during [Rage](https://bg3.wiki/wiki/Rage_(condition)), but starting Rage breaks its concentration.
+- Unlike the normal [Command](../../spells/level-1/command.md) spell, this action can target and command [undead](../../races/undead.md).
+- Due to the nature of it being a [Class Action](../../core-rules/actions.md) and not a Spell, it works normally during [Rage](../../conditions/rage-condition.md), but starting Rage breaks its concentration.
 
 ## Bugs
 

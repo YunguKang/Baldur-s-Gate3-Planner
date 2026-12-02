@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Jump](https://bg3.wiki/wiki/Jump) distance is increased by 1.5 m (5 ft).
+[Jump](../actions/jump.md) distance is increased by 1.5 m (5 ft).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 Granted by the weapons:
 
-- [Monster Slayer Glaive](https://bg3.wiki/wiki/Monster_Slayer_Glaive)
+- [Monster Slayer Glaive](../../equipment/weapons/monster-slayer-glaive.md)
 
 Granted by the equipment:
 
-- [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots)
-- [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes)
+- [Bonespike Boots](../../equipment/footwear/bonespike-boots.md)
+- [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md)

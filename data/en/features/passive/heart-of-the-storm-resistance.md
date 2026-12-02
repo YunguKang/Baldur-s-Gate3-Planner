@@ -16,11 +16,11 @@ uids:
 
 # Heart of the Storm: Resistance
 
-**Heart of the Storm: Resistance** is a [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) Sorcerer passive that gives you resistance to both Lightning and Thunder damage.
+**Heart of the Storm: Resistance** is a [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) Sorcerer passive that gives you resistance to both Lightning and Thunder damage.
 
 ## Description
 
-You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Thunder](https://bg3.wiki/wiki/Thunder) damage
+You are [Resistant](../../core-rules/damage.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Thunder](../../core-rules/damage-types/thunder.md) damage
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 6: [Sorcerer](../../classes/sorcerer.md)

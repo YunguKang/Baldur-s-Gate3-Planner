@@ -26,7 +26,7 @@ properties:
 
 ## Description
 
-Enemies within 3 m (10 ft) become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage, unless they are [Immune](https://bg3.wiki/wiki/Immune) to it.
+Enemies within 3 m (10 ft) become [Vulnerable](../../core-rules/resistances.md) to [Piercing](../../core-rules/damage-types/piercing.md) damage, unless they are [Immune](../../core-rules/resistances.md) to it.
 
 ## Properties
 
@@ -48,20 +48,20 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 Duration: Permanent
 
-- Enemies within 3 m (10 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage, unless they are [Immune](https://bg3.wiki/wiki/Immune) to it.
+- Enemies within 3 m (10 ft) are [Vulnerable](../../core-rules/resistances.md) to Piercing damage, unless they are [Immune](../../core-rules/resistances.md) to it.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Bhaalist Armour](https://bg3.wiki/wiki/Bhaalist_Armour)
+- [Bhaalist Armour](../../equipment/armour/bhaalist-armour.md)
 
 ## Notes
 
 - In patch 8, the radius was increased from 2 m (7 ft) to 3 m (10 ft).
-- It appears that partial piercing immunity, such as that possessed by [Cazador](https://bg3.wiki/wiki/Cazador), inhibits the [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour)) granted by this feature.[*verify*]
+- It appears that partial piercing immunity, such as that possessed by [Cazador](../../creatures/cazador-szarr.md), inhibits the [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour)) granted by this feature.[*verify*]
 
 ## Bugs
 
-- It is possible for the Aura of Murder effect to disappear when travelling between the [Lower City](https://bg3.wiki/wiki/Lower_City) and [Rivington](https://bg3.wiki/wiki/Rivington); this can be remedied by toggling the effect off and on in the passives tab of the hotbar.
-- Due to the way [resistances](https://bg3.wiki/wiki/Resistance) and immunities are handled, enemies resistant to Piercing damage only have their resistance removed (instead of being made vulnerable) by Aura of Murder. This effect does not stack with attacks that bypass piercing resistance, like those made while wearing the [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves).
+- It is possible for the Aura of Murder effect to disappear when travelling between the [Lower City](../../locations/lower-city.md) and [Rivington](../../locations/rivington.md); this can be remedied by toggling the effect off and on in the passives tab of the hotbar.
+- Due to the way [resistances](../../core-rules/resistances.md) and immunities are handled, enemies resistant to Piercing damage only have their resistance removed (instead of being made vulnerable) by Aura of Murder. This effect does not stack with attacks that bypass piercing resistance, like those made while wearing the [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves).

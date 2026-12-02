@@ -29,15 +29,15 @@ Make a ranged attack with your off-hand weapon.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Notes
 
 - See also:
-  - [Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack)
-  - [Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))
-  - [Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack)
+  - [Main Hand Attack](main-hand-attack.md)
+  - [Off-Hand Attack (Melee)](off-hand-attack-melee.md)
+  - [Ranged Attack](ranged-attack.md)

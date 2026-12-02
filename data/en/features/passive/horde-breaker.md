@@ -18,7 +18,7 @@ uids:
 
 > This article is about the passive feature that grants class actions to Hunters. For other uses, see [Horde Breaker (disambiguation)](https://bg3.wiki/wiki/Horde_Breaker_(disambiguation)).
 
-**Horde Breaker** is a [Hunter](https://bg3.wiki/wiki/Hunter) ranger passive feature. This ability allows rangers to deal damage to two targets that are next to each other.
+**Horde Breaker** is a [Hunter](../../classes/subclasses/hunter.md) ranger passive feature. This ability allows rangers to deal damage to two targets that are next to each other.
 
 ## Description
 
@@ -39,8 +39,8 @@ UID
 
 Classes:
 
-- Class level 3: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 3: [Hunter](../../classes/subclasses/hunter.md)
 
 Used by creatures:
 
-- [Minsc](https://bg3.wiki/wiki/Minsc)
+- [Minsc](../../creatures/minsc.md)

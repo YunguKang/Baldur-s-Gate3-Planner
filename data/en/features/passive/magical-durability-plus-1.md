@@ -16,13 +16,13 @@ uids:
 
 # Magical Durability (+1)
 
-> Not to be confused with [Magical Durability (+2)](https://bg3.wiki/wiki/Magical_Durability_(%2B2))
+> Not to be confused with [Magical Durability (+2)](magical-durability-plus-2.md)
 
 **Magical Durability** is a passive feature that increases the user's defenses against spells.
 
 ## Description
 
-The wielder has a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells.
+The wielder has a +1 bonus to [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Dark Justiciar Helmet](https://bg3.wiki/wiki/Dark_Justiciar_Helmet)
+- [Dark Justiciar Helmet](../../equipment/headwear/dark-justiciar-helmet.md)

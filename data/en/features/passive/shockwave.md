@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When the wearer [Jumps](https://bg3.wiki/wiki/Jump), they deal 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage in a 3 m (10 ft) radius upon landing.
+When the wearer [Jumps](../actions/jump.md), they deal 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage in a 3 m (10 ft) radius upon landing.
 
 ## Properties
 
@@ -45,4 +45,4 @@ Stats functor context: `OnProjectileExploded`
 
 Granted by the weapons:
 
-- [Hamarhraft](https://bg3.wiki/wiki/Hamarhraft)
+- [Hamarhraft](../../equipment/weapons/hamarhraft.md)

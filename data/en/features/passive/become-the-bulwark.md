@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) as long as you are not wearing [armour](https://bg3.wiki/wiki/Armour) or holding a [shield](https://bg3.wiki/wiki/Shields).
+You gain a +2 bonus to [Armour Class](../../core-rules/armour-class.md) as long as you are not wearing [armour](../../equipment/armour/armour.md) or holding a [shield](../../equipment/other/shields-equipment.md).
 
 ## Technical details
 
@@ -37,8 +37,8 @@ Boost context: `OnCreate`, `OnEquip`
 
 Granted by the equipment:
 
-- [Bracers of Defence](https://bg3.wiki/wiki/Bracers_of_Defence)
+- [Bracers of Defence](../../equipment/handwear/bracers-of-defence.md)
 
 ## Bugs
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour) and [Elven Chain](https://bg3.wiki/wiki/Elven_Chain) lack an [armour proficiency](https://bg3.wiki/wiki/Armour_proficiency) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Become the Bulwark and can therefore be used in combination with it.
+- [Helldusk Armour](../../equipment/armour/helldusk-armour.md) and [Elven Chain](../../equipment/armour/elven-chain.md) lack an [armour proficiency](../../core-rules/proficiency.md) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Become the Bulwark and can therefore be used in combination with it.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Chance to [Stun](https://bg3.wiki/wiki/Stunned) the wielder, unless it is a [Construct](https://bg3.wiki/wiki/Construct).
+Chance to [Stun](../../conditions/stunned.md) the wielder, unless it is a [Construct](../../creatures/construct.md).
 
 ## Technical details
 
@@ -32,23 +32,23 @@ Stats functor context: `OnAttack`
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](../actions/unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation)
+- [Light of Creation](../../equipment/weapons/light-of-creation.md)
 
 Used by creatures:
 
@@ -57,4 +57,4 @@ Used by creatures:
 ## Notes
 
 - This chance to stun the wielder is hidden from combat log, after every attack with this passive feature.
-- [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran) grants immunity to Overcharged passive.
+- [Helm of Balduran](../../equipment/headwear/helm-of-balduran.md) grants immunity to Overcharged passive.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Shoot an additional dart whenever you cast [Magic Missile](https://bg3.wiki/wiki/Magic_Missile).
+Shoot an additional dart whenever you cast [Magic Missile](../../spells/level-1/magic-missile.md).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 Granted by the equipment:
 
-- [Psychic Spark](https://bg3.wiki/wiki/Psychic_Spark)
+- [Psychic Spark](../../equipment/amulets/psychic-spark.md)
 
 ## Notes
 
-- Psychic Missiles applies when the wearer casts [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) via any means, not just the once-per-long-rest usage granted by the item.
+- Psychic Missiles applies when the wearer casts [Magic Missile](../../spells/level-1/magic-missile.md) via any means, not just the once-per-long-rest usage granted by the item.
 - During early access, this passive caused Magic Missile to deal an additional 1d4 Psychic damage per missile.

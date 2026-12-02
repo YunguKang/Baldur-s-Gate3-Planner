@@ -22,9 +22,9 @@ properties:
 
 # Ceremorphosis
 
-> For the achievement, see [Ceremorphosis](https://bg3.wiki/wiki/Achievements#Ceremorphosis).
+> For the achievement, see [Ceremorphosis](../../meta/achievements.md).
 
-**Ceremorphosis** is a [class action](https://bg3.wiki/wiki/Class_action) used by some NPC's who are infected with tadpole.
+**Ceremorphosis** is a [class action](../../core-rules/actions.md) used by some NPC's who are infected with tadpole.
 
 ## Description
 
@@ -32,7 +32,7 @@ Submit to the coaxing of the tadpole. Your very morphology will shift. The pain 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Action](../../core-rules/resources.md) + [Bonus Action](../../core-rules/resources.md) + [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -58,8 +58,8 @@ Used by creatures: [Servant Asthena](https://bg3.wiki/wiki/Servant_Asthena), [Ta
 
 ## Notes
 
-- In the [Lower City](https://bg3.wiki/wiki/Lower_City), there are three sets of three infected civilians each who are transformed with this ability. One set is near the Basilisk Gate waypoint, one set is north of the Baldur's Gate waypoint, and the last set is at the docks west of the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid).[1]
-- Two civilians automatically use this if a party member gets too close to them in the [High Hall](https://bg3.wiki/wiki/High_Hall) just before entering the courtyard.
+- In the [Lower City](../../locations/lower-city.md), there are three sets of three infected civilians each who are transformed with this ability. One set is near the Basilisk Gate waypoint, one set is north of the Baldur's Gate waypoint, and the last set is at the docks west of the [Blushing Mermaid](../../locations/the-blushing-mermaid.md).[1]
+- Two civilians automatically use this if a party member gets too close to them in the [High Hall](../../locations/high-hall.md) just before entering the courtyard.
 
 ## References
 

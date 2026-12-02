@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You have [Advantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet)
+- [Fey Semblance Amulet](../../equipment/amulets/fey-semblance-amulet.md)

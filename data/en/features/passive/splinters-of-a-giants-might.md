@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Increases [Strength](https://bg3.wiki/wiki/Strength) to 19.
+Increases [Strength](../../core-rules/abilities/strength.md) to 19.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the weapons:
 
-- [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength)
+- [Club of Hill Giant Strength](../../equipment/weapons/club-of-hill-giant-strength.md)

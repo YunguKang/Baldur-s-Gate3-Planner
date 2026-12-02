@@ -17,11 +17,11 @@ uids:
 
 # Undead Thralls: Better Summons
 
-**Undead Thralls: Better Summons** is a [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) Wizard passive feature that enhances the undead you raise with **Animate Dead**. They gain additional hit points and extra damage.
+**Undead Thralls: Better Summons** is a [Necromancy School](../../classes/subclasses/necromancy-school.md) Wizard passive feature that enhances the undead you raise with **Animate Dead**. They gain additional hit points and extra damage.
 
 ## Description
 
-Creatures created with [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) have additional hit points equal to your wizard level, and your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is added to their damage.
+Creatures created with [Animate Dead](../../spells/level-3/animate-dead.md) have additional hit points equal to your wizard level, and your [Proficiency Bonus](../../core-rules/proficiency.md) is added to their damage.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Necromancy School](https://bg3.wiki/wiki/Necromancy_School)
+- Class level 6: [Necromancy School](../../classes/subclasses/necromancy-school.md)
 
 ## Notes
 

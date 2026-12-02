@@ -16,11 +16,11 @@ uids:
 
 # Ranger Knight
 
-**Ranger Knight** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Favoured Enemy](https://bg3.wiki/wiki/Favoured_Enemy). You gain proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour) as a result of your history with nations.
+**Ranger Knight** is a [Ranger](../../classes/ranger.md) passive feature of [Favoured Enemy](../other/favoured-enemy.md). You gain proficiency with [History](../../core-rules/skills/history.md) and [Heavy Armour](../../equipment/armour/armour.md) as a result of your history with nations.
 
 ## Description
 
-You have sworn to serve a crown or nation and seek to bring its foes to ruin. Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) with [History](https://bg3.wiki/wiki/History) and [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Heavy Armour](https://bg3.wiki/wiki/Armour#Heavy_Armour).
+You have sworn to serve a crown or nation and seek to bring its foes to ruin. Gain [Proficiency](../../core-rules/proficiency.md) with [History](../../core-rules/skills/history.md) and [Proficiency](../../core-rules/proficiency.md) with [Heavy Armour](../../equipment/armour/armour.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)
 
 Used by creatures:
 
@@ -42,4 +42,4 @@ Used by creatures:
 
 ## Brief preview
 
-Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
+Gain Proficiency with [History](../../core-rules/skills/history.md) and [Heavy Armour](../../equipment/armour/armour.md).

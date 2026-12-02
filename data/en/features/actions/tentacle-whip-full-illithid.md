@@ -28,7 +28,7 @@ properties:
 
 > This article is about the attack available in full-illithid form. For the version used by normal mind flayers, see [Tentacle Whip (Mind Flayer)](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)). For other uses, see [Tentacle Whip (disambiguation)](https://bg3.wiki/wiki/Tentacle_Whip_(disambiguation)).
 
-**Tentacle Whip** is a melee attack available to [full-illithids](https://bg3.wiki/wiki/Full-illithid) which inflicts [Psychic](https://bg3.wiki/wiki/Psychic) damage and possibly stuns the target. It is stronger than the [version used by normal mind flayers](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)).
+**Tentacle Whip** is a melee attack available to [full-illithids](../../races/full-illithid.md) which inflicts [Psychic](../../core-rules/damage-types/psychic.md) damage and possibly stuns the target. It is stronger than the [version used by normal mind flayers](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)).
 
 ## Description
 
@@ -36,11 +36,11 @@ Lash out with your tentacles and possibly Stun your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~35**: 3d10 + 5 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~35**: 3d10 + 5 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -55,23 +55,23 @@ Spell flags
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
-Used by creatures: [Full-illithid](https://bg3.wiki/wiki/Full-illithid)
+Used by creatures: [Full-illithid](../../races/full-illithid.md)
 
 ## Notes
 
-- Since this attack used a melee spell attack roll, it does not qualify for use with [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
-- The [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) of this action is fixed at 14 and does not scale with any modifiers or features.
+- Since this attack used a melee spell attack roll, it does not qualify for use with [Extra Attack](../passive/extra-attack.md).
+- The [Difficulty Class](../../core-rules/dice-rolls.md) of this action is fixed at 14 and does not scale with any modifiers or features.

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While [Hiding](https://bg3.wiki/wiki/Hiding), the number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+While [Hiding](../../conditions/hiding.md), the number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Technical details
 
@@ -35,13 +35,13 @@ Stats functor context: `OnStatusApplied`
 
 **[Skilled Skullduggery](https://bg3.wiki/wiki/Skilled_Skullduggery)**
 
-- While hidden, the number the affected entity needs to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- While hidden, the number the affected entity needs to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Shade-Slayer Cloak](https://bg3.wiki/wiki/Shade-Slayer_Cloak)
+- [Shade-Slayer Cloak](../../equipment/cloaks/shade-slayer-cloak.md)
 
 ## Bugs
 

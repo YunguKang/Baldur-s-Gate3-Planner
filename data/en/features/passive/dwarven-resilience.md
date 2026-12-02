@@ -19,11 +19,11 @@ uids:
 
 > This article is about the passive feature that all dwarves have. For the condition granted by the Elixir of Dwarven Resilience, see [Dwarven Resilience (condition)](https://bg3.wiki/wiki/Dwarven_Resilience_(condition)).
 
-**Dwarven Resilience** is a [dwarf](https://bg3.wiki/wiki/Dwarf) passive feature that grants advantage on saving throws against being poisoned, and resistance to poison damage.
+**Dwarven Resilience** is a [dwarf](../../races/dwarf.md) passive feature that grants advantage on saving throws against being poisoned, and resistance to poison damage.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned) and you have [Resistance](https://bg3.wiki/wiki/Resistance) against [Poison](https://bg3.wiki/wiki/Poison) damage.
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md) and you have [Resistance](../../core-rules/resistances.md) against [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
@@ -37,14 +37,14 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Dwarf](https://bg3.wiki/wiki/Dwarf)
+- Character level 1: [Dwarf](../../races/dwarf.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 ## Bugs
 
-- Due to an incorrect line of code, this passive does not grant [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Simple](https://bg3.wiki/wiki/Simple_Toxin), [Serpent Fang](https://bg3.wiki/wiki/Serpent_Fang_Toxin), [Wyvern](https://bg3.wiki/wiki/Wyvern_Toxin), and [Purple Worm](https://bg3.wiki/wiki/Purple_Worm_Toxin) toxins.
+- Due to an incorrect line of code, this passive does not grant [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Simple](../../items/consumables/simple-toxin.md), [Serpent Fang](../../items/consumables/serpent-fang-toxin.md), [Wyvern](../../items/consumables/wyvern-toxin.md), and [Purple Worm](../../items/consumables/purple-worm-toxin.md) toxins.
 
 ## Brief preview
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+[Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against being [poisoned](../../conditions/poisoned.md) and [resistance](../../core-rules/resistances.md) to [poison](../../core-rules/damage-types/poison.md) damage.

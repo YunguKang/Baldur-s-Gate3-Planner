@@ -17,7 +17,7 @@ uids:
 
 # Homing Weapon
 
-> Not to be confused with [Homing weapons](https://bg3.wiki/wiki/Homing_weapons)
+> Not to be confused with [Homing weapons](../../equipment/sets/homing-weapons.md)
 
 **Homing Weapon** is a passive feature that sends the weapon back to its owner after being thrown.
 
@@ -35,8 +35,8 @@ UID
 
 Granted by the weapons:
 
-- [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower)
-- [Returning Pike](https://bg3.wiki/wiki/Returning_Pike)
+- [Dwarven Thrower](../../equipment/weapons/dwarven-thrower.md)
+- [Returning Pike](../../equipment/weapons/returning-pike.md)
 
 ## Bugs
 

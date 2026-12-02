@@ -23,16 +23,16 @@ properties:
 
 # Metamagic: Extended Spell
 
-**Metamagic: Extended Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This [Metamagic](https://bg3.wiki/wiki/Metamagic) ability allows Sorcerers to extend the duration of magical effects caused by their [Spells](https://bg3.wiki/wiki/Spells).
+**Metamagic: Extended Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This [Metamagic](../other/metamagic.md) ability allows Sorcerers to extend the duration of magical effects caused by their [Spells](../../spells/spells.md).
 
 ## Description
 
-Double the duration of [conditions](https://bg3.wiki/wiki/Condition), summons, and surfaces caused by spells.
+Double the duration of [conditions](../../core-rules/conditions.md), summons, and surfaces caused by spells.
 
 ## Properties
 
 - **Details**
-  - Cost: [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)
+  - Cost: [Sorcery Point](../../core-rules/sorcery-point.md)
   - Toggleable
 
 ## Technical details
@@ -51,22 +51,22 @@ Toggle off context: `OnCastResolved`
 
 Classes:
 
-- Class level 2: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 2: [Sorcerer](../../classes/sorcerer.md)
 
 Used by creatures:
 
-- [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Mizora](../../creatures/mizora.md)
 
 ## Notes
 
 - This will also double the duration or stacks of many condition riders not part of the spell itself. This includes, for example:
-  - [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity) from the [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity)
-  - [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) when a Sorcerer / Abjuration Wizard extends Abjuration spells
-  - [Reverberation](https://bg3.wiki/wiki/Reverberation) from the [Spineshudder Amulet](https://bg3.wiki/wiki/Spineshudder_Amulet)
+  - [Arcane Acuity](../../conditions/arcane-acuity.md) from the [Hat of Fire Acuity](../../equipment/headwear/hat-of-fire-acuity.md)
+  - [Arcane Ward](arcane-ward.md) when a Sorcerer / Abjuration Wizard extends Abjuration spells
+  - [Reverberation](../../conditions/reverberation.md) from the [Spineshudder Amulet](../../equipment/amulets/spineshudder-amulet.md)
 
 ## Bugs
 
-- This passive triggers upon use of [Burning Hands](https://bg3.wiki/wiki/Burning_Hands) when upcast to spell slot level 3 or above.
+- This passive triggers upon use of [Burning Hands](../../spells/level-1/burning-hands.md) when upcast to spell slot level 3 or above.
 
 ## Brief preview
 

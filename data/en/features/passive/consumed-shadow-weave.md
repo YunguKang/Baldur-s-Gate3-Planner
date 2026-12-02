@@ -16,11 +16,11 @@ uids:
 
 # Consumed Shadow Weave
 
-**Consumed Shadow Weave** is a passive feature unique to [Gale](https://bg3.wiki/wiki/Gale) Origin that grants him a [Level 3 Shadow Spell Slot](https://bg3.wiki/wiki/Permanent_bonuses#Consumed_Shadow_Weave).
+**Consumed Shadow Weave** is a passive feature unique to [Gale](https://bg3.wiki/wiki/Gale) Origin that grants him a [Level 3 Shadow Spell Slot](../../core-rules/permanent-bonuses.md).
 
 ## Description
 
-Gale has gained a level 3 [spell slot](https://bg3.wiki/wiki/Spell_Slot). It restores on a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Gale has gained a level 3 [spell slot](../../spells/spells.md). It restores on a [Long Rest](../../core-rules/resting.md).
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Other ways to learn:
 
-- Consume the Shadow Weave from the corpse of [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm), [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm), or [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) after slaying them in combat
+- Consume the Shadow Weave from the corpse of [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), [Malus Thorm](../../creatures/malus-thorm.md), or [Thisobald Thorm](../../creatures/thisobald-thorm.md) after slaying them in combat
 
 ## Notes
 
@@ -40,4 +40,4 @@ Other ways to learn:
 
 ## Bugs
 
-- The granted [Level 3 Shadow Spell Slot](https://bg3.wiki/wiki/Permanent_bonuses#Consumed_Shadow_Weave) is not restored when consuming a [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber), nor when affected by [Divine Intervention: Opulent Revival](https://bg3.wiki/wiki/Divine_Intervention:_Opulent_Revival).
+- The granted [Level 3 Shadow Spell Slot](../../core-rules/permanent-bonuses.md) is not restored when consuming a [Potion of Angelic Slumber](../../items/consumables/potion-of-angelic-slumber.md), nor when affected by [Divine Intervention: Opulent Revival](../actions/divine-intervention-opulent-revival.md).

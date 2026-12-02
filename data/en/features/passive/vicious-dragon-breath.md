@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your [dragonborn](https://bg3.wiki/wiki/Dragonborn) [breath weapon](https://bg3.wiki/wiki/Breath_weapon).
+Enemies have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against your [dragonborn](../../races/dragonborn.md) [breath weapon](../../unsorted/breath-weapon.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the weapons:
 
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive)
+- [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md)
 
 ## Notes
 
-- Vicious Dragon Breath only affects a dragonborn's racial [breath weapon](https://bg3.wiki/wiki/Breath_weapon), not a [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druid's [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath).
+- Vicious Dragon Breath only affects a dragonborn's racial [breath weapon](../../unsorted/breath-weapon.md), not a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid's [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath).

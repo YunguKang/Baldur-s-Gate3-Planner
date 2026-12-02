@@ -16,13 +16,13 @@ uids:
 
 # Bull's Strength (passive feature)
 
-> For the variant of Enhance Ability, see [Bull's Strength](https://bg3.wiki/wiki/Bull%27s_Strength).
+> For the variant of Enhance Ability, see [Bull's Strength](../../spells/level-2/bulls-strength.md).
 
 **Bull's Strength** is a passive feature that increases your strength.
 
 ## Description
 
-You gain [Bull's Strength](https://bg3.wiki/wiki/Bull%27s_Strength) and increase your [Strength](https://bg3.wiki/wiki/Strength) by 2, to a maximum of 20.
+You gain [Bull's Strength](../../spells/level-2/bulls-strength.md) and increase your [Strength](../../core-rules/abilities/strength.md) by 2, to a maximum of 20.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 Granted by the equipment:
 
-- [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth)
+- [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md)
 
 ## Notes
 
-- This passive has a hard cap at Strength 20. It cannot help increase Strength above 20, even when combined with other sources such as [Potion of Everlasting Vigour](https://bg3.wiki/wiki/Potion_of_Everlasting_Vigour).
-- The +2 Strength bonus from Bull's Strength does not stack with the [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength) or [Handmaiden's Mace](https://bg3.wiki/wiki/Handmaiden%27s_Mace), as these items set Strength to a fixed value rather than granting a bonus.
+- This passive has a hard cap at Strength 20. It cannot help increase Strength above 20, even when combined with other sources such as [Potion of Everlasting Vigour](../../items/consumables/potion-of-everlasting-vigour.md).
+- The +2 Strength bonus from Bull's Strength does not stack with the [Club of Hill Giant Strength](../../equipment/weapons/club-of-hill-giant-strength.md) or [Handmaiden's Mace](../../equipment/weapons/handmaidens-mace.md), as these items set Strength to a fixed value rather than granting a bonus.

@@ -22,15 +22,15 @@ properties:
 
 # Commander's Strike
 
-**Commander's Strike** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter class action. This combat manoeuvre allows the fighter to expend an action, bonus action, and Superiority Dice to have an ally make a single melee weapon attack as a reaction on one of their subsequent turns.
+**Commander's Strike** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter class action. This combat manoeuvre allows the fighter to expend an action, bonus action, and Superiority Dice to have an ally make a single melee weapon attack as a reaction on one of their subsequent turns.
 
 ## Description
 
-Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](https://bg3.wiki/wiki/Commander%27s_Strike_(Attack)).
+Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](commanders-strike-attack.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Action](../../core-rules/resources.md) + [Bonus Action](../../core-rules/resources.md) + [Superiority Die](../other/superiority-die.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## Technical details
@@ -51,7 +51,7 @@ Spell flags
 
 ## Grants:
 
-- [Commander's Strike (Attack)](https://bg3.wiki/wiki/Commander%27s_Strike_(Attack))
+- [Commander's Strike (Attack)](commanders-strike-attack.md)
 
 ## Condition: Onus of Battle
 
@@ -59,27 +59,27 @@ Spell flags
 
 Duration: 3 turns
 
-- Affected entity can immediately use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make a weapon attack.
+- Affected entity can immediately use a [Reaction](../../core-rules/resources.md) to make a weapon attack.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
 Granted by features:
 
-- [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike_(passive_feature))
+- [Commander's Strike](../passive/commanders-strike-passive-feature.md)
 
 Granted by items:
 
-- [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
-- [Ravengard's Scourger](https://bg3.wiki/wiki/Ravengard%27s_Scourger) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Duke Ravengard's Longsword](../../equipment/weapons/duke-ravengards-longsword.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Ravengard's Scourger](../../equipment/weapons/ravengards-scourger.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
 - [Onus of Battle](https://bg3.wiki/wiki/Onus_of_Battle) ends immediately after the granted attack is made, even if it misses.
 - The granted attack must be a melee weapon attack and cannot be ranged or an unarmed strike.
-- Commander's Strike triggers [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) for the character using this manoeuvre.
-  - The weapon attack given to an ally does *not* trigger extra attack, since it does not cost an [Action](https://bg3.wiki/wiki/Resources#Action).
-- Best used on a character that can make strong weapon attacks, such as a [Paladin](https://bg3.wiki/wiki/Paladin) or a [Rogue](https://bg3.wiki/wiki/Rogue). Note, however, that under most circumstances, Rogues only get one [sneak attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (typically on their turn) per combat round. So granting a Rogue an extra attack here usually does not afford the desired extra sneak attack damage.
+- Commander's Strike triggers [Extra Attack](../passive/extra-attack.md) for the character using this manoeuvre.
+  - The weapon attack given to an ally does *not* trigger extra attack, since it does not cost an [Action](../../core-rules/resources.md).
+- Best used on a character that can make strong weapon attacks, such as a [Paladin](../../classes/paladin.md) or a [Rogue](../../classes/rogue.md). Note, however, that under most circumstances, Rogues only get one [sneak attack](sneak-attack-melee.md) (typically on their turn) per combat round. So granting a Rogue an extra attack here usually does not afford the desired extra sneak attack damage.

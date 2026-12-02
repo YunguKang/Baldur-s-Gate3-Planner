@@ -34,7 +34,7 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 ## Condition: Light
 
-**[Light](https://bg3.wiki/wiki/Light_(condition))**
+**[Light](../../conditions/light-condition.md)**
 
 - This object has an aura of light with a radius of 7.5 m (25 ft).
 
@@ -42,4 +42,4 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 Granted by the weapons:
 
-- [Nyrulna](https://bg3.wiki/wiki/Nyrulna)
+- [Nyrulna](../../equipment/weapons/nyrulna.md)

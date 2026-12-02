@@ -28,24 +28,24 @@ properties:
 
 # Stage Fright
 
-**Stage Fright** is an action and [illithid power](https://bg3.wiki/wiki/Illithid_powers). This ability allows the character to inflict a fear of failure on their enemies, causing them to miss more often and take psychic damage.
+**Stage Fright** is an action and [illithid power](illithid-powers.md). This ability allows the character to inflict a fear of failure on their enemies, causing them to miss more often and take psychic damage.
 
 ## Description
 
-Your targets have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and take 2~12 [Psychic](https://bg3.wiki/wiki/Psychic) damage each time they miss.
+Your targets have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and take 2~12 [Psychic](../../core-rules/damage-types/psychic.md) damage each time they miss.
 
 Targets overcome their Stage Fright early when they succeed on an Attack Roll.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) (Per missed attack)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Psychic](../../core-rules/damage-types/psychic.md) (Per missed attack)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - AoE: 6 m (20 ft) Radius
   - Targets: All enemies in the radius
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -63,22 +63,22 @@ Spell flags
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll)
-- Takes 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage each time they miss an Attack Roll
+- Creature has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md)
+- Takes 2d6 [Psychic](../../core-rules/damage-types/psychic.md) damage each time they miss an Attack Roll
 - Removed upon succeeding on an Attack Roll
 
 ## How to learn
 
-Used by creatures: [Illithid](https://bg3.wiki/wiki/Illithid) and [Full-illithid](https://bg3.wiki/wiki/Full-illithid)
+Used by creatures: [Illithid](../../races/mind-flayer.md) and [Full-illithid](../../races/full-illithid.md)
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_powers) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining the following:
-  - [Psionic Overload](https://bg3.wiki/wiki/Psionic_Overload)
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining the following:
+  - [Psionic Overload](psionic-overload.md)
 - Unlocked automatically after becoming a Full-Illithid
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access) this ability was specific to [Bards](https://bg3.wiki/wiki/Bard)
+- In [Early Access](../../meta/early-access.md) this ability was specific to [Bards](../../classes/bard.md)

@@ -22,16 +22,16 @@ properties:
 
 # Metamagic: Quickened Spell
 
-**Metamagic: Quickened Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This [Metamagic](https://bg3.wiki/wiki/Metamagic) ability allows Sorcerers to cast multiple [Spells](https://bg3.wiki/wiki/Spells) in a turn.
+**Metamagic: Quickened Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This [Metamagic](../other/metamagic.md) ability allows Sorcerers to cast multiple [Spells](../../spells/spells.md) in a turn.
 
 ## Description
 
-Spells that take an [Action](https://bg3.wiki/wiki/Resources#Action) take a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead.
+Spells that take an [Action](../../core-rules/resources.md) take a [Bonus Action](../../core-rules/resources.md) instead.
 
 ## Properties
 
 - **Details**
-  - Cost: 3 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
+  - Cost: 3 [Sorcery Points](../../core-rules/sorcery-point.md)
   - Toggleable
 
 ## Technical details
@@ -50,12 +50,12 @@ Toggle off context: `OnCastResolved`
 
 Classes:
 
-- Class level 3: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 3: [Sorcerer](../../classes/sorcerer.md)
 
 Used by creatures:
 
-- [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Mizora](../../creatures/mizora.md)
 
 ## Brief preview
 
-Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to cast spells requiring an [action](https://bg3.wiki/wiki/Action) as a [bonus action](https://bg3.wiki/wiki/Bonus_action) instead.
+Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to cast spells requiring an [action](../../core-rules/resources.md) as a [bonus action](../../core-rules/resources.md) instead.

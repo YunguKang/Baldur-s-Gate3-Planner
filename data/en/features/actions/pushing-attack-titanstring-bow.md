@@ -32,7 +32,7 @@ properties:
 
 > See also: [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) and [Pushing Attack (Ranged)](https://bg3.wiki/wiki/Pushing_Attack_(Ranged))
 
-**Pushing Attack (Ranged)** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters wielding the [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow). It is a variant of the [Battle Master manoeuvre](https://bg3.wiki/wiki/Pushing_Attack_(Ranged)) of the same name. This version does not consume [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die).
+**Pushing Attack (Ranged)** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters wielding the [Titanstring Bow](../../equipment/weapons/titanstring-bow.md). It is a variant of the [Battle Master manoeuvre](https://bg3.wiki/wiki/Pushing_Attack_(Ranged)) of the same name. This version does not consume [Superiority Dice](../other/superiority-die.md).
 
 ## Description
 
@@ -40,14 +40,14 @@ Pushes your target back 4.5 m (15 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
   - Pushes: 5 m (17 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -63,11 +63,11 @@ Spell flags
 
 Granted by items:
 
-- [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow)
+- [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)
 
 ## Notes
 
-- The knockback is a separate [Weapon Action DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) which can fail even if the attack roll succeeds.
+- The knockback is a separate [Weapon Action DC](../../core-rules/dice-rolls.md) [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) which can fail even if the attack roll succeeds.
 - This weapon action can still be used even if the wielder is not proficient with Longbows.
 
 ## Bugs

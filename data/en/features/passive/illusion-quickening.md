@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-After hitting a creature with a weapon attack, you can cast [illusion](https://bg3.wiki/wiki/Illusion) or [enchantment](https://bg3.wiki/wiki/Enchantment_(school)) spells as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+After hitting a creature with a weapon attack, you can cast [illusion](../../lists/illusion.md) or [enchantment](../../lists/enchantment-school.md) spells as a [Bonus Action](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -37,20 +37,20 @@ Stats functor context: `OnDamage`
 
 Duration: 1 turn
 
-- You can cast [Illusion](https://bg3.wiki/wiki/Illusion) and [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) Spells as a bonus action.
+- You can cast [Illusion](../../lists/illusion.md) and [Enchantment](../../lists/enchantment-school.md) Spells as a bonus action.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Band of the Mystic Scoundrel](https://bg3.wiki/wiki/Band_of_the_Mystic_Scoundrel)
+- [Band of the Mystic Scoundrel](../../equipment/rings/band-of-the-mystic-scoundrel.md)
 
 ## Notes
 
 - A character with Quickening Incantation condition cannot cast illusion or enchantment spells that turn as an action anymore, only as a bonus action.
   - Spells from other schools of magic may still be cast using their regular costs.
 - The Quickening Incantation loses duration at the start of the turn, so an Opportunity Attack does not give a character this condition for their next turn.
-- Illusion Quickening also works for illusion or enchantment spell scrolls, including [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit) which effectively counts as a [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) scroll.
+- Illusion Quickening also works for illusion or enchantment spell scrolls, including [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit) which effectively counts as a [Disguise Self](../../spells/level-1/disguise-self.md) scroll.
 
 ## Bugs
 

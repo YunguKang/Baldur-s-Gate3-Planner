@@ -17,11 +17,11 @@ uids:
 
 # Magic Arrow
 
-**Magic Arrow** is an [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer) fighter passive feature that makes their arrows considered magical.
+**Magic Arrow** is an [Arcane Archer](../../classes/subclasses/arcane-archer.md) fighter passive feature that makes their arrows considered magical.
 
 ## Description
 
-All of your ranged attacks are considered magical to overcome [Resistance](https://bg3.wiki/wiki/Resistance).
+All of your ranged attacks are considered magical to overcome [Resistance](../../core-rules/resistances.md).
 
 ## Technical details
 
@@ -35,10 +35,10 @@ Property flags: Highlighted
 
 **[Magic Arrow](https://bg3.wiki/wiki/Magic_Arrow_(condition))**
 
-- Attacks with this weapon are magical to overcome [Resistance](https://bg3.wiki/wiki/Resistance).
+- Attacks with this weapon are magical to overcome [Resistance](../../core-rules/resistances.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 7: [Arcane Archer](../../classes/subclasses/arcane-archer.md)

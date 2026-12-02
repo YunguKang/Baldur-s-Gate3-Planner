@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You restore an additional 2 [Hit Points](https://bg3.wiki/wiki/Hit_points) every time you heal another creature.
+You restore an additional 2 [Hit Points](../../core-rules/hit-points.md) every time you heal another creature.
 
 ## Technical details
 
@@ -35,4 +35,4 @@ Stats functor context: `OnHeal`
 Granted by the equipment:
 
 - [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity) *(legacy)*
-- [Ring of Salving](https://bg3.wiki/wiki/Ring_of_Salving)
+- [Ring of Salving](../../equipment/rings/ring-of-salving.md)

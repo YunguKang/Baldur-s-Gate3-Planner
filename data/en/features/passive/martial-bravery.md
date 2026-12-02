@@ -33,11 +33,11 @@ UID
 
 Granted by the equipment:
 
-- [Scabby Pugilist Circlet](https://bg3.wiki/wiki/Scabby_Pugilist_Circlet)
+- [Scabby Pugilist Circlet](../../equipment/headwear/scabby-pugilist-circlet.md)
 
 ## Notes
 
-- Though not mentioned in the description, Martial Bravery also increases the damage of [Throw](https://bg3.wiki/wiki/Throw) attacks.
+- Though not mentioned in the description, Martial Bravery also increases the damage of [Throw](../actions/throw.md) attacks.
 
 ## Bugs
 

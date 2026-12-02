@@ -19,19 +19,19 @@ properties:
 
 # Wild Shape: Dire Raven
 
-**Wild Shape: Dire Raven** is a [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids.
+**Wild Shape: Dire Raven** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) Druids.
 
 ## Description
 
-Take the shape of a [Dire Raven](https://bg3.wiki/wiki/Dire_Raven) that can avoid attention and [Blind](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) enemies. It has 13 [hit points](https://bg3.wiki/wiki/Hit_points).
+Take the shape of a [Dire Raven](../../creatures/dire-raven.md) that can avoid attention and [Blind](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) enemies. It has 13 [hit points](../../core-rules/hit-points.md).
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -55,15 +55,15 @@ Spell flags
 
 ## Condition: Wild Shape: Dire Raven
 
-**[Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven_(condition))**
+**[Wild Shape: Dire Raven](../../conditions/wild-shape-dire-raven-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Dire Raven
 
 ### Creature: Dire Raven
 
-| [STR](https://bg3.wiki/wiki/Strength) **6** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **6** (-2) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) |
 |---|---|---|
 | Hit Points | Hit Points | 13 |
 | Armour Class | Armour Class | 16 |
@@ -73,16 +73,16 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)**: Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) it.
+- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## How to learn
 
 Classes:
 
-- Class level 4: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 4: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)

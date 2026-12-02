@@ -16,11 +16,11 @@ uids:
 
 # Advanced Unarmoured Movement
 
-**Advanced Unarmoured Movement** is a [Monk](https://bg3.wiki/wiki/Monk) passive feature that allows movement through Difficult Terrain without penalty. If no [armour](https://bg3.wiki/wiki/Armour) or [shield](https://bg3.wiki/wiki/Shields) is equipped, an additional 6 m (20 ft) can be [Jumped](https://bg3.wiki/wiki/Jump).
+**Advanced Unarmoured Movement** is a [Monk](../../classes/monk.md) passive feature that allows movement through Difficult Terrain without penalty. If no [armour](../../equipment/armour/armour.md) or [shield](../../equipment/other/shields-equipment.md) is equipped, an additional 6 m (20 ft) can be [Jumped](../actions/jump.md).
 
 ## Description
 
-[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) doesn't slow you down and you can [Jump](https://bg3.wiki/wiki/Jump) an additional 6 m (20 ft) while you are not wearing [armour](https://bg3.wiki/wiki/Armour) or using a [shield](https://bg3.wiki/wiki/Shields).
+[Difficult Terrain](../../conditions/difficult-terrain.md) doesn't slow you down and you can [Jump](../actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../../equipment/armour/armour.md) or using a [shield](../../equipment/other/shields-equipment.md).
 
 ## Technical details
 
@@ -36,16 +36,16 @@ Boost context: `OnCreate`, `OnEquip`
 
 Classes:
 
-- Class level 9: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 9: [Monk](../../classes/monk.md)
 
 Used by creatures:
 
-- [G'imre](https://bg3.wiki/wiki/G%27imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik%27lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr%27ack%27la), [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27), [K'i'lar](https://bg3.wiki/wiki/K%27i%27lar), [Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber%27s_Bodyguard), [M'i'hayk](https://bg3.wiki/wiki/M%27i%27hayk), [Mir'ic](https://bg3.wiki/wiki/Mir%27ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](https://bg3.wiki/wiki/Orpheus), [Phase](https://bg3.wiki/wiki/Phase), [Sh'ari](https://bg3.wiki/wiki/Sh%27ari), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [G'imre](https://bg3.wiki/wiki/G'imre), [Ghik'lir](https://bg3.wiki/wiki/Ghik'lir), [Hr'ack'la](https://bg3.wiki/wiki/Hr'ack'la), [Jyd'i'](https://bg3.wiki/wiki/Jyd'i'), [K'i'lar](https://bg3.wiki/wiki/K'i'lar), [Lir'i'c](../../creatures/liric.md), [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [M'i'hayk](https://bg3.wiki/wiki/M'i'hayk), [Mir'ic](https://bg3.wiki/wiki/Mir'ic), [Nyk](https://bg3.wiki/wiki/Nyk), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Sh'ari](https://bg3.wiki/wiki/Sh'ari), [Verik](https://bg3.wiki/wiki/Verik), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki), [Zelrin](https://bg3.wiki/wiki/Zelrin)
 
 ## Notes
 
-- Blocks every condition in the [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) status group.
+- Blocks every condition in the [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) status group.
 
 ## Brief preview
 
-[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down and you can [Jump](https://bg3.wiki/wiki/Jump) an additional 6 m (20 ft) while you are not wearing [armour](https://bg3.wiki/wiki/Armour) or using a [shield](https://bg3.wiki/wiki/Shields).
+[Difficult Terrain](../../conditions/difficult-terrain.md) doesn't slow you down and you can [Jump](../actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../../equipment/armour/armour.md) or using a [shield](../../equipment/other/shields-equipment.md).

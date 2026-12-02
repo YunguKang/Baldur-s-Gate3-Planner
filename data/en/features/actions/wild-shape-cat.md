@@ -19,19 +19,19 @@ properties:
 
 # Wild Shape: Cat
 
-**Wild Shape: Cat** is a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available to [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Cat** is a [Wild Shape](wild-shape.md) form available to [Druids](../../classes/druid.md).
 
 ## Description
 
-Take the shape of a cat that can avoid attention and [Meow](https://bg3.wiki/wiki/Meow) to distract enemies. It has 2 [hit points](https://bg3.wiki/wiki/Hit_points).
+Take the shape of a cat that can avoid attention and [Meow](meow.md) to distract enemies. It has 2 [hit points](../../core-rules/hit-points.md).
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -55,15 +55,15 @@ Spell flags
 
 ## Condition: Wild Shape: Cat
 
-**[Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat_(condition))**
+**[Wild Shape: Cat](../../conditions/wild-shape-cat-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Cat
 
 ### Creature: Cat (wild shape)
 
-| [STR](https://bg3.wiki/wiki/Strength) **6** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **6** (-2) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 2 |
 | Armour Class | Armour Class | 12 |
@@ -73,17 +73,17 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Meow](https://bg3.wiki/wiki/Meow) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
+- **[Meow](meow.md) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 2: [Druid](../../classes/druid.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-The wearer deals an additional 2 points of [Radiant](https://bg3.wiki/wiki/Radiant)*[See: Bugs]* damage against creatures that are illuminated.
+The wearer deals an additional 2 points of [Radiant](../../core-rules/damage-types/radiant.md)*[See: Bugs]* damage against creatures that are illuminated.
 
 ## Technical details
 
@@ -35,15 +35,15 @@ Boost context: `OnCreate`
 
 Granted by the equipment:
 
-- [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring)
+- [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md)
 
 ## Notes
 
-- The effect requires the target to be standing in a light level of [Clear Area](https://bg3.wiki/wiki/Clear_Area).
-- Actions and spells that deal multiple instances of damage, like [Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows), [Magic Missile](https://bg3.wiki/wiki/Magic_Missile), or [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray), apply the additional damage to each instance.
-- The 2 [Radiant](https://bg3.wiki/wiki/Radiant) damage is added to almost all damage sources originating from the wearer.
-  - Examples include [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek), a [Void Bulb](https://bg3.wiki/wiki/Void_Bulb), [Electrified Water](https://bg3.wiki/wiki/Electrified_Water), and even self-damage from [Psionic Overload](https://bg3.wiki/wiki/Psionic_Overload).
+- The effect requires the target to be standing in a light level of [Clear Area](../../conditions/clear-area.md).
+- Actions and spells that deal multiple instances of damage, like [Flurry of Blows](../actions/flurry-of-blows.md), [Magic Missile](../../spells/level-1/magic-missile.md), or [Scorching Ray](../../spells/level-2/scorching-ray.md), apply the additional damage to each instance.
+- The 2 [Radiant](../../core-rules/damage-types/radiant.md) damage is added to almost all damage sources originating from the wearer.
+  - Examples include [Phalar Aluve: Shriek](../actions/phalar-aluve-shriek.md), a [Void Bulb](https://bg3.wiki/wiki/Void_Bulb), [Electrified Water](../../core-rules/surfaces/electrified-water.md), and even self-damage from [Psionic Overload](../illithid-powers/psionic-overload.md).
 
 ## Bugs
 
-- The in-game tooltip does not specify the damage type, but it is [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- The in-game tooltip does not specify the damage type, but it is [Radiant](../../core-rules/damage-types/radiant.md) damage.

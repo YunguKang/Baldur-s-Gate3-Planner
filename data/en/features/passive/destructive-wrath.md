@@ -19,11 +19,11 @@ uids:
 
 # Destructive Wrath
 
-**Destructive Wrath** is a passive feature/reaction available to [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain) clerics. This ability allows these clerics to maximise Thunder and Lightning damage rolls by expending a [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge).
+**Destructive Wrath** is a passive feature/reaction available to [Tempest Domain](../../classes/subclasses/tempest-domain.md) clerics. This ability allows these clerics to maximise Thunder and Lightning damage rolls by expending a [Channel Divinity Charge](../other/channel-divinity-charge.md).
 
 ## Description
 
-When you roll [Thunder](https://bg3.wiki/wiki/Thunder) or [Lightning](https://bg3.wiki/wiki/Lightning) damage, you can use your [Channel Divinity](https://bg3.wiki/wiki/Cleric#Level_2) to deal maximum damage instead.
+When you roll [Thunder](../../core-rules/damage-types/thunder.md) or [Lightning](../../core-rules/damage-types/lightning.md) damage, you can use your [Channel Divinity](../../classes/cleric.md) to deal maximum damage instead.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Stats functor context: `OnCastResolved`
 
 Destructive Wrath (Channel Divinity Charge)
 
-When you roll Thunder or Lightning damage, you can use your [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) to deal maximum damage instead.
+When you roll Thunder or Lightning damage, you can use your [Channel Divinity Charge](../other/channel-divinity-charge.md) to deal maximum damage instead.
 
 - Ask
 - UID `Interrupt_DestructiveWrath`
@@ -46,36 +46,36 @@ When you roll Thunder or Lightning damage, you can use your [Channel Divinity Ch
 
 Classes:
 
-- Class level 2: [Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain)
+- Class level 2: [Tempest Domain](../../classes/subclasses/tempest-domain.md)
 
 ## Notes
 
 - The reaction prompt will be shown *before* the attack roll of a triggering action is made. This means it may be wasted on an attack which ends up missing.
 - Not every spell or action that deals lightning or thunder damage can trigger this reaction. Below is a list of player-accessible actions that work with Destructive Wrath. These are actions with the `DamageType` field set to `Lightning` or `Thunder`. This field is not consistently set for all actions which actually deal these damage types and is set for some actions that deal no damage at all:
-  - [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)
-  - [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) / [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)
-  - [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning)
-  - [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb) / [Sphere of Elemental Balance](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance) (Thunder or lightning variants only)
-  - [Divine Strike: Thunder (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Ranged)) but not [Divine Strike: Thunder (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Melee))
-  - [Heart of the Storm](https://bg3.wiki/wiki/Heart_of_the_Storm)
-  - [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow)
-  - [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)
-  - [Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)
-  - [Shatter](https://bg3.wiki/wiki/Shatter) / [Gong of the Summit](https://bg3.wiki/wiki/Gong_of_the_Summit)
-  - [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) / [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm)
-  - [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite)
-  - [Thunderwave](https://bg3.wiki/wiki/Thunderwave) / [Fist of Four Thunders](https://bg3.wiki/wiki/Fist_of_Four_Thunders)
-  - [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) / [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt)
-  - [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm)
-  - [Zephyr Flash](https://bg3.wiki/wiki/Zephyr_Flash) but not [Zephyr Break](https://bg3.wiki/wiki/Zephyr_Break)
+  - [Arrow of Lightning](../../items/consumables/arrow-of-lightning.md)
+  - [Call Lightning](../../spells/level-3/call-lightning.md) / [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)
+  - [Chain Lightning](../../spells/level-6/chain-lightning.md)
+  - [Chromatic Orb](../../spells/level-1/chromatic-orb.md) / [Sphere of Elemental Balance](../actions/sphere-of-elemental-balance.md) (Thunder or lightning variants only)
+  - [Divine Strike: Thunder (Ranged)](../actions/divine-strike-thunder-ranged.md) but not [Divine Strike: Thunder (Melee)](../actions/divine-strike-thunder-melee.md)
+  - [Heart of the Storm](heart-of-the-storm.md)
+  - [Lightning Arrow](../../spells/level-3/lightning-arrow.md)
+  - [Lightning Bolt](../../spells/level-3/lightning-bolt.md)
+  - [Lightning Breath](../actions/lightning-breath.md)
+  - [Shatter](../../spells/level-2/shatter.md) / [Gong of the Summit](../actions/gong-of-the-summit.md)
+  - [Shocking Grasp](../../spells/level-0/shocking-grasp.md) / [Touch of the Storm](../actions/touch-of-the-storm.md)
+  - [Thunderous Smite](../../spells/level-1/thunderous-smite.md)
+  - [Thunderwave](../../spells/level-1/thunderwave.md) / [Fist of Four Thunders](../actions/fist-of-four-thunders.md)
+  - [Witch Bolt](../../spells/level-1/witch-bolt.md) / [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt)
+  - [Wrath of the Storm](wrath-of-the-storm.md)
+  - [Zephyr Flash](../actions/zephyr-flash.md) but not [Zephyr Break](../actions/zephyr-break.md)
 - Other actions, even if they deal lightning or thunder damage, *cannot* trigger Destructive Wrath. Notable examples include:
-  - [Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave)
-  - [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)
+  - [Destructive Wave](../../spells/level-5/destructive-wave.md)
+  - [Booming Blade](../../spells/level-0/booming-blade.md)
   - Making a normal weapon attack with lightning or thunder damage riders
 
 ## Bugs
 
-- Destructive Wrath will trigger when casting the lightning or thunder variants of [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding), but the damage of the ward explosion is unaffected.
+- Destructive Wrath will trigger when casting the lightning or thunder variants of [Glyph of Warding](../../spells/level-3/glyph-of-warding.md), but the damage of the ward explosion is unaffected.
 - The reaction will also trigger when casting some spells which deal no damage. Destructive Wrath will be wasted if used on these spells:
   - [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom)
   - [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)

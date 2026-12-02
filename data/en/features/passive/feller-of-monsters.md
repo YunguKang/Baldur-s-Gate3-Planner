@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type enemies.
+You have [Advantage](../../core-rules/advantage.md) against [Monstrosity](../../creatures/monstrosity.md) type enemies.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 Granted by the weapons:
 
-- [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration)
-- [Hunting Shortbow](https://bg3.wiki/wiki/Hunting_Shortbow)
+- [Gandrel's Aspiration](../../equipment/weapons/gandrels-aspiration.md)
+- [Hunting Shortbow](../../equipment/weapons/hunting-shortbow.md)
 
 Used by creatures:
 
-- [Gandrel](https://bg3.wiki/wiki/Gandrel)
+- [Gandrel](../../creatures/gandrel.md)
 
 ## Notes
 
-- The [Advantage](https://bg3.wiki/wiki/Advantage) granted by Feller of Monsters applies to all forms of attacks against Monstrosities, so long as the weapon with this passive feature is equipped.
+- The [Advantage](../../core-rules/advantage.md) granted by Feller of Monsters applies to all forms of attacks against Monstrosities, so long as the weapon with this passive feature is equipped.

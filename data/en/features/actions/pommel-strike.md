@@ -29,22 +29,22 @@ properties:
 
 # Pommel Strike
 
-**Pommel Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [greatsword](https://bg3.wiki/wiki/Greatswords) or [longsword](https://bg3.wiki/wiki/Longswords) in their main hand.
+**Pommel Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [greatsword](../../equipment/other/greatswords.md) or [longsword](../../equipment/other/longswords.md) in their main hand.
 
 ## Description
 
-Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Make a non-lethal attack against an enemy and possibly [Daze](../../conditions/dazed.md) them.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) (Non-lethal damage)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) (Non-lethal damage)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -58,21 +58,21 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](help.md) this creature.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Greatswords](https://bg3.wiki/wiki/Greatswords)
-- [Longswords](https://bg3.wiki/wiki/Longswords)
+- [Greatswords](../../equipment/other/greatswords.md)
+- [Longswords](../../equipment/other/longswords.md)
 
 ## Notes
 

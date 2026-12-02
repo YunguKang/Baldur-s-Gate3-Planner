@@ -16,11 +16,11 @@ uids:
 
 # Experimental Alchemy
 
-**Experimental Alchemy** is a [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) Wizard passive feature that enhances your mastery over alchemy. Whenever you combine extracts, you can brew two solutions instead of one provided you succeed a [Medicine](https://bg3.wiki/wiki/Medicine) check.
+**Experimental Alchemy** is a [Transmutation School](../../classes/subclasses/transmutation-school.md) Wizard passive feature that enhances your mastery over alchemy. Whenever you combine extracts, you can brew two solutions instead of one provided you succeed a [Medicine](../../core-rules/skills/medicine.md) check.
 
 ## Description
 
-You brew two [Alchemical Solutions](https://bg3.wiki/wiki/Alchemy) instead of one when combining extracts, if you succeed a [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) 15 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_Check).
+You brew two [Alchemical Solutions](../../core-rules/alchemy.md) instead of one when combining extracts, if you succeed a [Difficulty Class](../../core-rules/dice-rolls.md) 15 [Medicine](../../core-rules/skills/medicine.md) [Check](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 2: [Transmutation School](https://bg3.wiki/wiki/Transmutation_School)
+- Class level 2: [Transmutation School](../../classes/subclasses/transmutation-school.md)

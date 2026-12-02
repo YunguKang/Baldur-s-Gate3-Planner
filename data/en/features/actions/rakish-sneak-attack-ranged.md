@@ -28,33 +28,33 @@ properties:
 
 # Rakish Sneak Attack (Ranged)
 
-> This article is about the ranged version of the attack. For the melee version, see [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee)).
+> This article is about the ranged version of the attack. For the melee version, see [Rakish Sneak Attack (Melee)](rakish-sneak-attack-melee.md).
 
-**Rakish Sneak Attack (Ranged)** is a [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) rogue weapon action. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with ranged weapons.
+**Rakish Sneak Attack (Ranged)** is a [Swashbuckler](../../classes/subclasses/swashbuckler.md) rogue weapon action. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with ranged weapons.
 
 ## Description
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if you have an ally within that range.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if you have an ally within that range.
 
-You can't use this attack if you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can't use this attack if you have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
 ## At higher levels
 
-For every 2 [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) levels above 3, Rakish Sneak Attack deals an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage, up to 6d6 at level 11:
+For every 2 [Swashbuckler](../../classes/subclasses/swashbuckler.md) levels above 3, Rakish Sneak Attack deals an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage, up to 6d6 at level 11:
 
-- 3d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 5
-- 4d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 7
-- 5d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 9
-- 6d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 11
+- 3d6 [Weapon](../../equipment/weapons/weapons.md) at level 5
+- 4d6 [Weapon](../../equipment/weapons/weapons.md) at level 7
+- 5d6 [Weapon](../../equipment/weapons/weapons.md) at level 9
+- 6d6 [Weapon](../../equipment/weapons/weapons.md) at level 11
 
 ## Technical details
 
@@ -70,9 +70,9 @@ CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](https://bg
 
 [Rakish Sneak Attack](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(reaction))
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
 
-You can't use this attack if you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can't use this attack if you have [Disadvantage](../../core-rules/advantage.md).
 
 - Recharge: Per turn
 - UID `Interrupt_SneakAttack_Rakish`
@@ -81,9 +81,9 @@ You can't use this attack if you have [Disadvantage](https://bg3.wiki/wiki/Disad
 
 [Rakish Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Critical_Hit))
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against. You can also use this attack without Advantage if there are no other combatants within 2 m (7 ft) of the target, or if there are no other combatants within 5 m (17 ft) and you have an ally within that range.
 
-You can't use this attack if you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can't use this attack if you have [Disadvantage](../../core-rules/advantage.md).
 
 - Recharge: Per turn
 - UID `Interrupt_SneakAttack_Rakish_Critical`
@@ -92,11 +92,11 @@ You can't use this attack if you have [Disadvantage](https://bg3.wiki/wiki/Disad
 
 Classes:
 
-- Class level 3: [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler)
+- Class level 3: [Swashbuckler](../../classes/subclasses/swashbuckler.md)
 
 ## Notes
 
-*(see notes from the normal version of [Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)))*
+*(see notes from the normal version of [Sneak Attack (Ranged)](sneak-attack-ranged.md))*
 
 ## Bugs
 

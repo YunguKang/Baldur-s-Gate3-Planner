@@ -22,18 +22,18 @@ properties:
 
 # Eternal Devotion
 
-**Eternal Devotion** is a class action available only to wearers of the [Armour of Devotion](https://bg3.wiki/wiki/Armour_of_Devotion). It restores a use of paladin's [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) feature once per [long rest](https://bg3.wiki/wiki/Long_rest).
+**Eternal Devotion** is a class action available only to wearers of the [Armour of Devotion](../../equipment/armour/armour-of-devotion.md). It restores a use of paladin's [Channel Oath](../other/channel-oath-charge.md) feature once per [long rest](../../core-rules/resting.md).
 
 ## Description
 
-Recite your Oath to regain 1 [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge).
+Recite your Oath to regain 1 [Channel Oath Charge](../other/channel-oath-charge.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -49,4 +49,4 @@ Spell flags
 
 Granted by items:
 
-- [Armour of Devotion](https://bg3.wiki/wiki/Armour_of_Devotion)
+- [Armour of Devotion](../../equipment/armour/armour-of-devotion.md)

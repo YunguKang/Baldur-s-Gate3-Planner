@@ -25,13 +25,13 @@ properties:
 
 ## Description
 
-[Cantrips](https://bg3.wiki/wiki/Cantrip) that cost an [Action](https://bg3.wiki/wiki/Resources#Action) cost a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead. This effect can be used once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+[Cantrips](../../spells/lists/list-of-cantrips.md) that cost an [Action](../../core-rules/resources.md) cost a [Bonus Action](../../core-rules/resources.md) instead. This effect can be used once per [Short Rest](../../core-rules/resting.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 - Toggleable
 
 ## Technical details
@@ -52,12 +52,12 @@ Toggle off context: `OnCastResolved`
 
 **[Quickspell Flinger](https://bg3.wiki/wiki/Quickspell_Flinger_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Cantrips](https://bg3.wiki/wiki/Cantrip) that cost an [Action](https://bg3.wiki/wiki/Resources#Action) cost a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead.
+- [Cantrips](../../spells/lists/list-of-cantrips.md) that cost an [Action](../../core-rules/resources.md) cost a [Bonus Action](../../core-rules/resources.md) instead.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Quickspell Gloves](https://bg3.wiki/wiki/Quickspell_Gloves)
+- [Quickspell Gloves](../../equipment/handwear/quickspell-gloves.md)

@@ -16,11 +16,11 @@ uids:
 
 # Mask of Many Faces
 
-**Mask of Many Faces** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows the wearer to repeatedly disguise themselves at will.
+**Mask of Many Faces** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows the wearer to repeatedly disguise themselves at will.
 
 ## Description
 
-You can cast [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) on yourself at will, without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+You can cast [Disguise Self](../../spells/level-1/disguise-self.md) on yourself at will, without expending a [Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,10 +30,10 @@ UID
 
 ## Grants:
 
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
+- [Disguise Self](../../spells/level-1/disguise-self.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Dealing Cold damage with a spell possibly inflicts [Chilled](https://bg3.wiki/wiki/Chilled) upon the target.
+Dealing Cold damage with a spell possibly inflicts [Chilled](../../conditions/chilled.md) upon the target.
 
 ## Technical details
 
@@ -32,22 +32,22 @@ Stats functor context: `OnDamage`
 
 ## Condition: Chilled
 
-**[Chilled](https://bg3.wiki/wiki/Chilled)**
+**[Chilled](../../conditions/chilled.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Affected entity is [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Cold](https://bg3.wiki/wiki/Cold) damage and [resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Applying [Wet](https://bg3.wiki/wiki/Wet) to a chilled entity will make it [Frozen](https://bg3.wiki/wiki/Frozen) for Duration: 1 turn.
+- Affected entity is [vulnerable](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage and [resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Applying [Wet](../../conditions/wet.md) to a chilled entity will make it [Frozen](../../conditions/frozen.md) for Duration: 1 turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost)
+- [Mourning Frost](../../equipment/weapons/mourning-frost.md)
 
 ## Notes
 
 - A maximum of one target per attack can be Chilled by Insidious Cold.
-- Any attack which is both a melee weapon attack and a spell, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade), triggers this passive.
+- Any attack which is both a melee weapon attack and a spell, such as [Booming Blade](../../spells/level-0/booming-blade.md), triggers this passive.

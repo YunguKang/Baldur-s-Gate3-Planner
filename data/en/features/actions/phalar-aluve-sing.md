@@ -25,22 +25,22 @@ properties:
 
 # Phalar Aluve: Sing
 
-**Phalar Aluve: Sing** is a class action granted by [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve). It is a variant of [Phalar Aluve: Melody](https://bg3.wiki/wiki/Phalar_Aluve:_Melody). The sword boosts your allies' mental defences and gives them a bonus to their [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+**Phalar Aluve: Sing** is a class action granted by [Phalar Aluve](../../equipment/weapons/phalar-aluve.md). It is a variant of [Phalar Aluve: Melody](phalar-aluve-melody.md). The sword boosts your allies' mental defences and gives them a bonus to their [Attack Rolls](../../core-rules/attacks.md).
 
 ## Description
 
-The sword sings a melody. All allies within 6 m (20 ft) of range have a 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+The sword sings a melody. All allies within 6 m (20 ft) of range have a 1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 The sword will stop singing if unequipped.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 6 m (20 ft) Radius
   - Targets: All allies in range, but not the wielder
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 5 turns
 
 ## Technical details
@@ -59,15 +59,15 @@ Spell flags
 
 Duration: 5 turns
 
-- All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve)
+- [Phalar Aluve](../../equipment/weapons/phalar-aluve.md)
 
-This spell is a variation of:<br>[Phalar Aluve: Melody](https://bg3.wiki/wiki/Phalar_Aluve:_Melody)
+This spell is a variation of:<br>[Phalar Aluve: Melody](phalar-aluve-melody.md)
 
 ## Notes
 
@@ -76,4 +76,4 @@ This spell is a variation of:<br>[Phalar Aluve: Melody](https://bg3.wiki/wiki/Ph
 
 ## Bugs
 
-- The in-game tooltip specifies that the bonus to saving throws applies to Charisma, Wisdom, or Intelligence varieties, but this is not true; the bonus applies to *all* saving throws, including [death saving throws](https://bg3.wiki/wiki/Death_saving_throw).
+- The in-game tooltip specifies that the bonus to saving throws applies to Charisma, Wisdom, or Intelligence varieties, but this is not true; the bonus applies to *all* saving throws, including [death saving throws](../../core-rules/death-saving-throw.md).

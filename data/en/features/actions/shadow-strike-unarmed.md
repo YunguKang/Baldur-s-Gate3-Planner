@@ -27,9 +27,9 @@ properties:
 
 # Shadow Strike: Unarmed
 
-> This article is about the version of the action performed with an unarmed strike. For the version which uses a weapon, see [Shadow Strike](https://bg3.wiki/wiki/Shadow_Strike).
+> This article is about the version of the action performed with an unarmed strike. For the version which uses a weapon, see [Shadow Strike](shadow-strike.md).
 
-**Shadow Strike: Unarmed** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action. It lets a monk strike from the shadows with their fists dealing bonus [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+**Shadow Strike: Unarmed** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action. It lets a monk strike from the shadows with their fists dealing bonus [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Description
 
@@ -39,10 +39,10 @@ Must be Invisible or Sneaking.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 3 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 3~24 + modifiers**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 3d8 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + 3 [Ki Points](../other/ki-point.md)
+- **Damage: 3~24 + modifiers**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 3d8 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -57,14 +57,14 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 11: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)
 
 ## Notes
 
-- Despite being a melee attack, this attack is affected by [high ground rules](https://bg3.wiki/wiki/High_ground_rules) and receives a +2 bonus to the attack roll when attacking from high ground and suffers a -2 penalty when attacking from low ground.
+- Despite being a melee attack, this attack is affected by [high ground rules](../../core-rules/high-ground-rules.md) and receives a +2 bonus to the attack roll when attacking from high ground and suffers a -2 penalty when attacking from low ground.

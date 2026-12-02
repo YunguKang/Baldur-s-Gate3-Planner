@@ -16,7 +16,7 @@ uids:
 
 # Potent Spellcasting
 
-**Potent Spellcasting** is a [Light Domain](https://bg3.wiki/wiki/Light_Domain) and [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) Cleric passive feature that adds the Cleric's [Wisdom](https://bg3.wiki/wiki/Wisdom) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of Cleric [Cantrips](https://bg3.wiki/wiki/Cleric#Cleric_Spell_List).
+**Potent Spellcasting** is a [Light Domain](../../classes/subclasses/light-domain.md) and [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) Cleric passive feature that adds the Cleric's [Wisdom](../../core-rules/abilities/wisdom.md) [Modifier](../../core-rules/abilities.md) to the damage of Cleric [Cantrips](../../classes/cleric.md).
 
 ## Description
 
@@ -36,12 +36,12 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 8: [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) and [Light Domain](https://bg3.wiki/wiki/Light_Domain)
+- Class level 8: [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) and [Light Domain](../../classes/subclasses/light-domain.md)
 
 Used by creatures:
 
-- [Isobel](https://bg3.wiki/wiki/Isobel)
+- [Isobel](../../creatures/isobel.md)
 
 ## Notes
 
-- Applies only to the Cleric cantrips [Produce Flame](https://bg3.wiki/wiki/Produce_Flame), [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame), [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew), and [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead).
+- Applies only to the Cleric cantrips [Produce Flame](../../spells/level-0/produce-flame.md), [Sacred Flame](../../spells/level-0/sacred-flame.md), [Bursting Sinew](../../spells/level-0/bursting-sinew.md), and [Toll the Dead](../../spells/level-0/toll-the-dead.md).

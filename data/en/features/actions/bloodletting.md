@@ -27,21 +27,21 @@ properties:
 
 # Bloodletting
 
-**Bloodletting** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Artificial Leech (+1)](https://bg3.wiki/wiki/Artificial_Leech_(%2B1)) that deals additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and makes the target [bleed](https://bg3.wiki/wiki/Bleeding_(condition)). It cannot be used by player characters, even with the weapon equipped.
+**Bloodletting** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Artificial Leech (+1)](../../equipment/weapons/artificial-leech-plus-1.md) that deals additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage and makes the target [bleed](../../conditions/bleeding.md). It cannot be used by player characters, even with the weapon equipped.
 
 ## Description
 
-Pierce an enemy's flesh and possible make them [Bleed](https://bg3.wiki/wiki/Bleeding). Some [undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Construct) can't suffer bleeding.
+Pierce an enemy's flesh and possible make them [Bleed](../../conditions/bleeding.md). Some [undead](../../races/undead.md) and [constructs](../../creatures/construct.md) can't suffer bleeding.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Weapon](https://bg3.wiki/wiki/Weapon)+ 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Weapon](../../equipment/weapons/weapons.md)+ 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -55,15 +55,15 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by items:
 
-- [Artificial Leech (+1)](https://bg3.wiki/wiki/Artificial_Leech_(%2B1))
+- [Artificial Leech (+1)](../../equipment/weapons/artificial-leech-plus-1.md)

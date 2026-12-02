@@ -19,7 +19,7 @@ properties:
 
 # Meow
 
-**Meow** is a [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat) and [Find Familiar: Cat](https://bg3.wiki/wiki/Find_Familiar:_Cat) Action. Cats use this ability to distract enemies.
+**Meow** is a [Wild Shape: Cat](wild-shape-cat.md) and [Find Familiar: Cat](https://bg3.wiki/wiki/Find_Familiar:_Cat) Action. Cats use this ability to distract enemies.
 
 ## Description
 
@@ -27,7 +27,7 @@ Attract the attention of nearby creatures to draw them closer to you.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: AoE: 18 m (60 ft) Radius
 
 ## Technical details
@@ -42,7 +42,7 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Conjured Cat](https://bg3.wiki/wiki/Conjured_Cat) and [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat)
+Used by creatures: [Conjured Cat](https://bg3.wiki/wiki/Conjured_Cat) and [Wild Shape: Cat](wild-shape-cat.md)
 
 ## Notes
 

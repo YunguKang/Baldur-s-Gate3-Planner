@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When the wielder deals damage with a spell or cantrip, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+When the wielder deals damage with a spell or cantrip, they gain 2 [Lightning Charges](../../conditions/lightning-charges.md).
 
 ## Properties
 
@@ -43,20 +43,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Lightning Charges
 
-**[Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)**
+**[Lightning Charges](../../conditions/lightning-charges.md)**
 
 Duration: 2 turns
 
-- Lightning courses through you. You have +1 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and deal an additional 1 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-- If you gain 5 charges, they are consumed the next time you deal damage, and you deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- Lightning courses through you. You have +1 to [Attack Rolls](../../core-rules/attacks.md) and deal an additional 1 [Lightning](../../core-rules/damage-types/lightning.md) damage.
+- If you gain 5 charges, they are consumed the next time you deal damage, and you deal an additional 1d8 [Lightning](../../core-rules/damage-types/lightning.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 - You lose 1 charge per turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [The Spellsparkler](https://bg3.wiki/wiki/The_Spellsparkler)
+- [The Spellsparkler](../../equipment/weapons/the-spellsparkler.md)
 
 ## Notes
 
-- The Electric Veins feature applies *once* per attack, meaning multi-hit spells like [Magic Missile](https://bg3.wiki/wiki/Magic_Missile), [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray), and [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) will generate Lightning Charges for each hit. Spells which hit multiple targets at one time will not generate multiple charges.
+- The Electric Veins feature applies *once* per attack, meaning multi-hit spells like [Magic Missile](../../spells/level-1/magic-missile.md), [Scorching Ray](../../spells/level-2/scorching-ray.md), and [Eldritch Blast](../../spells/level-0/eldritch-blast.md) will generate Lightning Charges for each hit. Spells which hit multiple targets at one time will not generate multiple charges.

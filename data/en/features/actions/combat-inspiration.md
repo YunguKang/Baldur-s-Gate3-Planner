@@ -20,17 +20,17 @@ properties:
 
 # Combat Inspiration
 
-> This article is about the special Valour bard version of Bardic Inspiration. For the base version, see [Bardic Inspiration (class action)](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)). For the unrelated gameplay mechanic that allows rerolling failed skill checks, see [Inspiration](https://bg3.wiki/wiki/Inspiration).
+> This article is about the special Valour bard version of Bardic Inspiration. For the base version, see [Bardic Inspiration (class action)](bardic-inspiration-class-action.md). For the unrelated gameplay mechanic that allows rerolling failed skill checks, see [Inspiration](../../core-rules/inspiration.md).
 
-**Combat Inspiration** is a passive feature and class action available to [College of Valour](https://bg3.wiki/wiki/College_of_Valour) Bards. This ability is an enhanced version of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) that adds the ability to increase the target's armour class or damage.
+**Combat Inspiration** is a passive feature and class action available to [College of Valour](../../classes/subclasses/college-of-valour.md) Bards. This ability is an enhanced version of [Bardic Inspiration](bardic-inspiration-class-action.md) that adds the ability to increase the target's armour class or damage.
 
 ## Description
 
-Inspire an ally to add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), weapon damage, or [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Inspire an ally to add a +1d6 bonus to their next [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), [Saving Throw](../../core-rules/saving-throws.md), weapon damage, or [Armour Class](../../core-rules/armour-class.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Bardic Inspiration](../other/bardic-inspiration-resource.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -52,14 +52,14 @@ Spell flags
 
 **[Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](https://bg3.wiki/wiki/Armour_Class) for one attack
-- Bonus depends on the originating [Bard's](https://bg3.wiki/wiki/Bard) level
+- Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), or [Saving Throw](../../core-rules/saving-throws.md).
+- They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](../../core-rules/armour-class.md) for one attack
+- Bonus depends on the originating [Bard's](../../classes/bard.md) level
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [College of Valour](https://bg3.wiki/wiki/College_of_Valour)
+- Class level 3: [College of Valour](../../classes/subclasses/college-of-valour.md)

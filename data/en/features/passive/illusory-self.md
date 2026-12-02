@@ -19,13 +19,13 @@ uids:
 
 # Illusory Self
 
-**Illusory Self** is a level 10 [Illusion School](https://bg3.wiki/wiki/Illusion_School) wizard passive feature. It allows the character to interpose an illusory duplicate as a reaction when targeted by an attack, forcing the attacker to miss.
+**Illusory Self** is a level 10 [Illusion School](../../classes/subclasses/illusion-school.md) wizard passive feature. It allows the character to interpose an illusory duplicate as a reaction when targeted by an attack, forcing the attacker to miss.
 
 ## Description
 
 Interpose an illusory duplicate of yourself between you and an attacker's strike, making them miss their attack.
 
-You must [Short Rest](https://bg3.wiki/wiki/Short_Rest) to use this feature again.
+You must [Short Rest](../../core-rules/resting.md) to use this feature again.
 
 ## Technical details
 
@@ -41,10 +41,10 @@ Illusory Self (Reaction)
 
 Interpose an illusory duplicate of yourself between you and an attacker's strike, making them miss their attack.
 
-You must [Short Rest](https://bg3.wiki/wiki/Short_Rest) to use this feature again.
+You must [Short Rest](../../core-rules/resting.md) to use this feature again.
 
 - Targets: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_IllusorySelf`
 
@@ -52,8 +52,8 @@ You must [Short Rest](https://bg3.wiki/wiki/Short_Rest) to use this feature agai
 
 Classes:
 
-- Class level 10: [Illusion School](https://bg3.wiki/wiki/Illusion_School)
+- Class level 10: [Illusion School](../../classes/subclasses/illusion-school.md)
 
 ## Bugs
 
-- This reaction cannot be used while affected by [Starry Form](https://bg3.wiki/wiki/Starry_Form) or when [Disguised](https://bg3.wiki/wiki/Disguise_Self).
+- This reaction cannot be used while affected by [Starry Form](starry-form.md) or when [Disguised](../../spells/level-1/disguise-self.md).

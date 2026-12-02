@@ -19,17 +19,17 @@ properties:
 
 # Stillness of Mind
 
-> This article is about the action triggered by the passive feature. For the corresponding passive, see [Stillness of Mind (passive feature)](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature)).
+> This article is about the action triggered by the passive feature. For the corresponding passive, see [Stillness of Mind (passive feature)](../passive/stillness-of-mind-passive-feature.md).
 
-**Stillness of Mind** is a class action used by [Monks](https://bg3.wiki/wiki/Monk) which purges any [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) condition affecting the monk. It is automatically cast by the corresponding passive, [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature)).
+**Stillness of Mind** is a class action used by [Monks](../../classes/monk.md) which purges any [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md) condition affecting the monk. It is automatically cast by the corresponding passive, [Stillness of Mind](../passive/stillness-of-mind-passive-feature.md).
 
 ## Description
 
-Remove [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) conditions.
+Remove [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md) conditions.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -42,13 +42,13 @@ UID
 
 Classes:
 
-- Class level 7: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 7: [Monk](../../classes/monk.md)
 
 Granted by features:
 
-- [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))
+- [Stillness of Mind](../passive/stillness-of-mind-passive-feature.md)
 
 ## Notes
 
-- This action is automatically cast by the [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature)) passive feature at the cost of an [Action](https://bg3.wiki/wiki/Resources#Action). There is no way to disable this in the [reactions tab](https://bg3.wiki/wiki/Reactions#The_Reactions_tab) or to toggle off the passive.
-  - This counter-intuitively makes some [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) effects more dangerous for monks. Instead of just suffering from their relatively minor effects, a monk with Stillness of Mind will lose a full [Action](https://bg3.wiki/wiki/Resources#Action) instead.
+- This action is automatically cast by the [Stillness of Mind](../passive/stillness-of-mind-passive-feature.md) passive feature at the cost of an [Action](../../core-rules/resources.md). There is no way to disable this in the [reactions tab](../../core-rules/reactions.md) or to toggle off the passive.
+  - This counter-intuitively makes some [Charmed](../../conditions/technical/charmed-status-group.md) or [Frightened](../../conditions/technical/frightened-status-group.md) effects more dangerous for monks. Instead of just suffering from their relatively minor effects, a monk with Stillness of Mind will lose a full [Action](../../core-rules/resources.md) instead.

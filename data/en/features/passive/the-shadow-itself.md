@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Once per turn when you kill an enemy, shroud yourself in primeval darkness to become [Invisible](https://bg3.wiki/wiki/Invisible) for 2 turns.
+Once per turn when you kill an enemy, shroud yourself in primeval darkness to become [Invisible](../../conditions/invisible.md) for 2 turns.
 
 ## Properties
 
@@ -43,11 +43,11 @@ Stats functor context: `OnDamage`
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
 Duration: 2 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
@@ -55,18 +55,18 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 Granted by the equipment:
 
-- [The Deathstalker Mantle](https://bg3.wiki/wiki/The_Deathstalker_Mantle)
+- [The Deathstalker Mantle](../../equipment/cloaks/the-deathstalker-mantle.md)
 
 ## Notes
 
 - **The Shadow Itself** only triggers once per turn, and only does so if the character kills an enemy directly while in combat mode. Examples of kills that do not trigger this effect include, but are not limited to:
   - Indirect kills, such as attacking an incendiary barrel that then burns a nearby enemy to death.[*verify*]
   - Killing an opponent by sniper-shot with a bow, out of combat.
-  - A creature killed from the wearer's casting of [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers)
-- If a 'homing' weapon such as [Returning Pike](https://bg3.wiki/wiki/Returning_Pike) deals the killing blow to an enemy, then the weapon's return animation will cause the invisibility to end early.
-- If the Dark Urge is played as origin and either [Alfira](https://bg3.wiki/wiki/Alfira) or [Quil](https://bg3.wiki/wiki/Quil_Grootslang) are killed in camp by another (e.g., [Astarion](https://bg3.wiki/wiki/Astarion)) before finishing the Long Rest, conversation options in camp next morning proceed as if the player character killed them, and Sceleritas still meets with them upon their next Long rest, but does not reward the cape.
+  - A creature killed from the wearer's casting of [Cloud of Daggers](../../spells/level-2/cloud-of-daggers.md)
+- If a 'homing' weapon such as [Returning Pike](../../equipment/weapons/returning-pike.md) deals the killing blow to an enemy, then the weapon's return animation will cause the invisibility to end early.
+- If the Dark Urge is played as origin and either [Alfira](../../creatures/alfira.md) or [Quil](../../creatures/quil-grootslang.md) are killed in camp by another (e.g., [Astarion](../../creatures/astarion.md)) before finishing the Long Rest, conversation options in camp next morning proceed as if the player character killed them, and Sceleritas still meets with them upon their next Long rest, but does not reward the cape.
 
 ## Bugs
 
-- There is a bug involving this item with the [Illithid power](https://bg3.wiki/wiki/Illithid_powers) [Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak). If the equipping character has **The Shadow Itself** activated and kills a target, the effect does not activate (or immediately gets cancelled).
-- In [Honour Mode](https://bg3.wiki/wiki/Honour_Mode), killing a creature with damage from [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack) as a [reaction](https://bg3.wiki/wiki/Reactions) (regardless of whether it's prompted or automatic) does not trigger this item's invisibility effect. (When not in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode) or when using the [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack) class action from the hotbar, the effect correctly triggers.)
+- There is a bug involving this item with the [Illithid power](../illithid-powers/illithid-powers.md) [Cull the Weak](../illithid-powers/cull-the-weak.md). If the equipping character has **The Shadow Itself** activated and kills a target, the effect does not activate (or immediately gets cancelled).
+- In [Honour Mode](../../core-rules/difficulty.md), killing a creature with damage from [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) as a [reaction](../../core-rules/reactions.md) (regardless of whether it's prompted or automatic) does not trigger this item's invisibility effect. (When not in [Honour Mode](../../core-rules/difficulty.md) or when using the [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) class action from the hotbar, the effect correctly triggers.)

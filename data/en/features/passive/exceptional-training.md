@@ -17,11 +17,11 @@ uids:
 
 # Exceptional Training
 
-**Exceptional Training** is a [Beast Master](https://bg3.wiki/wiki/Beast_Master) Ranger passive feature that enhances your companion. They can now take several common actions as bonus actions.
+**Exceptional Training** is a [Beast Master](../../classes/subclasses/beast-master.md) Ranger passive feature that enhances your companion. They can now take several common actions as bonus actions.
 
 ## Description
 
-Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 7: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 7: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 
@@ -43,7 +43,7 @@ Used by creatures:
 
 ## Bugs
 
-- If a companion uses [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) first then that companion will *not* be able to use (the standard version of) [Dash](https://bg3.wiki/wiki/Dash) after. However, if a companion uses [Dash](https://bg3.wiki/wiki/Dash) first then they *will* be able to use [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) after. This is because companions use a version of Dash unique to NPCs (`Shout_Dash_NPC`) which is unusable when the creature is already affected by the [Dash](https://bg3.wiki/wiki/Dash_(condition)) condition.
+- If a companion uses [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) first then that companion will *not* be able to use (the standard version of) [Dash](../actions/dash.md) after. However, if a companion uses [Dash](../actions/dash.md) first then they *will* be able to use [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) after. This is because companions use a version of Dash unique to NPCs (`Shout_Dash_NPC`) which is unusable when the creature is already affected by the [Dash](https://bg3.wiki/wiki/Dash_(condition)) condition.
 
 ## Brief preview
 

@@ -25,19 +25,19 @@ properties:
 
 > This article is about the Wolf Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
 
-**Rage: Wolf Heart** is a bonus action available to [Wildheart](https://bg3.wiki/wiki/Wildheart) barbarians who have chosen [Wolf Heart](https://bg3.wiki/wiki/Wolf_Heart). It replaces normal [Rage](https://bg3.wiki/wiki/Rage) and allows these barbarians to use their wolf-like anger to aid their allies in combat.
+**Rage: Wolf Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Wolf Heart](../passive/wolf-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their wolf-like anger to aid their allies in combat.
 
 ## Description
 
 Enter a [Rage](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) so inciting it spurs on you allies.
 
-You can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl), and your allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against enemies within 2 m (7 ft) of you.
+You can use [Inciting Howl](inciting-howl.md), and your allies have [Advantage](../../core-rules/advantage.md) on melee [Attack Rolls](../../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
 Available only in combat.<br>Rage ends early if you don't attack an enemy or take damage each turn.<br>You can't cast or concentrate on spells while raging.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Rage Charge](../other/rage-charge.md)
 - **Details**
   - Range: Self
   - Duration: 10 turns
@@ -54,7 +54,7 @@ UID
 
 ## Grants:
 
-- [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl)
+- [Inciting Howl](inciting-howl.md)
 - [End Rage](https://bg3.wiki/wiki/End_Rage)
 
 ## Condition: Rage: Wolf Heart
@@ -63,10 +63,10 @@ UID
 
 Duration: 10 turns
 
-- Can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl) and allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against enemies within 2 m (7 ft).
+- Can use [Inciting Howl](inciting-howl.md) and allies have [Advantage](../../core-rules/advantage.md) on melee [Attack Rolls](../../core-rules/attacks.md) against enemies within 2 m (7 ft).
 - Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.
-- Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).
-- Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells).
+- Also has [resistance](../../core-rules/resistances.md) to [Physical](../../core-rules/damage.md) damage, and [Advantage](../../core-rules/advantage.md) on Strength [checks](../../core-rules/abilities.md) and [saving throws](../../core-rules/saving-throws.md).
+- Cannot cast or concentrate on [spells](../../spells/spells.md).
 
 ## Condition: Rage Impeded
 
@@ -74,19 +74,19 @@ Duration: 10 turns
 
 Duration: Permanent
 
-- Weighed down by [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour). Until the armour is removed, [Raging](https://bg3.wiki/wiki/Rage) won't grant extra damage, [resistance](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to physical damage, or [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Weighed down by [Heavy Armour](../../equipment/armour/armour.md). Until the armour is removed, [Raging](rage.md) won't grant extra damage, [resistance](../../core-rules/damage.md) to physical damage, or [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)
 
-Used by creatures: [Bedi](https://bg3.wiki/wiki/Bedi), [Lady Flux](https://bg3.wiki/wiki/Lady_Flux), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Tusgront](https://bg3.wiki/wiki/Tusgront), and [Vol](https://bg3.wiki/wiki/Vol)
+Used by creatures: [Bedi](../../creatures/bedi.md), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Tusgront](https://bg3.wiki/wiki/Tusgront), and [Vol](https://bg3.wiki/wiki/Vol)
 
 ## Notes
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) does not apply to the raging wolf heart barbarians themselves. Nonetheless, they can always use [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack).
+- [Advantage](../../core-rules/advantage.md) on melee [Attack Rolls](../../core-rules/attacks.md) does not apply to the raging wolf heart barbarians themselves. Nonetheless, they can always use [Reckless Attack](reckless-attack.md).
 
 ## Bugs
 

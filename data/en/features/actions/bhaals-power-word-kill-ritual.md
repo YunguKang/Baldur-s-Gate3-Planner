@@ -20,17 +20,17 @@ properties:
 
 # Bhaal's Power Word Kill Ritual
 
-> See also: [Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill)
+> See also: [Power Word Kill](../../spells/level-9/power-word-kill.md)
 
-**Bhaal's Power Word Kill Ritual** is a unique spell cast by [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) which casts [Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill) on a target after completing a multi-turn ritual. Upon completion, the target of the ritual dies instantly if below 101 [hit points](https://bg3.wiki/wiki/Hit_points).
+**Bhaal's Power Word Kill Ritual** is a unique spell cast by [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) which casts [Power Word Kill](../../spells/level-9/power-word-kill.md) on a target after completing a multi-turn ritual. Upon completion, the target of the ritual dies instantly if below 101 [hit points](../../core-rules/hit-points.md).
 
 ## Description
 
-Begin a ritual that will end in you casting [Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill) upon the next eligible target you see.
+Begin a ritual that will end in you casting [Power Word Kill](../../spells/level-9/power-word-kill.md) upon the next eligible target you see.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -54,7 +54,7 @@ Spell flags
 
 ## Condition: Ritual Chant: Bhaal's Power Word Kill
 
-**[Ritual Chant: Bhaal's Power Word Kill](https://bg3.wiki/wiki/Ritual_Chant:_Bhaal%27s_Power_Word_Kill)**
+**[Ritual Chant: Bhaal's Power Word Kill](https://bg3.wiki/wiki/Ritual_Chant:_Bhaal's_Power_Word_Kill)**
 
 Duration: 5 turns
 
@@ -70,12 +70,12 @@ Used by creatures: [Ghislev](https://bg3.wiki/wiki/Ghislev)
   - On Explorer, it will be complete after 7 rounds.
   - On Balanced, it will be complete after 6 rounds.
   - On Tactician and above, it will be complete after 5 rounds.
-- While this spell is not [concentration](https://bg3.wiki/wiki/Concentration), the ritual can be interrupted in a number of ways similar to concentration spells. For example, [Silencing](https://bg3.wiki/wiki/Silenced), [Stunning](https://bg3.wiki/wiki/Stunned), or knocking Ghislev [Prone](https://bg3.wiki/wiki/Prone) will all cancel the ritual. More generally, inflicting any condition from the following groups will also interrupt the ritual:
-  - [Incapacitated (status group)](https://bg3.wiki/wiki/Incapacitated_(status_group))
-  - [Unconscious (status group)](https://bg3.wiki/wiki/Unconscious_(status_group))
-  - [Frightened (status group)](https://bg3.wiki/wiki/Frightened_(status_group))
-  - [Fleeing (status group)](https://bg3.wiki/wiki/Fleeing_(status_group))
-  - [Petrified (status group)](https://bg3.wiki/wiki/Petrified_(status_group))
-  - [Stunned (status group)](https://bg3.wiki/wiki/Stunned_(status_group))
-  - [Prone (status group)](https://bg3.wiki/wiki/Prone_(status_group))
+- While this spell is not [concentration](../../core-rules/concentration.md), the ritual can be interrupted in a number of ways similar to concentration spells. For example, [Silencing](../../conditions/silenced.md), [Stunning](../../conditions/stunned.md), or knocking Ghislev [Prone](../../conditions/prone.md) will all cancel the ritual. More generally, inflicting any condition from the following groups will also interrupt the ritual:
+  - [Incapacitated (status group)](../../conditions/technical/incapacitated-status-group.md)
+  - [Unconscious (status group)](../../conditions/technical/unconscious-status-group.md)
+  - [Frightened (status group)](../../conditions/technical/frightened-status-group.md)
+  - [Fleeing (status group)](../../conditions/technical/fleeing-status-group.md)
+  - [Petrified (status group)](../../conditions/technical/petrified-status-group.md)
+  - [Stunned (status group)](../../conditions/technical/stunned-status-group.md)
+  - [Prone (status group)](../../conditions/technical/prone-status-group.md)
 - While performing the ritual, Ghislev is unable to perform any other action.

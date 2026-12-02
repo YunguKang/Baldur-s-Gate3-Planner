@@ -21,19 +21,19 @@ properties:
 
 # Channel Divinity: Cloak of Shadows
 
-> For the equivalent [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) Monk class action, see [Cloak of Shadows](https://bg3.wiki/wiki/Cloak_of_Shadows).
+> For the equivalent [Way of Shadow](../../classes/subclasses/way-of-shadow.md) Monk class action, see [Cloak of Shadows](cloak-of-shadows.md).
 
-**Channel Divinity: Cloak of Shadows** is a [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) Cleric class action that allows the user to enter the shadows and disappear from sight.
+**Channel Divinity: Cloak of Shadows** is a [Trickery Domain](../../classes/subclasses/trickery-domain.md) Cleric class action that allows the user to enter the shadows and disappear from sight.
 
 ## Description
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](https://bg3.wiki/wiki/Obscured).*[See: Bugs]*
+Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](../../core-rules/obscurity.md).*[See: Bugs]*
 
 Invisibility ends early if you attack, cast another spell, take an action, or take damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -52,7 +52,7 @@ Spell flags
 
 Duration: 2 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, takes an action, or takes damage.
 
@@ -60,8 +60,8 @@ Invisibility ends early if the invisible entity attacks, casts another spell, ta
 
 Classes:
 
-- Class level 6: [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain)
+- Class level 6: [Trickery Domain](../../classes/subclasses/trickery-domain.md)
 
 ## Bugs
 
-- This ability incorrectly uses the description from [Cloak of Shadows](https://bg3.wiki/wiki/Cloak_of_Shadows). It does not actually require the user to be obscured, and can be used in plain view of others, even in bright light.
+- This ability incorrectly uses the description from [Cloak of Shadows](cloak-of-shadows.md). It does not actually require the user to be obscured, and can be used in plain view of others, even in bright light.

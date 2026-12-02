@@ -26,17 +26,17 @@ properties:
 
 # Brutal Leap
 
-**Brutal Leap** is a class action available to [Minotaurs](https://bg3.wiki/wiki/Minotaur) that allows them to leap and damage foes.
+**Brutal Leap** is a class action available to [Minotaurs](../../creatures/minotaur.md) that allows them to leap and damage foes.
 
 ## Description
 
-Leap at a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target and possibly knock it [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 3 m (10 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 3 m (10 ft) [Movement Speed](../../core-rules/resources.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
   - AoE: 3 m (10 ft) Radius
   - Recharge: Per turn
@@ -59,29 +59,29 @@ Spell flags
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
 Granted by items:
 
-- [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots)
+- [Bonespike Boots](../../equipment/footwear/bonespike-boots.md)
 
-Used by creatures: [Minotaur](https://bg3.wiki/wiki/Minotaur)
+Used by creatures: [Minotaur](../../creatures/minotaur.md)
 
 ## Notes
 
 - The prone effect is applied to every enemy in a 3 m (10 ft) radius.
-- The base range is 9 m (30 ft) and does not scale with Strength like a normal [Jump](https://bg3.wiki/wiki/Jump). Other bonuses to jump range like [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) and [Athlete](https://bg3.wiki/wiki/Athlete) *do* increase Brutal Leap's range. In particular, the [Refined Vaulting](https://bg3.wiki/wiki/Refined_Vaulting) passive also granted by the Bonespike Boots increases the range to 10.5 m (35 ft). The ingame tooltip does not use decimals so it will state 11 metres instead of the actual 10.5 that the wearer receives.
+- The base range is 9 m (30 ft) and does not scale with Strength like a normal [Jump](jump.md). Other bonuses to jump range like [Enhance Leap](../../spells/level-1/enhance-leap.md) and [Athlete](../../feats/feats.md) *do* increase Brutal Leap's range. In particular, the [Refined Vaulting](../passive/refined-vaulting.md) passive also granted by the Bonespike Boots increases the range to 10.5 m (35 ft). The ingame tooltip does not use decimals so it will state 11 metres instead of the actual 10.5 that the wearer receives.
 - Rage is persisted by using this ability, whether targets fail the save or not.
 - Sanctuary is maintained while using this ability, whether targets fail the save or not.

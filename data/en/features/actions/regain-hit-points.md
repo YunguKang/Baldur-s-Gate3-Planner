@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-Fully restore [hit points](https://bg3.wiki/wiki/Hit_points) and spell slots outside of combat.
+Fully restore [hit points](../../core-rules/hit-points.md) and spell slots outside of combat.
 
 ## Technical details
 

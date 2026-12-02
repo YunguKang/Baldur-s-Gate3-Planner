@@ -28,7 +28,7 @@ Evade attacks; enemies receive [Disadvantage](../../core-rules/advantage.md) on 
 
 ## Properties
 
-- **Cost**: [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+- **Cost**: [Superiority Die](../other/superiority-die.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -53,12 +53,12 @@ Classes:
 
 Granted by features:
 
-- [Evasive Footwork](https://bg3.wiki/wiki/Evasive_Footwork_(passive_feature))
+- [Evasive Footwork](../passive/evasive-footwork-passive-feature.md)
 
 ## Notes
 
 - The tabletop version is quite different, instead granting a bonus to [AC](../../core-rules/armour-class.md) equal to the roll of a Superiority Dice for as long as the user keeps moving.
-- The disadvantage on melee attacks against the user is instead more similar to the Dodge action (not implemented in the game) which grants disadvantage on all attack rolls against the user and grants advantage to the user's [Dexterity](../../core-rules/abilities/dexterity.md) [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- The disadvantage on melee attacks against the user is instead more similar to the Dodge action (not implemented in the game) which grants disadvantage on all attack rolls against the user and grants advantage to the user's [Dexterity](../../core-rules/abilities/dexterity.md) [saving throws](../../core-rules/saving-throws.md).
 - Prior to patch 8, this ability only worked on melee *weapon* attacks, instead of all melee attacks.
 
 ## Bugs

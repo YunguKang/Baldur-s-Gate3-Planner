@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Charmed](https://bg3.wiki/wiki/Charmed).
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Charmed](../../conditions/charmed.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Mind-Shielding](https://bg3.wiki/wiki/Ring_of_Mind-Shielding)
+- [Ring of Mind-Shielding](../../equipment/rings/ring-of-mind-shielding.md)

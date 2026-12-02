@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-The wearer's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is unimpeded by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+The wearer's [Movement Speed](../../core-rules/resources.md) is unimpeded by [Difficult Terrain](../../conditions/difficult-terrain.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 Granted by the equipment:
 
-- [Boots of Genial Striding](https://bg3.wiki/wiki/Boots_of_Genial_Striding)
+- [Boots of Genial Striding](../../equipment/footwear/boots-of-genial-striding.md)
 
 ## Notes
 
-- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), [Lava](https://bg3.wiki/wiki/Lava), [Mud](https://bg3.wiki/wiki/Mud), [Plant Growth](https://bg3.wiki/wiki/Plant_Growth), [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines), and [Web](https://bg3.wiki/wiki/Web_(surface)).
+- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](../../conditions/difficult-terrain.md), [Lava](https://bg3.wiki/wiki/Lava), [Mud](https://bg3.wiki/wiki/Mud), [Plant Growth](../../spells/level-3/plant-growth.md), [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines), and [Web](../../core-rules/surfaces/web-surface.md).
 
 ## Bugs
 

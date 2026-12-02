@@ -19,17 +19,17 @@ properties:
 
 # Wild Shape: Air Myrmidon
 
-**Wild Shape: Air Myrmidon** is a [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids.
+**Wild Shape: Air Myrmidon** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) Druids.
 
 ## Description
 
 Take the shape of an Air Myrmidon.
 
-Your air myrmidon shape has a starting health of 90 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels. It can cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)), [Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail), and [Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex).
+Your air myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)), [Electrified Flail](electrified-flail.md), and [Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 2 [Wild Shape Charges](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 2 [Wild Shape Charges](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -52,15 +52,15 @@ Spell flags
 
 ## Condition: Wild Shape: Air Myrmidon
 
-**[Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon_(condition))**
+**[Wild Shape: Air Myrmidon](../../conditions/wild-shape-air-myrmidon-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into an Air Myrmidon
 
 ### Creature: Air Myrmidon
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **14** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **14** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 117 |
 | Armour Class | Armour Class | 18 |
@@ -68,29 +68,29 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail) (Action)**: Clout a foe with your lightning-suffused flail and [Stun](https://bg3.wiki/wiki/Stunned_(Condition)) them.
+- **[Electrified Flail](electrified-flail.md) (Action)**: Clout a foe with your lightning-suffused flail and [Stun](../../conditions/stunned.md) them.
 
 - **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)) (Action)**: Manipulate the currents of the air to make yourself undetectable. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)) (Action)**: Manipulate the currents of the air to make yourself undetectable. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex) (Action)**: Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn and [Silences](https://bg3.wiki/wiki/Silenced_(Condition)) creatures.
+- **[Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex) (Action)**: Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../../conditions/silenced.md) creatures.
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 10: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 
-- This shape consumes 2 Wild Shape charges, and comes equipped with a [Flail of the Vortex](https://bg3.wiki/wiki/Flail_of_the_Vortex) that adds +1d8 [Lightning](https://bg3.wiki/wiki/Lightning) to every attack.
-- There is no reason to use the normal main hand attack over [Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail) which does additional damage and has a chance to [Stun](https://bg3.wiki/wiki/Stunned) targets.
+- This shape consumes 2 Wild Shape charges, and comes equipped with a [Flail of the Vortex](../../equipment/weapons/flail-of-the-vortex.md) that adds +1d8 [Lightning](../../core-rules/damage-types/lightning.md) to every attack.
+- There is no reason to use the normal main hand attack over [Electrified Flail](electrified-flail.md) which does additional damage and has a chance to [Stun](../../conditions/stunned.md) targets.

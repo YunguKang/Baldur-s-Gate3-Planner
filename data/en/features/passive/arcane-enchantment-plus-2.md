@@ -16,13 +16,13 @@ uids:
 
 # Arcane Enchantment (+2)
 
-> Not to be confused with [Arcane Enchantment (+1)](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))
+> Not to be confused with [Arcane Enchantment (+1)](arcane-enchantment-plus-1.md)
 
 **Arcane Enchantment** is a passive feature that boosts a caster's spellcasting ability.
 
 ## Description
 
-You gain a +2 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+You gain a +2 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Hood of the Weave](https://bg3.wiki/wiki/Hood_of_the_Weave)
+- [Hood of the Weave](../../equipment/headwear/hood-of-the-weave.md)

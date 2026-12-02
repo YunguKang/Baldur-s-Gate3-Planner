@@ -16,11 +16,11 @@ uids:
 
 # Rally (passive feature)
 
-**Rally** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants a class action of the same name.
+**Rally** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants a class action of the same name.
 
 ## Description
 
-Expend a superiority die to grant an ally 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points), bolstering their resolve.
+Expend a superiority die to grant an ally 8 [temporary hit points](../../core-rules/hit-points.md), bolstering their resolve.
 
 ## Technical details
 
@@ -36,6 +36,6 @@ UID
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

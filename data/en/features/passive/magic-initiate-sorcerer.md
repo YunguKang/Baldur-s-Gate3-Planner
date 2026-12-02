@@ -16,13 +16,13 @@ uids:
 
 # Magic Initiate: Sorcerer
 
-**Magic Initiate: Sorcerer** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants you cantrips and a spell from the [Sorcerer](https://bg3.wiki/wiki/Sorcerer) class.
+**Magic Initiate: Sorcerer** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants you cantrips and a spell from the [Sorcerer](../../classes/sorcerer.md) class.
 
 ## Description
 
-You have learnt 2 [cantrips](https://bg3.wiki/wiki/Cantrip) and a Level 1 spell from the [Sorcerer spell list](https://bg3.wiki/wiki/List_of_Sorcerer_spells).
+You have learnt 2 [cantrips](../../spells/lists/list-of-cantrips.md) and a Level 1 spell from the [Sorcerer spell list](../../spells/lists/list-of-sorcerer-spells.md).
 
-You can cast the Level 1 spell once per [long rest](https://bg3.wiki/wiki/Long_rest). Your [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) for all 3 spells is [Charisma](https://bg3.wiki/wiki/Charisma).
+You can cast the Level 1 spell once per [long rest](../../core-rules/resting.md). Your [spellcasting modifier](../../spells/spells.md) for all 3 spells is [Charisma](../../core-rules/abilities/charisma.md).
 
 ## Technical details
 
@@ -38,4 +38,4 @@ Granted by the feats: [Magic Initiate: Sorcerer (feat)](https://bg3.wiki/wiki/Ma
 
 ## Bugs
 
-- If the [Shield](https://bg3.wiki/wiki/Shield_(spell)) spell is provided by the [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer_(feat)) feat (which grants this passive), then it uses spell slots like an ordinary spell without a once-per-long-rest restriction. This means that it cannot be used at all by a character with no spell slots.
+- If the [Shield](../../spells/level-1/shield-spell.md) spell is provided by the [Magic Initiate: Sorcerer](https://bg3.wiki/wiki/Magic_Initiate:_Sorcerer_(feat)) feat (which grants this passive), then it uses spell slots like an ordinary spell without a once-per-long-rest restriction. This means that it cannot be used at all by a character with no spell slots.

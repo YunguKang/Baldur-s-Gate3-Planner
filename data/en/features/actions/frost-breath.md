@@ -27,7 +27,7 @@ properties:
 
 # Frost Breath
 
-**Frost Breath** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) racial [breath weapon](https://bg3.wiki/wiki/Breath_weapon). This action allows them to breathe a cone of damaging cold energy in a target direction.
+**Frost Breath** is a [dragonborn](../../races/dragonborn.md) racial [breath weapon](../../unsorted/breath-weapon.md). This action allows them to breathe a cone of damaging cold energy in a target direction.
 
 ## Description
 
@@ -35,18 +35,18 @@ Spew forth a cone of ice.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12**: 2d6 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12**: 2d6 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 8 + [Constitution](https://bg3.wiki/wiki/Constitution) Modifier + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus)) (On Save: Target still takes half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 8 + [Constitution](../../core-rules/abilities/constitution.md) Modifier + [proficiency bonus](../../core-rules/proficiency.md)) (On Save: Target still takes half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
-- At [character level](https://bg3.wiki/wiki/Character_level) 6, the damage increases to 3d6 [Cold](https://bg3.wiki/wiki/Cold).
-- At character level 11, the damage increases to 4d6 [Cold](https://bg3.wiki/wiki/Cold).
+- At [character level](../../core-rules/character-level.md) 6, the damage increases to 3d6 [Cold](../../core-rules/damage-types/cold.md).
+- At character level 11, the damage increases to 4d6 [Cold](../../core-rules/damage-types/cold.md).
 
 ## Technical details
 
@@ -68,4 +68,4 @@ Races:
 
 ## Notes
 
-- Breath weapons use [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) calculated using [Constitution](https://bg3.wiki/wiki/Constitution). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](https://bg3.wiki/wiki/List_of_sources_that_affect_Spell_Save_DC).
+- Breath weapons use [spell save DC](../../core-rules/dice-rolls.md) calculated using [Constitution](../../core-rules/abilities/constitution.md). This means that, despite the unusual casting ability, breath weapons still benefit from [anything that improves spell save DC](../../lists/list-of-sources-that-affect-spell-save-dc.md).

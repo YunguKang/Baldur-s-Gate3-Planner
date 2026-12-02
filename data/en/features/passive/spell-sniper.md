@@ -15,11 +15,11 @@ uids:
 
 # Spell Sniper
 
-**Spell Sniper** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It increases the chance of a critical hit when attacking with a spell.
+**Spell Sniper** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It increases the chance of a critical hit when attacking with a spell.
 
 ## Description
 
-The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+The number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking with a [Spell](../../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Technical details
 
@@ -31,13 +31,13 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Spell Sniper (feat)](https://bg3.wiki/wiki/Spell_Sniper_(feat))
+Granted by the feats: [Spell Sniper (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Ellice](https://bg3.wiki/wiki/Ellice), [Elminster](https://bg3.wiki/wiki/Elminster), [Ghislev](https://bg3.wiki/wiki/Ghislev), [Grice](https://bg3.wiki/wiki/Grice), [Grimlark](https://bg3.wiki/wiki/Grimlark), [Hivune](https://bg3.wiki/wiki/Hivune), [Horriss](https://bg3.wiki/wiki/Horriss), [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
+- [Ellice](https://bg3.wiki/wiki/Ellice), [Elminster](../../creatures/elminster.md), [Ghislev](https://bg3.wiki/wiki/Ghislev), [Grice](https://bg3.wiki/wiki/Grice), [Grimlark](https://bg3.wiki/wiki/Grimlark), [Hivune](https://bg3.wiki/wiki/Hivune), [Horriss](https://bg3.wiki/wiki/Horriss), [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
 
 ## Notes
 
 - The critical hit roll bonus applies to *all* spells with a spell attack roll.
-  - Spells like [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) which make weapon attack rolls do not benefit.
+  - Spells like [Booming Blade](../../spells/level-0/booming-blade.md) and [Searing Smite](../../spells/level-1/searing-smite.md) which make weapon attack rolls do not benefit.

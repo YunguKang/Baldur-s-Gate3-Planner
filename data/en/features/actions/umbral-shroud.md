@@ -19,7 +19,7 @@ properties:
 
 # Umbral Shroud
 
-**Umbral Shroud** is a [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) ranger class action that lets you become Invisible so long as you are enshrouded in shadows.
+**Umbral Shroud** is a [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) ranger class action that lets you become Invisible so long as you are enshrouded in shadows.
 
 ## Description
 
@@ -29,8 +29,8 @@ Area must be Lightly or Heavily Obscured<br>Invisibility ends early if you attac
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Details**: Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Details**: Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -48,7 +48,7 @@ Spell flags
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, takes an action, or takes damage.
 
@@ -56,4 +56,4 @@ Invisibility ends early if the invisible entity attacks, casts another spell, ta
 
 Classes:
 
-- Class level 3: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 3: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)

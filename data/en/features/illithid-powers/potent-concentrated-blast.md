@@ -26,9 +26,9 @@ properties:
 
 # Potent Concentrated Blast
 
-> This article is about the improved full-illithid power. For the basic version, see [Concentrated Blast](https://bg3.wiki/wiki/Concentrated_Blast).
+> This article is about the improved full-illithid power. For the basic version, see [Concentrated Blast](concentrated-blast.md).
 
-**Potent Concentrated Blast** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) available to [The Emperor](https://bg3.wiki/wiki/The_Emperor) and [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid) during the final battle. This ability deals 9d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage to an enemy. If the target is [concentrating](https://bg3.wiki/wiki/Concentration) on a spell, the caster is healed for an amount equal to the damage dealt. Unlike the [basic version](https://bg3.wiki/wiki/Concentrated_Blast) of this power, this action does not require the caster to be concentrating, nor does it break the caster's concentration.
+**Potent Concentrated Blast** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) available to [The Emperor](../../creatures/the-emperor.md) and [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid) during the final battle. This ability deals 9d6 [Psychic](../../core-rules/damage-types/psychic.md) damage to an enemy. If the target is [concentrating](../../core-rules/concentration.md) on a spell, the caster is healed for an amount equal to the damage dealt. Unlike the [basic version](concentrated-blast.md) of this power, this action does not require the caster to be concentrating, nor does it break the caster's concentration.
 
 ## Description
 
@@ -36,9 +36,9 @@ Blast a creature with sapping psychic energy. If the target was concentrating on
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 9~54**: 9d6 [Psychic](https://bg3.wiki/wiki/Psychic)
-- **Healing: 9~54**: 9d6 [Healing](https://bg3.wiki/wiki/Healing) (If target is [concentrating](https://bg3.wiki/wiki/Concentration))
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 9~54**: 9d6 [Psychic](../../core-rules/damage-types/psychic.md)
+- **Healing: 9~54**: 9d6 [Healing](../../core-rules/healing.md) (If target is [concentrating](../../core-rules/concentration.md))
 - **Details**
   - Range: 9 m (30 ft)
   - Recharge: Per turn
@@ -55,7 +55,7 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), Wildsha
 
 ## How to learn
 
-Used by creatures: [The Emperor](https://bg3.wiki/wiki/The_Emperor) and [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid)
+Used by creatures: [The Emperor](../../creatures/the-emperor.md) and [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid)
 
 ## Notes
 

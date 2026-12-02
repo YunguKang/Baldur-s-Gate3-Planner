@@ -19,13 +19,13 @@ properties:
 
 # Lesser Infernal Retribution
 
-> See also: [Infernal Retribution](https://bg3.wiki/wiki/Infernal_Retribution)
+> See also: [Infernal Retribution](infernal-retribution.md)
 
 **Lesser Infernal Retribution** is a passive feature that retaliates against enemies with a bit of fire.
 
 ## Description
 
-When you are hit by a foe within 2 m (7 ft), it might take 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+When you are hit by a foe within 2 m (7 ft), it might take 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
@@ -47,12 +47,12 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Flawed Helldusk Armour](https://bg3.wiki/wiki/Flawed_Helldusk_Armour)
+- [Flawed Helldusk Armour](../../equipment/armour/flawed-helldusk-armour.md)
 
 ## Notes
 
-- **Lesser Infernal Retribution** requires a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in order to deal damage.
-- This does not trigger [Heat](https://bg3.wiki/wiki/Heat) while wearing [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves) or having [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska%27s_Flame).
+- **Lesser Infernal Retribution** requires a [DC](../../core-rules/dice-rolls.md) 13 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) in order to deal damage.
+- This does not trigger [Heat](../../conditions/heat.md) while wearing [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves) or having [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska's_Flame).
 
 ## Bugs
 

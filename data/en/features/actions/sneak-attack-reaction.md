@@ -18,29 +18,29 @@ uids:
 
 > This article is about the reaction to trigger Sneak Attack. For the critical hit version, see [Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Sneak_Attack_(Critical_Hit)).
 
-**Sneak Attack** is a [rogue](https://bg3.wiki/wiki/Rogue) reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with melee weapons.
+**Sneak Attack** is a [rogue](../../classes/rogue.md) reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with melee weapons.
 
-The weapon must have the [finesse](https://bg3.wiki/wiki/Finesse) property, but can still utilise Strength if it is higher than Dexterity.
+The weapon must have the [finesse](../../equipment/weapon-properties/finesse.md) property, but can still utilise Strength if it is higher than Dexterity.
 
 ## Description
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against.
 
-You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened) by adjacent allies provided you aren't attacking with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also Sneak Attack targets [Threatened](../../conditions/threatened.md) by adjacent allies provided you aren't attacking with [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
-Damage: 1~61d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+Damage: 1~61d6 [Weapon](../../equipment/weapons/weapons.md)
 
 ## At higher levels
 
-For every 2 [rogue](https://bg3.wiki/wiki/Rogue) levels above 1, your Sneak Attack deals an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage, up to 6d6 at level 11:
+For every 2 [rogue](../../classes/rogue.md) levels above 1, your Sneak Attack deals an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage, up to 6d6 at level 11:
 
-- 2d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 3
-- 3d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 5
-- 4d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 7
-- 5d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 9
-- 6d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 11
+- 2d6 [Weapon](../../equipment/weapons/weapons.md) at level 3
+- 3d6 [Weapon](../../equipment/weapons/weapons.md) at level 5
+- 4d6 [Weapon](../../equipment/weapons/weapons.md) at level 7
+- 5d6 [Weapon](../../equipment/weapons/weapons.md) at level 9
+- 6d6 [Weapon](../../equipment/weapons/weapons.md) at level 11
 
 ## Technical details
 
@@ -64,9 +64,9 @@ Stack
 
 Other ways to learn:
 
-- Gained by learning [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)).
+- Gained by learning [Sneak Attack (Melee)](sneak-attack-melee.md).
 
 ## Notes
 
-- See [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) for additional information.
-- Sneak Attack (reaction) is explicitly coded to include throwing attacks (via [Throw](https://bg3.wiki/wiki/Throw), [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw), and similar actions). The damage type will be the same as the equipped ranged weapon in the main hand (usually [Piercing](https://bg3.wiki/wiki/Piercing)). Sneak attack from Throw does not trigger if there is no ranged weapon equipped.
+- See [Sneak Attack (Melee)](sneak-attack-melee.md) for additional information.
+- Sneak Attack (reaction) is explicitly coded to include throwing attacks (via [Throw](throw.md), [Enraged Throw](enraged-throw.md), and similar actions). The damage type will be the same as the equipped ranged weapon in the main hand (usually [Piercing](../../core-rules/damage-types/piercing.md)). Sneak attack from Throw does not trigger if there is no ranged weapon equipped.

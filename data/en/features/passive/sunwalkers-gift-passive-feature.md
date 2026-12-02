@@ -35,8 +35,8 @@ Stats functor context: `OnEquip`
 
 Granted by the equipment:
 
-- [Sunwalker's Gift](https://bg3.wiki/wiki/Sunwalker%27s_Gift)
+- [Sunwalker's Gift](../../equipment/rings/sunwalkers-gift.md)
 
 ## Bugs
 
-- Sunwalker's Gift does not provide the cone of light that is otherwise granted by the Darkvision effect from a different source, such as the [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell)) spell, the [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision), or the [Darkvision](https://bg3.wiki/wiki/Darkvision) racial passive.
+- Sunwalker's Gift does not provide the cone of light that is otherwise granted by the Darkvision effect from a different source, such as the [Darkvision](../../spells/level-2/darkvision-spell.md) spell, the [Elixir of Darkvision](../../items/consumables/elixir-of-darkvision.md), or the [Darkvision](darkvision.md) racial passive.

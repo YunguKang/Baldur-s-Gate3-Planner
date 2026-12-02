@@ -23,7 +23,7 @@ properties:
 
 # Starry Form: Chalice
 
-**Starry Form: Chalice** is a bonus action available to [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druids. It lets them enter a [Starry Form](https://bg3.wiki/wiki/Starry_Form) where they gain a free healing action that recharges every time they cast a healing spell.
+**Starry Form: Chalice** is a bonus action available to [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druids. It lets them enter a [Starry Form](../passive/starry-form.md) where they gain a free healing action that recharges every time they cast a healing spell.
 
 ## Description
 
@@ -31,15 +31,15 @@ A constellation of a life-giving chalice appears on you. Whenever you cast a hea
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 - **Details**
   - Range: Self
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
-- At level 2, Chalice Healing heals 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing).
-- At level 10 with [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations), Chalice Healing heals 2d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing).
+- At level 2, Chalice Healing heals 1d8 + [Spellcasting modifier](../../spells/spells.md) [Healing](../../core-rules/healing.md).
+- At level 10 with [Twinkling Constellations](../passive/twinkling-constellations.md), Chalice Healing heals 2d8 + [Spellcasting modifier](../../spells/spells.md) [Healing](../../core-rules/healing.md).
 
 ## Technical details
 
@@ -55,7 +55,7 @@ Spell flags
 
 **[Starry Form: Chalice](https://bg3.wiki/wiki/Starry_Form:_Chalice_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - In Starry Form. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing).
 
@@ -63,27 +63,27 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
-This spell is a variation of:<br>[Starry Form](https://bg3.wiki/wiki/Starry_Form)
+This spell is a variation of:<br>[Starry Form](../passive/starry-form.md)
 
 ## Notes
 
-- This action is listed in the [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) container ability along with the normal wild shape forms.
+- This action is listed in the [Wild Shape](wild-shape.md) container ability along with the normal wild shape forms.
 - The criteria for refreshing [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing) are somewhat restrictive. The following spells work:
-  - [Healing Word](https://bg3.wiki/wiki/Healing_Word)
-  - [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word)
-  - [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds)
-  - [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds)
-  - [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) (including its free recasts)
-  - [Prayer of Healing](https://bg3.wiki/wiki/Prayer_of_Healing)
-  - [Heal](https://bg3.wiki/wiki/Heal)
+  - [Healing Word](../../spells/level-1/healing-word.md)
+  - [Mass Healing Word](../../spells/level-3/mass-healing-word.md)
+  - [Cure Wounds](../../spells/level-1/cure-wounds.md)
+  - [Mass Cure Wounds](../../spells/level-5/mass-cure-wounds.md)
+  - [Vampiric Touch](../../spells/level-3/vampiric-touch.md) (including its free recasts)
+  - [Prayer of Healing](../../spells/level-2/prayer-of-healing.md)
+  - [Heal](../../spells/level-6/heal.md)
 - Chalice Healing does not refresh when casting any other spell or any other healing action. These include:
-  - [Goodberry](https://bg3.wiki/wiki/Goodberry)
-  - [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality) or [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality)
-  - [Aid](https://bg3.wiki/wiki/Aid)
-  - The versions of [Healing Word](https://bg3.wiki/wiki/Healing_Word) and [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) granted by [Amulet of Restoration](https://bg3.wiki/wiki/Amulet_of_Restoration)
-  - [Selûne's Dream](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Dream) from [Amulet of Selûne's Chosen](https://bg3.wiki/wiki/Amulet_of_Sel%C3%BBne%27s_Chosen)
-  - Any spell that grants [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) instead of healing
-  - Any non-spell actions which heal such as [Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands) or [Transfuse Health](https://bg3.wiki/wiki/Transfuse_Health)
-  - Healing with a non-healing spell through an effect like [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes) or [Circlet of Mental Anguish](https://bg3.wiki/wiki/Circlet_of_Mental_Anguish)
+  - [Goodberry](../../spells/level-1/goodberry.md)
+  - [Warden of Vitality](../../spells/level-3/warden-of-vitality.md) or [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality)
+  - [Aid](../../spells/level-2/aid.md)
+  - The versions of [Healing Word](../../spells/level-1/healing-word.md) and [Mass Healing Word](../../spells/level-3/mass-healing-word.md) granted by [Amulet of Restoration](../../equipment/amulets/amulet-of-restoration.md)
+  - [Selûne's Dream](../../spells/level-0/selunes-dream.md) from [Amulet of Selûne's Chosen](../../equipment/amulets/amulet-of-selunes-chosen.md)
+  - Any spell that grants [temporary hit points](../../core-rules/hit-points.md) instead of healing
+  - Any non-spell actions which heal such as [Lay on Hands](lay-on-hands.md) or [Transfuse Health](../illithid-powers/transfuse-health.md)
+  - Healing with a non-healing spell through an effect like [Perilous Stakes](../illithid-powers/perilous-stakes.md) or [Circlet of Mental Anguish](../../equipment/headwear/circlet-of-mental-anguish.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Each strike fills the target with a chilling dread that prevents it from regaining [hit points](https://bg3.wiki/wiki/Hit_Points). Undead creatures also get [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Each strike fills the target with a chilling dread that prevents it from regaining [hit points](../../core-rules/hit-points.md). Undead creatures also get [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -36,13 +36,13 @@ Stats functor context: `OnDamage`
 
 Duration: 2 turns
 
-- Can not regain [hit points](https://bg3.wiki/wiki/Hit_points).
-- Cannot help [Downed](https://bg3.wiki/wiki/Downed) characters.
-- If Undead, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Can not regain [hit points](../../core-rules/hit-points.md).
+- Cannot help [Downed](../../conditions/downed.md) characters.
+- If Undead, has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Doom Axe](https://bg3.wiki/wiki/Doom_Axe) *(legacy)*
-- [Doom Hammer](https://bg3.wiki/wiki/Doom_Hammer)
+- [Doom Axe](../../equipment/weapons/doom-axe.md) *(legacy)*
+- [Doom Hammer](../../equipment/weapons/doom-hammer.md)

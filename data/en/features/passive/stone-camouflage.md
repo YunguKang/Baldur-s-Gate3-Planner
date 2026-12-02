@@ -16,11 +16,11 @@ uids:
 
 # Stone Camouflage
 
-**Stone Camouflage** is a passive feature available to [Deep Gnome](https://bg3.wiki/wiki/Gnome#Deep_Gnome) characters that grants them Advantage on Stealth checks.
+**Stone Camouflage** is a passive feature available to [Deep Gnome](../../races/gnome.md) characters that grants them Advantage on Stealth checks.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+You have [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome)
+- Character level 1: [Deep Gnome](../../races/gnome.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
@@ -44,4 +44,4 @@ Used by creatures:
 
 ## Brief preview
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+You have [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.

@@ -18,11 +18,11 @@ properties:
 
 # Sharpshooter: All In
 
-**Sharpshooter: All In** is a toggleable [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter) feat. It grants great damage at the cost of accuracy with ranged weapon attacks.
+**Sharpshooter: All In** is a toggleable [passive feature](../../core-rules/passive-feature.md) granted by the [Sharpshooter](../../feats/feats.md) feat. It grants great damage at the cost of accuracy with ranged weapon attacks.
 
 ## Description
 
-Ranged weapon attacks with weapons you are [proficient](https://bg3.wiki/wiki/Proficiency) with have a -5 penalty to their [attack roll](https://bg3.wiki/wiki/Attack_roll), but deal an additional 10 damage.
+Ranged weapon attacks with weapons you are [proficient](../../core-rules/proficiency.md) with have a -5 penalty to their [attack roll](../../core-rules/attacks.md), but deal an additional 10 damage.
 
 ## Properties
 
@@ -40,7 +40,7 @@ Property flags: Highlighted, IsToggled, ToggledDefaultAddToHotbar, ToggledDefaul
 
 ## How to learn
 
-Granted by the feats: [Sharpshooter](https://bg3.wiki/wiki/Sharpshooter)
+Granted by the feats: [Sharpshooter](../../feats/feats.md)
 
 Used by creatures:
 
@@ -48,5 +48,5 @@ Used by creatures:
 
 ## Notes
 
-- In [Tactician](https://bg3.wiki/wiki/Tactician) Difficulty and lower, the additional damage is added to every damage instance caused by the attack. Bow attacks with multiple damage instances, such as elemental [arrows](https://bg3.wiki/wiki/Arrows), therefore can gain upwards of 20 damage from the feat.
+- In [Tactician](../../core-rules/difficulty.md) Difficulty and lower, the additional damage is added to every damage instance caused by the attack. Bow attacks with multiple damage instances, such as elemental [arrows](../../items/consumables/arrows.md), therefore can gain upwards of 20 damage from the feat.
   - In [Honor](https://bg3.wiki/wiki/Honor) Mode, this is disabled.

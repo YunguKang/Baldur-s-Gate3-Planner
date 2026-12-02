@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Undead creatures struck by this weapon are possibly [Turned](https://bg3.wiki/wiki/Turned).
+Undead creatures struck by this weapon are possibly [Turned](../../conditions/turned.md).
 
 ## Technical details
 
@@ -32,20 +32,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Turned
 
-**[Turned](https://bg3.wiki/wiki/Turned)**
+**[Turned](../../conditions/turned.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
 - A turned creature must spend its turns trying to move as far away from the creature which turned it as possible.
 - It cannot willingly move to a space within 9 m (30 ft) of that creature.
-- It also cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- For its [Actions](https://bg3.wiki/wiki/Action), it can use only the [Dash](https://bg3.wiki/wiki/Dash) action or try to escape from an effect that prevents it from moving.
+- It also cannot take [Reactions](../../core-rules/resources.md).
+- For its [Actions](../../core-rules/resources.md), it can use only the [Dash](../actions/dash.md) action or try to escape from an effect that prevents it from moving.
 - **The condition ends upon taking damage.**
 
 ## How to learn
 
 Granted by the weapons:
 
-- [The Sacred Star](https://bg3.wiki/wiki/The_Sacred_Star)
+- [The Sacred Star](../../equipment/weapons/the-sacred-star.md)

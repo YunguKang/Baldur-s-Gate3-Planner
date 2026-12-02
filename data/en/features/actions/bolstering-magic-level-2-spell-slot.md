@@ -22,18 +22,18 @@ properties:
 
 # Bolstering Magic: Level 2 Spell Slot
 
-**Bolstering Magic: Level 2 Spell Slot** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) class action. This ability recovers a level 2 [spell slot](https://bg3.wiki/wiki/Spell_slot) for you or an ally, once per long rest.
+**Bolstering Magic: Level 2 Spell Slot** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) class action. This ability recovers a level 2 [spell slot](../../spells/spells.md) for you or an ally, once per long rest.
 
 ## Description
 
-You or an ally recover a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+You or an ally recover a [Level 2 Spell Slot](../../spells/spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -49,7 +49,7 @@ Spell flags
 
 Classes:
 
-- Class level 6: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 6: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Notes
 

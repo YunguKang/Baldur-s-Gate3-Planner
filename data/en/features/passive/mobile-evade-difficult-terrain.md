@@ -16,13 +16,13 @@ uids:
 
 # Mobile: Evade Difficult Terrain
 
-> See also: [Mobile](https://bg3.wiki/wiki/Mobile) and [Mobile: Evade Opportunity Attack](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)
+> See also: [Mobile](mobile.md) and [Mobile: Evade Opportunity Attack](mobile-evade-opportunity-attack.md)
 
-**Mobile: Evade Difficult Terrain** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Mobile](https://bg3.wiki/wiki/Mobile_(feat)) feat. It allows a character to ignore [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) after [Dashing](https://bg3.wiki/wiki/Dash).
+**Mobile: Evade Difficult Terrain** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Mobile](../../feats/feats.md) feat. It allows a character to ignore [Difficult Terrain](../../conditions/difficult-terrain.md) after [Dashing](../actions/dash.md).
 
 ## Description
 
-When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) doesn't slow you down.
+When you [Dash](../actions/dash.md), [Difficult Terrain](../../conditions/difficult-terrain.md) doesn't slow you down.
 
 ## Technical details
 
@@ -34,15 +34,15 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Mobile (feat)](https://bg3.wiki/wiki/Mobile_(feat))
+Granted by the feats: [Mobile (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Dadger](https://bg3.wiki/wiki/Dadger), [Dextor](https://bg3.wiki/wiki/Dextor), [Erus](https://bg3.wiki/wiki/Erus), [Faona](https://bg3.wiki/wiki/Faona), [Gald](https://bg3.wiki/wiki/Gald), [Galleass](https://bg3.wiki/wiki/Galleass), [Gurira](https://bg3.wiki/wiki/Gurira), [Heen](https://bg3.wiki/wiki/Heen), [Helenia](https://bg3.wiki/wiki/Helenia), [Jacko](https://bg3.wiki/wiki/Jacko), [Loretta](https://bg3.wiki/wiki/Loretta), [Moke](https://bg3.wiki/wiki/Moke), [Morra](https://bg3.wiki/wiki/Morra), [Smathers](https://bg3.wiki/wiki/Smathers), [Thamberg](https://bg3.wiki/wiki/Thamberg), [The Warden](https://bg3.wiki/wiki/The_Warden), [Theoda](https://bg3.wiki/wiki/Theoda), [Triava](https://bg3.wiki/wiki/Triava), [Yonni](https://bg3.wiki/wiki/Yonni)
+- [Dadger](https://bg3.wiki/wiki/Dadger), [Dextor](https://bg3.wiki/wiki/Dextor), [Erus](https://bg3.wiki/wiki/Erus), [Faona](https://bg3.wiki/wiki/Faona), [Gald](https://bg3.wiki/wiki/Gald), [Galleass](https://bg3.wiki/wiki/Galleass), [Gurira](https://bg3.wiki/wiki/Gurira), [Heen](https://bg3.wiki/wiki/Heen), [Helenia](https://bg3.wiki/wiki/Helenia), [Jacko](https://bg3.wiki/wiki/Jacko), [Loretta](https://bg3.wiki/wiki/Loretta), [Moke](https://bg3.wiki/wiki/Moke), [Morra](https://bg3.wiki/wiki/Morra), [Smathers](https://bg3.wiki/wiki/Smathers), [Thamberg](https://bg3.wiki/wiki/Thamberg), [The Warden](../../creatures/the-warden.md), [Theoda](https://bg3.wiki/wiki/Theoda), [Triava](https://bg3.wiki/wiki/Triava), [Yonni](https://bg3.wiki/wiki/Yonni)
 
 ## Bugs
 
 - Mobile: Evade Difficult Terrain does not prevent movement speed reduction from all Difficult Terrain types, only:
-  - [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)
+  - [Difficult Terrain](../../conditions/difficult-terrain.md)
   - [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)
-  - [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)
+  - [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)

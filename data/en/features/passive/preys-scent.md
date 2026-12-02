@@ -16,13 +16,13 @@ uids:
 
 # Prey's Scent
 
-> This article is about the Beastmaster passive feature. For the Swarmkeeper version, see [Prey's Scent (Swarmkeeper)](https://bg3.wiki/wiki/Prey%27s_Scent_(Swarmkeeper)).
+> This article is about the Beastmaster passive feature. For the Swarmkeeper version, see [Prey's Scent (Swarmkeeper)](preys-scent-swarmkeeper.md).
 
-**Prey's Scent** is a passive feature only found on [Beast Master](https://bg3.wiki/wiki/Beast_Master) Hunter's [Summon Companion](https://bg3.wiki/wiki/Summon_Companion).
+**Prey's Scent** is a passive feature only found on [Beast Master](../../classes/subclasses/beast-master.md) Hunter's [Summon Companion](../actions/rangers-companion.md).
 
 ## Description
 
-You deal an additional 1d6 [Physical](https://bg3.wiki/wiki/Physical) damage to creatures marked by your Ranger's [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
+You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
 ## Technical details
 
@@ -38,12 +38,12 @@ Stats functor context: `OnAttack`
 
 Classes:
 
-- Class level 3: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 3: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 
-- [Aranea](https://bg3.wiki/wiki/Aranea), [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Aranea Major](https://bg3.wiki/wiki/Aranea_Major), [Corvus](https://bg3.wiki/wiki/Corvus), [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Corvus Major](https://bg3.wiki/wiki/Corvus_Major), [Dire Raven](https://bg3.wiki/wiki/Dire_Raven), [Lupus](https://bg3.wiki/wiki/Lupus), [Lupus Major](https://bg3.wiki/wiki/Lupus_Major), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider), [Sharran Wolf](https://bg3.wiki/wiki/Sharran_Wolf), [Sharran Wolf (Viconia)](https://bg3.wiki/wiki/Sharran_Wolf_(Viconia)), [Ursa](https://bg3.wiki/wiki/Ursa), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Ursa Major](https://bg3.wiki/wiki/Ursa_Major), [Verres](https://bg3.wiki/wiki/Verres), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus), [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+- [Aranea](https://bg3.wiki/wiki/Aranea), [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata), [Aranea Major](https://bg3.wiki/wiki/Aranea_Major), [Corvus](https://bg3.wiki/wiki/Corvus), [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer), [Corvus Major](https://bg3.wiki/wiki/Corvus_Major), [Dire Raven](../../creatures/dire-raven.md), [Lupus](https://bg3.wiki/wiki/Lupus), [Lupus Major](https://bg3.wiki/wiki/Lupus_Major), [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus), [Sharran Spider](https://bg3.wiki/wiki/Sharran_Spider), [Sharran Wolf](https://bg3.wiki/wiki/Sharran_Wolf), [Sharran Wolf (Viconia)](https://bg3.wiki/wiki/Sharran_Wolf_(Viconia)), [Ursa](https://bg3.wiki/wiki/Ursa), [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens), [Ursa Major](https://bg3.wiki/wiki/Ursa_Major), [Verres](https://bg3.wiki/wiki/Verres), [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus), [Verres Major](https://bg3.wiki/wiki/Verres_Major)
 
 ## Brief preview
 
-You deal an additional 1d6 damage to targets [marked](https://bg3.wiki/wiki/Hunter%27s_Mark) by your ranger.
+You deal an additional 1d6 damage to targets [marked](../../spells/level-1/hunters-mark.md) by your ranger.

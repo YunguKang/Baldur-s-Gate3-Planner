@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Hitting an enemy with this weapon heals the wielder for 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) - but they can go [Mad](https://bg3.wiki/wiki/Madness) if they don't continue hitting an enemy each turn.
+Hitting an enemy with this weapon heals the wielder for 1d6 [Hit Points](../../core-rules/hit-points.md) - but they can go [Mad](../../conditions/madness.md) if they don't continue hitting an enemy each turn.
 
 Healing through this item doesn't trigger other passives that react to healing.
 
@@ -35,38 +35,38 @@ Stats functor context: `OnDamage`
 
 ## Condition: Yeenoghu's Blessing
 
-**[Yeenoghu's Blessing](https://bg3.wiki/wiki/Yeenoghu%27s_Blessing)**
+**[Yeenoghu's Blessing](https://bg3.wiki/wiki/Yeenoghu's_Blessing)**
 
 Duration: 1 turn
 
 - Indulged its lust for violence.
-- [Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu%27s_Gift_(Passive_Feature)) won't turn the affected creature [Mad](https://bg3.wiki/wiki/Madness).
+- [Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu's_Gift_(Passive_Feature)) won't turn the affected creature [Mad](../../conditions/madness.md).
 
 ## Condition: Yeenoghu's Gift
 
-**[Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu%27s_Gift_(condition))**
+**[Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu's_Gift_(condition))**
 
 Duration: 6 turns
 
 - Famished for slaughter.
-- Affected entity can go [Mad](https://bg3.wiki/wiki/Madness) for 2 turns if it doesn't deal damage to an enemy by the end of its turn.
+- Affected entity can go [Mad](../../conditions/madness.md) for 2 turns if it doesn't deal damage to an enemy by the end of its turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Shattered Flail](https://bg3.wiki/wiki/Shattered_Flail)
+- [Shattered Flail](../../equipment/weapons/shattered-flail.md)
 
 ## Notes
 
-- After hitting a creature with the [Shattered Flail](https://bg3.wiki/wiki/Shattered_Flail), the wielder gains **Yeenoghu's Gift** for 6 turns. For the duration, they must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 10 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the end of any turn on which they do not hit an enemy with a melee weapon attack using the Shattered Flail, or go **Mad** for 1 turn.
-  - The [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) rolls made by the wielder of this weapon do not appear in the combat log, but they are in fact being rolled at the end of each turn where the wielder *does not damage an enemy with a melee weapon attack using the Shattered Flail*.
+- After hitting a creature with the [Shattered Flail](../../equipment/weapons/shattered-flail.md), the wielder gains **Yeenoghu's Gift** for 6 turns. For the duration, they must succeed a [DC](../../core-rules/dice-rolls.md) 10 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) at the end of any turn on which they do not hit an enemy with a melee weapon attack using the Shattered Flail, or go **Mad** for 1 turn.
+  - The [Saving Throw](../../core-rules/saving-throws.md) rolls made by the wielder of this weapon do not appear in the combat log, but they are in fact being rolled at the end of each turn where the wielder *does not damage an enemy with a melee weapon attack using the Shattered Flail*.
   - The duration of **Yeenoghu's Gift** is not refreshed by hitting enemies again; it only lasts the base 6 turns, after which it can be re-applied.
-- While **Mad**, the wielder is uncontrollably hostile to all nearby creatures, including allies, and uses any and all tools at their disposal to inflict harm. This could include using powerful [Ammunition](https://bg3.wiki/wiki/Ammunition) or [Consumables](https://bg3.wiki/wiki/Consumables) from their inventory, casting high level [Spells](https://bg3.wiki/wiki/Spell), or [shoving](https://bg3.wiki/wiki/Shove) allies to their deaths.
-- Although the combat log states "Tav healed self...", this healing does *not* trigger other items which activate on the character's healing such as [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort), [The Whispering Promise](https://bg3.wiki/wiki/The_Whispering_Promise) or [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother%27s_Revenge).
-- The wielder is healed upon *each instance of damage*. This means that in the case of attacks which deal multiple damage types, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (as well as other [Smite](https://bg3.wiki/wiki/Smite) spells), or in the case of attacks which damage multiple targets, such as [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee)), the wielder is healed multiple times.
+- While **Mad**, the wielder is uncontrollably hostile to all nearby creatures, including allies, and uses any and all tools at their disposal to inflict harm. This could include using powerful [Ammunition](https://bg3.wiki/wiki/Ammunition) or [Consumables](../../items/consumables/consumables.md) from their inventory, casting high level [Spells](../../spells/spells.md), or [shoving](../actions/shove.md) allies to their deaths.
+- Although the combat log states "Tav healed self...", this healing does *not* trigger other items which activate on the character's healing such as [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) or [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md).
+- The wielder is healed upon *each instance of damage*. This means that in the case of attacks which deal multiple damage types, such as [Booming Blade](../../spells/level-0/booming-blade.md) and [Divine Smite](../actions/divine-smite.md) (as well as other [Smite](../../spells/other/smite.md) spells), or in the case of attacks which damage multiple targets, such as [Slashing Flourish (Melee)](../actions/slashing-flourish-melee.md), the wielder is healed multiple times.
 - Throwing the Shattered Flail does not trigger healing, grant Yeenoghu's Gift, nor grant Yeenoghu's Blessing.
 
 ## Bugs
 
-- In order to obtain Yeenoghu's Gift, it is necessary to deal damage to an enemy with a melee weapon attack using the [Shattered Flail](https://bg3.wiki/wiki/Shattered_Flail). Despite this, the descriptions of both the Shattered Flail and Yeenoghu's Gift state that it is only necessary to hit or deal damage to an enemy (respectively).
+- In order to obtain Yeenoghu's Gift, it is necessary to deal damage to an enemy with a melee weapon attack using the [Shattered Flail](../../equipment/weapons/shattered-flail.md). Despite this, the descriptions of both the Shattered Flail and Yeenoghu's Gift state that it is only necessary to hit or deal damage to an enemy (respectively).

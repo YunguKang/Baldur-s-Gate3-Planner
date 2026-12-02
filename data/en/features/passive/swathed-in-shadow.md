@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While [obscured](https://bg3.wiki/wiki/Obscured) by shadow, the wearer gains +1 to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) when attacked.*[See: Bugs]*
+While [obscured](../../core-rules/obscurity.md) by shadow, the wearer gains +1 to [Saving Throws](../../core-rules/saving-throws.md) when attacked.*[See: Bugs]*
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Dark Justiciar Helm](https://bg3.wiki/wiki/Dark_Justiciar_Helm)
+- [Dark Justiciar Helm](../../equipment/headwear/dark-justiciar-helm.md)
 
 ## Bugs
 

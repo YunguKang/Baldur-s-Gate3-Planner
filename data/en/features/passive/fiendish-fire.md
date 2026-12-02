@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Once per turn, a creature hit by this weapon will possibly be afflicted with [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)).
+Once per turn, a creature hit by this weapon will possibly be afflicted with [Faerie Fire](../../conditions/faerie-fire-condition.md).
 
 ## Properties
 
@@ -43,19 +43,19 @@ Stats functor context: `OnDamage`
 
 ## Condition: Faerie Fire
 
-**[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition))**
+**[Faerie Fire](../../conditions/faerie-fire-condition.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Shedding dim light. Incoming attacks have [Advantage](https://bg3.wiki/wiki/Advantage). Cannot be [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Shedding dim light. Incoming attacks have [Advantage](../../core-rules/advantage.md). Cannot be [Invisible](../../core-rules/conditions.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Hellrider Longbow](https://bg3.wiki/wiki/Hellrider_Longbow)
+- [Hellrider Longbow](../../equipment/weapons/hellrider-longbow.md)
 
 ## Notes
 

@@ -16,13 +16,13 @@ uids:
 
 # Aspect of the Beast: Chimpanzee
 
-**Aspect of the Beast: Chimpanzee** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with the nimble agility of a chimpanzee.
+**Aspect of the Beast: Chimpanzee** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with the nimble agility of a chimpanzee.
 
 ## Description
 
 The Aspect of the Chimpanzee grants you a nimble mischievousness.
 
-You gain [Resistance](https://bg3.wiki/wiki/Resistance) to [falling damage](https://bg3.wiki/wiki/Falling_damage), and throwing [camp supplies](https://bg3.wiki/wiki/Camp_supplies) [Blinds](https://bg3.wiki/wiki/Blinded) targets.
+You gain [Resistance](../../core-rules/resistances.md) to [falling damage](../../core-rules/falling-damage.md), and throwing [camp supplies](../../items/consumables/camp-supplies.md) [Blinds](../../conditions/blinded.md) targets.
 
 ## Technical details
 
@@ -36,22 +36,22 @@ Stats functor context: `OnAttack`
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)
 
 ## Notes
 
-- The spell save DC for the [Blinded](https://bg3.wiki/wiki/Blinded) effect is: 8 + [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) + [Dexterity modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers)
+- The spell save DC for the [Blinded](../../conditions/blinded.md) effect is: 8 + [Proficiency bonus](../../core-rules/proficiency.md) + [Dexterity modifier](../../core-rules/abilities.md)
   - Prior to Patch 5, targets had no saving throw to avoid being Blinded.

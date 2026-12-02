@@ -26,9 +26,9 @@ properties:
 
 # Shadow Strike
 
-> This article is about the version of the action which uses a weapon. For the version performed with an unarmed strike, see [Shadow Strike: Unarmed](https://bg3.wiki/wiki/Shadow_Strike:_Unarmed).
+> This article is about the version of the action which uses a weapon. For the version performed with an unarmed strike, see [Shadow Strike: Unarmed](shadow-strike-unarmed.md).
 
-**Shadow Strike** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk weapon action. It lets a monk strike from the shadows with their weapon dealing bonus [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+**Shadow Strike** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk weapon action. It lets a monk strike from the shadows with their weapon dealing bonus [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Description
 
@@ -38,10 +38,10 @@ Must be Invisible or Sneaking.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 3 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 3~24**: Normal weapon damage+ 3d8 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + 3 [Ki Points](../other/ki-point.md)
+- **Damage: 3~24**: Normal weapon damage+ 3d8 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -56,14 +56,14 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 11: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)
 
 ## Notes
 
-- Despite being a melee attack, this attack is affected by [high ground rules](https://bg3.wiki/wiki/High_ground_rules) and receives a +2 bonus to the attack roll when attacking from high ground and suffers a -2 penalty when attacking from low ground.
+- Despite being a melee attack, this attack is affected by [high ground rules](../../core-rules/high-ground-rules.md) and receives a +2 bonus to the attack roll when attacking from high ground and suffers a -2 penalty when attacking from low ground.

@@ -19,11 +19,11 @@ uids:
 
 # Elemental Affinity: Resistance
 
-**Elemental Affinity: Resistance** is a [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) Sorcerer passive feature/reaction that grants you [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to the element matching your Draconic Bloodline
+**Elemental Affinity: Resistance** is a [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) Sorcerer passive feature/reaction that grants you [Resistance](../../core-rules/damage.md) to the element matching your Draconic Bloodline
 
 ## Description
 
-When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to that damage type.
+When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](../../core-rules/sorcery-point.md) to gain [Resistance](../../core-rules/damage.md) to that damage type.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Elemental Affinity: Resistance (Sorcery Point)
 
-When you cast a spell that deals damage matching your draconic ancestry, you can spend 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Resistance](https://bg3.wiki/wiki/Resistance) to that damage type.
+When you cast a spell that deals damage matching your draconic ancestry, you can spend 1 [Sorcery Point](../../core-rules/sorcery-point.md) to gain [Resistance](../../core-rules/resistances.md) to that damage type.
 
 - Targets: Self
 - Ask
@@ -47,52 +47,52 @@ When you cast a spell that deals damage matching your draconic ancestry, you can
 
 **[Elemental Affinity: Acid Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Acid_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- You are [Resistant](../../core-rules/damage.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Condition: Elemental Affinity: Cold Resistance
 
 **[Elemental Affinity: Cold Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Cold_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- You are [Resistant](../../core-rules/damage.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Condition: Elemental Affinity: Fire Resistance
 
 **[Elemental Affinity: Fire Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Fire_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- You are [Resistant](../../core-rules/damage.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Condition: Elemental Affinity: Lightning Resistance
 
 **[Elemental Affinity: Lightning Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Lightning_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- You are [Resistant](../../core-rules/damage.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 ## Condition: Elemental Affinity: Poison Resistance
 
 **[Elemental Affinity: Poison Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Poison_Resistance)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- You are [Resistant](../../core-rules/damage.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+- Class level 6: [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md)
 
 Used by creatures:
 
-- [Klaus](https://bg3.wiki/wiki/Klaus)
+- [Klaus](../../creatures/klaus.md)
 
 ## Bugs
 
-- The code does not specifically check that a damaging spell is cast, only that an action flagged with the appropriate elemental type is used. This causes the reaction to trigger on many more actions than would otherwise be expected. Additionally, the code does not check that the caster is lacking the resistance before prompting the reaction, potentially wasting a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- The code does not specifically check that a damaging spell is cast, only that an action flagged with the appropriate elemental type is used. This causes the reaction to trigger on many more actions than would otherwise be expected. Additionally, the code does not check that the caster is lacking the resistance before prompting the reaction, potentially wasting a [Sorcery Point](../../core-rules/sorcery-point.md).

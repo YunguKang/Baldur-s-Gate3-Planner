@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You can't be [Stunned](https://bg3.wiki/wiki/Stunned).
+You can't be [Stunned](../../conditions/stunned.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 Granted by the equipment:
 
-- [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran)
+- [Helm of Balduran](../../equipment/headwear/helm-of-balduran.md)
 
 ## Bugs
 
-- Stun Immunity does *not* protect against [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (as cast by the Bhaal cultists) or [Stunner Vent](https://bg3.wiki/wiki/Stunner_Vent) but does protect against [Mind Blast](https://bg3.wiki/wiki/Mind_Blast), [Stunning Strike (Melee)](https://bg3.wiki/wiki/Stunning_Strike_(Melee)), and [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)).
+- Stun Immunity does *not* protect against [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (as cast by the Bhaal cultists) or [Stunner Vent](https://bg3.wiki/wiki/Stunner_Vent) but does protect against [Mind Blast](../illithid-powers/mind-blast.md), [Stunning Strike (Melee)](../actions/stunning-strike-melee.md), and [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md).

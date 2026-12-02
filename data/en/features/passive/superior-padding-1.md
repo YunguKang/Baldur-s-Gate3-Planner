@@ -16,13 +16,13 @@ uids:
 
 # Superior Padding (-1)
 
-> Not to be confused with [Superior Padding (-2)](https://bg3.wiki/wiki/Superior_Padding_(-2))
+> Not to be confused with [Superior Padding (-2)](superior-padding-2.md)
 
 **Superior Padding** is a passive feature that lets the owner take less bludgeoning damage.
 
 ## Description
 
-You take 1 less [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+You take 1 less [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 Granted by the equipment:
 
-- [Padded Armour +1](https://bg3.wiki/wiki/Padded_Armour_%2B1)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
-- [Studded Leather Armour +2](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B2)
+- [Padded Armour +1](../../equipment/armour/padded-armour-plus-1.md)
+- [Studded Leather Armour +1](../../equipment/armour/studded-leather-armour-plus-1.md)
+- [Studded Leather Armour +2](../../equipment/armour/studded-leather-armour-plus-2.md)
 
 Used by creatures:
 
-- [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz), [Inquisitor of the Absolute](https://bg3.wiki/wiki/Inquisitor_of_the_Absolute), [Ironhand Grenadier](https://bg3.wiki/wiki/Ironhand_Grenadier), [Lady Durinbold's Attendant](https://bg3.wiki/wiki/Lady_Durinbold%27s_Attendant), [Lord Portyr's Bodyguard](https://bg3.wiki/wiki/Lord_Portyr%27s_Bodyguard), [Oliver Quarlic](https://bg3.wiki/wiki/Oliver_Quarlic), [Orin](https://bg3.wiki/wiki/Orin), [Quenora Grisly](https://bg3.wiki/wiki/Quenora_Grisly)
+- [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz), [Inquisitor of the Absolute](https://bg3.wiki/wiki/Inquisitor_of_the_Absolute), [Ironhand Grenadier](https://bg3.wiki/wiki/Ironhand_Grenadier), [Lady Durinbold's Attendant](https://bg3.wiki/wiki/Lady_Durinbold's_Attendant), [Lord Portyr's Bodyguard](https://bg3.wiki/wiki/Lord_Portyr's_Bodyguard), [Oliver Quarlic](https://bg3.wiki/wiki/Oliver_Quarlic), [Orin](../../creatures/orin.md), [Quenora Grisly](https://bg3.wiki/wiki/Quenora_Grisly)
 
 ## Brief preview
 

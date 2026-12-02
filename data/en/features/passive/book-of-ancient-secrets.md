@@ -16,13 +16,13 @@ uids:
 
 # Book of Ancient Secrets
 
-**Book of Ancient Secrets** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You can inscribe magical rituals in your Book of Shadows.
+**Book of Ancient Secrets** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You can inscribe magical rituals in your Book of Shadows.
 
 ## Description
 
-You can inscribe magical rituals in your Book of Shadows. Gain [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness), [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb), and [Silence](https://bg3.wiki/wiki/Silence) spells.
+You can inscribe magical rituals in your Book of Shadows. Gain [Ray of Sickness](../../spells/level-1/ray-of-sickness.md), [Chromatic Orb](../../spells/level-1/chromatic-orb.md), and [Silence](../../spells/level-2/silence.md) spells.
 
-You can cast them once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) and they don't expend spell slots
+You can cast them once per [Long Rest](../../core-rules/resting.md) and they don't expend spell slots
 
 ## Technical details
 
@@ -34,15 +34,15 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
-- [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-- [Silence](https://bg3.wiki/wiki/Silence)
+- [Chromatic Orb](../../spells/level-1/chromatic-orb.md)
+- [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
+- [Silence](../../spells/level-2/silence.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 7: [Warlock](../../classes/warlock.md)
 
 ## Notes
 

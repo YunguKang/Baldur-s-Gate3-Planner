@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer gains a +1 bonus to [spell save DC](https://bg3.wiki/wiki/Spell_Save_DC) while [Threatened](https://bg3.wiki/wiki/Threatened).
+The wearer gains a +1 bonus to [spell save DC](../../core-rules/dice-rolls.md) while [Threatened](../../conditions/threatened.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnCreate`, `OnStatusApplied`, `OnStatusRemoved`
 
 **[Browbeaten](https://bg3.wiki/wiki/Browbeaten_(condition))**
 
-- Affected entity has a +1 bonus to spell save [DC](https://bg3.wiki/wiki/Difficulty_Class) while threatened.
+- Affected entity has a +1 bonus to spell save [DC](../../core-rules/dice-rolls.md) while threatened.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Browbeaten Circlet](https://bg3.wiki/wiki/Browbeaten_Circlet)
+- [Browbeaten Circlet](../../equipment/headwear/browbeaten-circlet.md)

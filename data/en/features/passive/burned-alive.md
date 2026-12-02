@@ -16,11 +16,11 @@ uids:
 
 # Burned Alive
 
-**Burned Alive** is a passive feature that deals additional magical [Weapon](https://bg3.wiki/wiki/Weapon) damage to targets that are Burning.
+**Burned Alive** is a passive feature that deals additional magical [Weapon](../../equipment/weapons/weapons.md) damage to targets that are Burning.
 
 ## Description
 
-Deals an additional 1d4 [Weapon](https://bg3.wiki/wiki/Weapon) damage to [Burning](https://bg3.wiki/wiki/Burning) targets.
+Deals an additional 1d4 [Weapon](../../equipment/weapons/weapons.md) damage to [Burning](../../conditions/burning.md) targets.
 
 ## Technical details
 
@@ -34,5 +34,5 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Dragon's Grasp](https://bg3.wiki/wiki/Dragon%27s_Grasp)
-- [Firestoker](https://bg3.wiki/wiki/Firestoker)
+- [Dragon's Grasp](../../equipment/weapons/dragons-grasp.md)
+- [Firestoker](../../equipment/weapons/firestoker.md)

@@ -16,13 +16,13 @@ uids:
 
 # Elven Chain (passive feature)
 
-> For the medium armour, see [Elven Chain](https://bg3.wiki/wiki/Elven_Chain).
+> For the medium armour, see [Elven Chain](../../equipment/armour/elven-chain.md).
 
 **Elven Chain** is a passive feature that lets anyone wear this armour.
 
 ## Description
 
-You are considered [Proficient](https://bg3.wiki/wiki/Proficient) with this armour while wearing it.
+You are considered [Proficient](../../core-rules/proficiency.md) with this armour while wearing it.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the equipment:
 
-- [Elven Chain](https://bg3.wiki/wiki/Elven_Chain)
+- [Elven Chain](../../equipment/armour/elven-chain.md)

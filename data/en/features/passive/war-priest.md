@@ -19,19 +19,19 @@ properties:
 
 # War Priest
 
-**War Priest** is a [War Domain](https://bg3.wiki/wiki/War_Domain) [Cleric](https://bg3.wiki/wiki/Cleric) passive feature which allows the cleric to make a limited number of bonus action attacks using War Priest Charges that recharge after a long rest.
+**War Priest** is a [War Domain](../../classes/subclasses/war-domain.md) [Cleric](../../classes/cleric.md) passive feature which allows the cleric to make a limited number of bonus action attacks using War Priest Charges that recharge after a long rest.
 
 ## Description
 
-When you make an unarmed or weapon attack, you can spend a [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge) to make an additional attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+When you make an unarmed or weapon attack, you can spend a [War Priest Charge](../other/war-priest-charge.md) to make an additional attack as a [Bonus Action](../../core-rules/resources.md).
 
 ## Properties
 
-- **Details**: Cost: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge)
+- **Details**: Cost: [Bonus Action](../../core-rules/resources.md) + [War Priest Charge](../other/war-priest-charge.md)
 
 ## At higher levels
 
-A War Domain Cleric begins with three [War Priest Charges](https://bg3.wiki/wiki/War_Priest_Charge) per long rest. This increases to:
+A War Domain Cleric begins with three [War Priest Charges](../other/war-priest-charge.md) per long rest. This increases to:
 
 - Four charges at Cleric Level 5
 - Five charges at Cleric Level 8
@@ -51,14 +51,14 @@ Stats functor context: `OnCast`, `OnStatusApplied`, `OnStatusRemoved`
 
 Classes:
 
-- Class level 1: [War Domain](https://bg3.wiki/wiki/War_Domain)
+- Class level 1: [War Domain](../../classes/subclasses/war-domain.md)
 
 Used by creatures:
 
-- [Adrielle](https://bg3.wiki/wiki/Adrielle)
+- [Adrielle](../../creatures/adrielle.md)
 
 ## Notes
 
-- This feature triggers in the same way as [Extra Attack](https://bg3.wiki/wiki/Extra_Attack): after making an attack, a cleric's attack actions are highlighted; there is no toggle or prompt for confirmation.
-- [War Priest Charges](https://bg3.wiki/wiki/War_Priest_Charge) are always used before a second action, if a bonus action is available. For example, if a character with War Priest Charges uses [Action Surge](https://bg3.wiki/wiki/Action_Surge), then the character first uses the attack(s) of their first action, then uses a bonus action and consumes a War Priest Charge, and then finally makes the attack(s) provided by their second action.
-- This feature has been changed slightly from the version in D&D 5e, where a cleric instead had an amount of charges equal to their [Wisdom](https://bg3.wiki/wiki/Wisdom) modifier, with a minimum of 1 (and therefore usually had 3 to 5 charges).
+- This feature triggers in the same way as [Extra Attack](extra-attack.md): after making an attack, a cleric's attack actions are highlighted; there is no toggle or prompt for confirmation.
+- [War Priest Charges](../other/war-priest-charge.md) are always used before a second action, if a bonus action is available. For example, if a character with War Priest Charges uses [Action Surge](../actions/action-surge.md), then the character first uses the attack(s) of their first action, then uses a bonus action and consumes a War Priest Charge, and then finally makes the attack(s) provided by their second action.
+- This feature has been changed slightly from the version in D&D 5e, where a cleric instead had an amount of charges equal to their [Wisdom](../../core-rules/abilities/wisdom.md) modifier, with a minimum of 1 (and therefore usually had 3 to 5 charges).

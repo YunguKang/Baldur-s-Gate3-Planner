@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-On a successful [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a foe's [spell](https://bg3.wiki/wiki/Spell), deal 1d4 + [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Fire](https://bg3.wiki/wiki/Fire) damage to them.
+On a successful [Saving Throw](../../core-rules/saving-throws.md) against a foe's [spell](../../spells/spells.md), deal 1d4 + [proficiency bonus](../../core-rules/proficiency.md) [Fire](../../core-rules/damage-types/fire.md) damage to them.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Obsidian Laced Robe](https://bg3.wiki/wiki/Obsidian_Laced_Robe)
+- [Obsidian Laced Robe](../../equipment/armour/obsidian-laced-robe.md)
 
 ## Notes
 
-- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](https://bg3.wiki/wiki/Sanctuary), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).

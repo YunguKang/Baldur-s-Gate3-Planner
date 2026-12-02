@@ -28,18 +28,18 @@ properties:
 
 # Sobering Realisation
 
-**Sobering Realisation** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk class action. It lets a monk sober up an intoxicated target by striking them.
+**Sobering Realisation** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk class action. It lets a monk sober up an intoxicated target by striking them.
 
 ## Description
 
-Hit a [Drunk](https://bg3.wiki/wiki/Drunk) target and sober them up by dealing bonus [Psychic](https://bg3.wiki/wiki/Psychic) damage. On a successful hit, the monk also loses [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)).
+Hit a [Drunk](../../conditions/drunk.md) target and sober them up by dealing bonus [Psychic](../../core-rules/damage-types/psychic.md) damage. On a successful hit, the monk also loses [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 2~16 + modifiers**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ 2d8 + [Wisdom modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_modifier_chart) [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage: 2~16 + modifiers**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ 2d8 + [Wisdom modifier](../../core-rules/abilities/wisdom.md) [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -56,9 +56,9 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 Classes:
 
-- Class level 9: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 9: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)
 
 ## Bugs
 
-- The [Psychic](https://bg3.wiki/wiki/Psychic) damage from this attack does not work with [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves) in Honour mode.
-- This attack only deals 1d8 [Psychic](https://bg3.wiki/wiki/Psychic) in Honour mode.
+- The [Psychic](../../core-rules/damage-types/psychic.md) damage from this attack does not work with [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves) in Honour mode.
+- This attack only deals 1d8 [Psychic](../../core-rules/damage-types/psychic.md) in Honour mode.

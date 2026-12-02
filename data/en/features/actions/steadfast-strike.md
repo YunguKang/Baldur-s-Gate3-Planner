@@ -27,22 +27,22 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Steadfast Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Steadfast Maul](https://bg3.wiki/wiki/Steadfast_Maul).
+**Steadfast Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Steadfast Maul](../../equipment/weapons/steadfast-maul.md).
 
 ## Description
 
 Slam into a foe, preventing them (and yourself) from being moved involuntarily.
 
-Deal additional damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+Deal additional damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -58,4 +58,4 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 Granted by items:
 
-- [Steadfast Maul](https://bg3.wiki/wiki/Steadfast_Maul)
+- [Steadfast Maul](../../equipment/weapons/steadfast-maul.md)

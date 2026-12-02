@@ -23,11 +23,11 @@ properties:
 
 # Cloud of Jellyfish
 
-**Cloud of Jellyfish** is passive feature available to [Swarmkeepers](https://bg3.wiki/wiki/Swarmkeeper). It turns the Gathered Swarm into jellyfish that deal [Lightning](https://bg3.wiki/wiki/Lightning) damage and can shock enemies. This feature can be switched out at level up.
+**Cloud of Jellyfish** is passive feature available to [Swarmkeepers](../../classes/subclasses/swarmkeeper.md). It turns the Gathered Swarm into jellyfish that deal [Lightning](../../core-rules/damage-types/lightning.md) damage and can shock enemies. This feature can be switched out at level up.
 
 ## Description
 
-You gain a swarm of jellyfish that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Lightning](https://bg3.wiki/wiki/Lightning) damage, [Shock](https://bg3.wiki/wiki/Shocked) your enemy, or teleport you to a safer location.
+You gain a swarm of jellyfish that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Lightning](../../core-rules/damage-types/lightning.md) damage, [Shock](../../conditions/shocked.md) your enemy, or teleport you to a safer location.
 
 ## Properties
 
@@ -37,7 +37,7 @@ You gain a swarm of jellyfish that fights on your side. Once per round, the swar
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) upgrades the Cloud of Jellyfish option to [Mighty Cloud of Jellyfish](https://bg3.wiki/wiki/Mighty_Cloud_of_Jellyfish).
+At level 11, [Mighty Swarm](mighty-swarm.md) upgrades the Cloud of Jellyfish option to [Mighty Cloud of Jellyfish](mighty-cloud-of-jellyfish.md).
 
 ## Technical details
 
@@ -55,7 +55,7 @@ Stats functor context: `OnCreate`
 
 [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack)
 
-Use your swarm to attack the same target and deal 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+Use your swarm to attack the same target and deal 1d6 [Lightning](../../core-rules/damage-types/lightning.md) damage.
 
 - Recharge: Per turn
 - Ask
@@ -65,7 +65,7 @@ Use your swarm to attack the same target and deal 1d6 [Lightning](https://bg3.wi
 
 [Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting)
 
-Use your swarm [Shock](https://bg3.wiki/wiki/Shocked_(Condition)) your target.
+Use your swarm [Shock](../../conditions/shocked.md) your target.
 
 - Recharge: Per turn
 - Ask
@@ -84,7 +84,7 @@ Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport_
 
 Classes:
 
-- Class level 3: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 3: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
 ## Notes
 

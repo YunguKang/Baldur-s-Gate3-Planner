@@ -17,13 +17,13 @@ uids:
 
 # Shar's Blessing
 
-> Not to be confused with [Shar's Blessing (Spear of Night)](https://bg3.wiki/wiki/Shar%27s_Blessing_(Spear_of_Night))
+> Not to be confused with [Shar's Blessing (Spear of Night)](shars-blessing-spear-of-night.md)
 
 **Shar's Blessing** is a passive feature that protects the wielder from all harmful effects while obscured.
 
 ## Description
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while Lightly or Heavily [Obscured](https://bg3.wiki/wiki/Obscured). This weapon deals an additional 1d6 damage to creatures that are Lightly or Heavily Obscured.
+You gain [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) while Lightly or Heavily [Obscured](../../core-rules/obscurity.md). This weapon deals an additional 1d6 damage to creatures that are Lightly or Heavily Obscured.
 
 ## Technical details
 
@@ -37,17 +37,17 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 ## Condition: Shar's Blessing: Barrier of Darkness
 
-**[Shar's Blessing: Barrier of Darkness](https://bg3.wiki/wiki/Shar%27s_Blessing:_Barrier_of_Darkness)**
+**[Shar's Blessing: Barrier of Darkness](https://bg3.wiki/wiki/Shar's_Blessing:_Barrier_of_Darkness)**
 
-- You have an [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while in darkness or dim light.
+- You have an [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) while in darkness or dim light.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+- [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md)
 
 ## Bugs
 
 - Shar's Blessing adds its bonus damage to any weapon attacks against obscured creatures, not just attacks with this spear.
-- The advantage on saving throws only applies to [Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws.
+- The advantage on saving throws only applies to [Dexterity](../../core-rules/abilities/dexterity.md) saving throws.

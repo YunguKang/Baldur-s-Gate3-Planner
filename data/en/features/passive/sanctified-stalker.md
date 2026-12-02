@@ -16,11 +16,11 @@ uids:
 
 # Sanctified Stalker
 
-**Sanctified Stalker** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Favoured Enemy](https://bg3.wiki/wiki/Favoured_Enemy). You gain proficiency with [Religion](https://bg3.wiki/wiki/Religion) and can cast [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) as a result of your religious training.
+**Sanctified Stalker** is a [Ranger](../../classes/ranger.md) passive feature of [Favoured Enemy](../other/favoured-enemy.md). You gain proficiency with [Religion](../../core-rules/skills/religion.md) and can cast [Sacred Flame](../../spells/level-0/sacred-flame.md) as a result of your religious training.
 
 ## Description
 
-You swore to hunt the enemies of a holy or druidic order. You gain Proficiency in [Religion](https://bg3.wiki/wiki/Religion) and can cast [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame).
+You swore to hunt the enemies of a holy or druidic order. You gain Proficiency in [Religion](../../core-rules/skills/religion.md) and can cast [Sacred Flame](../../spells/level-0/sacred-flame.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame)
+- [Sacred Flame](../../spells/level-0/sacred-flame.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)
 
 ## Notes
 
-- [Wisdom](https://bg3.wiki/wiki/Wisdom) is your Spellcasting Ability for the Cantrip.
+- [Wisdom](../../core-rules/abilities/wisdom.md) is your Spellcasting Ability for the Cantrip.

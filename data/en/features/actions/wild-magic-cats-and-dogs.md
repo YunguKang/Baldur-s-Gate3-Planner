@@ -17,7 +17,7 @@ properties:
 
 # Wild Magic: Cats and Dogs
 
-**Wild Magic: Cats and Dogs** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it randomly transforms every creature around the user into either a cat or a dog.
+**Wild Magic: Cats and Dogs** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it randomly transforms every creature around the user into either a cat or a dog.
 
 ## Description
 
@@ -35,7 +35,7 @@ UID
 
 ## Condition: Wild Magic: Cat Form
 
-**[Wild Magic: Cat Form](https://bg3.wiki/wiki/Wild_Magic:_Cat_Form)**
+**[Wild Magic: Cat Form](../../conditions/wild-magic-cat-form.md)**
 
 Duration: 2 turns
 
@@ -43,7 +43,7 @@ Duration: 2 turns
 
 ### Creature: Cat
 
-| [STR](https://bg3.wiki/wiki/Strength) **6** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **6** (-2) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 2 |
 | Armour Class | Armour Class | 12 |
@@ -51,10 +51,10 @@ Duration: 2 turns
 
 - **[Claws](https://bg3.wiki/wiki/Claws_(Cat)) (Action)**: Lash out with deadly claws.
 
-- **[Meow](https://bg3.wiki/wiki/Meow) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
+- **[Meow](meow.md) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

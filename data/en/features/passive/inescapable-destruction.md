@@ -17,11 +17,11 @@ uids:
 
 # Inescapable Destruction
 
-**Inescapable Destruction** is a [Death Domain](https://bg3.wiki/wiki/Death_Domain) cleric passive feature. It allows [Necrotic](https://bg3.wiki/wiki/Necrotic) dealt by the cleric to bypass [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+**Inescapable Destruction** is a [Death Domain](../../classes/subclasses/death-domain.md) cleric passive feature. It allows [Necrotic](../../core-rules/damage-types/necrotic.md) dealt by the cleric to bypass [Resistance](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Description
 
-Damage you deal ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Damage you deal ignores [Resistance](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Death Domain](https://bg3.wiki/wiki/Death_Domain)
+- Class level 6: [Death Domain](../../classes/subclasses/death-domain.md)
 
 ## Notes
 

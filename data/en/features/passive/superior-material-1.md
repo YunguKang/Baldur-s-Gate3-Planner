@@ -16,13 +16,13 @@ uids:
 
 # Superior Material (-1)
 
-> Not to be confused with [Superior Material (-2)](https://bg3.wiki/wiki/Superior_Material_(-2))
+> Not to be confused with [Superior Material (-2)](superior-material-2.md)
 
 **Superior Material** is a passive feature that reduces damage from slashing attacks.
 
 ## Description
 
-You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## Technical details
 
@@ -34,16 +34,16 @@ UID
 
 Granted by the equipment:
 
-- [Chain Mail +1](https://bg3.wiki/wiki/Chain_Mail_%2B1)
-- [Chain Shirt +1](https://bg3.wiki/wiki/Chain_Shirt_%2B1)
-- [Chain Shirt +2](https://bg3.wiki/wiki/Chain_Shirt_%2B2)
-- [Ironwood Breastplate](https://bg3.wiki/wiki/Ironwood_Breastplate) *(unobtainable)*
-- [Ring Mail Armour +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2)
-- [Scale Mail +1](https://bg3.wiki/wiki/Scale_Mail_%2B1)
-- [Scale Mail +2](https://bg3.wiki/wiki/Scale_Mail_%2B2)
+- [Chain Mail +1](../../equipment/armour/chain-mail-plus-1.md)
+- [Chain Shirt +1](../../equipment/armour/chain-shirt-plus-1.md)
+- [Chain Shirt +2](../../equipment/armour/chain-shirt-plus-2.md)
+- [Ironwood Breastplate](../../equipment/armour/ironwood-breastplate.md) *(unobtainable)*
+- [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md)
+- [Scale Mail +1](../../equipment/armour/scale-mail-plus-1.md)
+- [Scale Mail +2](../../equipment/armour/scale-mail-plus-2.md)
 - [Scale Mail Armour +1](https://bg3.wiki/wiki/Scale_Mail_Armour_%2B1) *(legacy)*
-- [The Jolty Vest](https://bg3.wiki/wiki/The_Jolty_Vest)
+- [The Jolty Vest](../../equipment/armour/the-jolty-vest.md)
 
 Used by creatures:
 
-- [Gur Hunter Warrior (Scimitar)](https://bg3.wiki/wiki/Gur_Hunter_Warrior_(Scimitar)), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath%27s_Bodyguard), [Rosanna](https://bg3.wiki/wiki/Rosanna), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Gur Hunter Warrior (Scimitar)](https://bg3.wiki/wiki/Gur_Hunter_Warrior_(Scimitar)), [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard), [Rosanna](https://bg3.wiki/wiki/Rosanna), [Skoona](https://bg3.wiki/wiki/Skoona)

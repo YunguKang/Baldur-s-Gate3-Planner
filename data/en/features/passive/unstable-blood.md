@@ -35,9 +35,9 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- The player character must find [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and give her a sample of their blood. When meeting her again in the [Lower City](https://bg3.wiki/wiki/Lower_City), they must do so again and then drink the potion she offers to receive this passive feature.
+- The player character must find [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and give her a sample of their blood. When meeting her again in the [Lower City](../../locations/lower-city.md), they must do so again and then drink the potion she offers to receive this passive feature.
 
 ## Notes
 
-- When the player character would normally generate a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface around them, they instead create [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)); it becomes [Fire](https://bg3.wiki/wiki/Fire_(surface)) if it receives fire damage.
-- Total damage from surface can be increased by [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges), and [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring).
+- When the player character would normally generate a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface around them, they instead create [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)); it becomes [Fire](../../core-rules/surfaces/fire-surface.md) if it receives fire damage.
+- Total damage from surface can be increased by [Lightning Charges](../../conditions/lightning-charges.md), and [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md).

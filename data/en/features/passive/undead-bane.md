@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-[Attack rolls](https://bg3.wiki/wiki/Attack_roll) with this weapon have [Advantage](https://bg3.wiki/wiki/Advantage) against Undead.*[See: Bugs]*
+[Attack rolls](../../core-rules/attacks.md) with this weapon have [Advantage](../../core-rules/advantage.md) against Undead.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the weapons:
 
-- [Pelorsun Blade](https://bg3.wiki/wiki/Pelorsun_Blade)
+- [Pelorsun Blade](../../equipment/weapons/pelorsun-blade.md)
 
 ## Bugs
 

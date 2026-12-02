@@ -22,21 +22,21 @@ properties:
 
 # Shadow Step
 
-> Not to be confused with [Shadow Walk](https://bg3.wiki/wiki/Shadow_Walk)
+> Not to be confused with [Shadow Walk](shadow-walk.md)
 
-**Shadow Step** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action. It allows a monk to enter the shadows and reappear at a distant, [obscure](https://bg3.wiki/wiki/Obscurity) location, gaining [Advantage](https://bg3.wiki/wiki/Advantage) on their next melee attack.
+**Shadow Step** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action. It allows a monk to enter the shadows and reappear at a distant, [obscure](../../core-rules/obscurity.md) location, gaining [Advantage](../../core-rules/advantage.md) on their next melee attack.
 
 ## Description
 
 Teleport from shadow to shadow.
 
-Afterwards, you have [Advantage](https://bg3.wiki/wiki/Advantage) on your next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Afterwards, you have [Advantage](../../core-rules/advantage.md) on your next melee [Attack Roll](../../core-rules/attacks.md).
 
 Area must be Lightly or Heavily Obscured.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -65,24 +65,24 @@ Spell flags
 
 Duration: 1 turn
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on their next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+- Affected entity has [Advantage](../../core-rules/advantage.md) on their next melee [Attack Roll](../../core-rules/attacks.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 6: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)
 
-Used by creatures: [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver), [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter), [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor), [Mirie](https://bg3.wiki/wiki/Mirie), [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian), [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir), and [Wise Sentinel](https://bg3.wiki/wiki/Wise_Sentinel)
+Used by creatures: [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel), [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver), [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter), [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor), [Mirie](https://bg3.wiki/wiki/Mirie), [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian), [Viconia DeVir](../../creatures/viconia-devir.md), and [Wise Sentinel](https://bg3.wiki/wiki/Wise_Sentinel)
 
 ## Notes
 
-- Neither the starting position nor the destination can be a [Clear Area](https://bg3.wiki/wiki/Clear_Area).
-- As of Patch 5, this ability no longer has a verbal component, and thus can be cast while [Silenced](https://bg3.wiki/wiki/Silenced).
+- Neither the starting position nor the destination can be a [Clear Area](../../conditions/clear-area.md).
+- As of Patch 5, this ability no longer has a verbal component, and thus can be cast while [Silenced](../../conditions/silenced.md).
 
 ## Related features
 
-- [Shadow Teleport (Meazel)](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)) - Similar action used by [meazels](https://bg3.wiki/wiki/Meazel)
-- [Shadow Teleport (Meenlock)](https://bg3.wiki/wiki/Shadow_Teleport_(Meenlock)) - Similar action used by [meenlocks](https://bg3.wiki/wiki/Meenlock)
-- [Shadow Teleportation](https://bg3.wiki/wiki/Shadow_Teleportation) - Similar action granted by the [Dark Justiciar Boots](https://bg3.wiki/wiki/Dark_Justiciar_Boots)
-- [Shadow Walk](https://bg3.wiki/wiki/Shadow_Walk) - Similar action available to [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic) sorcerers at level 11
+- [Shadow Teleport (Meazel)](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)) - Similar action used by [meazels](../../races/meazel.md)
+- [Shadow Teleport (Meenlock)](https://bg3.wiki/wiki/Shadow_Teleport_(Meenlock)) - Similar action used by [meenlocks](../../races/meenlock.md)
+- [Shadow Teleportation](shadow-teleportation.md) - Similar action granted by the [Dark Justiciar Boots](../../equipment/footwear/dark-justiciar-boots.md)
+- [Shadow Walk](shadow-walk.md) - Similar action available to [Shadow Magic](../../classes/subclasses/shadow-magic.md) sorcerers at level 11

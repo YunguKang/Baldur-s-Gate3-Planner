@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Whenever the wearer succeeds a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell, they regain 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Whenever the wearer succeeds a [Saving Throw](../../core-rules/saving-throws.md) against a spell, they regain 1d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Robe of the Weave](https://bg3.wiki/wiki/Robe_of_the_Weave)
+- [Robe of the Weave](../../equipment/armour/robe-of-the-weave.md)

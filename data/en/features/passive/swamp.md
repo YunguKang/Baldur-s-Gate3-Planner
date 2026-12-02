@@ -20,25 +20,25 @@ uids:
 
 # Swamp
 
-**Swamp** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels
+**Swamp** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 
 ## Description
 
-You can cast [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) and [Darkness](https://bg3.wiki/wiki/Darkness).
+You can cast [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md) and [Darkness](../../spells/level-2/darkness.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) and [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch).
+You can cast [Stinking Cloud](../../spells/level-3/stinking-cloud.md) and [Vampiric Touch](../../spells/level-3/vampiric-touch.md).
 
 ### Level 7
 
-You can cast [Blight](https://bg3.wiki/wiki/Blight) and [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine).
+You can cast [Blight](../../spells/level-4/blight.md) and [Grasping Vine](../../spells/level-4/grasping-vine.md).
 
 ### Level 9
 
-You can cast [Contagion](https://bg3.wiki/wiki/Contagion) and [Cloudkill](https://bg3.wiki/wiki/Cloudkill).
+You can cast [Contagion](../../spells/level-5/contagion.md) and [Cloudkill](../../spells/level-5/cloudkill.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
-- [Darkness](https://bg3.wiki/wiki/Darkness)
-- [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud)
-- [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
-- [Blight](https://bg3.wiki/wiki/Blight)
-- [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
-- [Contagion](https://bg3.wiki/wiki/Contagion)
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill)
+- [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)
+- [Darkness](../../spells/level-2/darkness.md)
+- [Stinking Cloud](../../spells/level-3/stinking-cloud.md)
+- [Vampiric Touch](../../spells/level-3/vampiric-touch.md)
+- [Blight](../../spells/level-4/blight.md)
+- [Grasping Vine](../../spells/level-4/grasping-vine.md)
+- [Contagion](../../spells/level-5/contagion.md)
+- [Cloudkill](../../spells/level-5/cloudkill.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

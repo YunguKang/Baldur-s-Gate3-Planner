@@ -17,11 +17,11 @@ uids:
 
 # Unhampered Resistance
 
-**Unhampered Resistance** is a passive feature that increases the user's [saving throws](https://bg3.wiki/wiki/Saving_throws) while not wearing [armour](https://bg3.wiki/wiki/Armour).
+**Unhampered Resistance** is a passive feature that increases the user's [saving throws](../../core-rules/saving-throws.md) while not wearing [armour](../../equipment/armour/armour.md).
 
 ## Description
 
-While the wielder is not wearing armour, they receive a +2 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+While the wielder is not wearing armour, they receive a +2 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -35,12 +35,12 @@ Boost context: `OnCreate`, `OnEquip`
 
 Granted by the weapons:
 
-- [Corellon's Grace](https://bg3.wiki/wiki/Corellon%27s_Grace)
+- [Corellon's Grace](../../equipment/weapons/corellons-grace.md)
 
 ## Notes
 
-- Unhampered Resistance works even if the wielder is holding a [shield](https://bg3.wiki/wiki/Shields_(equipment)).
+- Unhampered Resistance works even if the wielder is holding a [shield](../../equipment/other/shields-equipment.md).
 
 ## Bugs
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour) and [Elven Chain](https://bg3.wiki/wiki/Elven_Chain) lack an [armour proficiency](https://bg3.wiki/wiki/Armour_proficiency) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Unhampered Resistance and can therefore be used in combination with it.
+- [Helldusk Armour](../../equipment/armour/helldusk-armour.md) and [Elven Chain](../../equipment/armour/elven-chain.md) lack an [armour proficiency](../../core-rules/proficiency.md) group, and so can be worn by any character without incurring the normal penalties for lacking proficiency. Because they lack a proficiency group, both armours are not seen as armour proper by Unhampered Resistance and can therefore be used in combination with it.

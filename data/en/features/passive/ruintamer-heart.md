@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), the wearer generates 2 turns of [Wrath](https://bg3.wiki/wiki/Wrath).*[See: Bugs]*
+While [Raging](../../conditions/rage-condition.md), the wearer generates 2 turns of [Wrath](../../conditions/wrath.md).*[See: Bugs]*
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Enraging Heart Garb](https://bg3.wiki/wiki/Enraging_Heart_Garb)
+- [Enraging Heart Garb](../../equipment/armour/enraging-heart-garb.md)
 
 ## Bugs
 

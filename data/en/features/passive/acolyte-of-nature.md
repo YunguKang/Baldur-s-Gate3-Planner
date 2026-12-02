@@ -16,17 +16,17 @@ uids:
 
 # Acolyte of Nature
 
-**Acolyte of Nature** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) Cleric passive feature. It allows Cleric to learn one druid cantrip and get an additional [proficiency](https://bg3.wiki/wiki/Proficiency).
+**Acolyte of Nature** is a [Nature Domain](../../classes/subclasses/nature-domain.md) Cleric passive feature. It allows Cleric to learn one druid cantrip and get an additional [proficiency](../../core-rules/proficiency.md).
 
 ## Description
 
-Learn a cantrip from the [Druid spell list](https://bg3.wiki/wiki/List_of_Druid_spells)
+Learn a cantrip from the [Druid spell list](../../spells/lists/list-of-druid-spells.md)
 
 Get one of the following proficiencies:
 
-- [Animal Handling](https://bg3.wiki/wiki/Animal_Handling)
-- [Nature](https://bg3.wiki/wiki/Nature)
-- [Survival](https://bg3.wiki/wiki/Survival)
+- [Animal Handling](../../core-rules/skills/animal-handling.md)
+- [Nature](../../core-rules/skills/nature.md)
+- [Survival](../../core-rules/skills/survival.md)
 
 ## Technical details
 
@@ -38,7 +38,7 @@ UID
 
 Classes:
 
-- Class level 1: [Nature Domain](https://bg3.wiki/wiki/Nature_Domain)
+- Class level 1: [Nature Domain](../../classes/subclasses/nature-domain.md)
 
 ## Notes
 

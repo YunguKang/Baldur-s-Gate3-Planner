@@ -38,10 +38,10 @@ Subsequent attacks that sap blood will further reduce the target's maximum hit p
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~18 + modifiers**: 1d6 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Piercing](https://bg3.wiki/wiki/Piercing)+ 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~18 + modifiers**: 1d6 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -68,7 +68,7 @@ Used by creatures: [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)
 
 Other ways to learn:
 
-- Agree to be bitten by [Astarion](https://bg3.wiki/wiki/Astarion) after he completes [Cazador's](https://bg3.wiki/wiki/Cazador) ritual (requires him to be romanced)
+- Agree to be bitten by [Astarion](../../creatures/astarion.md) after he completes [Cazador's](../../creatures/cazador-szarr.md) ritual (requires him to be romanced)
 
 ## Notes
 

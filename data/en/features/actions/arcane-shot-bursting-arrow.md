@@ -27,18 +27,18 @@ properties:
 
 # Arcane Shot: Bursting Arrow
 
-**Arcane Shot: Bursting Arrow** is a special arcane arrow attack available to [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer) which deals 2d6 [Force](https://bg3.wiki/wiki/Force) damage in a small radius around the target in addition to normal weapon damage.
+**Arcane Shot: Bursting Arrow** is a special arcane arrow attack available to [Arcane Archers](../../classes/subclasses/arcane-archer.md) which deals 2d6 [Force](../../core-rules/damage-types/force.md) damage in a small radius around the target in addition to normal weapon damage.
 
 ## Description
 
-Use Evocation magic to make your arrow explode on impact and deal an additional 2d6 [Force](https://bg3.wiki/wiki/Force) damage to targets within 5 m (17 ft).
+Use Evocation magic to make your arrow explode on impact and deal an additional 2d6 [Force](../../core-rules/damage-types/force.md) damage to targets within 5 m (17 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md) + [Arcane Arrow](../other/arcane-arrow.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: Arrow does not explode and Arcane Arrow cost is refunded)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md) (On Miss: Arrow does not explode and Arcane Arrow cost is refunded)
   - Range: Normal weapon range
   - AoE: 5 m (17 ft) Radius
 
@@ -56,12 +56,12 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md)
 
 ## Notes
 
-- There is no saving throw to reduce or avoid the explosion damage so this Arcane Arrow option does not benefit from [Intelligence](https://bg3.wiki/wiki/Intelligence).
+- There is no saving throw to reduce or avoid the explosion damage so this Arcane Arrow option does not benefit from [Intelligence](../../core-rules/abilities/intelligence.md).
 
 ## Bugs
 
-- Unlike most other Arcane Shot options, this action consumes the [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow) immediately rather than on hit. Instead, this resource cost is refunded on a miss which is almost equivalent behaviour. This results in some unusual behaviour with [Curving Shot](https://bg3.wiki/wiki/Curving_Shot). If Bursting Shot misses its initial target, the [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow) cost is refunded and then the attack is redirected to a new target. If this target is hit, the Bursting Arrow will apply for effectively free. If the redirected hit also misses, it will refund yet another Arcane Arrow netting +1 [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow) in total.
+- Unlike most other Arcane Shot options, this action consumes the [Arcane Arrow](../other/arcane-arrow.md) immediately rather than on hit. Instead, this resource cost is refunded on a miss which is almost equivalent behaviour. This results in some unusual behaviour with [Curving Shot](../passive/curving-shot.md). If Bursting Shot misses its initial target, the [Arcane Arrow](../other/arcane-arrow.md) cost is refunded and then the attack is redirected to a new target. If this target is hit, the Bursting Arrow will apply for effectively free. If the redirected hit also misses, it will refund yet another Arcane Arrow netting +1 [Arcane Arrow](../other/arcane-arrow.md) in total.

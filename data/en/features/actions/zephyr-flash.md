@@ -28,22 +28,22 @@ properties:
 
 # Zephyr Flash
 
-**Zephyr Flash** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by users of [Nyrulna](https://bg3.wiki/wiki/Nyrulna) that pushes enemies and possibly bleeds them.
+**Zephyr Flash** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by users of [Nyrulna](../../equipment/weapons/nyrulna.md) that pushes enemies and possibly bleeds them.
 
 ## Description
 
-Rush forward, creating an air vortex that blasts foes and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding).
+Rush forward, creating an air vortex that blasts foes and possibly inflicts [Bleeding](../../conditions/bleeding.md).
 
 Doesn't provoke Opportunity Attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~48**: 6d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~48**: 6d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - AoE: 12 m (40 ft) Line
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -57,20 +57,20 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 3 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by items:
 
-- [Nyrulna](https://bg3.wiki/wiki/Nyrulna)
+- [Nyrulna](../../equipment/weapons/nyrulna.md)
 
 ## Notes
 
@@ -78,4 +78,4 @@ Granted by items:
 
 ## Bugs
 
-- Targets take 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage on a successful saving throw.
+- Targets take 3d8 [Thunder](../../core-rules/damage-types/thunder.md) damage on a successful saving throw.

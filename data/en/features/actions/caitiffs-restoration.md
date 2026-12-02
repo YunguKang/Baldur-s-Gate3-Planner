@@ -19,16 +19,16 @@ properties:
 
 # Caitiff's Restoration
 
-**Caitiff's Restoration** is a class action granted by the [Caitiff Staff](https://bg3.wiki/wiki/Caitiff_Staff) that allows the wielder to recover a [Warlock](https://bg3.wiki/wiki/Warlock) spell slot.
+**Caitiff's Restoration** is a class action granted by the [Caitiff Staff](../../equipment/weapons/caitiff-staff.md) that allows the wielder to recover a [Warlock](../../classes/warlock.md) spell slot.
 
 ## Description
 
-Replenish 1 expended Warlock [spell slots](https://bg3.wiki/wiki/Spell_Slot).
+Replenish 1 expended Warlock [spell slots](../../spells/spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -40,8 +40,8 @@ UID
 
 Granted by items:
 
-- [Caitiff Staff](https://bg3.wiki/wiki/Caitiff_Staff)
+- [Caitiff Staff](../../equipment/weapons/caitiff-staff.md)
 
 ## Notes
 
-- Warlocks normally recover their spell slots on a [Short Rest](https://bg3.wiki/wiki/Short_Rest). This allows the wielder one additional use in combat or after they have run out of Short Rests for the day.
+- Warlocks normally recover their spell slots on a [Short Rest](../../core-rules/resting.md). This allows the wielder one additional use in combat or after they have run out of Short Rests for the day.

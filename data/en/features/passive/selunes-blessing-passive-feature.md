@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Perception](https://bg3.wiki/wiki/Perception) Checks.
+You gain [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) and [Perception](../../core-rules/skills/perception.md) Checks.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Boost context: `OnCreate`
 
 Granted by the weapons:
 
-- [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night)
+- [Selûne's Spear of Night](../../equipment/weapons/selunes-spear-of-night.md)

@@ -26,9 +26,9 @@ properties:
 
 # Slashing Flourish (Ranged)
 
-> This article is about the ranged version of the action. For the melee version, see [Slashing Flourish (Melee)](https://bg3.wiki/wiki/Slashing_Flourish_(Melee)).
+> This article is about the ranged version of the action. For the melee version, see [Slashing Flourish (Melee)](slashing-flourish-melee.md).
 
-**Slashing Flourish (Ranged)** is a [College of Swords](https://bg3.wiki/wiki/College_of_Swords) bard weapon action. This flourish manoeuvre allows the bard to use a [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) to make a ranged weapon attack that fires two separate projectiles and deals bonus damage. The two projectiles may be directed at two separate targets or both at a single target.
+**Slashing Flourish (Ranged)** is a [College of Swords](../../classes/subclasses/college-of-swords.md) bard weapon action. This flourish manoeuvre allows the bard to use a [Bardic Inspiration](../other/bardic-inspiration-resource.md) to make a ranged weapon attack that fires two separate projectiles and deals bonus damage. The two projectiles may be directed at two separate targets or both at a single target.
 
 ## Description
 
@@ -38,18 +38,18 @@ You must be wielding a ranged weapon.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource))
-- **Damage: 2~12**: Normal weapon damage+ 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) + Normal weapon damage+ 1d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bardic Inspiration](../other/bardic-inspiration-resource.md)
+- **Damage: 2~12**: Normal weapon damage+ 1d6 [Weapon](../../equipment/weapons/weapons.md) + Normal weapon damage+ 1d6 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Targets: 2 targets or 1 target twice
 
 ## At higher levels
 
-- At level 5 with [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature)) the damage bonus increases to 1d8.
-- At level 10 with [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature)) the damage bonus increases to 1d10.
+- At level 5 with [Improved Bardic Inspiration](../passive/improved-bardic-inspiration-passive-feature.md) the damage bonus increases to 1d8.
+- At level 10 with [Improved Bardic Inspiration](../passive/improved-bardic-inspiration-passive-feature.md) the damage bonus increases to 1d10.
 
 ## Technical details
 
@@ -65,4 +65,4 @@ Spell flags
 
 Classes:
 
-- Class level 3: [College of Swords](https://bg3.wiki/wiki/College_of_Swords)
+- Class level 3: [College of Swords](../../classes/subclasses/college-of-swords.md)

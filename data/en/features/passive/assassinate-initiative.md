@@ -16,11 +16,11 @@ uids:
 
 # Assassinate: Initiative
 
-**Assassinate: Initiative** is an [Assassin](https://bg3.wiki/wiki/Assassin) Rogue passive feature that increases the chance of a successful attack if you act before they do.
+**Assassinate: Initiative** is an [Assassin](../../classes/subclasses/assassin.md) Rogue passive feature that increases the chance of a successful attack if you act before they do.
 
 ## Description
 
-You are deadliest against unprepared enemies. In combat, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against creatures that haven't taken a turn yet.
+You are deadliest against unprepared enemies. In combat, you have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against creatures that haven't taken a turn yet.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Assassin](https://bg3.wiki/wiki/Assassin)
+- Class level 3: [Assassin](../../classes/subclasses/assassin.md)
 
 Used by creatures:
 
-- [Dolor](https://bg3.wiki/wiki/Dolor)
+- [Dolor](../../creatures/dolor.md)

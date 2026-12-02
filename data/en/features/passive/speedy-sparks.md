@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action in combat, they gain 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
+When the wearer [Dashes](../actions/dash.md) or takes a similar action in combat, they gain 3 [Lightning Charges](../../conditions/lightning-charges.md)
 
 ## Properties
 
@@ -43,19 +43,19 @@ Stats functor context: `OnCast`
 
 ## Condition: Lightning Charges
 
-**[Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)**
+**[Lightning Charges](../../conditions/lightning-charges.md)**
 
 Duration: 3 turns
 
-- Lightning courses through you. You have +1 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and deal an additional 1 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-- If you gain 5 charges, they are consumed the next time you deal damage, and you deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- Lightning courses through you. You have +1 to [Attack Rolls](../../core-rules/attacks.md) and deal an additional 1 [Lightning](../../core-rules/damage-types/lightning.md) damage.
+- If you gain 5 charges, they are consumed the next time you deal damage, and you deal an additional 1d8 [Lightning](../../core-rules/damage-types/lightning.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 - You lose 1 charge per turn.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [The Speedy Lightfeet](https://bg3.wiki/wiki/The_Speedy_Lightfeet)
+- [The Speedy Lightfeet](../../equipment/footwear/the-speedy-lightfeet.md)
 
 ## Notes
 

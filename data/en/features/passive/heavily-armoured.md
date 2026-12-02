@@ -17,11 +17,11 @@ uids:
 
 # Heavily Armoured
 
-**Heavily Armoured** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants Heavy Armour proficiency and increases [Strength](https://bg3.wiki/wiki/Strength) by 1, to a maximum of 20.*[See: Bugs]*
+**Heavily Armoured** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants Heavy Armour proficiency and increases [Strength](../../core-rules/abilities/strength.md) by 1, to a maximum of 20.*[See: Bugs]*
 
 ## Description
 
-You have armour [proficiency](https://bg3.wiki/wiki/Proficiency) with [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) and your [Strength](https://bg3.wiki/wiki/Strength) increases by 1, to a maximum of 20.*[See: Bugs]*
+You have armour [proficiency](../../core-rules/proficiency.md) with [Heavy Armour](../../equipment/armour/armour.md) and your [Strength](../../core-rules/abilities/strength.md) increases by 1, to a maximum of 20.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,9 +33,9 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Heavily Armoured (feat)](https://bg3.wiki/wiki/Heavily_Armoured_(feat))
+Granted by the feats: [Heavily Armoured (feat)](../../feats/feats.md)
 
 ## Bugs
 
-- This passive's ability score increase follows the [priority order](https://bg3.wiki/wiki/Abilities#Priority) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
-- This passive's ability score increase applies in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and [Slayer](https://bg3.wiki/wiki/Slayer_Form_(condition)) forms.
+- This passive's ability score increase follows the [priority order](../../core-rules/abilities.md) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
+- This passive's ability score increase applies in [Wild Shape](../actions/wild-shape.md) and [Slayer](https://bg3.wiki/wiki/Slayer_Form_(condition)) forms.

@@ -31,23 +31,23 @@ properties:
 
 # Dawnburst Strike
 
-**Dawnburst Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [The Sacred Star](https://bg3.wiki/wiki/The_Sacred_Star).
+**Dawnburst Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [The Sacred Star](../../equipment/weapons/the-sacred-star.md).
 
 ## Description
 
-Deal additional [Radiant](https://bg3.wiki/wiki/Radiant) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus). On a hit, light erupts around you in a 3 m (10 ft) area. Enemies in the light must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Blinded](https://bg3.wiki/wiki/Blinded).
+Deal additional [Radiant](../../core-rules/damage-types/radiant.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md). On a hit, light erupts around you in a 3 m (10 ft) area. Enemies in the light must succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or be [Blinded](../../conditions/blinded.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
   - AoE: 3 m (10 ft) Radius
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -61,24 +61,24 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by items:
 
-- [The Sacred Star](https://bg3.wiki/wiki/The_Sacred_Star)
+- [The Sacred Star](../../equipment/weapons/the-sacred-star.md)
 
 ## Bugs
 
-- The description in-game notes an incorrect [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) save. It requires a weapon action save with a +2 DC bonus.
+- The description in-game notes an incorrect [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) save. It requires a weapon action save with a +2 DC bonus.
 - Despite the in-game description stating only enemies in the light must save against becoming blinded, the blindness affects all creatures in the area, even allies.
   - Due to a coding error, blindness does not affect the original target of the attack.
-- The additional [Radiant](https://bg3.wiki/wiki/Radiant) damage is treated as a separate [damage rider source](https://bg3.wiki/wiki/DRS) even in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode).
+- The additional [Radiant](../../core-rules/damage-types/radiant.md) damage is treated as a separate [damage rider source](https://bg3.wiki/wiki/DRS) even in [Honour Mode](../../core-rules/difficulty.md).

@@ -21,16 +21,16 @@ properties:
 
 # Song of Rest
 
-**Song of Rest** is an action available to [bards](../../classes/bard.md) at level 2. This ability allows the bard to rejuvenate their party as if they took a [Short Rest](https://bg3.wiki/wiki/Short_Rest). It is usable once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Song of Rest** is an action available to [bards](../../classes/bard.md) at level 2. This ability allows the bard to rejuvenate their party as if they took a [Short Rest](../../core-rules/resting.md). It is usable once per [Long Rest](../../core-rules/resting.md).
 
 ## Description
 
-Use your craft to soothe. You and your allies are revitalised as though you had taken a [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Use your craft to soothe. You and your allies are revitalised as though you had taken a [Short Rest](../../core-rules/resting.md).
 
 ## Properties
 
 - **Cost**: [Action](../../core-rules/resources.md)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,7 +51,7 @@ Classes:
 ## Notes
 
 - This action can only be used in situations when it is possible to use a normal short rest. In particular, it is not available if any party member is engaged in combat.
-- This ability refreshes when using the [Restoration Pod](https://bg3.wiki/wiki/Restoration) in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), unlike 'normal' short rests, which do not refresh.
+- This ability refreshes when using the [Restoration Pod](../../world/restoration.md) in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), unlike 'normal' short rests, which do not refresh.
 - This ability is quite different from the tabletop version. That version instead lets bards help themselves and their allies to regain more hit points during short rests, increasing the amount by between 1d6 and 1d12, depending on the bard's level, as long as any amount of Hit Dice are spent.
 - As of Patch 5, silenced characters cannot use this action.
 

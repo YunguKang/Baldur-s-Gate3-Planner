@@ -16,7 +16,7 @@ uids:
 
 # Sweeping Attack (passive feature)
 
-**Sweeping Attack** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants a class action of the same name.
+**Sweeping Attack** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants a class action of the same name.
 
 ## Description
 
@@ -36,6 +36,6 @@ UID
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

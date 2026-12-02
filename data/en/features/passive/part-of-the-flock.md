@@ -16,7 +16,7 @@ uids:
 
 # Part of the Flock
 
-**Part of the Flock** is a passive feature granted while wearing a [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask) that can turn the wearer into Auntie Ethel's Pawn.
+**Part of the Flock** is a passive feature granted while wearing a [Whispering Mask](../../equipment/headwear/whispering-mask.md) that can turn the wearer into Auntie Ethel's Pawn.
 
 ## Description
 
@@ -32,16 +32,16 @@ UID
 
 **[Ephemeral Whispers](https://bg3.wiki/wiki/Ephemeral_Whispers)**
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
 - Tempted by Ethel's whispers.
-- This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- This creature must succeed a [DC](../../core-rules/dice-rolls.md) 13 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag's_Pawn).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask)
+- [Whispering Mask](../../equipment/headwear/whispering-mask.md)
 
 Used by creatures:
 

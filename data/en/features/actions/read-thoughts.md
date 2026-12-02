@@ -22,7 +22,7 @@ properties:
 
 # Read Thoughts
 
-**Read Thought** is a [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) Cleric class action. This ability allows the Cleric to channel divine power and read the thoughts of certain creatures while talking to them.
+**Read Thought** is a [Knowledge Domain](../../classes/subclasses/knowledge-domain.md) Cleric class action. This ability allows the Cleric to channel divine power and read the thoughts of certain creatures while talking to them.
 
 ## Description
 
@@ -30,10 +30,10 @@ Read the thoughts of certain creatures while talking to them.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Divinity Charge](../other/channel-divinity-charge.md)
 - **Details**
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - [Concentration](../../core-rules/concentration.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -49,7 +49,7 @@ Spell flags
 
 **[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - The affected creature can read the thoughts of certain creatures while talking to them.
 
@@ -57,4 +57,4 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 6: [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain)
+- Class level 6: [Knowledge Domain](../../classes/subclasses/knowledge-domain.md)

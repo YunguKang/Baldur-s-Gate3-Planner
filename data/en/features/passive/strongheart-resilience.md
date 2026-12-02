@@ -17,11 +17,11 @@ uids:
 
 # Strongheart Resilience
 
-**Strongheart Resilience** is a passive feature available to all [Strongheart Halflings](https://bg3.wiki/wiki/Halfling#Strongheart_Halflings). It grants them [Advantage](https://bg3.wiki/wiki/Advantage) against poison saving throws and [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) against poison damage.
+**Strongheart Resilience** is a passive feature available to all [Strongheart Halflings](../../races/halfling.md). It grants them [Advantage](../../core-rules/advantage.md) against poison saving throws and [Resistance](../../core-rules/damage.md) against poison damage.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md) and [Resistance](../../core-rules/damage.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
@@ -35,10 +35,10 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Strongheart Halfling](https://bg3.wiki/wiki/Strongheart_Halfling)
+- Character level 1: [Strongheart Halfling](../../races/halfling.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 ## Bugs
 
-- Due to an incorrect line of code, this passive does not grant [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against [Simple](https://bg3.wiki/wiki/Simple_Toxin), [Serpent Fang](https://bg3.wiki/wiki/Serpent_Fang_Toxin), [Wyvern](https://bg3.wiki/wiki/Wyvern_Toxin), and [Purple Worm](https://bg3.wiki/wiki/Purple_Worm_Toxin) toxins.
+- Due to an incorrect line of code, this passive does not grant [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Simple](../../items/consumables/simple-toxin.md), [Serpent Fang](../../items/consumables/serpent-fang-toxin.md), [Wyvern](../../items/consumables/wyvern-toxin.md), and [Purple Worm](../../items/consumables/purple-worm-toxin.md) toxins.

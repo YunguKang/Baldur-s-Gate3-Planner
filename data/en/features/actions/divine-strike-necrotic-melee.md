@@ -27,20 +27,20 @@ properties:
 
 # Divine Strike: Necrotic (Melee)
 
-> This article is about the melee version. For the ranged version, see [Divine Strike: Necrotic (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Necrotic_(Ranged)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the melee version. For the ranged version, see [Divine Strike: Necrotic (Ranged)](divine-strike-necrotic-ranged.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Necrotic (Melee)** is a [Death Domain](https://bg3.wiki/wiki/Death_Domain) cleric weapon action and reaction that deals extra necrotic damage upon a melee weapon strike.
+**Divine Strike: Necrotic (Melee)** is a [Death Domain](../../classes/subclasses/death-domain.md) cleric weapon action and reaction that deals extra necrotic damage upon a melee weapon strike.
 
 ## Description
 
-Deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+Deal an additional 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -56,14 +56,14 @@ Spell flags
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Necrotic](https://bg3.wiki/wiki/Divine_Strike:_Necrotic)
+This spell is a variation of:<br>[Divine Strike: Necrotic](divine-strike-necrotic.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 
-- This attack is not correctly marked with a necrotic `DamageType` flag, which means it does not trigger certain effects which check for necrotic damage such as [Malefic Funghi](https://bg3.wiki/wiki/Malefic_Funghi).
-- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy).
+- This attack is not correctly marked with a necrotic `DamageType` flag, which means it does not trigger certain effects which check for necrotic damage such as [Malefic Funghi](../passive/malefic-funghi.md).
+- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md).

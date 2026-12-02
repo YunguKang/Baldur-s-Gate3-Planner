@@ -16,7 +16,7 @@ uids:
 
 # Shar's Blessing (Spear of Night)
 
-> Not to be confused with [Shar's Blessing](https://bg3.wiki/wiki/Shar%27s_Blessing)
+> Not to be confused with [Shar's Blessing](shars-blessing.md)
 
 **Shar's Blessing** is a special passive feature granted to this weapon.
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the weapons:
 
-- [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night)
+- [Spear of Night](../../equipment/weapons/spear-of-night.md)

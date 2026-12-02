@@ -16,11 +16,11 @@ uids:
 
 # Dreadful Word
 
-**Dreadful Word** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You learn how to cast **Confusion**.
+**Dreadful Word** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You learn how to cast **Confusion**.
 
 ## Description
 
-You can cast [Confusion](https://bg3.wiki/wiki/Confusion) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Confusion](../../spells/level-4/confusion.md) with a Warlock [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,13 +30,13 @@ UID
 
 ## Grants:
 
-- [Confusion](https://bg3.wiki/wiki/Confusion)
+- [Confusion](../../spells/level-4/confusion.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 7: [Warlock](../../classes/warlock.md)
 
 Used by creatures:
 
@@ -44,4 +44,4 @@ Used by creatures:
 
 ## Brief preview
 
-You can cast [Confusion](https://bg3.wiki/wiki/Confusion) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Confusion](../../spells/level-4/confusion.md) with a Warlock [spell slot](../../spells/spells.md).

@@ -24,22 +24,22 @@ properties:
 
 # Commander's Strike (Attack)
 
-> This article is about the attack granted by the Battlemaster manoeuvre. For the manoeuvre itself, see [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike).
+> This article is about the attack granted by the Battlemaster manoeuvre. For the manoeuvre itself, see [Commander's Strike](commanders-strike.md).
 
-**Commander's Strike** is a weapon action granted by the [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter manoeuvre of the same name. It lets the target of [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike) make a single melee weapon attack for the cost of a [Reaction](https://bg3.wiki/wiki/Resources#Reaction). The attack receives bonus damage equal to the commander's superiority die.
+**Commander's Strike** is a weapon action granted by the [Battle Master](../../classes/subclasses/battle-master.md) fighter manoeuvre of the same name. It lets the target of [Commander's Strike](commanders-strike.md) make a single melee weapon attack for the cost of a [Reaction](../../core-rules/resources.md). The attack receives bonus damage equal to the commander's superiority die.
 
 ## Description
 
-Directed by your ally. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make a weapon attack with additional [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) damage.
+Directed by your ally. Use your [Reaction](../../core-rules/resources.md) to make a weapon attack with additional [Superiority Die](../other/superiority-die.md) damage.
 
 Must have a melee weapon equipped.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Reaction](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage+ [Superiority Die](https://bg3.wiki/wiki/Battlemaster#Superiority_dice)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
 
 ## Technical details
@@ -58,4 +58,4 @@ CanDualWield, [IsAttack](https://bg3.wiki/wiki/IsAttack_(spell_flag)), [IsHarmfu
 
 Granted by spells:
 
-- [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike)
+- [Commander's Strike](commanders-strike.md)

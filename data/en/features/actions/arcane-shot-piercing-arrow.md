@@ -26,18 +26,18 @@ properties:
 
 # Arcane Shot: Piercing Arrow
 
-**Arcane Shot: Piercing Arrow** is a special arcane arrow attack available to [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer) which hits all targets within a line and deals an extra 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage. This attack does not require an attack roll and instead has targets save for half damage.
+**Arcane Shot: Piercing Arrow** is a special arcane arrow attack available to [Arcane Archers](../../classes/subclasses/arcane-archer.md) which hits all targets within a line and deals an extra 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage. This attack does not require an attack roll and instead has targets save for half damage.
 
 ## Description
 
-Use Transmutation magic to attack all those within the line of your shot. Each target must succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be dealt an additional 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Use Transmutation magic to attack all those within the line of your shot. Each target must succeed a [Saving Throw](../../core-rules/saving-throws.md) or be dealt an additional 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)
-- **Damage: 1~6**: Normal weapon damage+ 1d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md) + [Arcane Arrow](../other/arcane-arrow.md)
+- **Damage: 1~6**: Normal weapon damage+ 1d6 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 10 m (33 ft) Line
 
@@ -55,20 +55,20 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md)
 
 ## Notes
 
-- This attack is one of the small handful of actions without attack rolls that work with [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+- This attack is one of the small handful of actions without attack rolls that work with [Extra Attack](../passive/extra-attack.md).
 - The tooltip indicates that a target only saves to avoid the extra d6 damage, but, in fact, the overall damage from this attack is reduced by half on a successful saving throw.
-- Despite what the in-game tooltip indicates, this attack does not necessarily deal [Piercing](https://bg3.wiki/wiki/Piercing) damage. It inherits the damage type of the weapon it is used with, so it deals [Force](https://bg3.wiki/wiki/Force) damage with the [Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser).
+- Despite what the in-game tooltip indicates, this attack does not necessarily deal [Piercing](../../core-rules/damage-types/piercing.md) damage. It inherits the damage type of the weapon it is used with, so it deals [Force](../../core-rules/damage-types/force.md) damage with the [Ne'er Misser](../../equipment/weapons/neer-misser.md).
 - The AoE can include targets at different height levels, including targets at the player's height and the ground below.
 
 ## Bugs
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
-  - [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy)
+  - [Arcane Synergy](../../conditions/arcane-synergy.md)
   - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
-  - [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
-  - [Sharpshooter: All In](https://bg3.wiki/wiki/Sharpshooter:_All_In)
-  - [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow)
+  - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
+  - [Sharpshooter: All In](../passive/sharpshooter-all-in.md)
+  - [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)

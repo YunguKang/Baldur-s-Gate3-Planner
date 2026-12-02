@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against creatures marked by [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark_Quarry), [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)), [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)), or [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)).
+You gain a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) against creatures marked by [Hunter's Mark](../../conditions/hunters-mark-quarry.md), [True Strike](../../conditions/true-strike-condition.md), [Faerie Fire](../../conditions/faerie-fire-condition.md), or [Guiding Bolt](../../conditions/guiding-bolt-condition.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 Granted by the equipment:
 
-- [Circlet of Hunting](https://bg3.wiki/wiki/Circlet_of_Hunting)
+- [Circlet of Hunting](../../equipment/headwear/circlet-of-hunting.md)
 
 ## Notes
 
-- Though not stated in the description, Hunter's Eye also functions with [Hex](https://bg3.wiki/wiki/Hex).
+- Though not stated in the description, Hunter's Eye also functions with [Hex](../../spells/level-1/hex.md).
 
 ## Bugs
 

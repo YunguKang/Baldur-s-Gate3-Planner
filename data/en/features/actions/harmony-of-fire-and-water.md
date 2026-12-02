@@ -20,16 +20,16 @@ properties:
 
 # Harmony of Fire and Water
 
-**Harmony of Fire and Water** is a class action that allows the [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) Monk to recover half of their max [Ki Points](https://bg3.wiki/wiki/Ki_Point) outside of combat, but can only be used once per long rest.
+**Harmony of Fire and Water** is a class action that allows the [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk to recover half of their max [Ki Points](../other/ki-point.md) outside of combat, but can only be used once per long rest.
 
 ## Description
 
-While not in combat, regain half of your [Ki Points](https://bg3.wiki/wiki/Ki_Point) (rounded down).
+While not in combat, regain half of your [Ki Points](../other/ki-point.md) (rounded down).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 3: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)

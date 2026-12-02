@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When starting your turn on [Plant Growth Surface](https://bg3.wiki/wiki/Overgrown_Foliage) or [Vine Surface](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+When starting your turn on [Plant Growth Surface](../../conditions/overgrown-foliage.md) or [Vine Surface](../../conditions/difficult-terrain-vines.md) regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,15 +32,15 @@ UID
 
 **[Green Bed Regeneration](https://bg3.wiki/wiki/Green_Bed_Regeneration_(condition))**
 
-- When starting your turn on [Plant Growth Surface](https://bg3.wiki/wiki/Overgrown_Foliage) or [Vine Surface](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- When starting your turn on [Plant Growth Surface](../../conditions/overgrown-foliage.md) or [Vine Surface](../../conditions/difficult-terrain-vines.md) regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Armour of Landfall](https://bg3.wiki/wiki/Armour_of_Landfall)
+- [Armour of Landfall](../../equipment/armour/armour-of-landfall.md)
 
 ## Notes
 
 - Hit points can be repeatedly regained outside of combat by entering turn-based mode while standing in overgrowth or vine surfaces and repeatedly ending the turn until it is the wearer's next turn.
-- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) while keeping the healing aspect of this passive.
+- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) while keeping the healing aspect of this passive.

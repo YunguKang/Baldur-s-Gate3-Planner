@@ -19,13 +19,13 @@ uids:
 
 # Rakish Audacity
 
-**Rakish Audacity** is a passive feature available to [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler) rogues which grants a scaling bonus to [initiative](https://bg3.wiki/wiki/Initiative) and relaxes some of the requirements for triggering [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack).
+**Rakish Audacity** is a passive feature available to [Swashbuckler](../../classes/subclasses/swashbuckler.md) rogues which grants a scaling bonus to [initiative](../../core-rules/initiative.md) and relaxes some of the requirements for triggering [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md).
 
 ## Description
 
-You gain a +2 bonus to [initiative](https://bg3.wiki/wiki/Initiative) rolls. This scales with your rogue level.
+You gain a +2 bonus to [initiative](../../core-rules/initiative.md) rolls. This scales with your rogue level.
 
-You no longer need [Advantage](https://bg3.wiki/wiki/Advantage) to trigger [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack) as long as you are within 1.5 m (5 ft) of the target and don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).*[See: Bugs]*
+You no longer need [Advantage](../../core-rules/advantage.md) to trigger [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) as long as you are within 1.5 m (5 ft) of the target and don't have [Disadvantage](../../core-rules/advantage.md).*[See: Bugs]*
 
 ## At higher levels
 
@@ -46,8 +46,8 @@ Boost context: `OnCombatStarted`
 
 Classes:
 
-- Class level 3: [Swashbuckler](https://bg3.wiki/wiki/Swashbuckler)
+- Class level 3: [Swashbuckler](../../classes/subclasses/swashbuckler.md)
 
 ## Bugs
 
-- The description regarding Sneak Attack is incorrect. See [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee)) / [Rakish Sneak Attack (Ranged)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Ranged)) for additional information.
+- The description regarding Sneak Attack is incorrect. See [Rakish Sneak Attack (Melee)](../actions/rakish-sneak-attack-melee.md) / [Rakish Sneak Attack (Ranged)](../actions/rakish-sneak-attack-ranged.md) for additional information.

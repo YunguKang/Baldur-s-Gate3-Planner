@@ -26,20 +26,20 @@ properties:
 
 > This article is about the Illusion wizard class action. For other uses, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
 
-**See Invisibility** is an [Illusion School](https://bg3.wiki/wiki/Illusion_School) wizard class action granted at level 6. It lets these wizards see nearby invisible creatures and objects until [Long Rest](https://bg3.wiki/wiki/Long_Rest). The effect is equivalent to the spell [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+**See Invisibility** is an [Illusion School](../../classes/subclasses/illusion-school.md) wizard class action granted at level 6. It lets these wizards see nearby invisible creatures and objects until [Long Rest](../../core-rules/resting.md). The effect is equivalent to the spell [See Invisibility](../../spells/level-2/see-invisibility.md).
 
 ## Description
 
-Glimpse [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Glimpse [Invisible](../../conditions/invisible.md) creatures, and possibly reveal them to others.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 9 m (30 ft) Radius
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,27 +53,27 @@ Spell flags
 
 ## Condition: See Invisibility
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))**
+**[See Invisibility](../../conditions/see-invisibility-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Condition: Revealed
 
 **[Revealed](https://bg3.wiki/wiki/Revealed)**
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-Affected entity lost its [Invisibility](https://bg3.wiki/wiki/Invisible) due to the effects of [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)).
+Affected entity lost its [Invisibility](../../conditions/invisible.md) due to the effects of [See Invisibility](../../conditions/see-invisibility-condition.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Illusion School](https://bg3.wiki/wiki/Illusion_School)
+- Class level 6: [Illusion School](../../classes/subclasses/illusion-school.md)
 
 ## Notes
 
-- Invisible enemies within the radius make a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Revealed](https://bg3.wiki/wiki/Revealed). Invisible objects are revealed without a roll.
+- Invisible enemies within the radius make a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Revealed](https://bg3.wiki/wiki/Revealed). Invisible objects are revealed without a roll.

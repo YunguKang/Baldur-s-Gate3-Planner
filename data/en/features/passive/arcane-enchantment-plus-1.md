@@ -16,13 +16,13 @@ uids:
 
 # Arcane Enchantment (+1)
 
-> Not to be confused with [Arcane Enchantment (+2)](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B2))
+> Not to be confused with [Arcane Enchantment (+2)](arcane-enchantment-plus-2.md)
 
 **Arcane Enchantment** is a passive feature that boosts a caster's spellcasting ability.
 
 ## Description
 
-You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
 ## Technical details
 
@@ -34,24 +34,24 @@ UID
 
 Granted by the weapons:
 
-- [Caitiff Staff](https://bg3.wiki/wiki/Caitiff_Staff)
-- [Despair of Athkatla](https://bg3.wiki/wiki/Despair_of_Athkatla)
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir)
-- [Melf's First Staff](https://bg3.wiki/wiki/Melf%27s_First_Staff)
-- [Staff of Spellpower](https://bg3.wiki/wiki/Staff_of_Spellpower)
-- [Staff of the Emperor](https://bg3.wiki/wiki/Staff_of_the_Emperor)
-- [Woe](https://bg3.wiki/wiki/Woe)
+- [Caitiff Staff](../../equipment/weapons/caitiff-staff.md)
+- [Despair of Athkatla](../../equipment/weapons/despair-of-athkatla.md)
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md)
+- [Melf's First Staff](../../equipment/weapons/melfs-first-staff.md)
+- [Staff of Spellpower](../../equipment/weapons/staff-of-spellpower.md)
+- [Staff of the Emperor](../../equipment/weapons/staff-of-the-emperor.md)
+- [Woe](../../equipment/weapons/woe.md)
 
 Granted by the equipment:
 
-- [Cloak of the Weave](https://bg3.wiki/wiki/Cloak_of_the_Weave)
-- [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric%27s_Shield)
-- [Robe of the Weave](https://bg3.wiki/wiki/Robe_of_the_Weave)
+- [Cloak of the Weave](../../equipment/cloaks/cloak-of-the-weave.md)
+- [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield)
+- [Robe of the Weave](../../equipment/armour/robe-of-the-weave.md)
 
 Used by creatures:
 
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr), [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Lorroakan](https://bg3.wiki/wiki/Lorroakan), [The Emperor](https://bg3.wiki/wiki/The_Emperor)
+- [Cazador Szarr](../../creatures/cazador-szarr.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Lorroakan](../../creatures/lorroakan.md), [The Emperor](../../creatures/the-emperor.md)
 
 ## Brief preview
 
-+1 to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
++1 to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.

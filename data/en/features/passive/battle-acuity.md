@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Whenever you deal damage with a weapon attack, you gain [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity) for 2 turns.
+Whenever you deal damage with a weapon attack, you gain [Arcane Acuity](../../conditions/arcane-acuity.md) for 2 turns.
 
 ## Technical details
 
@@ -33,18 +33,18 @@ Stats functor context: `OnDamage`
 
 ## Condition: Arcane Acuity
 
-**[Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity)**
+**[Arcane Acuity](../../conditions/arcane-acuity.md)**
 
 Duration: 2 turns
 
-- Affected entity has a +1 bonus to its spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and spell [Difficulty Class](https://bg3.wiki/wiki/Spell_save_DC) for each remaining turn.
+- Affected entity has a +1 bonus to its spell [Attack Rolls](../../core-rules/attacks.md) and spell [Difficulty Class](../../core-rules/dice-rolls.md) for each remaining turn.
 - Reduce the duration by 2 each time the entity takes damage.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Helmet of Arcane Acuity](https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity)
+- [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md)
 
 ## Notes
 
@@ -52,4 +52,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- Battle Acuity triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and the various [Smite](https://bg3.wiki/wiki/Smite) spells.
+- Battle Acuity triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](../../spells/level-0/booming-blade.md) and the various [Smite](../../spells/other/smite.md) spells.

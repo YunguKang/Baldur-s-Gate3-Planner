@@ -17,13 +17,13 @@ uids:
 
 # Lucky (reactions)
 
-> This article is about the passive that grants reactions to attack rolls and saving throws. For the toggleable passive that affects ability checks, see [Lucky (ability check)](https://bg3.wiki/wiki/Lucky_(ability_check)). For the feat, see [Lucky (feat)](https://bg3.wiki/wiki/Lucky_(feat)).
+> This article is about the passive that grants reactions to attack rolls and saving throws. For the toggleable passive that affects ability checks, see [Lucky (ability check)](lucky-ability-check.md). For the feat, see [Lucky (feat)](https://bg3.wiki/wiki/Lucky_(feat)).
 
-**Lucky** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants a creature the ability to spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to reroll their own attack rolls, reroll their own saving throws, or reroll an enemy's attack roll.
+**Lucky** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants a creature the ability to spend a [Luck Point](../../core-rules/luck-point.md) to reroll their own attack rolls, reroll their own saving throws, or reroll an enemy's attack roll.
 
 ## Description
 
-You can use a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next [attack roll](https://bg3.wiki/wiki/Attack_roll) or [saving throw](https://bg3.wiki/wiki/Saving_throw), or to make an enemy reroll their attack roll.
+You can use a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../core-rules/advantage.md) on your next [attack roll](../../core-rules/attacks.md) or [saving throw](../../core-rules/saving-throws.md), or to make an enemy reroll their attack roll.
 
 ## Technical details
 
@@ -35,16 +35,16 @@ UID
 
 [Lucky: Reroll with Advantage](https://bg3.wiki/wiki/Lucky:_Reroll_with_Advantage) (Luck Point)
 
-Spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to gain [Advantage](https://bg3.wiki/wiki/Advantage) on your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Spend a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../core-rules/advantage.md) on your [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md).
 
 - Ask
 - UID `Interrupt_Lucky_RollAdditionalDie`
 
 ## Reaction: Lucky: Reroll Attacker's Die
 
-[Lucky: Reroll Attacker's Die](https://bg3.wiki/wiki/Lucky:_Reroll_Attacker%27s_Die) (Luck Point)
+[Lucky: Reroll Attacker's Die](https://bg3.wiki/wiki/Lucky:_Reroll_Attacker's_Die) (Luck Point)
 
-Spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to force a creature to reroll its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Spend a [Luck Point](../../core-rules/luck-point.md) to force a creature to reroll its [Attack Roll](../../core-rules/attacks.md).
 
 - Ask
 - UID `Interrupt_Lucky_ReplaceAttackersDie`
@@ -55,4 +55,4 @@ Granted by the feats: [Lucky (feat)](https://bg3.wiki/wiki/Lucky_(feat))
 
 ## Notes
 
-- This passive stacks with the racial passive feature [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck).
+- This passive stacks with the racial passive feature [Halfling Luck](halfling-luck.md).

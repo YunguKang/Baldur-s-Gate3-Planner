@@ -16,11 +16,11 @@ uids:
 
 # Lifedrinker
 
-**Lifedrinker** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) passive feature from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It grants the user's melee attacks additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage equal to their [Charisma](https://bg3.wiki/wiki/Charisma) modifier.
+**Lifedrinker** is an [Eldritch Invocation](../other/eldritch-invocation.md) passive feature from the [Warlock](../../classes/warlock.md) class. It grants the user's melee attacks additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage equal to their [Charisma](../../core-rules/abilities/charisma.md) modifier.
 
 ## Description
 
-Attacks made with your melee weapon deal additional necrotic damage equal to your [Charisma](https://bg3.wiki/wiki/Charisma) modifier.
+Attacks made with your melee weapon deal additional necrotic damage equal to your [Charisma](../../core-rules/abilities/charisma.md) modifier.
 
 ## Technical details
 
@@ -36,7 +36,7 @@ Stats functor context: `OnAttack`
 
 Classes:
 
-- Class level 12: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 12: [Warlock](../../classes/warlock.md)
 
 ## Notes
 

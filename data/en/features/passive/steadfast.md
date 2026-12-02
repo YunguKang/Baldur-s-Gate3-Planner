@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You cannot be forcibly moved by a foe's spells or actions, and you ignore the effects of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+You cannot be forcibly moved by a foe's spells or actions, and you ignore the effects of [Difficult Terrain](../../conditions/difficult-terrain.md).
 
 ## Technical details
 
@@ -33,19 +33,19 @@ UID
 
 Granted by the equipment:
 
-- [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots)
+- [Helldusk Boots](../../equipment/footwear/helldusk-boots.md)
 
 ## Notes
 
 Steadfast prevents the following conditions from applying:
 
-- All conditions in the [Prone](https://bg3.wiki/wiki/Prone_(status_group)) status group
-- [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)
+- All conditions in the [Prone](../../conditions/technical/prone-status-group.md) status group
+- [Difficult Terrain](../../conditions/difficult-terrain.md)
 - [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) from [Lava](https://bg3.wiki/wiki/Lava) surfaces
 - [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) from [Mud](https://bg3.wiki/wiki/Mud) surfaces
-- [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) from [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) surfaces
-- [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) from [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) from the [Plant Growth](https://bg3.wiki/wiki/Plant_Growth) spell
+- [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) from [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) surfaces
+- [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) from [Web](../../core-rules/surfaces/web-surface.md) surfaces
+- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) from the [Plant Growth](../../spells/level-3/plant-growth.md) spell
 
 ## Bugs
 

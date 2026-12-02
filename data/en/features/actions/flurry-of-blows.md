@@ -25,7 +25,7 @@ properties:
 
 # Flurry of Blows
 
-**Flurry of Blows** is a [Monk](https://bg3.wiki/wiki/Monk) class action. It allows a monk to make two rapid unarmed strikes at a target. Unlike [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike), this attack does not need to follow a normal weapon or unarmed attack.
+**Flurry of Blows** is a [Monk](../../classes/monk.md) class action. It allows a monk to make two rapid unarmed strikes at a target. Unlike [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md), this attack does not need to follow a normal weapon or unarmed attack.
 
 ## Description
 
@@ -33,10 +33,10 @@ Punch twice in quick succession.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -53,11 +53,11 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 Classes:
 
-- Class level 1: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 1: [Monk](../../classes/monk.md)
 
 ## Notes
 
-- This attack is equivalent to two [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes), [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), and [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body).
-- This attack does not trigger [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) since it does not use an [Action](https://bg3.wiki/wiki/Resources#Action).
-- [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) Monks can learn additional variants of Flurry of Blows with extra effects.
-- Additional sources of [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) such as [Wholeness of Body](https://bg3.wiki/wiki/Wholeness_of_Body) or [Fast Hands](https://bg3.wiki/wiki/Fast_Hands) may be used to execute this attack multiple times per turn.
+- This attack is equivalent to two [Unarmed Strikes](unarmed-strike.md) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md), [Martial Arts: Dextrous Attacks](../passive/martial-arts-dextrous-attacks.md), and [Manifestation of Body](../passive/manifestation-of-body.md).
+- This attack does not trigger [Extra Attack](../passive/extra-attack.md) since it does not use an [Action](../../core-rules/resources.md).
+- [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) Monks can learn additional variants of Flurry of Blows with extra effects.
+- Additional sources of [Bonus Action](../../core-rules/resources.md) such as [Wholeness of Body](wholeness-of-body.md) or [Fast Hands](../passive/fast-hands.md) may be used to execute this attack multiple times per turn.

@@ -18,17 +18,17 @@ properties:
 
 # Improved Abjuration
 
-**Improved Abjuration** is a passive feature of the [Abjuration School](https://bg3.wiki/wiki/Abjuration_School) Wizard. When you take a [Short Rest](https://bg3.wiki/wiki/Short_Rest), you can boost your Arcane Ward charges by your wizard level.
+**Improved Abjuration** is a passive feature of the [Abjuration School](../../classes/subclasses/abjuration-school.md) Wizard. When you take a [Short Rest](../../core-rules/resting.md), you can boost your Arcane Ward charges by your wizard level.
 
 ## Description
 
-Each time you take a [Short Rest](https://bg3.wiki/wiki/Short_Rest), the intensity of your [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) increases by an amount equal to your wizard level.
+Each time you take a [Short Rest](../../core-rules/resting.md), the intensity of your [Arcane Ward](arcane-ward.md) increases by an amount equal to your wizard level.
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -44,4 +44,4 @@ Stats functor context: `OnShortRest`
 
 Classes:
 
-- Class level 10: [Abjuration School](https://bg3.wiki/wiki/Abjuration_School)
+- Class level 10: [Abjuration School](../../classes/subclasses/abjuration-school.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Druidic vines cannot [Ensnare](https://bg3.wiki/wiki/Entangled) you and do not count as difficult terrain.
+Druidic vines cannot [Ensnare](../../conditions/entangled.md) you and do not count as difficult terrain.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 Granted by the weapons:
 
-- [Pale Oak](https://bg3.wiki/wiki/Pale_Oak)
+- [Pale Oak](../../equipment/weapons/pale-oak.md)
 
 ## Notes
 
-- Faithwarden's Stride only blocks the [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) condition instead of the usual [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) condition.
-- Faithwarden's Stride's in-game tooltip states vines cannot "ensnare" you, however it actually blocks [Entangled](https://bg3.wiki/wiki/Entangled) rather than [Ensnared](https://bg3.wiki/wiki/Ensnared)
+- Faithwarden's Stride only blocks the [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) condition instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.
+- Faithwarden's Stride's in-game tooltip states vines cannot "ensnare" you, however it actually blocks [Entangled](../../conditions/entangled.md) rather than [Ensnared](https://bg3.wiki/wiki/Ensnared)
 - Faithwarden's Stride also has no effect on the vines Jaheira casts on the party leader upon first entering Last Light Inn; the character will still be restrained in the cutscene.

@@ -16,11 +16,11 @@ uids:
 
 # Minions of Chaos
 
-**Minions of Chaos** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You learn how to cast **Conjure Elemental**.
+**Minions of Chaos** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You learn how to cast **Conjure Elemental**.
 
 ## Description
 
-You can cast [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Conjure Elemental](../../spells/level-5/conjure-elemental.md) with a Warlock [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,10 +30,10 @@ UID
 
 ## Grants:
 
-- [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+- [Conjure Elemental](../../spells/level-5/conjure-elemental.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 9: [Warlock](../../classes/warlock.md)

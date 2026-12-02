@@ -20,11 +20,11 @@ uids:
 
 # Bend Luck (passive feature)
 
-**Bend Luck** is a passive feature granted to [Wild Magic sorcerers](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)).
+**Bend Luck** is a passive feature granted to [Wild Magic sorcerers](../../classes/subclasses/wild-magic-sorcerer-subclass.md).
 
 ## Description
 
-When a creature you can see makes an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can use your reaction and spend 2 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) to roll 1d4, applying the number rolled as a bonus or penalty (your choice) to the creature's roll.
+When a creature you can see makes an [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), or a [Saving Throw](../../core-rules/saving-throws.md), you can use your reaction and spend 2 [Sorcery Points](../../core-rules/sorcery-point.md) to roll 1d4, applying the number rolled as a bonus or penalty (your choice) to the creature's roll.
 
 ## Technical details
 
@@ -36,13 +36,13 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Bend Luck](https://bg3.wiki/wiki/Bend_Luck)
+- [Bend Luck](../actions/bend-luck.md)
 
 ## Reaction: Bend Luck
 
 Bend Luck (Reaction + 2 Sorcery Point)
 
-When an ally makes an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it receives a +1d4 bonus.
+When an ally makes an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md), it receives a +1d4 bonus.
 
 - Targets: An Ally
 - Ask
@@ -52,7 +52,7 @@ When an ally makes an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Savin
 
 Bend Luck (Reaction + 2 Sorcery Point)
 
-When an enemy makes an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it receives a -1d4 penalty.
+When an enemy makes an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md), it receives a -1d4 penalty.
 
 - Targets: An Enemy
 - Ask
@@ -62,8 +62,8 @@ When an enemy makes an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Savi
 
 Classes:
 
-- Class level 6: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 6: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)
 
 ## Bugs
 
-- Due to a bug in reaction processing, if Bend Luck forces an enemy to fail a saving throw, a few abilities with multiple requirements have those requirements ignored. This is known to happen with [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot), [Profane Scourge](https://bg3.wiki/wiki/Profane_Scourge), and [Slay](https://bg3.wiki/wiki/Slay).
+- Due to a bug in reaction processing, if Bend Luck forces an enemy to fail a saving throw, a few abilities with multiple requirements have those requirements ignored. This is known to happen with [Piercing Shot](../actions/piercing-shot.md), [Profane Scourge](../actions/profane-scourge.md), and [Slay](https://bg3.wiki/wiki/Slay).

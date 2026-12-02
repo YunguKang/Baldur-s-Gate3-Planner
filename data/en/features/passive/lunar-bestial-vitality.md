@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain 22 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) after casting [Wild Shape](https://bg3.wiki/wiki/Wild_Shape). While those temporary hit points are active reduce all incoming damage by 1.
+You gain 22 [temporary hit points](../../core-rules/hit-points.md) after casting [Wild Shape](../actions/wild-shape.md). While those temporary hit points are active reduce all incoming damage by 1.
 
 Can only have temporary hit points from one source.
 
@@ -35,19 +35,19 @@ UID
 
 **[Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality)**
 
-- You have 22 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). While having the temporary hit points, all incoming damage is reduced by 1.
+- You have 22 [temporary hit points](../../core-rules/hit-points.md). While having the temporary hit points, all incoming damage is reduced by 1.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking)
+- [Armour of Moonbasking](../../equipment/armour/armour-of-moonbasking.md)
 
 ## Notes
 
-- Circle of the Stars [Starry Form](https://bg3.wiki/wiki/Starry_Form) counts as [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) for the purposes of **Lunar Bestial Vitality**.
-- Speaking to a party member in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and then ending the conversation briefly undoes the transformation, thus causing the temporary hit points to be refreshed.
+- Circle of the Stars [Starry Form](starry-form.md) counts as [Wild Shape](../actions/wild-shape.md) for the purposes of **Lunar Bestial Vitality**.
+- Speaking to a party member in [Wild Shape](../actions/wild-shape.md) and then ending the conversation briefly undoes the transformation, thus causing the temporary hit points to be refreshed.
 
 ## Bugs
 
-- Switching Starry Forms with [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations), or dismissing a disguise from [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) while affected by a Starry Form, removes the temporary hit points from [Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality). The AC and saving throw bonus from Lunar Protection remains.
+- Switching Starry Forms with [Twinkling Constellations](twinkling-constellations.md), or dismissing a disguise from [Disguise Self](../../spells/level-1/disguise-self.md) while affected by a Starry Form, removes the temporary hit points from [Lunar Vitality](https://bg3.wiki/wiki/Lunar_Vitality). The AC and saving throw bonus from Lunar Protection remains.

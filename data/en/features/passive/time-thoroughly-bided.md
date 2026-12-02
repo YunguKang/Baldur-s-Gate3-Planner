@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer gains [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge) whenever they are hit by a melee attack.
+The wearer gains [Arcane Charge](../../conditions/arcane-charge.md) whenever they are hit by a melee attack.
 
 ## Technical details
 
@@ -32,19 +32,19 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Arcane Charge
 
-**[Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge)**
+**[Arcane Charge](../../conditions/arcane-charge.md)**
 
 Duration: 2 turns
 
-- While damaging [Threatened](https://bg3.wiki/wiki/Threatened) entities, deal +2 bonus damage with spells.*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Charge#Bugs)]*
+- While damaging [Threatened](../../conditions/threatened.md) entities, deal +2 bonus damage with spells.*[[See: Bugs](../../conditions/arcane-charge.md)]*
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Bided Time](https://bg3.wiki/wiki/Bided_Time)
+- [Bided Time](../../equipment/armour/bided-time.md)
 
 ## Notes
 
-- The tooltip for Time Thoroughly Bided does not mention that the wearer receives 2 turns of [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge), and any following hits merely reset its duration back to 2 turns.
-- [Blood Sacrifice](https://bg3.wiki/wiki/Blood_Sacrifice) or an attack made by a party member does not trigger Arcane Charge.
+- The tooltip for Time Thoroughly Bided does not mention that the wearer receives 2 turns of [Arcane Charge](../../conditions/arcane-charge.md), and any following hits merely reset its duration back to 2 turns.
+- [Blood Sacrifice](../actions/blood-sacrifice.md) or an attack made by a party member does not trigger Arcane Charge.

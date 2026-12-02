@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You can't be [Frightened](https://bg3.wiki/wiki/Frightened)
+You can't be [Frightened](../../conditions/frightened.md)
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Cerebral Citadel Armour](https://bg3.wiki/wiki/Cerebral_Citadel_Armour)
+- [Cerebral Citadel Armour](../../equipment/armour/cerebral-citadel-armour.md)
 
 ## Notes
 
-- In addition to the Frightened condition, **Frightened Immunity** also prevents every condition in the [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) status group.
+- In addition to the Frightened condition, **Frightened Immunity** also prevents every condition in the [Frightened](../../conditions/technical/frightened-status-group.md) status group.

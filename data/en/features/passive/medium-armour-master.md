@@ -16,11 +16,11 @@ uids:
 
 # Medium Armour Master
 
-**Medium Armour Master** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It negates the [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to [Stealth](https://bg3.wiki/wiki/Stealth) checks and increases the maximum Dexterity bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) when wearing Medium Armour.
+**Medium Armour Master** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It negates the [Disadvantage](../../core-rules/advantage.md) to [Stealth](../../core-rules/skills/stealth.md) checks and increases the maximum Dexterity bonus to [Armour Class](../../core-rules/armour-class.md) when wearing Medium Armour.
 
 ## Description
 
-When you wear Medium Armour, it doesn't impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks. The bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) you can gain from your [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier also becomes +3 instead of +2.
+When you wear Medium Armour, it doesn't impose [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks. The bonus to [Armour Class](../../core-rules/armour-class.md) you can gain from your [Dexterity](../../core-rules/abilities/dexterity.md) Modifier also becomes +3 instead of +2.
 
 ## Technical details
 
@@ -34,12 +34,12 @@ Boost context: `OnCreate`, `OnEquip`
 
 ## How to learn
 
-Granted by the feats: [Medium Armour Master (feat)](https://bg3.wiki/wiki/Medium_Armour_Master_(feat))
+Granted by the feats: [Medium Armour Master (feat)](../../feats/feats.md)
 
 ## Notes
 
-- The AC bonus increase can also be gained from [Magic Initiate: Cleric](https://bg3.wiki/wiki/Magic_Initiate:_Cleric).
+- The AC bonus increase can also be gained from [Magic Initiate: Cleric](magic-initiate-cleric.md).
 
 ## Bugs
 
-- This passive will break the [Exotic Material](https://bg3.wiki/wiki/Exotic_Material) feature of [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass).
+- This passive will break the [Exotic Material](exotic-material.md) feature of [Sharpened Snare Cuirass](../../equipment/armour/sharpened-snare-cuirass.md).

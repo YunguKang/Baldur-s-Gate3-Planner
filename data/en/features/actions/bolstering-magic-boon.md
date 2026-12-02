@@ -21,18 +21,18 @@ properties:
 
 # Bolstering Magic: Boon
 
-**Bolstering Magic: Boon** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) class action. This ability gives bonuses to attack rolls and ability checks for up to a minute, once per long rest.
+**Bolstering Magic: Boon** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) class action. This ability gives bonuses to attack rolls and ability checks for up to a minute, once per long rest.
 
 ## Description
 
-You or an ally receive **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check) for 10 turns.
+You or an ally receive **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md) for 10 turns.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,10 +50,10 @@ Spell flags
 
 Duration: 10 turns
 
-- Bolstered by wild magic. Has a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- Bolstered by wild magic. Has a **+1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 6: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)

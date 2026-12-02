@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +1 bonus to [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+Gain a +1 bonus to [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md)
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 Granted by the equipment:
 
-- [Breastplate +2](https://bg3.wiki/wiki/Breastplate_%2B2)
-- [Chain Shirt +2](https://bg3.wiki/wiki/Chain_Shirt_%2B2)
-- [Hedge Wanderer Armour](https://bg3.wiki/wiki/Hedge_Wanderer_Armour)
-- [Hide Armour +1](https://bg3.wiki/wiki/Hide_Armour_%2B1)
-- [Hide Armour +2](https://bg3.wiki/wiki/Hide_Armour_%2B2)
-- [Leather Armour +2](https://bg3.wiki/wiki/Leather_Armour_%2B2)
+- [Breastplate +2](../../equipment/armour/breastplate-plus-2.md)
+- [Chain Shirt +2](../../equipment/armour/chain-shirt-plus-2.md)
+- [Hedge Wanderer Armour](../../equipment/armour/hedge-wanderer-armour.md)
+- [Hide Armour +1](../../equipment/armour/hide-armour-plus-1.md)
+- [Hide Armour +2](../../equipment/armour/hide-armour-plus-2.md)
+- [Leather Armour +2](../../equipment/armour/leather-armour-plus-2.md)
 
 Used by creatures:
 
-- [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene)
+- [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md)
 
 ## Notes
 

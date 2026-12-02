@@ -20,23 +20,23 @@ properties:
 
 # Lunar Mend
 
-**Lunar Mend** is a [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) druid bonus action. It allows [wild shaped](https://bg3.wiki/wiki/Wild_shape) Moon druids to expend spell slots to heal themselves.
+**Lunar Mend** is a [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) druid bonus action. It allows [wild shaped](https://bg3.wiki/wiki/Wild_shape) Moon druids to expend spell slots to heal themselves.
 
 ## Description
 
-Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped.
+Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped.
 
-You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Healing: 1~8**: 1d8 [Healing](https://bg3.wiki/wiki/Healing) (Per spell slot level)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../../spells/spells.md)
+- **Healing: 1~8**: 1d8 [Healing](../../core-rules/healing.md) (Per spell slot level)
 - **Details**: Range: Self
 
 ## At higher levels
 
-When cast at a higher level, the amount restored increases by +1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot Level above 1st.
+When cast at a higher level, the amount restored increases by +1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot Level above 1st.
 
 ## Technical details
 
@@ -52,4 +52,4 @@ Spell flags
 
 Classes:
 
-- Class level 2: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 2: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)

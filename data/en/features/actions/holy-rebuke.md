@@ -22,16 +22,16 @@ properties:
 
 # Holy Rebuke
 
-**Holy Rebuke** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) paladins. This ability allows these paladins to grant a target a vengeful aura that damages the attacker each time the target is hit in melee.
+**Holy Rebuke** is a [Channel Oath](../other/channel-oath-charge.md) action available to [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) paladins. This ability allows these paladins to grant a target a vengeful aura that damages the attacker each time the target is hit in melee.
 
 ## Description
 
-Call upon your Oath to grant a vengeful aura that deals 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage to anyone who hits them with a melee attack.
+Call upon your Oath to grant a vengeful aura that deals 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage to anyone who hits them with a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
-- **Damage: 1~4**: 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) (When hit by a melee attack)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
+- **Damage: 1~4**: 1d4 [Radiant](../../core-rules/damage-types/radiant.md) (When hit by a melee attack)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -47,10 +47,10 @@ UID
 Duration: 2 turns
 
 - Affected entity is protected by a vengeful aura.
-- Attackers take 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage when they hit the entity with a melee attack.
+- Attackers take 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage when they hit the entity with a melee attack.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion)
+- Class level 1: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-On a hit, inflict [Wet](https://bg3.wiki/wiki/Wet) and create a 2 m (7 ft) [Water](https://bg3.wiki/wiki/Water_(surface)) surface centred around the target.
+On a hit, inflict [Wet](../../conditions/wet.md) and create a 2 m (7 ft) [Water](../../core-rules/surfaces/water-surface.md) surface centred around the target.
 
 ## Technical details
 
@@ -32,20 +32,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Trident of the Waves](https://bg3.wiki/wiki/Trident_of_the_Waves)
+- [Trident of the Waves](../../equipment/weapons/trident-of-the-waves.md)

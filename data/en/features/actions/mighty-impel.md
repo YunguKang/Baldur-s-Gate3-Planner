@@ -18,7 +18,7 @@ properties:
 
 # Mighty Impel
 
-**Mighty Impel** is a [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarian class action that allows them to throw creatures or objects.
+**Mighty Impel** is a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarian class action that allows them to throw creatures or objects.
 
 ## Description
 
@@ -30,17 +30,17 @@ Must be Enraged.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+- Class level 10: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
 ## Notes
 
-- Unlike normal [Throw](https://bg3.wiki/wiki/Throw), the range of this action is fixed to 9 m (30 ft) and is unaffected by the barbarian's Strength or the thrown objects weight. This usually results in a longer range when throwing heavy creatures, except for very high Strength characters (e.g. with [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength)).
+- Unlike normal [Throw](throw.md), the range of this action is fixed to 9 m (30 ft) and is unaffected by the barbarian's Strength or the thrown objects weight. This usually results in a longer range when throwing heavy creatures, except for very high Strength characters (e.g. with [Elixir of Cloud Giant Strength](../../items/consumables/elixir-of-cloud-giant-strength.md)).
 - There is also no Strength requirement to pick up heavy creatures or objects.
-- Otherwise, this action behaves much like a bonus action [Throw](https://bg3.wiki/wiki/Throw) so refer to that page for details.
+- Otherwise, this action behaves much like a bonus action [Throw](throw.md) so refer to that page for details.

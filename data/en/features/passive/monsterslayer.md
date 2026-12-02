@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-This weapon deals an additional **1d4** damage against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type foes.
+This weapon deals an additional **1d4** damage against [Monstrosity](../../creatures/monstrosity.md) type foes.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the weapons:
 
-- [Monster Slayer Glaive](https://bg3.wiki/wiki/Monster_Slayer_Glaive)
+- [Monster Slayer Glaive](../../equipment/weapons/monster-slayer-glaive.md)
 
 ## Bugs
 

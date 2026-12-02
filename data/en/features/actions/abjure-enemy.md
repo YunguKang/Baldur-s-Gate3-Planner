@@ -23,19 +23,19 @@ properties:
 
 # Abjure Enemy
 
-**Abjure Enemy** is an [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) Paladin class action. This ability allows them to [Frighten](https://bg3.wiki/wiki/Frightened_(condition)) an enemy.
+**Abjure Enemy** is an [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md) Paladin class action. This ability allows them to [Frighten](../../conditions/frightened.md) an enemy.
 
 ## Description
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](../../core-rules/advantage.md) on [ability checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../../core-rules/advantage.md) on this [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Target is [Slowed](https://bg3.wiki/wiki/Abjure_Enemy:_Slow) instead.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) (On Save: Target is [Slowed](https://bg3.wiki/wiki/Abjure_Enemy:_Slow) instead.)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -54,9 +54,9 @@ Spell flags
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The affected creature cannot move. Frightened creatures also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The affected creature cannot move. Frightened creatures also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Condition: Abjure Enemy: Slow
 
@@ -64,10 +64,10 @@ Duration: 3 turns
 
 Duration: 3 turns
 
-- The affected creature's [Movement speed](https://bg3.wiki/wiki/Movement_speed) is halved. Taking damage ends this condition.
+- The affected creature's [Movement speed](../../core-rules/resources.md) is halved. Taking damage ends this condition.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+- Class level 3: [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md)

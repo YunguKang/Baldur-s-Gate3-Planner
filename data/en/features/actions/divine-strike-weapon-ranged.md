@@ -28,20 +28,20 @@ properties:
 
 # Divine Strike: Weapon (Ranged)
 
-> This article is about the ranged version. For the melee version, see [Divine Strike: Weapon (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Melee)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the ranged version. For the melee version, see [Divine Strike: Weapon (Melee)](divine-strike-weapon-melee.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Weapon (Ranged)** is a [War Domain](https://bg3.wiki/wiki/War_Domain) cleric weapon action and reaction; it deals extra damage upon a ranged weapon strike.
+**Divine Strike: Weapon (Ranged)** is a [War Domain](../../classes/subclasses/war-domain.md) cleric weapon action and reaction; it deals extra damage upon a ranged weapon strike.
 
 ## Description
 
-Deal an additional 1d8 [Weapon](https://bg3.wiki/wiki/Weapon).
+Deal an additional 1d8 [Weapon](../../equipment/weapons/weapons.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -59,7 +59,7 @@ CanDualWield, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundR
 
 Divine Strike: Weapon (Ranged)
 
-Deal an additional 1d8 [Weapon](https://bg3.wiki/wiki/Weapon).
+Deal an additional 1d8 [Weapon](../../equipment/weapons/weapons.md).
 
 - Recharge: Per turn
 - Ask
@@ -69,7 +69,7 @@ Deal an additional 1d8 [Weapon](https://bg3.wiki/wiki/Weapon).
 
 Divine Strike on Critical: Weapon (Ranged)
 
-Deal an additional 2d8 [Weapon](https://bg3.wiki/wiki/Weapon).
+Deal an additional 2d8 [Weapon](../../equipment/weapons/weapons.md).
 
 - Recharge: Per turn
 - Ask
@@ -77,15 +77,15 @@ Deal an additional 2d8 [Weapon](https://bg3.wiki/wiki/Weapon).
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Weapon](https://bg3.wiki/wiki/Divine_Strike:_Weapon)
+This spell is a variation of:<br>[Divine Strike: Weapon](divine-strike-weapon.md)
 
 ## Notes
 
-- The bonus damage of this attack matches the main-hand weapon damage. This usually means [Piercing](https://bg3.wiki/wiki/Piercing) damage, but it can also be [Force](https://bg3.wiki/wiki/Force) with the [Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser). The main-hand weapon's damage type is used even if the triggering attack was made with an offhand weapon.
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- The bonus damage of this attack matches the main-hand weapon damage. This usually means [Piercing](../../core-rules/damage-types/piercing.md) damage, but it can also be [Force](../../core-rules/damage-types/force.md) with the [Ne'er Misser](../../equipment/weapons/neer-misser.md). The main-hand weapon's damage type is used even if the triggering attack was made with an offhand weapon.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 
-- When wielding two [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows) and Dual Wielding toggle enabled, this attack consumes both an [Action](https://bg3.wiki/wiki/Resources#Action) and [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), but the offhand attack is not performed.
+- When wielding two [Hand Crossbows](../../equipment/other/hand-crossbows.md) and Dual Wielding toggle enabled, this attack consumes both an [Action](../../core-rules/resources.md) and [Bonus Action](../../core-rules/resources.md), but the offhand attack is not performed.
 - This attack deals non-magical damage when used as an action, but deals magical damage when used as a post-strike reaction.

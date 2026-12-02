@@ -17,13 +17,13 @@ uids:
 
 # Aspect of the Beast: Wolverine
 
-**Aspect of the Beast: Wolverine** is a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian passive feature that infuses you with the relentlessness of a wolverine.
+**Aspect of the Beast: Wolverine** is a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian passive feature that infuses you with the relentlessness of a wolverine.
 
 ## Description
 
 The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.
 
-When you attack a [Bleeding](https://bg3.wiki/wiki/Bleeding) or [Poisoned](https://bg3.wiki/wiki/Poisoned) target, you also [Maim](https://bg3.wiki/wiki/Maimed) it for 1 turn
+When you attack a [Bleeding](../../conditions/bleeding.md) or [Poisoned](../../conditions/poisoned.md) target, you also [Maim](../../conditions/maimed.md) it for 1 turn
 
 ## Technical details
 
@@ -37,19 +37,19 @@ Stats functor context: `OnAttack`
 
 ## Condition: Maimed
 
-**[Maimed](https://bg3.wiki/wiki/Maimed)**
+**[Maimed](../../conditions/maimed.md)**
 
 Duration: 1 turn
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced to 0.
-- The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature's [Movement Speed](../../core-rules/resources.md) is reduced to 0.
+- The affected creature has [Disadvantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 - The condition is removed by healing.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Wildheart](../../classes/subclasses/wildheart.md)
 
 Used by creatures:
 
@@ -61,4 +61,4 @@ Used by creatures:
 
 ## Bugs
 
-- This passive lacks the conditional check that would limit its function to actual [attacks](https://bg3.wiki/wiki/Attacks) (e.g. actions that use an attack roll). As such, it will trigger on *any* action or effect that targets a creature. If the Barbarian themselves is [Bleeding](https://bg3.wiki/wiki/Bleeding) or [Poisoned](https://bg3.wiki/wiki/Poisoned), self-affecting actions such as [Dash](https://bg3.wiki/wiki/Dash) and [Aspect of the Beast: Honey Badger](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Honey_Badger) will apply the [Maimed](https://bg3.wiki/wiki/Maimed) condition to them.
+- This passive lacks the conditional check that would limit its function to actual [attacks](../../core-rules/attacks.md) (e.g. actions that use an attack roll). As such, it will trigger on *any* action or effect that targets a creature. If the Barbarian themselves is [Bleeding](../../conditions/bleeding.md) or [Poisoned](../../conditions/poisoned.md), self-affecting actions such as [Dash](../actions/dash.md) and [Aspect of the Beast: Honey Badger](aspect-of-the-beast-honey-badger.md) will apply the [Maimed](../../conditions/maimed.md) condition to them.

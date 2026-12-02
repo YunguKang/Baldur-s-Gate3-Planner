@@ -20,25 +20,25 @@ uids:
 
 # Arctic
 
-**Arctic** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land.
+**Arctic** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land.
 
 ## Description
 
-You can cast [Hold Person](https://bg3.wiki/wiki/Hold_Person) and [Spike Growth](https://bg3.wiki/wiki/Spike_Growth).
+You can cast [Hold Person](../../spells/level-2/hold-person.md) and [Spike Growth](../../spells/level-2/spike-growth.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm) and [Haste](https://bg3.wiki/wiki/Haste).
+You can cast [Sleet Storm](../../spells/level-3/sleet-storm.md) and [Haste](../../spells/level-3/haste.md).
 
 ### Level 7
 
-You can cast [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) and [Ice Storm](https://bg3.wiki/wiki/Ice_Storm).
+You can cast [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md) and [Ice Storm](../../spells/level-4/ice-storm.md).
 
 ### Level 9
 
-You can cast [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold) and [Contagion](https://bg3.wiki/wiki/Contagion).
+You can cast [Cone of Cold](../../spells/level-5/cone-of-cold.md) and [Contagion](../../spells/level-5/contagion.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-- [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
-- [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-- [Haste](https://bg3.wiki/wiki/Haste)
-- [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
-- [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
-- [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)
-- [Contagion](https://bg3.wiki/wiki/Contagion)
+- [Hold Person](../../spells/level-2/hold-person.md)
+- [Spike Growth](../../spells/level-2/spike-growth.md)
+- [Sleet Storm](../../spells/level-3/sleet-storm.md)
+- [Haste](../../spells/level-3/haste.md)
+- [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md)
+- [Ice Storm](../../spells/level-4/ice-storm.md)
+- [Cone of Cold](../../spells/level-5/cone-of-cold.md)
+- [Contagion](../../spells/level-5/contagion.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

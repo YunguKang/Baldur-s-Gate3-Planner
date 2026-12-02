@@ -20,13 +20,13 @@ properties:
 
 # Manifestation of Soul
 
-**Manifestation of Soul** is a togglable passive feature unique to [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) Monks at Level 6, that adds extra [Radiant](https://bg3.wiki/wiki/Radiant) damage based on your [Wisdom](https://bg3.wiki/wiki/Wisdom) Modifier to unarmed attacks.
+**Manifestation of Soul** is a togglable passive feature unique to [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) Monks at Level 6, that adds extra [Radiant](../../core-rules/damage-types/radiant.md) damage based on your [Wisdom](../../core-rules/abilities/wisdom.md) Modifier to unarmed attacks.
 
 ## Description
 
-Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
-Can't be used at the same time as [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body) or [Manifestation of Mind](https://bg3.wiki/wiki/Manifestation_of_Mind).
+Can't be used at the same time as [Manifestation of Body](manifestation-of-body.md) or [Manifestation of Mind](manifestation-of-mind.md).
 
 ## Properties
 
@@ -46,4 +46,4 @@ Property flags: Highlighted, IsToggled, ToggledDefaultAddToHotbar
 
 Classes:
 
-- Class level 6: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 6: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](https://bg3.wiki/wiki/Life_Essence) until their next Long Rest.
+When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](../../conditions/life-essence.md) until their next Long Rest.
 
 ## Technical details
 
@@ -33,27 +33,27 @@ Stats functor context: `OnDamage`
 
 ## Condition: Life Essence
 
-**[Life Essence](https://bg3.wiki/wiki/Life_Essence)**
+**[Life Essence](../../conditions/life-essence.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has absorbed a creature's essence. It can use that essence to cast any [Necromancy spell](https://bg3.wiki/wiki/Necromancy) without consuming a [spell slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- Affected entity has absorbed a creature's essence. It can use that essence to cast any [Necromancy spell](../../lists/necromancy.md) without consuming a [spell slot](../../spells/spells.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Staff of Cherished Necromancy](https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy)
+- [Staff of Cherished Necromancy](../../equipment/weapons/staff-of-cherished-necromancy.md)
 
 Used by creatures:
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 
 - Life Essence Harvest has no cooldown and can be triggered without limit.
-- Killing a creature with a spell granted from [Life Essence](https://bg3.wiki/wiki/Life_Essence) does not provide a new charge of [Life Essence](https://bg3.wiki/wiki/Life_Essence).
-- Indirect spell damage from sources like [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) does not provide a charge of [Life Essence](https://bg3.wiki/wiki/Life_Essence) when killing a hostile creature.
+- Killing a creature with a spell granted from [Life Essence](../../conditions/life-essence.md) does not provide a new charge of [Life Essence](../../conditions/life-essence.md).
+- Indirect spell damage from sources like [Spirit Guardians](../../spells/level-3/spirit-guardians.md) does not provide a charge of [Life Essence](../../conditions/life-essence.md) when killing a hostile creature.
 - Per the `GreaterNecromancySpellFilter()` script in `Mods/Shared/Scripts/thoth/helpers/CommonConditions.khn`, this effect is intended to allow the casting of an extra Necromancy spell only if the spell level is equal to or lower than the number of Life Essence turns the wielder has. However, this restriction is currently non-functional, and any level of Necromancy spell can be cast using the effect. Though none of the tooltips explicitly mention this functionality, Life Essence displays the number of turns the wielder has on its tooltip.
 
 ## Bugs

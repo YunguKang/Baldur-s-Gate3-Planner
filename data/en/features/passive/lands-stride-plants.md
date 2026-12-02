@@ -16,9 +16,9 @@ uids:
 
 # Land's Stride: Plants
 
-> See also: [Land's Stride](https://bg3.wiki/wiki/Land%27s_Stride)
+> See also: [Land's Stride](https://bg3.wiki/wiki/Land's_Stride)
 
-**Land's Stride: Plants** is a passive feature which confers immunity to many plant-based hazards. It is an unlisted component of the [Land's Stride](https://bg3.wiki/wiki/Land%27s_Stride) feature.
+**Land's Stride: Plants** is a passive feature which confers immunity to many plant-based hazards. It is an unlisted component of the [Land's Stride](https://bg3.wiki/wiki/Land's_Stride) feature.
 
 ## Description
 
@@ -38,8 +38,8 @@ Property flags: IsHidden
 
 Classes:
 
-- Class level 6: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
-- Class level 8: [Ranger](https://bg3.wiki/wiki/Ranger) and [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 6: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)
+- Class level 8: [Ranger](../../classes/ranger.md) and [Wildheart](../../classes/subclasses/wildheart.md)
 
 Used by creatures:
 
@@ -47,14 +47,14 @@ Used by creatures:
 
 ## Notes
 
-- This feature is hidden but is granted at the same time as [Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain).
+- This feature is hidden but is granted at the same time as [Land's Stride: Difficult Terrain](lands-stride-difficult-terrain.md).
 - It provides immunity to the following surfaces and conditions which inflict damage:
   - [Constricted](https://bg3.wiki/wiki/Constricted)
   - [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines)
   - [Spike Growth](https://bg3.wiki/wiki/Spikes)
 - It also provides immunity to the following surfaces and conditions which do not inflict damage:
-  - [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)
-  - [Entangled](https://bg3.wiki/wiki/Entangled)
-  - [Overgrown Foliage](https://bg3.wiki/wiki/Overgrown_Foliage)
+  - [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)
+  - [Entangled](../../conditions/entangled.md)
+  - [Overgrown Foliage](../../conditions/overgrown-foliage.md)
   - [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface))
   - [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)

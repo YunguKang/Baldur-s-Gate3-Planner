@@ -21,17 +21,17 @@ properties:
 
 # Cunning Action: Dash
 
-> See also: [Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash) and [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action))
+> See also: [Step of the Wind: Dash](step-of-the-wind-dash.md) and [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action))
 
-**Cunning Action: Dash** is a [Rogue](https://bg3.wiki/wiki/Rogue) bonus action. This ability allows rogues to use their bonus action to [Dash](https://bg3.wiki/wiki/Dash) which normally takes a full action.
+**Cunning Action: Dash** is a [Rogue](../../classes/rogue.md) bonus action. This ability allows rogues to use their bonus action to [Dash](dash.md) which normally takes a full action.
 
 ## Description
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -54,14 +54,14 @@ Spell flags
 
 Duration: 1 turn
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled.
+- [Movement Speed](../../core-rules/resources.md) is doubled.
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Rogue](https://bg3.wiki/wiki/Rogue)
+- Class level 2: [Rogue](../../classes/rogue.md)
 
 ## Notes
 
-- See [Dash](https://bg3.wiki/wiki/Dash) for additional information which applies to this action as well.
+- See [Dash](dash.md) for additional information which applies to this action as well.

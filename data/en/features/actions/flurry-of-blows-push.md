@@ -30,7 +30,7 @@ properties:
 
 # Flurry of Blows: Push
 
-**Flurry of Blows: Push** is a [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) monk class action. It is an enhanced variant of [Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows) that can potentially push the target away.
+**Flurry of Blows: Push** is a [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) monk class action. It is an enhanced variant of [Flurry of Blows](flurry-of-blows.md) that can potentially push the target away.
 
 ## Description
 
@@ -38,11 +38,11 @@ Punch twice in quick succession and potentially push your target 5 m (17 ft) awa
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC)) (On Save: Target is not pushed back.)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md)) (On Save: Target is not pushed back.)
   - Melee: 1.5 m (5 ft)
   - Pushes: 5 m (17 ft)
 
@@ -60,15 +60,15 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 3: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)
 
 ## Notes
 
-- The [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) for this attack is rolled against the attacker's [Weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) given by:
+- The [Saving Throw](../../core-rules/saving-throws.md) for this attack is rolled against the attacker's [Weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) given by:
 
-- Weapon action DC = 8 + [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) + [Strength](https://bg3.wiki/wiki/Strength) or [Dexterity](https://bg3.wiki/wiki/Dexterity) modifier
+- Weapon action DC = 8 + [Proficiency Bonus](../../core-rules/proficiency.md) + [Strength](../../core-rules/abilities/strength.md) or [Dexterity](../../core-rules/abilities/dexterity.md) modifier
 
-- The [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) is rolled when the second punch lands. If it misses, the target cannot be pushed back even if the first punch lands.
-- This attack is equivalent to two [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes), [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks), and [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body).
-- This attack does not trigger [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) since it does not use an [Action](https://bg3.wiki/wiki/Resources#Action).
-- Additional sources of [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) such as [Wholeness of Body](https://bg3.wiki/wiki/Wholeness_of_Body) or [Fast Hands](https://bg3.wiki/wiki/Fast_Hands) may be used to execute this attack multiple times per turn.
+- The [Saving Throw](../../core-rules/saving-throws.md) is rolled when the second punch lands. If it misses, the target cannot be pushed back even if the first punch lands.
+- This attack is equivalent to two [Unarmed Strikes](unarmed-strike.md) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md), [Martial Arts: Dextrous Attacks](../passive/martial-arts-dextrous-attacks.md), and [Manifestation of Body](../passive/manifestation-of-body.md).
+- This attack does not trigger [Extra Attack](../passive/extra-attack.md) since it does not use an [Action](../../core-rules/resources.md).
+- Additional sources of [Bonus Action](../../core-rules/resources.md) such as [Wholeness of Body](wholeness-of-body.md) or [Fast Hands](../passive/fast-hands.md) may be used to execute this attack multiple times per turn.

@@ -22,16 +22,16 @@ properties:
 
 # Metamagic: Careful Spell
 
-**Metamagic: Careful Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This [Metamagic](https://bg3.wiki/wiki/Metamagic) ability allows Sorcerers to prevent harmful [Spell](https://bg3.wiki/wiki/Spell) effects affecting their allies.
+**Metamagic: Careful Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This [Metamagic](../other/metamagic.md) ability allows Sorcerers to prevent harmful [Spell](../../spells/spells.md) effects affecting their allies.
 
 ## Description
 
-Allies automatically succeed [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against spells that required them.
+Allies automatically succeed [Saving Throws](../../core-rules/saving-throws.md) against spells that required them.
 
 ## Properties
 
 - **Details**
-  - Cost: [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point)
+  - Cost: [Sorcery Point](../../core-rules/sorcery-point.md)
   - Toggleable
 
 ## Technical details
@@ -50,7 +50,7 @@ Toggle off context: `OnCastResolved`
 
 Classes:
 
-- Class level 2: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 2: [Sorcerer](../../classes/sorcerer.md)
 
 ## Notes
 

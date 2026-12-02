@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Whenever you are healed, you restore the maximum number of possible [hit points](https://bg3.wiki/wiki/Hit_points).
+Whenever you are healed, you restore the maximum number of possible [hit points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Periapt of Wound Closure](https://bg3.wiki/wiki/Periapt_of_Wound_Closure)
+- [Periapt of Wound Closure](../../equipment/amulets/periapt-of-wound-closure.md)
 
 ## Notes
 
-- Potent Healing only maximizes [Hit Points](https://bg3.wiki/wiki/Hit_Points) restored *to* the wearer. There is no change to healing done *by* the wearer of the amulet to other creatures.
+- Potent Healing only maximizes [Hit Points](../../core-rules/hit-points.md) restored *to* the wearer. There is no change to healing done *by* the wearer of the amulet to other creatures.

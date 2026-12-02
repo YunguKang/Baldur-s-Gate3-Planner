@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Possibly inflict [Burning](https://bg3.wiki/wiki/Burning) when hitting a creature with this weapon while [Hiding](https://bg3.wiki/wiki/Hiding) or [Invisible](https://bg3.wiki/wiki/Invisible).
+Possibly inflict [Burning](../../conditions/burning.md) when hitting a creature with this weapon while [Hiding](../../conditions/hiding.md) or [Invisible](../../conditions/invisible.md).
 
 ## Technical details
 
@@ -33,19 +33,19 @@ Stats functor context: `OnDamage`
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Hellfire Hand Crossbow](https://bg3.wiki/wiki/Hellfire_Hand_Crossbow)
+- [Hellfire Hand Crossbow](../../equipment/weapons/hellfire-hand-crossbow.md)
 
 ## Bugs
 

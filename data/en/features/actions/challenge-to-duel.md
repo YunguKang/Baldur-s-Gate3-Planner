@@ -24,19 +24,19 @@ properties:
 
 # Challenge to Duel
 
-> See also: [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel)
+> See also: [Compelled Duel](../../spells/level-1/compelled-duel.md)
 
-**Challenge to Duel** is a unique spell-like action which can be cast when wielding [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative). It allows spellcasters to compel an enemy to only attack them.
+**Challenge to Duel** is a unique spell-like action which can be cast when wielding [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md). It allows spellcasters to compel an enemy to only attack them.
 
 ## Description
 
-Challenge an enemy to attack only you, inflicting [Bleeding](https://bg3.wiki/wiki/Bleeding) on the target.
+Challenge an enemy to attack only you, inflicting [Bleeding](../../conditions/bleeding.md) on the target.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -55,21 +55,21 @@ Spell flags
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster. Might start [Bleeding](https://bg3.wiki/wiki/Bleeding) if struck by the Dueller.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against anyone but the caster. Might start [Bleeding](../../conditions/bleeding.md) if struck by the Dueller.
 
 ## How to learn
 
 Granted by items:
 
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
+- [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md)
 
 ## Notes
 
-- This action itself does not inflict [Bleeding](https://bg3.wiki/wiki/Bleeding). Instead, every time a target creature with [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) is hit with the [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative), the passive Elegant Duellist triggers a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to start bleeding. This saving throw roll is not shown in the combat log.
+- This action itself does not inflict [Bleeding](../../conditions/bleeding.md). Instead, every time a target creature with [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) is hit with the [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md), the passive Elegant Duellist triggers a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to start bleeding. This saving throw roll is not shown in the combat log.
 
 ## Bugs
 
-- Despite being listed as a level 1 [Enchantment](https://bg3.wiki/wiki/Enchantment_(school)) spell (inherited from parent spell [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel)), this action is not technically a spell (the `IsSpell` flag and [concentration](https://bg3.wiki/wiki/Concentration) requirement from Compelled Duel has been removed). Thus, it does not interact with any spell-specific effects such as [Vivacious Cloak](https://bg3.wiki/wiki/Vivacious_Cloak) or [Split Enchantment](https://bg3.wiki/wiki/Split_Enchantment).
-  - It also uses [weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_save_DC) instead of spellcasting DC and hence benefits from [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre).
+- Despite being listed as a level 1 [Enchantment](../../lists/enchantment-school.md) spell (inherited from parent spell [Compelled Duel](../../spells/level-1/compelled-duel.md)), this action is not technically a spell (the `IsSpell` flag and [concentration](../../core-rules/concentration.md) requirement from Compelled Duel has been removed). Thus, it does not interact with any spell-specific effects such as [Vivacious Cloak](../../equipment/cloaks/vivacious-cloak.md) or [Split Enchantment](../passive/split-enchantment.md).
+  - It also uses [weapon action DC](../../core-rules/dice-rolls.md) instead of spellcasting DC and hence benefits from [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre).

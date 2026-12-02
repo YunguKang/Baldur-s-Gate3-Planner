@@ -20,13 +20,13 @@ properties:
 
 # Forced Manoeuvre
 
-> See also: [Manoeuvring Attack (Melee)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee)) and [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
+> See also: [Manoeuvring Attack (Melee)](manoeuvring-attack-melee.md) and [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
 
-**Forced Manoeuvre** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter situational action granted after performing a [Manoeuvring Attack](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee)). This is a free action that increases the movement speed of an ally by 4.5 m (15 ft) for a turn and prevents [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+**Forced Manoeuvre** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter situational action granted after performing a [Manoeuvring Attack](manoeuvring-attack-melee.md). This is a free action that increases the movement speed of an ally by 4.5 m (15 ft) for a turn and prevents [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Description
 
-Increase an ally's movement speed by 4.5 m (15 ft). They don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Increase an ally's movement speed by 4.5 m (15 ft). They don't provoke [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Properties
 
@@ -51,19 +51,19 @@ Spell flags
 
 Duration: 1 turn
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) increased by 4.5 m (15 ft) and doesn't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- [Movement speed](../../core-rules/resources.md) increased by 4.5 m (15 ft) and doesn't provoke [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by feats: [Martial Adept](../passive/martial-adept.md)
 
 Granted by spells:
 
-- [Manoeuvring Attack (Melee)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee))
+- [Manoeuvring Attack (Melee)](manoeuvring-attack-melee.md)
 - [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
 
 ## Notes

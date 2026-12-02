@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and receive [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Risky Ring](https://bg3.wiki/wiki/Risky_Ring)
+- [Risky Ring](../../equipment/rings/risky-ring.md)

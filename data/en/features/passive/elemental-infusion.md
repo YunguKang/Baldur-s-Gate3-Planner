@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you deal [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), or [Thunder](https://bg3.wiki/wiki/Thunder) damage using a [Spell](https://bg3.wiki/wiki/Spell) or a [Cantrip](https://bg3.wiki/wiki/Cantrip), that element infuses your weapon.
+When you deal [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage using a [Spell](../../spells/spells.md) or a [Cantrip](../../spells/lists/list-of-cantrips.md), that element infuses your weapon.
 
 Until the end of your next turn, you deal an additional **1d4** damage of that element on your first successful weapon attack.
 
@@ -36,15 +36,15 @@ Stats functor context: `OnDamage`
 
 Granted by the equipment:
 
-- [Ring of Elemental Infusion](https://bg3.wiki/wiki/Ring_of_Elemental_Infusion)
+- [Ring of Elemental Infusion](../../equipment/rings/ring-of-elemental-infusion.md)
 
 Used by creatures:
 
-- [Umr'a'ac](https://bg3.wiki/wiki/Umr%27a%27ac)
+- [Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac)
 
 ## Notes
 
-- Elemental Infusion can apply its damage bonus [multiple times](https://bg3.wiki/wiki/Damage_rider_as_source) to a single weapon attack.
+- Elemental Infusion can apply its damage bonus [multiple times](../../core-rules/damage-mechanics.md) to a single weapon attack.
 - The individual elemental damage boost conditions all share the same `StackID` with each other, meaning only one may be active on a character at a time. However, the conditions also use a `StackType` of `Overwrite`, meaning the last condition applied from the passive is the condition that will actually affect the wearer's next weapon attack. Due to the way the passive is written, this causes a priority effect where the conditions follow this order of priority (with the later conditions overwriting the earlier conditions):
   - [Acid Infusion](https://bg3.wiki/wiki/Acid_Infusion) < [Cold Infusion](https://bg3.wiki/wiki/Cold_Infusion) < [Fire Infusion](https://bg3.wiki/wiki/Fire_Infusion) < [Lightning Infusion](https://bg3.wiki/wiki/Lightning_Infusion) < [Thunder Infusion](https://bg3.wiki/wiki/Thunder_Infusion)
     - This means that if a character attacks an enemy with a spell that deals primarily Fire damage, but is also dealing bonus Thunder damage, the character will be left with Thunder Infusion.
@@ -55,7 +55,7 @@ Used by creatures:
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d4 [Acid](https://bg3.wiki/wiki/Acid) the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d4 [Acid](../../core-rules/damage-types/acid.md) the next time it deals damage with a weapon.
 
 ## Condition: Cold Infusion
 
@@ -63,7 +63,7 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d4 [Cold](../../core-rules/damage-types/cold.md) the next time it deals damage with a weapon.
 
 ## Condition: Fire Infusion
 
@@ -71,7 +71,7 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) the next time it deals damage with a weapon.
 
 ## Condition: Lightning Infusion
 
@@ -79,7 +79,7 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d4 [Lightning](../../core-rules/damage-types/lightning.md) the next time it deals damage with a weapon.
 
 ## Condition: Thunder Infusion
 
@@ -87,4 +87,4 @@ Duration: 2 turns
 
 Duration: 2 turns
 
-- The affected entity deals an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) the next time it deals damage with a weapon.

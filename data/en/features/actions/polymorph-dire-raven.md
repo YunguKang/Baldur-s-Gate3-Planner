@@ -23,21 +23,21 @@ properties:
 
 # Polymorph: Dire Raven
 
-> This article is about the action granted by the Corvid Token. For the druid wild shape action, see [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven).
+> This article is about the action granted by the Corvid Token. For the druid wild shape action, see [Wild Shape: Dire Raven](wild-shape-dire-raven.md).
 
-**Polymorph: Dire Raven** is a class action granted by the [Corvid Token](https://bg3.wiki/wiki/Corvid_Token) that transforms the wearer into a [Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Polymorph: Dire Raven** is a class action granted by the [Corvid Token](../../equipment/amulets/corvid-token.md) that transforms the wearer into a [Dire Raven](wild-shape-dire-raven.md) once per [Long Rest](../../core-rules/resting.md).
 
 ## Description
 
-Take the shape of a dire raven that can avoid attention and [Blind](https://bg3.wiki/wiki/Blinded) enemies. It has 13 [hit points](https://bg3.wiki/wiki/Hit_points).
+Take the shape of a dire raven that can avoid attention and [Blind](../../conditions/blinded.md) enemies. It has 13 [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,13 +53,13 @@ Spell flags
 
 **[Polymorphed: Dire Raven](https://bg3.wiki/wiki/Polymorphed:_Dire_Raven)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Polymorphed into a Dire Raven
 
 ### Creature: Dire Raven
 
-| [STR](https://bg3.wiki/wiki/Strength) **6** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **6** (-2) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) |
 |---|---|---|
 | Hit Points | Hit Points | 13 |
 | Armour Class | Armour Class | 16 |
@@ -67,12 +67,12 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)**: Peck at a target.
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)**: Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) it.
+- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
 Granted by items:
 
-- [Corvid Token](https://bg3.wiki/wiki/Corvid_Token)
+- [Corvid Token](../../equipment/amulets/corvid-token.md)

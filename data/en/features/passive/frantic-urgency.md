@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-During combat, when the wearer starts their turn with 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they gain [Momentum](https://bg3.wiki/wiki/Momentum) for 1 turn.
+During combat, when the wearer starts their turn with 50% [Hit Points](../../core-rules/hit-points.md) or less, they gain [Momentum](../../conditions/momentum.md) for 1 turn.
 
 ## Technical details
 
@@ -30,16 +30,16 @@ UID
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
 Duration: 1 turn
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Spurred Band](https://bg3.wiki/wiki/Spurred_Band)
+- [Spurred Band](../../equipment/rings/spurred-band.md)

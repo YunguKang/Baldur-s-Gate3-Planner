@@ -28,7 +28,7 @@ properties:
 
 # Cleave
 
-**Cleave** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [battleaxe](https://bg3.wiki/wiki/Battleaxes), [greataxe](https://bg3.wiki/wiki/Greataxes), [greatsword](https://bg3.wiki/wiki/Greatswords), or [halberd](https://bg3.wiki/wiki/Halberds) in their main hand.
+**Cleave** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [battleaxe](../../equipment/other/battleaxes.md), [greataxe](../../equipment/other/greataxes.md), [greatsword](../../equipment/other/greatswords.md), or [halberd](../../equipment/other/halberds.md) in their main hand.
 
 ## Description
 
@@ -36,14 +36,14 @@ Swing your weapon in a large arc to attack up to 3 enemies at once. They each ta
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: 1/2 Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - AoE: 2 m (7 ft) Cone
   - Targets: Up to 3 non-allied creatures or objects in the cone
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -57,16 +57,16 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
-- [Greataxes](https://bg3.wiki/wiki/Greataxes)
-- [Greatswords](https://bg3.wiki/wiki/Greatswords)
-- [Halberds](https://bg3.wiki/wiki/Halberds)
+- [Battleaxes](../../equipment/other/battleaxes.md)
+- [Greataxes](../../equipment/other/greataxes.md)
+- [Greatswords](../../equipment/other/greatswords.md)
+- [Halberds](../../equipment/other/halberds.md)
 
 ## Notes
 
-- Flat damage bonus effects such as from [Great Weapon Master](https://bg3.wiki/wiki/Feats#Great_Weapon_Master) or [Rage](https://bg3.wiki/wiki/Rage) are not reduced by Cleave.
+- Flat damage bonus effects such as from [Great Weapon Master](../../feats/feats.md) or [Rage](rage.md) are not reduced by Cleave.
 
 ## Bugs
 

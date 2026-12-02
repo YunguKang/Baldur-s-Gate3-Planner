@@ -29,19 +29,19 @@ properties:
 
 # Divine Strike: Elemental Fury
 
-> This article is about the Nature Domain versions of actions. For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the Nature Domain versions of actions. For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Elemental Fury** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric weapon action and reaction that deals extra Cold, Fire, or Lightning damage upon a weapon strike (either melee or ranged).
+**Divine Strike: Elemental Fury** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric weapon action and reaction that deals extra Cold, Fire, or Lightning damage upon a weapon strike (either melee or ranged).
 
 ## Description
 
-Once per turn deal 1d8 [Cold](https://bg3.wiki/wiki/Cold), 1d8 [Fire](https://bg3.wiki/wiki/Fire) or 1d8 [Lightning](https://bg3.wiki/wiki/Lightning) in addition to your weapon's damage when you make a melee attack.
+Once per turn deal 1d8 [Cold](../../core-rules/damage-types/cold.md), 1d8 [Fire](../../core-rules/damage-types/fire.md) or 1d8 [Lightning](../../core-rules/damage-types/lightning.md) in addition to your weapon's damage when you make a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -57,18 +57,18 @@ Spell flags
 
 ## Variants
 
-- [Divine Strike: Cold (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Cold_(Melee))
-- [Divine Strike: Cold (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Cold_(Ranged))
-- [Divine Strike: Fire (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Fire_(Melee))
-- [Divine Strike: Fire (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Fire_(Ranged))
-- [Divine Strike: Lightning (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Melee))
-- [Divine Strike: Lightning (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Lightning_(Ranged))
+- [Divine Strike: Cold (Melee)](divine-strike-cold-melee.md)
+- [Divine Strike: Cold (Ranged)](divine-strike-cold-ranged.md)
+- [Divine Strike: Fire (Melee)](divine-strike-fire-melee.md)
+- [Divine Strike: Fire (Ranged)](divine-strike-fire-ranged.md)
+- [Divine Strike: Lightning (Melee)](divine-strike-lightning-melee.md)
+- [Divine Strike: Lightning (Ranged)](divine-strike-lightning-ranged.md)
 
 ## Reaction: Divine Strike: Cold
 
 [Divine Strike: Cold](https://bg3.wiki/wiki/Divine_Strike:_Cold)
 
-Deal an additional 1d8 [Cold](https://bg3.wiki/wiki/Cold).
+Deal an additional 1d8 [Cold](../../core-rules/damage-types/cold.md).
 
 - Recharge: Per turn
 - Ask
@@ -78,7 +78,7 @@ Deal an additional 1d8 [Cold](https://bg3.wiki/wiki/Cold).
 
 [Divine Strike on Critical: Cold](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold)
 
-Deal an additional 2d8 [Cold](https://bg3.wiki/wiki/Cold).
+Deal an additional 2d8 [Cold](../../core-rules/damage-types/cold.md).
 
 - Recharge: Per turn
 - Ask
@@ -88,7 +88,7 @@ Deal an additional 2d8 [Cold](https://bg3.wiki/wiki/Cold).
 
 [Divine Strike: Fire](https://bg3.wiki/wiki/Divine_Strike:_Fire)
 
-Deal an additional 1d8 [Fire](https://bg3.wiki/wiki/Fire).
+Deal an additional 1d8 [Fire](../../core-rules/damage-types/fire.md).
 
 - Recharge: Per turn
 - Ask
@@ -98,7 +98,7 @@ Deal an additional 1d8 [Fire](https://bg3.wiki/wiki/Fire).
 
 [Divine Strike on Critical: Fire](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire)
 
-Deal an additional 2d8 [Fire](https://bg3.wiki/wiki/Fire).
+Deal an additional 2d8 [Fire](../../core-rules/damage-types/fire.md).
 
 - Recharge: Per turn
 - Ask
@@ -108,7 +108,7 @@ Deal an additional 2d8 [Fire](https://bg3.wiki/wiki/Fire).
 
 [Divine Strike: Lightning](https://bg3.wiki/wiki/Divine_Strike:_Lightning)
 
-Deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning).
+Deal an additional 1d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
 - Recharge: Per turn
 - Ask
@@ -118,7 +118,7 @@ Deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning).
 
 [Divine Strike on Critical: Lightning](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning)
 
-Deal an additional 2d8 [Lightning](https://bg3.wiki/wiki/Lightning).
+Deal an additional 2d8 [Lightning](../../core-rules/damage-types/lightning.md).
 
 - Recharge: Per turn
 - Ask
@@ -128,9 +128,9 @@ Deal an additional 2d8 [Lightning](https://bg3.wiki/wiki/Lightning).
 
 Classes:
 
-- Class level 8: [Nature Domain](https://bg3.wiki/wiki/Nature_Domain)
+- Class level 8: [Nature Domain](../../classes/subclasses/nature-domain.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.

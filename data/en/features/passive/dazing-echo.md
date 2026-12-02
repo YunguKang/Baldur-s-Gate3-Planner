@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When a creature with [Reverberation](https://bg3.wiki/wiki/Reverberation) deals damage to the wearer, the creature needs to make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed).
+When a creature with [Reverberation](../../conditions/reverberation.md) deals damage to the wearer, the creature needs to make a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Dazed](../../conditions/dazed.md).
 
 ## Technical details
 
@@ -32,21 +32,21 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](../actions/help.md) this creature.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Thunderskin Cloak](https://bg3.wiki/wiki/Thunderskin_Cloak)
+- [Thunderskin Cloak](../../equipment/cloaks/thunderskin-cloak.md)
 
 ## Notes
 
-- **Dazing Echo** may be activated by intentionally triggering an opponent's [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack).
+- **Dazing Echo** may be activated by intentionally triggering an opponent's [Opportunity Attack](opportunity-attack.md).

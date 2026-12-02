@@ -16,11 +16,11 @@ uids:
 
 # Tranquillity
 
-**Tranquillity** is a [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) Monk passive feature that prevents enemies from directly harming the monk until the first time they attack each day (effectively a free use of [Sanctuary](https://bg3.wiki/wiki/Sanctuary)).
+**Tranquillity** is a [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) Monk passive feature that prevents enemies from directly harming the monk until the first time they attack each day (effectively a free use of [Sanctuary](../../spells/level-1/sanctuary.md)).
 
 ## Description
 
-[Long Rests](https://bg3.wiki/wiki/Long_Rest) surround you with an aura of peace, granting you [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) permanently until you attack.
+[Long Rests](../../core-rules/resting.md) surround you with an aura of peace, granting you [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) permanently until you attack.
 
 ## Technical details
 
@@ -42,4 +42,4 @@ Stats functor context: `OnLongRest`
 
 Classes:
 
-- Class level 11: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 11: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)

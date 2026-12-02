@@ -16,11 +16,11 @@ uids:
 
 # Draconic Ancestry: White (Cold)
 
-**Draconic Ancestry: White (Cold)** is a passive feature available to [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) Sorcerer. The Cold damage type associated with your ancestry is used by features that you gain later.
+**Draconic Ancestry: White (Cold)** is a passive feature available to [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) Sorcerer. The Cold damage type associated with your ancestry is used by features that you gain later.
 
 ## Description
 
-Starting at Level 6, spells that deal [Cold](https://bg3.wiki/wiki/Cold) damage deal additional damage equal to your [Charisma](https://bg3.wiki/wiki/Charisma) modifier, and you can become [resistant](https://bg3.wiki/wiki/Resistant) to cold via [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
+Starting at Level 6, spells that deal [Cold](../../core-rules/damage-types/cold.md) damage deal additional damage equal to your [Charisma](../../core-rules/abilities/charisma.md) modifier, and you can become [resistant](../../core-rules/resistances.md) to cold via [Elemental Affinity: Resistance](elemental-affinity-resistance.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys)
+- [Armour of Agathys](../../spells/level-1/armour-of-agathys.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+- Class level 1: [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md)
 
 ## Brief preview
 
-At Level 6: [Cold](https://bg3.wiki/wiki/Cold) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
+At Level 6: [Cold](../../core-rules/damage-types/cold.md) spells deal more damage; gain [Elemental Affinity: Resistance](elemental-affinity-resistance.md).

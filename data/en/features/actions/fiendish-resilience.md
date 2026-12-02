@@ -19,11 +19,11 @@ properties:
 
 # Fiendish Resilience
 
-**Fiendish Resilience** is a free action unique to [The Fiend](https://bg3.wiki/wiki/The_Fiend) warlock subclass that lets the warlock choose a damage type to be resistant to every [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+**Fiendish Resilience** is a free action unique to [The Fiend](../../classes/subclasses/the-fiend.md) warlock subclass that lets the warlock choose a damage type to be resistant to every [Short Rest](../../core-rules/resting.md).
 
 ## Description
 
-Choose a damage type and become [Resistant](https://bg3.wiki/wiki/Resistance) to it. You can pick a new damage type each [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Choose a damage type and become [Resistant](../../core-rules/resistances.md) to it. You can pick a new damage type each [Short Rest](../../core-rules/resting.md).
 
 You can only have 1 type of Resistance at a time.
 
@@ -31,7 +31,7 @@ You can only have 1 type of Resistance at a time.
 
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -63,7 +63,7 @@ Spell flags
 
 Classes:
 
-- Class level 10: [The Fiend](https://bg3.wiki/wiki/The_Fiend)
+- Class level 10: [The Fiend](../../classes/subclasses/the-fiend.md)
 
 ## Notes
 

@@ -16,11 +16,11 @@ uids:
 
 # Relentless Avenger
 
-Relentless Avenger is an [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) Paladin passive feature. This ability allows a Paladin to pursue fleeing enemies.
+Relentless Avenger is an [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md) Paladin passive feature. This ability allows a Paladin to pursue fleeing enemies.
 
 ## Description
 
-If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+If you hit an enemy with an [Opportunity Attack](opportunity-attack.md), your [movement speed](../../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Technical details
 
@@ -38,14 +38,14 @@ Stats functor context: `OnDamage`
 
 Duration: 1 turn
 
-- You have a 4.5 m (15 ft) bonus to your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)
+- You have a 4.5 m (15 ft) bonus to your [Movement Speed](../../core-rules/resources.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+- Class level 7: [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md)
 
 Used by creatures:
 
-- [Arden](https://bg3.wiki/wiki/Arden), [Brinn](https://bg3.wiki/wiki/Brinn), [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Falla](https://bg3.wiki/wiki/Falla), [Klen](https://bg3.wiki/wiki/Klen), [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv), [Lewis Morell](https://bg3.wiki/wiki/Lewis_Morell), [Malik (zealot)](https://bg3.wiki/wiki/Malik_(zealot)), [Munish](https://bg3.wiki/wiki/Munish), [Nadi](https://bg3.wiki/wiki/Nadi), [Niram](https://bg3.wiki/wiki/Niram), [Rylveth](https://bg3.wiki/wiki/Rylveth), [Samwell Staxford](https://bg3.wiki/wiki/Samwell_Staxford), [Soreni](https://bg3.wiki/wiki/Soreni), [Zira](https://bg3.wiki/wiki/Zira)
+- [Arden](https://bg3.wiki/wiki/Arden), [Brinn](https://bg3.wiki/wiki/Brinn), [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Falla](https://bg3.wiki/wiki/Falla), [Klen](https://bg3.wiki/wiki/Klen), [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv), [Lewis Morell](https://bg3.wiki/wiki/Lewis_Morell), [Malik (zealot)](../../creatures/malik-zealot.md), [Munish](https://bg3.wiki/wiki/Munish), [Nadi](https://bg3.wiki/wiki/Nadi), [Niram](https://bg3.wiki/wiki/Niram), [Rylveth](https://bg3.wiki/wiki/Rylveth), [Samwell Staxford](https://bg3.wiki/wiki/Samwell_Staxford), [Soreni](https://bg3.wiki/wiki/Soreni), [Zira](https://bg3.wiki/wiki/Zira)

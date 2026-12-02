@@ -16,11 +16,11 @@ uids:
 
 # Draconic Ancestry (Poison)
 
-**Draconic Ancestry** is a [Dragonborn](https://bg3.wiki/wiki/Dragonborn) passive feature; it grants them [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+**Draconic Ancestry** is a [Dragonborn](../../races/dragonborn.md) passive feature; it grants them [Resistance](../../core-rules/damage.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Description
 
-The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+The blood of ancient dragons flow through your veins. You are [Resistant](../../core-rules/damage.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
@@ -36,4 +36,4 @@ Races:
 
 - Character level 1: [Green Dragonborn](https://bg3.wiki/wiki/Green_Dragonborn)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)

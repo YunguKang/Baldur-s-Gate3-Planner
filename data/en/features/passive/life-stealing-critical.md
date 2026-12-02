@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-On a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), the target takes an extra 10 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage as long as it isn't a construct or an undead. You also gain 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+On a [Critical Hit](../../core-rules/critical-hit.md), the target takes an extra 10 [Necrotic](../../core-rules/damage-types/necrotic.md)[DRS](../../core-rules/damage-mechanics.md) damage as long as it isn't a construct or an undead. You also gain 10 [temporary hit points](../../core-rules/hit-points.md).
 
 Can only have temporary hit points from one source.
 
@@ -38,13 +38,13 @@ Stats functor context: `OnDamage`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(10))**
 
-- Kept from death's door by a brief magical boost. Gained 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 10 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Sword of Life Stealing](https://bg3.wiki/wiki/Sword_of_Life_Stealing)
+- [Sword of Life Stealing](../../equipment/weapons/sword-of-life-stealing.md)
 
 ## Notes
 

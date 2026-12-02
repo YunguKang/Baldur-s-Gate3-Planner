@@ -32,6 +32,6 @@ UID
 
 Granted by the weapons:
 
-- [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword)
-- [Adamantine Mace](https://bg3.wiki/wiki/Adamantine_Mace)
-- [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar)
+- [Adamantine Longsword](../../equipment/weapons/adamantine-longsword.md)
+- [Adamantine Mace](../../equipment/weapons/adamantine-mace.md)
+- [Adamantine Scimitar](../../equipment/weapons/adamantine-scimitar.md)

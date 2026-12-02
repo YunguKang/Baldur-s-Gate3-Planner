@@ -25,7 +25,7 @@ properties:
 
 # Healing Radiance
 
-**Healing Radiance** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) bonus action available to [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) paladins. This ability allows these paladins to channel their oath to heal allies in an area over the course of 1 round.
+**Healing Radiance** is a [Channel Oath](../other/channel-oath-charge.md) bonus action available to [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) paladins. This ability allows these paladins to channel their oath to heal allies in an area over the course of 1 round.
 
 ## Description
 
@@ -35,8 +35,8 @@ No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
-- **Healing**: [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) + Paladin level + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing)+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) + Paladin level + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing) (After one turn)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
+- **Healing**: [Proficiency bonus](../../core-rules/proficiency.md) + Paladin level + [Charisma modifier](../../core-rules/abilities/charisma.md) [Healing](../../core-rules/healing.md)+ [Proficiency bonus](../../core-rules/proficiency.md) + Paladin level + [Charisma modifier](../../core-rules/abilities/charisma.md) [Healing](../../core-rules/healing.md) (After one turn)
 - **Details**
   - Range: Self
   - AoE: 3 m (10 ft) Radius
@@ -59,10 +59,10 @@ Secondary heal action automatically activated on the next turn
 
 Duration: 1 turn
 
-- Allies within 3 m (10 ft) will regain [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) + Paladin level + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing) at the start of the Paladin's next turn.
+- Allies within 3 m (10 ft) will regain [Proficiency bonus](../../core-rules/proficiency.md) + Paladin level + [Charisma modifier](../../core-rules/abilities/charisma.md) [Healing](../../core-rules/healing.md) at the start of the Paladin's next turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients)
+- Class level 1: [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md)

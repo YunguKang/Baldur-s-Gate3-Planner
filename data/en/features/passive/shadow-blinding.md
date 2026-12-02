@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-If you attack with [Advantage](https://bg3.wiki/wiki/Advantage), you have a chance to [Blind](https://bg3.wiki/wiki/Blinded) your target.*[See: Bugs]*
+If you attack with [Advantage](../../core-rules/advantage.md), you have a chance to [Blind](../../conditions/blinded.md) your target.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,20 +33,20 @@ Stats functor context: `OnDamage`
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Justiciar's Scimitar](https://bg3.wiki/wiki/Justiciar%27s_Scimitar)
+- [Justiciar's Scimitar](../../equipment/weapons/justiciars-scimitar.md)
 
 ## Notes
 
@@ -54,4 +54,4 @@ Granted by the weapons:
 
 ## Bugs
 
-- In [Honour mode](https://bg3.wiki/wiki/Honour_mode), this feature is non-functional.
+- In [Honour mode](../../core-rules/difficulty.md), this feature is non-functional.

@@ -16,11 +16,11 @@ uids:
 
 # Destroy Undead
 
-**Destroy Undead** is a [Cleric](https://bg3.wiki/wiki/Cleric) passive feature that deals 4d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage to creatures affected by [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+**Destroy Undead** is a [Cleric](../../classes/cleric.md) passive feature that deals 4d6 [Radiant](../../core-rules/damage-types/radiant.md) damage to creatures affected by [Turn Undead](../actions/turn-undead.md).
 
 ## Description
 
-When you successfully [Turn](https://bg3.wiki/wiki/Turned) an [Undead](https://bg3.wiki/wiki/Undead) creature, it also takes 4d6 [Radiant](https://bg3.wiki/wiki/Radiant).
+When you successfully [Turn](../../conditions/turned.md) an [Undead](../../races/undead.md) creature, it also takes 4d6 [Radiant](../../core-rules/damage-types/radiant.md).
 
 ## Technical details
 
@@ -36,7 +36,7 @@ Stats functor context: `OnStatusApply`
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 5: [Cleric](../../classes/cleric.md)
 
 Used by creatures:
 

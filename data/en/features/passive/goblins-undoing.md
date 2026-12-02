@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Goblins have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the wielder.
+Goblins have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against the wielder.
 
 ## Technical details
 
@@ -32,5 +32,5 @@ UID
 
 Granted by the weapons:
 
-- [Goblinbane Dagger](https://bg3.wiki/wiki/Goblinbane_Dagger) *(unobtainable)*
-- [Worgfang](https://bg3.wiki/wiki/Worgfang)
+- [Goblinbane Dagger](../../equipment/weapons/goblinbane-dagger.md) *(unobtainable)*
+- [Worgfang](../../equipment/weapons/worgfang.md)

@@ -16,7 +16,7 @@ uids:
 
 # Bestial Fury
 
-**Bestial Fury** is a [Beast Master](https://bg3.wiki/wiki/Beast_Master) Ranger passive feature that enhances your companions by granting them the ability to make a second attack along with their first attack, similar to the [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) class feature.
+**Bestial Fury** is a [Beast Master](../../classes/subclasses/beast-master.md) Ranger passive feature that enhances your companions by granting them the ability to make a second attack along with their first attack, similar to the [Extra Attack](extra-attack.md) class feature.
 
 ## Description
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 11: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 11: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 

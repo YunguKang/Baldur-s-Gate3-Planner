@@ -22,20 +22,20 @@ properties:
 
 # Prowl
 
-**Prowl** is a [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther) Action. Panthers use this ability to turn invisible and stalk their prey.
+**Prowl** is a [Wild Shape: Panther](wild-shape-panther.md) Action. Panthers use this ability to turn invisible and stalk their prey.
 
 ## Description
 
-Turn [Invisible](https://bg3.wiki/wiki/Invisible) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage.
+Turn [Invisible](../../conditions/invisible.md) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage.
 
 Invisibility ends early if you attack, cast another spell, take an action, or take damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -49,11 +49,11 @@ Spell flags
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 
@@ -61,14 +61,14 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 **[Prowling](https://bg3.wiki/wiki/Prowling)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Stalking its prey.
-- While [Invisible](https://bg3.wiki/wiki/Invisible), the affected entity's next attack deals additional 1d8 damage.
+- While [Invisible](../../conditions/invisible.md), the affected entity's next attack deals additional 1d8 damage.
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther)
+Used by creatures: [Wild Shape: Panther](wild-shape-panther.md)
 
 ## Notes
 
@@ -76,4 +76,4 @@ Used by creatures: [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panth
 
 ## Bugs
 
-- Due to an oversight in the code, when a druid of level 8 or higher uses Prowl, any condition lost or gained, including hidden ones, removes both [Invisible](https://bg3.wiki/wiki/Invisible) and [Prowling](https://bg3.wiki/wiki/Prowling).
+- Due to an oversight in the code, when a druid of level 8 or higher uses Prowl, any condition lost or gained, including hidden ones, removes both [Invisible](../../conditions/invisible.md) and [Prowling](https://bg3.wiki/wiki/Prowling).

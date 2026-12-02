@@ -29,20 +29,20 @@ properties:
 
 # Arcane Shot: Shadow Arrow
 
-**Arcane Shot: Shadow Arrow** is a special arcane arrow attack available to [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer) which deals an extra 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage and potentially blinds the target.
+**Arcane Shot: Shadow Arrow** is a special arcane arrow attack available to [Arcane Archers](../../classes/subclasses/arcane-archer.md) which deals an extra 2d6 [Psychic](../../core-rules/damage-types/psychic.md) damage and potentially blinds the target.
 
 ## Description
 
-Use Illusion magic to deal an additional 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage. Target must succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Blinded](https://bg3.wiki/wiki/Blinded).
+Use Illusion magic to deal an additional 2d6 [Psychic](../../core-rules/damage-types/psychic.md) damage. Target must succeed a [Saving Throw](../../core-rules/saving-throws.md) or become [Blinded](../../conditions/blinded.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Arcane Arrow](../other/arcane-arrow.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
 
 ## Technical details
@@ -57,21 +57,21 @@ Spell flags
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md)
 
 ## Bugs
 
-- Due to an incorrectly used `DamageBonus` function, the bonus damage that Arcane Shots deliver on striking an enemy is not doubled on a [critical hit](https://bg3.wiki/wiki/Critical_hit).
+- Due to an incorrectly used `DamageBonus` function, the bonus damage that Arcane Shots deliver on striking an enemy is not doubled on a [critical hit](../../core-rules/critical-hit.md).

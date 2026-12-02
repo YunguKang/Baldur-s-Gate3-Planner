@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Initiative Rolls](https://bg3.wiki/wiki/Initiative), and [Perception Checks](https://bg3.wiki/wiki/Perception).
+Gain a +2 bonus to [Attack Rolls](../../core-rules/attacks.md), [Initiative Rolls](../../core-rules/initiative.md), and [Perception Checks](../../core-rules/skills/perception.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Mask of Soul Perception](https://bg3.wiki/wiki/Mask_of_Soul_Perception)
+- [Mask of Soul Perception](../../equipment/headwear/mask-of-soul-perception.md)

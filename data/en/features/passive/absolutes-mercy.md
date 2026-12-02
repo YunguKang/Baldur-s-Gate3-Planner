@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-If the wearer bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they have [Advantage](https://bg3.wiki/wiki/Advantage) on [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw).
+If the wearer bears the [Absolute's Brand](brand-of-the-absolute.md), they have [Advantage](../../core-rules/advantage.md) on [Death Saving Throws](../../core-rules/death-saving-throw.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Absolute's Talisman](https://bg3.wiki/wiki/Absolute%27s_Talisman)
+- [Absolute's Talisman](../../equipment/amulets/absolutes-talisman.md)
 
 Used by creatures:
 
-- [Gut](https://bg3.wiki/wiki/Gut)
+- [Gut](../../creatures/gut.md)

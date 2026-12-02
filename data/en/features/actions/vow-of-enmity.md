@@ -23,15 +23,15 @@ properties:
 
 # Vow of Enmity
 
-**Vow of Enmity** is an [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) paladin class action. It allows them to successfully land their attacks more easily.
+**Vow of Enmity** is an [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md) paladin class action. It allows them to successfully land their attacks more easily.
 
 ## Description
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against an enemy.
+Gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against an enemy.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
   - Range: 3 m (10 ft)
   - Targets: Enemy character
@@ -48,14 +48,14 @@ UID
 
 Duration: 10 turns
 
-- Spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity.
+- Spellcaster has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against the affected entity.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+- Class level 3: [Oath of Vengeance](../../classes/subclasses/oath-of-vengeance.md)
 
 ## Bugs
 
-- Paladins can cast **Vow of Enmity** on themselves to gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against ***all targets*** for 10 turns.
+- Paladins can cast **Vow of Enmity** on themselves to gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against ***all targets*** for 10 turns.

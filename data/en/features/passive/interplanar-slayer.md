@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-This weapon grants a +1d4 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [githyanki](https://bg3.wiki/wiki/Githyanki), [aberrations](https://bg3.wiki/wiki/Aberration), [fiends](https://bg3.wiki/wiki/Fiend), and [elementals](https://bg3.wiki/wiki/Elemental).
+This weapon grants a +1d4 bonus to damage and [Attack Rolls](../../core-rules/attacks.md) against [githyanki](../../races/githyanki.md), [aberrations](../../races/aberration.md), [fiends](../../races/fiend.md), and [elementals](../../races/elemental.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the weapons:
 
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword)
+- [Voss' Silver Sword](../../equipment/weapons/voss-silver-sword.md)
 
 ## Bugs
 

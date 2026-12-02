@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) when attacking creatures that have already taken damage.
+You gain a +2 bonus to [Attack Rolls](../../core-rules/attacks.md) when attacking creatures that have already taken damage.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Boost context: `OnCreate`, `OnEquip`
 
 Granted by the equipment:
 
-- [Horns of the Berserker](https://bg3.wiki/wiki/Horns_of_the_Berserker)
+- [Horns of the Berserker](../../equipment/headwear/horns-of-the-berserker.md)

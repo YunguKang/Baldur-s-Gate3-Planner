@@ -16,11 +16,11 @@ uids:
 
 # Actor
 
-**Actor** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants bonuses to a character's Charisma and acting skills.
+**Actor** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants bonuses to a character's Charisma and acting skills.
 
 ## Description
 
-You have become a true thespian. Your [Charisma](https://bg3.wiki/wiki/Charisma) increases by 1, to a maximum of 20.*[See: Bugs]* Your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is doubled for Deception and Performance [checks](https://bg3.wiki/wiki/Ability_Check).
+You have become a true thespian. Your [Charisma](../../core-rules/abilities/charisma.md) increases by 1, to a maximum of 20.*[See: Bugs]* Your [Proficiency Bonus](../../core-rules/proficiency.md) is doubled for Deception and Performance [checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,7 +32,7 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Actor (feat)](https://bg3.wiki/wiki/Actor_(feat))
+Granted by the feats: [Actor (feat)](../../feats/feats.md)
 
 ## Notes
 
@@ -41,4 +41,4 @@ Granted by the feats: [Actor (feat)](https://bg3.wiki/wiki/Actor_(feat))
 ## Bugs
 
 - The ability score increase is uncapped and can increase Charisma beyond the stated maximum of 20.
-- This passive's ability score increase applies in [Slayer Form](https://bg3.wiki/wiki/Slayer_Form).
+- This passive's ability score increase applies in [Slayer Form](../../conditions/slayer-form.md).

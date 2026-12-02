@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-This weapon has a +1 bonus to damage and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -50,7 +50,7 @@ Stats functor context: `OnStatusApplied`
 
 Granted by the weapons:
 
-- [Blood-Bound Blade](https://bg3.wiki/wiki/Blood-Bound_Blade) *(unobtainable)*
-- [Charge-Bound Warhammer](https://bg3.wiki/wiki/Charge-Bound_Warhammer)
-- [Rebound Battleaxe](https://bg3.wiki/wiki/Rebound_Battleaxe) *(unobtainable)*
-- [The Baneful](https://bg3.wiki/wiki/The_Baneful)
+- [Blood-Bound Blade](../../equipment/weapons/blood-bound-blade.md) *(unobtainable)*
+- [Charge-Bound Warhammer](../../equipment/weapons/charge-bound-warhammer.md)
+- [Rebound Battleaxe](../../equipment/weapons/rebound-battleaxe.md) *(unobtainable)*
+- [The Baneful](../../equipment/weapons/the-baneful.md)

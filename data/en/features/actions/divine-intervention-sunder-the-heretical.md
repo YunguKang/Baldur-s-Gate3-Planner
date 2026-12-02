@@ -25,7 +25,7 @@ properties:
 
 # Divine Intervention: Sunder the Heretical
 
-**Divine Intervention: Sunder the Heretical** is a [Cleric](https://bg3.wiki/wiki/Cleric) one-time class action that can perform a [Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention).
+**Divine Intervention: Sunder the Heretical** is a [Cleric](../../classes/cleric.md) one-time class action that can perform a [Divine Intervention](divine-intervention.md).
 
 ## Description
 
@@ -33,10 +33,10 @@ Call upon your deity to bring forth a radiant cataclysm upon all nearby enemies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~80**: 8d10 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~80**: 8d10 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 15 m (50 ft) Radius
 
@@ -50,6 +50,6 @@ UID
 
 Classes:
 
-- Class level 10: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 10: [Cleric](../../classes/cleric.md)
 
-This spell is a variation of:<br>[Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention)
+This spell is a variation of:<br>[Divine Intervention](divine-intervention.md)

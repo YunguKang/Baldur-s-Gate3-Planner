@@ -28,7 +28,7 @@ properties:
 
 # Bibberbang Spores
 
-**Bibberbang Spores** is a special class action available from the [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper) with [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) active.
+**Bibberbang Spores** is a special class action available from the [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md) with [Symbiotic Entity](symbiotic-entity.md) active.
 
 ## Description
 
@@ -36,14 +36,14 @@ Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](https://
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~9**: 2d4 + 1 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~9**: 2d4 + 1 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - AoE: 2 m (7 ft) Radius
   - Creates Area: Noxious Fumes
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -63,12 +63,12 @@ Spell flags
 
 ## Area: Noxious Fumes
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) each turn. It must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take an additional 2d4 [Poison](https://bg3.wiki/wiki/Poison), taking half damage in a success.
+**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](../../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../../core-rules/damage-types/poison.md), taking half damage in a success.
 
 ## How to learn
 
 Granted by items:
 
-- [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper)
+- [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md)
 
 Used by creatures: [Noxious Myconid](https://bg3.wiki/wiki/Noxious_Myconid)

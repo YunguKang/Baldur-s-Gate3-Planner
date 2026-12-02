@@ -21,7 +21,7 @@ properties:
 
 # Shaping of the Ice
 
-**Shaping of the Ice** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to create an [ice cube](https://bg3.wiki/wiki/Ice_Cube) that can be climbed.
+**Shaping of the Ice** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to create an [ice cube](https://bg3.wiki/wiki/Ice_Cube) that can be climbed.
 
 ## Description
 
@@ -29,7 +29,7 @@ Create a climbable ice cube.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -52,7 +52,7 @@ Spell flags
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous](../../items/other/miscellaneous.md)
 - Price: 0 gp
 - Weight: 200 kg (400 lb)
 
@@ -60,7 +60,7 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 3: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)
 
 ## Notes
 

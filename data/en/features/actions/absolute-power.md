@@ -30,22 +30,22 @@ properties:
 
 # Absolute Power
 
-**Absolute Power** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Faithbreaker](https://bg3.wiki/wiki/Faithbreaker) that deals additional [Force](https://bg3.wiki/wiki/Force) damage and pushes targets away.
+**Absolute Power** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Faithbreaker](../../equipment/weapons/faithbreaker.md) that deals additional [Force](../../core-rules/damage-types/force.md) damage and pushes targets away.
 
 ## Description
 
-A surge of Divine energy accompanies your swing. It deals an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage and possibly pushes your target back 5 m (17 ft).
+A surge of Divine energy accompanies your swing. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and possibly pushes your target back 5 m (17 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Strength modifier](https://bg3.wiki/wiki/Strength#Strength_modifier_chart) [Weapon](https://bg3.wiki/wiki/Weapon)+ 1d6 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6 + modifiers**: Normal weapon damage+ [Strength modifier](../../core-rules/abilities/strength.md) [Weapon](../../equipment/weapons/weapons.md)+ 1d6 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target isn't pushed back.)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target isn't pushed back.)
   - Range: Normal weapon range
   - Pushes: 5 m (17 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -61,7 +61,7 @@ Spell flags
 
 Granted by items:
 
-- [Faithbreaker](https://bg3.wiki/wiki/Faithbreaker)
+- [Faithbreaker](../../equipment/weapons/faithbreaker.md)
 
 ## Brief preview
 

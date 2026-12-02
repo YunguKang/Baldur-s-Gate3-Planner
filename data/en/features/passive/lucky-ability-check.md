@@ -19,13 +19,13 @@ properties:
 
 # Lucky (ability check)
 
-> This article is about the toggleable passive that affects ability checks. For the passive that grants reactions to attack rolls and saving throws, see [Lucky (reactions)](https://bg3.wiki/wiki/Lucky_(reactions)). For the feat, see [Lucky (feat)](https://bg3.wiki/wiki/Lucky_(feat)).
+> This article is about the toggleable passive that affects ability checks. For the passive that grants reactions to attack rolls and saving throws, see [Lucky (reactions)](lucky-reactions.md). For the feat, see [Lucky (feat)](https://bg3.wiki/wiki/Lucky_(feat)).
 
-**Lucky** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants the ability to spend a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to gain [Advantage](https://bg3.wiki/wiki/Advantage) on an ability check.
+**Lucky** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants the ability to spend a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../core-rules/advantage.md) on an ability check.
 
 ## Description
 
-You can use a [Luck Point](https://bg3.wiki/wiki/Luck_Point) to gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next [ability check](https://bg3.wiki/wiki/Ability_check).
+You can use a [Luck Point](../../core-rules/luck-point.md) to gain [Advantage](../../core-rules/advantage.md) on your next [ability check](../../core-rules/abilities.md).
 
 ## Properties
 
@@ -53,7 +53,7 @@ Granted by the feats: [Lucky (feat)](https://bg3.wiki/wiki/Lucky_(feat))
 
 ## Notes
 
-- This passive stacks with the racial passive feature [Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck).
+- This passive stacks with the racial passive feature [Halfling Luck](halfling-luck.md).
 - This passive is not listed on character sheets.
 
 ## Bugs

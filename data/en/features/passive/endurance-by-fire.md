@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage and a +2 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You have [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage and a +2 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 Granted by the equipment:
 
-- [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal)
-- [Flame Enamelled Armour](https://bg3.wiki/wiki/Flame_Enamelled_Armour)
+- [Emblazoned Plate of the Marshal](../../equipment/armour/emblazoned-plate-of-the-marshal.md)
+- [Flame Enamelled Armour](../../equipment/armour/flame-enamelled-armour.md)
 
 Used by creatures:
 
-- [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 
 ## Brief preview
 
-[Resistance](https://bg3.wiki/wiki/Resistance) to [fire](https://bg3.wiki/wiki/Fire) and +2 to [saving throws](https://bg3.wiki/wiki/Saving_throws).
+[Resistance](../../core-rules/resistances.md) to [fire](../../core-rules/damage-types/fire.md) and +2 to [saving throws](../../core-rules/saving-throws.md).

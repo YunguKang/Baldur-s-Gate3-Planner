@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-At the start of combat, the wearer gains [Momentum](https://bg3.wiki/wiki/Momentum) for 3 turns.
+At the start of combat, the wearer gains [Momentum](../../conditions/momentum.md) for 3 turns.
 
 ## Technical details
 
@@ -30,19 +30,19 @@ UID
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
 Duration: 3 turns
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Haste Helm](https://bg3.wiki/wiki/Haste_Helm)
+- [Haste Helm](../../equipment/headwear/haste-helm.md)
 
 ## Notes
 

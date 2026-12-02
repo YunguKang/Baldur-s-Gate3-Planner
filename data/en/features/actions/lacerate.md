@@ -29,24 +29,24 @@ properties:
 
 # Lacerate
 
-**Lacerate** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [battleaxe](https://bg3.wiki/wiki/Battleaxes), [handaxe](https://bg3.wiki/wiki/Handaxes), [glaive](https://bg3.wiki/wiki/Glaives), [greataxe](https://bg3.wiki/wiki/Greataxes), [greatsword](https://bg3.wiki/wiki/Greatswords), [halberd](https://bg3.wiki/wiki/Halberds), [longsword](https://bg3.wiki/wiki/Longswords), [scimitar](https://bg3.wiki/wiki/Scimitars), or [sickle](https://bg3.wiki/wiki/Sickles) in their main hand.
+**Lacerate** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [battleaxe](../../equipment/other/battleaxes.md), [handaxe](../../equipment/other/handaxes.md), [glaive](../../equipment/other/glaives.md), [greataxe](../../equipment/other/greataxes.md), [greatsword](../../equipment/other/greatswords.md), [halberd](../../equipment/other/halberds.md), [longsword](../../equipment/other/longswords.md), [scimitar](../../equipment/other/scimitars.md), or [sickle](../../equipment/other/sickles.md) in their main hand.
 
 ## Description
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -60,25 +60,25 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Battleaxes](https://bg3.wiki/wiki/Battleaxes)
-- [Handaxes](https://bg3.wiki/wiki/Handaxes)
-- [Glaives](https://bg3.wiki/wiki/Glaives)
-- [Greataxes](https://bg3.wiki/wiki/Greataxes)
-- [Greatswords](https://bg3.wiki/wiki/Greatswords)
-- [Halberds](https://bg3.wiki/wiki/Halberds)
-- [Longswords](https://bg3.wiki/wiki/Longswords)
-- [Scimitars](https://bg3.wiki/wiki/Scimitars)
-- [Sickles](https://bg3.wiki/wiki/Sickles)
+- [Battleaxes](../../equipment/other/battleaxes.md)
+- [Handaxes](../../equipment/other/handaxes.md)
+- [Glaives](../../equipment/other/glaives.md)
+- [Greataxes](../../equipment/other/greataxes.md)
+- [Greatswords](../../equipment/other/greatswords.md)
+- [Halberds](../../equipment/other/halberds.md)
+- [Longswords](../../equipment/other/longswords.md)
+- [Scimitars](../../equipment/other/scimitars.md)
+- [Sickles](../../equipment/other/sickles.md)

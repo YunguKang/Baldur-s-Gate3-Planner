@@ -16,11 +16,11 @@ uids:
 
 # Undead Thralls: Animate Dead
 
-**Undead Thralls: Animate Dead** is a [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) Wizard passive feature that grants you the spell [Animate Dead](https://bg3.wiki/wiki/Animate_Dead).
+**Undead Thralls: Animate Dead** is a [Necromancy School](../../classes/subclasses/necromancy-school.md) Wizard passive feature that grants you the spell [Animate Dead](../../spells/level-3/animate-dead.md).
 
 ## Description
 
-You gain the [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) spell, if you didn't have it already
+You gain the [Animate Dead](../../spells/level-3/animate-dead.md) spell, if you didn't have it already
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Necromancy School](https://bg3.wiki/wiki/Necromancy_School)
+- Class level 6: [Necromancy School](../../classes/subclasses/necromancy-school.md)

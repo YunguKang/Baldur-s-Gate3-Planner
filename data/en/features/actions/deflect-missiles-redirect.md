@@ -24,9 +24,9 @@ properties:
 
 # Deflect Missiles: Redirect
 
-> This article is about the follow up class action to throw back a missile. For the initial passive feature/reaction to catch the missile, see [Deflect Missiles](https://bg3.wiki/wiki/Deflect_Missiles).
+> This article is about the follow up class action to throw back a missile. For the initial passive feature/reaction to catch the missile, see [Deflect Missiles](../passive/deflect-missiles.md).
 
-**Deflect Missiles: Redirect** is a [Monk](https://bg3.wiki/wiki/Monk) class action which allows for throwing a ranged weapon projectile back at an attacker after first catching the missile with [Deflect Missiles](https://bg3.wiki/wiki/Deflect_Missiles).
+**Deflect Missiles: Redirect** is a [Monk](../../classes/monk.md) class action which allows for throwing a ranged weapon projectile back at an attacker after first catching the missile with [Deflect Missiles](../passive/deflect-missiles.md).
 
 ## Description
 
@@ -34,10 +34,10 @@ Use your reflexes to catch a projectile from a ranged weapon attack and shoot it
 
 ## Properties
 
-- **Cost**: [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -54,9 +54,9 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 3: [Monk](../../classes/monk.md)
 
 ## Notes
 
-- This attack counts as a melee unarmed attack and benefits from everything that normally affects [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) such as [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler).
-- If two Monks are hit by a single [Volley](https://bg3.wiki/wiki/Volley) from the same Ranger, they can both simultaneously redirect the damage back to sender.
+- This attack counts as a melee unarmed attack and benefits from everything that normally affects [Unarmed Strikes](unarmed-strike.md) such as [Tavern Brawler](../passive/tavern-brawler.md).
+- If two Monks are hit by a single [Volley](volley.md) from the same Ranger, they can both simultaneously redirect the damage back to sender.

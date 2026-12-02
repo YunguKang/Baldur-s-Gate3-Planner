@@ -28,22 +28,22 @@ properties:
 
 # Hamstring Shot
 
-**Hamstring Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [longbow](https://bg3.wiki/wiki/Longbows) or [shortbow](https://bg3.wiki/wiki/Shortbows) in their main hand.
+**Hamstring Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [longbow](../../equipment/other/longbows.md) or [shortbow](../../equipment/other/shortbows.md) in their main hand.
 
 ## Description
 
-Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%.
+Shoot an enemy in the thigh and possibly reduce their [movement speed](../../core-rules/resources.md) by 50%.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -57,18 +57,18 @@ Spell flags
 
 ## Condition: Hamstrung
 
-**[Hamstrung](https://bg3.wiki/wiki/Hamstrung)**
+**[Hamstrung](../../conditions/hamstrung.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) reduced by 50%.
+- [Movement Speed](../../core-rules/resources.md) reduced by 50%.
 - Removed by healing.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Longbows](https://bg3.wiki/wiki/Longbows)
-- [Shortbows](https://bg3.wiki/wiki/Shortbows)
+- [Longbows](../../equipment/other/longbows.md)
+- [Shortbows](../../equipment/other/shortbows.md)

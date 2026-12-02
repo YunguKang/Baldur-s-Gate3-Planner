@@ -18,17 +18,17 @@ properties:
 
 # Relentless Endurance
 
-**Relentless Endurance** is a passive feature available to [Half-Orc](https://bg3.wiki/wiki/Half-Orc) characters. Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when they are reduced to 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points) but not killed outright, they can drop to 1 Hit Point instead.
+**Relentless Endurance** is a passive feature available to [Half-Orc](../../races/half-orc.md) characters. Once per [Long Rest](../../core-rules/resting.md), when they are reduced to 0 [Hit Points](../../core-rules/hit-points.md) but not killed outright, they can drop to 1 Hit Point instead.
 
 ## Description
 
-If you reach 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of becoming [Downed](https://bg3.wiki/wiki/Downed).
+If you reach 0 [hit points](../../core-rules/hit-points.md), you regain 1 [Hit Point](../../core-rules/hit-points.md) instead of becoming [Downed](../../conditions/downed.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -44,14 +44,14 @@ Stats functor context: `OnCreate`, `OnLongRest`
 
 Races:
 
-- Character level 1: [Half-Orc](https://bg3.wiki/wiki/Half-Orc)
+- Character level 1: [Half-Orc](../../races/half-orc.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
-- [Kerz](https://bg3.wiki/wiki/Kerz), [Skoona](https://bg3.wiki/wiki/Skoona)
+- [Kerz](../../creatures/kerz.md), [Skoona](https://bg3.wiki/wiki/Skoona)
 
 ## Brief preview
 
-Upon reaching 0 [HP](https://bg3.wiki/wiki/HP), regains 1 HP, once per [long rest](https://bg3.wiki/wiki/Long_rest).
+Upon reaching 0 [HP](https://bg3.wiki/wiki/HP), regains 1 HP, once per [long rest](../../core-rules/resting.md).

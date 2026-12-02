@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Longstrider](https://bg3.wiki/wiki/Longstrider_(condition)).
+You gain [Longstrider](../../conditions/longstrider-condition.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Blackguard's Greaves](https://bg3.wiki/wiki/Blackguard%27s_Greaves)
+- [Blackguard's Greaves](../../equipment/footwear/blackguards-greaves.md)

@@ -25,17 +25,17 @@ properties:
 
 # Dreadful Aspect
 
-Dreadful Aspect is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to paladins that have chosen the path of the [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker). This ability allows these paladins to channel their dark emotions to frighten their enemies.
+Dreadful Aspect is a [Channel Oath](../other/channel-oath-charge.md) action available to paladins that have chosen the path of the [Oathbreaker](../../classes/subclasses/oathbreaker.md). This ability allows these paladins to channel their dark emotions to frighten their enemies.
 
 ## Description
 
-Let your darkest emotions burst forth as a menacing pulse to [Frighten](https://bg3.wiki/wiki/Frightened) nearby enemies.
+Let your darkest emotions burst forth as a menacing pulse to [Frighten](../../conditions/frightened.md) nearby enemies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Self
   - AoE: 9 m (30 ft) Radius
   - Targets: All enemies in range
@@ -52,16 +52,16 @@ Spell flags
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker)
+- Class level 3: [Oathbreaker](../../classes/subclasses/oathbreaker.md)

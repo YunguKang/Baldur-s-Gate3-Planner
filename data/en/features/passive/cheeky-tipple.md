@@ -20,17 +20,17 @@ properties:
 
 # Cheeky Tipple
 
-**Cheeky Tipple** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk passive feature that prevents the effects of being intoxicated.
+**Cheeky Tipple** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk passive feature that prevents the effects of being intoxicated.
 
 ## Description
 
-You are Immune to the negative effects of being [Drunk](https://bg3.wiki/wiki/Drunk). Once per day, when you drink alcohol, you regain half your [Ki Points](https://bg3.wiki/wiki/Ki_Point) (rounded down).
+You are Immune to the negative effects of being [Drunk](../../conditions/drunk.md). Once per day, when you drink alcohol, you regain half your [Ki Points](../other/ki-point.md) (rounded down).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -48,19 +48,19 @@ Stats functor context: `OnConsumed`
 
 Duration: 5 turns
 
-- Although drunk, you are immune to the negative effects of alcohol, thanks to your training in the [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master).
+- Although drunk, you are immune to the negative effects of alcohol, thanks to your training in the [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 3: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)
 
 ## Notes
 
-- When receiving any drunk condition such as [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)), this passive will remove it and instead apply a special version of [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) for 5 turns. This duration does not depend on the duration of the initially applied drunk condition.
-  - The extended duration of this harmless drunk effect is particularly useful for items like [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard) and [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth) which rely on being drunk. Normally [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) from consumables like [Wine](https://bg3.wiki/wiki/Wine) lasts only 2 turns while this feature extends it to 5 turns.
-  - [Amulet of the Drunkard](https://bg3.wiki/wiki/Amulet_of_the_Drunkard) also extends the duration of this special drunk effect by 5 turns.
+- When receiving any drunk condition such as [Alcohol](../../conditions/alcohol-condition.md), this passive will remove it and instead apply a special version of [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) for 5 turns. This duration does not depend on the duration of the initially applied drunk condition.
+  - The extended duration of this harmless drunk effect is particularly useful for items like [Punch-Drunk Bastard](../../equipment/weapons/punch-drunk-bastard.md) and [Drunken Cloth](../../equipment/armour/drunken-cloth.md) which rely on being drunk. Normally [Alcohol](../../conditions/alcohol-condition.md) from consumables like [Wine](https://bg3.wiki/wiki/Wine) lasts only 2 turns while this feature extends it to 5 turns.
+  - [Amulet of the Drunkard](../../equipment/amulets/amulet-of-the-drunkard.md) also extends the duration of this special drunk effect by 5 turns.
 
 ## Bugs
 

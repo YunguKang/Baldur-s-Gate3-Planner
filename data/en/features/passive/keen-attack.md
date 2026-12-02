@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wielder doubles their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) when rolling ranged attacks with this weapon, unless they have Disadvantage.
+The wielder doubles their [Proficiency Bonus](../../core-rules/proficiency.md) when rolling ranged attacks with this weapon, unless they have Disadvantage.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the weapons:
 
-- [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot)
+- [The Dead Shot](../../equipment/weapons/the-dead-shot.md)
 
 ## Notes
 

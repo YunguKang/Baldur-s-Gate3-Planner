@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You cannot be pushed against your will and you have an [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Restrained](https://bg3.wiki/wiki/Restrained).*[See Notes]*
+You cannot be pushed against your will and you have an [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Restrained](../../conditions/restrained.md).*[See Notes]*
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 Granted by the equipment:
 
-- [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth)
+- [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md)
 
 ## Notes
 
-- This passive actually grants [Advantage](https://bg3.wiki/wiki/Advantage) on saving throws against the following actions:
+- This passive actually grants [Advantage](../../core-rules/advantage.md) on saving throws against the following actions:
   - [Death Burst (Mud)](https://bg3.wiki/wiki/Death_Burst_(Mud))
-  - [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands)
-  - [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike)
+  - [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
+  - [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md)
   - [Mud Breath](https://bg3.wiki/wiki/Mud_Breath)
-- It also grants [Advantage](https://bg3.wiki/wiki/Advantage) on saving throws to shake off some conditions in the [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)) condition group:
+- It also grants [Advantage](../../core-rules/advantage.md) on saving throws to shake off some conditions in the [Restrained](../../conditions/technical/restrained-status-group.md) condition group:
   - [Constricted](https://bg3.wiki/wiki/Constricted)
-  - [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike))
-  - [Entangled](https://bg3.wiki/wiki/Entangled)
+  - [Ensnared](../../conditions/ensnared-ensnaring-strike.md)
+  - [Entangled](../../conditions/entangled.md)
   - [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))

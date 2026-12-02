@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your weapon hits hard enough to send your target [Reeling](https://bg3.wiki/wiki/Reeling) for 2 turns.
+Your weapon hits hard enough to send your target [Reeling](../../conditions/reeling.md) for 2 turns.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ Stats functor context: `OnDamage`
 
 ## Condition: Reeling
 
-**[Reeling](https://bg3.wiki/wiki/Reeling)**
+**[Reeling](../../conditions/reeling.md)**
 
 Duration: 2 turns
 
-- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every turn remaining.
+- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](../../core-rules/attacks.md) for every turn remaining.
 - Reeling has a maximum Duration: 10 turns.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Giantbreaker](https://bg3.wiki/wiki/Giantbreaker)
+- [Giantbreaker](../../equipment/weapons/giantbreaker.md)
 
 ## Notes
 

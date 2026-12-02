@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When an enemy damages the wearer, the wearer gains [Wrath](https://bg3.wiki/wiki/Wrath) for 2 turns.
+When an enemy damages the wearer, the wearer gains [Wrath](../../conditions/wrath.md) for 2 turns.
 
 ## Properties
 
@@ -43,7 +43,7 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Wrath
 
-**[Wrath](https://bg3.wiki/wiki/Wrath)**
+**[Wrath](../../conditions/wrath.md)**
 
 Duration: 2 turns
 
@@ -53,8 +53,8 @@ Duration: 2 turns
 
 Granted by the equipment:
 
-- [Bloodguzzler Garb](https://bg3.wiki/wiki/Bloodguzzler_Garb)
-- [Cloth Armour](https://bg3.wiki/wiki/Cloth_Armour)
+- [Bloodguzzler Garb](../../equipment/armour/bloodguzzler-garb.md)
+- [Cloth Armour](../../equipment/armour/cloth-armour.md)
 
 ## Bugs
 

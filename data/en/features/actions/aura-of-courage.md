@@ -19,11 +19,11 @@ properties:
 
 # Aura of Courage
 
-**Aura of Courage** is a [Paladin](https://bg3.wiki/wiki/Paladin) class action. This ability allows a Paladin to protect their allies from fear.
+**Aura of Courage** is a [Paladin](../../classes/paladin.md) class action. This ability allows a Paladin to protect their allies from fear.
 
 ## Description
 
-You and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)). The aura disappears if you fall unconscious.
+You and any nearby allies can't be [Frightened](../../conditions/technical/frightened-status-group.md). The aura disappears if you fall unconscious.
 
 ## Properties
 
@@ -43,10 +43,10 @@ UID
 
 Duration: Permanent
 
-- The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- The paladin and any nearby allies can't be [Frightened](../../conditions/technical/frightened-status-group.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 10: [Paladin](../../classes/paladin.md)

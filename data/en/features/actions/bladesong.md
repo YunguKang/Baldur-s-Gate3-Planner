@@ -19,28 +19,28 @@ properties:
 
 # Bladesong
 
-> For the subclass, see [Bladesinging](https://bg3.wiki/wiki/Bladesinging).
+> For the subclass, see [Bladesinging](../../classes/subclasses/bladesinging.md).
 
-**Bladesong** is the signature feature of [Bladesinging](https://bg3.wiki/wiki/Bladesinging) wizards.
+**Bladesong** is the signature feature of [Bladesinging](../../classes/subclasses/bladesinging.md) wizards.
 
 ## Description
 
-Invoke the Bladesong. You gain a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft). You also gain [Advantage](https://bg3.wiki/wiki/Advantage) in [Acrobatics](https://bg3.wiki/wiki/Acrobatics) and a +2 to [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Invoke the Bladesong. You gain a +2 bonus to [Armour Class](../../core-rules/armour-class.md) and your [movement speed](../../core-rules/resources.md) increases by 3 m (10 ft). You also gain [Advantage](../../core-rules/advantage.md) in [Acrobatics](../../core-rules/skills/acrobatics.md) and a +2 to [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 You also unlock [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax) and the ability to accumulate Bladesong charges in combat.
 
 You can't wear Medium or Heavy Armour or Shields while Bladesinging
 
-You must be wielding a [dagger](https://bg3.wiki/wiki/Daggers), [longsword](https://bg3.wiki/wiki/Longswords), [rapier](https://bg3.wiki/wiki/Rapiers), [scimitar](https://bg3.wiki/wiki/Scimitars), [shortsword](https://bg3.wiki/wiki/Shortswords), or [sickle](https://bg3.wiki/wiki/Sickles).
+You must be wielding a [dagger](../../equipment/other/daggers.md), [longsword](../../equipment/other/longswords.md), [rapier](../../equipment/other/rapiers.md), [scimitar](../../equipment/other/scimitars.md), [shortsword](../../equipment/other/shortswords.md), or [sickle](../../equipment/other/sickles.md).
 
 ## Properties
 
-- **Cost**: [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power)
+- **Cost**: [Bladesong Power](../other/bladesong-power.md)
 
 ## At higher levels
 
-- At Wizard level 5, the bonus to AC and [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) increases to +3.
-- At Wizard level 9, the bonus to AC and [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) increases to +4.
+- At Wizard level 5, the bonus to AC and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) increases to +3.
+- At Wizard level 9, the bonus to AC and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) increases to +4.
 
 ## Technical details
 
@@ -58,21 +58,21 @@ UID
 
 Duration: 10 turns
 
-- Invoking the Bladesong. You gain a +2/+3/+4 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and your [movement speed](https://bg3.wiki/wiki/Movement_speed) is increased by 3 m (10 ft). You also gain [Advantage](https://bg3.wiki/wiki/Advantage) in [Acrobatics](https://bg3.wiki/wiki/Acrobatics) and a +2/+3/+4 bonus to Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Invoking the Bladesong. You gain a +2/+3/+4 bonus to [Armour Class](../../core-rules/armour-class.md) and your [movement speed](../../core-rules/resources.md) is increased by 3 m (10 ft). You also gain [Advantage](../../core-rules/advantage.md) in [Acrobatics](../../core-rules/skills/acrobatics.md) and a +2/+3/+4 bonus to Constitution [Saving Throws](../../core-rules/saving-throws.md).
 - The AC and saving throws bonus is +2, +3, or +4 at Bladesinger levels 2, 5, or 9 respectively.
 
 ## Condition: Bladesong Damage Charge
 
 **[Bladesong Damage Charge](https://bg3.wiki/wiki/Bladesong_Damage_Charge)**
 
-- A charge that will increase how much damage you deal to enemies by 1d6 [Force](https://bg3.wiki/wiki/Force) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
+- A charge that will increase how much damage you deal to enemies by 1d6 [Force](../../core-rules/damage-types/force.md) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
 - You can accumulate these charges by casting Level 1 spells or above that are not weapon attacks.
 
 ## Condition: Bladesong Healing Charge
 
 **[Bladesong Healing Charge](https://bg3.wiki/wiki/Bladesong_Healing_Charge)**
 
-- A charge that increases how much you heal yourself and your allies by 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
+- A charge that increases how much you heal yourself and your allies by 1d6 [Hit Points](../../core-rules/hit-points.md) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
 - You can accumulate these charges by attacking with weapons.
 
 ## Condition: Bladesong Impeded (armour)
@@ -97,7 +97,7 @@ Duration: 10 turns
 
 Classes:
 
-- Class level 2: [Bladesinger](https://bg3.wiki/wiki/Bladesinger)
+- Class level 2: [Bladesinger](../../classes/subclasses/bladesinging.md)
 
 ## Notes
 

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-If the wearer bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they deal 1 additional Thunder damage with Thunder damage spells and attacks.
+If the wearer bears the [Absolute's Brand](brand-of-the-absolute.md), they deal 1 additional Thunder damage with Thunder damage spells and attacks.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Absolute Force](https://bg3.wiki/wiki/Ring_of_Absolute_Force)
+- [Ring of Absolute Force](../../equipment/rings/ring-of-absolute-force.md)
 
 ## Bugs
 
-- Absolute's Tempest functions even if the wearer is not [branded](https://bg3.wiki/wiki/Brand_of_the_Absolute), but does not function with spells such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) in [Honour Mode](https://bg3.wiki/wiki/Difficulty#Honour_mode).
+- Absolute's Tempest functions even if the wearer is not [branded](brand-of-the-absolute.md), but does not function with spells such as [Booming Blade](../../spells/level-0/booming-blade.md) and [Thunderous Smite](../../spells/level-1/thunderous-smite.md) in [Honour Mode](../../core-rules/difficulty.md).

@@ -22,19 +22,19 @@ properties:
 
 # Brace (Melee)
 
-> See also: [Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged))
+> See also: [Brace (Ranged)](brace-ranged.md)
 
-**Brace (Melee)** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [glaive](https://bg3.wiki/wiki/Glaives) or [pike](https://bg3.wiki/wiki/Pikes) in their main hand.
+**Brace (Melee)** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [glaive](../../equipment/other/glaives.md) or [pike](../../equipment/other/pikes.md) in their main hand.
 
 ## Description
 
-Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll melee damage twice and use the highest result.
+Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll melee damage twice and use the highest result.
 
 ## Properties
 
-- **Cost**: 6 m (20 ft) [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: 6 m (20 ft) [Movement Speed](../../core-rules/resources.md)
 - **Details**
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 1 turn
 
 ## Technical details
@@ -57,17 +57,17 @@ Duration: 1 turn
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Glaives](https://bg3.wiki/wiki/Glaives)
-- [Pikes](https://bg3.wiki/wiki/Pikes)
+- [Glaives](../../equipment/other/glaives.md)
+- [Pikes](../../equipment/other/pikes.md)
 
 ## Notes
 
-- The effect of Brace is equivalent the [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker) feat and stacks with it. With both, each damage die is rolled 3 times and the highest value is taken.
-- The effect works when used before [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) but only Myrmydon attacks with weapons make use of this bonus.
-- When used with [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker) and [Great Weapon Fighting](https://bg3.wiki/wiki/Great_Weapon_Fighting), Brace will do a first roll and reroll if it is a 1 or 2, and then roll 2 more times and use the highest result. When used in this way, the effects of Savage Attacker and Great Weapon Fighting still function together, but with diminishing returns (see tables).
-- Brace breaks [Hiding](https://bg3.wiki/wiki/Hiding) and [Invisible](https://bg3.wiki/wiki/Invisible).
+- The effect of Brace is equivalent the [Savage Attacker](../passive/savage-attacker.md) feat and stacks with it. With both, each damage die is rolled 3 times and the highest value is taken.
+- The effect works when used before [Wild Shape](wild-shape.md) but only Myrmydon attacks with weapons make use of this bonus.
+- When used with [Savage Attacker](../passive/savage-attacker.md) and [Great Weapon Fighting](../passive/great-weapon-fighting.md), Brace will do a first roll and reroll if it is a 1 or 2, and then roll 2 more times and use the highest result. When used in this way, the effects of Savage Attacker and Great Weapon Fighting still function together, but with diminishing returns (see tables).
+- Brace breaks [Hiding](../../conditions/hiding.md) and [Invisible](../../conditions/invisible.md).
 
 ## Bugs
 

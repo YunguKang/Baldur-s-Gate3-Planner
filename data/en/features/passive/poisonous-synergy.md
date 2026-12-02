@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While [concentrating](https://bg3.wiki/wiki/Concentration), your melee weapon attacks deal an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison).
+While [concentrating](../../core-rules/concentration.md), your melee weapon attacks deal an additional 1d4 [Poison](../../core-rules/damage-types/poison.md).
 
 ## Technical details
 
@@ -36,4 +36,4 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Thorn Blade](https://bg3.wiki/wiki/Thorn_Blade)
+- [Thorn Blade](../../equipment/weapons/thorn-blade.md)

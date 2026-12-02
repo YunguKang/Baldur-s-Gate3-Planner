@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer has +1 to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) as long as they have [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+The wearer has +1 to [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) as long as they have [Lightning Charges](../../conditions/lightning-charges.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 Granted by the equipment:
 
-- [The Protecty Sparkswall](https://bg3.wiki/wiki/The_Protecty_Sparkswall)
+- [The Protecty Sparkswall](../../equipment/armour/the-protecty-sparkswall.md)

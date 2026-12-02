@@ -20,15 +20,15 @@ properties:
 
 # Cunning Action: Disengage
 
-**Cunning Action: Disengage** is a [Rogue](https://bg3.wiki/wiki/Rogue) bonus action. This ability allows rogues to use their bonus action to [Disengage](https://bg3.wiki/wiki/Disengage) from enemies and avoid opportunity attack. It normally requires a full action to do this.
+**Cunning Action: Disengage** is a [Rogue](../../classes/rogue.md) bonus action. This ability allows rogues to use their bonus action to [Disengage](disengage.md) from enemies and avoid opportunity attack. It normally requires a full action to do this.
 
 ## Description
 
-Retreat safely. Moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+Retreat safely. Moving won't provoke [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -49,14 +49,14 @@ NoCameraMove
 
 Duration: 1 turn
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Rogue](https://bg3.wiki/wiki/Rogue)
+- Class level 2: [Rogue](../../classes/rogue.md)
 
 ## Notes
 
-- This action also works with [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume) making it a very cost-effective way of triggering that item.
+- This action also works with [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md) making it a very cost-effective way of triggering that item.

@@ -26,26 +26,26 @@ properties:
 
 # Create Spell Slot
 
-> See also: [Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery) and [Natural Recovery](https://bg3.wiki/wiki/Natural_Recovery)
+> See also: [Arcane Recovery](arcane-recovery.md) and [Natural Recovery](natural-recovery.md)
 
-**Create Spell Slot** is a Level 2 [Sorcerer](https://bg3.wiki/wiki/Sorcerer) bonus action. This ability allows sorcerers to channel their innate magic to create spell slots.
+**Create Spell Slot** is a Level 2 [Sorcerer](../../classes/sorcerer.md) bonus action. This ability allows sorcerers to channel their innate magic to create spell slots.
 
 ## Description
 
-Spend Sorcery Points to unlock a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+Spend Sorcery Points to unlock a [Spell Slot](../../spells/spells.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 2 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 2 [Sorcery Points](../../core-rules/sorcery-point.md)
 - **Details**: Range: Self
 
 ## At higher levels
 
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 2 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) to create a [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 3 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) to create a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 5 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) to create a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 6 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) to create a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- Spend [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 7 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point) to create a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- Spend [Bonus Action](../../core-rules/resources.md) + 2 [Sorcery Points](../../core-rules/sorcery-point.md) to create a [Level 1 Spell Slot](../../spells/spells.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + 3 [Sorcery Points](../../core-rules/sorcery-point.md) to create a [Level 2 Spell Slot](../../spells/spells.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + 5 [Sorcery Points](../../core-rules/sorcery-point.md) to create a [Level 3 Spell Slot](../../spells/spells.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + 6 [Sorcery Points](../../core-rules/sorcery-point.md) to create a [Level 4 Spell Slot](../../spells/spells.md)
+- Spend [Bonus Action](../../core-rules/resources.md) + 7 [Sorcery Points](../../core-rules/sorcery-point.md) to create a [Level 5 Spell Slot](../../spells/spells.md)
 
 ## Technical details
 
@@ -83,8 +83,8 @@ Spell flags
 
 Classes:
 
-- Class level 2: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 2: [Sorcerer](../../classes/sorcerer.md)
 
 ## Notes
 
-- Like the similar wizard and [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) druid abilities [Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery) and [Natural Recovery](https://bg3.wiki/wiki/Natural_Recovery), this ability cannot restore spell slots above 5th level.
+- Like the similar wizard and [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) druid abilities [Arcane Recovery](arcane-recovery.md) and [Natural Recovery](natural-recovery.md), this ability cannot restore spell slots above 5th level.

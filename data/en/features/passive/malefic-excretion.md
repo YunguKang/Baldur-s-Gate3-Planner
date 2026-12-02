@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your weapon attacks also deal 2 [Acid](https://bg3.wiki/wiki/Acid) damage.
+Your weapon attacks also deal 2 [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Caustic Band](https://bg3.wiki/wiki/Caustic_Band)
+- [Caustic Band](../../equipment/rings/caustic-band.md)
 
 ## Notes
 
-- The extra damage from Malefic Excretion applies to all weapons proper: [melee](https://bg3.wiki/wiki/Main_Hand_Attack), [ranged](https://bg3.wiki/wiki/Ranged_Attack) and [Thrown](https://bg3.wiki/wiki/Thrown), but not [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike).
+- The extra damage from Malefic Excretion applies to all weapons proper: [melee](../actions/main-hand-attack.md), [ranged](../actions/ranged-attack.md) and [Thrown](../../equipment/weapon-properties/thrown.md), but not [Unarmed Strike](../actions/unarmed-strike.md).

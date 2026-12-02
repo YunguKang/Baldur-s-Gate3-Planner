@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +1 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) [Ability Checks](https://bg3.wiki/wiki/Checks).
+Gain a +1 bonus to [Initiative](../../core-rules/initiative.md) rolls and [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Ability Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,5 +32,5 @@ UID
 
 Granted by the weapons:
 
-- [Ambusher](https://bg3.wiki/wiki/Ambusher)
-- [Halberd of Vigilance](https://bg3.wiki/wiki/Halberd_of_Vigilance)
+- [Ambusher](../../equipment/weapons/ambusher.md)
+- [Halberd of Vigilance](../../equipment/weapons/halberd-of-vigilance.md)

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-On a hit, possibly inflict [Frightened](https://bg3.wiki/wiki/Frightened) ([DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw)). Gain a +1d4 bonus to attack and damage against Frightened creatures.
+On a hit, possibly inflict [Frightened](../../conditions/frightened.md) ([DC](../../core-rules/dice-rolls.md) 12 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md)). Gain a +1d4 bonus to attack and damage against Frightened creatures.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 Granted by the weapons:
 
-- [Bow of the Banshee](https://bg3.wiki/wiki/Bow_of_the_Banshee)
+- [Bow of the Banshee](../../equipment/weapons/bow-of-the-banshee.md)
 
 ## Notes
 
 - Blood-Curdling Emission grants different effects depending on how the wielder attacks:
-  - Attacks made with the shortbow have a chance to inflict [Frightened](https://bg3.wiki/wiki/Frightened).
+  - Attacks made with the shortbow have a chance to inflict [Frightened](../../conditions/frightened.md).
   - All *weapon* attacks (not just from the shortbow itself) against Frightened creatures gain +1d4 to damage rolls.
   - All attacks (including unarmed and spell attacks) against Frightened creatures gain +1d4 to attack rolls.
-- The Frightened condition is not actually applied by the passive feature, but by the [Bow of the Banshee](https://bg3.wiki/wiki/Bow_of_the_Banshee) itself.
+- The Frightened condition is not actually applied by the passive feature, but by the [Bow of the Banshee](../../equipment/weapons/bow-of-the-banshee.md) itself.
 
 ## Bugs
 
-- The combat log erroneously references the [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) of the wielder; it still uses the fixed DC of 12.
-- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](https://bg3.wiki/wiki/Frightened), such as [Countercharm](https://bg3.wiki/wiki/Countercharm) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- The combat log erroneously references the [spell save DC](../../core-rules/dice-rolls.md) of the wielder; it still uses the fixed DC of 12.
+- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../actions/countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).

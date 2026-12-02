@@ -18,11 +18,11 @@ uids:
 
 > For the similarly named achievement, see [Jack-of-all-Trades](../../unsorted/achievements.md).
 
-**Jack of All Trades** is a [Bard](../../classes/bard.md) passive feature. It adds half of their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) to [Ability Checks](../../core-rules/abilities.md) they are not [Proficient](../../core-rules/proficiency.md) in.
+**Jack of All Trades** is a [Bard](../../classes/bard.md) passive feature. It adds half of their [Proficiency Bonus](../../core-rules/proficiency.md) to [Ability Checks](../../core-rules/abilities.md) they are not [Proficient](../../core-rules/proficiency.md) in.
 
 ## Description
 
-Your vast experiences make you more likely to succeed in any undertaking. Add half of your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) (rounded down) to [Ability Checks](../../core-rules/abilities.md) that you are not [Proficient](../../core-rules/proficiency.md) in.
+Your vast experiences make you more likely to succeed in any undertaking. Add half of your [Proficiency Bonus](../../core-rules/proficiency.md) (rounded down) to [Ability Checks](../../core-rules/abilities.md) that you are not [Proficient](../../core-rules/proficiency.md) in.
 
 ## Technical details
 

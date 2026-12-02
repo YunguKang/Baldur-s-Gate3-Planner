@@ -22,7 +22,7 @@ properties:
 
 ## Description
 
-Whenever you [Burn](https://bg3.wiki/wiki/Burning) an enemy, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat).
+Whenever you [Burn](../../conditions/burning.md) an enemy, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ## Properties
 
@@ -42,20 +42,20 @@ Stats functor context: `OnStatusApply`
 
 ## Condition: Heat
 
-**[Heat](https://bg3.wiki/wiki/Heat)**
+**[Heat](../../conditions/heat.md)**
 
 Duration: 2 turns
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
-- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Cinder Shoes](https://bg3.wiki/wiki/Cinder_Shoes)
+- [Cinder Shoes](../../equipment/footwear/cinder-shoes.md)
 
 ## Notes
 
-- Applying [Burn](https://bg3.wiki/wiki/Burning) to multiple enemies with a single action (such as throwing [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) at a group of enemies) only grants 2 turns of [Heat](https://bg3.wiki/wiki/Heat).
+- Applying [Burn](../../conditions/burning.md) to multiple enemies with a single action (such as throwing [Alchemist's Fire](../../items/consumables/alchemists-fire.md) at a group of enemies) only grants 2 turns of [Heat](../../conditions/heat.md).

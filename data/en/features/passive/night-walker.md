@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The affected creature cannot be [Enwebbed](https://bg3.wiki/wiki/Enwebbed), [Entangled](https://bg3.wiki/wiki/Entangled), or [Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) and cannot slip on [Grease](https://bg3.wiki/wiki/Grease_(surface)) or [Ice](https://bg3.wiki/wiki/Ice).
+The affected creature cannot be [Enwebbed](../../conditions/enwebbed.md), [Entangled](../../conditions/entangled.md), or [Ensnared](../../conditions/ensnared-ensnaring-strike.md) and cannot slip on [Grease](../../core-rules/surfaces/grease-surface.md) or [Ice](../../core-rules/surfaces/ice.md).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 Granted by the equipment:
 
-- [Disintegrating Night Walkers](https://bg3.wiki/wiki/Disintegrating_Night_Walkers)
+- [Disintegrating Night Walkers](../../equipment/footwear/disintegrating-night-walkers.md)
 
 ## Notes
 
-- Night Walker only provides immunity to Ensnared received from [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) cast up to level two and not from levels three or higher.
+- Night Walker only provides immunity to Ensnared received from [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) cast up to level two and not from levels three or higher.
   - It also does not provide immunity to [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled) or [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)).

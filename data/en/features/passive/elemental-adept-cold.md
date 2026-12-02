@@ -16,11 +16,11 @@ uids:
 
 # Elemental Adept: Cold
 
-**Elemental Adept: Cold** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept) feat. It allows spells and attacks to ignore [resistance](https://bg3.wiki/wiki/Resistance) to Cold damage. It also prevents the damage dice of Cold spells and attacks from rolling a 1.
+**Elemental Adept: Cold** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Elemental Adept](../../feats/feats.md) feat. It allows spells and attacks to ignore [resistance](../../core-rules/resistances.md) to Cold damage. It also prevents the damage dice of Cold spells and attacks from rolling a 1.
 
 ## Description
 
-Spells you cast and attacks you make ignore [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage. In addition, when you deal Cold damage with a spell, you cannot roll a 1.*[See: Bugs]*
+Spells you cast and attacks you make ignore [Resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage. In addition, when you deal Cold damage with a spell, you cannot roll a 1.*[See: Bugs]*
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Elemental Adept](https://bg3.wiki/wiki/Elemental_Adept)
+Granted by the feats: [Elemental Adept](../../feats/feats.md)
 
 Used by creatures:
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../../creatures/lorroakan.md)
 
 ## Notes
 
@@ -44,4 +44,4 @@ Used by creatures:
 
 ## Bugs
 
-- The passive prevents not only spells, but also any attacks dealing primarily Cold damage from rolling a 1 on damage dice, such as a dragonborn's [Frost Breath](https://bg3.wiki/wiki/Frost_Breath).
+- The passive prevents not only spells, but also any attacks dealing primarily Cold damage from rolling a 1 on damage dice, such as a dragonborn's [Frost Breath](../actions/frost-breath.md).

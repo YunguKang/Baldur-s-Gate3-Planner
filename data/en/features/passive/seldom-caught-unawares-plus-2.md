@@ -16,13 +16,13 @@ uids:
 
 # Seldom Caught Unawares (+2)
 
-> Not to be confused with [Seldom Caught Unawares (+1)](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1))
+> Not to be confused with [Seldom Caught Unawares (+1)](seldom-caught-unawares-plus-1.md)
 
 **Seldom Caught Unawares** is a passive feature that grants a bonus to initiative rolls.
 
 ## Description
 
-You gain a +2 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
+You gain a +2 bonus to [Initiative rolls](../../core-rules/initiative.md).
 
 ## Technical details
 
@@ -34,11 +34,11 @@ UID
 
 Granted by the weapons:
 
-- [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword)
+- [Soulbreaker Greatsword](../../equipment/weapons/soulbreaker-greatsword.md)
 
 Granted by the equipment:
 
-- [Flame Enamelled Armour](https://bg3.wiki/wiki/Flame_Enamelled_Armour)
+- [Flame Enamelled Armour](../../equipment/armour/flame-enamelled-armour.md)
 
 Used by creatures:
 

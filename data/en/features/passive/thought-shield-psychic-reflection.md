@@ -17,11 +17,11 @@ uids:
 
 # Thought Shield: Psychic Reflection
 
-**Thought Shield: Psychic Reflection** is a passive feature unique to [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One) Warlock subclass that damages attackers with the same damage when damaged with Psychic damage.
+**Thought Shield: Psychic Reflection** is a passive feature unique to [The Great Old One](../../classes/subclasses/the-great-old-one.md) Warlock subclass that damages attackers with the same damage when damaged with Psychic damage.
 
 ## Description
 
-Your patron doesn't appreciate attempts to attack your mind. When you take [Psychic](https://bg3.wiki/wiki/Psychic) damage, your attacker takes the same damage.
+Your patron doesn't appreciate attempts to attack your mind. When you take [Psychic](../../core-rules/damage-types/psychic.md) damage, your attacker takes the same damage.
 
 ## Technical details
 
@@ -35,8 +35,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 10: [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+- Class level 10: [The Great Old One](../../classes/subclasses/the-great-old-one.md)
 
 ## Bugs
 
-- The in-game icon is swapped with [Thought Shield: Psychic Resistance](https://bg3.wiki/wiki/Thought_Shield:_Psychic_Resistance).
+- The in-game icon is swapped with [Thought Shield: Psychic Resistance](thought-shield-psychic-resistance.md).

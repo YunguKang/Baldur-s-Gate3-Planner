@@ -19,11 +19,11 @@ properties:
 
 # Aura of Warding
 
-**Aura of Warding** is an [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) paladin class action. This ability allows a paladin to protect their allies from damage from spells.
+**Aura of Warding** is an [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md) paladin class action. This ability allows a paladin to protect their allies from damage from spells.
 
 ## Description
 
-You and any nearby allies take only [half the damage](https://bg3.wiki/wiki/Damage_Types#Resistance) from spells.
+You and any nearby allies take only [half the damage](../../core-rules/damage.md) from spells.
 
 ## Properties
 
@@ -43,13 +43,13 @@ UID
 
 Duration: Permanent
 
-- The paladin and any nearby allies have [Resistance](https://bg3.wiki/wiki/Resistant) to damage from spells.
+- The paladin and any nearby allies have [Resistance](../../core-rules/resistances.md) to damage from spells.
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients)
+- Class level 7: [Oath of the Ancients](../../classes/subclasses/oath-of-the-ancients.md)
 
 ## Notes
 

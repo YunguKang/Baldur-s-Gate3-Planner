@@ -23,13 +23,13 @@ properties:
 
 ## Description
 
-After reaching 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), you regain 1 instead of becoming [downed](https://bg3.wiki/wiki/Downed_(condition)).
+After reaching 0 [Hit Points](../../core-rules/hit-points.md), you regain 1 instead of becoming [downed](../../conditions/downed.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -45,8 +45,8 @@ Stats functor context: `OnCreate`, `OnLongRest`
 
 Classes:
 
-- Class level 1: [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic)
+- Class level 1: [Shadow Magic](../../classes/subclasses/shadow-magic.md)
 
 ## Brief preview
 
-After reaching 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), you regain 1 instead of becoming [downed](https://bg3.wiki/wiki/Downed_(condition)).
+After reaching 0 [Hit Points](../../core-rules/hit-points.md), you regain 1 instead of becoming [downed](../../conditions/downed.md).

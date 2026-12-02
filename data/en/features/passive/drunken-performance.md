@@ -17,11 +17,11 @@ uids:
 
 # Drunken Performance
 
-**Drunken Performance** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk passive feature that grants Performance proficiency.
+**Drunken Performance** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk passive feature that grants Performance proficiency.
 
 ## Description
 
-You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Performance](https://bg3.wiki/wiki/Performance).
+You gain [Proficiency](../../core-rules/proficiency.md) in [Performance](../../core-rules/skills/performance.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 Classes:
 
-- Class level 3: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 3: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)
 
 ## Notes
 
 - The icon for Drunken Performance does not appear in the Notable Features section of a character's Inventory and Equipment screen.
-- The only indication this spell is functioning is a +2 and a ★ next to [Performance](https://bg3.wiki/wiki/Performance) on the character sheet.
-- The [Performance](https://bg3.wiki/wiki/Performance) bonus functions with or without an active [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) condition.
-- This spell does not grant proficiency in the use of [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments). Without other training, [Poor Performance](https://bg3.wiki/wiki/Poor_Performance) still results from [Perform](https://bg3.wiki/wiki/Perform) attempts.
+- The only indication this spell is functioning is a +2 and a ★ next to [Performance](../../core-rules/skills/performance.md) on the character sheet.
+- The [Performance](../../core-rules/skills/performance.md) bonus functions with or without an active [Drunk](https://bg3.wiki/wiki/Drunk_(Drunken_Master)) condition.
+- This spell does not grant proficiency in the use of [Musical Instruments](../../items/other/musical-instruments.md). Without other training, [Poor Performance](https://bg3.wiki/wiki/Poor_Performance) still results from [Perform](../../disambiguation/perform-disambiguation.md) attempts.

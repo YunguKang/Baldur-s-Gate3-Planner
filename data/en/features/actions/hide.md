@@ -26,7 +26,7 @@ properties:
 
 Try to conceal yourself.
 
-Hiding depends on your [Stealth](../../core-rules/skills/stealth.md) and whether you are [Obscured](https://bg3.wiki/wiki/Obscured). Attacking or casting spells reveals your location.
+Hiding depends on your [Stealth](../../core-rules/skills/stealth.md) and whether you are [Obscured](../../core-rules/obscurity.md). Attacking or casting spells reveals your location.
 
 ## Properties
 
@@ -45,23 +45,23 @@ AllowMoveAndCast, CombatLogSetSingleLineRoll, ImmediateCast, [Invisible](https:/
 
 ## Condition: Hiding
 
-**[Hiding](https://bg3.wiki/wiki/Hiding)**
+**[Hiding](../../conditions/hiding.md)**
 
 - Affected entity is invisible to enemies until it crosses their cone of sight.
 - The entity has [Advantage](../../core-rules/advantage.md) on all [Attack Rolls](../../core-rules/attacks.md).
 
 ## Notes
 
-- If a player character is in the line of sight of a non-allied creature, and is either in melee range or considered to be in a [Clear Area](https://bg3.wiki/wiki/Clear_Area) (see [obscurity](../../core-rules/obscurity.md) and [darkvision](../passive/darkvision.md)), then the character is spotted immediately.
-- If they are in the line of sight of a non-allied creature while considered [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured) (with darkvision taken into account) and not in melee range, then the player character rolls a [Stealth](../../core-rules/skills/stealth.md) check contesting a [passive Perception check](../../core-rules/passive-checks.md) by the other creature. This is displayed as a *Hiding Check* in the combat log, whose [Difficulty Class](../../core-rules/dice-rolls.md) is determined by the passive Perception score of the other creature. It is repeated every turn (or every 6 seconds outside of turn-based mode) and for each non-allied creature that has line of sight on the hiding player character.
-- The line of sight of creatures without darkvision does not extend into [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) areas, so they cannot detect a character hiding in such an area.
-- Attacking automatically ends hiding, meaning that undetected [stealth attacks](https://bg3.wiki/wiki/Stealth_attack) cannot be made from within an enemies' line of sight, even if successfully hiding in obscurity prior to the attack. However, attacking from hiding is still beneficial, because it confers [Advantage](../../core-rules/advantage.md) on the [attack roll](../../core-rules/attacks.md).
-- Lines of sight (aka 'vision cones') are shown with a red overlay when the selected player character is currently in hiding. They can be manipulated using distractions such as [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) or [Meow](https://bg3.wiki/wiki/Meow), which compel creatures to turn towards a specific direction and / or walk to another location. This can create an opening for a [pickpocketing](https://bg3.wiki/wiki/Sleight_of_hand) attempt or a stealth attack.
-- Hiding inside a [Fog Cloud](../../spells/level-1/fog-cloud.md) or [Darkness](../../spells/level-2/darkness.md) is an automatic success as sight cones of enemies do not reach inside unless they have a passive that grants sight through magical darkness like [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight) or [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness). This also makes up for the [Blind](../../conditions/blinded.md) debuff, as enemies cannot target the player character from outside the cloud if they are hiding.
-- In Early Access patch 9, Hide was a Bonus Action, but it was changed to an [Action](../../core-rules/resources.md) in the full release of the game. However, the [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) Monk subclass, the [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) Ranger subclass, and the [Rogue](../../classes/rogue.md) class are still able to Hide as a [Bonus Action](../../core-rules/resources.md) via class features.
+- If a player character is in the line of sight of a non-allied creature, and is either in melee range or considered to be in a [Clear Area](../../conditions/clear-area.md) (see [obscurity](../../core-rules/obscurity.md) and [darkvision](../passive/darkvision.md)), then the character is spotted immediately.
+- If they are in the line of sight of a non-allied creature while considered [Lightly Obscured](../../conditions/lightly-obscured.md) (with darkvision taken into account) and not in melee range, then the player character rolls a [Stealth](../../core-rules/skills/stealth.md) check contesting a [passive Perception check](../../core-rules/passive-checks.md) by the other creature. This is displayed as a *Hiding Check* in the combat log, whose [Difficulty Class](../../core-rules/dice-rolls.md) is determined by the passive Perception score of the other creature. It is repeated every turn (or every 6 seconds outside of turn-based mode) and for each non-allied creature that has line of sight on the hiding player character.
+- The line of sight of creatures without darkvision does not extend into [Heavily Obscured](../../conditions/heavily-obscured.md) areas, so they cannot detect a character hiding in such an area.
+- Attacking automatically ends hiding, meaning that undetected [stealth attacks](../../core-rules/skills/stealth.md) cannot be made from within an enemies' line of sight, even if successfully hiding in obscurity prior to the attack. However, attacking from hiding is still beneficial, because it confers [Advantage](../../core-rules/advantage.md) on the [attack roll](../../core-rules/attacks.md).
+- Lines of sight (aka 'vision cones') are shown with a red overlay when the selected player character is currently in hiding. They can be manipulated using distractions such as [Minor Illusion](../../spells/level-0/minor-illusion.md) or [Meow](meow.md), which compel creatures to turn towards a specific direction and / or walk to another location. This can create an opening for a [pickpocketing](../../core-rules/skills/sleight-of-hand.md) attempt or a stealth attack.
+- Hiding inside a [Fog Cloud](../../spells/level-1/fog-cloud.md) or [Darkness](../../spells/level-2/darkness.md) is an automatic success as sight cones of enemies do not reach inside unless they have a passive that grants sight through magical darkness like [Devil's Sight](../passive/devils-sight.md) or [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness). This also makes up for the [Blind](../../conditions/blinded.md) debuff, as enemies cannot target the player character from outside the cloud if they are hiding.
+- In Early Access patch 9, Hide was a Bonus Action, but it was changed to an [Action](../../core-rules/resources.md) in the full release of the game. However, the [Way of Shadow](../../classes/subclasses/way-of-shadow.md) Monk subclass, the [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) Ranger subclass, and the [Rogue](../../classes/rogue.md) class are still able to Hide as a [Bonus Action](../../core-rules/resources.md) via class features.
 
 ## See also
 
-- [Cunning Action: Hide](https://bg3.wiki/wiki/Cunning_Action:_Hide)
-- [Dread Ambusher: Hide](https://bg3.wiki/wiki/Dread_Ambusher:_Hide)
-- [Shadow Arts: Hide](https://bg3.wiki/wiki/Shadow_Arts:_Hide)
+- [Cunning Action: Hide](cunning-action-hide.md)
+- [Dread Ambusher: Hide](dread-ambusher-hide.md)
+- [Shadow Arts: Hide](shadow-arts-hide.md)

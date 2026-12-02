@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Each time they [Dash](https://bg3.wiki/wiki/Dash), the wearer gains [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge) for 2 turns.
+Each time they [Dash](../actions/dash.md), the wearer gains [Arcane Charge](../../conditions/arcane-charge.md) for 2 turns.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ Stats functor context: `OnCast`
 
 ## Condition: Arcane Charge
 
-**[Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge)**
+**[Arcane Charge](../../conditions/arcane-charge.md)**
 
 Duration: 2 turns
 
-- While damaging [Threatened](https://bg3.wiki/wiki/Threatened) entities, deal +2 bonus damage with spells.*[[See: Bugs](https://bg3.wiki/wiki/Arcane_Charge#Bugs)]*
+- While damaging [Threatened](../../conditions/threatened.md) entities, deal +2 bonus damage with spells.*[[See: Bugs](../../conditions/arcane-charge.md)]*
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Boots of Arcane Bolstering](https://bg3.wiki/wiki/Boots_of_Arcane_Bolstering)
+- [Boots of Arcane Bolstering](../../equipment/footwear/boots-of-arcane-bolstering.md)

@@ -23,11 +23,11 @@ properties:
 
 # Flurry of Moths
 
-**Flurry of Moths** is passive feature available to [Swarmkeepers](https://bg3.wiki/wiki/Swarmkeeper). It turns the Gathered Swarm into moths that deal [Psychic](https://bg3.wiki/wiki/Psychic) damage and can blind enemies. This feature can be switched out at level up.
+**Flurry of Moths** is passive feature available to [Swarmkeepers](../../classes/subclasses/swarmkeeper.md). It turns the Gathered Swarm into moths that deal [Psychic](../../core-rules/damage-types/psychic.md) damage and can blind enemies. This feature can be switched out at level up.
 
 ## Description
 
-You gain a swarm of moths that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Psychic](https://bg3.wiki/wiki/Psychic) damage, [Blind](https://bg3.wiki/wiki/Blinded) your enemy, or teleport you to a safer location.
+You gain a swarm of moths that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Psychic](../../core-rules/damage-types/psychic.md) damage, [Blind](../../conditions/blinded.md) your enemy, or teleport you to a safer location.
 
 ## Properties
 
@@ -37,7 +37,7 @@ You gain a swarm of moths that fights on your side. Once per round, the swarm ca
 
 ## At higher levels
 
-At level 11, [Mighty Swarm](https://bg3.wiki/wiki/Mighty_Swarm) upgrades the Flurry of Moths option to [Mighty Flurry of Moths](https://bg3.wiki/wiki/Mighty_Flurry_of_Moths).
+At level 11, [Mighty Swarm](mighty-swarm.md) upgrades the Flurry of Moths option to [Mighty Flurry of Moths](mighty-flurry-of-moths.md).
 
 ## Technical details
 
@@ -55,7 +55,7 @@ Stats functor context: `OnCreate`
 
 [Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack)
 
-Use your swarm to attack the same target and deal 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+Use your swarm to attack the same target and deal 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 - Recharge: Per turn
 - Ask
@@ -65,7 +65,7 @@ Use your swarm to attack the same target and deal 1d6 [Psychic](https://bg3.wiki
 
 [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm)
 
-Use your swarm to [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) your target.
+Use your swarm to [Blind](../../conditions/blinded.md) your target.
 
 - Recharge: Per turn
 - Ask
@@ -85,7 +85,7 @@ Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport_(cl
 
 Classes:
 
-- Class level 3: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 3: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
 ## Notes
 

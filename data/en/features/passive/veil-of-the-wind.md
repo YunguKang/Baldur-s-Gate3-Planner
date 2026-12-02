@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain a +3 m (10 ft) bonus to [movement speed](https://bg3.wiki/wiki/Movement_Speed) and jump distance. Equipping this weapon gives you [Immunity](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to falling damage.
+You gain a +3 m (10 ft) bonus to [movement speed](../../core-rules/resources.md) and jump distance. Equipping this weapon gives you [Immunity](../../core-rules/damage.md) to falling damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the weapons:
 
-- [Nyrulna](https://bg3.wiki/wiki/Nyrulna)
+- [Nyrulna](../../equipment/weapons/nyrulna.md)

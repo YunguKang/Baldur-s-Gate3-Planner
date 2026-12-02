@@ -36,7 +36,7 @@ Targets must be Medium or Small
 - **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,7 +54,7 @@ Spell flags
 
 **[Benign Transposition: Spent](https://bg3.wiki/wiki/Benign_Transposition:_Spent)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Affected entity has used its Benign Transposition feature for the day. To replenish this feature, the entity must cast a Conjuration spell of Level 1 or higher.
 
@@ -66,4 +66,4 @@ Classes:
 
 ## Notes
 
-- Use of this action can be restored by casting any non-cantrip [Conjuration](../../lists/conjuration.md) spell. It does not need to consume a spell slot, so casting [Find Familiar](../../spells/level-1/find-familiar.md) as a [ritual](https://bg3.wiki/wiki/Ritual), using the free recasts of [Cloudkill](https://bg3.wiki/wiki/Cloudkill) or [Call Lightning](https://bg3.wiki/wiki/Call_Lightning), or using an item spell like [Disrobing Blinkstep](https://bg3.wiki/wiki/Disrobing_Blinkstep) all replenish this feature without consuming spell slots.
+- Use of this action can be restored by casting any non-cantrip [Conjuration](../../lists/conjuration.md) spell. It does not need to consume a spell slot, so casting [Find Familiar](../../spells/level-1/find-familiar.md) as a [ritual](https://bg3.wiki/wiki/Ritual), using the free recasts of [Cloudkill](../../spells/level-5/cloudkill.md) or [Call Lightning](../../spells/level-3/call-lightning.md), or using an item spell like [Disrobing Blinkstep](../../spells/level-2/disrobing-blinkstep.md) all replenish this feature without consuming spell slots.

@@ -16,11 +16,11 @@ uids:
 
 # Beast Speech
 
-**Beast Speech** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows you to cast **Speak with Animals** at will.
+**Beast Speech** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to cast **Speak with Animals** at will.
 
 ## Description
 
-You can cast [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) on yourself at will, without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+You can cast [Speak with Animals](../../spells/level-1/speak-with-animals.md) on yourself at will, without expending a [Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,10 +30,10 @@ UID
 
 ## Grants:
 
-- [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals)
+- [Speak with Animals](../../spells/level-1/speak-with-animals.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)

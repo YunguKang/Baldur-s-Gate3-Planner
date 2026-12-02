@@ -16,13 +16,13 @@ uids:
 
 # Magic Initiate: Cleric
 
-**Magic Initiate: Cleric** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants you cantrips and a spell from the [Cleric](https://bg3.wiki/wiki/Cleric) class.
+**Magic Initiate: Cleric** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants you cantrips and a spell from the [Cleric](../../classes/cleric.md) class.
 
 ## Description
 
-You have learnt 2 [cantrips](https://bg3.wiki/wiki/Cantrip) and a Level 1 spell from the [Cleric spell list](https://bg3.wiki/wiki/List_of_Cleric_spells).
+You have learnt 2 [cantrips](../../spells/lists/list-of-cantrips.md) and a Level 1 spell from the [Cleric spell list](../../spells/lists/list-of-cleric-spells.md).
 
-You can cast the Level 1 spell once per [long rest](https://bg3.wiki/wiki/Long_rest). Your [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) for all 3 spells is [Wisdom](https://bg3.wiki/wiki/Wisdom).
+You can cast the Level 1 spell once per [long rest](../../core-rules/resting.md). Your [spellcasting modifier](../../spells/spells.md) for all 3 spells is [Wisdom](../../core-rules/abilities/wisdom.md).
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Magic Initiate: Cleric (feat)](https://bg3.wiki/wiki/Magic_Initiate:_Cleric_(feat))
+Granted by the feats: [Magic Initiate: Cleric (feat)](../../feats/feats.md)
 
 ## Bugs
 
-- This passive has an unlisted effect that increases the maximum [AC](https://bg3.wiki/wiki/AC) bonus from [Dexterity](https://bg3.wiki/wiki/Dexterity) while wearing [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) from +2 to +3. This effect is equivalent to [Medium Armour Master](https://bg3.wiki/wiki/Medium_Armour_Master) except that this effect does not negate disadvantage on Stealth checks from Medium Armour. Also like Medium Armour Master, this effect will break the [Exotic Material](https://bg3.wiki/wiki/Exotic_Material) feature of certain Medium Armours.
+- This passive has an unlisted effect that increases the maximum [AC](../../core-rules/armour-class.md) bonus from [Dexterity](../../core-rules/abilities/dexterity.md) while wearing [Medium Armour](../../equipment/armour/armour.md) from +2 to +3. This effect is equivalent to [Medium Armour Master](medium-armour-master.md) except that this effect does not negate disadvantage on Stealth checks from Medium Armour. Also like Medium Armour Master, this effect will break the [Exotic Material](exotic-material.md) feature of certain Medium Armours.

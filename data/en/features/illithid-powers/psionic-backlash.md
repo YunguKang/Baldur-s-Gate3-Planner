@@ -19,7 +19,7 @@ uids:
 
 # Psionic Backlash
 
-**Psionic Backlash** is a passive feature/reaction and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This feature allows a character to, when a nearby enemy casts a spell, use their [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage for every level of that spell.
+**Psionic Backlash** is a passive feature/reaction and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This feature allows a character to, when a nearby enemy casts a spell, use their [Reaction](../../core-rules/resources.md) to deal 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage for every level of that spell.
 
 ## Description
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Psionic Backlash (Reaction)
 
-When a nearby enemy casts a spell, you use your reaction to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) for every level of that spell.
+When a nearby enemy casts a spell, you use your reaction to deal 1d4 [Psychic](../../core-rules/damage-types/psychic.md) for every level of that spell.
 
 - Targets: Nearby enemy
 - Ask
@@ -47,22 +47,22 @@ When a nearby enemy casts a spell, you use your reaction to deal 1d4 [Psychic](h
 
 Used by creatures:
 
-- [Full-illithid](https://bg3.wiki/wiki/Full-illithid), [Minthara](https://bg3.wiki/wiki/Minthara), [Orpheus](https://bg3.wiki/wiki/Orpheus), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Full-illithid](../../races/full-illithid.md), [Minthara](../../creatures/minthara.md), [Orpheus](../../creatures/orpheus.md), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Z'rell](../../creatures/zrell.md)
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_powers) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining the following:
-  - [Concentrated Blast](https://bg3.wiki/wiki/Concentrated_Blast)
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining the following:
+  - [Concentrated Blast](concentrated-blast.md)
 
 ## Notes
 
-- This is particularly useful against enemies casting a [concentration](https://bg3.wiki/wiki/Concentration)-type spell such as some form of buff or debuff, as it does induce a Concentration check and could potentially break the spell the instant it is cast.
+- This is particularly useful against enemies casting a [concentration](../../core-rules/concentration.md)-type spell such as some form of buff or debuff, as it does induce a Concentration check and could potentially break the spell the instant it is cast.
 - In the French translation the damage is said to be 1d4 + the spell level but the actual damage dealt is correct.
 
 ## Bugs
 
-- The internal spell that actually applies the damage, `Target_TAD_PsionicBacklash`, misses the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) spell flag. This causes it, for example, not to break the [Charmed](https://bg3.wiki/wiki/Charmed) condition.
+- The internal spell that actually applies the damage, `Target_TAD_PsionicBacklash`, misses the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) spell flag. This causes it, for example, not to break the [Charmed](../../conditions/charmed.md) condition.
 
 ## Brief preview
 
-When an enemy casts a spell, can use a [reaction](https://bg3.wiki/wiki/Reaction) to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) per spell level.
+When an enemy casts a spell, can use a [reaction](../../core-rules/resources.md) to deal 1d4 [Psychic](../../core-rules/damage-types/psychic.md) per spell level.

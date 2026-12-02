@@ -20,13 +20,13 @@ properties:
 
 # Bind Hexed Weapon
 
-> Not to be confused with [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon)
+> Not to be confused with [Bind Pact Weapon](bind-pact-weapon.md)
 
-**Bind Hexed Weapon** is a class action available to [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) warlocks that allows them to bind a weapon and apply Hexblade curses.
+**Bind Hexed Weapon** is a class action available to [The Hexblade](../../classes/subclasses/the-hexblade.md) warlocks that allows them to bind a weapon and apply Hexblade curses.
 
 ## Description
 
-Bind to your main hand weapon. Its damage becomes magical, you cannot drop or throw it, and you become [Proficient](https://bg3.wiki/wiki/Proficient) with it if you weren't already. When you attack with this weapon, there is a chance*[See Notes]* that [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) will be applied to the target.
+Bind to your main hand weapon. Its damage becomes magical, you cannot drop or throw it, and you become [Proficient](../../core-rules/proficiency.md) with it if you weren't already. When you attack with this weapon, there is a chance*[See Notes]* that [Hexblade's Curse](../../conditions/hexblades-curse-condition.md) will be applied to the target.
 
 You can only have 1 pact weapon at any time.
 
@@ -34,7 +34,7 @@ The weapon returns to its previous state if you are more than 1.5 m (5 ft) away 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -44,21 +44,21 @@ UID
 
 ## Condition: Hexed Weapon
 
-**[Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon)**
+**[Hexed Weapon](../../conditions/hexed-weapon.md)**
 
-- The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficient) with it.
-- The weapon's damage is magical and uses the warlock's [Charisma](https://bg3.wiki/wiki/Charisma) modifier.
-- When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) will be applied to the target.
+- The warlock bound to this weapon is always [Proficient](../../core-rules/proficiency.md) with it.
+- The weapon's damage is magical and uses the warlock's [Charisma](../../core-rules/abilities/charisma.md) modifier.
+- When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](../../conditions/hexblades-curse-condition.md) will be applied to the target.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
+- Class level 1: [The Hexblade](../../classes/subclasses/the-hexblade.md)
 
 ## Notes
 
-- The roll to apply Hexblade's Curse is made on a d20. A roll of 17 or more is required, and no modifiers are applied. This means it has a fixed 20% chance to apply and is unaffected by anything that adjusts dice rolls such as [Advantage](https://bg3.wiki/wiki/Advantage).
+- The roll to apply Hexblade's Curse is made on a d20. A roll of 17 or more is required, and no modifiers are applied. This means it has a fixed 20% chance to apply and is unaffected by anything that adjusts dice rolls such as [Advantage](../../core-rules/advantage.md).
 - The duration for Hexblade's Curse cannot be refreshed by attacking with a Hexed Weapon; it can only be applied to targets that are not currently cursed.
 
 ## Bugs

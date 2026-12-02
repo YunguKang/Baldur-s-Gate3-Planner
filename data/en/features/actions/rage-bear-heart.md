@@ -25,19 +25,19 @@ properties:
 
 > This article is about the Bear Heart version of the Rage action. For other uses, see [Rage (disambiguation)](https://bg3.wiki/wiki/Rage_(disambiguation)).
 
-**Rage: Bear Heart** is a bonus action available to [Wildheart](https://bg3.wiki/wiki/Wildheart) barbarians who have chosen [Bear Heart](https://bg3.wiki/wiki/Bear_Heart). It replaces normal [Rage](https://bg3.wiki/wiki/Rage) and allows these barbarians to use their bear-like anger to gain [resistance](https://bg3.wiki/wiki/Resistance) against all types of damage (except psychic) and deal extra melee damage to enemies.
+**Rage: Bear Heart** is a bonus action available to [Wildheart](../../classes/subclasses/wildheart.md) barbarians who have chosen [Bear Heart](../passive/bear-heart.md). It replaces normal [Rage](rage.md) and allows these barbarians to use their bear-like anger to gain [resistance](../../core-rules/resistances.md) against all types of damage (except psychic) and deal extra melee damage to enemies.
 
 ## Description
 
 Enter a [Rage](https://bg3.wiki/wiki/Rage:_Bear_Heart_(condition)) that makes you tough enough to stand up to any punishment.
 
-You can use [Unrelenting Ferocity](https://bg3.wiki/wiki/Unrelenting_Ferocity), and have [Resistance](https://bg3.wiki/wiki/Resistance) to all damage types except [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+You can use [Unrelenting Ferocity](unrelenting-ferocity.md), and have [Resistance](../../core-rules/resistances.md) to all damage types except [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 Available only in combat.<br>Rage ends early if you don't attack an enemy or take damage each turn.<br>You can't cast or concentrate on spells while raging.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Rage Charge](https://bg3.wiki/wiki/Rage_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Rage Charge](../other/rage-charge.md)
 - **Details**
   - Range: Self
   - Duration: 10 turns
@@ -54,7 +54,7 @@ UID
 
 ## Grants:
 
-- [Unrelenting Ferocity](https://bg3.wiki/wiki/Unrelenting_Ferocity)
+- [Unrelenting Ferocity](unrelenting-ferocity.md)
 - [End Rage](https://bg3.wiki/wiki/End_Rage)
 
 ## Condition: Rage: Bear Heart
@@ -64,8 +64,8 @@ UID
 Duration: 10 turns
 
 - Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.
-- Also has [resistance](https://bg3.wiki/wiki/Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).
-- Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells).
+- Also has [resistance](../../core-rules/resistances.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage, and [Advantage](../../core-rules/advantage.md) on Strength [checks](../../core-rules/abilities.md) and [saving throws](../../core-rules/saving-throws.md).
+- Cannot cast or concentrate on [spells](../../spells/spells.md).
 
 ## Condition: Rage Impeded
 
@@ -73,15 +73,15 @@ Duration: 10 turns
 
 Duration: Permanent
 
-- Weighed down by [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour). Until the armour is removed, [Raging](https://bg3.wiki/wiki/Rage) won't grant extra damage, [resistance](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to physical damage, or [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Weighed down by [Heavy Armour](../../equipment/armour/armour.md). Until the armour is removed, [Raging](rage.md) won't grant extra damage, [resistance](../../core-rules/damage.md) to physical damage, or [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart) (with [Bear Heart](https://bg3.wiki/wiki/Bear_Heart))
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md) (with [Bear Heart](../passive/bear-heart.md))
 
-Used by creatures: [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Garmor](https://bg3.wiki/wiki/Garmor), and [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid))
+Used by creatures: [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Garmor](../../creatures/garmor.md), and [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid))
 
 ## Notes
 

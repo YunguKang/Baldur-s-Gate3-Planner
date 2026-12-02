@@ -23,19 +23,19 @@ properties:
 
 # Self Immolation
 
-**Self Immolation** is a class action available from the [Ring of Self Immolation](https://bg3.wiki/wiki/Ring_of_Self_Immolation). It applies two stacks of [Heat](https://bg3.wiki/wiki/Heat) to the wearer.
+**Self Immolation** is a class action available from the [Ring of Self Immolation](../../equipment/rings/ring-of-self-immolation.md). It applies two stacks of [Heat](../../conditions/heat.md) to the wearer.
 
 ## Description
 
-Set yourself on fire to gain [Heat](https://bg3.wiki/wiki/Heat).
+Set yourself on fire to gain [Heat](../../conditions/heat.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Fire](https://bg3.wiki/wiki/Fire) (to self)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Fire](../../core-rules/damage-types/fire.md) (to self)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -45,16 +45,16 @@ UID
 
 ## Condition: Heat
 
-**[Heat](https://bg3.wiki/wiki/Heat)**
+**[Heat](../../conditions/heat.md)**
 
 Duration: 2 turns
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
-- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by items:
 
-- [Ring of Self Immolation](https://bg3.wiki/wiki/Ring_of_Self_Immolation)
+- [Ring of Self Immolation](../../equipment/rings/ring-of-self-immolation.md)

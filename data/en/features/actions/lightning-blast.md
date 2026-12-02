@@ -23,22 +23,22 @@ properties:
 
 # Lightning Blast
 
-**Lightning Blast** is a class action granted by [The Blast Pendant](https://bg3.wiki/wiki/The_Blast_Pendant). This ability allows the wearer to empower a lightning spell or cantrip to deal extra damage equal to the number of [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) accumulated.
+**Lightning Blast** is a class action granted by [The Blast Pendant](../../equipment/amulets/the-blast-pendant.md). This ability allows the wearer to empower a lightning spell or cantrip to deal extra damage equal to the number of [Lightning Charges](../../conditions/lightning-charges.md) accumulated.
 
 ## Description
 
-Focus the electricity in your veins to strengthen your next spell or [cantrip](https://bg3.wiki/wiki/Cantrip).
+Focus the electricity in your veins to strengthen your next spell or [cantrip](../../spells/lists/list-of-cantrips.md).
 
-Your spell or cantrip that deals [Lightning](https://bg3.wiki/wiki/Lightning) damage*[See Notes]* will deal additional [Lightning](https://bg3.wiki/wiki/Lightning) damage equal to your remaining [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+Your spell or cantrip that deals [Lightning](../../core-rules/damage-types/lightning.md) damage*[See Notes]* will deal additional [Lightning](../../core-rules/damage-types/lightning.md) damage equal to your remaining [Lightning Charges](../../conditions/lightning-charges.md).
 
 On hit, all of your Lightning Charges are consumed.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,7 +52,7 @@ UID
 
 Duration: 2 turns
 
-- Your next Lightning spell or cantrip deals additional [Lightning](https://bg3.wiki/wiki/Lightning) damage equal to your remaining [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+- Your next Lightning spell or cantrip deals additional [Lightning](../../core-rules/damage-types/lightning.md) damage equal to your remaining [Lightning Charges](../../conditions/lightning-charges.md).
 
 - On hit, all of your Lightning Charges are consumed.
 
@@ -60,12 +60,12 @@ Duration: 2 turns
 
 Granted by items:
 
-- [The Blast Pendant](https://bg3.wiki/wiki/The_Blast_Pendant)
+- [The Blast Pendant](../../equipment/amulets/the-blast-pendant.md)
 
 ## Notes
 
-- In-game, the description says that this action works specifically with lightning spells, but the conditions are not actually that restrictive. It works with *any* spell so long as it deals some lightning damage. Since this action requires having [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) anyway, all damaging spells will deal at least 1 [Lightning](https://bg3.wiki/wiki/Lightning) damage. As a result, this action can be used with any damaging spell.
+- In-game, the description says that this action works specifically with lightning spells, but the conditions are not actually that restrictive. It works with *any* spell so long as it deals some lightning damage. Since this action requires having [Lightning Charges](../../conditions/lightning-charges.md) anyway, all damaging spells will deal at least 1 [Lightning](../../core-rules/damage-types/lightning.md) damage. As a result, this action can be used with any damaging spell.
 
 ## Bugs
 
-- If the wearer has 5 or more turns of Lightning Charges remaining when casting their next spell, both the additional damage from Lightning Blast and the 1d8 [Lightning](https://bg3.wiki/wiki/Lightning)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) from Lightning Charges will be dealt to the target of the spell.
+- If the wearer has 5 or more turns of Lightning Charges remaining when casting their next spell, both the additional damage from Lightning Blast and the 1d8 [Lightning](../../core-rules/damage-types/lightning.md)[DRS](../../core-rules/damage-mechanics.md) from Lightning Charges will be dealt to the target of the spell.

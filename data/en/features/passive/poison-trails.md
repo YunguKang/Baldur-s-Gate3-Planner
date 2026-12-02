@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer casts a spell that deals [Poison](https://bg3.wiki/wiki/Poison) damage, it deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+When the wearer casts a spell that deals [Poison](../../core-rules/damage-types/poison.md) damage, it deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Poisoner's Robe](https://bg3.wiki/wiki/Poisoner%27s_Robe)
+- [Poisoner's Robe](../../equipment/armour/poisoners-robe.md)

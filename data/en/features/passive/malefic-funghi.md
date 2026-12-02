@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer gains a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and when dealing [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, they deal an additional 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+The wearer gains a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and when dealing [Necrotic](../../core-rules/damage-types/necrotic.md) damage, they deal an additional 1 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper)
+- [Armour of the Sporekeeper](../../equipment/armour/armour-of-the-sporekeeper.md)
 
 ## Notes
 
-- Since elemental damage from several sources is additive in one instance, Malefic Funghi only provides 1 extra damage regardless of the number of sources of necrotic damage. For example, a [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant) [Astarion](https://bg3.wiki/wiki/Astarion) with [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body) and [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity_(condition)) active deals only 1 extra necrotic damage with this armour equipped, despite having three separate sources of Necrotic damage.
+- Since elemental damage from several sources is additive in one instance, Malefic Funghi only provides 1 extra damage regardless of the number of sources of necrotic damage. For example, a [Vampire Ascendant](vampire-ascendant.md) [Astarion](../../creatures/astarion.md) with [Manifestation of Body](manifestation-of-body.md) and [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md) active deals only 1 extra necrotic damage with this armour equipped, despite having three separate sources of Necrotic damage.

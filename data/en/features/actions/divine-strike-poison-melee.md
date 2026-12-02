@@ -26,20 +26,20 @@ properties:
 
 # Divine Strike: Poison (Melee)
 
-> This article is about the melee version. For the ranged version, see [Divine Strike: Poison (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Poison_(Ranged)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the melee version. For the ranged version, see [Divine Strike: Poison (Ranged)](divine-strike-poison-ranged.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Poison (Melee)** is a [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) cleric weapon action and reaction that deals extra poison damage upon a melee weapon strike.
+**Divine Strike: Poison (Melee)** is a [Trickery Domain](../../classes/subclasses/trickery-domain.md) cleric weapon action and reaction that deals extra poison damage upon a melee weapon strike.
 
 ## Description
 
-Once per turn deal 1d8 [Poison](https://bg3.wiki/wiki/Poison) in addition to your weapon's damage when you make a melee attack.
+Once per turn deal 1d8 [Poison](../../core-rules/damage-types/poison.md) in addition to your weapon's damage when you make a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -55,12 +55,12 @@ Spell flags
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Poison](https://bg3.wiki/wiki/Divine_Strike:_Poison)
+This spell is a variation of:<br>[Divine Strike: Poison](divine-strike-poison.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer heals a creature, it automatically [Disengages](https://bg3.wiki/wiki/Disengage) and won't trigger [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+When the wearer heals a creature, it automatically [Disengages](../actions/disengage.md) and won't trigger [Opportunity Attacks](opportunity-attack.md).
 
 ## Technical details
 
@@ -36,15 +36,15 @@ Stats functor context: `OnHeal`
 
 Duration: 1 turn
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](opportunity-attack.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Slippery Chain Shirt](https://bg3.wiki/wiki/Slippery_Chain_Shirt)
+- [Slippery Chain Shirt](../../equipment/armour/slippery-chain-shirt.md)
 
 ## Notes
 
-- The wearer is the one who [Disengages](https://bg3.wiki/wiki/Disengage), after healing someone (including themselves).
-- Despite giving the wearer the [Disengage condition](https://bg3.wiki/wiki/Disengage_(condition)), it does not trigger [Cunning Brume](https://bg3.wiki/wiki/Cunning_Brume) on the [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.
+- The wearer is the one who [Disengages](../actions/disengage.md), after healing someone (including themselves).
+- Despite giving the wearer the [Disengage condition](https://bg3.wiki/wiki/Disengage_(condition)), it does not trigger [Cunning Brume](cunning-brume.md) on the [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.

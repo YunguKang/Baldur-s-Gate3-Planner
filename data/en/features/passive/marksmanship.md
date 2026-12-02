@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain a +1 bonus to Ranged [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Thrown](https://bg3.wiki/wiki/Throw) Attack Rolls.
+You gain a +1 bonus to Ranged [Attack Rolls](../../core-rules/attacks.md) and [Thrown](../actions/throw.md) Attack Rolls.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Marksmanship Hat](https://bg3.wiki/wiki/Marksmanship_Hat)
+- [Marksmanship Hat](../../equipment/headwear/marksmanship-hat.md)
 
 ## Notes
 
@@ -41,4 +41,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- Marksmanship only applies to ranged weapons in the main hand, thus [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbow) equipped in the off-hand are unaffected.
+- Marksmanship only applies to ranged weapons in the main hand, thus [Hand Crossbows](../../equipment/weapons/hand-crossbow.md) equipped in the off-hand are unaffected.

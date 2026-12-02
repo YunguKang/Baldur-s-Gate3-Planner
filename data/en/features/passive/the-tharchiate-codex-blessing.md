@@ -19,7 +19,7 @@ uids:
 
 ## Description
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), gain 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Once per [Long Rest](../../core-rules/resting.md), gain 20 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -33,12 +33,12 @@ Stats functor context: `OnLongRest`
 
 ## Condition: Tharchiate Vigour
 
-**[Tharchiate Vigour](https://bg3.wiki/wiki/Tharchiate_Vigour)**
+**[Tharchiate Vigour](../../conditions/tharchiate-vigour.md)**
 
-- Granted 20 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) by [The Tharchiate Codex's](https://bg3.wiki/wiki/The_Tharchiate_Codex) enervating magic.
+- Granted 20 [Temporary Hit Points](../../core-rules/hit-points.md) by [The Tharchiate Codex's](../../items/books/the-tharchiate-codex.md) enervating magic.
 
 ## How to learn
 
 Other ways to learn:
 
-- Granted by removing the [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering) condition using a spell like [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) or [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration).
+- Granted by removing the [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering) condition using a spell like [Remove Curse](../../spells/level-3/remove-curse.md) or [Greater Restoration](../../spells/level-5/greater-restoration.md).

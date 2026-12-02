@@ -17,11 +17,11 @@ uids:
 
 # Life of the Party
 
-**Life of the Party** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk passive feature that grants bonuses against Drunk targets.
+**Life of the Party** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk passive feature that grants bonuses against Drunk targets.
 
 ## Description
 
-Every time [Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike) hits, the monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)), which increases [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against [Drunk](https://bg3.wiki/wiki/Drunk) targets.
+Every time [Intoxicating Strike](../actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)), which increases [Armour Class](../../core-rules/armour-class.md) and [Attack Rolls](../../core-rules/attacks.md) against [Drunk](../../conditions/drunk.md) targets.
 
 ## Technical details
 
@@ -39,13 +39,13 @@ Stats functor context: `OnAttack`
 
 Duration: 1 turn
 
-- Gain +1 to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and +[Wisdom](https://bg3.wiki/wiki/Wisdom) modifier bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [Drunk](https://bg3.wiki/wiki/Drunk) targets.
+- Gain +1 to [Armour Class](../../core-rules/armour-class.md) and +[Wisdom](../../core-rules/abilities/wisdom.md) modifier bonus to [Attack Rolls](../../core-rules/attacks.md) against [Drunk](../../conditions/drunk.md) targets.
 
 ## How to learn
 
 Classes:
 
-- Class level 4: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 4: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)
 
 ## Notes
 

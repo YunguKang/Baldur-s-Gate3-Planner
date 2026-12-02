@@ -30,20 +30,20 @@ properties:
 
 # Arcane Shot: Grasping Arrow
 
-**Arcane Shot: Grasping Arrow** is a special arcane arrow attack available to [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer) which deals an extra 2d6 [Poison](https://bg3.wiki/wiki/Poison) damage and hinders the target's movement.
+**Arcane Shot: Grasping Arrow** is a special arcane arrow attack available to [Arcane Archers](../../classes/subclasses/arcane-archer.md) which deals an extra 2d6 [Poison](../../core-rules/damage-types/poison.md) damage and hinders the target's movement.
 
 ## Description
 
-Deal an additional 2d6 [Poison](https://bg3.wiki/wiki/Poison) damage. Affected entity's movement speed is reduced by 3 m (10 ft) and it will take 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage when it moves.
+Deal an additional 2d6 [Poison](../../core-rules/damage-types/poison.md) damage. Affected entity's movement speed is reduced by 3 m (10 ft) and it will take 2d6 [Slashing](../../core-rules/damage-types/slashing.md) damage when it moves.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)
-- **Damage: 4~24**: Normal weapon damage+ 2d6 [Poison](https://bg3.wiki/wiki/Poison)+ 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) (Per turn when moving)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Arcane Arrow](../other/arcane-arrow.md)
+- **Damage: 4~24**: Normal weapon damage+ 2d6 [Poison](../../core-rules/damage-types/poison.md)+ 2d6 [Slashing](../../core-rules/damage-types/slashing.md) (Per turn when moving)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
 
 ## Technical details
@@ -62,16 +62,16 @@ Spell flags
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity will take 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage when it moves, and its [movement speed](https://bg3.wiki/wiki/Movement_speed) is reduced by 3 m (10 ft).
+- Affected entity will take 2d6 [Slashing](../../core-rules/damage-types/slashing.md) damage when it moves, and its [movement speed](../../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md)
 
 ## Bugs
 
-- Due to an incorrectly used `DamageBonus` function, the bonus damage that Arcane Shots deliver on striking an enemy is not doubled on a [critical hit](https://bg3.wiki/wiki/Critical_hit).
+- Due to an incorrectly used `DamageBonus` function, the bonus damage that Arcane Shots deliver on striking an enemy is not doubled on a [critical hit](../../core-rules/critical-hit.md).

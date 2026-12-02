@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +1 bonus to [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Gain a +1 bonus to [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 Granted by the equipment:
 
-- [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail)
-- [Ring Mail Armour +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1)
-- [Ring Mail Armour +2](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2)
-- [Splint Armour +2](https://bg3.wiki/wiki/Splint_Armour_%2B2)
+- [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md)
+- [Ring Mail Armour +1](../../equipment/armour/ring-mail-armour-plus-1.md)
+- [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md)
+- [Splint Armour +2](../../equipment/armour/splint-armour-plus-2.md)
 
 ## Notes
 

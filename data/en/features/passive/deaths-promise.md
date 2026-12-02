@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the spear misses its target, the wielder's next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against that target gains [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)).
+When the spear misses its target, the wielder's next [Attack Roll](../../core-rules/attacks.md) against that target gains [True Strike](../../conditions/true-strike-condition.md).
 
 ## Technical details
 
@@ -32,18 +32,18 @@ Stats functor context: `OnAttack`
 
 ## Condition: True Strike
 
-**[True Strike](https://bg3.wiki/wiki/True_Strike_(condition))**
+**[True Strike](../../conditions/true-strike-condition.md)**
 
 Duration: 2 turns
 
-- The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- The spellcaster has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [The Watcher's Guide](https://bg3.wiki/wiki/The_Watcher%27s_Guide)
+- [The Watcher's Guide](../../equipment/weapons/the-watchers-guide.md)
 
 ## Notes
 
-- Death's Promise triggers on missed melee attacks only, including [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack). It does not trigger when [Thrown](https://bg3.wiki/wiki/Thrown).
+- Death's Promise triggers on missed melee attacks only, including [Opportunity Attacks](opportunity-attack.md). It does not trigger when [Thrown](../../equipment/weapon-properties/thrown.md).

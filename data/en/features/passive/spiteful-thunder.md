@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wearer deals damage*[See: Bugs]* to a [Reverberating](https://bg3.wiki/wiki/Reverberation) creature, it becomes [Dazed](https://bg3.wiki/wiki/Dazed) unless it succeeds a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+When the wearer deals damage*[See: Bugs]* to a [Reverberating](../../conditions/reverberation.md) creature, it becomes [Dazed](../../conditions/dazed.md) unless it succeeds a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,26 +33,26 @@ Stats functor context: `OnDamage`
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](../actions/help.md) this creature.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Ring of Spiteful Thunder](https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder)
+- [Ring of Spiteful Thunder](../../equipment/rings/ring-of-spiteful-thunder.md)
 
 ## Notes
 
-- Spiteful Thunder can be used to inflict Dazed every turn with minimal effort. Dazed makes it more difficult for enemies to save against [certain spells](https://bg3.wiki/wiki/List_of_spell_saving_throws#Wisdom_save) like [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter). This can be very helpful against boss enemies with [Legendary Resistance](https://bg3.wiki/wiki/Legendary_Resistance) and [Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance).
+- Spiteful Thunder can be used to inflict Dazed every turn with minimal effort. Dazed makes it more difficult for enemies to save against [certain spells](https://bg3.wiki/wiki/List_of_spell_saving_throws#Wisdom_save) like [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md). This can be very helpful against boss enemies with [Legendary Resistance](../../conditions/legendary-resistance.md) and [Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance).
 - The saving throw is hidden and not shown in the combat log.
 
 ## Bugs
 
-- Spiteful Thunder requires targets affected by [Reverberation](https://bg3.wiki/wiki/Reverberation) to make a save upon receiving *any* type of damage from the wearer, not just [Thunder](https://bg3.wiki/wiki/Thunder).
+- Spiteful Thunder requires targets affected by [Reverberation](../../conditions/reverberation.md) to make a save upon receiving *any* type of damage from the wearer, not just [Thunder](../../core-rules/damage-types/thunder.md).

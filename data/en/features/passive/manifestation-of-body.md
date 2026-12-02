@@ -20,13 +20,13 @@ properties:
 
 # Manifestation of Body
 
-**Manifestation of Body** is a togglable passive feature unique to [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) Monks at Level 6, that adds extra [Necrotic](https://bg3.wiki/wiki/Necrotic) damage based on your [Wisdom](https://bg3.wiki/wiki/Wisdom) Modifier to unarmed attacks.
+**Manifestation of Body** is a togglable passive feature unique to [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) Monks at Level 6, that adds extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage based on your [Wisdom](../../core-rules/abilities/wisdom.md) Modifier to unarmed attacks.
 
 ## Description
 
-Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
-Can't be used at the same time as [Manifestation of Mind](https://bg3.wiki/wiki/Manifestation_of_Mind) or [Manifestation of Soul](https://bg3.wiki/wiki/Manifestation_of_Soul).
+Can't be used at the same time as [Manifestation of Mind](manifestation-of-mind.md) or [Manifestation of Soul](manifestation-of-soul.md).
 
 ## Properties
 
@@ -46,4 +46,4 @@ Property flags: Highlighted, IsToggled, ToggledDefaultAddToHotbar
 
 Classes:
 
-- Class level 6: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 6: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)

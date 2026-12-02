@@ -19,11 +19,11 @@ uids:
 
 # Armour of Hexes
 
-**Armour of Hexes** is a [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) warlock passive feature/reaction that nullifies attacks by cursed enemies.
+**Armour of Hexes** is a [The Hexblade](../../classes/subclasses/the-hexblade.md) warlock passive feature/reaction that nullifies attacks by cursed enemies.
 
 ## Description
 
-When a creature you cursed with [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) attacks you, potentially nullify the attack as a [reaction](https://bg3.wiki/wiki/Reaction). This has a 50% chance of succeeding.
+When a creature you cursed with [Hexblade's Curse](../../conditions/hexblades-curse-condition.md) attacks you, potentially nullify the attack as a [reaction](../../core-rules/resources.md). This has a 50% chance of succeeding.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Armour of Hexes (Reaction)
 
-When a creature you cursed with [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) attacks you, potentially nullify the attack. This has a 50% chance of succeeding.
+When a creature you cursed with [Hexblade's Curse](../../conditions/hexblades-curse-condition.md) attacks you, potentially nullify the attack. This has a 50% chance of succeeding.
 
 - Targets: Attacking enemy
 - Ask
@@ -47,4 +47,4 @@ When a creature you cursed with [Hexblade's Curse](https://bg3.wiki/wiki/Hexblad
 
 Classes:
 
-- Class level 10: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
+- Class level 10: [The Hexblade](../../classes/subclasses/the-hexblade.md)

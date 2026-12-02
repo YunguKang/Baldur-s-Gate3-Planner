@@ -16,11 +16,11 @@ uids:
 
 # Dwarven Armour Training
 
-**Dwarven Armour Training** is a passive feature that grants [Shield Dwarves](https://bg3.wiki/wiki/Dwarf#Shield_Dwarves) Proficiency with Light Armour and Medium Armour.
+**Dwarven Armour Training** is a passive feature that grants [Shield Dwarves](../../races/dwarf.md) Proficiency with Light Armour and Medium Armour.
 
 ## Description
 
-You have [Armour Proficiency](https://bg3.wiki/wiki/Proficiency) with [Light Armour](https://bg3.wiki/wiki/Light_Armour) and [Medium Armour](https://bg3.wiki/wiki/Medium_Armour).
+You have [Armour Proficiency](../../core-rules/proficiency.md) with [Light Armour](../../equipment/armour/armour.md) and [Medium Armour](../../equipment/armour/armour.md).
 
 ## Technical details
 
@@ -34,6 +34,6 @@ Property flags: ForceShowInCC, Highlighted
 
 Races:
 
-- Character level 1: [Shield Dwarf](https://bg3.wiki/wiki/Shield_Dwarf)
+- Character level 1: [Shield Dwarf](../../races/dwarf.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)

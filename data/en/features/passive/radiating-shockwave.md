@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When the wearer deals [Radiant](https://bg3.wiki/wiki/Radiant) damage, they cause a [Radiant Shockwave](https://bg3.wiki/wiki/Radiant_Shockwave).
+When the wearer deals [Radiant](../../core-rules/damage-types/radiant.md) damage, they cause a [Radiant Shockwave](../actions/radiant-shockwave.md).
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Stats functor context: `OnDamage`
 
 Granted by the equipment:
 
-- [Luminous Armour](https://bg3.wiki/wiki/Luminous_Armour)
+- [Luminous Armour](../../equipment/armour/luminous-armour.md)
 
 ## Notes
 
-- Radiating Shockwave does not work with [Moonbeam](https://bg3.wiki/wiki/Moonbeam).
+- Radiating Shockwave does not work with [Moonbeam](../../spells/level-2/moonbeam.md).

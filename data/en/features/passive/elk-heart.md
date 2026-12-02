@@ -16,11 +16,11 @@ uids:
 
 # Elk Heart
 
-**Elk Heart** is a passive feature that grants a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian a special version of Rage and another ability.
+**Elk Heart** is a passive feature that grants a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian a special version of Rage and another ability.
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), you can use [Primal Stampede](https://bg3.wiki/wiki/Primal_Stampede), and your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 4.5 m (15 ft).
+While [Raging](../../conditions/rage-condition.md), you can use [Primal Stampede](../actions/primal-stampede.md), and your [movement speed](../../core-rules/resources.md) increases by 4.5 m (15 ft).
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Rage: Elk Heart](https://bg3.wiki/wiki/Rage:_Elk_Heart)
-- [Primal Stampede](https://bg3.wiki/wiki/Primal_Stampede)
+- [Rage: Elk Heart](../actions/rage-elk-heart.md)
+- [Primal Stampede](../actions/primal-stampede.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)

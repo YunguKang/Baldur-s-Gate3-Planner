@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-On a hit, double the damage from your [Strength](https://bg3.wiki/wiki/Strength) [modifier](https://bg3.wiki/wiki/Ability_scores#Ability_score_modifiers). This weapon grants you [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against Large, Huge or Gargantuan creatures.
+On a hit, double the damage from your [Strength](../../core-rules/abilities/strength.md) [modifier](../../core-rules/abilities.md). This weapon grants you [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against Large, Huge or Gargantuan creatures.
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 Granted by the weapons:
 
-- [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran%27s_Giantslayer)
+- [Balduran's Giantslayer](../../equipment/weapons/baldurans-giantslayer.md)
 
 ## Notes
 
 - The damage component of Giantslayer functions on all targets.
-  - It does not, however, apply to [Thrown](https://bg3.wiki/wiki/Throw) attacks, even if given the [appropriate property](https://bg3.wiki/wiki/Thrown) via [Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) or [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver).
+  - It does not, however, apply to [Thrown](../actions/throw.md) attacks, even if given the [appropriate property](../../equipment/weapon-properties/thrown.md) via [Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) or [Elemental Cleaver](../actions/elemental-cleaver.md).

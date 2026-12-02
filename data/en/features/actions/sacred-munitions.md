@@ -22,18 +22,18 @@ properties:
 
 # Sacred Munitions
 
-**Sacred Munitions** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration).
+**Sacred Munitions** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Gandrel's Aspiration](../../equipment/weapons/gandrels-aspiration.md).
 
 ## Description
 
-Infuse your crossbow bolts with holy energy. For the rest of your turn, your ranged weapon attacks inflict [Turned](https://bg3.wiki/wiki/Turned) against [undead](https://bg3.wiki/wiki/Undead).
+Infuse your crossbow bolts with holy energy. For the rest of your turn, your ranged weapon attacks inflict [Turned](../../conditions/turned.md) against [undead](../../races/undead.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 1 turn
 
 ## Technical details
@@ -52,27 +52,27 @@ IsDefaultWeaponAction
 
 Duration: 1 turn
 
-- Affected entity's ranged weapon attacks possibly inflict [Turn Undead](https://bg3.wiki/wiki/Turn_Undead) on a target.
+- Affected entity's ranged weapon attacks possibly inflict [Turn Undead](turn-undead.md) on a target.
 
 ## Condition: Turned
 
-**[Turned](https://bg3.wiki/wiki/Turned)**
+**[Turned](../../conditions/turned.md)**
 
 Duration: 3 turns
 
 - A turned creature must spend its turns trying to move as far away from the creature which turned it as possible.
 - It cannot willingly move to a space within 9 m (30 ft) of that creature.
-- It also cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- For its [Actions](https://bg3.wiki/wiki/Action), it can use only the [Dash](https://bg3.wiki/wiki/Dash) action or try to escape from an effect that prevents it from moving.
+- It also cannot take [Reactions](../../core-rules/resources.md).
+- For its [Actions](../../core-rules/resources.md), it can use only the [Dash](dash.md) action or try to escape from an effect that prevents it from moving.
 - **The condition ends upon taking damage.**
 
 ## How to learn
 
 Granted by items:
 
-- [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration)
+- [Gandrel's Aspiration](../../equipment/weapons/gandrels-aspiration.md)
 
 ## Notes
 
 - The in-game description says "Your ranged weapon attacks *possibly* inflict Turn Undead," but there is actually no saving throw to resist it.
-- A level 5 cleric using this feature will also have the [Destroy Undead](https://bg3.wiki/wiki/Destroy_Undead) feature applied to their ranged attacks, dealing 4d6 [Radiant](https://bg3.wiki/wiki/Radiant) bonus damage to undead targets.
+- A level 5 cleric using this feature will also have the [Destroy Undead](../passive/destroy-undead.md) feature applied to their ranged attacks, dealing 4d6 [Radiant](../../core-rules/damage-types/radiant.md) bonus damage to undead targets.

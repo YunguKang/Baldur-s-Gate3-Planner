@@ -22,11 +22,11 @@ properties:
 
 # Mighty Legion of Bees
 
-**Mighty Legion of Bees** is passive feature available to [Swarmkeepers](https://bg3.wiki/wiki/Swarmkeeper). It turns the Gathered Swarm into bees that deal [Piercing](https://bg3.wiki/wiki/Piercing) damage and can push enemies away. This feature can be switched out at level up.
+**Mighty Legion of Bees** is passive feature available to [Swarmkeepers](../../classes/subclasses/swarmkeeper.md). It turns the Gathered Swarm into bees that deal [Piercing](../../core-rules/damage-types/piercing.md) damage and can push enemies away. This feature can be switched out at level up.
 
 ## Description
 
-You gain a mighty swarm of bees that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Piercing](https://bg3.wiki/wiki/Piercing) damage, push the enemy away from you, or teleport you to a safer location.
+You gain a mighty swarm of bees that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional [Piercing](../../core-rules/damage-types/piercing.md) damage, push the enemy away from you, or teleport you to a safer location.
 
 ## Properties
 
@@ -48,7 +48,7 @@ Boost context: `OnCreate`
 
 [Legion of Bees: Attack](https://bg3.wiki/wiki/Legion_of_Bees:_Attack)
 
-Use your swarm to attack the same target and deal 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Use your swarm to attack the same target and deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 - Recharge: Per turn
 - Ask
@@ -58,7 +58,7 @@ Use your swarm to attack the same target and deal 1d6 [Piercing](https://bg3.wik
 
 [Legion of Bees: Mighty Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Knockback)
 
-Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](../../conditions/prone.md).
 
 - Recharge: Per turn
 - UID `Interrupt_GatheredSwarm_Bee_Prone`
@@ -77,7 +77,7 @@ Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Telepo
 
 Classes:
 
-- Class level 11: [Swarmkeeper](https://bg3.wiki/wiki/Swarmkeeper)
+- Class level 11: [Swarmkeeper](../../classes/subclasses/swarmkeeper.md)
 
 ## Notes
 

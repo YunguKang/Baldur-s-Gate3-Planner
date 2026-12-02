@@ -16,11 +16,11 @@ uids:
 
 # Escape the Horde
 
-**Escape the Horde** is a [Hunter](https://bg3.wiki/wiki/Hunter) Ranger passive feature that allow you to more safely escape the reach of an enemy.
+**Escape the Horde** is a [Hunter](../../classes/subclasses/hunter.md) Ranger passive feature that allow you to more safely escape the reach of an enemy.
 
 ## Description
 
-[Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Opportunity Attacks](opportunity-attack.md) against you have [Disadvantage](../../core-rules/advantage.md).
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 7: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 7: [Hunter](../../classes/subclasses/hunter.md)
 
 Used by creatures:
 
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [The Warden](https://bg3.wiki/wiki/The_Warden)
+- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [The Warden](../../creatures/the-warden.md)

@@ -15,11 +15,11 @@ uids:
 
 # Tough
 
-**Tough** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants extra [Hit Points](https://bg3.wiki/wiki/Hit_Points) per character level.
+**Tough** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants extra [Hit Points](../../core-rules/hit-points.md) per character level.
 
 ## Description
 
-Your [hit point](https://bg3.wiki/wiki/Hit_point) maximum increases by 2 for every level you have gained.
+Your [hit point](../../core-rules/hit-points.md) maximum increases by 2 for every level you have gained.
 
 ## Technical details
 
@@ -31,11 +31,11 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Tough (feat)](https://bg3.wiki/wiki/Tough_(feat))
+Granted by the feats: [Tough (feat)](../../feats/feats.md)
 
 Used by creatures:
 
-- [Faril](https://bg3.wiki/wiki/Faril), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Zevlor](https://bg3.wiki/wiki/Zevlor)
+- [Faril](https://bg3.wiki/wiki/Faril), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Zevlor](../../creatures/zevlor.md)
 
 ## Notes
 

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-This weapon ignores [resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+This weapon ignores [resistance](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Technical details
 
@@ -32,11 +32,11 @@ UID
 
 Granted by the weapons:
 
-- [Adamantine Mace](https://bg3.wiki/wiki/Adamantine_Mace)
-- [Foebreaker](https://bg3.wiki/wiki/Foebreaker)
+- [Adamantine Mace](../../equipment/weapons/adamantine-mace.md)
+- [Foebreaker](../../equipment/weapons/foebreaker.md)
 
 ## Notes
 
-- Lethal Weapon does not bypass *immunity* to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), only *resistance*.
-- Lethal Weapon applies to [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) made while the weapon is equipped. Most characters cannot make Unarmed Strikes while a melee weapon is equipped in their main hand, but [monks](https://bg3.wiki/wiki/Monk) who are level 5 or higher can use [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)) or [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and gain this benefit.
-- Lethal Weapon also causes other sources of Bludgeoning damage from a character with the weapon equipped to ignore resistance. For example, a dual-wielded Bludgeoning damage weapon in melee, the [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower) being [thrown](https://bg3.wiki/wiki/Thrown), or the spell [Ice Storm](https://bg3.wiki/wiki/Ice_Storm).
+- Lethal Weapon does not bypass *immunity* to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), only *resistance*.
+- Lethal Weapon applies to [Unarmed Strikes](../actions/unarmed-strike.md) made while the weapon is equipped. Most characters cannot make Unarmed Strikes while a melee weapon is equipped in their main hand, but [monks](../../classes/monk.md) who are level 5 or higher can use [Stunning Strike (Unarmed)](../actions/stunning-strike-unarmed.md) or [Martial Arts: Bonus Unarmed Strike](martial-arts-bonus-unarmed-strike.md) as a [Bonus Action](../../core-rules/resources.md) and gain this benefit.
+- Lethal Weapon also causes other sources of Bludgeoning damage from a character with the weapon equipped to ignore resistance. For example, a dual-wielded Bludgeoning damage weapon in melee, the [Dwarven Thrower](../../equipment/weapons/dwarven-thrower.md) being [thrown](../../equipment/weapon-properties/thrown.md), or the spell [Ice Storm](../../spells/level-4/ice-storm.md).

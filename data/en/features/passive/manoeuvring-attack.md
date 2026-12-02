@@ -16,11 +16,11 @@ uids:
 
 # Manoeuvring Attack
 
-**Manoeuvring Attack** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants two weapon actions.
+**Manoeuvring Attack** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants two weapon actions.
 
 ## Description
 
-Spend a superiority die to make an attack that deals an additional [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) damage. On hit, select which friendly creature will gain half its movement speed. It will not provoke attacks of opportunity.
+Spend a superiority die to make an attack that deals an additional [Superiority Die](../other/superiority-die.md) damage. On hit, select which friendly creature will gain half its movement speed. It will not provoke attacks of opportunity.
 
 ## Technical details
 
@@ -30,13 +30,13 @@ UID
 
 ## Grants:
 
-- [Manoeuvring Attack (Melee)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee))
+- [Manoeuvring Attack (Melee)](../actions/manoeuvring-attack-melee.md)
 - [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

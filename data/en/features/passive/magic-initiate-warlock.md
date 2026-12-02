@@ -15,13 +15,13 @@ uids:
 
 # Magic Initiate: Warlock
 
-**Magic Initiate: Warlock** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants you cantrips and a spell from the [Warlock](https://bg3.wiki/wiki/Warlock) class.
+**Magic Initiate: Warlock** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants you cantrips and a spell from the [Warlock](../../classes/warlock.md) class.
 
 ## Description
 
-You have learnt 2 [cantrips](https://bg3.wiki/wiki/Cantrip) and a Level 1 spell from the [Warlock spell list](https://bg3.wiki/wiki/List_of_Warlock_spells).
+You have learnt 2 [cantrips](../../spells/lists/list-of-cantrips.md) and a Level 1 spell from the [Warlock spell list](../../spells/lists/list-of-warlock-spells.md).
 
-You can cast the Level 1 spell once per [long rest](https://bg3.wiki/wiki/Long_rest). Your [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) for all 3 spells is [Charisma](https://bg3.wiki/wiki/Charisma).
+You can cast the Level 1 spell once per [long rest](../../core-rules/resting.md). Your [spellcasting modifier](../../spells/spells.md) for all 3 spells is [Charisma](../../core-rules/abilities/charisma.md).
 
 ## Technical details
 

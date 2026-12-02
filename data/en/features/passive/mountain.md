@@ -20,25 +20,25 @@ uids:
 
 # Mountain
 
-**Mountain** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels
+**Mountain** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 
 ## Description
 
-You can cast [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) and [Spike Growth](https://bg3.wiki/wiki/Spike_Growth).
+You can cast [Mirror Image](../../spells/level-2/mirror-image.md) and [Spike Growth](../../spells/level-2/spike-growth.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) and [Grant Flight](https://bg3.wiki/wiki/Grant_Flight).
+You can cast [Lightning Bolt](../../spells/level-3/lightning-bolt.md) and [Grant Flight](../../spells/level-3/grant-flight.md).
 
 ### Level 7
 
-You can cast [Stoneskin](https://bg3.wiki/wiki/Stoneskin) and [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast).
+You can cast [Stoneskin](../../spells/level-4/stoneskin.md) and [Dominate Beast](../../spells/level-4/dominate-beast.md).
 
 ### Level 9
 
-You can cast [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone) and [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+You can cast [Wall of Stone](../../spells/level-5/wall-of-stone.md) and [Conjure Elemental](../../spells/level-5/conjure-elemental.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)
-- [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
-- [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)
-- [Grant Flight](https://bg3.wiki/wiki/Grant_Flight)
-- [Stoneskin](https://bg3.wiki/wiki/Stoneskin)
-- [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)
-- [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
-- [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+- [Mirror Image](../../spells/level-2/mirror-image.md)
+- [Spike Growth](../../spells/level-2/spike-growth.md)
+- [Lightning Bolt](../../spells/level-3/lightning-bolt.md)
+- [Grant Flight](../../spells/level-3/grant-flight.md)
+- [Stoneskin](../../spells/level-4/stoneskin.md)
+- [Dominate Beast](../../spells/level-4/dominate-beast.md)
+- [Wall of Stone](../../spells/level-5/wall-of-stone.md)
+- [Conjure Elemental](../../spells/level-5/conjure-elemental.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

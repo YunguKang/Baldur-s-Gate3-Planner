@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While [concentrating](https://bg3.wiki/wiki/Concentration), you add your [Spellcasting Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) to your [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and gain a +1 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+While [concentrating](../../core-rules/concentration.md), you add your [Spellcasting Modifier](../../spells/spells.md) to your [Saving Throws](../../core-rules/saving-throws.md) and gain a +1 bonus to your [Armour Class](../../core-rules/armour-class.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnCast`
 
 **[Supreme Defences](https://bg3.wiki/wiki/Supreme_Defences)**
 
-- While [concentrating](https://bg3.wiki/wiki/Concentrating), you add your [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Spellcasting_Modifier) to your [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and gain a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class)
+- While [concentrating](https://bg3.wiki/wiki/Concentrating), you add your [Spellcasting Ability Modifier](../../spells/spells.md) to your [Saving Throws](../../core-rules/saving-throws.md) and gain a +1 bonus to [Armour Class](../../core-rules/armour-class.md)
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Robe of Supreme Defences](https://bg3.wiki/wiki/Robe_of_Supreme_Defences)
+- [Robe of Supreme Defences](../../equipment/armour/robe-of-supreme-defences.md)

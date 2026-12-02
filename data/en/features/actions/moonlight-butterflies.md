@@ -28,24 +28,24 @@ properties:
 
 # Moonlight Butterflies
 
-**Moonlight Butterflies** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Moonlight Glaive](https://bg3.wiki/wiki/Moonlight_Glaive).
+**Moonlight Butterflies** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Moonlight Glaive](../../equipment/weapons/moonlight-glaive.md).
 
 ## Description
 
-Strike a foe, conjuring an illusory swarm of moon-pale butterflies and gaining [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against the target.
+Strike a foe, conjuring an illusory swarm of moon-pale butterflies and gaining [Advantage](../../core-rules/advantage.md) on attacks against the target.
 
-Deal additional [Psychic](https://bg3.wiki/wiki/Psychic) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus). When the target moves away from your illusion, it takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+Deal additional [Psychic](../../core-rules/damage-types/psychic.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md). When the target moves away from your illusion, it takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Weapon](https://bg3.wiki/wiki/Weapon)+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Weapon](../../equipment/weapons/weapons.md)+ [Proficiency bonus](../../core-rules/proficiency.md) [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Creates Area: Moonlight Butterflies
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,13 +59,13 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Area: Moonlight Butterflies
 
-**[Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies_(area))**Duration: 3 turnsAoE: 2 m (7 ft) Radius An illusory swarm of moon-pale butterflies. Creatures inside the area are illuminated and all attacks against them have [Advantage](https://bg3.wiki/wiki/Advantage). Creatures fleeing the illusion suffer 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage when leaving the area. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Moonlight Butterflies **[Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies_(condition))** • Surrounded in moon-pale butterflies, creatures have [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic).
+**[Moonlight Butterflies](../../unsorted/moonlight-butterflies-area.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius An illusory swarm of moon-pale butterflies. Creatures inside the area are illuminated and all attacks against them have [Advantage](../../core-rules/advantage.md). Creatures fleeing the illusion suffer 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage when leaving the area. Type: [Summoned](../../core-rules/areas.md) Condition: Moonlight Butterflies **[Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies_(condition))** • Surrounded in moon-pale butterflies, creatures have [Advantage](../../core-rules/advantage.md) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Moonlight Glaive](https://bg3.wiki/wiki/Moonlight_Glaive)
+- [Moonlight Glaive](../../equipment/weapons/moonlight-glaive.md)
 
 ## Notes
 

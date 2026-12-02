@@ -24,18 +24,18 @@ properties:
 
 # Hiemal Strike
 
-**Hiemal Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Trident of the Depths](https://bg3.wiki/wiki/Trident_of_the_Depths).
+**Hiemal Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Trident of the Depths](../../equipment/weapons/trident-of-the-depths.md).
 
 ## Description
 
-Pierce a creature with your frost-rimed trident and [Chill](https://bg3.wiki/wiki/Chilled) it.
+Pierce a creature with your frost-rimed trident and [Chill](../../conditions/chilled.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~10**: Normal weapon damage+ 1d10 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~10**: Normal weapon damage+ 1d10 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -50,22 +50,22 @@ Spell flags
 
 ## Condition: Chilled
 
-**[Chilled](https://bg3.wiki/wiki/Chilled)**
+**[Chilled](../../conditions/chilled.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Affected entity is [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Cold](https://bg3.wiki/wiki/Cold) damage and [resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Applying [Wet](https://bg3.wiki/wiki/Wet) to a chilled entity will make it [Frozen](https://bg3.wiki/wiki/Frozen) for Duration: 1 turn.
+- Affected entity is [vulnerable](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage and [resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Applying [Wet](../../conditions/wet.md) to a chilled entity will make it [Frozen](../../conditions/frozen.md) for Duration: 1 turn.
 
 ## How to learn
 
 Granted by items:
 
-- [Trident of the Depths](https://bg3.wiki/wiki/Trident_of_the_Depths)
+- [Trident of the Depths](../../equipment/weapons/trident-of-the-depths.md)
 
-Used by creatures: [Water Myrmidon](https://bg3.wiki/wiki/Water_Myrmidon)
+Used by creatures: [Water Myrmidon](../../creatures/water-myrmidon.md)
 
 ## Notes
 

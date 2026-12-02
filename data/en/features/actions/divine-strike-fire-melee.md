@@ -26,20 +26,20 @@ properties:
 
 # Divine Strike: Fire (Melee)
 
-> This article is about the melee version. For the ranged version, see [Divine Strike: Fire (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Fire_(Ranged)). For general information about the feature, see [Divine Strike](https://bg3.wiki/wiki/Divine_Strike).
+> This article is about the melee version. For the ranged version, see [Divine Strike: Fire (Ranged)](divine-strike-fire-ranged.md). For general information about the feature, see [Divine Strike](divine-strike.md).
 
-**Divine Strike: Fire (Melee)** is a [Nature Domain](https://bg3.wiki/wiki/Nature_Domain) cleric weapon action and reaction that deals extra fire damage upon a melee weapon strike.
+**Divine Strike: Fire (Melee)** is a [Nature Domain](../../classes/subclasses/nature-domain.md) cleric weapon action and reaction that deals extra fire damage upon a melee weapon strike.
 
 ## Description
 
-Once per turn deal 1d8 [Fire](https://bg3.wiki/wiki/Fire) in addition to your weapon's damage when you make a melee attack.
+Once per turn deal 1d8 [Fire](../../core-rules/damage-types/fire.md) in addition to your weapon's damage when you make a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8**: Normal weapon damage+ 1d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8**: Normal weapon damage+ 1d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -55,12 +55,12 @@ Spell flags
 
 ## How to learn
 
-This spell is a variation of:<br>[Divine Strike: Elemental Fury](https://bg3.wiki/wiki/Divine_Strike:_Elemental_Fury)
+This spell is a variation of:<br>[Divine Strike: Elemental Fury](divine-strike-elemental-fury.md)
 
 ## Notes
 
-- This action can be triggered as a post-strike reaction (without spending a [Reaction](https://bg3.wiki/wiki/Resources#Reaction)), similar to [Divine Smite](https://bg3.wiki/wiki/Divine_Smite).
-- Refer to [Divine Strike](https://bg3.wiki/wiki/Divine_Strike) for details about this family of weapon actions.
+- This action can be triggered as a post-strike reaction (without spending a [Reaction](../../core-rules/resources.md)), similar to [Divine Smite](divine-smite.md).
+- Refer to [Divine Strike](divine-strike.md) for details about this family of weapon actions.
 
 ## Bugs
 

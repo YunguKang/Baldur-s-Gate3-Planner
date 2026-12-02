@@ -24,21 +24,21 @@ properties:
 
 # Shatter Psyche
 
-> This article is about the normal illithid power. For the improved full-illithid version, see [Shatter Psyche (Full-illithid)](https://bg3.wiki/wiki/Shatter_Psyche_(Full-illithid)).
+> This article is about the normal illithid power. For the improved full-illithid version, see [Shatter Psyche (Full-illithid)](shatter-psyche-full-illithid.md).
 
-**Shatter Psyche** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) available to [Partial-Illithids](https://bg3.wiki/wiki/Partial-Illithid). This ability is a more potent version of [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche) which is granted after a creature under the effect of Fracture Psyche dies. It reduces the [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) of the target by two instead of one.
+**Shatter Psyche** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) available to [Partial-Illithids](https://bg3.wiki/wiki/Partial-Illithid). This ability is a more potent version of [Fracture Psyche](fracture-psyche.md) which is granted after a creature under the effect of Fracture Psyche dies. It reduces the [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) of the target by two instead of one.
 
 ## Description
 
-Invade a target's mind and disrupt its defences. The target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
+Invade a target's mind and disrupt its defences. The target's [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Spell flags
 
 Duration: 5 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
+- [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) are reduced by 2.
 
 ## How to learn
 
 Granted by spells:
 
-- [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche)
+- [Fracture Psyche](fracture-psyche.md)
 
 ## Notes
 
 - Despite not being mentioned in the in-game tooltip, Shatter Psyche also reduces the saving throws of the target by 2.
-- Killing a target under the effect of Shatter Psyche *does not* grant another use of the action. It can only be cast once per use of [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche).
+- Killing a target under the effect of Shatter Psyche *does not* grant another use of the action. It can only be cast once per use of [Fracture Psyche](fracture-psyche.md).

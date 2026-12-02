@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Instead of its Dexterity [Modifier](https://bg3.wiki/wiki/Ability_score_modifier), the affected entity add its [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Spellcasting_modifier) to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Instead of its Dexterity [Modifier](../../core-rules/abilities.md), the affected entity add its [Spellcasting Ability Modifier](../../spells/spells.md) to [Attack Rolls](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -32,19 +32,19 @@ UID
 
 Granted by the weapons:
 
-- [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier)
-- [Sylvan Scimitar](https://bg3.wiki/wiki/Sylvan_Scimitar)
+- [Infernal Rapier](../../equipment/weapons/infernal-rapier.md)
+- [Sylvan Scimitar](../../equipment/weapons/sylvan-scimitar.md)
 
 Used by creatures:
 
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Jaheira](../../creatures/jaheira.md)
 
 ## Notes
 
 - Melee Caster does not benefit other equipped weapons.
 - The spellcaster's ability modifier applies to both attack *and* damage rolls made with the weapon.
-- Like [Shillelagh](https://bg3.wiki/wiki/Shillelagh), the character's highest available spellcasting ability is used, rather than their most recent or default spellcasting ability.
+- Like [Shillelagh](../../spells/level-0/shillelagh.md), the character's highest available spellcasting ability is used, rather than their most recent or default spellcasting ability.
 
 ## Brief preview
 
-Uses [spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) for [attack rolls](https://bg3.wiki/wiki/Attack_rolls).
+Uses [spellcasting modifier](../../spells/spells.md) for [attack rolls](../../core-rules/attacks.md).

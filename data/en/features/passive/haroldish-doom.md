@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When dealing damage to a target with a ranged weapon, the target must succeed a Charisma [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Baned](https://bg3.wiki/wiki/Bane_(condition)) for 2 turns.
+When dealing damage to a target with a ranged weapon, the target must succeed a Charisma [Saving Throw](../../core-rules/saving-throws.md) or be [Baned](../../conditions/bane-condition.md) for 2 turns.
 
 ## Technical details
 
@@ -32,16 +32,16 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bane
 
-**[Bane](https://bg3.wiki/wiki/Bane_(condition))**
+**[Bane](../../conditions/bane-condition.md)**
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Has a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Harold](https://bg3.wiki/wiki/Harold)
+- [Harold](../../equipment/weapons/harold.md)

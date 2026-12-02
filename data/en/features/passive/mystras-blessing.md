@@ -17,11 +17,11 @@ uids:
 
 # Mystra's Blessing
 
-**Mystra's Blessing** is a passive feature which boosts the wielder's [Bless](https://bg3.wiki/wiki/Bless) spell.
+**Mystra's Blessing** is a passive feature which boosts the wielder's [Bless](../../spells/level-1/bless.md) spell.
 
 ## Description
 
-Creatures you [Bless](https://bg3.wiki/wiki/Bless) also gain [Mystra's Blessing](https://bg3.wiki/wiki/Mystra%27s_Blessing_(Staff_of_Arcane_Blessing)_(condition)) for an additional 1d4 bonus to spell attack rolls.*[See: Bugs]*
+Creatures you [Bless](../../spells/level-1/bless.md) also gain [Mystra's Blessing](../../conditions/mystras-blessing-staff-of-arcane-blessing.md) for an additional 1d4 bonus to spell attack rolls.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,17 +33,17 @@ Stats functor context: `OnAttack`
 
 ## Condition: Mystra's Blessing (Staff of Arcane Blessing)
 
-**[Mystra's Blessing](https://bg3.wiki/wiki/Mystra%27s_Blessing_(Staff_of_Arcane_Blessing))**
+**[Mystra's Blessing](../../conditions/mystras-blessing-staff-of-arcane-blessing.md)**
 
 Duration: 10 turns
 
-- +1d4 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) made with spells
+- +1d4 to [Attack Rolls](../../core-rules/attacks.md) made with spells
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Staff of Arcane Blessing](https://bg3.wiki/wiki/Staff_of_Arcane_Blessing)
+- [Staff of Arcane Blessing](../../equipment/weapons/staff-of-arcane-blessing.md)
 
 ## Bugs
 
@@ -51,10 +51,10 @@ Granted by the weapons:
 
 > *Bless grants an additional 1d4 to Saving Throws and Weapon Attack Rolls, and an additional 2d4 to Spell Attack Rolls.*
 
-- Instead, creatures Blessed with the [Staff of Arcane Blessing](https://bg3.wiki/wiki/Staff_of_Arcane_Blessing) gain two separate conditions:
-  - The regular [Bless condition](https://bg3.wiki/wiki/Bless_(condition)), which grants a 1d4 bonus to all saving throws and attack rolls.
-  - The special [Mystra's Blessing condition](https://bg3.wiki/wiki/Mystra%27s_Blessing_(Staff_of_Arcane_Blessing)_(condition)), which grants another 1d4 bonus, but only to spell attack rolls.
+- Instead, creatures Blessed with the [Staff of Arcane Blessing](../../equipment/weapons/staff-of-arcane-blessing.md) gain two separate conditions:
+  - The regular [Bless condition](../../conditions/bless-condition.md), which grants a 1d4 bonus to all saving throws and attack rolls.
+  - The special [Mystra's Blessing condition](../../conditions/mystras-blessing-staff-of-arcane-blessing.md), which grants another 1d4 bonus, but only to spell attack rolls.
 
-- Specifically, it is possible to lose the regular Bless condition (due to the caster losing [concentration](https://bg3.wiki/wiki/Concentration)) while retaining the Mystra's Blessing condition. In this case, the creature is left with a 1d4 bonus to spell attack rolls, but loses the other 1d4 bonuses, despite the tooltip of the condition claiming otherwise.
+- Specifically, it is possible to lose the regular Bless condition (due to the caster losing [concentration](../../core-rules/concentration.md)) while retaining the Mystra's Blessing condition. In this case, the creature is left with a 1d4 bonus to spell attack rolls, but loses the other 1d4 bonuses, despite the tooltip of the condition claiming otherwise.
 
 - Mystra's Blessing is only applied when Bless is cast using a level 1 or level 2 spell slot, in addition to the once-per-day version granted by the staff itself.

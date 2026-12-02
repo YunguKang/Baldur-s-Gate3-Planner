@@ -25,25 +25,25 @@ properties:
 
 # Shield of Thralls
 
-> This article is about the base illithid power. For the upgraded full-illitihid power, see [Augmented Shield of Thralls](https://bg3.wiki/wiki/Augmented_Shield_of_Thralls).
+> This article is about the base illithid power. For the upgraded full-illitihid power, see [Augmented Shield of Thralls](augmented-shield-of-thralls.md).
 
-**Shield of Thralls** is an Action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). When used, this ability grants a character 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If the temporary hit points are lost, all nearby enemies may be [Stunned](https://bg3.wiki/wiki/Stunned) for 1 turn.
+**Shield of Thralls** is an Action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). When used, this ability grants a character 10 [temporary hit points](../../core-rules/hit-points.md). If the temporary hit points are lost, all nearby enemies may be [Stunned](../../conditions/stunned.md) for 1 turn.
 
 ## Description
 
-Conjure a volatile shield around yourself or an ally, granting the target 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Conjure a volatile shield around yourself or an ally, granting the target 10 [temporary hit points](../../core-rules/hit-points.md).
 
-If these temporary hit points are lost due to incoming damage, the shield bursts, possibly [Stunning](https://bg3.wiki/wiki/Stunned) nearby foes.
+If these temporary hit points are lost due to incoming damage, the shield bursts, possibly [Stunning](../../conditions/stunned.md) nearby foes.
 
-Can only have [temporary hit points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) from one source.
+Can only have [temporary hit points](../../core-rules/hit-points.md) from one source.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 AoE: 3 m (10 ft) (Explosion radius)
 
@@ -67,34 +67,34 @@ DisableBlood
 
 **[Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has been granted temporary hit points by an illithid. If these are removed by incoming damage, the shield bursts, possibly [Stunning](https://bg3.wiki/wiki/Stunned) nearby foes.
+- Affected entity has been granted temporary hit points by an illithid. If these are removed by incoming damage, the shield bursts, possibly [Stunning](../../conditions/stunned.md) nearby foes.
 - The shield only bursts after all temporary hit points have been removed. This also removes the condition.
-- When the shield bursts, enemies within 9 m (30 ft) are [Stunned](https://bg3.wiki/wiki/Stunned) for 1 turn, unless they succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- When the shield bursts, enemies within 9 m (30 ft) are [Stunned](../../conditions/stunned.md) for 1 turn, unless they succeed a [DC](../../core-rules/dice-rolls.md) 15 [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](../actions/unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_powers) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining the following:
-  - [Transfuse Health](https://bg3.wiki/wiki/Transfuse_Health)
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining the following:
+  - [Transfuse Health](transfuse-health.md)
 
 ## Bugs
 
-- The short rest required between casts of Shield of Thralls can be circumvented by traveling in between [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two). This can allow multiple party members to start the day with Shield of Thralls active even if only one party member has access to the ability.
-  - This can also be done in [Act Three](https://bg3.wiki/wiki/Act_Three), by traveling between locations that have loading zones. For example, traveling from [Rivington](https://bg3.wiki/wiki/Rivington), to a location in the [Lower City](https://bg3.wiki/wiki/Lower_City), and vice versa.
+- The short rest required between casts of Shield of Thralls can be circumvented by traveling in between [Act One](../../quests/acts/act-one.md) and [Act Two](../../quests/acts/act-two.md). This can allow multiple party members to start the day with Shield of Thralls active even if only one party member has access to the ability.
+  - This can also be done in [Act Three](../../quests/acts/act-three.md), by traveling between locations that have loading zones. For example, traveling from [Rivington](../../locations/rivington.md), to a location in the [Lower City](../../locations/lower-city.md), and vice versa.

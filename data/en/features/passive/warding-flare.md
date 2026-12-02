@@ -20,17 +20,17 @@ uids:
 
 # Warding Flare
 
-**Warding Flare** is a [Light Domain](https://bg3.wiki/wiki/Light_Domain) Cleric passive feature/reaction that allows the [cleric](https://bg3.wiki/wiki/Cleric) to briefly flash an enemy, potentially causing the attack to miss.
+**Warding Flare** is a [Light Domain](../../classes/subclasses/light-domain.md) Cleric passive feature/reaction that allows the [cleric](../../classes/cleric.md) to briefly flash an enemy, potentially causing the attack to miss.
 
 ## Description
 
-Shield yourself with divine light. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+Shield yourself with divine light. Use your [Reaction](../../core-rules/resources.md) to impose [Disadvantage](../../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
 An attacker that can't be Blinded is immune to this effect.
 
 ## At higher levels
 
-At level 6 Light Domain Clerics get [Improved Warding Flare](https://bg3.wiki/wiki/Improved_Warding_Flare) which enables them to use **Warding Flare** on allies
+At level 6 Light Domain Clerics get [Improved Warding Flare](improved-warding-flare.md) which enables them to use **Warding Flare** on allies
 
 ## Technical details
 
@@ -42,9 +42,9 @@ UID
 
 Warding Flare (Reaction)
 
-Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+Impose [Disadvantage](../../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
-Has no effect on creatures that can't be [Blinded](https://bg3.wiki/wiki/Blinded).
+Has no effect on creatures that can't be [Blinded](../../conditions/blinded.md).
 
 - Targets: An attacker
 - Ask
@@ -54,13 +54,13 @@ Has no effect on creatures that can't be [Blinded](https://bg3.wiki/wiki/Blinded
 
 Classes:
 
-- Class level 1: [Light Domain](https://bg3.wiki/wiki/Light_Domain)
+- Class level 1: [Light Domain](../../classes/subclasses/light-domain.md)
 
 Used by creatures:
 
-- [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz), [Zenith Feur'sel](https://bg3.wiki/wiki/Zenith_Feur%27sel)
+- [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz), [Zenith Feur'sel](../../creatures/zenith-feursel.md)
 
 ## Bugs
 
 - Although this reaction states it "Has no effect on creatures that can't be Blinded", no such restriction exists in the code.
-- If the attacker rolls two 20s in a roll, the resulting attack will still be a critical hit even if the player character is [immune to critical hits](https://bg3.wiki/wiki/Critical_hit#Negating_critical_hits).
+- If the attacker rolls two 20s in a roll, the resulting attack will still be a critical hit even if the player character is [immune to critical hits](../../core-rules/critical-hit.md).

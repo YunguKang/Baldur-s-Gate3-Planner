@@ -23,11 +23,11 @@ properties:
 
 > Not to be confused with [Propelling Strike](https://bg3.wiki/wiki/Propelling_Strike)
 
-**Repelling Blast** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows you to push creatures around with [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast)
+**Repelling Blast** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to push creatures around with [Eldritch Blast](../../spells/level-0/eldritch-blast.md)
 
 ## Description
 
-When you hit a creature with [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast), you can push the creature up to 4.5 m (15 ft) away from you.
+When you hit a creature with [Eldritch Blast](../../spells/level-0/eldritch-blast.md), you can push the creature up to 4.5 m (15 ft) away from you.
 
 ## Properties
 
@@ -57,12 +57,12 @@ Stats functor context: `OnAttack`
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)
 
 Used by creatures:
 
-- [Helsik](https://bg3.wiki/wiki/Helsik), [Jasin](https://bg3.wiki/wiki/Jasin), [Sumera](https://bg3.wiki/wiki/Sumera), [Tska'an](https://bg3.wiki/wiki/Tska%27an), [Vengeful Imp (creature)](https://bg3.wiki/wiki/Vengeful_Imp_(creature))
+- [Helsik](../../creatures/helsik.md), [Jasin](https://bg3.wiki/wiki/Jasin), [Sumera](https://bg3.wiki/wiki/Sumera), [Tska'an](../../creatures/tskaan.md), [Vengeful Imp (creature)](../../creatures/vengeful-imp-creature.md)
 
 ## Brief preview
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
+[Eldritch Blast](../../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).

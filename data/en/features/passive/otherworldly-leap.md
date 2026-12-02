@@ -17,11 +17,11 @@ uids:
 
 # Otherworldly Leap
 
-**Otherworldly Leap** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows a character to cast the **Enhance Leap** spell without expending a warlock spell slot.
+**Otherworldly Leap** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows a character to cast the **Enhance Leap** spell without expending a warlock spell slot.
 
 ## Description
 
-You can cast the [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) spell without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast the [Enhance Leap](../../spells/level-1/enhance-leap.md) spell without expending a [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -31,14 +31,14 @@ UID
 
 ## Grants:
 
-- [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
+- [Enhance Leap](../../spells/level-1/enhance-leap.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 9: [Warlock](../../classes/warlock.md)
 
 ## Bugs
 
-- Unlike other Eldritch Invocations which grant variants of spells that have had their spell slot costs removed (such as [Beast Speech](https://bg3.wiki/wiki/Beast_Speech)), this simply grants Enhance Leap which, as a ritual spell, *will* cost a warlock spell slot while cast in [turn-based mode](https://bg3.wiki/wiki/Turn-based_mode).
+- Unlike other Eldritch Invocations which grant variants of spells that have had their spell slot costs removed (such as [Beast Speech](beast-speech.md)), this simply grants Enhance Leap which, as a ritual spell, *will* cost a warlock spell slot while cast in [turn-based mode](../../core-rules/turn-based-mode.md).

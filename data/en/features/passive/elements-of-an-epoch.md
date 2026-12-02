@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Depending on what kind of damage this weapon does, it also inflicts: [Acid](https://bg3.wiki/wiki/Acid_(condition)) condition, [Chilled](https://bg3.wiki/wiki/Chilled) condition, or [Burning](https://bg3.wiki/wiki/Burning) condition.
+Depending on what kind of damage this weapon does, it also inflicts: [Acid](../../conditions/acid-condition.md) condition, [Chilled](../../conditions/chilled.md) condition, or [Burning](../../conditions/burning.md) condition.
 
 ## Technical details
 
@@ -32,42 +32,42 @@ Stats functor context: `OnDamage`
 
 ## Condition: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(condition))**
+**[Acid](../../conditions/acid-condition.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Condition: Chilled
 
-**[Chilled](https://bg3.wiki/wiki/Chilled)**
+**[Chilled](../../conditions/chilled.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Affected entity is [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Cold](https://bg3.wiki/wiki/Cold) damage and [resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Applying [Wet](https://bg3.wiki/wiki/Wet) to a chilled entity will make it [Frozen](https://bg3.wiki/wiki/Frozen) for Duration: 1 turn.
+- Affected entity is [vulnerable](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage and [resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Applying [Wet](../../conditions/wet.md) to a chilled entity will make it [Frozen](../../conditions/frozen.md) for Duration: 1 turn.
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Flail of Ages](https://bg3.wiki/wiki/Flail_of_Ages)
+- [Flail of Ages](../../equipment/weapons/flail-of-ages.md)
 
 ## Notes
 
-- Multiple conditions from Elements of an Epoch can be applied each hit if the weapon does multiple types of elemental damage. For example, [Acid](https://bg3.wiki/wiki/Acid) damage can be added with the [Caustic Band](https://bg3.wiki/wiki/Caustic_Band) or [Fire](https://bg3.wiki/wiki/Fire) damage can be added by [Dipping](https://bg3.wiki/wiki/Dip) the weapon in fire. However, the [Burning](https://bg3.wiki/wiki/Burning) and [Chilled](https://bg3.wiki/wiki/Chilled) conditions are mutually exclusive. Applying one removes the other so combining [Fire](https://bg3.wiki/wiki/Fire) and [Cold](https://bg3.wiki/wiki/Cold) damage on the flail is counterproductive.
-- Each condition has its own [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Multiple conditions from Elements of an Epoch can be applied each hit if the weapon does multiple types of elemental damage. For example, [Acid](../../core-rules/damage-types/acid.md) damage can be added with the [Caustic Band](../../equipment/rings/caustic-band.md) or [Fire](../../core-rules/damage-types/fire.md) damage can be added by [Dipping](../actions/dip.md) the weapon in fire. However, the [Burning](../../conditions/burning.md) and [Chilled](../../conditions/chilled.md) conditions are mutually exclusive. Applying one removes the other so combining [Fire](../../core-rules/damage-types/fire.md) and [Cold](../../core-rules/damage-types/cold.md) damage on the flail is counterproductive.
+- Each condition has its own [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).

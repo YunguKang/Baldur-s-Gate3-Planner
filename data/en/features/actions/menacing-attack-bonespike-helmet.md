@@ -28,21 +28,21 @@ properties:
 
 # Menacing Attack (Bonespike Helmet)
 
-> This article is about the version of Menacing Attack provided by Bonespike Helmet. For the Battle Master manoeuvre, see [Menacing Attack](https://bg3.wiki/wiki/Menacing_Attack).
+> This article is about the version of Menacing Attack provided by Bonespike Helmet. For the Battle Master manoeuvre, see [Menacing Attack](../passive/menacing-attack.md).
 
-**Menacing Attack (Melee)** is a weapon action granted by the [Bonespike Helmet](https://bg3.wiki/wiki/Bonespike_Helmet). It is a variant of the [Battle Master manoeuvre](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) of the same name. This version does not consume [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die) and is instead limited to being used once per turn. It also can only be used with melee weapons.
+**Menacing Attack (Melee)** is a weapon action granted by the [Bonespike Helmet](../../equipment/headwear/bonespike-helmet.md). It is a variant of the [Battle Master manoeuvre](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) of the same name. This version does not consume [Superiority Dice](../other/superiority-die.md) and is instead limited to being used once per turn. It also can only be used with melee weapons.
 
 ## Description
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../../conditions/frightened.md) your target. They'll have [Disadvantage](../../core-rules/advantage.md) on [ability checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md) and be unable to move.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
   - Recharge: Per turn
 
@@ -58,19 +58,19 @@ Spell flags
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Bonespike Helmet](https://bg3.wiki/wiki/Bonespike_Helmet)
+- [Bonespike Helmet](../../equipment/headwear/bonespike-helmet.md)
 
 ## Bugs
 

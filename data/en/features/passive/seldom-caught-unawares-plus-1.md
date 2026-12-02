@@ -16,13 +16,13 @@ uids:
 
 # Seldom Caught Unawares (+1)
 
-> Not to be confused with [Seldom Caught Unawares (+2)](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B2))
+> Not to be confused with [Seldom Caught Unawares (+2)](seldom-caught-unawares-plus-2.md)
 
 **Seldom Caught Unawares** is a passive feature that grants a bonus to initiative rolls.
 
 ## Description
 
-You gain a +1 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
+You gain a +1 bonus to [Initiative rolls](../../core-rules/initiative.md).
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 Granted by the weapons:
 
-- [Bow of Awareness](https://bg3.wiki/wiki/Bow_of_Awareness)
+- [Bow of Awareness](../../equipment/weapons/bow-of-awareness.md)
 
 Granted by the equipment:
 
-- [Fistbreaker Helm](https://bg3.wiki/wiki/Fistbreaker_Helm)
-- [Stalker Gloves](https://bg3.wiki/wiki/Stalker_Gloves)
+- [Fistbreaker Helm](../../equipment/headwear/fistbreaker-helm.md)
+- [Stalker Gloves](../../equipment/handwear/stalker-gloves.md)

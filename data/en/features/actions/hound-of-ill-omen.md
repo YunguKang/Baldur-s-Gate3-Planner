@@ -25,7 +25,7 @@ properties:
 
 # Hound of Ill Omen
 
-**Hound of Ill Omen** is a [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic) sorcerer class action which allows them to summon [Nimbus](https://bg3.wiki/wiki/Nimbus), a shadow mastiff.
+**Hound of Ill Omen** is a [Shadow Magic](../../classes/subclasses/shadow-magic.md) sorcerer class action which allows them to summon [Nimbus](https://bg3.wiki/wiki/Nimbus), a shadow mastiff.
 
 ## Description
 
@@ -33,10 +33,10 @@ Summon forth a creature of darkness.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 3 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 3 [Sorcery Points](../../core-rules/sorcery-point.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,14 +50,14 @@ Spell flags
 
 ## Creature: Nimbus
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **13** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **5** (-3) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) | [INT](../../core-rules/abilities/intelligence.md) **5** (-3) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | Permanent | Permanent | Permanent |
 | Hit Points | Hit Points | Hit Points | 33 | 33 | 33 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 | Movement Speed | Movement Speed | Movement Speed | 15 m (50 ft) | 15 m (50 ft) | 15 m (50 ft) |
 
-- **[Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite) (Action)**: Bite a target and possibly place an [Omen](https://bg3.wiki/wiki/Hound%27s_Omen_(Condition)) on them.
+- **[Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite) (Action)**: Bite a target and possibly place an [Omen](https://bg3.wiki/wiki/Hound's_Omen_(Condition)) on them.
 
 - **[Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle) (Action)**: Trap your enemies in shadowy vines.
 
@@ -71,12 +71,12 @@ Spell flags
 
 Classes:
 
-- Class level 6: [Shadow Magic](https://bg3.wiki/wiki/Shadow_Magic)
+- Class level 6: [Shadow Magic](../../classes/subclasses/shadow-magic.md)
 
 ## Notes
 
-- Although it is not specified anywhere, Nimbus can see in magical darkness. This means he does not suffer from [Blinded](https://bg3.wiki/wiki/Blinded) and attacks with advantage when fighting in the caster's [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)) clouds.
+- Although it is not specified anywhere, Nimbus can see in magical darkness. This means he does not suffer from [Blinded](../../conditions/blinded.md) and attacks with advantage when fighting in the caster's [Darkness](../../core-rules/surfaces/darkness-cloud.md) clouds.
 
 ## Bugs
 
-- The `CharacterStats` for this summoned creature does not correctly have the proper `DifficultyStatuses` set, and as a result the creature loses 30% HP from the [Explorer difficulty](https://bg3.wiki/wiki/Difficulty#Explorer_mode) modifier as if it were a hostile NPC.
+- The `CharacterStats` for this summoned creature does not correctly have the proper `DifficultyStatuses` set, and as a result the creature loses 30% HP from the [Explorer difficulty](../../core-rules/difficulty.md) modifier as if it were a hostile NPC.

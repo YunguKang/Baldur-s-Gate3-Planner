@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases by **1**. In addition, if you have [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)), you gain 1 more use of it.
+Your [Armour Class](../../core-rules/armour-class.md) increases by **1**. In addition, if you have [Bardic Inspiration](../actions/bardic-inspiration-class-action.md), you gain 1 more use of it.
 
 ## Technical details
 
@@ -35,11 +35,11 @@ Stats functor context: `OnAttack`, `OnCast`
 
 Granted by the equipment:
 
-- [Wondrous Gloves](https://bg3.wiki/wiki/Wondrous_Gloves)
+- [Wondrous Gloves](../../equipment/handwear/wondrous-gloves.md)
 
 ## Notes
 
-- Troubadour's Wonder does not give the [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) feature to a character who does not already have it, even though it causes a Bardic Inspiration icon to appear on the resource bar. The AC bonus is provided to all characters.
+- Troubadour's Wonder does not give the [Bardic Inspiration](../actions/bardic-inspiration-class-action.md) feature to a character who does not already have it, even though it causes a Bardic Inspiration icon to appear on the resource bar. The AC bonus is provided to all characters.
 
 ## Bugs
 

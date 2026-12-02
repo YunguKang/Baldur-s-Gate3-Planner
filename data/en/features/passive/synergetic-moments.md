@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When you inflict a condition, gain [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy) for 2 turns.*[See: Bugs]*
+When you inflict a condition, gain [Arcane Synergy](../../conditions/arcane-synergy.md) for 2 turns.*[See: Bugs]*
 
 ## Properties
 
@@ -43,22 +43,22 @@ Stats functor context: `OnStatusApply`
 
 ## Condition: Arcane Synergy
 
-**[Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy)**
+**[Arcane Synergy](../../conditions/arcane-synergy.md)**
 
 Duration: 2 turns
 
-- Weapon attacks deal additional damage equal to affected entity's [Spell Casting Ability Modifier](https://bg3.wiki/wiki/Spells#Spellcasting_Ability_and_Proficiency).
+- Weapon attacks deal additional damage equal to affected entity's [Spell Casting Ability Modifier](../../spells/spells.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy)
+- [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md)
 
 Used by creatures:
 
-- [Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath)
+- [Jhe'rezath](https://bg3.wiki/wiki/Jhe'rezath)
 
 ## Bugs
 
-- Synergetic Moments triggers under many circumstances even though it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](https://bg3.wiki/wiki/Sanctuary) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+- Synergetic Moments triggers under many circumstances even though it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](../../spells/level-1/sanctuary.md) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](../../spells/level-2/see-invisibility.md).

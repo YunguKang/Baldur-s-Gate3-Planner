@@ -19,19 +19,19 @@ properties:
 
 # Wild Shape: Badger
 
-**Wild Shape: Badger** is a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available to [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Badger** is a [Wild Shape](wild-shape.md) form available to [Druids](../../classes/druid.md).
 
 ## Description
 
-Assume the shape of a giant badger that can [Burrow](https://bg3.wiki/wiki/Burrow_(Badger)) into the ground. The badger has a starting health of 13 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of a giant badger that can [Burrow](burrow-badger.md) into the ground. The badger has a starting health of 13 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -58,15 +58,15 @@ Spell flags
 
 ## Condition: Wild Shape: Badger
 
-**[Wild Shape: Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger_(condition))**
+**[Wild Shape: Badger](../../conditions/wild-shape-badger-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Badger
 
 ### Creature: Badger
 
-| [STR](https://bg3.wiki/wiki/Strength) **14** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **14** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **15** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 13 |
 | Armour Class | Armour Class | 10 |
@@ -75,16 +75,16 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Claws](https://bg3.wiki/wiki/Claws_(Badger)) (Action)**: Lash out with deadly claws.
 
-- **[Burrow](https://bg3.wiki/wiki/Burrow_(Badger)) (Action + Movement Speed)**: Burrow into the ground and emerge at the target position, possibly knocking nearby creatures [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Burrow](burrow-badger.md) (Action + Movement Speed)**: Burrow into the ground and emerge at the target position, possibly knocking nearby creatures [Prone](../../conditions/prone.md).
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 2: [Druid](../../classes/druid.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)

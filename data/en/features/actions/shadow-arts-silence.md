@@ -25,22 +25,22 @@ properties:
 
 # Shadow Arts: Silence
 
-> This article is about the Way of Shadow monk action. For the Illusion spell, see [Silence](https://bg3.wiki/wiki/Silence).
+> This article is about the Way of Shadow monk action. For the Illusion spell, see [Silence](../../spells/level-2/silence.md).
 
-**Shadow Arts: Silence** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action. It allows a monk to summon a sphere of absolute quietness in an area within range. Creatures within this sphere are immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage and cannot cast verbal spells.
+**Shadow Arts: Silence** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action. It allows a monk to summon a sphere of absolute quietness in an area within range. Creatures within this sphere are immune to [Thunder](../../core-rules/damage-types/thunder.md) damage and cannot cast verbal spells.
 
 ## Description
 
-Create a sound-proof sphere. All within are [Silenced](https://bg3.wiki/wiki/Silenced) and [immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Create a sound-proof sphere. All within are [Silenced](../../conditions/silenced.md) and [immune](../../core-rules/damage.md) to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 6 m (20 ft) Radius
   - Creates Area: Silence
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 100 turns
 
 Using this spell might turn targets hostile.
@@ -57,10 +57,10 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 
 ## Area: Silence
 
-**[Silence](https://bg3.wiki/wiki/Silence_(area))**Duration: 100 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](https://bg3.wiki/wiki/Silenced_(condition)). Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Silenced **[Silenced](https://bg3.wiki/wiki/Silenced)** • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+**[Silence](https://bg3.wiki/wiki/Silence_(area))**Duration: 100 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](../../conditions/silenced.md). Type: [Summoned](../../core-rules/areas.md) Condition: Silenced **[Silenced](../../conditions/silenced.md)** • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 3: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)

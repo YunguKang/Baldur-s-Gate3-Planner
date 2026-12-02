@@ -28,24 +28,24 @@ properties:
 
 # Piercing Strike
 
-**Piercing Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [dagger](https://bg3.wiki/wiki/Daggers), [javelin](https://bg3.wiki/wiki/Javelins), [pike](https://bg3.wiki/wiki/Pikes), [rapier](https://bg3.wiki/wiki/Rapiers), [shortsword](https://bg3.wiki/wiki/Shortswords), [trident](https://bg3.wiki/wiki/Tridents), or [war pick](https://bg3.wiki/wiki/War_Picks) in their main hand.
+**Piercing Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [dagger](../../equipment/other/daggers.md), [javelin](../../equipment/other/javelins.md), [pike](../../equipment/other/pikes.md), [rapier](../../equipment/other/rapiers.md), [shortsword](../../equipment/other/shortswords.md), [trident](../../equipment/other/tridents.md), or [war pick](../../equipment/other/war-picks.md) in their main hand.
 
 ## Description
 
-Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds).
+Stab an enemy and possibly inflict [Gaping Wounds](../../conditions/gaping-wounds.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,23 +59,23 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Gaping Wounds
 
-**[Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)**
+**[Gaping Wounds](../../conditions/gaping-wounds.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Successful attacks against the creature deal an additional 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Successful attacks against the creature deal an additional 2 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 - Removed by healing.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Daggers](https://bg3.wiki/wiki/Daggers)
-- [Javelins](https://bg3.wiki/wiki/Javelins)
-- [Pikes](https://bg3.wiki/wiki/Pikes)
-- [Rapiers](https://bg3.wiki/wiki/Rapiers)
-- [Shortswords](https://bg3.wiki/wiki/Shortswords)
-- [Tridents](https://bg3.wiki/wiki/Tridents)
-- [War Picks](https://bg3.wiki/wiki/War_Picks)
+- [Daggers](../../equipment/other/daggers.md)
+- [Javelins](../../equipment/other/javelins.md)
+- [Pikes](../../equipment/other/pikes.md)
+- [Rapiers](../../equipment/other/rapiers.md)
+- [Shortswords](../../equipment/other/shortswords.md)
+- [Tridents](../../equipment/other/tridents.md)
+- [War Picks](../../equipment/other/war-picks.md)

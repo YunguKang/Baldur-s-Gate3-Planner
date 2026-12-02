@@ -23,11 +23,11 @@ properties:
 
 # Hypnotic Gaze
 
-**Hypnotic Gaze** is an [Enchantment School](https://bg3.wiki/wiki/Enchantment_School) wizard class action which hypnotises a creature, rendering it entirely incapacitated for a brief period. Additional actions can be spent to maintain this effect.
+**Hypnotic Gaze** is an [Enchantment School](../../classes/subclasses/enchantment-school.md) wizard class action which hypnotises a creature, rendering it entirely incapacitated for a brief period. Additional actions can be spent to maintain this effect.
 
 ## Description
 
-[Charm](https://bg3.wiki/wiki/Charmed) and [Incapacitates](https://bg3.wiki/wiki/Incapacitated_(condition)) a creature. It cannot attack you. It cannot act.
+[Charm](../../conditions/charmed.md) and [Incapacitates](../../conditions/incapacitated-condition.md) a creature. It cannot attack you. It cannot act.
 
 You can [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze) your Hypnotic Gaze each turn to extend its duration.
 
@@ -35,11 +35,11 @@ The condition ends upon taking damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -61,10 +61,10 @@ Spell flags
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Can't move or take actions, bonus actions, or reactions.
-- Spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Spellcaster has [Advantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) in dialogue.
 - Removed upon taking damage.
 - Duration can be extended with [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze)
 
@@ -72,10 +72,10 @@ Duration: 2 turns
 
 Classes:
 
-- Class level 2: [Enchantment School](https://bg3.wiki/wiki/Enchantment_School)
+- Class level 2: [Enchantment School](../../classes/subclasses/enchantment-school.md)
 
 ## Notes
 
-- This action does not count as a spell and cannot be used with [Split Enchantment](https://bg3.wiki/wiki/Split_Enchantment).
+- This action does not count as a spell and cannot be used with [Split Enchantment](../passive/split-enchantment.md).
 - Only the initial application of this effect has a saving throw. [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze) will extend the duration without requiring additional saving throws.
-- Under certain conditions, this action does not break [Sanctuary](https://bg3.wiki/wiki/Sanctuary), such as being out of combat or being [Invisible](https://bg3.wiki/wiki/Invisible), though it will end invisibility. This can allow an enchantment wizard to use hypnotic gaze much more safely than otherwise.
+- Under certain conditions, this action does not break [Sanctuary](../../spells/level-1/sanctuary.md), such as being out of combat or being [Invisible](../../conditions/invisible.md), though it will end invisibility. This can allow an enchantment wizard to use hypnotic gaze much more safely than otherwise.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Makes it easier for the wearer to succeed on [death saving throws](https://bg3.wiki/wiki/Death_Saving_Throw).
+Makes it easier for the wearer to succeed on [death saving throws](../../core-rules/death-saving-throw.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 Granted by the equipment:
 
-- [Tarnished Charm](https://bg3.wiki/wiki/Tarnished_Charm)
+- [Tarnished Charm](../../equipment/amulets/tarnished-charm.md)
 
 Used by creatures:
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](../../creatures/auntie-ethel.md)
 
 ## Notes
 
-- Fey Life lowers the [DC](https://bg3.wiki/wiki/DC) of [death saving throws](https://bg3.wiki/wiki/Death_Saving_Throw) for the wearer from 10 to 5.
+- Fey Life lowers the [DC](../../core-rules/dice-rolls.md) of [death saving throws](../../core-rules/death-saving-throw.md) for the wearer from 10 to 5.

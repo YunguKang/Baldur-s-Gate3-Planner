@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-This weapon is [Invisible](https://bg3.wiki/wiki/Invisible_Weapon_(condition)) while equipped. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It loses this property for 2 rounds on a missed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll). The weapon also scores a [critical hit](https://bg3.wiki/wiki/Critical_hit) when rolling a 19.
+This weapon is [Invisible](../../conditions/invisible-weapon-condition.md) while equipped. It has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It loses this property for 2 rounds on a missed [Attack Roll](../../core-rules/attacks.md). The weapon also scores a [critical hit](../../core-rules/critical-hit.md) when rolling a 19.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ Stats functor context: `OnAttack`
 
 ## Condition: Invisible Weapon
 
-**[Invisible Weapon](https://bg3.wiki/wiki/Invisible_Weapon_(condition))**
+**[Invisible Weapon](../../conditions/invisible-weapon-condition.md)**
 
-- Affected entity can't be disarmed. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It scores a [critical hit](https://bg3.wiki/wiki/Critical_hit) when rolling a 19.
+- Affected entity can't be disarmed. It has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It scores a [critical hit](../../core-rules/critical-hit.md) when rolling a 19.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Unseen Menace](https://bg3.wiki/wiki/Unseen_Menace)
+- [Unseen Menace](../../equipment/weapons/unseen-menace.md)
 
 ## Notes
 
 - Prior to [Patch #6](https://baldursgate3.game/news/patch-6-now-live_108), this feature did not actually prevent disarming.
-- Although not explicitly stated, as is with most other [critical threshold reducing items](https://bg3.wiki/wiki/Critical_hit#Reducing_critical_threshold), the critical hit reduction from Unseen Menace stacks with all other sources of increased critical hit range.
-- This passive is not applied when the weapon is [Thrown](https://bg3.wiki/wiki/Throw). Consequently, a miss when the weapon is thrown does not render it visible.
+- Although not explicitly stated, as is with most other [critical threshold reducing items](../../core-rules/critical-hit.md), the critical hit reduction from Unseen Menace stacks with all other sources of increased critical hit range.
+- This passive is not applied when the weapon is [Thrown](../actions/throw.md). Consequently, a miss when the weapon is thrown does not render it visible.

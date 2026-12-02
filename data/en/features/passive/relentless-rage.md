@@ -19,17 +19,17 @@ properties:
 
 # Relentless Rage
 
-**Relentless Rage** is a [Barbarian](https://bg3.wiki/wiki/Barbarian) passive feature. While raging, the barbarian is harder to defeat.
+**Relentless Rage** is a [Barbarian](../../classes/barbarian.md) passive feature. While raging, the barbarian is harder to defeat.
 
 ## Description
 
-Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of being [Downed](https://bg3.wiki/wiki/Downed).
+Once per [Short Rest](../../core-rules/resting.md), if you drop to 0 hit points while [Enraged](../../conditions/rage-condition.md), you regain 1 [Hit Point](../../core-rules/hit-points.md) instead of being [Downed](../../conditions/downed.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -45,8 +45,8 @@ Stats functor context: `OnStatusApplied`
 
 Classes:
 
-- Class level 11: [Barbarian](https://bg3.wiki/wiki/Barbarian)
+- Class level 11: [Barbarian](../../classes/barbarian.md)
 
 Used by creatures:
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Lady Flux](https://bg3.wiki/wiki/Lady_Flux), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)
+- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn), [Bearclaw](https://bg3.wiki/wiki/Bearclaw), [Lady Flux](../../creatures/lady-flux.md), [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse), [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)

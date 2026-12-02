@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wielder gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) with this weapon when attacking creatures that have already taken damage.
+The wielder gains a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) with this weapon when attacking creatures that have already taken damage.
 
 ## Technical details
 
@@ -34,11 +34,11 @@ Boost context: `OnCreate`, `OnEquip`
 
 Granted by the weapons:
 
-- [Svartlebee's Woundseeker](https://bg3.wiki/wiki/Svartlebee%27s_Woundseeker)
+- [Svartlebee's Woundseeker](../../equipment/weapons/svartlebees-woundseeker.md)
 
 Used by creatures:
 
-- [Yeva](https://bg3.wiki/wiki/Yeva)
+- [Yeva](../../creatures/yeva.md)
 
 ## Notes
 

@@ -31,22 +31,22 @@ properties:
 
 # Profane Scourge
 
-**Profane Scourge** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane).
+**Profane Scourge** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [The Undead Bane](../../equipment/weapons/the-undead-bane.md).
 
 ## Description
 
-Strike with subjugating fury, adding your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to the damage roll. If you hit a [fiend](https://bg3.wiki/wiki/Fiend) or [undead](https://bg3.wiki/wiki/Undead) creature, deal an additional 2d6 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and possibly [Bane](https://bg3.wiki/wiki/Bane_(condition)) it.
+Strike with subjugating fury, adding your [proficiency bonus](../../core-rules/proficiency.md) to the damage roll. If you hit a [fiend](../../races/fiend.md) or [undead](../../races/undead.md) creature, deal an additional 2d6 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage and possibly [Bane](../../conditions/bane-condition.md) it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~12 + modifiers**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Slashing](https://bg3.wiki/wiki/Slashing)+ 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) (Conditional)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~12 + modifiers**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Slashing](../../core-rules/damage-types/slashing.md)+ 2d6 [Slashing](../../core-rules/damage-types/slashing.md) (Conditional)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -60,25 +60,25 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Bane
 
-**[Bane](https://bg3.wiki/wiki/Bane_(condition))**
+**[Bane](../../conditions/bane-condition.md)**
 
 Duration: 3 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Has a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by items:
 
-- [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane)
+- [The Undead Bane](../../equipment/weapons/the-undead-bane.md)
 
 ## Notes
 
-- Against targets other than fiends or undead, you still get the [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Slashing](https://bg3.wiki/wiki/Slashing) damage, but neither the 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage, nor the [Bane](https://bg3.wiki/wiki/Bane_(condition)) effect.
+- Against targets other than fiends or undead, you still get the [proficiency bonus](../../core-rules/proficiency.md) [Slashing](../../core-rules/damage-types/slashing.md) damage, but neither the 2d6 [Slashing](../../core-rules/damage-types/slashing.md) damage, nor the [Bane](../../conditions/bane-condition.md) effect.
 
 ## Bugs
 
 - A saving throw roll is still made by non-fiend/non-undead creatures, but otherwise has no effect.
-  - Due to a bug in the reactions processing, [Bane](https://bg3.wiki/wiki/Bane_(condition)) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](https://bg3.wiki/wiki/Bend_Luck), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](https://bg3.wiki/wiki/Cutting_Words), or [Portent](https://bg3.wiki/wiki/Portent) reaction.
+  - Due to a bug in the reactions processing, [Bane](../../conditions/bane-condition.md) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](bend-luck.md), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](../passive/cutting-words.md), or [Portent](../passive/portent.md) reaction.

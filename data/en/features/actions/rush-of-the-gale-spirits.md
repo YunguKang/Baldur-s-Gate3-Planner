@@ -23,17 +23,17 @@ properties:
 
 # Rush of the Gale Spirits
 
-**Rush of the Gale Spirits** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to conjure a squall to clear dangerous gasses or throw creatures back, potentially causing a dangerous fall. This action is the monk's equivalent of [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)
+**Rush of the Gale Spirits** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to conjure a squall to clear dangerous gasses or throw creatures back, potentially causing a dangerous fall. This action is the monk's equivalent of [Gust of Wind](../../spells/level-2/gust-of-wind.md)
 
 ## Description
 
-Summon a strong wind that clears all clouds and pushes creatures back 5 m (17 ft), forcing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Summon a strong wind that clears all clouds and pushes creatures back 5 m (17 ft), forcing them [Off Balance](../../conditions/off-balance.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets aren't pushed back or put off balance.)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets aren't pushed back or put off balance.)
   - AoE: 12 m (40 ft) Line
 
 ## Technical details
@@ -48,25 +48,25 @@ Spell flags
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## Condition: Off Balance
 
-**[Off Balance](https://bg3.wiki/wiki/Off_Balance)**
+**[Off Balance](../../conditions/off-balance.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Removed by taking damage or when [Helped](https://bg3.wiki/wiki/Help).
+- The affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Ability Checks](../../core-rules/abilities.md), and [Attack Rolls](../../core-rules/attacks.md) against the entity have [Advantage](../../core-rules/advantage.md).
+- Removed by taking damage or when [Helped](help.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 3: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)
 
 ## Notes
 
-- Unlike Gust of Wind, this action does not remove [Burning](https://bg3.wiki/wiki/Burning) from creatures and objects.
+- Unlike Gust of Wind, this action does not remove [Burning](../../conditions/burning.md) from creatures and objects.

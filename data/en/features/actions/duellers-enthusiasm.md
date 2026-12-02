@@ -24,7 +24,7 @@ properties:
 
 # Dueller's Enthusiasm
 
-**Dueller's Enthusiasm** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative).
+**Dueller's Enthusiasm** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md).
 
 ## Description
 
@@ -32,10 +32,10 @@ While you are not dual-wielding and your off hand is empty, you can make an addi
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -53,4 +53,4 @@ Spell flags
 
 Granted by items:
 
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
+- [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md)

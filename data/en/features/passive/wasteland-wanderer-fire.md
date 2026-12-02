@@ -16,11 +16,11 @@ uids:
 
 # Wasteland Wanderer: Fire
 
-**Wasteland Wanderer: Fire** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Natural Explorer](https://bg3.wiki/wiki/Natural_Explorer).You are well versed in traveling in hot environments, you gain resistance to Fire.
+**Wasteland Wanderer: Fire** is a [Ranger](../../classes/ranger.md) passive feature of [Natural Explorer](../other/natural-explorer.md).You are well versed in traveling in hot environments, you gain resistance to Fire.
 
 ## Description
 
-You have spent endless days surviving forbidding deserts. Gain [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire), taking only half damage from it.
+You have spent endless days surviving forbidding deserts. Gain [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md), taking only half damage from it.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)

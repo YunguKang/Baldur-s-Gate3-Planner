@@ -14,7 +14,7 @@ wiki_categories:
 
 # Fleet of Foot
 
-**Fleet of Foot** is a passive feature that increases a creature's [movement speed](https://bg3.wiki/wiki/Movement_speed).
+**Fleet of Foot** is a passive feature that increases a creature's [movement speed](../../core-rules/resources.md).
 
 ## Description
 
@@ -24,9 +24,9 @@ Your movement speed is increased by 1.5 m (5 ft).
 
 Races:
 
-- Character level 1: [Wood Elf](https://bg3.wiki/wiki/Wood_Elf) and [Wood Half-Elf](https://bg3.wiki/wiki/Wood_Half-Elf)
+- Character level 1: [Wood Elf](../../races/elf.md) and [Wood Half-Elf](../../races/half-elf.md)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 ## Brief preview
 

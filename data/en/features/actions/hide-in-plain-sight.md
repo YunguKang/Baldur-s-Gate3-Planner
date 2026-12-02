@@ -21,9 +21,9 @@ properties:
 
 # Hide in Plain Sight
 
-> See also: [One with Shadows (class action)](https://bg3.wiki/wiki/One_with_Shadows_(class_action))
+> See also: [One with Shadows (class action)](one-with-shadows-class-action.md)
 
-**Hide in Plain Sight** is a [ranger](https://bg3.wiki/wiki/Ranger) class action. While remaining stationary, the ranger can use this action to become [Invisible](https://bg3.wiki/wiki/Invisible) and gain a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+**Hide in Plain Sight** is a [ranger](../../classes/ranger.md) class action. While remaining stationary, the ranger can use this action to become [Invisible](../../conditions/invisible.md) and gain a +10 bonus to [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Description
 
@@ -33,10 +33,10 @@ Invisibility ends early if you move, attack, cast another spell, take an action,
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,9 +52,9 @@ Spell flags
 
 **[Hide in Plain Sight](https://bg3.wiki/wiki/Hide_in_Plain_Sight_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity is invisible. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It has a +10 bonus to Stealth Checks.
+- Affected entity is invisible. It has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). It has a +10 bonus to Stealth Checks.
 
 Invisibility ends early if the invisible entity moves, attacks, casts another spell, takes an action, or takes damage.
 
@@ -62,8 +62,8 @@ Invisibility ends early if the invisible entity moves, attacks, casts another sp
 
 Classes:
 
-- Class level 10: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 10: [Ranger](../../classes/ranger.md)
 
 ## Notes
 
-- Actions like [Jump](https://bg3.wiki/wiki/Jump) or [Fly](https://bg3.wiki/wiki/Fly) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to all other actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag as well.
+- Actions like [Jump](jump.md) or [Fly](../../disambiguation/fly.md) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to all other actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag as well.

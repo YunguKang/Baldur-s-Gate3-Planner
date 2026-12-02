@@ -24,7 +24,7 @@ properties:
 
 # Turn the Tide
 
-**Turn the Tide** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown) paladins which heals all nearby allies and neutral creatures.
+**Turn the Tide** is a [Channel Oath](../other/channel-oath-charge.md) action available to [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md) paladins which heals all nearby allies and neutral creatures.
 
 ## Description
 
@@ -32,8 +32,8 @@ Shout out and heal all nearby non-enemy creatures.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
-- **Healing: 1~6 + modifiers**: 1d6 + Paladin level + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
+- **Healing: 1~6 + modifiers**: 1d6 + Paladin level + [Charisma modifier](../../core-rules/abilities/charisma.md) [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: Self
   - AoE: 9 m (30 ft) Radius
@@ -52,7 +52,7 @@ Spell flags
 
 Classes:
 
-- Class level 3: [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown)
+- Class level 3: [Oath of the Crown](../../classes/subclasses/oath-of-the-crown.md)
 
 ## Notes
 

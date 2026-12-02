@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +3 bonus to [Initiative](https://bg3.wiki/wiki/Initiative) rolls and [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Ability_check).
+Gain a +3 bonus to [Initiative](../../core-rules/initiative.md) rolls and [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the weapons:
 
-- [Hellrider Longbow](https://bg3.wiki/wiki/Hellrider_Longbow)
+- [Hellrider Longbow](../../equipment/weapons/hellrider-longbow.md)
 
 Granted by the equipment:
 
-- [Sentinel Shield](https://bg3.wiki/wiki/Sentinel_Shield)
+- [Sentinel Shield](../../equipment/shields/sentinel-shield.md)

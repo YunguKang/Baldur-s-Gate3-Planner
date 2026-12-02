@@ -23,7 +23,7 @@ properties:
 
 > This article is about the partial-illithid power. For the upgraded full-illithid version, see [Levitate](https://bg3.wiki/wiki/Levitate). For other uses, see [Fly (disambiguation)](https://bg3.wiki/wiki/Fly_(disambiguation)).
 
-**Fly** is a movement action and [illithid power](https://bg3.wiki/wiki/Illithid_power) which allows a character to fly to a target position using [movement speed](https://bg3.wiki/wiki/Movement_speed) at half cost. It is unlocked automatically for characters who become [partial-illithids](https://bg3.wiki/wiki/Partial-illithid). This action is functionally equivalent to the normal [Fly](https://bg3.wiki/wiki/Fly_(class_action)) action and differs only visually.
+**Fly** is a movement action and [illithid power](illithid-powers.md) which allows a character to fly to a target position using [movement speed](../../core-rules/resources.md) at half cost. It is unlocked automatically for characters who become [partial-illithids](../../races/partial-illithid.md). This action is functionally equivalent to the normal [Fly](../actions/fly-class-action.md) action and differs only visually.
 
 ## Description
 
@@ -31,7 +31,7 @@ Fly to a target position.
 
 ## Properties
 
-- **Cost**: [Movement Speed (Half cost)](https://bg3.wiki/wiki/Resources#Movement_speed)
+- **Cost**: [Movement Speed (Half cost)](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## Technical details
@@ -46,7 +46,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 
 ## How to learn
 
-Used by creatures: [Partial-illithid](https://bg3.wiki/wiki/Partial-illithid)
+Used by creatures: [Partial-illithid](../../races/partial-illithid.md)
 
 ## Bugs
 

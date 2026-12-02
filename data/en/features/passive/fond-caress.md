@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-One of a magical pair of rings, this allows the wearer to receive [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) from a creature wearing the [matching ring](https://bg3.wiki/wiki/True_Love%27s_Embrace).
+One of a magical pair of rings, this allows the wearer to receive [Warding Bond](../../spells/level-2/warding-bond.md) from a creature wearing the [matching ring](../../equipment/rings/true-loves-embrace.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [True Love's Caress](https://bg3.wiki/wiki/True_Love%27s_Caress)
+- [True Love's Caress](../../equipment/rings/true-loves-caress.md)

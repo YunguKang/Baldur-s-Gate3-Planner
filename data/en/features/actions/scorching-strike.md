@@ -24,18 +24,18 @@ properties:
 
 # Scorching Strike
 
-**Scorching Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Scimitar of Cinder](https://bg3.wiki/wiki/Scimitar_of_Cinder).
+**Scorching Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Scimitar of Cinder](../../equipment/weapons/scimitar-of-cinder.md).
 
 ## Description
 
-Lash out with a blazing strike and possibly [Burn](https://bg3.wiki/wiki/Burning) your target.
+Lash out with a blazing strike and possibly [Burn](../../conditions/burning.md) your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~10**: Normal weapon damage+ 1d10 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~10**: Normal weapon damage+ 1d10 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -50,21 +50,21 @@ Spell flags
 
 ## Condition: Burning
 
-**[Burning](https://bg3.wiki/wiki/Burning)**
+**[Burning](../../conditions/burning.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
 Granted by items:
 
-- [Scimitar of Cinder](https://bg3.wiki/wiki/Scimitar_of_Cinder)
+- [Scimitar of Cinder](../../equipment/weapons/scimitar-of-cinder.md)
 
-Used by creatures: [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon)
+Used by creatures: [Fire Myrmidon](../../creatures/fire-myrmidon.md)
 
 ## Notes
 

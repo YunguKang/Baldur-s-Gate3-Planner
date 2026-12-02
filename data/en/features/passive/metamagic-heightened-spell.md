@@ -22,16 +22,16 @@ properties:
 
 # Metamagic: Heightened Spell
 
-**Metamagic: Heightened Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This [Metamagic](https://bg3.wiki/wiki/Metamagic) ability allows Sorcerers to empower the magical effects of their [Spells](https://bg3.wiki/wiki/Spells), making it harder for targeted creatures to resist the spell.
+**Metamagic: Heightened Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This [Metamagic](../other/metamagic.md) ability allows Sorcerers to empower the magical effects of their [Spells](../../spells/spells.md), making it harder for targeted creatures to resist the spell.
 
 ## Description
 
-Targets of spells that require [saving throws](https://bg3.wiki/wiki/Saving_throws) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their first saving throw.
+Targets of spells that require [saving throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md) on their first saving throw.
 
 ## Properties
 
 - **Details**
-  - Cost: 3 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)
+  - Cost: 3 [Sorcery Points](../../core-rules/sorcery-point.md)
   - Toggleable
 
 ## Technical details
@@ -50,12 +50,12 @@ Toggle off context: `OnCastResolved`
 
 Classes:
 
-- Class level 3: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 3: [Sorcerer](../../classes/sorcerer.md)
 
 Used by creatures:
 
-- [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor), [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor), [Mizora](../../creatures/mizora.md)
 
 ## Brief preview
 
-Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](https://bg3.wiki/wiki/Disadvantage) on a spell target's [saving throw](https://bg3.wiki/wiki/Saving_throw).
+Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](../../core-rules/advantage.md) on a spell target's [saving throw](../../core-rules/saving-throws.md).

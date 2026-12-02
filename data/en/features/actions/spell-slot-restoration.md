@@ -23,18 +23,18 @@ properties:
 
 # Spell Slot Restoration
 
-**Spell Slot Restoration** is a class action granted by the [Spellcrux Amulet](https://bg3.wiki/wiki/Spellcrux_Amulet). It allows the wearer to restore a single spell slot of any level.
+**Spell Slot Restoration** is a class action granted by the [Spellcrux Amulet](../../equipment/amulets/spellcrux-amulet.md). It allows the wearer to restore a single spell slot of any level.
 
 ## Description
 
-Replenish an expended [spell slot](https://bg3.wiki/wiki/Spell_Slot) of any level.
+Replenish an expended [spell slot](../../spells/spells.md) of any level.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -59,12 +59,12 @@ Spell flags
 
 Granted by items:
 
-- [Spellcrux Amulet](https://bg3.wiki/wiki/Spellcrux_Amulet)
+- [Spellcrux Amulet](../../equipment/amulets/spellcrux-amulet.md)
 
 ## Notes
 
-- This ability restores both a regular spell slot and a [Warlock](https://bg3.wiki/wiki/Warlock) spell slot of the level chosen.
+- This ability restores both a regular spell slot and a [Warlock](../../classes/warlock.md) spell slot of the level chosen.
 
 ## Bugs
 
-- This bug is not specific to the Spellcrux Amulet, but it is arguably related enough to mention here: respeccing a spellcasting character with [Withers](https://bg3.wiki/wiki/Withers) at [camp](https://bg3.wiki/wiki/Camp) back to their same class and level will also restore all their depleted spell slots (at all levels). This can be done as often as desired, as long as one has the gold to pay for it.
+- This bug is not specific to the Spellcrux Amulet, but it is arguably related enough to mention here: respeccing a spellcasting character with [Withers](../../creatures/withers.md) at [camp](../../locations/campsite.md) back to their same class and level will also restore all their depleted spell slots (at all levels). This can be done as often as desired, as long as one has the gold to pay for it.

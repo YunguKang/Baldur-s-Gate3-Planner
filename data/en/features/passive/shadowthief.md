@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-The wearer's weapon and unarmed attacks deal an additional **1d4** damage against [Lightly](https://bg3.wiki/wiki/Lightly_Obscured) or [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) creatures, and creatures made of shadow.
+The wearer's weapon and unarmed attacks deal an additional **1d4** damage against [Lightly](../../conditions/lightly-obscured.md) or [Heavily Obscured](../../conditions/heavily-obscured.md) creatures, and creatures made of shadow.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Shadow-Cloaked Ring](https://bg3.wiki/wiki/Shadow-Cloaked_Ring)
+- [Shadow-Cloaked Ring](../../equipment/rings/shadow-cloaked-ring.md)
 
 Used by creatures:
 
@@ -41,12 +41,12 @@ Used by creatures:
 
 ## Notes
 
-- Though not mentioned in the description, Shadowthief also increases the damage of [Throw](https://bg3.wiki/wiki/Throw) attacks.
+- Though not mentioned in the description, Shadowthief also increases the damage of [Throw](../actions/throw.md) attacks.
 
 ## Bugs
 
-- On a Throw attack with a weapon with the [Thrown](https://bg3.wiki/wiki/Thrown) property, Shadowthief activates for an additional time.
+- On a Throw attack with a weapon with the [Thrown](../../equipment/weapon-properties/thrown.md) property, Shadowthief activates for an additional time.
 
 ## Brief preview
 
-The wearer's weapon and unarmed attacks deal an additional **1d4** damage against [Lightly](https://bg3.wiki/wiki/Lightly_Obscured) or [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) creatures, and creatures made of shadow.
+The wearer's weapon and unarmed attacks deal an additional **1d4** damage against [Lightly](../../conditions/lightly-obscured.md) or [Heavily Obscured](../../conditions/heavily-obscured.md) creatures, and creatures made of shadow.

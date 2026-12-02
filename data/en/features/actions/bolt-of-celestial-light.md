@@ -30,21 +30,21 @@ properties:
 
 # Bolt of Celestial Light
 
-**Bolt of Celestial Light** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael).
+**Bolt of Celestial Light** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Gontr Mael](../../equipment/weapons/gontr-mael.md).
 
 ## Description
 
-[Frighten](https://bg3.wiki/wiki/Frightened) your target with intimidating arrows. After attacking, ranged weapon attacks made by Gontr Mael deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+[Frighten](../../conditions/frightened.md) your target with intimidating arrows. After attacking, ranged weapon attacks made by Gontr Mael deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~8 + modifiers**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Piercing](https://bg3.wiki/wiki/Piercing)+ 1d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~8 + modifiers**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Piercing](../../core-rules/damage-types/piercing.md)+ 1d8 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 10 turns
 
 ## Technical details
@@ -59,13 +59,13 @@ Spell flags
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Condition: Ever Radiant
 
@@ -73,13 +73,13 @@ Duration: 2 turns
 
 Duration: 10 turns
 
-- Deals an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant).
+- Deals an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael)
+- [Gontr Mael](../../equipment/weapons/gontr-mael.md)
 
 ## Notes
 
@@ -89,4 +89,4 @@ Granted by items:
 ## Bugs
 
 - This action does not use Superiority Dice at any time, contrary to the in-game tooltip stating "On Miss: Does not spend Superiority Dice."
-- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy).
+- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md).

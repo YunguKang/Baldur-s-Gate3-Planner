@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Your [cantrips](https://bg3.wiki/wiki/Cantrip) deal additional damage equal to your [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+Your [cantrips](../../spells/lists/list-of-cantrips.md) deal additional damage equal to your [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ Boost context: `OnCreate`
 
 Granted by the equipment:
 
-- [Potent Robe](https://bg3.wiki/wiki/Potent_Robe)
+- [Potent Robe](../../equipment/armour/potent-robe.md)
 
 ## Notes
 
-- **Gregarious Caster** stacks with similar effects such as the [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) [Sorcerer](https://bg3.wiki/wiki/Sorcerer)'s [Elemental Affinity](https://bg3.wiki/wiki/Elemental_Affinity:_Damage) feature and the [Necklace of Elemental Augmentation](https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation), leading to the ability modifier potentially being added to the damage of certain spells several times. It also stacks with Warlock's [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast).
+- **Gregarious Caster** stacks with similar effects such as the [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) [Sorcerer](../../classes/sorcerer.md)'s [Elemental Affinity](elemental-affinity-damage.md) feature and the [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md), leading to the ability modifier potentially being added to the damage of certain spells several times. It also stacks with Warlock's [Agonising Blast](agonising-blast.md).

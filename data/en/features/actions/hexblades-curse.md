@@ -24,21 +24,21 @@ properties:
 
 # Hexblade's Curse
 
-**Hexblade's Curse** is a class action available to [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) warlocks that allows them to curse targets.
+**Hexblade's Curse** is a class action available to [The Hexblade](../../classes/subclasses/the-hexblade.md) warlocks that allows them to curse targets.
 
 ## Description
 
-Curse a target. Your damage rolls against the target gain a bonus equal to your [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus). The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking the target is also reduced by 1.
+Curse a target. Your damage rolls against the target gain a bonus equal to your [Proficiency bonus](../../core-rules/proficiency.md). The number you need to roll a [Critical Hit](../../core-rules/critical-hit.md) while attacking the target is also reduced by 1.
 
-If the target dies, you regain Warlock level + Charisma modifier [hit points](https://bg3.wiki/wiki/Hit_points).
+If the target dies, you regain Warlock level + Charisma modifier [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Healing**: Warlock level + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Healing**: Warlock level + [Charisma modifier](../../core-rules/abilities/charisma.md) [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,18 +52,18 @@ Spell flags
 
 ## Condition: Hexblade's Curse
 
-**[Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition))**
+**[Hexblade's Curse](../../conditions/hexblades-curse-condition.md)**
 
 Duration: 10 turns
 
-- Cursed by a Hexblade warlock. The warlock who cursed this entity adds their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to damage rolls against them. The number they need to [roll](https://bg3.wiki/wiki/Attack_roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking this entity is also reduced by 1.
+- Cursed by a Hexblade warlock. The warlock who cursed this entity adds their [proficiency bonus](../../core-rules/proficiency.md) to damage rolls against them. The number they need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking this entity is also reduced by 1.
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
+- Class level 1: [The Hexblade](../../classes/subclasses/the-hexblade.md)
 
 ## Bugs
 
-- A level 1 Warlock with 8 Charisma (-1 Charisma Modifier) will heal for 0 hit points upon target creature death. If the Warlock is [Downed](https://bg3.wiki/wiki/Downed) when the healing occurs they will be "revived" with 0 hit points.
+- A level 1 Warlock with 8 Charisma (-1 Charisma Modifier) will heal for 0 hit points upon target creature death. If the Warlock is [Downed](../../conditions/downed.md) when the healing occurs they will be "revived" with 0 hit points.

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While [obscured](https://bg3.wiki/wiki/Obscured), the wearer gains a +3 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks.
+While [obscured](../../core-rules/obscurity.md), the wearer gains a +3 bonus to [Stealth](../../core-rules/skills/stealth.md) Checks.
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 **[Stealthier](https://bg3.wiki/wiki/Stealthier_(condition))**
 
-- As long as affected entity remains obscured, it has a +3 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks.
+- As long as affected entity remains obscured, it has a +3 bonus to [Stealth](../../core-rules/skills/stealth.md) Checks.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Penumbral Armour](https://bg3.wiki/wiki/Penumbral_Armour)
+- [Penumbral Armour](../../equipment/armour/penumbral-armour.md)

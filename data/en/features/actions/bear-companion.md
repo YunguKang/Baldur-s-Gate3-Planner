@@ -24,7 +24,7 @@ properties:
 
 # Bear Companion
 
-**Bear Companion** is a variant of [Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion) which is a class action of [Rangers](https://bg3.wiki/wiki/Ranger) learned immediately upon choosing the [Beast Master](https://bg3.wiki/wiki/Beast_Master) subclass. This ability allows the Beast Master to call upon their animal companion to fight and aid them in combat.
+**Bear Companion** is a variant of [Ranger's Companion](rangers-companion.md) which is a class action of [Rangers](../../classes/ranger.md) learned immediately upon choosing the [Beast Master](../../classes/subclasses/beast-master.md) subclass. This ability allows the Beast Master to call upon their animal companion to fight and aid them in combat.
 
 ## Description
 
@@ -32,14 +32,14 @@ Summon a black bear that can endure heavy attacks and draw the enemy's attention
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 #### [Ursa](https://bg3.wiki/wiki/Ursa)
 
-| [STR](https://bg3.wiki/wiki/Strength) **15** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **14** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **7** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **15** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **14** (+2) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **7** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 19 | 19 | 19 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
@@ -51,9 +51,9 @@ Summon a black **Bear** companion that can draw the enemy's attention and endure
 
 - **[Claws](https://bg3.wiki/wiki/Claws_(Bear_Companion)) (Action)**: Lash out with deadly claws.
 
-- **[Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent)**: You deal an additional 1d6 [Physical](https://bg3.wiki/wiki/Physical) damage to creatures marked by your Ranger's [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
+- **[Prey's Scent](../passive/preys-scent.md)**: You deal an additional 1d6 [Physical](../../core-rules/damage.md) damage to creatures marked by your Ranger's [Hunter's Mark](../../spells/level-1/hunters-mark.md).
 
-Your bear companion has 19 Hit Points and 11 [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Your bear companion has 19 Hit Points and 11 [Armour Class](../../core-rules/armour-class.md).
 
 ## At higher levels
 
@@ -61,7 +61,7 @@ Your bear companion has 19 Hit Points and 11 [Armour Class](https://bg3.wiki/wik
 
 #### [Ursa Major](https://bg3.wiki/wiki/Ursa_Major)
 
-| [STR](https://bg3.wiki/wiki/Strength) **15** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **7** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **15** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **7** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 39 | 39 | 39 |
 | Armour Class | Armour Class | Armour Class | 15 | 15 | 15 |
@@ -69,25 +69,25 @@ Your bear companion has 19 Hit Points and 11 [Armour Class](https://bg3.wiki/wik
 
 New Ability:
 
-- **[Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws) (Action)**: Lash out with paws sticky from honey and [Disarm](https://bg3.wiki/wiki/Disarmed_(condition)) your target. If it isn't holding any weapons, it falls [Prone](https://bg3.wiki/wiki/Prone_(condition)) instead.
+- **[Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws) (Action)**: Lash out with paws sticky from honey and [Disarm](https://bg3.wiki/wiki/Disarmed_(condition)) your target. If it isn't holding any weapons, it falls [Prone](../../conditions/prone.md) instead.
 
-- **[Companion's Bond](https://bg3.wiki/wiki/Companion%27s_Bond)**: Your [Ranger's Companions](https://bg3.wiki/wiki/Ranger%27s_Companion) receive a bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage equal to its [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+- **[Companion's Bond](../passive/companions-bond.md)**: Your [Ranger's Companions](rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
-Your Bear companion now has 39 Hit Points and 15 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Its [Constitution](https://bg3.wiki/wiki/Constitution) increases by 2 and its proficiency bonus increases from +0 to +3.
+Your Bear companion now has 39 Hit Points and 15 [Armour Class](../../core-rules/armour-class.md). Its [Constitution](../../core-rules/abilities/constitution.md) increases by 2 and its proficiency bonus increases from +0 to +3.
 
 ### Level 7
 
-- **[Exceptional Training](https://bg3.wiki/wiki/Exceptional_Training)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[Exceptional Training](../passive/exceptional-training.md)**: Your summoned companions can now [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) as a [Bonus Action](../../core-rules/resources.md).
 
 ### Level 8
 
-Your Bear companion now has 69 Hit Points and 16 [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Your Bear companion now has 69 Hit Points and 16 [Armour Class](../../core-rules/armour-class.md).
 
 ### Level 11
 
 #### [Ursa Ingens](https://bg3.wiki/wiki/Ursa_Ingens)
 
-| [STR](https://bg3.wiki/wiki/Strength) **19** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **7** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **19** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **7** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 99 | 99 | 99 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
@@ -95,11 +95,11 @@ Your Bear companion now has 69 Hit Points and 16 [Armour Class](https://bg3.wiki
 
 New Ability:
 
-- **[Ursine Reinforcements](https://bg3.wiki/wiki/Ursine_Reinforcements) (Action)**: You summon an additional bear to fight alongside you. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ursine Reinforcements](https://bg3.wiki/wiki/Ursine_Reinforcements) (Action)**: You summon an additional bear to fight alongside you. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Bestial Fury](https://bg3.wiki/wiki/Bestial_Fury)**: Grants all your companions an extra attack.
+- **[Bestial Fury](../passive/bestial-fury.md)**: Grants all your companions an extra attack.
 
-Your Bear companion now has 99 Hit Points and 18 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Its [Strength](https://bg3.wiki/wiki/Strength) Increases by 4 and its proficiency bonus increases to +4.
+Your Bear companion now has 99 Hit Points and 18 [Armour Class](../../core-rules/armour-class.md). Its [Strength](../../core-rules/abilities/strength.md) Increases by 4 and its proficiency bonus increases to +4.
 
 ## Technical details
 
@@ -115,9 +115,9 @@ CannotTargetCharacter, CannotTargetItems, [IgnoreSilence](https://bg3.wiki/wiki/
 
 Classes:
 
-- Class level 3: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 3: [Beast Master](../../classes/subclasses/beast-master.md)
 
-This spell is a variation of:<br>[Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion)
+This spell is a variation of:<br>[Ranger's Companion](rangers-companion.md)
 
 ## Notes
 

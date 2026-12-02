@@ -16,11 +16,11 @@ uids:
 
 # Purity of Body
 
-**Purity of Body** is a [Monk](https://bg3.wiki/wiki/Monk) passive feature that gives immunity to [Poison](https://bg3.wiki/wiki/Poison) damage and to being [Poisoned](https://bg3.wiki/wiki/Poisoned), and makes disease have no effect.
+**Purity of Body** is a [Monk](../../classes/monk.md) passive feature that gives immunity to [Poison](../../core-rules/damage-types/poison.md) damage and to being [Poisoned](../../conditions/poisoned.md), and makes disease have no effect.
 
 ## Description
 
-You are [Immune](https://bg3.wiki/wiki/Immune) to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians.
+You are [Immune](../../core-rules/resistances.md) to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians.
 
 ## Technical details
 
@@ -34,12 +34,12 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 10: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 10: [Monk](../../classes/monk.md)
 
 Used by creatures:
 
-- [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber%27s_Bodyguard), [Orpheus](https://bg3.wiki/wiki/Orpheus), [Phase](https://bg3.wiki/wiki/Phase), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki)
+- [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber's_Bodyguard), [Orpheus](../../creatures/orpheus.md), [Phase](../../creatures/phase.md), [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki)
 
 ## Notes
 
-- **Purity of Body** blocks all conditions in the [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) and [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)) status groups.
+- **Purity of Body** blocks all conditions in the [Poisoned](../../conditions/technical/poisoned-status-group.md) and [Diseased](../../conditions/technical/diseased-status-group.md) status groups.

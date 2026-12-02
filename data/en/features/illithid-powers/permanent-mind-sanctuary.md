@@ -42,4 +42,4 @@ Stats functor context: `OnActionResourcesChanged`, `OnCast`, `OnCreate`
 
 Used by creatures:
 
-- [Full-illithid](https://bg3.wiki/wiki/Full-illithid), [Orpheus](https://bg3.wiki/wiki/Orpheus)
+- [Full-illithid](../../races/full-illithid.md), [Orpheus](../../creatures/orpheus.md)

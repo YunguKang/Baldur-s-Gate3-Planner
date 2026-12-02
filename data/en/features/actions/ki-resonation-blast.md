@@ -27,7 +27,7 @@ properties:
 
 # Ki Resonation: Blast
 
-**Ki Resonation: Blast** is a [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) monk free action that allows to detonate the ki in anyone resonating with the monk. The explosion hits the creature and all creatures other than party members and summoned creatures nearby. Any additional targets hit by the explosion that are also resonating create additional explosions in a chain reaction.
+**Ki Resonation: Blast** is a [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) monk free action that allows to detonate the ki in anyone resonating with the monk. The explosion hits the creature and all creatures other than party members and summoned creatures nearby. Any additional targets hit by the explosion that are also resonating create additional explosions in a chain reaction.
 
 ## Description
 
@@ -37,10 +37,10 @@ The resulting explosion causes any nearby creatures Resonating with you to also 
 
 ## Properties
 
-- **Cost**: [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 3~18**: 3d6 [Force](https://bg3.wiki/wiki/Force) (Per explosion)
+- **Cost**: [Ki Point](../other/ki-point.md)
+- **Damage: 3~18**: 3d6 [Force](../../core-rules/damage-types/force.md) (Per explosion)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 5 m (17 ft) Radius
   - Recharge: Per turn
@@ -65,7 +65,7 @@ Spell flags
 
 Classes:
 
-- Class level 9: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 9: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)
 
 ## Notes
 

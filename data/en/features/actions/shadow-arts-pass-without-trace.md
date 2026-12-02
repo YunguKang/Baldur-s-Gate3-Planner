@@ -24,22 +24,22 @@ properties:
 
 # Shadow Arts: Pass Without Trace
 
-> This article is about the Way of Shadow monk action. For the Abjuration spell, see [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace).
+> This article is about the Way of Shadow monk action. For the Abjuration spell, see [Pass Without Trace](../../spells/level-2/pass-without-trace.md).
 
-**Shadow Arts: Pass Without Trace** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action that grants a stealth bonus to the caster and nearby allies.
+**Shadow Arts: Pass Without Trace** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action that grants a stealth bonus to the caster and nearby allies.
 
 ## Description
 
-Call forth a veil of shadow and silence that gives you and nearby allies a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [checks](https://bg3.wiki/wiki/Ability_Check).
+Call forth a veil of shadow and silence that gives you and nearby allies a +10 bonus to [Stealth](../../core-rules/skills/stealth.md) [checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
 - **Details**
   - Range: Self
   - AoE: 10 m (33 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - [Concentration](../../core-rules/concentration.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -55,16 +55,16 @@ Spell flags
 
 **[Pass Without Trace Aura](https://bg3.wiki/wiki/Pass_Without_Trace_Aura)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- This entity and nearby allies have a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_check).
+- This entity and nearby allies have a +10 bonus to [Stealth](../../core-rules/skills/stealth.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 3: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)
 
 ## Notes
 
-- Contrary to the remaining Way of Shadow actions which emulate a spell, this action lacks a `HasVerbalComponent` flag and can be used while [Silenced](https://bg3.wiki/wiki/Silenced).
+- Contrary to the remaining Way of Shadow actions which emulate a spell, this action lacks a `HasVerbalComponent` flag and can be used while [Silenced](../../conditions/silenced.md).

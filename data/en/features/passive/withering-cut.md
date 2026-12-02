@@ -23,7 +23,7 @@ uids:
 
 ## Description
 
-On a hit with a melee weapon, use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to deal additional [Necrotic](https://bg3.wiki/wiki/Necrotic) damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+On a hit with a melee weapon, use a [Reaction](../../core-rules/resources.md) to deal additional [Necrotic](../../core-rules/damage-types/necrotic.md) damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ UID
 
 Withering Cut (Reaction)
 
-When you hit a creature with melee weapon, you can spend a reaction to deal additional Necrotic damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+When you hit a creature with melee weapon, you can spend a reaction to deal additional Necrotic damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 - Targets: Enemy
 - Ask
@@ -45,9 +45,9 @@ When you hit a creature with melee weapon, you can spend a reaction to deal addi
 
 Granted by the weapons:
 
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
+- [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md)
 
 ## Bugs
 
 - The reaction triggers on attacks that are already killing blows, wasting a reaction point for no additional damage benefit.
-- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour), [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat), and [Diadem of Arcane Synergy](https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy).
+- A hidden technical condition, which is responsible for applying a visual effect to struck targets, triggers the passives from [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md), [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md), and [Diadem of Arcane Synergy](../../equipment/headwear/diadem-of-arcane-synergy.md).

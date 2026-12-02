@@ -17,11 +17,11 @@ uids:
 
 # Favourable Beginnings
 
-**Favourable Beginnings** is a passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This feature applies a character's [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) to the first [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Ability Check](https://bg3.wiki/wiki/Ability_Check) made against a target.
+**Favourable Beginnings** is a passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This feature applies a character's [Proficiency Bonus](../../core-rules/proficiency.md) to the first [Attack Roll](../../core-rules/attacks.md) or [Ability Check](../../core-rules/abilities.md) made against a target.
 
 ## Description
 
-The first [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Ability Check](https://bg3.wiki/wiki/Ability_Check) you make against any target gains a bonus equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+The first [Attack Roll](../../core-rules/attacks.md) or [Ability Check](../../core-rules/abilities.md) you make against any target gains a bonus equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ## Technical details
 
@@ -39,11 +39,11 @@ Stats functor context: `OnAbilityCheck`, `OnAttack`
 
 Used by creatures:
 
-- [Blasphemous Acolyte](https://bg3.wiki/wiki/Blasphemous_Acolyte), [Full-illithid](https://bg3.wiki/wiki/Full-illithid), [Minthara](https://bg3.wiki/wiki/Minthara), [Orpheus](https://bg3.wiki/wiki/Orpheus)
+- [Blasphemous Acolyte](https://bg3.wiki/wiki/Blasphemous_Acolyte), [Full-illithid](../../races/full-illithid.md), [Minthara](../../creatures/minthara.md), [Orpheus](../../creatures/orpheus.md)
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_powers) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen).
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md).
 - Unlocked automatically after becoming a Partial-Illithid
 
 ## Notes
@@ -53,8 +53,8 @@ Other ways to learn:
 ## Bugs
 
 - Contrary to the description, only Deception and Persuasion receive ability check bonuses.
-- Due to a hidden technical condition that is applied to the target, this passive triggers effects such as [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill) from [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat).
+- Due to a hidden technical condition that is applied to the target, this passive triggers effects such as [Coldbrim Chill](../passive/coldbrim-chill.md) from [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md).
 
 ## Brief preview
 
-First [attack roll](https://bg3.wiki/wiki/Attack_roll) or [ability check](https://bg3.wiki/wiki/Ability_check) against any target gains [proficiency](https://bg3.wiki/wiki/Proficiency) bonus.
+First [attack roll](../../core-rules/attacks.md) or [ability check](../../core-rules/abilities.md) against any target gains [proficiency](../../core-rules/proficiency.md) bonus.

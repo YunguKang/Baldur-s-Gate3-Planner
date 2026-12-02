@@ -20,25 +20,25 @@ uids:
 
 # Desert
 
-**Desert** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels.
+**Desert** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels.
 
 ## Description
 
-You can cast [Blur](https://bg3.wiki/wiki/Blur) and [Silence](https://bg3.wiki/wiki/Silence).
+You can cast [Blur](../../spells/level-2/blur.md) and [Silence](../../spells/level-2/silence.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy) and [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern).
+You can cast [Protection from Energy](../../spells/level-3/protection-from-energy.md) and [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md).
 
 ### Level 7
 
-You can cast [Blight](https://bg3.wiki/wiki/Blight) and [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire).
+You can cast [Blight](../../spells/level-4/blight.md) and [Wall of Fire](../../spells/level-4/wall-of-fire.md).
 
 ### Level 9
 
-You can cast [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone) and [Insect Plague](https://bg3.wiki/wiki/Insect_Plague).
+You can cast [Wall of Stone](../../spells/level-5/wall-of-stone.md) and [Insect Plague](../../spells/level-5/insect-plague.md).
 
 ## Technical details
 
@@ -56,17 +56,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Blur](https://bg3.wiki/wiki/Blur)
-- [Silence](https://bg3.wiki/wiki/Silence)
-- [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy)
-- [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern)
-- [Blight](https://bg3.wiki/wiki/Blight)
-- [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
-- [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
-- [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
+- [Blur](../../spells/level-2/blur.md)
+- [Silence](../../spells/level-2/silence.md)
+- [Protection from Energy](../../spells/level-3/protection-from-energy.md)
+- [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md)
+- [Blight](../../spells/level-4/blight.md)
+- [Wall of Fire](../../spells/level-4/wall-of-fire.md)
+- [Wall of Stone](../../spells/level-5/wall-of-stone.md)
+- [Insect Plague](../../spells/level-5/insect-plague.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

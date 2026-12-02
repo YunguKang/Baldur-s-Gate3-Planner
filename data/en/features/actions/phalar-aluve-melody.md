@@ -21,17 +21,17 @@ properties:
 
 # Phalar Aluve: Melody
 
-**Phalar Aluve: Melody** is a class action granted by [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve). You can choose to make the sword Sing or Shriek for 5 turns after which you must [Short Rest](https://bg3.wiki/wiki/Short_Rest) to use this ability again.
+**Phalar Aluve: Melody** is a class action granted by [Phalar Aluve](../../equipment/weapons/phalar-aluve.md). You can choose to make the sword Sing or Shriek for 5 turns after which you must [Short Rest](../../core-rules/resting.md) to use this ability again.
 
 ## Description
 
-The sword hums in anticipation, ready to [Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing) or [Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek) (see bugs on their respective pages).
+The sword hums in anticipation, ready to [Sing](phalar-aluve-sing.md) or [Shriek](phalar-aluve-shriek.md) (see bugs on their respective pages).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 5 turns
 
 ## Technical details
@@ -46,11 +46,11 @@ Spell flags
 
 ## Variants
 
-- [Phalar Aluve: Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing)
-- [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek)
+- [Phalar Aluve: Sing](phalar-aluve-sing.md)
+- [Phalar Aluve: Shriek](phalar-aluve-shriek.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve)
+- [Phalar Aluve](../../equipment/weapons/phalar-aluve.md)

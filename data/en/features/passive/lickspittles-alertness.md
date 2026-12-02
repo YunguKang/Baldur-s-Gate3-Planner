@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-At the start of combat, the wearer gains [Momentum](https://bg3.wiki/wiki/Momentum) equal to their [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+At the start of combat, the wearer gains [Momentum](../../conditions/momentum.md) equal to their [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ## Technical details
 
@@ -30,19 +30,19 @@ UID
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
-Duration: [Charisma](https://bg3.wiki/wiki/Charisma) Modifier turns
+Duration: [Charisma](../../core-rules/abilities/charisma.md) Modifier turns
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Gibus of the Worshipful Servant](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant)
+- [Gibus of the Worshipful Servant](../../equipment/headwear/gibus-of-the-worshipful-servant.md)
 
 ## Notes
 

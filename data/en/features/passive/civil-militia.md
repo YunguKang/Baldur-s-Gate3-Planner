@@ -22,12 +22,12 @@ uids:
 
 You have [weapon proficiency](../../core-rules/proficiency.md) with:
 
-- [Spears](https://bg3.wiki/wiki/Spears)
-- [Pikes](https://bg3.wiki/wiki/Pikes)
-- [Halberds](https://bg3.wiki/wiki/Halberds)
-- [Glaives](https://bg3.wiki/wiki/Glaives)
-- [Light Armour](https://bg3.wiki/wiki/Light_Armour)
-- [Shields](https://bg3.wiki/wiki/Shields)
+- [Spears](../../equipment/other/spears.md)
+- [Pikes](../../equipment/other/pikes.md)
+- [Halberds](../../equipment/other/halberds.md)
+- [Glaives](../../equipment/other/glaives.md)
+- [Light Armour](../../equipment/armour/armour.md)
+- [Shields](../../equipment/other/shields-equipment.md)
 
 ## Technical details
 
@@ -41,14 +41,14 @@ Property flags: ForceShowInCC, Highlighted
 
 Races:
 
-- Character level 1: [Human](../../races/human.md) and [Half-Elf](https://bg3.wiki/wiki/Half-Elf)
+- Character level 1: [Human](../../races/human.md) and [Half-Elf](../../races/half-elf.md)
 
 ([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Used by creatures:
 
-- [Jacelyn](https://bg3.wiki/wiki/Jacelyn), [Maddala Deadeye](https://bg3.wiki/wiki/Maddala_Deadeye), [Shadowheart](https://bg3.wiki/wiki/Shadowheart), [Varanna Sunblossom](https://bg3.wiki/wiki/Varanna_Sunblossom), [Wyll](https://bg3.wiki/wiki/Wyll)
+- [Jacelyn](../../creatures/jacelyn.md), [Maddala Deadeye](../../creatures/maddala-deadeye.md), [Shadowheart](../../creatures/shadowheart.md), [Varanna Sunblossom](../../creatures/varanna-sunblossom.md), [Wyll](../../creatures/wyll.md)
 
 ## Brief preview
 
-Has [proficiency](../../core-rules/proficiency.md) with [spears](https://bg3.wiki/wiki/Spears), [pikes](https://bg3.wiki/wiki/Pikes), [halberds](https://bg3.wiki/wiki/Halberds), [glaives](https://bg3.wiki/wiki/Glaives), [light armour](https://bg3.wiki/wiki/Light_armour), and [shields](https://bg3.wiki/wiki/Shields).
+Has [proficiency](../../core-rules/proficiency.md) with [spears](../../equipment/other/spears.md), [pikes](../../equipment/other/pikes.md), [halberds](../../equipment/other/halberds.md), [glaives](../../equipment/other/glaives.md), [light armour](../../equipment/armour/armour.md), and [shields](../../equipment/other/shields-equipment.md).

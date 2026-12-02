@@ -21,21 +21,21 @@ properties:
 
 # Charger: Shove
 
-> See also: [Charger: Weapon Attack](https://bg3.wiki/wiki/Charger:_Weapon_Attack)
+> See also: [Charger: Weapon Attack](charger-weapon-attack.md)
 
 **Charger: Shove** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by the [Charger](https://bg3.wiki/wiki/Charger) feat. The attacker charges forward in a straight line and shoves the first enemy in their path.
 
 ## Description
 
-Charge forward and [Shove](https://bg3.wiki/wiki/Shove) the first enemy in your way. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+Charge forward and [Shove](shove.md) the first enemy in your way. Your chances depend on your [Athletics](../../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../../core-rules/abilities/strength.md) and the target's weight.
 
 Doesn't provoke Opportunity Attacks.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Action](../../core-rules/resources.md) + [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## Technical details
@@ -54,6 +54,6 @@ Granted by feats: [Charger](https://bg3.wiki/wiki/Charger)
 
 ## Notes
 
-- The target gets Shoved, depending on the result of a [contest](https://bg3.wiki/wiki/Contest) using the attacker's [Athletics](https://bg3.wiki/wiki/Athletics) and the target's passive [Acrobatics](https://bg3.wiki/wiki/Acrobatics) or Athletics (whichever is higher).
-- Unlike an ordinary [Shove](https://bg3.wiki/wiki/Shove), this action does not show the potential trajectory of the target.
+- The target gets Shoved, depending on the result of a [contest](../../core-rules/dice-rolls.md) using the attacker's [Athletics](../../core-rules/skills/athletics.md) and the target's passive [Acrobatics](../../core-rules/skills/acrobatics.md) or Athletics (whichever is higher).
+- Unlike an ordinary [Shove](shove.md), this action does not show the potential trajectory of the target.
 - Cannot be used while immobile.

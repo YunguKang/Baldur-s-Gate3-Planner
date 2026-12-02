@@ -18,11 +18,11 @@ uids:
 
 > Not to be confused with [One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows)
 
-**One with Shadows** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows you to vanish into the darkness and become [Invisible](https://bg3.wiki/wiki/One_with_the_Shadows).
+**One with Shadows** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to vanish into the darkness and become [Invisible](https://bg3.wiki/wiki/One_with_the_Shadows).
 
 ## Description
 
-You learn how to cast [One with Shadows](https://bg3.wiki/wiki/One_with_Shadows_(class_action)).
+You learn how to cast [One with Shadows](../actions/one-with-shadows-class-action.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [One with Shadows (class action)](https://bg3.wiki/wiki/One_with_Shadows_(class_action))
+- [One with Shadows (class action)](../actions/one-with-shadows-class-action.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)

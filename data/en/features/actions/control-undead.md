@@ -23,19 +23,19 @@ properties:
 
 # Control Undead
 
-**Control Undead** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to those that have chosen the path of the [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) paladin. This ability allows these paladins to gain control over the undead.
+**Control Undead** is a [Channel Oath](../other/channel-oath-charge.md) action available to those that have chosen the path of the [Oathbreaker](../../classes/subclasses/oathbreaker.md) paladin. This ability allows these paladins to gain control over the undead.
 
 ## Description
 
-Use the power of your Oath to gain control over an [undead](https://bg3.wiki/wiki/Undead) creature. The undead will follow you around and attack your enemies.
+Use the power of your Oath to gain control over an [undead](../../races/undead.md) creature. The undead will follow you around and attack your enemies.
 
 The target's level must be lower than yours.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 6 m (20 ft)
 
 ## Technical details
@@ -48,17 +48,17 @@ UID
 
 **[Controlled](https://bg3.wiki/wiki/Controlled)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- This [undead](https://bg3.wiki/wiki/Undead) is under the control of a [Paladin](https://bg3.wiki/wiki/Paladin). It will follow the Paladin and attack their enemies.
+- This [undead](../../races/undead.md) is under the control of a [Paladin](../../classes/paladin.md). It will follow the Paladin and attack their enemies.
 
 ## Condition: Controlling Undead
 
 **[Controlling Undead](https://bg3.wiki/wiki/Controlling_Undead)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - This paladin has control over an undead creature. The creature will follow them and attack their enemies.
 
@@ -66,12 +66,12 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 3: [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker)
+- Class level 3: [Oathbreaker](../../classes/subclasses/oathbreaker.md)
 
 ## Notes
 
 - Despite the name, Control Undead does not allow a character to control the targeted creature. It causes the creature to become an allied NPC that simply attacks the nearest enemy of the caster or follows the caster around if there are no enemies nearby.
-- Control of the target is lost if the paladin is [Downed](https://bg3.wiki/wiki/Downed) and does not come back if the paladin recovers.
-- This can be used on several undead creatures – including some bosses – so long as they are "alive", [undead](https://bg3.wiki/wiki/Undead), a lower level than the caster, and don't have the [Immune to Control Undead](https://bg3.wiki/wiki/Immune_to_Control_Undead) passive.
+- Control of the target is lost if the paladin is [Downed](../../conditions/downed.md) and does not come back if the paladin recovers.
+- This can be used on several undead creatures – including some bosses – so long as they are "alive", [undead](../../races/undead.md), a lower level than the caster, and don't have the [Immune to Control Undead](https://bg3.wiki/wiki/Immune_to_Control_Undead) passive.
 - NPCs that die due to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) will revive a turn or two later as a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), gaining the undead type and making them susceptible to Control Undead. This, interestingly, can be exploited to capture certain NPCs as a "pet" of sorts until the next long rest.
-  - Any Shadow-Cursed Undead NPC under the effect of Control Undead can be pickpocketed without turning hostile until a success. This means that any Act One or Act Two [vendor](https://bg3.wiki/wiki/Vendor) can be killed and then carried or pushed to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and then pickpocketed of all their equipment for free.
+  - Any Shadow-Cursed Undead NPC under the effect of Control Undead can be pickpocketed without turning hostile until a success. This means that any Act One or Act Two [vendor](https://bg3.wiki/wiki/Vendor) can be killed and then carried or pushed to the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) and then pickpocketed of all their equipment for free.

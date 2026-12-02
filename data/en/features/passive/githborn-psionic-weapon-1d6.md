@@ -16,13 +16,13 @@ uids:
 
 # Githborn Psionic Weapon (1d6)
 
-> See [Githborn Psionic Weapon](https://bg3.wiki/wiki/Githborn_Psionic_Weapon) for the 1d4 version.
+> See [Githborn Psionic Weapon](githborn-psionic-weapon.md) for the 1d4 version.
 
-**Githborn Psionic Weapon** is a passive feature granted by certain Githyanki weapons when wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki).
+**Githborn Psionic Weapon** is a passive feature granted by certain Githyanki weapons when wielded by a [githyanki](../../races/githyanki.md).
 
 ## Description
 
-When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+When wielded by a [githyanki](../../races/githyanki.md) this weapon deals an additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -36,8 +36,8 @@ Boost context: `OnCreate`
 
 Granted by the weapons:
 
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane)
+- [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md)
 
 Used by creatures:
 
-- [Voss](https://bg3.wiki/wiki/Voss)
+- [Voss](../../creatures/voss.md)

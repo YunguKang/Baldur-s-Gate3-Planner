@@ -27,7 +27,7 @@ properties:
 
 # Displace (Displacer Beast)
 
-**Displace** is a class action available to [displacer beasts](https://bg3.wiki/wiki/Displacer_beast) which allows them to teleport up to 18 m (60 ft) along with their prey who suffer [Psychic](https://bg3.wiki/wiki/Psychic) damage. An [illusory copy](https://bg3.wiki/wiki/Displacer_Beast_(illusion)) of the displacer beast is left behind which lasts for 3 turns.
+**Displace** is a class action available to [displacer beasts](../../races/displacer-beast.md) which allows them to teleport up to 18 m (60 ft) along with their prey who suffer [Psychic](../../core-rules/damage-types/psychic.md) damage. An [illusory copy](https://bg3.wiki/wiki/Displacer_Beast_(illusion)) of the displacer beast is left behind which lasts for 3 turns.
 
 ## Description
 
@@ -35,10 +35,10 @@ Teleport yourself and a target to a nearby location, shredding the target's mind
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~16**: 2d8 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13) (On Save: Target takes half damage but is still teleported.)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) (On Save: Target takes half damage but is still teleported.)
   - Range: 3 m (10 ft)
   - AoE: 18 m (60 ft) Radius
 
@@ -50,7 +50,7 @@ UID
 
 ## Creature: Displacer beast (illusion)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 3 turns | 3 turns | 3 turns |
 | Hit Points | Hit Points | Hit Points | 85 | 85 | 85 |
@@ -65,7 +65,7 @@ Used by creatures: [Displacer Beast (creature)](https://bg3.wiki/wiki/Displacer_
 
 Other ways to learn:
 
-- Granted by the [illithid power](https://bg3.wiki/wiki/Illithid_power) [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape).
+- Granted by the [illithid power](../illithid-powers/illithid-powers.md) [Displacer Beast Shape](../illithid-powers/displacer-beast-shape.md).
 
 ## Notes
 

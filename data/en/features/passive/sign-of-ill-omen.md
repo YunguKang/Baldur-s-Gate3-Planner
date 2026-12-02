@@ -16,11 +16,11 @@ uids:
 
 # Sign of Ill Omen
 
-**Sign of Ill Omen** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You learn how to cast **Bestow Curse**.
+**Sign of Ill Omen** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You learn how to cast **Bestow Curse**.
 
 ## Description
 
-You can cast [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) with a Warlock [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Bestow Curse](../../spells/level-3/bestow-curse.md) with a Warlock [Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,10 +30,10 @@ UID
 
 ## Grants:
 
-- [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)
+- [Bestow Curse](../../spells/level-3/bestow-curse.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 5: [Warlock](../../classes/warlock.md)

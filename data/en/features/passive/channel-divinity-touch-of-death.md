@@ -20,15 +20,15 @@ properties:
 
 # Channel Divinity: Touch of Death
 
-**Channel Divinity: Touch of Death** is a [Death Domain](https://bg3.wiki/wiki/Death_Domain) Cleric passive feature that allows the user to deal extra [Necrotic](https://bg3.wiki/wiki/Necrotic) damage with your melee attack.
+**Channel Divinity: Touch of Death** is a [Death Domain](../../classes/subclasses/death-domain.md) Cleric passive feature that allows the user to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage with your melee attack.
 
 ## Description
 
-When hitting a creature with a melee attack, [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) can be used to deal extra 5 + 2 × (Cleric level) [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+When hitting a creature with a melee attack, [Channel Divinity Charge](../other/channel-divinity-charge.md) can be used to deal extra 5 + 2 × (Cleric level) [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Properties
 
-- **Details**: Cost: [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge)
+- **Details**: Cost: [Channel Divinity Charge](../other/channel-divinity-charge.md)
 
 ## Technical details
 
@@ -44,7 +44,7 @@ Stats functor context: `OnCastResolved`
 
 [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death) (Channel Divinity Charge)
 
-When hitting a creature with a melee attack, [Channel Divinity Charges](https://bg3.wiki/wiki/Channel_Divinity_Charge) can be used to deal extra [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+When hitting a creature with a melee attack, [Channel Divinity Charges](../other/channel-divinity-charge.md) can be used to deal extra [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 - Ask
 - UID `Interrupt_ChannelDivinity_TouchOfDeath`
@@ -53,4 +53,4 @@ When hitting a creature with a melee attack, [Channel Divinity Charges](https://
 
 Classes:
 
-- Class level 2: [Death Domain](https://bg3.wiki/wiki/Death_Domain)
+- Class level 2: [Death Domain](../../classes/subclasses/death-domain.md)

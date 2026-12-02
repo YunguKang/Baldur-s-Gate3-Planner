@@ -51,24 +51,24 @@ Spell flags
 - Jumping can cause falling damage from heights of greater than 4 m (13 ft). Refer to [Falling damage](../../core-rules/falling-damage.md) for details of how this damage is determined.
 - Jumping from a height of around 8 m (27 ft) or higher will cause you to fall [Prone](../../conditions/prone.md) upon landing.
 - The [Encumbered](../../conditions/encumbered.md) condition halves jump range, and [Heavily Encumbered](../../conditions/heavily-encumbered.md) inhibits it entirely
-- [Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind) removes the [Bonus Action](../../core-rules/resources.md) cost completely
+- [Step of the Wind](../../conditions/step-of-the-wind.md) removes the [Bonus Action](../../core-rules/resources.md) cost completely
 
 ## Ways to increase
 
 - Features & Abilities:
   - [Strength](../../core-rules/abilities/strength.md) – Increases Jump distance by 1 m (3 ft) per 2 points above 10
-  - [Advanced Unarmoured Movement](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement) – Increases Jump distance by 6 m (20 ft)
-  - [Athlete: Standing Up](https://bg3.wiki/wiki/Athlete:_Standing_Up) – Increases Jump distance by 50%
-  - [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart) – Increases Jump distance by 4.5 m (15 ft)
-  - [Remarkable Athlete: Jump](https://bg3.wiki/wiki/Remarkable_Athlete:_Jump) – Increases Jump distance by 3 m (10 ft)
+  - [Advanced Unarmoured Movement](../passive/advanced-unarmoured-movement.md) – Increases Jump distance by 6 m (20 ft)
+  - [Athlete: Standing Up](../passive/athlete-standing-up.md) – Increases Jump distance by 50%
+  - [Rage: Tiger Heart](rage-tiger-heart.md) – Increases Jump distance by 4.5 m (15 ft)
+  - [Remarkable Athlete: Jump](../passive/remarkable-athlete-jump.md) – Increases Jump distance by 3 m (10 ft)
 - Spells:
-  - [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) – Triples Jump distance for Duration: 10 turns
-  - [Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) – Triples Jump distance for Duration: 10 turns
+  - [Enhance Leap](../../spells/level-1/enhance-leap.md) – Triples Jump distance for Duration: 10 turns
+  - [Githyanki Psionics: Jump](../../spells/level-1/githyanki-psionics-jump.md) – Triples Jump distance for Duration: 10 turns
 - Items:
-  - [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots) – Increases Jump distance by 1.5 m (5 ft)
-  - [Corvid Token](https://bg3.wiki/wiki/Corvid_Token) – Increases Jump distance by 1.5 m (5 ft)
-  - [Monster Slayer Glaive](https://bg3.wiki/wiki/Monster_Slayer_Glaive) – Increases Jump distance by 1.5 m (5 ft)
-  - [Nyrulna](https://bg3.wiki/wiki/Nyrulna) – Increases Jump distance by 3 m (10 ft)
-  - [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting) – Triples Jump distance for Duration: 10 turns
-  - [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes) – Increases Jump distance by 1.5 m (5 ft)
-  - [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth) – Increases Jump distance by 1.5 m (5 ft)
+  - [Bonespike Boots](../../equipment/footwear/bonespike-boots.md) – Increases Jump distance by 1.5 m (5 ft)
+  - [Corvid Token](../../equipment/amulets/corvid-token.md) – Increases Jump distance by 1.5 m (5 ft)
+  - [Monster Slayer Glaive](../../equipment/weapons/monster-slayer-glaive.md) – Increases Jump distance by 1.5 m (5 ft)
+  - [Nyrulna](../../equipment/weapons/nyrulna.md) – Increases Jump distance by 3 m (10 ft)
+  - [Potion of Glorious Vaulting](../../items/consumables/potion-of-glorious-vaulting.md) – Triples Jump distance for Duration: 10 turns
+  - [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md) – Increases Jump distance by 1.5 m (5 ft)
+  - [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md) – Increases Jump distance by 1.5 m (5 ft)

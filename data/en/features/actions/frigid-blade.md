@@ -34,24 +34,24 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Frigid Blade** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Allandra's Whelm](https://bg3.wiki/wiki/Allandra%27s_Whelm).
+**Frigid Blade** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Allandra's Whelm](../../equipment/weapons/allandras-whelm.md).
 
 ## Description
 
-You add your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) as [Cold](https://bg3.wiki/wiki/Cold) Damage.
+You add your [Proficiency Bonus](../../core-rules/proficiency.md) as [Cold](../../core-rules/damage-types/cold.md) Damage.
 
-When the attack hits, apply [Frostbitten](https://bg3.wiki/wiki/Frostbitten). The creature takes 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage when making a weapon attack.
+When the attack hits, apply [Frostbitten](../../conditions/frostbitten.md). The creature takes 1d4 [Cold](../../core-rules/damage-types/cold.md) damage when making a weapon attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -65,20 +65,20 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Frostbitten
 
-**[Frostbitten](https://bg3.wiki/wiki/Frostbitten)**
+**[Frostbitten](../../conditions/frostbitten.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Affected entity takes 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage when attacking with a weapon.
+- Affected entity takes 1d4 [Cold](../../core-rules/damage-types/cold.md) damage when attacking with a weapon.
 
 ## How to learn
 
 Granted by items:
 
-- [Allandra's Whelm](https://bg3.wiki/wiki/Allandra%27s_Whelm)
+- [Allandra's Whelm](../../equipment/weapons/allandras-whelm.md)
 
 ## Bugs
 
-- The spell applies [Frostbitten](https://bg3.wiki/wiki/Frostbitten), but the tooltip appears to invoke [Frostbite](https://bg3.wiki/wiki/Frostbite).
+- The spell applies [Frostbitten](../../conditions/frostbitten.md), but the tooltip appears to invoke [Frostbite](https://bg3.wiki/wiki/Frostbite).

@@ -15,11 +15,11 @@ uids:
 
 # Forbidden Knowledge
 
-**Forbidden Knowledge** is a permanent passive feature granted by the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay) that increases a character's Wisdom Saving Throws and Ability checks by +1.
+**Forbidden Knowledge** is a permanent passive feature granted by the [Necromancy of Thay](../../items/books/necromancy-of-thay.md) that increases a character's Wisdom Saving Throws and Ability checks by +1.
 
 ## Description
 
-From partially deciphering the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay), you gain a **+1** bonus to [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+From partially deciphering the [Necromancy of Thay](../../items/books/necromancy-of-thay.md), you gain a **+1** bonus to [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -33,4 +33,4 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- Granted by turning three pages while reading the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay). This feature is always granted regardless of success or failure on the [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) while reading.
+- Granted by turning three pages while reading the [Necromancy of Thay](../../items/books/necromancy-of-thay.md). This feature is always granted regardless of success or failure on the [Saving Throws](../../core-rules/saving-throws.md) while reading.

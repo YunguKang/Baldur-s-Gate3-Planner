@@ -17,11 +17,11 @@ uids:
 
 # Sculpt Spells
 
-**Sculpt Spells** is an [Evocation School](https://bg3.wiki/wiki/Evocation_School) passive feature prevents your allies from taking damage from some of your spells.
+**Sculpt Spells** is an [Evocation School](../../classes/subclasses/evocation-school.md) passive feature prevents your allies from taking damage from some of your spells.
 
 ## Description
 
-Create pockets of safety within your [Evocation spells](https://bg3.wiki/wiki/Evocation). Allies automatically succeed their [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against these spells and take no damage from them.
+Create pockets of safety within your [Evocation spells](../../lists/evocation.md). Allies automatically succeed their [Saving Throws](../../core-rules/saving-throws.md) against these spells and take no damage from them.
 
 ## Technical details
 
@@ -35,20 +35,20 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 2: [Evocation School](https://bg3.wiki/wiki/Evocation_School)
+- Class level 2: [Evocation School](../../classes/subclasses/evocation-school.md)
 
 Used by creatures:
 
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher), [Charming Latham](https://bg3.wiki/wiki/Charming_Latham), [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Kansif](https://bg3.wiki/wiki/Kansif), [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter), [Lorroakan](https://bg3.wiki/wiki/Lorroakan), [Radija](https://bg3.wiki/wiki/Radija), [Rolan](https://bg3.wiki/wiki/Rolan), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), [Susdera](https://bg3.wiki/wiki/Susdera), [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee)
+- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher), [Charming Latham](https://bg3.wiki/wiki/Charming_Latham), [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas), [Kansif](https://bg3.wiki/wiki/Kansif), [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter), [Lorroakan](../../creatures/lorroakan.md), [Radija](https://bg3.wiki/wiki/Radija), [Rolan](../../creatures/rolan.md), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), [Susdera](https://bg3.wiki/wiki/Susdera), [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee)
 
 ## Notes
 
-- For AoE Evocation spells (e.g. Fireball), allies aren't targetable anymore, so there's no saving throw to trigger effects like Robe of the Weave's [Weave Eater](https://bg3.wiki/wiki/Weave_Eater).
+- For AoE Evocation spells (e.g. Fireball), allies aren't targetable anymore, so there's no saving throw to trigger effects like Robe of the Weave's [Weave Eater](weave-eater.md).
 - This has no effect on single-target Evocation spells.
 
 ## Bugs
 
-- Despite being an AoE Evocation spell, this ability doesn't work with [Moonbeam](https://bg3.wiki/wiki/Moonbeam).
+- Despite being an AoE Evocation spell, this ability doesn't work with [Moonbeam](../../spells/level-2/moonbeam.md).
 
 ## Brief preview
 

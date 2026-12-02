@@ -22,15 +22,15 @@ properties:
 
 # Countercharm
 
-**Countercharm** is a class action available to [bards](https://bg3.wiki/wiki/Bard) at level 6. This ability allows bards to embolden their allies against charming and frightening effects.
+**Countercharm** is a class action available to [bards](../../classes/bard.md) at level 6. This ability allows bards to embolden their allies against charming and frightening effects.
 
 ## Description
 
-You and any allies within 9 m (30 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened).
+You and any allies within 9 m (30 ft) have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
   - AoE: 9 m (30 ft) Radius
@@ -47,7 +47,7 @@ DontAbortPerforming, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompo
 
 ## Creature: Countercharm (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **20** (+5) |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **20** (+5) |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 3 turns | 3 turns | 3 turns |
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
@@ -61,13 +61,13 @@ DontAbortPerforming, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompo
 
 Duration: 3 turns
 
-- You and allies within 9 m (30 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) and [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- You and allies within 9 m (30 ft) have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Charmed](../../conditions/technical/charmed-status-group.md) and [Frightened](../../conditions/technical/frightened-status-group.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Bard](https://bg3.wiki/wiki/Bard)
+- Class level 6: [Bard](../../classes/bard.md)
 
 ## Notes
 

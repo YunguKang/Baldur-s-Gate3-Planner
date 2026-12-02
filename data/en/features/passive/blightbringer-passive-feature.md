@@ -16,13 +16,13 @@ uids:
 
 # Blightbringer (passive feature)
 
-> For the shortbow, see [Blightbringer](https://bg3.wiki/wiki/Blightbringer).
+> For the shortbow, see [Blightbringer](../../equipment/weapons/blightbringer.md).
 
 **Blightbringer** is a passive feature that deals extra damage against gnomes or dwarves.
 
 ## Description
 
-Attacking [Gnomes](https://bg3.wiki/wiki/Gnome) or [Dwarves](https://bg3.wiki/wiki/Dwarf) with this weapon receives a 1d4 bonus to Attack and Damage rolls.
+Attacking [Gnomes](../../races/gnome.md) or [Dwarves](../../races/dwarf.md) with this weapon receives a 1d4 bonus to Attack and Damage rolls.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 Granted by the weapons:
 
-- [Blightbringer](https://bg3.wiki/wiki/Blightbringer)
+- [Blightbringer](../../equipment/weapons/blightbringer.md)

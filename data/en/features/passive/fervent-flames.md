@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Whenever you take [Fire](https://bg3.wiki/wiki/Fire) damage dealt by another creature, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat).
+Whenever you take [Fire](../../core-rules/damage-types/fire.md) damage dealt by another creature, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ## Properties
 
@@ -43,23 +43,23 @@ Stats functor context: `OnDamaged`
 
 ## Condition: Heat
 
-**[Heat](https://bg3.wiki/wiki/Heat)**
+**[Heat](../../conditions/heat.md)**
 
 Duration: 2 turns
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
-- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Fireheart](https://bg3.wiki/wiki/Fireheart)
+- [Fireheart](../../equipment/amulets/fireheart.md)
 
 ## Notes
 
-- Damage from [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) will activate Fervant Flames for every damage source separately.
+- Damage from [Warding Bond](../../spells/level-2/warding-bond.md) will activate Fervant Flames for every damage source separately.
 
 ## Bugs
 

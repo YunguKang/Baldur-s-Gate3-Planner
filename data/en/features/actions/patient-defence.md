@@ -26,11 +26,11 @@ properties:
 
 ## Description
 
-[Attack Rolls](../../core-rules/attacks.md) against you have [Disadvantage](../../core-rules/advantage.md), and you have [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+[Attack Rolls](../../core-rules/attacks.md) against you have [Disadvantage](../../core-rules/advantage.md), and you have [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
 - **Details**
   - Range: Self
   - Duration: 1 turn
@@ -47,12 +47,12 @@ Spell flags
 
 ## Condition: Patient Defence
 
-**[Patient Defence](https://bg3.wiki/wiki/Patient_Defence_(condition))**
+**[Patient Defence](../../conditions/patient-defence-condition.md)**
 
 Duration: 1 turn
 
 - [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Disadvantage](../../core-rules/advantage.md).
-- The entity has [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The entity has [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
@@ -62,5 +62,5 @@ Classes:
 
 ## Related items
 
-- [Armour of Uninhibited Kushigo](https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo) - Gain [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter) while under the effect of Patient Defence
-- [Garb of the Land and Sky](https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky) - Gain [Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition)) while under the effect of Patient Defence
+- [Armour of Uninhibited Kushigo](../../equipment/armour/armour-of-uninhibited-kushigo.md) - Gain [Kushigo Counter](../passive/kushigo-counter.md) while under the effect of Patient Defence
+- [Garb of the Land and Sky](../../equipment/armour/garb-of-the-land-and-sky.md) - Gain [Blade Ward](../../conditions/blade-ward-condition.md) while under the effect of Patient Defence

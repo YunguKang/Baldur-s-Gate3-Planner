@@ -20,13 +20,13 @@ properties:
 
 # Manifestation of Mind
 
-**Manifestation of Mind** is a togglable passive feature unique to [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) Monks at Level 6, that adds extra [Psychic](https://bg3.wiki/wiki/Psychic) damage based on your [Wisdom](https://bg3.wiki/wiki/Wisdom) Modifier to unarmed attacks.
+**Manifestation of Mind** is a togglable passive feature unique to [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) Monks at Level 6, that adds extra [Psychic](../../core-rules/damage-types/psychic.md) damage based on your [Wisdom](../../core-rules/abilities/wisdom.md) Modifier to unarmed attacks.
 
 ## Description
 
-Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
-Can't be used at the same time as [Manifestation of Body](https://bg3.wiki/wiki/Manifestation_of_Body) or [Manifestation of Soul](https://bg3.wiki/wiki/Manifestation_of_Soul).
+Can't be used at the same time as [Manifestation of Body](manifestation-of-body.md) or [Manifestation of Soul](manifestation-of-soul.md).
 
 ## Properties
 
@@ -46,4 +46,4 @@ Property flags: Highlighted, IsToggled, ToggledDefaultAddToHotbar
 
 Classes:
 
-- Class level 6: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 6: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)

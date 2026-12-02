@@ -19,11 +19,11 @@ properties:
 
 # The Scourge Mistress' Bane
 
-**The Scourge Mistress' Bane** is a passive feature that can apply [Bane](https://bg3.wiki/wiki/Bane_(condition)) but will hurt the wielder if they are too healthy.
+**The Scourge Mistress' Bane** is a passive feature that can apply [Bane](../../conditions/bane-condition.md) but will hurt the wielder if they are too healthy.
 
 ## Description
 
-Chance to inflict upon the target a 1d4 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). If the attacker still has 50% or more [hit points](https://bg3.wiki/wiki/Hit_Points), they take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) themselves.
+Chance to inflict upon the target a 1d4 penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md). If the attacker still has 50% or more [hit points](../../core-rules/hit-points.md), they take 1d6 [Piercing](../../core-rules/damage-types/piercing.md) themselves.
 
 A Baned creature receives a 1d4 penalty to Attack Rolls and Saving Throws.
 
@@ -45,31 +45,31 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bane
 
-**[Bane](https://bg3.wiki/wiki/Bane_(condition))**
+**[Bane](../../conditions/bane-condition.md)**
 
 Duration: 2 turns
 
-- Has a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Ritual Axe](https://bg3.wiki/wiki/Ritual_Axe)
+- [Ritual Axe](../../equipment/weapons/ritual-axe.md)
 
 ## Notes
 
-- The [Bane](https://bg3.wiki/wiki/Bane_(condition)) condition applied by this weapon is the same as the [Bane](https://bg3.wiki/wiki/Bane_(spell)) spell and does not stack.
+- The [Bane](../../conditions/bane-condition.md) condition applied by this weapon is the same as the [Bane](../../spells/level-1/bane-spell.md) spell and does not stack.
 - Because of the bug listed below, the Battle Master Fighter's [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) applies this debuff to every target within the cone's area of effect, hit or miss.
 - Many situations increase the self-damage dealt by this passive feature:
-  - The [Savage Attacker](https://bg3.wiki/wiki/Savage_Attacker) feat results in secondary damage being re-rolled higher.
+  - The [Savage Attacker](savage-attacker.md) feat results in secondary damage being re-rolled higher.
   - A critical hit with this axe doubles the self-damage.
-  - Some damage riders such as [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges), radiant damage from the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring) and [Psionic Overload](https://bg3.wiki/wiki/Psionic_Overload) increase the self-damage.
+  - Some damage riders such as [Lightning Charges](../../conditions/lightning-charges.md), radiant damage from the [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md) and [Psionic Overload](../illithid-powers/psionic-overload.md) increase the self-damage.
 - Effects which reduce incoming piercing damage reduce the self-inflicted damage.
-  - However, as the self-damage is classified as magical, [Heavy Armour Master](https://bg3.wiki/wiki/Heavy_Armour_Master) damage reduction does not apply.
+  - However, as the self-damage is classified as magical, [Heavy Armour Master](heavy-armour-master.md) damage reduction does not apply.
 - If at 50% health or higher, the wielder suffers self-damage even if the target dies from the axe blow.
 
 ## Bugs
 
-- While the item description says 'chance,' [Bane](https://bg3.wiki/wiki/Bane_(spell)) is always inflicted on a hit.
+- While the item description says 'chance,' [Bane](../../spells/level-1/bane-spell.md) is always inflicted on a hit.
 - If the wielder of this axe is at 50% health or higher and they use [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage) to knock out an enemy with it, they will also be knocked out, even if at full HP.

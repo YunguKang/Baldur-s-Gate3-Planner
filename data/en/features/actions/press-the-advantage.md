@@ -27,18 +27,18 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Press the Advantage** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Combination Axe](https://bg3.wiki/wiki/Combination_Axe).
+**Press the Advantage** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Combination Axe](../../equipment/weapons/combination-axe.md).
 
 ## Description
 
-After scoring a [critical hit](https://bg3.wiki/wiki/Critical_hit), use your [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to make an additional attack.
+After scoring a [critical hit](../../core-rules/critical-hit.md), use your [Bonus Action](../../core-rules/resources.md) to make an additional attack.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -59,7 +59,7 @@ Granted by conditions:
 
 Granted by items:
 
-- [Combination Axe](https://bg3.wiki/wiki/Combination_Axe)
+- [Combination Axe](../../equipment/weapons/combination-axe.md)
 
 ## Notes
 

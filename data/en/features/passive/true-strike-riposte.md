@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-When a creature misses you with a melee attack, you may retaliate and gain [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)).
+When a creature misses you with a melee attack, you may retaliate and gain [True Strike](../../conditions/true-strike-condition.md).
 
 ## Technical details
 
@@ -34,27 +34,27 @@ UID
 
 True Strike Riposte (Reaction)
 
-When a creature misses you with a melee attack, you may retaliate and gain [True Strike](https://bg3.wiki/wiki/True_Strike_(condition)).
+When a creature misses you with a melee attack, you may retaliate and gain [True Strike](../../conditions/true-strike-condition.md).
 
 - Targets: Enemy attacker
 - UID `Interrupt_TheClover_TrueStrike_Riposte`
 
 ## Condition: True Strike
 
-**[True Strike](https://bg3.wiki/wiki/True_Strike_(condition))**
+**[True Strike](../../conditions/true-strike-condition.md)**
 
 Duration: 2 turns
 
-- The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- The spellcaster has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst)
-- [Netherstone-Pommelled Bloodthirst](https://bg3.wiki/wiki/Netherstone-Pommelled_Bloodthirst) *(inaccessible)*
-- [The Clover](https://bg3.wiki/wiki/The_Clover) *(unobtainable)*
+- [Bloodthirst](../../equipment/weapons/bloodthirst.md)
+- [Netherstone-Pommelled Bloodthirst](../../equipment/weapons/netherstone-pommelled-bloodthirst.md) *(inaccessible)*
+- [The Clover](../../equipment/weapons/the-clover.md) *(unobtainable)*
 
 ## Notes
 
-- The retaliatory attack granted by True Strike Riposte uses the main hand weapon and expends a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource.
+- The retaliatory attack granted by True Strike Riposte uses the main hand weapon and expends a [Reaction](../../core-rules/resources.md) resource.

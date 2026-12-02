@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+Once per [Long Rest](../../core-rules/resting.md), you can use a [Reaction](../../core-rules/resources.md) to make an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 [Second Chance](https://bg3.wiki/wiki/Second_Chance) (Reaction)
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can spend a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+Once per [Long Rest](../../core-rules/resting.md), you can spend a [Reaction](../../core-rules/resources.md) to make an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) with [Advantage](../../core-rules/advantage.md).
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_MAG_SecondChance`
 
@@ -43,4 +43,4 @@ Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can spend a [Reaction
 
 Granted by the equipment:
 
-- [Chancer's Carcanet](https://bg3.wiki/wiki/Chancer%27s_Carcanet)
+- [Chancer's Carcanet](../../equipment/amulets/chancers-carcanet.md)

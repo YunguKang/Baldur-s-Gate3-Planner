@@ -22,7 +22,7 @@ properties:
 
 ## Description
 
-When the wearer deals [Cold](https://bg3.wiki/wiki/Cold) damage, they also create a 4.5 m (15 ft) circle of [Ice](https://bg3.wiki/wiki/Ice) around the target(s).
+When the wearer deals [Cold](../../core-rules/damage-types/cold.md) damage, they also create a 4.5 m (15 ft) circle of [Ice](../../core-rules/surfaces/ice.md) around the target(s).
 
 ## Properties
 
@@ -42,15 +42,15 @@ Stats functor context: `OnDamage`
 
 ## Area: Ice
 
-**[Ice](https://bg3.wiki/wiki/Ice)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Prone **[Prone](https://bg3.wiki/wiki/Prone)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.<br>• Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Ice](../../core-rules/surfaces/ice.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Snowburst Ring](https://bg3.wiki/wiki/Snowburst_Ring)
+- [Snowburst Ring](../../equipment/rings/snowburst-ring.md)
 
 ## Notes
 
-- Snowburst does not work with some spell effects that deal Cold damage after the initial casting, such as [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) and the retaliation damage from [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) and [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill).
-- Snowburst does not work with [thrown](https://bg3.wiki/wiki/Thrown) weapons.
+- Snowburst does not work with some spell effects that deal Cold damage after the initial casting, such as [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md) and the retaliation damage from [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) and [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill).
+- Snowburst does not work with [thrown](../../equipment/weapon-properties/thrown.md) weapons.

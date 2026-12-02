@@ -19,7 +19,7 @@ properties:
 
 # Infiltration Expertise
 
-**Infiltration Expertise** is a class action that lets [Assassin](https://bg3.wiki/wiki/Assassin) Rogues adopt the identity of a male or female of any humanoid race, though the type is selected the actual appearance is random. It is similar to the spell [Disguise Self](https://bg3.wiki/wiki/Disguise_Self).
+**Infiltration Expertise** is a class action that lets [Assassin](../../classes/subclasses/assassin.md) Rogues adopt the identity of a male or female of any humanoid race, though the type is selected the actual appearance is random. It is similar to the spell [Disguise Self](../../spells/level-1/disguise-self.md).
 
 ## Description
 
@@ -27,7 +27,7 @@ Adopt a new identity, changing your appearance.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -44,7 +44,7 @@ Spell flags
 
 **[Infiltration Expertise](https://bg3.wiki/wiki/Infiltration_Expertise_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Appearance is entirely changed.
 
@@ -52,4 +52,4 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 9: [Assassin](https://bg3.wiki/wiki/Assassin)
+- Class level 9: [Assassin](../../classes/subclasses/assassin.md)

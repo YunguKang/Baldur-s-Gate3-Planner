@@ -23,18 +23,18 @@ properties:
 
 # Bolstering Magic: Level 1 Spell Slot
 
-**Bolstering Magic: Level 1 Spell Slot** is a [Wild Magic barbarian](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) class action. This ability recovers a level 1 [spell slot](https://bg3.wiki/wiki/Spell_slot) for you or an ally, once per long rest.
+**Bolstering Magic: Level 1 Spell Slot** is a [Wild Magic barbarian](../../classes/subclasses/wild-magic-barbarian-subclass.md) class action. This ability recovers a level 1 [spell slot](../../spells/spells.md) for you or an ally, once per long rest.
 
 ## Description
 
-You or an ally recover a [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+You or an ally recover a [Level 1 Spell Slot](../../spells/spells.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -50,7 +50,7 @@ Spell flags
 
 Classes:
 
-- Class level 6: [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass))
+- Class level 6: [Wild Magic (barbarian subclass)](../../classes/subclasses/wild-magic-barbarian-subclass.md)
 
 ## Notes
 
@@ -58,4 +58,4 @@ Classes:
 
 ## Bugs
 
-- This ability cannot restore spell slots to a [druid](https://bg3.wiki/wiki/Druid) because that class is erroneously not given the technical passive `UnlockedSpellSlotLevel1`. The absence of this passive feature has no other impact on the druid's spellcasting ability, however. This only applies to first level slots so [Bolstering Magic: Level 2 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_2_Spell_Slot) and [Bolstering Magic: Level 3 Spell Slot](https://bg3.wiki/wiki/Bolstering_Magic:_Level_3_Spell_Slot) should work properly.
+- This ability cannot restore spell slots to a [druid](../../classes/druid.md) because that class is erroneously not given the technical passive `UnlockedSpellSlotLevel1`. The absence of this passive feature has no other impact on the druid's spellcasting ability, however. This only applies to first level slots so [Bolstering Magic: Level 2 Spell Slot](bolstering-magic-level-2-spell-slot.md) and [Bolstering Magic: Level 3 Spell Slot](bolstering-magic-level-3-spell-slot.md) should work properly.

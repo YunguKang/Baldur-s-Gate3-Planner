@@ -16,15 +16,15 @@ uids:
 
 # Transmuter's Stone (passive feature)
 
-> This article is about the passive feature. For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(disambiguation)).
+> This article is about the passive feature. For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter's_Stone_(disambiguation)).
 
 **Transmuter's Stone** lets a Transmutation wizard create Transmuter Stones.
 
 ## Description
 
-You can create [Transmuter's Stones](https://bg3.wiki/wiki/Transmuter%27s_Stone).
+You can create [Transmuter's Stones](../actions/transmuters-stone.md).
 
-Once you have created a stone, you need to cast a Transmutation spell of Level 1 or higher or take a [Long Rest](https://bg3.wiki/wiki/Long_Rest) before you can create another one.
+Once you have created a stone, you need to cast a Transmutation spell of Level 1 or higher or take a [Long Rest](../../core-rules/resting.md) before you can create another one.
 
 ## Technical details
 
@@ -36,10 +36,10 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone)
+- [Transmuter's Stone](../actions/transmuters-stone.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Transmutation School](https://bg3.wiki/wiki/Transmutation_School)
+- Class level 6: [Transmutation School](../../classes/subclasses/transmutation-school.md)

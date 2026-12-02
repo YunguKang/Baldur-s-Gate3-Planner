@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage and cannot be [Burned](https://bg3.wiki/wiki/Burning). You take **3** less damage from all sources.
+You have [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage and cannot be [Burned](../../conditions/burning.md). You take **3** less damage from all sources.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
+- [Helldusk Armour](../../equipment/armour/helldusk-armour.md)

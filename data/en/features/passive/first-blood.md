@@ -18,13 +18,13 @@ uids:
 
 # First Blood
 
-> For the achievement, see [First Blood](https://bg3.wiki/wiki/Achievements#First_Blood).
+> For the achievement, see [First Blood](../../meta/achievements.md).
 
 **First Blood** is a passive feature that causes targets to bleed.
 
 ## Description
 
-On a hit, inflict [Bleeding](https://bg3.wiki/wiki/Bleeding) upon targets that have maximum [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+On a hit, inflict [Bleeding](../../conditions/bleeding.md) upon targets that have maximum [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -36,27 +36,27 @@ Stats functor context: `OnAttack`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Amulet of Bhaal](https://bg3.wiki/wiki/Amulet_of_Bhaal)
+- [Amulet of Bhaal](../../equipment/amulets/amulet-of-bhaal.md)
 
 Used by creatures:
 
-- [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Bugs
 
-- First Blood is non-functional in [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+- First Blood is non-functional in [Honour mode](../../core-rules/difficulty.md).
 
 ## Brief preview
 
-Inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) on targets with full [HP](https://bg3.wiki/wiki/HP).
+Inflicts [Bleeding](../../conditions/bleeding.md) on targets with full [HP](https://bg3.wiki/wiki/HP).

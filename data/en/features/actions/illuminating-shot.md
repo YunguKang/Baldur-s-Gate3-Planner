@@ -25,18 +25,18 @@ properties:
 
 # Illuminating Shot
 
-**Illuminating Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Fabricated Arbalest](https://bg3.wiki/wiki/Fabricated_Arbalest).
+**Illuminating Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Fabricated Arbalest](../../equipment/weapons/fabricated-arbalest.md).
 
 ## Description
 
-Fire a shimmering bolt that inflicts 1 turn of [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) upon the target.
+Fire a shimmering bolt that inflicts 1 turn of [Radiating Orb](../../conditions/radiating-orb.md) upon the target.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -51,11 +51,11 @@ CanDualWield, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundR
 
 ## Condition: Radiating Orb
 
-**[Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb)**
+**[Radiating Orb](../../conditions/radiating-orb.md)**
 
 Duration: 1 turn
 
-- Affected entity has **-1** to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) per remaining turn. It also sheds bright light in an area surrounding it.
+- Affected entity has **-1** to [Attack Rolls](../../core-rules/attacks.md) per remaining turn. It also sheds bright light in an area surrounding it.
 
 - Reduce the duration by 2 each time the entity makes an attack.
 
@@ -63,9 +63,9 @@ Duration: 1 turn
 
 Granted by items:
 
-- [Fabricated Arbalest](https://bg3.wiki/wiki/Fabricated_Arbalest)
+- [Fabricated Arbalest](../../equipment/weapons/fabricated-arbalest.md)
 
 ## Bugs
 
-- The damage dealt is fixed to 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) and does not benefit from most damage bonuses that would otherwise affect normal attacks.
-  - This includes [Sharpshooter: All In](https://bg3.wiki/wiki/Sharpshooter:_All_In), which applies the accuracy penalty *without* adding the damage bonus.
+- The damage dealt is fixed to 1d4 [Piercing](../../core-rules/damage-types/piercing.md) and does not benefit from most damage bonuses that would otherwise affect normal attacks.
+  - This includes [Sharpshooter: All In](../passive/sharpshooter-all-in.md), which applies the accuracy penalty *without* adding the damage bonus.

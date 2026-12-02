@@ -16,11 +16,11 @@ uids:
 
 # Awakened
 
-**Awakened** is a passive feature that makes all [Illithid Powers](https://bg3.wiki/wiki/Illithid_Powers) cost a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action) instead of an [Action](https://bg3.wiki/wiki/Action).
+**Awakened** is a passive feature that makes all [Illithid Powers](illithid-powers.md) cost a [Bonus Action](../../core-rules/resources.md) instead of an [Action](../../core-rules/resources.md).
 
 ## Description
 
-You can use all of your [Illithid Powers](https://bg3.wiki/wiki/Illithid_Powers) as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action). Your resistance to the zaith'isk in the githyanki infirmary awakened this power.
+You can use all of your [Illithid Powers](illithid-powers.md) as a [Bonus Action](../../core-rules/resources.md). Your resistance to the zaith'isk in the githyanki infirmary awakened this power.
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Property flags: Highlighted
 
 Other ways to learn:
 
-- If a party member enters the [Zaith'isk](https://bg3.wiki/wiki/Zaith%27isk) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) and succeeds all three [saving throws](https://bg3.wiki/wiki/Saving_throws).
-- If [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) enters the Zaith'isk and succeeds the [Arcana](https://bg3.wiki/wiki/Arcana) [check](https://bg3.wiki/wiki/Check) in the third stage.
+- If a party member enters the [Zaith'isk](https://bg3.wiki/wiki/Zaith'isk) in [Crèche Y'llek](../../locations/creche-yllek.md) and succeeds all three [saving throws](../../core-rules/saving-throws.md).
+- If [Lae'zel](../../creatures/laezel.md) enters the Zaith'isk and succeeds the [Arcana](../../core-rules/skills/arcana.md) [check](https://bg3.wiki/wiki/Check) in the third stage.
 
 ## Notes
 
-- This has no effect on Illithid powers that normally use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) or a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
-- Use of this passive is *not optional*, and makes it impossible to use illithid powers as an [Action](https://bg3.wiki/wiki/Resources#Action). If the party member with this passive makes frequent use of bonus actions, obtaining this passive could prove disadvantageous at times.
+- This has no effect on Illithid powers that normally use a [Reaction](../../core-rules/resources.md) or a [Bonus Action](../../core-rules/resources.md).
+- Use of this passive is *not optional*, and makes it impossible to use illithid powers as an [Action](../../core-rules/resources.md). If the party member with this passive makes frequent use of bonus actions, obtaining this passive could prove disadvantageous at times.

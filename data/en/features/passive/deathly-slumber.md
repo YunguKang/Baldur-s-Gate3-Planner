@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Deals an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) to creatures that are [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) or [Sleeping](https://bg3.wiki/wiki/Sleeping).
+Deals an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) to creatures that are [Knocked Out](../../conditions/knocked-out.md) or [Sleeping](../../conditions/sleeping.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnDamage`
 
 Granted by the weapons:
 
-- [Assassin's Touch](https://bg3.wiki/wiki/Assassin%27s_Touch)
+- [Assassin's Touch](../../equipment/weapons/assassins-touch.md)

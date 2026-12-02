@@ -21,17 +21,17 @@ properties:
 
 # Kushigo Counter
 
-> See also: [Greater Kushigo Counter](https://bg3.wiki/wiki/Greater_Kushigo_Counter)
+> See also: [Greater Kushigo Counter](greater-kushigo-counter.md)
 
-**Kushigo Counter** is a passive feature/reaction that grants the wearer of the [Armour of Uninhibited Kushigo](https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo) the ability to make counterattack while patiently defending.
+**Kushigo Counter** is a passive feature/reaction that grants the wearer of the [Armour of Uninhibited Kushigo](../../equipment/armour/armour-of-uninhibited-kushigo.md) the ability to make counterattack while patiently defending.
 
 ## Description
 
-While [Patient Defence](https://bg3.wiki/wiki/Patient_Defence_(condition)) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses.
+While [Patient Defence](../../conditions/patient-defence-condition.md) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses.
 
 ## Properties
 
-- **Details**: Cost: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Details**: Cost: [Reaction](../../core-rules/resources.md)
 
 ## Technical details
 
@@ -45,7 +45,7 @@ Property flags: Highlighted
 
 Kushigo Counter (Reaction)
 
-While [Patient Defence](https://bg3.wiki/wiki/Patient_Defence_(condition)) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses.
+While [Patient Defence](../../conditions/patient-defence-condition.md) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses.
 
 - Targets: Nearby enemy
 - Ask
@@ -55,12 +55,12 @@ While [Patient Defence](https://bg3.wiki/wiki/Patient_Defence_(condition)) is ac
 
 Granted by the equipment:
 
-- [Armour of Uninhibited Kushigo](https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo)
+- [Armour of Uninhibited Kushigo](../../equipment/armour/armour-of-uninhibited-kushigo.md)
 
 ## Notes
 
-- The attack performed by this reaction is a normal [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike). If this reaction is triggered on the monk's turn (i.e. by counterattacking an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack)), it will trigger [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+- The attack performed by this reaction is a normal [Unarmed Strike](../actions/unarmed-strike.md). If this reaction is triggered on the monk's turn (i.e. by counterattacking an [Opportunity Attack](opportunity-attack.md)), it will trigger [Extra Attack](extra-attack.md).
 
 ## Bugs
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

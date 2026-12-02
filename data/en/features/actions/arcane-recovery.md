@@ -20,23 +20,23 @@ properties:
 
 # Arcane Recovery
 
-**Arcane Recovery** is a [Wizard](https://bg3.wiki/wiki/Wizard) class action. This ability allows you to regain half your wizard level, rounded up, in spell slots once per day.
+**Arcane Recovery** is a [Wizard](../../classes/wizard.md) class action. This ability allows you to regain half your wizard level, rounded up, in spell slots once per day.
 
 ## Description
 
-Replenish [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) while out of combat. You cannot restore spell slots above 5th level.
+Replenish [Spell Slots](../../spells/spells.md) while out of combat. You cannot restore spell slots above 5th level.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Arcane Recovery Charge](https://bg3.wiki/wiki/Arcane_Recovery_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Arcane Recovery Charge](../other/arcane-recovery-charge.md)
 - **Details**: Range: Self
 
 ## At higher levels
 
-- At level 3, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) to replenish a [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- At level 5, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 3 [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) to replenish a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- At level 7, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 4 [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) to replenish a [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- At level 9, unlock the ability to spend an [Action](https://bg3.wiki/wiki/Resources#Action) + 5 [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) to replenish a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- At level 3, unlock the ability to spend an [Action](../../core-rules/resources.md) + 2 [Arcane Recovery Charges](../other/arcane-recovery-charge.md) to replenish a [Level 2 Spell Slot](../../spells/spells.md).
+- At level 5, unlock the ability to spend an [Action](../../core-rules/resources.md) + 3 [Arcane Recovery Charges](../other/arcane-recovery-charge.md) to replenish a [Level 3 Spell Slot](../../spells/spells.md).
+- At level 7, unlock the ability to spend an [Action](../../core-rules/resources.md) + 4 [Arcane Recovery Charges](../other/arcane-recovery-charge.md) to replenish a [Level 4 Spell Slot](../../spells/spells.md).
+- At level 9, unlock the ability to spend an [Action](../../core-rules/resources.md) + 5 [Arcane Recovery Charges](../other/arcane-recovery-charge.md) to replenish a [Level 5 Spell Slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -52,12 +52,12 @@ Spell flags
 
 Classes:
 
-- Class level 1: [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 1: [Wizard](../../classes/wizard.md)
 
 ## Notes
 
-- A wizard receives a number of [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) equal to class level divided by two, rounded up. For example, a level 5 wizard will have 3 [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) total.
+- A wizard receives a number of [Arcane Recovery Charges](../other/arcane-recovery-charge.md) equal to class level divided by two, rounded up. For example, a level 5 wizard will have 3 [Arcane Recovery Charges](../other/arcane-recovery-charge.md) total.
 - These charges replenish after a long rest.
-- Recovering a spell slot costs a number of charges equal to the spell level. For example, recovering a [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) costs 3 [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge).
+- Recovering a spell slot costs a number of charges equal to the spell level. For example, recovering a [Level 3 Spell Slot](../../spells/spells.md) costs 3 [Arcane Recovery Charges](../other/arcane-recovery-charge.md).
 - The maximum spell level that can be replenished is capped at level 5 even though a level 11 or 12 wizard will have 6 total charges.
-- Unlike [Create Spell Slot](https://bg3.wiki/wiki/Create_Spell_Slot) and elixirs of [Arcane Cultivation](https://bg3.wiki/wiki/Arcane_Cultivation), this action cannot add new spell slots, only replenish expended slots and is depicted in the hotbar by a grey pip changing into blue.
+- Unlike [Create Spell Slot](create-spell-slot.md) and elixirs of [Arcane Cultivation](https://bg3.wiki/wiki/Arcane_Cultivation), this action cannot add new spell slots, only replenish expended slots and is depicted in the hotbar by a grey pip changing into blue.

@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-When you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you may use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to succeed instead.
+When you fail a [Saving Throw](../../core-rules/saving-throws.md), you may use your [Reaction](../../core-rules/resources.md) to succeed instead.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 [Infernal Resistance](https://bg3.wiki/wiki/Infernal_Resistance) (Reaction)
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you may succeed instead.
+Once per [Long Rest](../../core-rules/resting.md), when you fail a [Saving Throw](../../core-rules/saving-throws.md), you may succeed instead.
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_Legendary_InfernalResistance`
 
@@ -44,7 +44,7 @@ Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), when you fail a [Saving T
 
 Granted by the equipment:
 
-- [Helldusk Boots](https://bg3.wiki/wiki/Helldusk_Boots)
+- [Helldusk Boots](../../equipment/footwear/helldusk-boots.md)
 
 ## Notes
 
@@ -53,5 +53,5 @@ Granted by the equipment:
 ## Bugs
 
 - The description in-game states the reaction can only be used once per Long Rest, when it is set to once per any rest.
-- On spells that have both an attack roll and a saving throw roll, such as [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike), the +99 is added to the attacker's attack roll instead of the defender's saving throw.
+- On spells that have both an attack roll and a saving throw roll, such as [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md), the +99 is added to the attacker's attack roll instead of the defender's saving throw.
 - This reaction still triggers on saving throws that are already successful, wasting the effect.

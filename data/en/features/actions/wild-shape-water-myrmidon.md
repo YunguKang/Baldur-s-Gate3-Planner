@@ -20,17 +20,17 @@ properties:
 
 # Wild Shape: Water Myrmidon
 
-**Wild Shape: Water Myrmidon** is a [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form available to [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) Druids.
+**Wild Shape: Water Myrmidon** is a [Combat Wild Shape](combat-wild-shape.md) form available to [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md) Druids.
 
 ## Description
 
 Take the shape of a Water Myrmidon.
 
-Your water myrmidon shape has a starting health of 90 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels. It can cast [Hiemal Strike](https://bg3.wiki/wiki/Hiemal_Strike), [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours), and [Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle).
+Your water myrmidon shape has a starting health of 90 [hit points](../../core-rules/hit-points.md) that increases every two druid levels. It can cast [Hiemal Strike](hiemal-strike.md), [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours), and [Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + 2 [Wild Shape Charges](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + 2 [Wild Shape Charges](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -53,15 +53,15 @@ Spell flags
 
 ## Condition: Wild Shape: Water Myrmidon
 
-**[Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon_(condition))**
+**[Wild Shape: Water Myrmidon](../../conditions/wild-shape-water-myrmidon-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Water Myrmidon
 
 ### Creature: Water Myrmidon
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 127 |
 | Armour Class | Armour Class | 18 |
@@ -72,30 +72,30 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle) (Action)**: Hurl three tridents forged of glistening ice that pierce targets and create ice surfaces on impact.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours) (Action)**: Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- **[Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours) (Action)**: Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](../../core-rules/hit-points.md).
 
-- **[Hiemal Strike](https://bg3.wiki/wiki/Hiemal_Strike) (Action)**: Pierce a creature with your frost-rimed trident and [Chill](https://bg3.wiki/wiki/Chilled_(Condition)) it.
+- **[Hiemal Strike](hiemal-strike.md) (Action)**: Pierce a creature with your frost-rimed trident and [Chill](https://bg3.wiki/wiki/Chilled_(Condition)) it.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](shove.md), [Thrown](throw.md), or used as an [Improvised Melee Weapon](improvised-melee-weapon.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+- Class level 10: [Circle of the Moon](../../classes/subclasses/circle-of-the-moon.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 
-- This shape consumes 2 Wild Shape charges, and comes equipped with a [Trident of the Depths](https://bg3.wiki/wiki/Trident_of_the_Depths) that adds +1d6 [Cold](https://bg3.wiki/wiki/Cold) to every attack.
-- There is no reason to use the normal main hand attack over [Hiemal Strike](https://bg3.wiki/wiki/Hiemal_Strike) which deals additional damage and has a chance to [Chill](https://bg3.wiki/wiki/Chilled) targets.
+- This shape consumes 2 Wild Shape charges, and comes equipped with a [Trident of the Depths](../../equipment/weapons/trident-of-the-depths.md) that adds +1d6 [Cold](../../core-rules/damage-types/cold.md) to every attack.
+- There is no reason to use the normal main hand attack over [Hiemal Strike](hiemal-strike.md) which deals additional damage and has a chance to [Chill](../../conditions/chilled.md) targets.
 - [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours) can only be used in combat.
 
 ## Bugs
 
-- Although `Water_Myrmidon_Wildshape` character stats specify Strength as this form's spellcasting ability, an engine bug prevents character stats from overriding class descriptions – ignoring `SpellCastingAbilityInheritanceType`. Instead, the game uses the [spellcasting modifier](https://bg3.wiki/wiki/Abilities#Save_DCs) of the last spellcasting class added. For multiclassed Druids, this causes the form's spells to scale off the ability score of their newest spellcasting class, not necessarily Strength or Wisdom.
+- Although `Water_Myrmidon_Wildshape` character stats specify Strength as this form's spellcasting ability, an engine bug prevents character stats from overriding class descriptions – ignoring `SpellCastingAbilityInheritanceType`. Instead, the game uses the [spellcasting modifier](../../core-rules/abilities.md) of the last spellcasting class added. For multiclassed Druids, this causes the form's spells to scale off the ability score of their newest spellcasting class, not necessarily Strength or Wisdom.

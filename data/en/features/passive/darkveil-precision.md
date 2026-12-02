@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While obscured in shadow, the wielder has a +1d4 bonus to their [ranged weapon attacks](https://bg3.wiki/wiki/Attacks#Attack_rolls).
+While obscured in shadow, the wielder has a +1d4 bonus to their [ranged weapon attacks](../../core-rules/attacks.md).
 
 ## Technical details
 
@@ -35,13 +35,13 @@ Stats functor context: `OnObscurityChanged`
 
 **[Darkveil Precision](https://bg3.wiki/wiki/Darkveil_Precision_(condition))**
 
-- As long as it remains obscured, the affected entity has a +1d4 bonus to ranged [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- As long as it remains obscured, the affected entity has a +1d4 bonus to ranged [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Least Expected](https://bg3.wiki/wiki/Least_Expected)
+- [Least Expected](../../equipment/weapons/least-expected.md)
 
 ## Notes
 
@@ -49,4 +49,4 @@ Granted by the weapons:
 
 ## Bugs
 
-- Darkveil Precision is not automatically applied to the wielder when first equipped while already [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured) or [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured). The wielder must first either move to [Clear Area](https://bg3.wiki/wiki/Clear_Area) and back, or [Hide](https://bg3.wiki/wiki/Hide).
+- Darkveil Precision is not automatically applied to the wielder when first equipped while already [Lightly Obscured](../../conditions/lightly-obscured.md) or [Heavily Obscured](../../conditions/heavily-obscured.md). The wielder must first either move to [Clear Area](../../conditions/clear-area.md) and back, or [Hide](../actions/hide.md).

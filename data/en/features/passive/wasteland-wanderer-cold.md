@@ -16,11 +16,11 @@ uids:
 
 # Wasteland Wanderer: Cold
 
-**Wasteland Wanderer: Cold** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Natural Explorer](https://bg3.wiki/wiki/Natural_Explorer). As an explorer of the cold winterlands, you gain resistance to Cold.
+**Wasteland Wanderer: Cold** is a [Ranger](../../classes/ranger.md) passive feature of [Natural Explorer](../other/natural-explorer.md). As an explorer of the cold winterlands, you gain resistance to Cold.
 
 ## Description
 
-You have spent endless days surviving desolate tundras. Gain [resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage, taking only half damage from it.
+You have spent endless days surviving desolate tundras. Gain [resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage, taking only half damage from it.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)
 
 Used by creatures:
 
@@ -42,4 +42,4 @@ Used by creatures:
 
 ## Brief preview
 
-Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+Gain [Resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage.

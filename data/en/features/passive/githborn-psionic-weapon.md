@@ -16,13 +16,13 @@ uids:
 
 # Githborn Psionic Weapon
 
-> See [Githborn Psionic Weapon (1d6)](https://bg3.wiki/wiki/Githborn_Psionic_Weapon_(1d6)) for the [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) version.
+> See [Githborn Psionic Weapon (1d6)](githborn-psionic-weapon-1d6.md) for the [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md) version.
 
-**Githborn Psionic Weapon** is a passive feature granted by certain Githyanki weapons when wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki).
+**Githborn Psionic Weapon** is a passive feature granted by certain Githyanki weapons when wielded by a [githyanki](../../races/githyanki.md).
 
 ## Description
 
-When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+When wielded by a [githyanki](../../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -36,14 +36,14 @@ Boost context: `OnCreate`
 
 Granted by the weapons:
 
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic))
-- [Githyanki Longsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Longsword_(Psionic)) *(unobtainable)*
-- [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword)
+- [Githyanki Greatsword](../../equipment/weapons/githyanki-greatsword-psionic.md)
+- [Githyanki Longsword (Psionic)](../../equipment/weapons/githyanki-longsword-psionic.md) *(unobtainable)*
+- [Soulbreaker Greatsword](../../equipment/weapons/soulbreaker-greatsword.md)
 
 Used by creatures:
 
-- [Baretha](https://bg3.wiki/wiki/Baretha), [Har'rak](https://bg3.wiki/wiki/Har%27rak), [Therezzyn](https://bg3.wiki/wiki/Therezzyn)
+- [Baretha](../../creatures/baretha.md), [Har'rak](../../creatures/harrak.md), [Therezzyn](https://bg3.wiki/wiki/Therezzyn)
 
 ## Notes
 
-- The [githyanki](https://bg3.wiki/wiki/Githyanki)-exclusive bonuses from Githborn Psionic Weapon can also be enabled by being [disguised](https://bg3.wiki/wiki/Disguise_Self) as one. However, the wielder must be disguised before equipping the weapon for this to work.
+- The [githyanki](../../races/githyanki.md)-exclusive bonuses from Githborn Psionic Weapon can also be enabled by being [disguised](../../spells/level-1/disguise-self.md) as one. However, the wielder must be disguised before equipping the weapon for this to work.

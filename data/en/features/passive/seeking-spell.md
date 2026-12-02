@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When you make a [Spell Attack Roll](https://bg3.wiki/wiki/Spell_Attack_Roll), you can spend a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Advantage](https://bg3.wiki/wiki/Advantage). This costs 1 Sorcery Point per spell slot Level. [Cantrips](https://bg3.wiki/wiki/Cantrip) cost 1 Sorcery Point.
+When you make a [Spell Attack Roll](../../core-rules/attacks.md), you can spend a [Sorcery Point](../../core-rules/sorcery-point.md) to gain [Advantage](../../core-rules/advantage.md). This costs 1 Sorcery Point per spell slot Level. [Cantrips](../../spells/lists/list-of-cantrips.md) cost 1 Sorcery Point.
 
 ## Properties
 
@@ -47,4 +47,4 @@ Toggle off context: `OnCastResolved`
 
 Granted by the equipment:
 
-- [Spellseeking Gloves](https://bg3.wiki/wiki/Spellseeking_Gloves)
+- [Spellseeking Gloves](../../equipment/handwear/spellseeking-gloves.md)

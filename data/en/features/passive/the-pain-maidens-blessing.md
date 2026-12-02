@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-After a successful attack with this dagger, the wielder receives a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until the end of their next turn.*[See: Bugs]*
+After a successful attack with this dagger, the wielder receives a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md) until the end of their next turn.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,19 +33,19 @@ Stats functor context: `OnDamage`
 
 ## Condition: The Pain Maiden's Blessing
 
-**[The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden%27s_Blessing_(condition))**
+**[The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition))**
 
 Duration: 1 turn
 
-- Gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Ritual Dagger](https://bg3.wiki/wiki/Ritual_Dagger)
+- [Ritual Dagger](../../equipment/weapons/ritual-dagger.md)
 
 ## Bugs
 
-- When dual-wielding the Ritual Dagger with a [flail](https://bg3.wiki/wiki/Flails) or [morningstar](https://bg3.wiki/wiki/Morningstars) using the [Dual Wielder](https://bg3.wiki/wiki/Dual_Wielder) feat, [Tenacity](https://bg3.wiki/wiki/Tenacity) can be triggered by missing an attack with the dagger, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage and triggering The Pain Maiden's Blessing.
+- When dual-wielding the Ritual Dagger with a [flail](../../equipment/other/flails.md) or [morningstar](../../equipment/other/morningstars.md) using the [Dual Wielder](dual-wielder.md) feat, [Tenacity](tenacity.md) can be triggered by missing an attack with the dagger, dealing [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage and triggering The Pain Maiden's Blessing.
 - The description of The Pain Maiden's Blessing erroneously claims that the effect lasts until the *end* of the next turn, but it is instead removed at the *start* of it.

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When a creature misses you with an attack, it receives [Chilled](https://bg3.wiki/wiki/Chilled) for 2 turns.*[See: Bugs]*
+When a creature misses you with an attack, it receives [Chilled](../../conditions/chilled.md) for 2 turns.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,19 +33,19 @@ Stats functor context: `OnAttacked`
 
 ## Condition: Chilled
 
-**[Chilled](https://bg3.wiki/wiki/Chilled)**
+**[Chilled](../../conditions/chilled.md)**
 
 Duration: 2 turns
 
-- Affected entity is [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Cold](https://bg3.wiki/wiki/Cold) damage and [resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Applying [Wet](https://bg3.wiki/wiki/Wet) to a chilled entity will make it [Frozen](https://bg3.wiki/wiki/Frozen) for Duration: 1 turn.
+- Affected entity is [vulnerable](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage and [resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Applying [Wet](../../conditions/wet.md) to a chilled entity will make it [Frozen](../../conditions/frozen.md) for Duration: 1 turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Cold Snap](https://bg3.wiki/wiki/Cold_Snap)
+- [Cold Snap](../../equipment/weapons/cold-snap.md)
 
 ## Bugs
 
-- The in-game description for Chilling Counter says there is a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), but in fact there is no saving throw to avoid the effect; chilled is applied on every missed attack.
+- The in-game description for Chilling Counter says there is a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), but in fact there is no saving throw to avoid the effect; chilled is applied on every missed attack.

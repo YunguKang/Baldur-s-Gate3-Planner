@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges).
+When the wielder deals damage using this weapon, they gain 2 [Lightning Charges](../../conditions/lightning-charges.md).
 
 ## Properties
 
@@ -43,21 +43,21 @@ Stats functor context: `OnDamage=`
 
 ## Condition: Lightning Charges
 
-**[Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)**
+**[Lightning Charges](../../conditions/lightning-charges.md)**
 
 Duration: 2 turns
 
-- Lightning courses through you. You have +1 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and deal an additional 1 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-- If you gain 5 charges, they are consumed the next time you deal damage, and you deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- Lightning courses through you. You have +1 to [Attack Rolls](../../core-rules/attacks.md) and deal an additional 1 [Lightning](../../core-rules/damage-types/lightning.md) damage.
+- If you gain 5 charges, they are consumed the next time you deal damage, and you deal an additional 1d8 [Lightning](../../core-rules/damage-types/lightning.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 - You lose 1 charge per turn.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [The Joltshooter](https://bg3.wiki/wiki/The_Joltshooter)
-- [The Sparky Points](https://bg3.wiki/wiki/The_Sparky_Points)
+- [The Joltshooter](../../equipment/weapons/the-joltshooter.md)
+- [The Sparky Points](../../equipment/weapons/the-sparky-points.md)
 
 ## Notes
 
-- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](https://bg3.wiki/wiki/Slashing_Flourish_(Ranged)) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.
+- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.

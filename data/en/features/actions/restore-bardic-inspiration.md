@@ -20,16 +20,16 @@ properties:
 
 # Restore Bardic Inspiration
 
-**Restore Bardic Inspiration** is a class action that allows the wearer of the [Boots of Brilliance](https://bg3.wiki/wiki/Boots_of_Brilliance) to restore a spent Bardic Inspiration.
+**Restore Bardic Inspiration** is a class action that allows the wearer of the [Boots of Brilliance](../../equipment/footwear/boots-of-brilliance.md) to restore a spent Bardic Inspiration.
 
 ## Description
 
-Play your instrument to restore one of your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) slots.
+Play your instrument to restore one of your [Bardic Inspiration](../other/bardic-inspiration-resource.md) slots.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -45,4 +45,4 @@ Spell flags
 
 Granted by items:
 
-- [Boots of Brilliance](https://bg3.wiki/wiki/Boots_of_Brilliance)
+- [Boots of Brilliance](../../equipment/footwear/boots-of-brilliance.md)

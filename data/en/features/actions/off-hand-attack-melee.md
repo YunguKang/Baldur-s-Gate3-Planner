@@ -30,22 +30,22 @@ Make a melee attack with your off-hand weapon.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Notes
 
 - See also:
-  - [Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack)
-  - [Off-Hand Attack (Ranged)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged))
-  - [Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack)
-- By default, only the weapon die is applied to off-hand attack damage. The [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting) fighting style is required to add the [ability score modifier](https://bg3.wiki/wiki/Ability_score_modifier).
+  - [Main Hand Attack](main-hand-attack.md)
+  - [Off-Hand Attack (Ranged)](off-hand-attack-ranged.md)
+  - [Ranged Attack](ranged-attack.md)
+- By default, only the weapon die is applied to off-hand attack damage. The [Two-Weapon Fighting](../passive/two-weapon-fighting.md) fighting style is required to add the [ability score modifier](../../core-rules/abilities.md).
 
 ## Bugs
 
-- Due to an animation bug, male [Dwarves](https://bg3.wiki/wiki/Dwarf) will erroneously perform a double attack when initiating an off-hand strike from outside normal melee range [1.5 m (5 ft)], provided a specific combination of weapons is equipped:
-  - The main-hand weapon must be `Small1H` (at this time, only [Daggers](https://bg3.wiki/wiki/Daggers) are known to qualify)
-  - The off-hand weapon must be `Piercing1H` (at this time, only [Shortswords](https://bg3.wiki/wiki/Shortswords) and [Rapiers](https://bg3.wiki/wiki/Rapiers) are known to qualify)
+- Due to an animation bug, male [Dwarves](../../races/dwarf.md) will erroneously perform a double attack when initiating an off-hand strike from outside normal melee range [1.5 m (5 ft)], provided a specific combination of weapons is equipped:
+  - The main-hand weapon must be `Small1H` (at this time, only [Daggers](../../equipment/other/daggers.md) are known to qualify)
+  - The off-hand weapon must be `Piercing1H` (at this time, only [Shortswords](../../equipment/other/shortswords.md) and [Rapiers](../../equipment/other/rapiers.md) are known to qualify)

@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-This weapon will return to your hand when thrown. You cannot be forced to drop the trident. When thrown, the weapon creates an explosion that deals 3d4 [Thunder](https://bg3.wiki/wiki/Thunder)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage in a 6 m (20 ft) blast centered on the target.
+This weapon will return to your hand when thrown. You cannot be forced to drop the trident. When thrown, the weapon creates an explosion that deals 3d4 [Thunder](../../core-rules/damage-types/thunder.md)[DRS](../../core-rules/damage-mechanics.md) damage in a 6 m (20 ft) blast centered on the target.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 Granted by the weapons:
 
-- [Nyrulna](https://bg3.wiki/wiki/Nyrulna)
+- [Nyrulna](../../equipment/weapons/nyrulna.md)
 
 ## Bugs
 
-- The hidden technical conditions which apply the thunder damage trigger [Arcane Echomalefaction](https://bg3.wiki/wiki/Arcane_Echomalefaction) and [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill) against the primary target if it is an enemy.
+- The hidden technical conditions which apply the thunder damage trigger [Arcane Echomalefaction](arcane-echomalefaction.md) and [Coldbrim Chill](coldbrim-chill.md) against the primary target if it is an enemy.

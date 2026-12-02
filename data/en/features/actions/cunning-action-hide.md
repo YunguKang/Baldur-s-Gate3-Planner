@@ -19,15 +19,15 @@ properties:
 
 # Cunning Action: Hide
 
-**Cunning Action: Hide** is a [Rogue](https://bg3.wiki/wiki/Rogue) class action. It allows a rogue to [Hide](https://bg3.wiki/wiki/Hiding) from view using a bonus action.
+**Cunning Action: Hide** is a [Rogue](../../classes/rogue.md) class action. It allows a rogue to [Hide](../../conditions/hiding.md) from view using a bonus action.
 
 ## Description
 
-Hide from enemies by succeeding at [Stealth](https://bg3.wiki/wiki/Stealth) [checks](https://bg3.wiki/wiki/Ability_checks). Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location.
+Hide from enemies by succeeding at [Stealth](../../core-rules/skills/stealth.md) [checks](../../core-rules/abilities.md). Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -42,23 +42,23 @@ AllowMoveAndCast, CombatLogSetSingleLineRoll, ImmediateCast, [Invisible](https:/
 
 ## Condition: Hiding
 
-**[Hiding](https://bg3.wiki/wiki/Hiding)**
+**[Hiding](../../conditions/hiding.md)**
 
 - Affected entity is invisible to enemies until it crosses their cone of sight.
-- The entity has [Advantage](https://bg3.wiki/wiki/Advantage) on all [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The entity has [Advantage](../../core-rules/advantage.md) on all [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Rogue](https://bg3.wiki/wiki/Rogue)
+- Class level 2: [Rogue](../../classes/rogue.md)
 
 ## Notes
 
-See notes for [Hide](https://bg3.wiki/wiki/Hide).
+See notes for [Hide](hide.md).
 
 ## See also
 
-- [Hide](https://bg3.wiki/wiki/Hide)
-- [Dread Ambusher: Hide](https://bg3.wiki/wiki/Dread_Ambusher:_Hide)
-- [Shadow Arts: Hide](https://bg3.wiki/wiki/Shadow_Arts:_Hide)
+- [Hide](hide.md)
+- [Dread Ambusher: Hide](dread-ambusher-hide.md)
+- [Shadow Arts: Hide](shadow-arts-hide.md)

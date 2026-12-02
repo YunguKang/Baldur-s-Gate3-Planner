@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath) for 3 turns.*[See: Bugs]*
+When you [Dash](../actions/dash.md) you gain [Wrath](../../conditions/wrath.md) for 3 turns.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,7 +33,7 @@ Stats functor context: `OnCast`
 
 ## Condition: Wrath
 
-**[Wrath](https://bg3.wiki/wiki/Wrath)**
+**[Wrath](../../conditions/wrath.md)**
 
 Duration: 3 turns
 
@@ -43,7 +43,7 @@ Duration: 3 turns
 
 Granted by the equipment:
 
-- [Linebreaker Boots](https://bg3.wiki/wiki/Linebreaker_Boots)
+- [Linebreaker Boots](../../equipment/footwear/linebreaker-boots.md)
 
 Used by creatures:
 
@@ -56,4 +56,4 @@ Used by creatures:
 
 ## Brief preview
 
-When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 3 turns.
+When you [Dash](../actions/dash.md) you gain [Wrath](../../conditions/wrath.md) for 3 turns.

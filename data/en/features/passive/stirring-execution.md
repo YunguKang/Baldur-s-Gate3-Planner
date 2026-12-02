@@ -17,11 +17,11 @@ uids:
 
 # Stirring Execution
 
-**Stirring Execution** is a passive feature which grants allies temporary hit points based on their respective [Charisma](https://bg3.wiki/wiki/Charisma) modifiers when the wielder of [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword) kills an enemy.
+**Stirring Execution** is a passive feature which grants allies temporary hit points based on their respective [Charisma](../../core-rules/abilities/charisma.md) modifiers when the wielder of [Duke Ravengard's Longsword](../../equipment/weapons/duke-ravengards-longsword.md) kills an enemy.
 
 ## Description
 
-When you kill an enemy, allies within 9 m (30 ft) gain [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your*[See: Bugs]* Charisma [Modifier](https://bg3.wiki/wiki/Ability_Modifier) (minimum 1).
+When you kill an enemy, allies within 9 m (30 ft) gain [temporary hit points](../../core-rules/hit-points.md) equal to your*[See: Bugs]* Charisma [Modifier](../../core-rules/abilities.md) (minimum 1).
 
 ## Technical details
 
@@ -35,17 +35,17 @@ Stats functor context: `OnDamage`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Stirring_Execution))**
 
-- Affected entity has gained Charisma modifier [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Affected entity has gained Charisma modifier [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword)
+- [Duke Ravengard's Longsword](../../equipment/weapons/duke-ravengards-longsword.md)
 
 Used by creatures:
 
-- [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 
 ## Bugs
 
@@ -55,4 +55,4 @@ Used by creatures:
 
 ## Brief preview
 
-Upon killing an enemy, allies within 9 m (30 ft) gain [temporary HP](https://bg3.wiki/wiki/Temporary_Hit_Points) based on [CHA](https://bg3.wiki/wiki/CHA).
+Upon killing an enemy, allies within 9 m (30 ft) gain [temporary HP](../../core-rules/hit-points.md) based on [CHA](../../core-rules/abilities/charisma.md).

@@ -17,11 +17,11 @@ uids:
 
 # Damp Aegis
 
-**Damp Aegis** is a passive feature that applies an enhanced version of the [Wet](https://bg3.wiki/wiki/Wet) condition.
+**Damp Aegis** is a passive feature that applies an enhanced version of the [Wet](../../conditions/wet.md) condition.
 
 ## Description
 
-During Combat, once per turn, the cloak grants the wearer [Water Layer Protection](https://bg3.wiki/wiki/Water_Layer_Protection)*[See: Bugs]* until the wearer takes damage.
+During Combat, once per turn, the cloak grants the wearer [Water Layer Protection](../../conditions/water-layer-protection.md)*[See: Bugs]* until the wearer takes damage.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Wavemother's Cloak](https://bg3.wiki/wiki/Wavemother%27s_Cloak)
+- [Wavemother's Cloak](../../equipment/cloaks/wavemothers-cloak.md)
 
 ## Notes
 
@@ -41,4 +41,4 @@ Granted by the equipment:
 
 ## Bugs
 
-- The description on Water Layer Protection incorrectly uses the same description as [Wet](https://bg3.wiki/wiki/Wet), despite the two conditions having different effects.
+- The description on Water Layer Protection incorrectly uses the same description as [Wet](../../conditions/wet.md), despite the two conditions having different effects.

@@ -19,19 +19,19 @@ properties:
 
 # Wild Shape: Spider
 
-**Wild Shape: Spider** is a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available to [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Spider** is a [Wild Shape](wild-shape.md) form available to [Druids](../../classes/druid.md).
 
 ## Description
 
-Assume the shape of of a giant spider that can [Enweb](https://bg3.wiki/wiki/Web_(Spider)) enemies. The giant spider has a starting health of 20 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of of a giant spider that can [Enweb](web-spider.md) enemies. The giant spider has a starting health of 20 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../../core-rules/hit-points.md), you revert to your normal form.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -58,39 +58,39 @@ Spell flags
 
 ## Condition: Wild Shape: Giant Spider
 
-**[Wild Shape: Giant Spider](https://bg3.wiki/wiki/Wild_Shape:_Giant_Spider_(condition))**
+**[Wild Shape: Giant Spider](../../conditions/wild-shape-giant-spider-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Giant Spider
-- Blocks [Enwebbed](https://bg3.wiki/wiki/Enwebbed) and [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) conditions
+- Blocks [Enwebbed](../../conditions/enwebbed.md) and [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) conditions
 - Fall damage reduced by half
 
 ### Creature: Giant Spider
 
-| [STR](https://bg3.wiki/wiki/Strength) **14** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **16** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) |
+| [STR](../../core-rules/abilities/strength.md) **14** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **16** (+3) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) |
 |---|---|---|
 | Hit Points | Hit Points | 20 |
 | Armour Class | Armour Class | 14 |
 
-- **[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump. (Recharge: Per turn.)
+- **[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump. (Recharge: Per turn.)
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Spider_Wild_Shape)) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly [Poison](https://bg3.wiki/wiki/Poisoned) it.
+- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Spider_Wild_Shape)) (Action)**: Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../../core-rules/damage-types/piercing.md) damage and possibly [Poison](../../conditions/poisoned.md) it.
 
-- **[Web](https://bg3.wiki/wiki/Web_(Spider_Wild_Shape)) (Bonus Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed_(Condition)) them.
+- **[Web](https://bg3.wiki/wiki/Web_(Spider_Wild_Shape)) (Bonus Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](../../conditions/enwebbed.md) them.
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 2: [Druid](../../classes/druid.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)
 
 ## Notes
 
-- While Wild Shaped as a spider, the druid is immune to [Enwebbed](https://bg3.wiki/wiki/Enwebbed) and the movement penalty from walking on [webs](https://bg3.wiki/wiki/Web_(surface)).
+- While Wild Shaped as a spider, the druid is immune to [Enwebbed](../../conditions/enwebbed.md) and the movement penalty from walking on [webs](../../core-rules/surfaces/web-surface.md).

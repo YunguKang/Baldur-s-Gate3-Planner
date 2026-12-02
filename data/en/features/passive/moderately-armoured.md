@@ -15,11 +15,11 @@ uids:
 
 # Moderately Armoured
 
-**Moderately Armoured** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It grants proficiency with Medium Armour and proficiency with Shields.
+**Moderately Armoured** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It grants proficiency with Medium Armour and proficiency with Shields.
 
 ## Description
 
-You have armour [proficiency](https://bg3.wiki/wiki/Proficiency) with [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) and [Shields](https://bg3.wiki/wiki/Shields).
+You have armour [proficiency](../../core-rules/proficiency.md) with [Medium Armour](../../equipment/armour/armour.md) and [Shields](../../equipment/other/shields-equipment.md).
 
 ## Technical details
 
@@ -31,7 +31,7 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Moderately Armoured (feat)](https://bg3.wiki/wiki/Moderately_Armoured_(feat))
+Granted by the feats: [Moderately Armoured (feat)](../../feats/feats.md)
 
 Used by creatures:
 
@@ -39,4 +39,4 @@ Used by creatures:
 
 ## Brief preview
 
-You have [proficiency](https://bg3.wiki/wiki/Proficiency) with [medium armour](https://bg3.wiki/wiki/Medium_armour) and [shields](https://bg3.wiki/wiki/Shields).
+You have [proficiency](../../core-rules/proficiency.md) with [medium armour](https://bg3.wiki/wiki/Medium_armour) and [shields](../../equipment/other/shields-equipment.md).

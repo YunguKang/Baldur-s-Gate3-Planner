@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Whenever the wearer succeeds on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a [Spell](https://bg3.wiki/wiki/Spells), they regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Whenever the wearer succeeds on a [Saving Throw](../../core-rules/saving-throws.md) against a [Spell](../../spells/spells.md), they regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Vest of Soul Rejuvenation](https://bg3.wiki/wiki/Vest_of_Soul_Rejuvenation)
+- [Vest of Soul Rejuvenation](../../equipment/armour/vest-of-soul-rejuvenation.md)

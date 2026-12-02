@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wielder attacks with [Advantage](https://bg3.wiki/wiki/Advantage), the attack inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding).
+When the wielder attacks with [Advantage](../../core-rules/advantage.md), the attack inflicts [Bleeding](../../conditions/bleeding.md).
 
 ## Technical details
 
@@ -33,18 +33,18 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 2 turns
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Slicing Shortsword](https://bg3.wiki/wiki/Slicing_Shortsword)
+- [Slicing Shortsword](../../equipment/weapons/slicing-shortsword.md)
 
 ## Notes
 

@@ -26,18 +26,18 @@ properties:
 
 # Drunken Technique
 
-**Drunken Technique** is a [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monk class action. It is an enhanced variant of [Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows) that grants additional movement.
+**Drunken Technique** is a [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monk class action. It is an enhanced variant of [Flurry of Blows](flurry-of-blows.md) that grants additional movement.
 
 ## Description
 
-Punch twice in quick succession and grant yourself an additional 3 m (10 ft) movement and the benefits of [Disengage](https://bg3.wiki/wiki/Disengage).
+Punch twice in quick succession and grant yourself an additional 3 m (10 ft) movement and the benefits of [Disengage](disengage.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)+ Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)+ Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -56,18 +56,18 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 Duration: 1 turn
 
-- You gain an additional 3 m (10 ft) movement and can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- You gain an additional 3 m (10 ft) movement and can move without provoking [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master)
+- Class level 3: [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md)
 
 ## Notes
 
-- This attack is equivalent to two [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes) and [Martial Arts: Dextrous Attacks](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks).
+- This attack is equivalent to two [Unarmed Strikes](unarmed-strike.md) and is affected by everything that applies to normal unarmed attacks such as [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md) and [Martial Arts: Dextrous Attacks](../passive/martial-arts-dextrous-attacks.md).
 
 ## Bugs
 
-- This attack does not trigger [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume) despite granting the benefits of [Disengage](https://bg3.wiki/wiki/Disengage).
+- This attack does not trigger [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md) despite granting the benefits of [Disengage](disengage.md).

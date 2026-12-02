@@ -16,11 +16,11 @@ uids:
 
 # Wasteland Wanderer: Poison
 
-**Wasteland Wanderer: Poison** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Natural Explorer](https://bg3.wiki/wiki/Natural_Explorer). Swamps are like a second home to you, you gain resistance to Poison.
+**Wasteland Wanderer: Poison** is a [Ranger](../../classes/ranger.md) passive feature of [Natural Explorer](../other/natural-explorer.md). Swamps are like a second home to you, you gain resistance to Poison.
 
 ## Description
 
-You have spent endless days surviving fetid swamps. Gain [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it.
+You have spent endless days surviving fetid swamps. Gain [resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md), taking only half damage from it.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)
 
 Used by creatures:
 

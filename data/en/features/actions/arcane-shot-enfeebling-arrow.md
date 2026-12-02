@@ -29,20 +29,20 @@ properties:
 
 # Arcane Shot: Enfeebling Arrow
 
-**Arcane Shot: Enfeebling Arrow** is a special arcane arrow attack available to [Arcane Archers](https://bg3.wiki/wiki/Arcane_Archer) which deals an extra 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and possibly weakens the target.
+**Arcane Shot: Enfeebling Arrow** is a special arcane arrow attack available to [Arcane Archers](../../classes/subclasses/arcane-archer.md) which deals an extra 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage and possibly weakens the target.
 
 ## Description
 
-Use Necromatic magic to deal an additional 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Target must succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Feeble](https://bg3.wiki/wiki/Feeble).
+Use Necromatic magic to deal an additional 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Target must succeed a [Saving Throw](../../core-rules/saving-throws.md) or become [Feeble](https://bg3.wiki/wiki/Feeble).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Arcane Arrow](https://bg3.wiki/wiki/Arcane_Arrow)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Arcane Arrow](../other/arcane-arrow.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: Normal weapon range
 
 ## Technical details
@@ -61,15 +61,15 @@ Spell flags
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Deal only half damage with weapon attacks that use [Strength](https://bg3.wiki/wiki/Strength). At the end of each turn, the affected creature can make a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+- Deal only half damage with weapon attacks that use [Strength](../../core-rules/abilities/strength.md). At the end of each turn, the affected creature can make a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to end this condition.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Arcane Archer](https://bg3.wiki/wiki/Arcane_Archer)
+- Class level 3: [Arcane Archer](../../classes/subclasses/arcane-archer.md)
 
 ## Notes
 
@@ -77,4 +77,4 @@ Classes:
 
 ## Bugs
 
-- Due to an incorrectly used `DamageBonus` function, the bonus damage that Arcane Shots deliver on striking an enemy is not doubled on a [critical hit](https://bg3.wiki/wiki/Critical_hit).
+- Due to an incorrectly used `DamageBonus` function, the bonus damage that Arcane Shots deliver on striking an enemy is not doubled on a [critical hit](../../core-rules/critical-hit.md).

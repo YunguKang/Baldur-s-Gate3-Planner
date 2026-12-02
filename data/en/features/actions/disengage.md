@@ -22,15 +22,15 @@ properties:
 
 > See also: [Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape)
 
-**Disengage** is a common [action](https://bg3.wiki/wiki/Action) that allows the user to safely move out of melee range of a threatening enemy without being attacked.
+**Disengage** is a common [action](../../core-rules/resources.md) that allows the user to safely move out of melee range of a threatening enemy without being attacked.
 
 ## Description
 
-Focus on retreating safely. Moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Focus on retreating safely. Moving won't provoke [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -49,8 +49,8 @@ NoCameraMove
 
 Duration: 1 turn
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Related items
 
-- [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume) - Create a small fog cloud when disengaging
+- [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md) - Create a small fog cloud when disengaging

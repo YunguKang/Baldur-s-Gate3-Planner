@@ -17,13 +17,13 @@ uids:
 
 # Slay the Wicked (Slashing)
 
-> See also: [Slay the Wicked (Bludgeoning)](https://bg3.wiki/wiki/Slay_the_Wicked_(Bludgeoning))
+> See also: [Slay the Wicked (Bludgeoning)](slay-the-wicked-bludgeoning.md)
 
 **Slay the Wicked** is a passive feature that increases damage against Fiends and Undead.
 
 ## Description
 
-This weapon deals an additional 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead).
+This weapon deals an additional 1d6 [Slashing](../../core-rules/damage-types/slashing.md) damage against [Fiends](../../races/fiend.md) and [Undead](../../races/undead.md).
 
 ## Technical details
 
@@ -35,7 +35,7 @@ UID
 
 Granted by the weapons:
 
-- [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane)
+- [The Undead Bane](../../equipment/weapons/the-undead-bane.md)
 
 Used by creatures:
 

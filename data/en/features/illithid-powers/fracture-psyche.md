@@ -24,23 +24,23 @@ properties:
 
 # Fracture Psyche
 
-> This article is about the normal illithid power. For the improved full-illithid version, see [Fracture Psyche (Full-illithid)](https://bg3.wiki/wiki/Fracture_Psyche_(Full-illithid)).
+> This article is about the normal illithid power. For the improved full-illithid version, see [Fracture Psyche (Full-illithid)](fracture-psyche-full-illithid.md).
 
-**Fracture Psyche** is an action and [illithid power](https://bg3.wiki/wiki/Illithid_power) available to [Partial-Illithids](https://bg3.wiki/wiki/Partial-Illithid). This ability allows them to reduce an enemy's defences.
+**Fracture Psyche** is an action and [illithid power](illithid-powers.md) available to [Partial-Illithids](https://bg3.wiki/wiki/Partial-Illithid). This ability allows them to reduce an enemy's defences.
 
 ## Description
 
-Invade a target's mind and disrupt its defences. The target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 1.
+Invade a target's mind and disrupt its defences. The target's [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) are reduced by 1.
 
-If the target dies while its psyche is fractured, you can cast [Shatter Psyche](https://bg3.wiki/wiki/Shatter_Psyche) on another target.
+If the target dies while its psyche is fractured, you can cast [Shatter Psyche](shatter-psyche.md) on another target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,7 +54,7 @@ CannotTargetItems, CannotTargetTerrain
 
 ## Grants:
 
-- [Shatter Psyche](https://bg3.wiki/wiki/Shatter_Psyche)
+- [Shatter Psyche](shatter-psyche.md)
 
 ## Condition: Fractured Psyche
 
@@ -62,19 +62,19 @@ CannotTargetItems, CannotTargetTerrain
 
 Duration: 5 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 1.
+- [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md) are reduced by 1.
 
 ## How to learn
 
 Other ways to learn:
 
-- After becoming a [Partial-Illithid](https://bg3.wiki/wiki/Partial-Illithid), unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_powers) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining one of the following:
-  - [Ability Drain](https://bg3.wiki/wiki/Ability_Drain)
-  - [Illithid Expertise](https://bg3.wiki/wiki/Illithid_Expertise)
+- After becoming a [Partial-Illithid](https://bg3.wiki/wiki/Partial-Illithid), unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining one of the following:
+  - [Ability Drain](ability-drain.md)
+  - [Illithid Expertise](illithid-expertise.md)
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access), this power was specific to [Paladins](https://bg3.wiki/wiki/Paladin).
+- In [Early Access](../../meta/early-access.md), this power was specific to [Paladins](../../classes/paladin.md).
 - Despite not being mentioned in the tooltip, Fracture Psyche also reduces the saving throws of the target by 1.

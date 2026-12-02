@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When healing another, the wearer regains 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+When healing another, the wearer regains 1d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Stats functor context: `OnHeal`
 
 Granted by the equipment:
 
-- [Wapira's Crown](https://bg3.wiki/wiki/Wapira%27s_Crown)
+- [Wapira's Crown](../../equipment/headwear/wapiras-crown.md)
 
 ## Notes
 

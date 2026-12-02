@@ -23,17 +23,17 @@ properties:
 
 # Arcane Ammunition
 
-**Arcane Ammunition** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Crossbow of Arcane Force](https://bg3.wiki/wiki/Crossbow_of_Arcane_Force).
+**Arcane Ammunition** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Crossbow of Arcane Force](../../equipment/weapons/crossbow-of-arcane-force.md).
 
 ## Description
 
-Infuse your crossbow bolts with arcane energy. Your ranged weapon attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage.
+Infuse your crossbow bolts with arcane energy. Your ranged weapon attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 1 turn
 
 ## Technical details
@@ -50,10 +50,10 @@ IsDefaultWeaponAction
 
 **[Arcane Ammunition](https://bg3.wiki/wiki/Arcane_Ammunition_(condition))**
 
-- Ranged weapon attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force).
+- Ranged weapon attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Crossbow of Arcane Force](https://bg3.wiki/wiki/Crossbow_of_Arcane_Force)
+- [Crossbow of Arcane Force](../../equipment/weapons/crossbow-of-arcane-force.md)

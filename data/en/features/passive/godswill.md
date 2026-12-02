@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain an additional use of [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge). Once used, it is restored upon taking a [Long Rest](https://bg3.wiki/wiki/Long_Rest).*[See: Bugs]*
+You gain an additional use of [Channel Divinity Charge](../other/channel-divinity-charge.md). Once used, it is restored upon taking a [Long Rest](../../core-rules/resting.md).*[See: Bugs]*
 
 ## Technical details
 
@@ -35,9 +35,9 @@ Stats functor context: `AOnAttack`, `OnCast`
 
 Granted by the equipment:
 
-- [Amulet of the Devout](https://bg3.wiki/wiki/Amulet_of_the_Devout)
+- [Amulet of the Devout](../../equipment/amulets/amulet-of-the-devout.md)
 
 ## Bugs
 
-- Contrary to the in-game description, the additional [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) granted by Godswill restores on a [short rest](https://bg3.wiki/wiki/Short_rest). However if the extra charge is expended and the amulet is unequipped, the extra charge does not reappear if re-equipped before a [long rest](https://bg3.wiki/wiki/Long_rest); at this point it cannot be restored with a short rest.
-- The additional Channel Divinity Charge does not incur the amulet's once-per-rest cooldown if spent on [Destructive Wrath](https://bg3.wiki/wiki/Destructive_Wrath), [Guided Strike](https://bg3.wiki/wiki/Guided_Strike), [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death), or [War God's Blessing](https://bg3.wiki/wiki/War_God%27s_Blessing). If spent in this manner, simply unequipping and reequipping the amulet restores the Channel Divinity Charge.
+- Contrary to the in-game description, the additional [Channel Divinity Charge](../other/channel-divinity-charge.md) granted by Godswill restores on a [short rest](../../core-rules/resting.md). However if the extra charge is expended and the amulet is unequipped, the extra charge does not reappear if re-equipped before a [long rest](../../core-rules/resting.md); at this point it cannot be restored with a short rest.
+- The additional Channel Divinity Charge does not incur the amulet's once-per-rest cooldown if spent on [Destructive Wrath](destructive-wrath.md), [Guided Strike](../actions/guided-strike.md), [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death), or [War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing). If spent in this manner, simply unequipping and reequipping the amulet restores the Channel Divinity Charge.

@@ -13,7 +13,7 @@ wiki_categories:
 
 # Magical Secrets
 
-**Magical Secrets** is a level 6 [College of Lore](https://bg3.wiki/wiki/College_of_Lore), and level 10 base [Bard](https://bg3.wiki/wiki/Bard) class feature in which they learn 2 [Spells](https://bg3.wiki/wiki/Spells) from a set belonging to other classes.
+**Magical Secrets** is a level 6 [College of Lore](../../classes/subclasses/college-of-lore.md), and level 10 base [Bard](../../classes/bard.md) class feature in which they learn 2 [Spells](../../spells/spells.md) from a set belonging to other classes.
 
 ## Description
 
@@ -21,84 +21,84 @@ Your versatile knack for the arcane lets you learn magic from every discipline. 
 
 ## Available Spells
 
-At level 6, [College of Lore](https://bg3.wiki/wiki/College_of_Lore) Bards can learn two spells up to level 3. At level 10, all [Bards](https://bg3.wiki/wiki/Bard) can learn two spells up to level 5.
+At level 6, [College of Lore](../../classes/subclasses/college-of-lore.md) Bards can learn two spells up to level 3. At level 10, all [Bards](../../classes/bard.md) can learn two spells up to level 5.
 
 #### Cantrips
 
-- [Bone Chill](https://bg3.wiki/wiki/Bone_Chill)
-- [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast)
-- [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt)
-- [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost)
-- [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame)
+- [Bone Chill](../../spells/level-0/bone-chill.md)
+- [Eldritch Blast](../../spells/level-0/eldritch-blast.md)
+- [Fire Bolt](../../spells/level-0/fire-bolt.md)
+- [Ray of Frost](../../spells/level-0/ray-of-frost.md)
+- [Sacred Flame](../../spells/level-0/sacred-flame.md)
 
 #### Level 1 Spells
 
-- [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys)
-- [Bless](https://bg3.wiki/wiki/Bless)
-- [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
-- [Command](https://bg3.wiki/wiki/Command)
-- [Entangle](https://bg3.wiki/wiki/Entangle)
-- [False Life](https://bg3.wiki/wiki/False_Life)
-- [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt)
-- [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)
-- [Hex](https://bg3.wiki/wiki/Hex)
-- [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
-- [Ice Knife](https://bg3.wiki/wiki/Ice_Knife)
-- [Magic Missile](https://bg3.wiki/wiki/Magic_Missile)
-- [Sanctuary](https://bg3.wiki/wiki/Sanctuary)
-- [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite)
+- [Armour of Agathys](../../spells/level-1/armour-of-agathys.md)
+- [Bless](../../spells/level-1/bless.md)
+- [Chromatic Orb](../../spells/level-1/chromatic-orb.md)
+- [Command](../../spells/level-1/command.md)
+- [Entangle](../../spells/level-1/entangle.md)
+- [False Life](../../spells/level-1/false-life.md)
+- [Guiding Bolt](../../spells/level-1/guiding-bolt.md)
+- [Hellish Rebuke](../../spells/level-1/hellish-rebuke.md)
+- [Hex](../../spells/level-1/hex.md)
+- [Hunter's Mark](../../spells/level-1/hunters-mark.md)
+- [Ice Knife](../../spells/level-1/ice-knife.md)
+- [Magic Missile](../../spells/level-1/magic-missile.md)
+- [Sanctuary](../../spells/level-1/sanctuary.md)
+- [Thunderous Smite](../../spells/level-1/thunderous-smite.md)
 
 #### Level 2 Spells
 
-- [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock)
-- [Blur](https://bg3.wiki/wiki/Blur)
-- [Darkness](https://bg3.wiki/wiki/Darkness)
-- [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell))
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-- [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace)
-- [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement)
-- [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray)
-- [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
-- [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon)
-- [Web](https://bg3.wiki/wiki/Web)
+- [Arcane Lock](../../spells/level-2/arcane-lock.md)
+- [Blur](../../spells/level-2/blur.md)
+- [Darkness](../../spells/level-2/darkness.md)
+- [Darkvision](../../spells/level-2/darkvision-spell.md)
+- [Misty Step](../../spells/level-2/misty-step.md)
+- [Pass Without Trace](../../spells/level-2/pass-without-trace.md)
+- [Ray of Enfeeblement](../../spells/level-2/ray-of-enfeeblement.md)
+- [Scorching Ray](../../spells/level-2/scorching-ray.md)
+- [Spike Growth](../../spells/level-2/spike-growth.md)
+- [Spiritual Weapon](../../spells/level-2/spiritual-weapon.md)
+- [Web](../../spells/level-2/web.md)
 
 #### Level 3 Spells
 
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Counterspell](https://bg3.wiki/wiki/Counterspell)
-- [Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle)
-- [Daylight](https://bg3.wiki/wiki/Daylight)
-- [Fireball](https://bg3.wiki/wiki/Fireball)
-- [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form)
-- [Grant Flight](https://bg3.wiki/wiki/Grant_Flight)
-- [Haste](https://bg3.wiki/wiki/Haste)
-- [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar)
-- [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)
-- [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word)
-- [Remove Curse](https://bg3.wiki/wiki/Remove_Curse)
-- [Revivify](https://bg3.wiki/wiki/Revivify)
-- [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-- [Slow](https://bg3.wiki/wiki/Slow)
-- [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians)
-- [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
-- [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality)
+- [Animate Dead](../../spells/level-3/animate-dead.md)
+- [Call Lightning](../../spells/level-3/call-lightning.md)
+- [Counterspell](../../spells/level-3/counterspell.md)
+- [Crusader's Mantle](../../spells/level-3/crusaders-mantle.md)
+- [Daylight](../../spells/level-3/daylight.md)
+- [Fireball](../../spells/level-3/fireball.md)
+- [Gaseous Form](../../spells/level-3/gaseous-form.md)
+- [Grant Flight](../../spells/level-3/grant-flight.md)
+- [Haste](../../spells/level-3/haste.md)
+- [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md)
+- [Lightning Bolt](../../spells/level-3/lightning-bolt.md)
+- [Mass Healing Word](../../spells/level-3/mass-healing-word.md)
+- [Remove Curse](../../spells/level-3/remove-curse.md)
+- [Revivify](../../spells/level-3/revivify.md)
+- [Sleet Storm](../../spells/level-3/sleet-storm.md)
+- [Slow](../../spells/level-3/slow.md)
+- [Spirit Guardians](../../spells/level-3/spirit-guardians.md)
+- [Vampiric Touch](../../spells/level-3/vampiric-touch.md)
+- [Warden of Vitality](../../spells/level-3/warden-of-vitality.md)
 
 #### Level 4 Spells
 
-- [Banishment](https://bg3.wiki/wiki/Banishment)
-- [Blight](https://bg3.wiki/wiki/Blight)
-- [Death Ward](https://bg3.wiki/wiki/Death_Ward)
-- [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)
-- [Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
-- [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith)
-- [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
-- [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
+- [Banishment](../../spells/level-4/banishment.md)
+- [Blight](../../spells/level-4/blight.md)
+- [Death Ward](../../spells/level-4/death-ward.md)
+- [Dominate Beast](../../spells/level-4/dominate-beast.md)
+- [Fire Shield](../../spells/level-4/fire-shield.md)
+- [Guardian of Faith](../../spells/level-4/guardian-of-faith.md)
+- [Ice Storm](../../spells/level-4/ice-storm.md)
+- [Wall of Fire](../../spells/level-4/wall-of-fire.md)
 
 #### Level 5 Spells
 
-- [Banishing Smite](https://bg3.wiki/wiki/Banishing_Smite)
-- [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)
-- [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
-- [Contagion](https://bg3.wiki/wiki/Contagion)
-- [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
+- [Banishing Smite](../../spells/level-5/banishing-smite.md)
+- [Cone of Cold](../../spells/level-5/cone-of-cold.md)
+- [Conjure Elemental](../../spells/level-5/conjure-elemental.md)
+- [Contagion](../../spells/level-5/contagion.md)
+- [Wall of Stone](../../spells/level-5/wall-of-stone.md)

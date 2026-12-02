@@ -19,11 +19,11 @@ properties:
 
 # Radiant Shockwave
 
-**Radiant Shockwave** is an action automatically triggered upon dealing [Radiant](https://bg3.wiki/wiki/Radiant) damage while wearing [Luminous Armour](https://bg3.wiki/wiki/Luminous_Armour). It spreads [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) to all nearby enemies, disrupting their accuracy when making attacks.
+**Radiant Shockwave** is an action automatically triggered upon dealing [Radiant](../../core-rules/damage-types/radiant.md) damage while wearing [Luminous Armour](../../equipment/armour/luminous-armour.md). It spreads [Radiating Orb](../../conditions/radiating-orb.md) to all nearby enemies, disrupting their accuracy when making attacks.
 
 ## Description
 
-Inflict [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) in a 3 m (10 ft) radius.
+Inflict [Radiating Orb](../../conditions/radiating-orb.md) in a 3 m (10 ft) radius.
 
 ## Properties
 
@@ -43,11 +43,11 @@ Spell flags
 
 ## Condition: Radiating Orb
 
-**[Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb)**
+**[Radiating Orb](../../conditions/radiating-orb.md)**
 
 Duration: 2 turns
 
-- Affected entity has **-1** to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) per remaining turn. It also sheds bright light in an area surrounding it.
+- Affected entity has **-1** to [Attack Rolls](../../core-rules/attacks.md) per remaining turn. It also sheds bright light in an area surrounding it.
 
 - Reduce the duration by 2 each time the entity makes an attack.
 
@@ -55,9 +55,9 @@ Duration: 2 turns
 
 Granted by items:
 
-- [Luminous Armour](https://bg3.wiki/wiki/Luminous_Armour)
+- [Luminous Armour](../../equipment/armour/luminous-armour.md)
 
 ## Notes
 
-- If a spell which deals radiant damage is used, the Shockwave centre changes based on the type: for targeted spells like [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) the centre is on the *target*, for aimed spells like [Sunbeam](https://bg3.wiki/wiki/Sunbeam) it is on the *cursor*, and for aura spells like [Radiance of the Dawn](https://bg3.wiki/wiki/Radiance_of_the_Dawn) it remains around the *caster*.
+- If a spell which deals radiant damage is used, the Shockwave centre changes based on the type: for targeted spells like [Sacred Flame](../../spells/level-0/sacred-flame.md) the centre is on the *target*, for aimed spells like [Sunbeam](../../spells/level-6/sunbeam.md) it is on the *cursor*, and for aura spells like [Radiance of the Dawn](radiance-of-the-dawn.md) it remains around the *caster*.
 - Radiant Shockwave also affects neutral creatures.

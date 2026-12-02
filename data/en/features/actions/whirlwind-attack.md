@@ -24,20 +24,20 @@ properties:
 
 # Whirlwind Attack
 
-> This article is about the Hunter weapon action. For the version granted by Belm or The Dancing Breeze, see [Whirlwind Attack (Weapon Action)](https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)).
+> This article is about the Hunter weapon action. For the version granted by Belm or The Dancing Breeze, see [Whirlwind Attack (Weapon Action)](whirlwind-attack-weapon-action.md).
 
-**Whirlwind Attack** is a [Hunter](https://bg3.wiki/wiki/Hunter) ranger class action. This ability allows Hunters to attack every enemy around them with a melee attack rather than a single target.
+**Whirlwind Attack** is a [Hunter](../../classes/subclasses/hunter.md) ranger class action. This ability allows Hunters to attack every enemy around them with a melee attack rather than a single target.
 
 ## Description
 
-Strike out at all nearby foes, making separate [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against each target.
+Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - AoE: 2 m (7 ft) Radius
   - Targets: All enemies and objects in the AoE
 
@@ -55,43 +55,43 @@ Spell flags
 
 Classes:
 
-- Class level 11: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 11: [Hunter](../../classes/subclasses/hunter.md)
 
 ## Notes
 
-- Since this attack only hits enemies, it can safely be used in place of a normal melee attack without worrying about friendly fire. This differs from the ranged version of this attack, [Volley](https://bg3.wiki/wiki/Volley), which can damage allies.
+- Since this attack only hits enemies, it can safely be used in place of a normal melee attack without worrying about friendly fire. This differs from the ranged version of this attack, [Volley](volley.md), which can damage allies.
 - The radius is 2 m (7 ft) while the corresponding ranged attack Volley has a radius of 3 m (10 ft).
-- [Extra Reach](https://bg3.wiki/wiki/Extra_Reach) does not increase the radius of Whirlwind.
+- [Extra Reach](../../equipment/weapon-properties/extra-reach.md) does not increase the radius of Whirlwind.
 - Some properties of items are applied to every creature which is hit, but some are applied only to a single creature.
   - There does not seem to be a *simple* rule which is hit if only a single creature is hit.
   - It is not obvious which properties apply to every and which only to a single creature.
   - A list of some useful properties which are applied to every hit enemy:
-    - [Amulet of Bhaal](https://bg3.wiki/wiki/Amulet_of_Bhaal): Bleed
-    - [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst): Piercing vulnerability
+    - [Amulet of Bhaal](../../equipment/amulets/amulet-of-bhaal.md): Bleed
+    - [Bloodthirst](../../equipment/weapons/bloodthirst.md): Piercing vulnerability
     - [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves): Mental Fatigue
-    - [Coatings](https://bg3.wiki/wiki/Coatings) excluding all toxins, Oil of Diminution (only Reduced, -1 Weapon Enchantment still applies to every roll), and Oil of Bane
-    - [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost)
+    - [Coatings](../../items/consumables/coatings.md) excluding all toxins, Oil of Diminution (only Reduced, -1 Weapon Enchantment still applies to every roll), and Oil of Bane
+    - [Encrusted with Frost](../../conditions/encrusted-with-frost.md)
     - [Gloves of Baneful Striking](https://bg3.wiki/wiki/Gloves_of_Baneful_Striking): 1d4 penalty to saving throws
     - [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power): Bane
-    - [Hellbeard Halberd](https://bg3.wiki/wiki/Hellbeard_Halberd): Poisoning
-    - [Helmet of Arcane Acuity](https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity): Arcane Acuity
-    - [Jagged Spear](https://bg3.wiki/wiki/Jagged_Spear): disadvantage on Constitution saves
-    - [Loviatar's Scourge](https://bg3.wiki/wiki/Loviatar%27s_Scourge): AoE Necrotic damage
-    - [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard): AoE Thunder damage
-    - [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb)
-    - [Ring of Spiteful Thunder](https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder): Daze
-    - [Shattered Flail](https://bg3.wiki/wiki/Shattered_Flail): healing
+    - [Hellbeard Halberd](../../equipment/weapons/hellbeard-halberd.md): Poisoning
+    - [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md): Arcane Acuity
+    - [Jagged Spear](../../equipment/weapons/jagged-spear.md): disadvantage on Constitution saves
+    - [Loviatar's Scourge](../../equipment/weapons/loviatars-scourge.md): AoE Necrotic damage
+    - [Punch-Drunk Bastard](../../equipment/weapons/punch-drunk-bastard.md): AoE Thunder damage
+    - [Radiating Orb](../../conditions/radiating-orb.md)
+    - [Ring of Spiteful Thunder](../../equipment/rings/ring-of-spiteful-thunder.md): Daze
+    - [Shattered Flail](../../equipment/weapons/shattered-flail.md): healing
     - [Sussur](https://bg3.wiki/wiki/Sussur) weapons: Silence
-    - [Sword of Chaos](https://bg3.wiki/wiki/Sword_of_Chaos): healing
-    - [The Skinburster](https://bg3.wiki/wiki/The_Skinburster): Force Conduit
-    - [Vision of the Absolute](https://bg3.wiki/wiki/Vision_of_the_Absolute): Blind
-    - [Trident of the Waves](https://bg3.wiki/wiki/Trident_of_the_Waves): Wet
+    - [Sword of Chaos](../../equipment/weapons/sword-of-chaos.md): healing
+    - [The Skinburster](../../equipment/weapons/the-skinburster.md): Force Conduit
+    - [Vision of the Absolute](../../equipment/weapons/vision-of-the-absolute.md): Blind
+    - [Trident of the Waves](../../equipment/weapons/trident-of-the-waves.md): Wet
   - A list of some useful properties which are applied only to a single creature:
-    - The following [Coatings](https://bg3.wiki/wiki/Coatings): All toxins, Oil of Diminution (only Reduced, -1 Weapon Enchantment still applies to every roll), and Oil of Bane
-    - [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity): Arcane Acuity
-    - [Hat of Storm Scion's Power](https://bg3.wiki/wiki/Hat_of_Storm_Scion%27s_Power): Arcane Acuity
-    - [Nature's Snare](https://bg3.wiki/wiki/Nature%27s_Snare): Ensnare
-    - [Reverberation](https://bg3.wiki/wiki/Reverberation)
-    - [Ritual Axe](https://bg3.wiki/wiki/Ritual_Axe): Bane
-    - [Snowburst Ring](https://bg3.wiki/wiki/Snowburst_Ring): Ice surface
-    - [Staff of the Ram](https://bg3.wiki/wiki/Staff_of_the_Ram): Stun
+    - The following [Coatings](../../items/consumables/coatings.md): All toxins, Oil of Diminution (only Reduced, -1 Weapon Enchantment still applies to every roll), and Oil of Bane
+    - [Hat of Fire Acuity](../../equipment/headwear/hat-of-fire-acuity.md): Arcane Acuity
+    - [Hat of Storm Scion's Power](../../equipment/headwear/hat-of-storm-scions-power.md): Arcane Acuity
+    - [Nature's Snare](../../equipment/weapons/natures-snare.md): Ensnare
+    - [Reverberation](../../conditions/reverberation.md)
+    - [Ritual Axe](../../equipment/weapons/ritual-axe.md): Bane
+    - [Snowburst Ring](../../equipment/rings/snowburst-ring.md): Ice surface
+    - [Staff of the Ram](../../equipment/weapons/staff-of-the-ram.md): Stun

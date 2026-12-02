@@ -16,11 +16,11 @@ uids:
 
 # Urban Tracker
 
-**Urban Tracker** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Natural Explorer](https://bg3.wiki/wiki/Natural_Explorer). Grants you proficiency in Sleight of Hand, as you are an expert in navigating cities.
+**Urban Tracker** is a [Ranger](../../classes/ranger.md) passive feature of [Natural Explorer](../other/natural-explorer.md). Grants you proficiency in Sleight of Hand, as you are an expert in navigating cities.
 
 ## Description
 
-An expert at navigating the wild within the city, you gain [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Proficiency](https://bg3.wiki/wiki/Proficiency).
+An expert at navigating the wild within the city, you gain [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Proficiency](../../core-rules/proficiency.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)

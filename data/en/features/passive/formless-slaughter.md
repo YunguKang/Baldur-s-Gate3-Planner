@@ -40,4 +40,4 @@ Stats functor context: `OnStatusApplied`
 
 Granted by the equipment:
 
-- [Mutilated Carapace](https://bg3.wiki/wiki/Mutilated_Carapace)
+- [Mutilated Carapace](../../equipment/armour/mutilated-carapace.md)

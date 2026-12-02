@@ -16,7 +16,7 @@ uids:
 
 # Commander's Strike (passive feature)
 
-**Commander's Strike** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants the class action [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike).
+**Commander's Strike** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants the class action [Commander's Strike](../actions/commanders-strike.md).
 
 ## Description
 
@@ -30,12 +30,12 @@ UID
 
 ## Grants:
 
-- [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike)
+- [Commander's Strike](../actions/commanders-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept (feat)](https://bg3.wiki/wiki/Martial_Adept_(feat))
+Granted by the feats: [Martial Adept (feat)](../../feats/feats.md)

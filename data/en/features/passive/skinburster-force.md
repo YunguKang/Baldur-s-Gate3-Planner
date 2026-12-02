@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-When the wielder deals melee damage with this weapon, they gain 2 turns of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit).
+When the wielder deals melee damage with this weapon, they gain 2 turns of [Force Conduit](../../conditions/force-conduit.md).
 
 ## Technical details
 
@@ -34,19 +34,19 @@ Stats functor context: `OnDamage`
 
 ## Condition: Force Conduit
 
-**[Force Conduit](https://bg3.wiki/wiki/Force_Conduit)**
+**[Force Conduit](../../conditions/force-conduit.md)**
 
 Duration: 2 turns
 
-- [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage against the affected entity is reduced by 1 per turn remaining.
-- If the entity takes damage while it has 5 or more turns remaining, it deals 1d4 [Force](https://bg3.wiki/wiki/Force)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage in a 6 m (20 ft) radius.
+- [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage against the affected entity is reduced by 1 per turn remaining.
+- If the entity takes damage while it has 5 or more turns remaining, it deals 1d4 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage in a 6 m (20 ft) radius.
 - Maximum Duration: 7 turns.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [The Skinburster](https://bg3.wiki/wiki/The_Skinburster)
+- [The Skinburster](../../equipment/weapons/the-skinburster.md)
 
 ## Notes
 
@@ -54,5 +54,5 @@ Granted by the weapons:
 
 ## Bugs
 
-- Skinburster Force triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) and the various [Smite](https://bg3.wiki/wiki/Smite) spells.
-- After successfully dealing damage with an attack, this passive's code incorrectly checks the *target* of the attack for turns of Force Conduit instead of the *attacker*, and applies certain technical conditions to the target instead of the attacker. As a result, this passive triggers effects such as [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill) from [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat) against the target.
+- Skinburster Force triggers multiple times per attack with spells that are considered weapon attacks and include multiple `DealDamage` functions, such as [Booming Blade](../../spells/level-0/booming-blade.md) and the various [Smite](../../spells/other/smite.md) spells.
+- After successfully dealing damage with an attack, this passive's code incorrectly checks the *target* of the attack for turns of Force Conduit instead of the *attacker*, and applies certain technical conditions to the target instead of the attacker. As a result, this passive triggers effects such as [Coldbrim Chill](coldbrim-chill.md) from [Coldbrim Hat](../../equipment/headwear/coldbrim-hat.md) against the target.

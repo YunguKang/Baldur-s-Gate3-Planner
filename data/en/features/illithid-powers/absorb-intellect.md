@@ -28,22 +28,22 @@ properties:
 
 # Absorb Intellect
 
-> This article is about the illithid power. For the upgraded [full-illithid](https://bg3.wiki/wiki/Full-illithid) version, see [Synaptic Consumption](https://bg3.wiki/wiki/Synaptic_Consumption).
+> This article is about the illithid power. For the upgraded [full-illithid](../../races/full-illithid.md) version, see [Synaptic Consumption](synaptic-consumption.md).
 
-**Absorb Intellect** is an [illithid power](https://bg3.wiki/wiki/Illithid_powers) which saps a target's [Intelligence](https://bg3.wiki/wiki/Intelligence) and heals the user over time. The healing per turn and Intelligence reduction starts at 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) and -1 respectively and increases by a stacking 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) and -1 reduction each subsequent turn for 5 turns.
+**Absorb Intellect** is an [illithid power](illithid-powers.md) which saps a target's [Intelligence](../../core-rules/abilities/intelligence.md) and heals the user over time. The healing per turn and Intelligence reduction starts at 1d8 [Hit Points](../../core-rules/hit-points.md) and -1 respectively and increases by a stacking 1d8 [Hit Points](../../core-rules/hit-points.md) and -1 reduction each subsequent turn for 5 turns.
 
 ## Description
 
-Gobble up a foe's intellect, lowering their [Intelligence](https://bg3.wiki/wiki/Intelligence) by 1 per turn and healing your wounds for 5 turns.
+Gobble up a foe's intellect, lowering their [Intelligence](../../core-rules/abilities/intelligence.md) by 1 per turn and healing your wounds for 5 turns.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 15~120**: 1d8 [Healing](https://bg3.wiki/wiki/Healing) (On initial application)+ 2d8 [Healing](https://bg3.wiki/wiki/Healing) (After 1 turn)+ 3d8 [Healing](https://bg3.wiki/wiki/Healing) (After 2 turns)+ 4d8 [Healing](https://bg3.wiki/wiki/Healing) (After 3 turn)+ 5d8 [Healing](https://bg3.wiki/wiki/Healing) (After 4 turns)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 15~120**: 1d8 [Healing](../../core-rules/healing.md) (On initial application)+ 2d8 [Healing](../../core-rules/healing.md) (After 1 turn)+ 3d8 [Healing](../../core-rules/healing.md) (After 2 turns)+ 4d8 [Healing](../../core-rules/healing.md) (After 3 turn)+ 5d8 [Healing](../../core-rules/healing.md) (After 4 turns)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 5 turns
 
 ## Technical details
@@ -58,22 +58,22 @@ CannotTargetItems, CannotTargetTerrain, DisableBlood, [IsHarmful](https://bg3.wi
 
 ## Condition: Absorbed Intellect (stage 1)
 
-**[Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_1))**
+**[Absorbed Intellect](../../conditions/absorbed-intellect-stage-1.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) is being reduced by 1.
-- Regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- [Intelligence](../../core-rules/abilities/intelligence.md) is being reduced by 1.
+- Regain 1d8 [Hit Points](../../core-rules/hit-points.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_power) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining one of the following:
-  - [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes)
-  - [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape)
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining one of the following:
+  - [Perilous Stakes](perilous-stakes.md)
+  - [Displacer Beast Shape](displacer-beast-shape.md)
 
 ## Notes
 
@@ -81,4 +81,4 @@ Other ways to learn:
 
 ## Bugs
 
-- There is a brief instant where each stage of the Absorbed Intellect condition overlaps with the next, causing both Intelligence penalties to apply at the same time and causing a creature to become [Atrophied](https://bg3.wiki/wiki/Atrophied) if its Intelligence becomes 0 in that brief instant. For example, a creature with 9 Intelligence becomes Atrophied when [Absorbed Intellect (Stage 4)](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_4)) becomes [Absorbed Intellect (Stage 5)](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_5)).
+- There is a brief instant where each stage of the Absorbed Intellect condition overlaps with the next, causing both Intelligence penalties to apply at the same time and causing a creature to become [Atrophied](../../conditions/atrophied.md) if its Intelligence becomes 0 in that brief instant. For example, a creature with 9 Intelligence becomes Atrophied when [Absorbed Intellect (Stage 4)](../../conditions/absorbed-intellect-stage-4.md) becomes [Absorbed Intellect (Stage 5)](../../conditions/absorbed-intellect-stage-5.md).

@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-Increase your [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge) by 1. This additional charge is restored upon taking a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Increase your [Wild Shape Charge](../other/wild-shape-charge.md) by 1. This additional charge is restored upon taking a [Long Rest](../../core-rules/resting.md).
 
 ## Technical details
 
@@ -35,8 +35,8 @@ Stats functor context: `OnAttack`, `OnCast`, `OnCastResolved`
 
 Granted by the equipment:
 
-- [Shapeshifter Hat](https://bg3.wiki/wiki/Shapeshifter_Hat)
+- [Shapeshifter Hat](../../equipment/headwear/shapeshifter-hat.md)
 
 ## Bugs
 
-- Due to a coding error, Nature's Embrace can grant an extra charge of [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge) *per character* per long rest.
+- Due to a coding error, Nature's Embrace can grant an extra charge of [Wild Shape Charge](../other/wild-shape-charge.md) *per character* per long rest.

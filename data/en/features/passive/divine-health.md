@@ -16,11 +16,11 @@ uids:
 
 # Divine Health
 
-**Divine Health** is a [Paladin](https://bg3.wiki/wiki/Paladin) passive feature that makes them immune to [disease](https://bg3.wiki/wiki/Disease).
+**Divine Health** is a [Paladin](../../classes/paladin.md) passive feature that makes them immune to [disease](../../conditions/technical/diseased-status-group.md).
 
 ## Description
 
-The divine magic flowing within you prevents [disease](https://bg3.wiki/wiki/Disease) from affecting you.
+The divine magic flowing within you prevents [disease](../../conditions/technical/diseased-status-group.md) from affecting you.
 
 ## Technical details
 
@@ -34,12 +34,12 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 3: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 3: [Paladin](../../classes/paladin.md)
 
 Used by creatures:
 
-- [Anders](https://bg3.wiki/wiki/Anders), [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Arden](https://bg3.wiki/wiki/Arden), [Aylin](https://bg3.wiki/wiki/Aylin), [Bareki](https://bg3.wiki/wiki/Bareki), [Bennel](https://bg3.wiki/wiki/Bennel), [Brammels](https://bg3.wiki/wiki/Brammels), [Brinn](https://bg3.wiki/wiki/Brinn), [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Dugg](https://bg3.wiki/wiki/Dugg), [Edvidge](https://bg3.wiki/wiki/Edvidge), [Falla](https://bg3.wiki/wiki/Falla), [Faril](https://bg3.wiki/wiki/Faril), [Forstum](https://bg3.wiki/wiki/Forstum), [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin), [Humgoole](https://bg3.wiki/wiki/Humgoole), [Iogar](https://bg3.wiki/wiki/Iogar), [Karol](https://bg3.wiki/wiki/Karol), [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Klen](https://bg3.wiki/wiki/Klen), [Krizt](https://bg3.wiki/wiki/Krizt), [Lewis Morell](https://bg3.wiki/wiki/Lewis_Morell), [Malik (zealot)](https://bg3.wiki/wiki/Malik_(zealot)), [Minthara](https://bg3.wiki/wiki/Minthara), [Mofty](https://bg3.wiki/wiki/Mofty), [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver), [Munish](https://bg3.wiki/wiki/Munish), [Nadi](https://bg3.wiki/wiki/Nadi), [Nickelow](https://bg3.wiki/wiki/Nickelow), [Niram](https://bg3.wiki/wiki/Niram), [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight), [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch), [Renan](https://bg3.wiki/wiki/Renan), [Rylveth](https://bg3.wiki/wiki/Rylveth), [Samwell Staxford](https://bg3.wiki/wiki/Samwell_Staxford), [Soreni](https://bg3.wiki/wiki/Soreni), [Taslim](https://bg3.wiki/wiki/Taslim), [Vikki](https://bg3.wiki/wiki/Vikki), [Zevlor](https://bg3.wiki/wiki/Zevlor), [Zira](https://bg3.wiki/wiki/Zira)
+- [Anders](../../creatures/anders.md), [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Arden](https://bg3.wiki/wiki/Arden), [Aylin](../../creatures/aylin.md), [Bareki](https://bg3.wiki/wiki/Bareki), [Bennel](https://bg3.wiki/wiki/Bennel), [Brammels](https://bg3.wiki/wiki/Brammels), [Brinn](https://bg3.wiki/wiki/Brinn), [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Dugg](https://bg3.wiki/wiki/Dugg), [Edvidge](https://bg3.wiki/wiki/Edvidge), [Falla](https://bg3.wiki/wiki/Falla), [Faril](https://bg3.wiki/wiki/Faril), [Forstum](https://bg3.wiki/wiki/Forstum), [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin), [Humgoole](https://bg3.wiki/wiki/Humgoole), [Iogar](https://bg3.wiki/wiki/Iogar), [Karol](https://bg3.wiki/wiki/Karol), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Klen](https://bg3.wiki/wiki/Klen), [Krizt](../../creatures/krizt.md), [Lewis Morell](https://bg3.wiki/wiki/Lewis_Morell), [Malik (zealot)](../../creatures/malik-zealot.md), [Minthara](../../creatures/minthara.md), [Mofty](https://bg3.wiki/wiki/Mofty), [Moonlight Sliver](../../creatures/moonlight-sliver.md), [Munish](https://bg3.wiki/wiki/Munish), [Nadi](https://bg3.wiki/wiki/Nadi), [Nickelow](https://bg3.wiki/wiki/Nickelow), [Niram](https://bg3.wiki/wiki/Niram), [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch), [Renan](https://bg3.wiki/wiki/Renan), [Rylveth](https://bg3.wiki/wiki/Rylveth), [Samwell Staxford](https://bg3.wiki/wiki/Samwell_Staxford), [Soreni](https://bg3.wiki/wiki/Soreni), [Taslim](https://bg3.wiki/wiki/Taslim), [Vikki](https://bg3.wiki/wiki/Vikki), [Zevlor](../../creatures/zevlor.md), [Zira](https://bg3.wiki/wiki/Zira)
 
 ## Brief preview
 
-Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
+Immune to [disease](../../conditions/technical/diseased-status-group.md) effects.

@@ -29,23 +29,23 @@ properties:
 
 # Grand Slam
 
-**Grand Slam** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to users of [Corpsegrinder](https://bg3.wiki/wiki/Corpsegrinder) that deals extra damage and potentially pushes them away.
+**Grand Slam** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to users of [Corpsegrinder](../../equipment/weapons/corpsegrinder.md) that deals extra damage and potentially pushes them away.
 
 ## Description
 
-Slam your weapon into the ground, dealing additional [Thunder](https://bg3.wiki/wiki/Thunder) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus), thunderously impacting nearby foes and possibly pushing them away.
+Slam your weapon into the ground, dealing additional [Thunder](../../core-rules/damage-types/thunder.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md), thunderously impacting nearby foes and possibly pushing them away.
 
 The target can't be pushed if it is Large or Huge in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2) (On Save: Targets still take half damage.)
   - AoE: 3 m (10 ft) Radius
-  - Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance) (from AoE centre)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Pushes: [Shove distance](shove.md) (from AoE centre)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -61,19 +61,19 @@ Spell flags
 
 Granted by items:
 
-- [Corpsegrinder](https://bg3.wiki/wiki/Corpsegrinder)
+- [Corpsegrinder](../../equipment/weapons/corpsegrinder.md)
 
 ## Notes
 
-- This action does not count as an attack for the purposes of [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) and requires the wielder's full [Action](https://bg3.wiki/wiki/Resources#Action).
+- This action does not count as an attack for the purposes of [Extra Attack](../passive/extra-attack.md) and requires the wielder's full [Action](../../core-rules/resources.md).
 
 ## Bugs
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
-  - [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy)
-  - [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)
-  - [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
-  - [Wrath](https://bg3.wiki/wiki/Wrath)
+  - [Arcane Synergy](../../conditions/arcane-synergy.md)
+  - [Great Weapon Master: All In](../passive/great-weapon-master-all-in.md)
+  - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
+  - [Wrath](../../conditions/wrath.md)
 - Despite the tooltip warning, [Large](https://bg3.wiki/wiki/Large) and bigger sized targets are pushed back.
-- The combat log erroneously shows the formula for [spell save DC](https://bg3.wiki/wiki/Spell_save_DC) in the saving throw, often showing a calculation that does not add up to the final DC. The actual value is calculated using [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
+- The combat log erroneously shows the formula for [spell save DC](../../core-rules/dice-rolls.md) in the saving throw, often showing a calculation that does not add up to the final DC. The actual value is calculated using [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC).
 - Creatures knocked off ledges will not receive fall damage.

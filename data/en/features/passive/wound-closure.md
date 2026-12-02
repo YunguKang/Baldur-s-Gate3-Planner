@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When [Downed](https://bg3.wiki/wiki/Downed), automatically stabilise at the start of the turn.
+When [Downed](../../conditions/downed.md), automatically stabilise at the start of the turn.
 
 ## Technical details
 
@@ -42,4 +42,4 @@ Duration: 1 turn
 
 Granted by the equipment:
 
-- [Periapt of Wound Closure](https://bg3.wiki/wiki/Periapt_of_Wound_Closure)
+- [Periapt of Wound Closure](../../equipment/amulets/periapt-of-wound-closure.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-One of a magical pair of rings, this allows the wearer to cast [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) on a creature wearing the [matching ring](https://bg3.wiki/wiki/True_Love%27s_Caress).
+One of a magical pair of rings, this allows the wearer to cast [Warding Bond](../../spells/level-2/warding-bond.md) once per [Long Rest](../../core-rules/resting.md) on a creature wearing the [matching ring](../../equipment/rings/true-loves-caress.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [True Love's Embrace](https://bg3.wiki/wiki/True_Love%27s_Embrace)
+- [True Love's Embrace](../../equipment/rings/true-loves-embrace.md)

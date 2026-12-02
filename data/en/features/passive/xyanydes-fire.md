@@ -22,13 +22,13 @@ properties:
 
 ## Description
 
-Once per [short rest](https://bg3.wiki/wiki/Short_rest), you can encase a target in [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition)) for 2 turns if you miss an attack against it.
+Once per [short rest](../../core-rules/resting.md), you can encase a target in [Faerie Fire](../../conditions/faerie-fire-condition.md) for 2 turns if you miss an attack against it.
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -42,22 +42,22 @@ Stats functor context: `OnAttack`
 
 ## Condition: Faerie Fire
 
-**[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition))**
+**[Faerie Fire](../../conditions/faerie-fire-condition.md)**
 
 Duration: 2 turns
 
-- Shedding dim light. Incoming attacks have [Advantage](https://bg3.wiki/wiki/Advantage). Cannot be [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Shedding dim light. Incoming attacks have [Advantage](../../core-rules/advantage.md). Cannot be [Invisible](../../core-rules/conditions.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Xyanyde](https://bg3.wiki/wiki/Xyanyde)
+- [Xyanyde](../../equipment/weapons/xyanyde.md)
 
 Used by creatures:
 
-- [Minthara](https://bg3.wiki/wiki/Minthara)
+- [Minthara](../../creatures/minthara.md)
 
 ## Brief preview
 
-Once per [short rest](https://bg3.wiki/wiki/Short_rest), can encase a target in [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) for 2 turns after missing an attack against it.
+Once per [short rest](../../core-rules/resting.md), can encase a target in [Faerie Fire](../../spells/level-1/faerie-fire.md) for 2 turns after missing an attack against it.

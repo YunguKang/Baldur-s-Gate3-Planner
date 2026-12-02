@@ -16,11 +16,11 @@ uids:
 
 # Sculptor of Flesh
 
-**Sculptor of Flesh** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You learn how to cast **Polymorph**.
+**Sculptor of Flesh** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You learn how to cast **Polymorph**.
 
 ## Description
 
-You can cast [Polymorph](https://bg3.wiki/wiki/Polymorph) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Polymorph](../../spells/level-4/polymorph.md) with a Warlock [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,10 +30,10 @@ UID
 
 ## Grants:
 
-- [Polymorph](https://bg3.wiki/wiki/Polymorph)
+- [Polymorph](../../spells/level-4/polymorph.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 7: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 7: [Warlock](../../classes/warlock.md)

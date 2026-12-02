@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Acidic](https://bg3.wiki/wiki/Acid_(surface)) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+[Acidic](../../core-rules/surfaces/acid-surface.md) surfaces don't affect you, and you are [Resistant](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 Granted by the equipment:
 
-- [Varsh Ko'kuu's Boots](https://bg3.wiki/wiki/Varsh_Ko%27kuu%27s_Boots)
+- [Varsh Ko'kuu's Boots](../../equipment/footwear/varsh-kokuus-boots.md)
 
 Used by creatures:
 
-- [Ko'kuu](https://bg3.wiki/wiki/Ko%27kuu)
+- [Ko'kuu](https://bg3.wiki/wiki/Ko'kuu)
 
 ## Brief preview
 
-[Acidic](https://bg3.wiki/wiki/Acid) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to Acid damage.
+[Acidic](../../core-rules/damage-types/acid.md) surfaces don't affect you, and you are [Resistant](../../core-rules/resistances.md) to Acid damage.

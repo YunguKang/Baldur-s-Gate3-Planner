@@ -16,11 +16,11 @@ uids:
 
 # Mire the Mind
 
-**Mire the Mind** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You learn how to cast **Slow** on enemies.
+**Mire the Mind** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You learn how to cast **Slow** on enemies.
 
 ## Description
 
-You can cast [Slow](https://bg3.wiki/wiki/Slow) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Slow](../../spells/level-3/slow.md) with a Warlock [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -30,10 +30,10 @@ UID
 
 ## Grants:
 
-- [Slow](https://bg3.wiki/wiki/Slow)
+- [Slow](../../spells/level-3/slow.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 5: [Warlock](../../classes/warlock.md)

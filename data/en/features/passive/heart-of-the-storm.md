@@ -20,13 +20,13 @@ uids:
 
 # Heart of the Storm
 
-> Not to be confused with [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm)
+> Not to be confused with [Wrath of the Storm](wrath-of-the-storm.md)
 
-**Heart of the Storm** is a set of two [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery) Sorcerer passive features that create a storm that deals half your Sorcerer level, rounded down, when you cast a lightning or thunder spell.
+**Heart of the Storm** is a set of two [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) Sorcerer passive features that create a storm that deals half your Sorcerer level, rounded down, when you cast a lightning or thunder spell.
 
 ## Description
 
-When you cast a [Spell](https://bg3.wiki/wiki/Spell) of Level 1 or higher that deals Lightning or Thunder damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer Level / 2) [Lightning](https://bg3.wiki/wiki/Lightning) or (Sorcerer Level / 2) [Thunder](https://bg3.wiki/wiki/Thunder).
+When you cast a [Spell](../../spells/spells.md) of Level 1 or higher that deals Lightning or Thunder damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer Level / 2) [Lightning](../../core-rules/damage-types/lightning.md) or (Sorcerer Level / 2) [Thunder](../../core-rules/damage-types/thunder.md).
 
 ## Technical details
 
@@ -40,7 +40,7 @@ Property flags: Highlighted
 
 Heart of the Storm: Lightning
 
-When you cast a spell of Level 1 or higher that deals [Lightning](https://bg3.wiki/wiki/Lightning) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Lightning](https://bg3.wiki/wiki/Lightning).
+When you cast a spell of Level 1 or higher that deals [Lightning](../../core-rules/damage-types/lightning.md) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Lightning](../../core-rules/damage-types/lightning.md).
 
 - UID `Interrupt_HeartOfTheStorm_Lightning`
 
@@ -48,7 +48,7 @@ When you cast a spell of Level 1 or higher that deals [Lightning](https://bg3.wi
 
 Heart of the Storm: Thunder
 
-When you cast a spell of Level 1 or higher that deals [Thunder](https://bg3.wiki/wiki/Thunder) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Thunder](https://bg3.wiki/wiki/Thunder).
+When you cast a spell of Level 1 or higher that deals [Thunder](../../core-rules/damage-types/thunder.md) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Thunder](../../core-rules/damage-types/thunder.md).
 
 - UID `Interrupt_HeartOfTheStorm_Thunder`
 
@@ -56,7 +56,7 @@ When you cast a spell of Level 1 or higher that deals [Thunder](https://bg3.wiki
 
 Classes:
 
-- Class level 6: [Storm Sorcery](https://bg3.wiki/wiki/Storm_Sorcery)
+- Class level 6: [Storm Sorcery](../../classes/subclasses/storm-sorcery.md)
 
 ## Bugs
 

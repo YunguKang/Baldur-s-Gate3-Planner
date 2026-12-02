@@ -15,11 +15,11 @@ uids:
 
 # Skilled
 
-**Skilled** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. You gain Proficiency in 3 Skills of your choice.
+**Skilled** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. You gain Proficiency in 3 Skills of your choice.
 
 ## Description
 
-You have gained [Proficiency](https://bg3.wiki/wiki/Proficiency) in 3 [Skills](https://bg3.wiki/wiki/Skills) of your choice.
+You have gained [Proficiency](../../core-rules/proficiency.md) in 3 [Skills](../../core-rules/abilities.md) of your choice.
 
 ## Technical details
 
@@ -31,4 +31,4 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Skilled (feat)](https://bg3.wiki/wiki/Skilled_(feat))
+Granted by the feats: [Skilled (feat)](../../feats/feats.md)

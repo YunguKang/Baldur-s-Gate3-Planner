@@ -17,11 +17,11 @@ uids:
 
 # Expert Divination
 
-**Expert Divination** is a [Divination School](https://bg3.wiki/wiki/Divination_School) Wizard passive feature which grants an additional Portent Die and allows its user to fulfill prophecies to restore any spent Portent Dice each short rest. These prophecies typically entail casting a spell from a specific school or dealing a specific type of damage.
+**Expert Divination** is a [Divination School](../../classes/subclasses/divination-school.md) Wizard passive feature which grants an additional Portent Die and allows its user to fulfill prophecies to restore any spent Portent Dice each short rest. These prophecies typically entail casting a spell from a specific school or dealing a specific type of damage.
 
 ## Description
 
-You gain an additional [Portent Die](https://bg3.wiki/wiki/Portent). When taking a [Short Rest](https://bg3.wiki/wiki/Short_Rest) you receive a set of [Prophecies](https://bg3.wiki/wiki/Prophecy). Complete them to regain missing Portent Dice.
+You gain an additional [Portent Die](portent.md). When taking a [Short Rest](../../core-rules/resting.md) you receive a set of [Prophecies](https://bg3.wiki/wiki/Prophecy). Complete them to regain missing Portent Dice.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Divination School](https://bg3.wiki/wiki/Divination_School)
+- Class level 6: [Divination School](../../classes/subclasses/divination-school.md)
 
 ## Notes
 
@@ -66,12 +66,12 @@ Classes:
     - [Prophecy: Feign Surprise](https://bg3.wiki/wiki/Prophecy:_Feign_Surprise)
     - [Prophecy: Dead Right](https://bg3.wiki/wiki/Prophecy:_Dead_Right)
     - [Prophecy: Changes](https://bg3.wiki/wiki/Prophecy:_Changes)
-  - [Prophecy: Well-Read](https://bg3.wiki/wiki/Prophecy:_Well-Read): Learn or cast a spell using a [scroll](https://bg3.wiki/wiki/Scroll).
-  - [Prophecy: Delivering Alms](https://bg3.wiki/wiki/Prophecy:_Delivering_Alms): [Help](https://bg3.wiki/wiki/Help) an ally.*[See: Bugs]*
+  - [Prophecy: Well-Read](https://bg3.wiki/wiki/Prophecy:_Well-Read): Learn or cast a spell using a [scroll](../../disambiguation/scroll.md).
+  - [Prophecy: Delivering Alms](https://bg3.wiki/wiki/Prophecy:_Delivering_Alms): [Help](../actions/help.md) an ally.*[See: Bugs]*
   - [Prophecy: Reap Rewards](https://bg3.wiki/wiki/Prophecy:_Reap_Rewards): Kill an enemy.
 
 ## Bugs
 
 - [Prophecy: Delivering Alms](https://bg3.wiki/wiki/Prophecy:_Delivering_Alms) can never be completed because it references a passive which does not exist in the game code.
 - Divination Wizards can only have one die per value, yet the game only ensures unique values for Portent Dice granted after long rests. This means a fulfilled Prophecy might result in no extra die if a wizard already has a die with the same value. For example, a wizard with 2 remaining Portent Dice has a 10% chance of not getting a new die, while a wizard with a single remaining die has a 5% chance.
-- Casting area of effect spells while not in turn-based mode can make prophecies activated by dealing a certain damage type trigger multiple times, resulting in multiple new Portent Dice, often overcoming the limit of 3. For example, casting a [Fireball](https://bg3.wiki/wiki/Fireball) with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) against a group of five enemies while outside of combat and having both [Prophecy: Burn After Reading](https://bg3.wiki/wiki/Prophecy:_Burn_After_Reading) and [Prophecy: Shocking Revelation](https://bg3.wiki/wiki/Prophecy:_Shocking_Revelation) results in up to 10 new Portent Dice for a Divination Wizard, as both prophecies are triggered once per enemy.
+- Casting area of effect spells while not in turn-based mode can make prophecies activated by dealing a certain damage type trigger multiple times, resulting in multiple new Portent Dice, often overcoming the limit of 3. For example, casting a [Fireball](../../spells/level-3/fireball.md) with [Lightning Charges](../../conditions/lightning-charges.md) against a group of five enemies while outside of combat and having both [Prophecy: Burn After Reading](https://bg3.wiki/wiki/Prophecy:_Burn_After_Reading) and [Prophecy: Shocking Revelation](https://bg3.wiki/wiki/Prophecy:_Shocking_Revelation) results in up to 10 new Portent Dice for a Divination Wizard, as both prophecies are triggered once per enemy.

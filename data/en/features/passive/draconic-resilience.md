@@ -16,11 +16,11 @@ uids:
 
 # Draconic Resilience
 
-**Draconic Resilience** is a [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) Sorcerer passive feature that raises the [Sorcerer](https://bg3.wiki/wiki/Sorcerer)'s base [Armour Class](https://bg3.wiki/wiki/Armour_Class) to 13 when not wearing armour.
+**Draconic Resilience** is a [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md) Sorcerer passive feature that raises the [Sorcerer](../../classes/sorcerer.md)'s base [Armour Class](../../core-rules/armour-class.md) to 13 when not wearing armour.
 
 ## Description
 
-Dragon-like scales cover parts of your skin. When you aren't wearing armour, your base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
+Dragon-like scales cover parts of your skin. When you aren't wearing armour, your base [Armour Class](../../core-rules/armour-class.md) is 13.
 
 ## Technical details
 
@@ -36,23 +36,23 @@ Boost context: `OnCreate`, `OnEquip`
 
 Classes:
 
-- Class level 1: [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+- Class level 1: [Draconic Bloodline](../../classes/subclasses/draconic-bloodline.md)
 
 Used by creatures:
 
-- [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius), [Havkelaag](https://bg3.wiki/wiki/Havkelaag), [Jacelyn](https://bg3.wiki/wiki/Jacelyn), [Klaus](https://bg3.wiki/wiki/Klaus)
+- [Aelis Siryasius](../../creatures/aelis-siryasius.md), [Havkelaag](../../creatures/havkelaag.md), [Jacelyn](../../creatures/jacelyn.md), [Klaus](../../creatures/klaus.md)
 
 ## Notes
 
-- The normal base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 10 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity), while this changes it to 13 + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity).
-  - You will still get bonuses from other sources that don't change your base armour class like +1 AC [robes](https://bg3.wiki/wiki/Robes), [Bracers of Defence](https://bg3.wiki/wiki/Bracers_of_Defence), [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith_(condition)), etc.
-- [Helmets](https://bg3.wiki/wiki/Helmets), [gloves](https://bg3.wiki/wiki/Gloves) and [footwear](https://bg3.wiki/wiki/Footwear) marked as [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour) or [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) count as armour, and will prevent Draconic Resilience from working.
-- Draconic Resilience works while wearing a [Shield](https://bg3.wiki/wiki/Shields).
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)), Draconic Resilience, [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian)), [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence_(monk)) and [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)) all change your base armour class and therefore does not stack.
-  - If you have multiple of these you will only get the benefit of the one that gives the most [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Draconic Resilience can work while in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) as long as you have no armour equipped in any slot before transforming.
-  - This effect only works on forms with a base [Armour Class](https://bg3.wiki/wiki/Armour_Class) of less than 13.
+- The normal base [Armour Class](../../core-rules/armour-class.md) is 10 + [Dexterity modifier](../../core-rules/abilities/dexterity.md), while this changes it to 13 + [Dexterity modifier](../../core-rules/abilities/dexterity.md).
+  - You will still get bonuses from other sources that don't change your base armour class like +1 AC [robes](../../equipment/armour/clothing.md), [Bracers of Defence](../../equipment/handwear/bracers-of-defence.md), [Shield of Faith](../../conditions/shield-of-faith-condition.md), etc.
+- [Helmets](../../equipment/other/headwear.md), [gloves](../../equipment/other/handwear.md) and [footwear](../../equipment/other/footwear.md) marked as [Light Armour](../../equipment/armour/armour.md), [Medium Armour](../../equipment/armour/armour.md) or [Heavy Armour](../../equipment/armour/armour.md) count as armour, and will prevent Draconic Resilience from working.
+- Draconic Resilience works while wearing a [Shield](../../equipment/other/shields-equipment.md).
+- [Mage Armour](../../conditions/mage-armour-condition.md), Draconic Resilience, [Unarmoured Defence](unarmoured-defence-barbarian.md), [Unarmoured Defence](unarmoured-defence-monk.md) and [Barkskin](../../conditions/barkskin-condition.md) all change your base armour class and therefore does not stack.
+  - If you have multiple of these you will only get the benefit of the one that gives the most [Armour Class](../../core-rules/armour-class.md).
+- Draconic Resilience can work while in [Wild Shape](../actions/wild-shape.md) as long as you have no armour equipped in any slot before transforming.
+  - This effect only works on forms with a base [Armour Class](../../core-rules/armour-class.md) of less than 13.
 
 ## Brief preview
 
-Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
+Without armour, base [Armour Class](../../core-rules/armour-class.md) is 13.

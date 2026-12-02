@@ -21,9 +21,9 @@ properties:
 
 # One with Shadows (class action)
 
-> See also: [Hide in Plain Sight](https://bg3.wiki/wiki/Hide_in_Plain_Sight)
+> See also: [Hide in Plain Sight](hide-in-plain-sight.md)
 
-**One with Shadows** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows the warlock to vanish into darkness while standing still.
+**One with Shadows** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows the warlock to vanish into darkness while standing still.
 
 ## Description
 
@@ -33,10 +33,10 @@ Area must be Lightly or Heavily Obscured<br>Invisibility ends early if you move,
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -52,9 +52,9 @@ Spell flags
 
 **[One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity is invisible. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Affected entity is invisible. It has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity moves, attacks, casts another spell, takes an action, or takes damage.
 
@@ -62,8 +62,8 @@ Invisibility ends early if the invisible entity moves, attacks, casts another sp
 
 Other ways to learn:
 
-- Granted to [Warlocks](https://bg3.wiki/wiki/Warlock) who choose the [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) [One with Shadows](https://bg3.wiki/wiki/One_with_Shadows) at level 2+.
+- Granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../other/eldritch-invocation.md) [One with Shadows](../passive/one-with-shadows.md) at level 2+.
 
 ## Notes
 
-- Some movement actions like [Fly (Illithid Power)](https://bg3.wiki/wiki/Fly_(Illithid_Power)) or [Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to most other actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag as well. The two exceptions are the basic [Jump](https://bg3.wiki/wiki/Jump) and [Fly (class action)](https://bg3.wiki/wiki/Fly_(class_action)) actions which are specifically coded to remove [One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows).
+- Some movement actions like [Fly (Illithid Power)](../illithid-powers/fly-illithid-power.md) or [Brutal Leap](brutal-leap.md) do not break the invisibility so it is possible to move around while remaining invisible indefinitely. This applies to most other actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag as well. The two exceptions are the basic [Jump](jump.md) and [Fly (class action)](fly-class-action.md) actions which are specifically coded to remove [One with the Shadows](https://bg3.wiki/wiki/One_with_the_Shadows).

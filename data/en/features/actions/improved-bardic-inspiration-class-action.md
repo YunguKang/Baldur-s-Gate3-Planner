@@ -23,21 +23,21 @@ properties:
 
 # Improved Bardic Inspiration (class action)
 
-> This article is about the class action granted by Alfira. For the passive feature gained by Bards at higher level, see [Improved Bardic Inspiration (passive feature)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature)). For other uses, see [Improved Bardic Inspiration (disambiguation)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(disambiguation)).
+> This article is about the class action granted by Alfira. For the passive feature gained by Bards at higher level, see [Improved Bardic Inspiration (passive feature)](../passive/improved-bardic-inspiration-passive-feature.md). For other uses, see [Improved Bardic Inspiration (disambiguation)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(disambiguation)).
 
-**Improved Bardic Inspiration** is a class action that can be granted by [Alfira](https://bg3.wiki/wiki/Alfira) if she survives through [Act Two](https://bg3.wiki/wiki/Act_Two). This ability allows a Bard to inspire their allies just like [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) except the die is always +1d12 and can be used once per Long Rest without requiring a resource.
+**Improved Bardic Inspiration** is a class action that can be granted by [Alfira](../../creatures/alfira.md) if she survives through [Act Two](../../quests/acts/act-two.md). This ability allows a Bard to inspire their allies just like [Bardic Inspiration](bardic-inspiration-class-action.md) except the die is always +1d12 and can be used once per Long Rest without requiring a resource.
 
 ## Description
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d12 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d12 bonus to their next [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), or [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Targets: 1 ally that does not already have [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition))
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,24 +53,24 @@ Spell flags
 
 **[Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](../../core-rules/attacks.md), [Ability Check](../../core-rules/abilities.md), or [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Other ways to learn:
 
-- This class action is only gained if [Alfira](https://bg3.wiki/wiki/Alfira) survives to the end of Act Two, and the talking party member agrees to perform with her for the tiefling children inside the throne room of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
-  - Alfira must not have been told to give up being a Bard when met in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in Act One.
-  - The talking party member must also be a [Bard](https://bg3.wiki/wiki/Bard).
-  - All party members with the [Bard](https://bg3.wiki/wiki/Bard) class can acquire this ability by talking to Alfira one after another.
-    - [Halsin](https://bg3.wiki/wiki/Halsin) is an exception this. Even if he has the Bard class, when he moves to speak with Alfira, the Narrator proclaims with the same text as if he is trying to speak with the tiefling children present there: "★*Still rattled by what happened at the Emerald Grove, they'll need time to recover before they'll be ready to talk*.★"
+- This class action is only gained if [Alfira](../../creatures/alfira.md) survives to the end of Act Two, and the talking party member agrees to perform with her for the tiefling children inside the throne room of [Moonrise Towers](../../locations/moonrise-towers.md).
+  - Alfira must not have been told to give up being a Bard when met in the [Emerald Grove](../../locations/emerald-grove.md) in Act One.
+  - The talking party member must also be a [Bard](../../classes/bard.md).
+  - All party members with the [Bard](../../classes/bard.md) class can acquire this ability by talking to Alfira one after another.
+    - [Halsin](../../creatures/halsin.md) is an exception this. Even if he has the Bard class, when he moves to speak with Alfira, the Narrator proclaims with the same text as if he is trying to speak with the tiefling children present there: "★*Still rattled by what happened at the Emerald Grove, they'll need time to recover before they'll be ready to talk*.★"
 
 ## Notes
 
-- As this effect triggers via a toggled passive rather than a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), the player has little control over when and how this bonus is used. For example, the bonus to Saving Throws is immediately expended the first time an affected character is targeted by *any* attack or ability (whether friendly or hostile), rather than only on a hostile attack or ability in which the Saving Throw bonus might prevent or mitigate an incoming effect.
-- This class action survives respeccing with [Withers](https://bg3.wiki/wiki/Withers), even if the character moves to a class other than Bard.
+- As this effect triggers via a toggled passive rather than a [Reaction](../../core-rules/resources.md), the player has little control over when and how this bonus is used. For example, the bonus to Saving Throws is immediately expended the first time an affected character is targeted by *any* attack or ability (whether friendly or hostile), rather than only on a hostile attack or ability in which the Saving Throw bonus might prevent or mitigate an incoming effect.
+- This class action survives respeccing with [Withers](../../creatures/withers.md), even if the character moves to a class other than Bard.
 - Internally, this class action is referred to in developer comments as *Shining Dawn*, a possible reference to her song in Act One which is called *Weeping Dawn*.
 
 ## Bugs

@@ -17,13 +17,13 @@ uids:
 
 # Companion's Bond
 
-**Companion's Bond** is a [Beast Master](https://bg3.wiki/wiki/Beast_Master) Ranger passive feature that enhances your companion.
+**Companion's Bond** is a [Beast Master](../../classes/subclasses/beast-master.md) Ranger passive feature that enhances your companion.
 
 ## Description
 
-Your [Ranger's Companions](https://bg3.wiki/wiki/Ranger%27s_Companion) receive a bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage equal to its [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+Your [Ranger's Companions](../actions/rangers-companion.md) receive a bonus to [Armour Class](../../core-rules/armour-class.md) and damage equal to its [Proficiency Bonus](../../core-rules/proficiency.md).
 
-Upgraded [hit points](https://bg3.wiki/wiki/Hit_points) and abilities for your companion and a new visual look.
+Upgraded [hit points](../../core-rules/hit-points.md) and abilities for your companion and a new visual look.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 5: [Beast Master](https://bg3.wiki/wiki/Beast_Master)
+- Class level 5: [Beast Master](../../classes/subclasses/beast-master.md)
 
 Used by creatures:
 

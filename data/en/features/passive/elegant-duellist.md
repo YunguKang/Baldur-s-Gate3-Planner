@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-While your off-hand is empty, you score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when rolling a 19. Moreover, you gain an additional [Reaction](https://bg3.wiki/wiki/Resources#Reaction) per turn.
+While your off-hand is empty, you score a [Critical Hit](../../core-rules/critical-hit.md) when rolling a 19. Moreover, you gain an additional [Reaction](../../core-rules/resources.md) per turn.
 
 ## Technical details
 
@@ -35,22 +35,22 @@ Stats functor context: `OnDamage`
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
+- [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md)
 
 ## Notes
 
 - Although not explicitly stated as with most other critical threshold reducing items, the critical hit reduction provided here stacks with all other sources (of increased critical hit range).
-- This passive only applies [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets with the [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) condition, applied by [Challenge to Duel](https://bg3.wiki/wiki/Challenge_to_Duel) from [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative).
+- This passive only applies [Bleeding](../../conditions/bleeding.md) to targets with the [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) condition, applied by [Challenge to Duel](../actions/challenge-to-duel.md) from [Duellist's Prerogative](../../equipment/weapons/duellists-prerogative.md).

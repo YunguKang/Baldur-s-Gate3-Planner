@@ -23,17 +23,17 @@ properties:
 
 # Shatter Psyche (Full-illithid)
 
-**Shatter Psyche** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) only available to [Full-illithid](https://bg3.wiki/wiki/Full-illithid). This ability is a more potent version of [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche_(Full-illithid)) which reduces the target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 6 instead of 5 and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [concentration](https://bg3.wiki/wiki/Concentration) saving throws, while the [saving throws](https://bg3.wiki/wiki/Saving_throws) penalty remains at -5. A single use of this action is granted after a creature under the effect of Fracture Psyche dies.
+**Shatter Psyche** is an action and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power) only available to [Full-illithid](../../races/full-illithid.md). This ability is a more potent version of [Fracture Psyche](fracture-psyche-full-illithid.md) which reduces the target's [Armour Class](../../core-rules/armour-class.md) by 6 instead of 5 and imposes [Disadvantage](../../core-rules/advantage.md) on [concentration](../../core-rules/concentration.md) saving throws, while the [saving throws](../../core-rules/saving-throws.md) penalty remains at -5. A single use of this action is granted after a creature under the effect of Fracture Psyche dies.
 
 ## Description
 
-The target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 6. All [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 5 and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Concentration](https://bg3.wiki/wiki/Concentration) Saving Throws.
+The target's [Armour Class](../../core-rules/armour-class.md) is reduced by 6. All [Saving Throws](../../core-rules/saving-throws.md) are reduced by 5 and [Disadvantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) Saving Throws.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -52,16 +52,16 @@ Spell flags
 
 Duration: 5 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 6, you have a -5 penalty to all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Concentration](https://bg3.wiki/wiki/Concentration) saving throws.
+- Your [Armour Class](../../core-rules/armour-class.md) is reduced by 6, you have a -5 penalty to all [Saving Throws](../../core-rules/saving-throws.md), and [Disadvantage](../../core-rules/advantage.md) on [Concentration](../../core-rules/concentration.md) saving throws.
 
 ## How to learn
 
 Granted by spells:
 
-- [Fracture Psyche (Full-illithid)](https://bg3.wiki/wiki/Fracture_Psyche_(Full-illithid))
+- [Fracture Psyche (Full-illithid)](fracture-psyche-full-illithid.md)
 
 ## Notes
 
-- Killing a target under the effect of Shatter Psyche *does not* grant another use of the action. It can only be cast once per use of [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche_(Full-illithid)).
+- Killing a target under the effect of Shatter Psyche *does not* grant another use of the action. It can only be cast once per use of [Fracture Psyche](fracture-psyche-full-illithid.md).

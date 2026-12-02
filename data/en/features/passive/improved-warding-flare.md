@@ -18,11 +18,11 @@ uids:
 
 # Improved Warding Flare
 
-**Improved Warding Flare** is a [Light Domain](https://bg3.wiki/wiki/Light_Domain) cleric passive feature/reaction that complements [Warding Flare](https://bg3.wiki/wiki/Warding_Flare) to give these clerics the option to protect allies instead of themselves.
+**Improved Warding Flare** is a [Light Domain](../../classes/subclasses/light-domain.md) cleric passive feature/reaction that complements [Warding Flare](warding-flare.md) to give these clerics the option to protect allies instead of themselves.
 
 ## Description
 
-When an enemy attacks an ally, you can use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), possibly causing their attack to miss.
+When an enemy attacks an ally, you can use your [Reaction](../../core-rules/resources.md) to impose [Disadvantage](../../core-rules/advantage.md) on the [Attack Roll](../../core-rules/attacks.md), possibly causing their attack to miss.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 Improved Warding Flare (Reaction)
 
-Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an ally's attacker, possibly causing their attack to miss.
+Impose [Disadvantage](../../core-rules/advantage.md) on an ally's attacker, possibly causing their attack to miss.
 
-Has no effect on creatures that can't be [Blinded](https://bg3.wiki/wiki/Blinded).
+Has no effect on creatures that can't be [Blinded](../../conditions/blinded.md).
 
 - Targets: An attacker
 - Ask
@@ -46,4 +46,4 @@ Has no effect on creatures that can't be [Blinded](https://bg3.wiki/wiki/Blinded
 
 Classes:
 
-- Class level 6: [Light Domain](https://bg3.wiki/wiki/Light_Domain)
+- Class level 6: [Light Domain](../../classes/subclasses/light-domain.md)

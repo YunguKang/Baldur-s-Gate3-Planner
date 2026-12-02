@@ -15,13 +15,13 @@ uids:
 
 # Dungeon Delver: Perception
 
-> See also: [Dungeon Delver: Resist Traps](https://bg3.wiki/wiki/Dungeon_Delver:_Resist_Traps)
+> See also: [Dungeon Delver: Resist Traps](dungeon-delver-resist-traps.md)
 
-**Dungeon Delver: Perception** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [Dungeon Delver](https://bg3.wiki/wiki/Dungeon_Delver) feat. It gives a bonus to [Perception](https://bg3.wiki/wiki/Perception) when it comes to finding hidden objects.
+**Dungeon Delver: Perception** is a [passive feature](../../core-rules/passive-feature.md) granted by the [Dungeon Delver](../../feats/feats.md) feat. It gives a bonus to [Perception](../../core-rules/skills/perception.md) when it comes to finding hidden objects.
 
 ## Description
 
-You have [Advantage](https://bg3.wiki/wiki/Advantage) on Perception [checks](https://bg3.wiki/wiki/Ability_Check) made to detect hidden objects.
+You have [Advantage](../../core-rules/advantage.md) on Perception [checks](../../core-rules/abilities.md) made to detect hidden objects.
 
 ## Technical details
 
@@ -33,9 +33,9 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Dungeon Delver](https://bg3.wiki/wiki/Dungeon_Delver)
+Granted by the feats: [Dungeon Delver](../../feats/feats.md)
 
 ## Notes
 
-- This passive gives [Advantage](https://bg3.wiki/wiki/Advantage) on all [Perception](https://bg3.wiki/wiki/Perception) ability checks involving items, not just those made to detect hidden objects.
+- This passive gives [Advantage](../../core-rules/advantage.md) on all [Perception](../../core-rules/skills/perception.md) ability checks involving items, not just those made to detect hidden objects.
 - Prior to [Patch 6](https://bg3.wiki/wiki/Patch_6), this passive had no programmed effects.

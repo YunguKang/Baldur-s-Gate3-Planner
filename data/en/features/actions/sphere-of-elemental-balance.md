@@ -23,19 +23,19 @@ properties:
 
 # Sphere of Elemental Balance
 
-**Sphere of Elemental Balance** is an action; it allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to create a sphere that channels different elements. This action is the monk's equivalent of [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb).
+**Sphere of Elemental Balance** is an action; it allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to create a sphere that channels different elements. This action is the monk's equivalent of [Chromatic Orb](../../spells/level-1/chromatic-orb.md).
 
 ## Description
 
 Hurl a sphere of energy.
 
-It deals 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage, or **2d8** [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning) or [Poison](https://bg3.wiki/wiki/Poison) damage and creates a surface.
+It deals 3d8 [Thunder](../../core-rules/damage-types/thunder.md) damage, or **2d8** [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md) or [Poison](../../core-rules/damage-types/poison.md) damage and creates a surface.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -59,10 +59,10 @@ Spell flags
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 3: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)

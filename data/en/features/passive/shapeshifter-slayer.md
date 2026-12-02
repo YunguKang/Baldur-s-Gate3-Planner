@@ -33,7 +33,7 @@ UID
 
 Granted by the weapons:
 
-- [Sword of the Emperor](https://bg3.wiki/wiki/Sword_of_the_Emperor)
+- [Sword of the Emperor](../../equipment/weapons/sword-of-the-emperor.md)
 
 ## Bugs
 

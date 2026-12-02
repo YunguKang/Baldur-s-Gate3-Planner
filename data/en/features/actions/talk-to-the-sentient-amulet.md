@@ -15,7 +15,7 @@ uids:
 
 # Talk to the Sentient Amulet
 
-**Talk to the Sentient Amulet** is an action that allows the wearer of the [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)) to speak with the spirit trapped within. It progresses or begins the [Help the Cursed Monk](https://bg3.wiki/wiki/Help_the_Cursed_Monk) quest.
+**Talk to the Sentient Amulet** is an action that allows the wearer of the [Sentient Amulet](../../equipment/amulets/sentient-amulet-rare.md) to speak with the spirit trapped within. It progresses or begins the [Help the Cursed Monk](../../quests/help-the-spirit-of-the-amulet.md) quest.
 
 ## Description
 
@@ -35,4 +35,4 @@ ImmediateCast
 
 Granted by items:
 
-- [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare))
+- [Sentient Amulet (Rare)](../../equipment/amulets/sentient-amulet-rare.md)

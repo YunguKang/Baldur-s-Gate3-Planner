@@ -26,7 +26,7 @@ properties:
 
 # Flames of the Phoenix
 
-**Flames of the Phoenix** is an action that allows a [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) monk to cast their equivalent of [Fireball](https://bg3.wiki/wiki/Fireball) by expending [Ki Points](https://bg3.wiki/wiki/Ki_Point) instead of spell slots.
+**Flames of the Phoenix** is an action that allows a [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monk to cast their equivalent of [Fireball](../../spells/level-3/fireball.md) by expending [Ki Points](../other/ki-point.md) instead of spell slots.
 
 ## Description
 
@@ -34,10 +34,10 @@ Shoot a bright flame from your fingers that explodes upon contact, torching ever
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 4 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
-- **Damage: 8~48**: 8d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + 4 [Ki Points](../other/ki-point.md)
+- **Damage: 8~48**: 8d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
 
@@ -53,10 +53,10 @@ Spell flags
 
 ## Grants:
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../passive/martial-arts-bonus-unarmed-strike.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 11: [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements)
+- Class level 11: [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md)

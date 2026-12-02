@@ -22,7 +22,7 @@ properties:
 
 ## Description
 
-When the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action during combat, they gain [Momentum](https://bg3.wiki/wiki/Momentum) for 3 turns.
+When the wearer [Dashes](../actions/dash.md) or takes a similar action during combat, they gain [Momentum](../../conditions/momentum.md) for 3 turns.
 
 ## Properties
 
@@ -42,20 +42,20 @@ Stats functor context: `OnCast`
 
 ## Condition: Momentum
 
-**[Momentum](https://bg3.wiki/wiki/Momentum)**
+**[Momentum](../../conditions/momentum.md)**
 
 Duration: 3 turns
 
-- Spurred on by a sense of urgency. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by 1.5 m (5 ft) per remaining duration of this effect.
-- Removed when [Restrained](https://bg3.wiki/wiki/Restrained_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or slowed down.
+- Spurred on by a sense of urgency. [Movement Speed](../../core-rules/resources.md) increased by 1.5 m (5 ft) per remaining duration of this effect.
+- Removed when [Restrained](../../conditions/restrained.md), [Incapacitated](../../conditions/technical/incapacitated-status-group.md), [Prone](../../conditions/technical/prone-status-group.md), or slowed down.
 - **Momentum** has a maximum Duration: 5 turns.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Springstep Boots](https://bg3.wiki/wiki/Springstep_Boots)
+- [Springstep Boots](../../equipment/footwear/springstep-boots.md)
 
 ## Notes
 
-- [Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) and [Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash) both work to trigger **Swift Strides**.
+- [Cunning Action: Dash](../actions/cunning-action-dash.md) and [Step of the Wind: Dash](../actions/step-of-the-wind-dash.md) both work to trigger **Swift Strides**.

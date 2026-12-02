@@ -19,17 +19,17 @@ properties:
 
 # Wild Shape: Panther
 
-**Wild Shape: Panther** is a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) form available to [Druids](https://bg3.wiki/wiki/Druid).
+**Wild Shape: Panther** is a [Wild Shape](wild-shape.md) form available to [Druids](../../classes/druid.md).
 
 ## Description
 
-Take the shape of a panther that can [Prowl](https://bg3.wiki/wiki/Prowl_(Panther)) around invisibly.
+Take the shape of a panther that can [Prowl](prowl.md) around invisibly.
 
-Your panther shape has a starting health of 45 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Your panther shape has a starting health of 45 [hit points](../../core-rules/hit-points.md) that increases every two druid levels.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Wild Shape Charge](../other/wild-shape-charge.md)
 
 ## At higher levels
 
@@ -54,15 +54,15 @@ Spell flags
 
 ## Condition: Wild Shape: Panther
 
-**[Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther_(condition))**
+**[Wild Shape: Panther](../../conditions/wild-shape-panther-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Wild shaped into a Panther
 
 ### Creature: Panther
 
-| [STR](https://bg3.wiki/wiki/Strength) **14** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **14** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 45 |
 | Armour Class | Armour Class | 14 |
@@ -71,20 +71,20 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 - **[Dismiss Wild Shape](https://bg3.wiki/wiki/Dismiss_Wild_Shape)**: Dismiss your Wild Shape and change back to your original form.
 
-- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
-- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](https://bg3.wiki/wiki/Prone_(Condition)), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](../../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
-- **[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped. You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+- **[Lunar Mend](lunar-mend.md) (Bonus Action + Level 1 Spell Slot)**: Expend [spell slots](../../spells/spells.md) to regain [Hit Points](../../core-rules/hit-points.md) while wild shaped. You regain 1d8 [Hit Points](../../core-rules/hit-points.md) per spell slot level.
 
-- **[Pounce](https://bg3.wiki/wiki/Pounce_(Panther)) (Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)). (Recharge: Per turn.)
+- **[Pounce](https://bg3.wiki/wiki/Pounce_(Panther)) (Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](../../conditions/prone.md). (Recharge: Per turn.)
 
-- **[Prowl](https://bg3.wiki/wiki/Prowl) (Action)**: Turn [Invisible](https://bg3.wiki/wiki/Invisible_(Condition)) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prowl](prowl.md) (Action)**: Turn [Invisible](../../conditions/invisible.md) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Druid](https://bg3.wiki/wiki/Druid)
+- Class level 6: [Druid](../../classes/druid.md)
 
-This spell is a variation of:<br>[Wild Shape](https://bg3.wiki/wiki/Wild_Shape)
+This spell is a variation of:<br>[Wild Shape](wild-shape.md)

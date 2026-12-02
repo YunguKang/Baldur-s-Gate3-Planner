@@ -16,11 +16,11 @@ uids:
 
 # Nature's Ward
 
-**Nature's Ward** is a [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druid passive feature that grants immunity to Charm and Frighten effects from elementals and fey creatures. The Druid also becomes immune to Disease and Poison.
+**Nature's Ward** is a [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druid passive feature that grants immunity to Charm and Frighten effects from elementals and fey creatures. The Druid also becomes immune to Disease and Poison.
 
 ## Description
 
-You can't be [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened) by elementals and fey. Disease and poison also no longer affect you.
+You can't be [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) by elementals and fey. Disease and poison also no longer affect you.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 10: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 10: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)
 
 Used by creatures:
 
@@ -42,8 +42,8 @@ Used by creatures:
 
 ## Notes
 
-- **Nature's Ward** prevents all conditions in the [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) (elementals and fey), [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) (elementals and fey) status groups.
+- **Nature's Ward** prevents all conditions in the [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Charmed](../../conditions/technical/charmed-status-group.md) (elementals and fey), [Frightened](../../conditions/technical/frightened-status-group.md) (elementals and fey) status groups.
 
 ## Brief preview
 
-Can't be [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened) by elementals and fey. Immune to diseases.
+Can't be [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) by elementals and fey. Immune to diseases.

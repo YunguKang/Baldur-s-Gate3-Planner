@@ -24,20 +24,20 @@ properties:
 
 # Wholeness of Body
 
-**Wholeness of Body** is a class action unique to the [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) monk that lets the monk heal, regain Ki Points, and have an extra bonus action.
+**Wholeness of Body** is a class action unique to the [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) monk that lets the monk heal, regain Ki Points, and have an extra bonus action.
 
 ## Description
 
-Regain half your [Ki Points](https://bg3.wiki/wiki/Ki_Point) and enter a temporary state of [Wholeness](https://bg3.wiki/wiki/Wholeness_of_Body_(condition)) where you regain Ki Points and have an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Regain half your [Ki Points](../other/ki-point.md) and enter a temporary state of [Wholeness](https://bg3.wiki/wiki/Wholeness_of_Body_(condition)) where you regain Ki Points and have an extra [Bonus Action](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing**: 3 × monk level [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing**: 3 × monk level [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: Self
   - Targets: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,13 +51,13 @@ UID
 
 Duration: 3 turns
 
-- Affected entity has an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and recovers 1 [Ki Point](https://bg3.wiki/wiki/Ki_Point) every turn.
+- Affected entity has an extra [Bonus Action](../../core-rules/resources.md) and recovers 1 [Ki Point](../other/ki-point.md) every turn.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 6: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)
 
 ## Notes
 

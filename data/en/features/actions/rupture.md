@@ -29,7 +29,7 @@ properties:
 
 # Rupture
 
-**Rupture** is a [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) action that slams the ground and damages all nearby creatures.
+**Rupture** is a [Wild Shape: Owlbear](wild-shape-owlbear.md) action that slams the ground and damages all nearby creatures.
 
 ## Description
 
@@ -37,10 +37,10 @@ Rupture the earth, causing debris to tear through nearby objects and creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17) (On Save: Targets still take half damage.)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 4 m (13 ft) Radius
   - Pushes: 3 m (10 ft)
@@ -50,9 +50,9 @@ Rupture the earth, causing debris to tear through nearby objects and creatures.
 
 This attack deals scaling bonus damage at higher levels:
 
-- +1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) at level 4
-- +1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) at level 8
-- +1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) at level 12
+- +1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) at level 4
+- +1d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) at level 8
+- +1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) at level 12
 
 ## Technical details
 
@@ -66,7 +66,7 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear)
+Used by creatures: [Wild Shape: Owlbear](wild-shape-owlbear.md)
 
 ## Notes
 
@@ -74,5 +74,5 @@ Used by creatures: [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbe
 
 ## Bugs
 
-- On save, this damage is always dealt as magical, regardless whether or not the attacker has [Primal Strike](https://bg3.wiki/wiki/Primal_Strike).
+- On save, this damage is always dealt as magical, regardless whether or not the attacker has [Primal Strike](../passive/primal-strike.md).
 - The `Force()` functor used to knockback targets uses the `OriginToTarget` argument, which does not push targets away from the caster in a perpendicular line when used with `Shout_` type spells.

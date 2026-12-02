@@ -19,7 +19,7 @@ properties:
 
 # Dread Ambusher
 
-**Dread Ambusher** is a [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) Ranger passive feature that makes you deadly on the first turn of combat.
+**Dread Ambusher** is a [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) Ranger passive feature that makes you deadly on the first turn of combat.
 
 ## Description
 
@@ -27,7 +27,7 @@ You specialise in taking out foes swiftly and ruthlessly.
 
 You gain a +3 bonus to Initiative.
 
-On the first turn of combat, your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft), and you can also make an extra weapon attack that deals an additional **1d8** damage
+On the first turn of combat, your [Movement Speed](../../core-rules/resources.md) increases by 3 m (10 ft), and you can also make an extra weapon attack that deals an additional **1d8** damage
 
 ## Properties
 
@@ -51,13 +51,13 @@ Stats functor context: `OnTurn`
 
 Duration: 1 turn
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) increased by 3 m (10 ft). Affected entity can also make an extra weapon attack that deals an additional 1d8 damage.
+- [Movement speed](../../core-rules/resources.md) increased by 3 m (10 ft). Affected entity can also make an extra weapon attack that deals an additional 1d8 damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 3: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)
 
 Used by creatures:
 
@@ -69,4 +69,4 @@ Used by creatures:
 
 ## Brief preview
 
-+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
++3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../../core-rules/damage.md) damage.

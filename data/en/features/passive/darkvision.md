@@ -39,27 +39,27 @@ Property flags: Highlighted
 
 Races:
 
-- Character level 1: [Elf](../../races/elf.md), [Tiefling](../../races/tiefling.md), [Dwarf](../../races/dwarf.md), [Half-Elf](https://bg3.wiki/wiki/Half-Elf), [Forest Gnome](../../races/gnome.md), [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome), and [Half-Orc](../../races/half-orc.md)
+- Character level 1: [Elf](../../races/elf.md), [Tiefling](../../races/tiefling.md), [Dwarf](../../races/dwarf.md), [Half-Elf](../../races/half-elf.md), [Forest Gnome](../../races/gnome.md), [Rock Gnome](../../races/gnome.md), and [Half-Orc](../../races/half-orc.md)
 
 ([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)
 
 Granted by the weapons:
 
-- [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne's_Spear_of_Night)
+- [Selûne's Spear of Night](../../equipment/weapons/selunes-spear-of-night.md)
 
 ## Notes
 
 - The actual distance of Darkvision often depends on the creature that has this feature. The values above are the default for playable races.
 - When a [hiding](../actions/hide.md) creature enters the line of sight of a creature with darkvision, and is within the range of darkvision:
-  - Being [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured) counts as being under [Clear Area](https://bg3.wiki/wiki/Clear_Area) instead.
-  - Being [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) counts as being [Lightly Obscured](https://bg3.wiki/wiki/Lightly_Obscured) instead.
+  - Being [Lightly Obscured](../../conditions/lightly-obscured.md) counts as being under [Clear Area](../../conditions/clear-area.md) instead.
+  - Being [Heavily Obscured](../../conditions/heavily-obscured.md) counts as being [Lightly Obscured](../../conditions/lightly-obscured.md) instead.
 - The same applies to [Superior Darkvision](superior-darkvision.md), just with a longer range.
-- Also granted by [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) and [Sunwalker's Gift](https://bg3.wiki/wiki/Sunwalker's_Gift).
+- Also granted by [Sarevok's Horned Helmet](../../equipment/headwear/sarevoks-horned-helmet.md) and [Sunwalker's Gift](../../equipment/rings/sunwalkers-gift.md).
 - More information on Darkvision mechanics and its potential combat implications can be found [here](../../core-rules/darkvision-mechanics.md).
 
 ## Bugs
 
-- Normally, a creature gains [Advantage](../../core-rules/advantage.md) when making a ranged attack from within magical [Darkness](../../spells/level-2/darkness.md), assuming it can do so via a feature such as [Devil's Sight](https://bg3.wiki/wiki/Devil's_Sight) that grants vision in magical darkness. However, if the target of the attack has Darkvision, and the attacker is within the target's Darkvision range, then the attacker gains no advantage. This is despite the fact that Darkvision does not grant vision in magical darkness.
+- Normally, a creature gains [Advantage](../../core-rules/advantage.md) when making a ranged attack from within magical [Darkness](../../spells/level-2/darkness.md), assuming it can do so via a feature such as [Devil's Sight](devils-sight.md) that grants vision in magical darkness. However, if the target of the attack has Darkvision, and the attacker is within the target's Darkvision range, then the attacker gains no advantage. This is despite the fact that Darkvision does not grant vision in magical darkness.
 
 ## Brief preview
 

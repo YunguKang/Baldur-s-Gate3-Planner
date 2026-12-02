@@ -22,18 +22,18 @@ properties:
 
 # Boot of the Giants
 
-**Boot of the Giants** is a [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarian class action that allows them to send enemies flying with a swift kick.
+**Boot of the Giants** is a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) barbarian class action that allows them to send enemies flying with a swift kick.
 
 ## Description
 
-Try to kick a target away. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+Try to kick a target away. Your chances depend on your [Athletics](../../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
-You can kick a target up to twice the weight that [Shoving](https://bg3.wiki/wiki/Shove) them would allow.*[See Notes]*
+You can kick a target up to twice the weight that [Shoving](shove.md) them would allow.*[See Notes]*
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -50,14 +50,14 @@ Spell flags
 
 Classes:
 
-- Class level 5: [Giant (barbarian subclass)](https://bg3.wiki/wiki/Giant_(barbarian_subclass))
+- Class level 5: [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md)
 
 ## Notes
 
-- Like [Shove](https://bg3.wiki/wiki/Shove), this ability involves a contested Athletics check. Refer to [Shove roll](https://bg3.wiki/wiki/Shove#Roll) for details on how this is calculated.
+- Like [Shove](shove.md), this ability involves a contested Athletics check. Refer to [Shove roll](shove.md) for details on how this is calculated.
 - This ability uses your unarmed damage and can be increased by anything that normally increases unarmed damage such as:
-  - [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler) will add your Strength modifier to the damage.
-  - [Martial Arts: Deft Strikes](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes) will increase it to 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) when multiclassing into [Monk](https://bg3.wiki/wiki/Monk).
+  - [Tavern Brawler](../passive/tavern-brawler.md) will add your Strength modifier to the damage.
+  - [Martial Arts: Deft Strikes](../passive/martial-arts-deft-strikes.md) will increase it to 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) when multiclassing into [Monk](../../classes/monk.md).
   - [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing) and similar items will increase the damage.
 - This ability cannot target enemies who are too heavy or immune to shoving such as [Ethereal](https://bg3.wiki/wiki/Ethereal) creatures. Thus, the kick cannot even be used to deal damage against such targets.
 - As with shove, the maximum weight of a creature that can be moved is Strength score × Multiplier.

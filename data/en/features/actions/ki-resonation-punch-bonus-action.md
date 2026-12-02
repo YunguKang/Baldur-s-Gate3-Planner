@@ -23,22 +23,22 @@ properties:
 
 # Ki Resonation: Punch (Bonus Action)
 
-> See also: [Ki Resonation: Punch](https://bg3.wiki/wiki/Ki_Resonation:_Punch)
+> See also: [Ki Resonation: Punch](ki-resonation-punch.md)
 
-**Ki Resonation: Punch (Bonus Action)** is a [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) monk bonus action that allows you to punch a target, activating the ki within them. You can then detonate this ki to cause an explosion.
+**Ki Resonation: Punch (Bonus Action)** is a [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md) monk bonus action that allows you to punch a target, activating the ki within them. You can then detonate this ki to cause an explosion.
 
 ## Description
 
 Hit a creature with your bare fists, making the ki in its body [Resonate](https://bg3.wiki/wiki/Resonating_Ki_(condition)) with yours.
 
-You can then make this ki explode with [Ki Resonation: Blast](https://bg3.wiki/wiki/Ki_Resonation:_Blast).
+You can then make this ki explode with [Ki Resonation: Blast](ki-resonation-blast.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage**: Unarmed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage**: Unarmed [Bludgeoning](../../core-rules/damage-types/bludgeoning.md)
 - **Details**
-  - Melee Unarmed [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Unarmed [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -57,10 +57,10 @@ DisableBlood, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 Duration: 10 turns
 
-- The ki within the affected entity is resonating with a monk's. The monk can use [Ki Resonation: Blast](https://bg3.wiki/wiki/Ki_Resonation:_Blast) to make it explode.
+- The ki within the affected entity is resonating with a monk's. The monk can use [Ki Resonation: Blast](ki-resonation-blast.md) to make it explode.
 
 ## How to learn
 
 Classes:
 
-- Class level 9: [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand)
+- Class level 9: [Way of the Open Hand](../../classes/subclasses/way-of-the-open-hand.md)

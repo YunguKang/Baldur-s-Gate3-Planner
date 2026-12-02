@@ -16,7 +16,7 @@ uids:
 
 # Magical Plate (-2)
 
-> See also: [Magical Plate (-1)](https://bg3.wiki/wiki/Magical_Plate_(-1))
+> See also: [Magical Plate (-1)](magical-plate-1.md)
 
 **Magical Plate** is a passive feature that reduces incoming damage by 2.
 
@@ -34,12 +34,12 @@ UID
 
 Granted by the equipment:
 
-- [Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour)
-- [Armour of Persistence](https://bg3.wiki/wiki/Armour_of_Persistence)
-- [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal)
-- [Reaper's Embrace](https://bg3.wiki/wiki/Reaper%27s_Embrace)
-- [Sarevok's Wretched Armour](https://bg3.wiki/wiki/Sarevok%27s_Wretched_Armour) *(unobtainable)*
+- [Adamantine Splint Armour](../../equipment/armour/adamantine-splint-armour.md)
+- [Armour of Persistence](../../equipment/armour/armour-of-persistence.md)
+- [Emblazoned Plate of the Marshal](../../equipment/armour/emblazoned-plate-of-the-marshal.md)
+- [Reaper's Embrace](../../equipment/armour/reapers-embrace.md)
+- [Sarevok's Wretched Armour](../../equipment/armour/sarevoks-wretched-armour.md) *(unobtainable)*
 
 Used by creatures:
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Armoured Owlbear](https://bg3.wiki/wiki/Armoured_Owlbear), [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Armoured Owlbear](https://bg3.wiki/wiki/Armoured_Owlbear), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Ulder Ravengard](../../creatures/ulder-ravengard.md)

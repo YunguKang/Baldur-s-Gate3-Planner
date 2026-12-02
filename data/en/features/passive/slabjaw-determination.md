@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You gain 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) whenever you [Rage](https://bg3.wiki/wiki/Rage).
+You gain 15 [temporary hit points](../../core-rules/hit-points.md) whenever you [Rage](../actions/rage.md).
 
 ## Technical details
 
@@ -35,13 +35,13 @@ Stats functor context: `OnStatusApply`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(15))**
 
-- Kept from death's door by a brief magical boost. Gained 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 15 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Bonespike Garb](https://bg3.wiki/wiki/Bonespike_Garb)
+- [Bonespike Garb](../../equipment/armour/bonespike-garb.md)
 
 ## Bugs
 

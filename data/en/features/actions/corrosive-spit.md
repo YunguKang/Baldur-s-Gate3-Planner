@@ -25,20 +25,20 @@ properties:
 
 # Corrosive Spit
 
-**Corrosive Spit** is an action available in [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus) form which weakens a target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) over time.
+**Corrosive Spit** is an action available in [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md) form which weakens a target's [Armour Class](../../core-rules/armour-class.md) over time.
 
 ## Description
 
-Spray a target with corrosive fluids that slowly melt away its [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Spray a target with corrosive fluids that slowly melt away its [Armour Class](../../core-rules/armour-class.md).
 
 The target's Armour Class decreases by 1 per turn, to a maximum penalty of -5. Water removes the spit and its effects.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~34**: 2d8 + 1d8 [Acid](https://bg3.wiki/wiki/Acid)+ 1d10 [Acid](https://bg3.wiki/wiki/Acid) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~34**: 2d8 + 1d8 [Acid](../../core-rules/damage-types/acid.md)+ 1d10 [Acid](../../core-rules/damage-types/acid.md) (Per turn)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target takes no damage)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target takes no damage)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -47,9 +47,9 @@ At level 12, the damage increases to:
 
 **Damage: 4~36**
 
-2d8 + 1d10 [Acid](https://bg3.wiki/wiki/Acid)
+2d8 + 1d10 [Acid](../../core-rules/damage-types/acid.md)
 
-+ 1d10 [Acid](https://bg3.wiki/wiki/Acid) (Per turn)
++ 1d10 [Acid](../../core-rules/damage-types/acid.md) (Per turn)
 
 ## Technical details
 
@@ -63,19 +63,19 @@ UID
 
 Duration: 5 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Takes 1d10 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.
-- Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water.
+- Takes 1d10 [Acid](../../core-rules/damage-types/acid.md) damage per turn.
+- Affected entity's [Armour Class](../../core-rules/armour-class.md) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water.
 
 ## How to learn
 
-Used by creatures: [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus)
+Used by creatures: [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus.md)
 
 ## Notes
 
-- Corrosive Spit does not count as an attack for the purposes of [Wild Strike](https://bg3.wiki/wiki/Wild_Strike) or [Improved Wild Strike](https://bg3.wiki/wiki/Improved_Wild_Strike).
-- Corrosive Spit: Dissolving immediately deals 1d10 [Acid](https://bg3.wiki/wiki/Acid) to the target upon application, and then deals an additional 1d10 [Acid](https://bg3.wiki/wiki/Acid) to the target on the end of its next four turns, for a total of 5d10 [Acid](https://bg3.wiki/wiki/Acid) damage.
+- Corrosive Spit does not count as an attack for the purposes of [Wild Strike](../passive/wild-strike.md) or [Improved Wild Strike](../passive/improved-wild-strike.md).
+- Corrosive Spit: Dissolving immediately deals 1d10 [Acid](../../core-rules/damage-types/acid.md) to the target upon application, and then deals an additional 1d10 [Acid](../../core-rules/damage-types/acid.md) to the target on the end of its next four turns, for a total of 5d10 [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Bugs
 

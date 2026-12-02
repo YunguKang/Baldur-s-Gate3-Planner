@@ -16,7 +16,7 @@ uids:
 
 # Improved Extra Attack
 
-**Improved Extra Attack** is a [Fighter](https://bg3.wiki/wiki/Fighter) passive feature that allows you to make 2 additional attacks when making an Attack [Action](https://bg3.wiki/wiki/Action).
+**Improved Extra Attack** is a [Fighter](../../classes/fighter.md) passive feature that allows you to make 2 additional attacks when making an Attack [Action](../../core-rules/resources.md).
 
 ## Description
 
@@ -36,15 +36,15 @@ Stats functor context: `OnCast`, `OnStatusApplied`, `OnStatusRemoved`
 
 Classes:
 
-- Class level 11: [Fighter](https://bg3.wiki/wiki/Fighter)
+- Class level 11: [Fighter](../../classes/fighter.md)
 
 Used by creatures:
 
-- [Breaker of War](https://bg3.wiki/wiki/Breaker_of_War), [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr), [Chadd](https://bg3.wiki/wiki/Chadd), [Godey](https://bg3.wiki/wiki/Godey), [Gravedigger Karcen](https://bg3.wiki/wiki/Gravedigger_Karcen), [Jaryd](https://bg3.wiki/wiki/Jaryd), [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr), [Malik (iron consul)](https://bg3.wiki/wiki/Malik_(iron_consul)), [Marten (iron consul)](https://bg3.wiki/wiki/Marten_(iron_consul)), [Mian](https://bg3.wiki/wiki/Mian), [Moosk](https://bg3.wiki/wiki/Moosk), [Nubaldin](https://bg3.wiki/wiki/Nubaldin), [Nuff](https://bg3.wiki/wiki/Nuff), [Pippindoch](https://bg3.wiki/wiki/Pippindoch), [Qora](https://bg3.wiki/wiki/Qora), [Redhammer](https://bg3.wiki/wiki/Redhammer), [Skoona](https://bg3.wiki/wiki/Skoona), [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee), [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards), [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), [Voss](https://bg3.wiki/wiki/Voss), [Yoonce](https://bg3.wiki/wiki/Yoonce)
+- [Breaker of War](https://bg3.wiki/wiki/Breaker_of_War), [Cazador Szarr](../../creatures/cazador-szarr.md), [Chadd](https://bg3.wiki/wiki/Chadd), [Godey](https://bg3.wiki/wiki/Godey), [Gravedigger Karcen](https://bg3.wiki/wiki/Gravedigger_Karcen), [Jaryd](https://bg3.wiki/wiki/Jaryd), [Liara Portyr](../../creatures/liara-portyr.md), [Malik (iron consul)](https://bg3.wiki/wiki/Malik_(iron_consul)), [Marten (iron consul)](https://bg3.wiki/wiki/Marten_(iron_consul)), [Mian](https://bg3.wiki/wiki/Mian), [Moosk](https://bg3.wiki/wiki/Moosk), [Nubaldin](https://bg3.wiki/wiki/Nubaldin), [Nuff](https://bg3.wiki/wiki/Nuff), [Pippindoch](https://bg3.wiki/wiki/Pippindoch), [Qora](https://bg3.wiki/wiki/Qora), [Redhammer](https://bg3.wiki/wiki/Redhammer), [Skoona](https://bg3.wiki/wiki/Skoona), [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee), [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards), [Ulder Ravengard](../../creatures/ulder-ravengard.md), [Voss](../../creatures/voss.md), [Yoonce](https://bg3.wiki/wiki/Yoonce)
 
 ## Notes
 
-- Despite the description, there is no requirement for the attack to use a weapon. See [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) for the mechanics of how this ability works.
+- Despite the description, there is no requirement for the attack to use a weapon. See [Extra Attack](extra-attack.md) for the mechanics of how this ability works.
 
 ## Brief preview
 

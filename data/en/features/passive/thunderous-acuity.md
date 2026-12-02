@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-Whenever the wearer deals [Thunder](https://bg3.wiki/wiki/Thunder) damage, they gain [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity).
+Whenever the wearer deals [Thunder](../../core-rules/damage-types/thunder.md) damage, they gain [Arcane Acuity](../../conditions/arcane-acuity.md).
 
 ## Properties
 
@@ -43,22 +43,22 @@ Stats functor context: `OnDamage`
 
 ## Condition: Arcane Acuity
 
-**[Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity)**
+**[Arcane Acuity](../../conditions/arcane-acuity.md)**
 
 Duration: 2 turns
 
-- Affected entity has a +1 bonus to its spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and spell [Difficulty Class](https://bg3.wiki/wiki/Spell_save_DC) for each remaining turn.
+- Affected entity has a +1 bonus to its spell [Attack Rolls](../../core-rules/attacks.md) and spell [Difficulty Class](../../core-rules/dice-rolls.md) for each remaining turn.
 - Reduce the duration by 2 each time the entity takes damage.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Hat of Storm Scion's Power](https://bg3.wiki/wiki/Hat_of_Storm_Scion%27s_Power)
+- [Hat of Storm Scion's Power](../../equipment/headwear/hat-of-storm-scions-power.md)
 
 ## Notes
 
-- The [Thunder](https://bg3.wiki/wiki/Thunder) damage must directly originate from the wearer, so conditions like [Singing Sword: Shrieking](https://bg3.wiki/wiki/Singing_Sword:_Shrieking) (outside of Honour mode) and [Thunder](https://bg3.wiki/wiki/Thunder) damage caused by [Reverberation](https://bg3.wiki/wiki/Reverberation) does not trigger the passive.
+- The [Thunder](../../core-rules/damage-types/thunder.md) damage must directly originate from the wearer, so conditions like [Singing Sword: Shrieking](https://bg3.wiki/wiki/Singing_Sword:_Shrieking) (outside of Honour mode) and [Thunder](../../core-rules/damage-types/thunder.md) damage caused by [Reverberation](../../conditions/reverberation.md) does not trigger the passive.
 
 ## Bugs
 

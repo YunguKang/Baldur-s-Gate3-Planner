@@ -28,9 +28,9 @@ properties:
 
 # Blinding Ambush (melee)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Blinding Ambush** is a [legendary action](https://bg3.wiki/wiki/Legendary_action) used by [Yurgir](https://bg3.wiki/wiki/Yurgir) when a target marked by [Watchful Hunt](https://bg3.wiki/wiki/Watchful_Hunt) attacks or casts a spell. It is a melee attack that deals radiant damage and possibly blinds the marked target. Yurgir also has a [ranged variant](https://bg3.wiki/wiki/Blinding_Ambush_(ranged)) of this attack.
+**Blinding Ambush** is a [legendary action](../../unsorted/legendary-actions.md) used by [Yurgir](https://bg3.wiki/wiki/Yurgir) when a target marked by [Watchful Hunt](https://bg3.wiki/wiki/Watchful_Hunt) attacks or casts a spell. It is a melee attack that deals radiant damage and possibly blinds the marked target. Yurgir also has a [ranged variant](https://bg3.wiki/wiki/Blinding_Ambush_(ranged)) of this attack.
 
 ## Description
 
@@ -38,7 +38,7 @@ Try to [Blind](../../conditions/blinded.md) a [Hunted](https://bg3.wiki/wiki/Hun
 
 ## Properties
 
-Damage: 5~505d10 [Radiant](https://bg3.wiki/wiki/Radiant)
+Damage: 5~505d10 [Radiant](../../core-rules/damage-types/radiant.md)
 
 - **Details**
   - Melee Weapon [Attack Roll](../../core-rules/attacks.md) (On Miss: Targets still take half damage)

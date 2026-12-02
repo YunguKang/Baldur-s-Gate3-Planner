@@ -16,13 +16,13 @@ uids:
 
 # Fiendish Vigour
 
-**Fiendish Vigour** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows the wearer protect themselves with extra [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points).
+**Fiendish Vigour** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows the wearer protect themselves with extra [Temporary Hit Points](../../core-rules/hit-points.md).
 
 ## Description
 
-You can cast [False Life](https://bg3.wiki/wiki/False_Life) on yourself at will as a 1st-level spell, without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+You can cast [False Life](../../spells/level-1/false-life.md) on yourself at will as a 1st-level spell, without expending a [Spell Slot](../../spells/spells.md).
 
-False Life grants you 7 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+False Life grants you 7 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 ## Grants:
 
-- [False Life](https://bg3.wiki/wiki/False_Life)
+- [False Life](../../spells/level-1/false-life.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)

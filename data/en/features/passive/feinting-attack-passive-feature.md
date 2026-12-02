@@ -16,11 +16,11 @@ uids:
 
 # Feinting Attack (passive feature)
 
-**Distracting Strike** is a [Battle Master](https://bg3.wiki/wiki/Battle_Master) fighter passive feature that grants two weapon actions.
+**Distracting Strike** is a [Battle Master](../../classes/subclasses/battle-master.md) fighter passive feature that grants two weapon actions.
 
 ## Description
 
-You can use both your action and bonus action on a turn to attack a target with [Advantage](https://bg3.wiki/wiki/Advantage) and deal an additional [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) damage.
+You can use both your action and bonus action on a turn to attack a target with [Advantage](../../core-rules/advantage.md) and deal an additional [Superiority Die](../other/superiority-die.md) damage.
 
 ## Technical details
 
@@ -36,6 +36,6 @@ UID
 
 Classes:
 
-- Class level 3: [Battle Master](https://bg3.wiki/wiki/Battle_Master)
+- Class level 3: [Battle Master](../../classes/subclasses/battle-master.md)
 
-Granted by the feats: [Martial Adept](https://bg3.wiki/wiki/Martial_Adept)
+Granted by the feats: [Martial Adept](martial-adept.md)

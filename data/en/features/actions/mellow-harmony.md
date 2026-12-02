@@ -22,18 +22,18 @@ properties:
 
 # Mellow Harmony
 
-**Mellow Harmony** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Harmonic Dueller](https://bg3.wiki/wiki/Harmonic_Dueller).
+**Mellow Harmony** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Harmonic Dueller](../../equipment/weapons/harmonic-dueller.md).
 
 ## Description
 
-You make a DC 15 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check), success granting all your melee weapon attacks additional damage equal to your [Charisma modifier](https://bg3.wiki/wiki/Charisma) (minimum 1 additional damage).
+You make a DC 15 [Performance](../../core-rules/skills/performance.md) [Check](../../core-rules/abilities.md), success granting all your melee weapon attacks additional damage equal to your [Charisma modifier](../../core-rules/abilities/charisma.md) (minimum 1 additional damage).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
   - Duration: 10 turns
 
 ## Technical details
@@ -52,13 +52,13 @@ Spell flags
 
 Duration: 10 turns
 
-- Affected entity's melee weapon attacks deal additional damage equal to its [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) (min.1).
+- Affected entity's melee weapon attacks deal additional damage equal to its [Charisma](../../core-rules/abilities/charisma.md) [Modifier](../../core-rules/abilities.md) (min.1).
 
 ## How to learn
 
 Granted by items:
 
-- [Harmonic Dueller](https://bg3.wiki/wiki/Harmonic_Dueller)
+- [Harmonic Dueller](../../equipment/weapons/harmonic-dueller.md)
 
 ## Notes
 

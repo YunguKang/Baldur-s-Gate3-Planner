@@ -16,11 +16,11 @@ uids:
 
 # Steel Will
 
-**Steel Will** is a [Hunter](https://bg3.wiki/wiki/Hunter) Ranger passive feature that strengthens your mind against fear.
+**Steel Will** is a [Hunter](../../classes/subclasses/hunter.md) Ranger passive feature that strengthens your mind against fear.
 
 ## Description
 
-[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Frightened](https://bg3.wiki/wiki/Frightened).
+[Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 7: [Hunter](https://bg3.wiki/wiki/Hunter)
+- Class level 7: [Hunter](../../classes/subclasses/hunter.md)
 
 Used by creatures:
 

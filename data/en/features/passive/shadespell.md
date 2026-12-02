@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-While the wearer is [obscured](https://bg3.wiki/wiki/Obscured) in shadow, their spells gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC), making them more likely to succeed.
+While the wearer is [obscured](../../core-rules/obscurity.md) in shadow, their spells gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md), making them more likely to succeed.
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnCreate`, `OnObscurityChanged`
 
 **[Shadespell](https://bg3.wiki/wiki/Shadespell_(condition))**
 
-- As long as it remains obscured, the affected entity has +1 to spell save [DC](https://bg3.wiki/wiki/Difficulty_Class).
+- As long as it remains obscured, the affected entity has +1 to spell save [DC](../../core-rules/dice-rolls.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [The Shadespell Circlet](https://bg3.wiki/wiki/The_Shadespell_Circlet)
+- [The Shadespell Circlet](../../equipment/headwear/the-shadespell-circlet.md)

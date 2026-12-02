@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-You can see in the dark up to 3 m (10 ft). In addition, you gain a +2 bonus to [Initiative](https://bg3.wiki/wiki/Initiative).
+You can see in the dark up to 3 m (10 ft). In addition, you gain a +2 bonus to [Initiative](../../core-rules/initiative.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 Granted by the equipment:
 
-- [Assassin of Bhaal Cowl](https://bg3.wiki/wiki/Assassin_of_Bhaal_Cowl)
+- [Assassin of Bhaal Cowl](../../equipment/headwear/assassin-of-bhaal-cowl.md)
 
 ## Bugs
 
@@ -41,4 +41,4 @@ Granted by the equipment:
 
 ## Brief preview
 
-[Darkvision](https://bg3.wiki/wiki/Darkvision) up to 3 m (10 ft). +2 to [Initiative](https://bg3.wiki/wiki/Initiative).
+[Darkvision](darkvision.md) up to 3 m (10 ft). +2 to [Initiative](../../core-rules/initiative.md).

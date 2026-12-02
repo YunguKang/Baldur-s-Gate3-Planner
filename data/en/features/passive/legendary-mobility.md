@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)) and [Longstrider](https://bg3.wiki/wiki/Longstrider_(condition)).
+You gain [Freedom of Movement](../../conditions/freedom-of-movement-condition.md) and [Longstrider](../../conditions/longstrider-condition.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Boots of Persistence](https://bg3.wiki/wiki/Boots_of_Persistence)
+- [Boots of Persistence](../../equipment/footwear/boots-of-persistence.md)

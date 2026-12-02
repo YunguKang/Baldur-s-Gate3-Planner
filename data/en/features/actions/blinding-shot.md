@@ -25,22 +25,22 @@ properties:
 
 # Blinding Shot
 
-> Not to be confused with [Arcane Shot: Shadow Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Shadow_Arrow)
+> Not to be confused with [Arcane Shot: Shadow Arrow](arcane-shot-shadow-arrow.md)
 
-**Blinding Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Least Expected](https://bg3.wiki/wiki/Least_Expected).
+**Blinding Shot** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Least Expected](../../equipment/weapons/least-expected.md).
 
 ## Description
 
-Weave the lost magic of the children of Deep Duerra into your shot and possibly [Blind](https://bg3.wiki/wiki/Blinded) your target.
+Weave the lost magic of the children of Deep Duerra into your shot and possibly [Blind](../../conditions/blinded.md) your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -54,17 +54,17 @@ Spell flags
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Least Expected](https://bg3.wiki/wiki/Least_Expected)
+- [Least Expected](../../equipment/weapons/least-expected.md)

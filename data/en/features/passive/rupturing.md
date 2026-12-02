@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-On a hit, the target becomes [Ruptured](https://bg3.wiki/wiki/Ruptured) for 3 turns.
+On a hit, the target becomes [Ruptured](../../conditions/ruptured.md) for 3 turns.
 
 ## Technical details
 
@@ -33,24 +33,24 @@ Stats functor context: `OnDamage`
 
 ## Condition: Ruptured
 
-**[Ruptured](https://bg3.wiki/wiki/Ruptured)**
+**[Ruptured](../../conditions/ruptured.md)**
 
 Duration: 3 turns
 
-- Take 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) for each 1 m (3 ft) movement. Each time the damage is triggered, reduce the condition duration by 1.
+- Take 1d4 [Piercing](../../core-rules/damage-types/piercing.md) for each 1 m (3 ft) movement. Each time the damage is triggered, reduce the condition duration by 1.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Hunter's Dagger](https://bg3.wiki/wiki/Hunter%27s_Dagger)
+- [Hunter's Dagger](../../equipment/weapons/hunters-dagger.md)
 
 ## Notes
 
 - The Ruptured condition is applied only to weapons and weapon actions with this passive feature.
-- The Ruptured condition is not applied when the weapon is [Thrown](https://bg3.wiki/wiki/Thrown).
+- The Ruptured condition is not applied when the weapon is [Thrown](../../equipment/weapon-properties/thrown.md).
 - The duration of the Ruptured condition does not stack with multiple hits. Each subsequent hit resets the duration to 3 turns.
 
 ## Bugs
 
-- The in-game description says the target has a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid the Ruptured effect. However, this is not true and the condition is always applied.
+- The in-game description says the target has a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to avoid the Ruptured effect. However, this is not true and the condition is always applied.

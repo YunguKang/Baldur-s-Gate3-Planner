@@ -22,21 +22,21 @@ properties:
 
 # Augmented Shield of Thralls
 
-> This article is about the upgraded full-illithid power. For the base illitihid power, see [Shield of Thralls](https://bg3.wiki/wiki/Shield_of_Thralls).
+> This article is about the upgraded full-illithid power. For the base illitihid power, see [Shield of Thralls](shield-of-thralls.md).
 
-**Augmented Shield of Thralls** is an action and [illithid power](https://bg3.wiki/wiki/Illithid_powers) used by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid). When used, this ability applies the [Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield) condition to the character or an ally, granting 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points). If the hit points are removed by incoming damage, all nearby enemies must make an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned) for 1 turn.
+**Augmented Shield of Thralls** is an action and [illithid power](illithid-powers.md) used by [Full-Illithids](https://bg3.wiki/wiki/Full-Illithid). When used, this ability applies the [Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield) condition to the character or an ally, granting 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points). If the hit points are removed by incoming damage, all nearby enemies must make an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md) or be [Stunned](../../conditions/stunned.md) for 1 turn.
 
 ## Description
 
 Conjure a volatile shield around yourself or an ally, granting the target 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points).
 
-If these temporary hit points are lost due to incoming damage, the shield bursts and [Stuns](https://bg3.wiki/wiki/Stunned) nearby foes.
+If these temporary hit points are lost due to incoming damage, the shield bursts and [Stuns](../../conditions/stunned.md) nearby foes.
 
 Can only have [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points) from one source.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Targets: 2 allies
@@ -55,25 +55,25 @@ DisableBlood, Wildshape
 
 **[Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has been granted temporary hit points by an illithid. If these are removed by incoming damage, the shield bursts, possibly [Stunning](https://bg3.wiki/wiki/Stunned) nearby foes.
+- Affected entity has been granted temporary hit points by an illithid. If these are removed by incoming damage, the shield bursts, possibly [Stunning](../../conditions/stunned.md) nearby foes.
 - The shield only bursts after all temporary hit points have been removed. This also removes the condition.
-- When the shield bursts, enemies within 9 m (30 ft) are [Stunned](https://bg3.wiki/wiki/Stunned) for 1 turn, unless they succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- When the shield bursts, enemies within 9 m (30 ft) are [Stunned](../../conditions/stunned.md) for 1 turn, unless they succeed a [DC](../../core-rules/dice-rolls.md) 15 [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](../actions/unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
@@ -81,4 +81,4 @@ Used by creatures: [Full-Illithid](https://bg3.wiki/wiki/Full-Illithid)
 
 ## Notes
 
-- Compared with the base [Shield of Thralls](https://bg3.wiki/wiki/Shield_of_Thralls), the upgraded version can target 2 allies at once, has no cooldown, and grants 25 instead of 10 temporary hit points.
+- Compared with the base [Shield of Thralls](shield-of-thralls.md), the upgraded version can target 2 allies at once, has no cooldown, and grants 25 instead of 10 temporary hit points.

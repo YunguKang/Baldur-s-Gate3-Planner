@@ -23,11 +23,11 @@ properties:
 
 # Intimidating Presence
 
-**Intimidating Presence** is a [Berserker](https://bg3.wiki/wiki/Berserker) barbarian class action. This ability allows the barbarian instil fear into a enemy.
+**Intimidating Presence** is a [Berserker](../../classes/subclasses/berserker.md) barbarian class action. This ability allows the barbarian instil fear into a enemy.
 
 ## Description
 
-Menace an enemy and instil a terrible [Fear](https://bg3.wiki/wiki/Fearful) within them.
+Menace an enemy and instil a terrible [Fear](../../conditions/fearful.md) within them.
 
 You can use [Maintain Intimidating Presence](https://bg3.wiki/wiki/Maintain_Intimidating_Presence) to prolong the target's fear.
 
@@ -35,9 +35,9 @@ If the target resists this effect, it can't be targeted again until it Long Rest
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 9 m (30 ft)
 
 ## Technical details
@@ -60,17 +60,17 @@ Spell flags
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 - Must run from the source of its fear and cannot take any additional actions.
-- Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
+- Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
 ## How to learn
 
 Classes:
 
-- Class level 10: [Berserker](https://bg3.wiki/wiki/Berserker)
+- Class level 10: [Berserker](../../classes/subclasses/berserker.md)
 
 ## Notes
 
@@ -78,4 +78,4 @@ Classes:
 
 ## Bugs
 
-- This ability is not affected by effects providing Fearful saves advantage (e.g., [Countercharm](https://bg3.wiki/wiki/Countercharm)) or disadvantage (e.g., [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout)).
+- This ability is not affected by effects providing Fearful saves advantage (e.g., [Countercharm](countercharm.md)) or disadvantage (e.g., [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout)).

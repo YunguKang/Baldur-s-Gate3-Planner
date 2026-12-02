@@ -19,13 +19,13 @@ uids:
 
 # Greater Kushigo Counter
 
-> See also: [Kushigo Counter](https://bg3.wiki/wiki/Kushigo_Counter)
+> See also: [Kushigo Counter](kushigo-counter.md)
 
 **Greater Kushigo Counter** is a passive feature/reaction that lets users retaliate against melee attacks that miss.
 
 ## Description
 
-The wearer can use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make an [Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) against any attacker that misses.
+The wearer can use a [Reaction](../../core-rules/resources.md) to make an [Unarmed Strike](../actions/unarmed-strike.md) against any attacker that misses.
 
 ## Technical details
 
@@ -47,15 +47,15 @@ The wearer can use their reaction to make an unarmed strike against any attacker
 
 Granted by the equipment:
 
-- [Vest of Soul Rejuvenation](https://bg3.wiki/wiki/Vest_of_Soul_Rejuvenation)
+- [Vest of Soul Rejuvenation](../../equipment/armour/vest-of-soul-rejuvenation.md)
 
 ## Notes
 
-- **Greater Kushigo Counter** triggers [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), if used during a player character's turn.
+- **Greater Kushigo Counter** triggers [Extra Attack](extra-attack.md), if used during a player character's turn.
   - If this attack is done while Extra Attack (from a normal attack) is activated, both Extra Attacks (from normal attack and Greater Kushigo Counter) are lost.
     - Sentinel: Vengeance attack from an enemy can trigger Greater Kushigo Counter at the wrong moment and cause the loss of both Extra Attacks.
-  - On Honour mode, monks with an extra [Action](https://bg3.wiki/wiki/Resources#Action) (at least from [Haste](https://bg3.wiki/wiki/Haste) and [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust)) can get Extra Attack only once per turn, while characters without extra actions get Extra Attack for both the normal attack and the Greater Kushigo Counter. Thus, both a hasted and a non-hasted monk can get 4 attacks per turn using Greater Kushigo Counter.
+  - On Honour mode, monks with an extra [Action](../../core-rules/resources.md) (at least from [Haste](../../spells/level-3/haste.md) and [Elixir of Bloodlust](../../items/consumables/elixir-of-bloodlust.md)) can get Extra Attack only once per turn, while characters without extra actions get Extra Attack for both the normal attack and the Greater Kushigo Counter. Thus, both a hasted and a non-hasted monk can get 4 attacks per turn using Greater Kushigo Counter.
 
 ## Bugs
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

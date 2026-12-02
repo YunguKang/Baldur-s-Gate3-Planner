@@ -20,28 +20,28 @@ properties:
 
 # Divine Intervention: Golden Generosity
 
-**Divine Intervention: Golden Generosity** is a [Cleric](https://bg3.wiki/wiki/Cleric) one-time class action that can perform a [Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention).
+**Divine Intervention: Golden Generosity** is a [Cleric](../../classes/cleric.md) one-time class action that can perform a [Divine Intervention](divine-intervention.md).
 
-This ability spawns a chest *Bestowed Bounty* on the ground next to the cleric, containing [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies), [superior](https://bg3.wiki/wiki/Potion_of_Superior_Healing) or [supreme healing potions](https://bg3.wiki/wiki/Potion_of_Supreme_Healing), and six to seven elixirs.
+This ability spawns a chest *Bestowed Bounty* on the ground next to the cleric, containing [Camp Supplies](../../items/consumables/camp-supplies.md), [superior](../../items/consumables/potion-of-superior-healing.md) or [supreme healing potions](../../items/consumables/potion-of-supreme-healing.md), and six to seven elixirs.
 
 ## Description
 
-Call upon your deity to provide you with a rich bounty of potions and [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).
+Call upon your deity to provide you with a rich bounty of potions and [Camp Supplies](../../items/consumables/camp-supplies.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
   - AoE: 18 m (60 ft) Radius
 
 ## Item: Bestowed Bounty
 
-**[Bestowed Bounty](https://bg3.wiki/wiki/Bestowed_Bounty)** (1x) – Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+**[Bestowed Bounty](https://bg3.wiki/wiki/Bestowed_Bounty)** (1x) – Duration: Until [long rest](../../core-rules/resting.md)
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous](../../items/other/miscellaneous.md)
 - Price: 22 gp
 - Weight: 2.5 kg (5 lb)
 
@@ -49,11 +49,11 @@ Call upon your deity to provide you with a rich bounty of potions and [Camp Supp
 
 Classes:
 
-- Class level 10: [Cleric](https://bg3.wiki/wiki/Cleric)
+- Class level 10: [Cleric](../../classes/cleric.md)
 
-This spell is a variation of:<br>[Divine Intervention](https://bg3.wiki/wiki/Divine_Intervention)
+This spell is a variation of:<br>[Divine Intervention](divine-intervention.md)
 
 ## Notes
 
-- The *Bestowed Bounty* chest contains the same contents as the chest spawned with [Heroes' Feast](https://bg3.wiki/wiki/Heroes%27_Feast), as well as additional healing potions, and various elixirs. These are the [Heroes' Feast Table](https://bg3.wiki/wiki/Heroes%27_Feast_Table) and [Divine Intervention Potions Table](https://bg3.wiki/wiki/Divine_Intervention_Potions_Table) respectively.
+- The *Bestowed Bounty* chest contains the same contents as the chest spawned with [Heroes' Feast](../../spells/level-6/heroes-feast.md), as well as additional healing potions, and various elixirs. These are the [Heroes' Feast Table](https://bg3.wiki/wiki/Heroes'_Feast_Table) and [Divine Intervention Potions Table](https://bg3.wiki/wiki/Divine_Intervention_Potions_Table) respectively.
 - If you re-spec your cleric, the Bestowed Bounty chest will vanish, but any items that were inside it will drop on the ground in the same location.

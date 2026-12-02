@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [concentrating](https://bg3.wiki/wiki/Concentration) creatures.
+You gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against [concentrating](../../core-rules/concentration.md) creatures.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 Granted by the weapons:
 
-- [Witchbreaker](https://bg3.wiki/wiki/Witchbreaker)
+- [Witchbreaker](../../equipment/weapons/witchbreaker.md)
 
 ## Notes
 

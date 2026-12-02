@@ -16,11 +16,11 @@ uids:
 
 # Whispers of the Grave
 
-**Whispers of the Grave** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. You can cast **Speak with Dead** without expending a spell slot.
+**Whispers of the Grave** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. You can cast **Speak with Dead** without expending a spell slot.
 
 ## Description
 
-You can cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) without expending a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+You can cast [Speak with Dead](../../spells/level-3/speak-with-dead.md) without expending a Warlock [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Classes:
 
-- Class level 9: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 9: [Warlock](../../classes/warlock.md)

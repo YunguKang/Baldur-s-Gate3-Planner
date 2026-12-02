@@ -19,23 +19,23 @@ properties:
 
 # Illithid Persuasion
 
-**Illithid Persuasion** is a unique [illithid power](https://bg3.wiki/wiki/Illithid_powers) which allows [Origin](https://bg3.wiki/wiki/Origin) characters, as well as [Minthara](https://bg3.wiki/wiki/Minthara) and [Minsc](https://bg3.wiki/wiki/Minsc), to impose their will onto others with the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute) through conversation. This ability is unlocked automatically.
+**Illithid Persuasion** is a unique [illithid power](illithid-powers.md) which allows [Origin](../../character-creation/origins.md) characters, as well as [Minthara](../../creatures/minthara.md) and [Minsc](../../creatures/minsc.md), to impose their will onto others with the [Brand of the Absolute](../passive/brand-of-the-absolute.md) through conversation. This ability is unlocked automatically.
 
 ## Description
 
-Impose your authority onto those with the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute).
+Impose your authority onto those with the [Brand of the Absolute](../passive/brand-of-the-absolute.md).
 
 ## Properties
 
 During certain conversations just before dialog choices come up, the Narrator states *"As the symbol glows, power courses through you. 'Authority'."* This means that a target character has the Brand of the Absolute and can be dominated mentally to submit to the interacting party member.
 
-A DC 2 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) is usually required, though some interaction may require a higher [DC](https://bg3.wiki/wiki/Difficulty_Class). Despite the low check, having a 1 or having a negative can still result in a failure. The first through seventh times this power is used, a unique comment is made by the Narrator on each specific occasion. Once a character successfully exercises the persuasion power seven times, the dialogue option prompt for this power is changed to [True Soul](https://bg3.wiki/wiki/True_Soul) and most uses of it no longer require a check (though some options using the persuasion power may still require one). After this ability is used, the character cannot use it again until their next Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).
+A DC 2 [Wisdom](../../core-rules/abilities/wisdom.md) [Check](../../core-rules/abilities.md) is usually required, though some interaction may require a higher [DC](../../core-rules/dice-rolls.md). Despite the low check, having a 1 or having a negative can still result in a failure. The first through seventh times this power is used, a unique comment is made by the Narrator on each specific occasion. Once a character successfully exercises the persuasion power seven times, the dialogue option prompt for this power is changed to [True Soul](../../unsorted/absolute.md) and most uses of it no longer require a check (though some options using the persuasion power may still require one). After this ability is used, the character cannot use it again until their next Recharge: [Long rest](../../core-rules/resting.md).
 
 ## Properties
 
 - **Details**
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -51,13 +51,13 @@ Other ways to learn:
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access), the progression of the illithid powers worked differently. Instead, the player character's tadpole grew in power by using Illithid Persuasion options in dialogue. Once the player character had used Illithid Persuasion three times, they received a power unique to their [Class](https://bg3.wiki/wiki/Classes). Some of these abilities were reworked into the current Illithid Powers.
+- In [Early Access](../../meta/early-access.md), the progression of the illithid powers worked differently. Instead, the player character's tadpole grew in power by using Illithid Persuasion options in dialogue. Once the player character had used Illithid Persuasion three times, they received a power unique to their [Class](../../classes/classes.md). Some of these abilities were reworked into the current Illithid Powers.
 - Normally, this power is automatically granted to all tadpoled companions. However, if a companion is convinced to use tadpole powers, and is *not* in the active party while being convinced, a bug prevents the ability from being granted. However, not having this ability does not affect a tadpoled character's ability to use Illtihid Persuasion in dialogue.
-- Using Illithid Persuasion seven times and thus obtaining the True Soul tag also grants the [Eldritch Authority](https://bg3.wiki/wiki/Noble#Eldritch_Authority) inspiration to party members with the [Noble](https://bg3.wiki/wiki/Noble) background. Each party member has its own counter of uses.
+- Using Illithid Persuasion seven times and thus obtaining the True Soul tag also grants the [Eldritch Authority](../../backgrounds/noble.md) inspiration to party members with the [Noble](../../backgrounds/noble.md) background. Each party member has its own counter of uses.
 
 ### Text lines after using Illithid Persuasion
 
-- **1st use**: *"A shiver runs across your mind... You feel sated."* (This line is normally used only after saving [Shadowheart](https://bg3.wiki/wiki/Shadowheart) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue)).
+- **1st use**: *"A shiver runs across your mind... You feel sated."* (This line is normally used only after saving [Shadowheart](../../creatures/shadowheart.md) on the [Nautiloid](../../locations/nautiloid.md) in the [Prologue](../../quests/escape-the-nautiloid.md)).
 - **2nd use**: *"Something stirs deep within you, hungry and alert... It's taking something you'll never get back."*
 - **3rd use**: *"Your mind lurches, reeling suddenly as if... bitten."*
 - **4th use**: *"A shadow swims across your vision, and a familiar voice tells you to be calm. You are loved."*
@@ -67,42 +67,42 @@ Other ways to learn:
 
 ### Interactions in the Prologue
 
-- Saving [Shadowheart](https://bg3.wiki/wiki/Shadowheart) by using the [Eldritch Rune](https://bg3.wiki/wiki/Eldritch_Rune)
+- Saving [Shadowheart](../../creatures/shadowheart.md) by using the [Eldritch Rune](https://bg3.wiki/wiki/Eldritch_Rune)
 
 ### Interactions in Act One
 
-- [Astarion](https://bg3.wiki/wiki/Astarion) trying to bite during a long rest
-- Talking with [Brynna](https://bg3.wiki/wiki/Brynna) when the party approaches dying [Edowin](https://bg3.wiki/wiki/Edowin)
+- [Astarion](../../creatures/astarion.md) trying to bite during a long rest
+- Talking with [Brynna](https://bg3.wiki/wiki/Brynna) when the party approaches dying [Edowin](../../creatures/edowin.md)
 - [Andrick](https://bg3.wiki/wiki/Andrick) in the owlbear cave
-- Entering the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) through the eastern or southern gate; [Just Passing Through](https://bg3.wiki/wiki/Charlatan#Just_Passing_Through) is not granted when used
+- Entering the [Blighted Village](../../meta/blighted-village.md) through the eastern or southern gate; [Just Passing Through](../../backgrounds/charlatan.md) is not granted when used
 - Meeting with [Fezzerk](https://bg3.wiki/wiki/Fezzerk) at the windmill
-- Entering the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) from the front or side entrance; [Very Important Parasite](https://bg3.wiki/wiki/Charlatan#Very_Important_Parasite) is not granted when used
-- [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) trying to kill the player character during a long rest; this happens after the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) cutscene when reaching certain areas like Goblin camp
+- Entering the [Goblin Camp](../../locations/goblin-camp.md) from the front or side entrance; [Very Important Parasite](../../backgrounds/charlatan.md) is not granted when used
+- [Lae'zel](../../creatures/laezel.md) trying to kill the player character during a long rest; this happens after the [Mysterious Artefact](../../items/other/mysterious-artefact.md) cutscene when reaching certain areas like Goblin camp
 - Speaking with [Krolla](https://bg3.wiki/wiki/Krolla) after asking about winnings
-- Convincing [Klagga](https://bg3.wiki/wiki/Klagga) to give the [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf%27s_Poem) to the party
-- Speaking with [Crusher](https://bg3.wiki/wiki/Crusher); [Anything for a Profit](https://bg3.wiki/wiki/Charlatan#Anything_for_a_Profit), [What Price Dignity?](https://bg3.wiki/wiki/Urchin#What_Price_Dignity?), and [Give Them a Show](https://bg3.wiki/wiki/Entertainer#Give_Them_a_Show) are not granted when used
+- Convincing [Klagga](https://bg3.wiki/wiki/Klagga) to give the [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf's_Poem) to the party
+- Speaking with [Crusher](../../creatures/crusher.md); [Anything for a Profit](../../backgrounds/charlatan.md), [What Price Dignity?](../../backgrounds/urchin.md), and [Give Them a Show](../../backgrounds/entertainer.md) are not granted when used
 - Convincing with [Piddle](https://bg3.wiki/wiki/Piddle) to give the [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host) to the party
 - Speaking with [Trinzas](https://bg3.wiki/wiki/Trinzas) when entering Shattered Sanctum
-- Speaking with [Spike](https://bg3.wiki/wiki/Spike); [Grabbing the Poker with Both Hands](https://bg3.wiki/wiki/Haunted_One#Grabbing_the_Poker_with_Both_Hands) is not granted when used
-- Speaking with [Gribbo](https://bg3.wiki/wiki/Gribbo), convincing her to let go [Volo](https://bg3.wiki/wiki/Volo)
-- Saving [Halsin](https://bg3.wiki/wiki/Halsin)
-- Speaking with [Flind](https://bg3.wiki/wiki/Flind) during the fight with the gnolls
-- Speaking with [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal) without having [Glut](https://bg3.wiki/wiki/Glut) with the party
+- Speaking with [Spike](https://bg3.wiki/wiki/Spike); [Grabbing the Poker with Both Hands](../../backgrounds/haunted-one.md) is not granted when used
+- Speaking with [Gribbo](https://bg3.wiki/wiki/Gribbo), convincing her to let go [Volo](../../creatures/volo.md)
+- Saving [Halsin](../../creatures/halsin.md)
+- Speaking with [Flind](../../creatures/flind.md) during the fight with the gnolls
+- Speaking with [Gekh Coal](../../creatures/gekh-coal.md) without having [Glut](https://bg3.wiki/wiki/Glut) with the party
 
 ### Interactions in Act Two
 
 - Telling [Gronag](https://bg3.wiki/wiki/Gronag) to fetch the bone he threw
-- Telling [Barnabus](https://bg3.wiki/wiki/Barnabus) to behave after severing [Linsella](https://bg3.wiki/wiki/Linsella)'s influence
+- Telling [Barnabus](../../creatures/barnabus.md) to behave after severing [Linsella](../../creatures/linsella.md)'s influence
 - Convincing [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror) to eat eachother
-- Convincing [Adept Ghulen](https://bg3.wiki/wiki/Ghulen) when escorting [Minthara](https://bg3.wiki/wiki/Minthara) out of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
-- Speaking with [Marls](https://bg3.wiki/wiki/Marls) at the [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) docks
-- Convincing [Chop](https://bg3.wiki/wiki/Chop) to let [Us](https://bg3.wiki/wiki/Us) go with the party in [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony)
+- Convincing [Adept Ghulen](https://bg3.wiki/wiki/Ghulen) when escorting [Minthara](../../creatures/minthara.md) out of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
+- Speaking with [Marls](https://bg3.wiki/wiki/Marls) at the [Moonrise Towers](../../locations/moonrise-towers.md) docks
+- Convincing [Chop](https://bg3.wiki/wiki/Chop) to let [Us](../../creatures/us.md) go with the party in [Mind Flayer Colony](../../locations/mind-flayer-colony.md)
 
 ### Interactions in Act Three
 
-- Resisting the laughing curse instilled by the [Monk's Manifestation](https://bg3.wiki/wiki/Monk%27s_Manifestation) in [temple crypt](https://bg3.wiki/wiki/Open_Hand_Temple_Underground_Area) (each one of two waves of curse has its own check)
-- Speaking with [Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm) and [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm) in [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers)
-- Talking to [Manip Edenosa](https://bg3.wiki/wiki/Edenosa) or [Fist Griff](https://bg3.wiki/wiki/Griff) after the Bhaalists' ambush in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park)
+- Resisting the laughing curse instilled by the [Monk's Manifestation](../../creatures/monks-manifestation.md) in [temple crypt](../../locations/open-hand-temple-underground-area.md) (each one of two waves of curse has its own check)
+- Speaking with [Dravo Flymm](../../creatures/dravo-flymm.md) and [Sally Flymm](../../creatures/sally-flymm.md) in [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers)
+- Talking to [Manip Edenosa](../../creatures/edenosa.md) or [Fist Griff](../../creatures/griff.md) after the Bhaalists' ambush in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park)
 
 ## Bugs
 

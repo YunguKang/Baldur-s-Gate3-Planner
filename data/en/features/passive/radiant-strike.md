@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-On a hit, inflict 1 turn of [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) upon the target.
+On a hit, inflict 1 turn of [Radiating Orb](../../conditions/radiating-orb.md) upon the target.
 
 ## Technical details
 
@@ -32,11 +32,11 @@ Stats functor context: `OnDamage`
 
 ## Condition: Radiating Orb
 
-**[Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb)**
+**[Radiating Orb](../../conditions/radiating-orb.md)**
 
 Duration: 1 turn
 
-- Affected entity has **-1** to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) per remaining turn. It also sheds bright light in an area surrounding it.
+- Affected entity has **-1** to [Attack Rolls](../../core-rules/attacks.md) per remaining turn. It also sheds bright light in an area surrounding it.
 
 - Reduce the duration by 2 each time the entity makes an attack.
 
@@ -44,7 +44,7 @@ Duration: 1 turn
 
 Granted by the weapons:
 
-- [The Sacred Star](https://bg3.wiki/wiki/The_Sacred_Star)
+- [The Sacred Star](../../equipment/weapons/the-sacred-star.md)
 
 ## Notes
 

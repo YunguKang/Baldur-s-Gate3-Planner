@@ -18,19 +18,19 @@ uids:
 
 # Pact of the Tome
 
-**Pact of the Tome** is a [Pact Boon](https://bg3.wiki/wiki/Pact_Boon) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. Its recipients receive a book which allows them to cast several spells.
+**Pact of the Tome** is a [Pact Boon](../other/pact-boon.md) from the [Warlock](../../classes/warlock.md) class. Its recipients receive a book which allows them to cast several spells.
 
 ## Description
 
-Your patron grants you a grimoire called "The Book of Shadows", which allows you to cast [Guidance](https://bg3.wiki/wiki/Guidance), [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery), and [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip).
+Your patron grants you a grimoire called "The Book of Shadows", which allows you to cast [Guidance](../../spells/level-0/guidance.md), [Vicious Mockery](../../spells/level-0/vicious-mockery.md), and [Thorn Whip](../../spells/level-0/thorn-whip.md).
 
 ## At higher levels
 
-At level 5, Warlocks gain [Deepened Pact](https://bg3.wiki/wiki/Deepened_Pact) which grants more spells:
+At level 5, Warlocks gain [Deepened Pact](deepened-pact.md) which grants more spells:
 
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Haste](https://bg3.wiki/wiki/Haste)
+- [Animate Dead](../../spells/level-3/animate-dead.md)
+- [Call Lightning](../../spells/level-3/call-lightning.md)
+- [Haste](../../spells/level-3/haste.md)
 
 ## Technical details
 
@@ -42,15 +42,15 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Guidance](https://bg3.wiki/wiki/Guidance)
-- [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip)
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery)
+- [Guidance](../../spells/level-0/guidance.md)
+- [Thorn Whip](../../spells/level-0/thorn-whip.md)
+- [Vicious Mockery](../../spells/level-0/vicious-mockery.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 3: [Warlock](../../classes/warlock.md)
 
 ## Notes
 

@@ -19,11 +19,11 @@ uids:
 
 # Unflinching Protection
 
-**Unflinching Protection** is a passive feature/reaction granted by the [Unflinching Protector Amulet](https://bg3.wiki/wiki/Unflinching_Protector_Amulet). The wearer can use this reaction to cause an attack targeting an ally to miss. This cannot be used against attacks targetting the wearer, only allies.
+**Unflinching Protection** is a passive feature/reaction granted by the [Unflinching Protector Amulet](../../equipment/amulets/unflinching-protector-amulet.md). The wearer can use this reaction to cause an attack targeting an ally to miss. This cannot be used against attacks targetting the wearer, only allies.
 
 ## Description
 
-When a nearby ally is targeted by an attack of any kind, you can use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make that attack automatically miss. This effect can only be used once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).*[See: Bugs]*
+When a nearby ally is targeted by an attack of any kind, you can use your [Reaction](../../core-rules/resources.md) to make that attack automatically miss. This effect can only be used once per [Long Rest](../../core-rules/resting.md).*[See: Bugs]*
 
 ## Technical details
 
@@ -35,10 +35,10 @@ UID
 
 Unflinching Protection (Reaction)
 
-When your ally is about to be hit by a foe, you can use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make it automatically miss. Used once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+When your ally is about to be hit by a foe, you can use your [Reaction](../../core-rules/resources.md) to make it automatically miss. Used once per [Long Rest](../../core-rules/resting.md).
 
 - Targets: Ally
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../../core-rules/resting.md)
 - Ask
 - UID `Interrupt_LegendaryEvasion_Protection`
 
@@ -46,7 +46,7 @@ When your ally is about to be hit by a foe, you can use your [Reaction](https://
 
 Granted by the equipment:
 
-- [Unflinching Protector Amulet](https://bg3.wiki/wiki/Unflinching_Protector_Amulet)
+- [Unflinching Protector Amulet](../../equipment/amulets/unflinching-protector-amulet.md)
 
 ## Bugs
 

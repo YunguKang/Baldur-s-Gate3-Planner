@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You can't be [Frightened](https://bg3.wiki/wiki/Frightened) or afflicted with other emotion-altering conditions.
+You can't be [Frightened](../../conditions/frightened.md) or afflicted with other emotion-altering conditions.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 Granted by the equipment:
 
-- [Cloth of Authority](https://bg3.wiki/wiki/Cloth_of_Authority)
-- [Dauntless Amulet](https://bg3.wiki/wiki/Dauntless_Amulet) *(unobtainable)*
-- [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok%27s_Horned_Helmet)
+- [Cloth of Authority](../../equipment/armour/cloth-of-authority.md)
+- [Dauntless Amulet](../../equipment/amulets/dauntless-amulet.md) *(unobtainable)*
+- [Sarevok's Horned Helmet](../../equipment/headwear/sarevoks-horned-helmet.md)
 
 Used by creatures:
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- Dauntless prevents any condition in the [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) or [Fleeing](https://bg3.wiki/wiki/Fleeing_(status_group)) status groups, as well as [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter).
+- Dauntless prevents any condition in the [Frightened](../../conditions/technical/frightened-status-group.md) or [Fleeing](../../conditions/technical/fleeing-status-group.md) status groups, as well as [Hideous Laughter](../../conditions/hideous-laughter.md).
 
 ## Brief preview
 
-Cannot be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) or afflicted with other emotion-altering conditions.
+Cannot be [Frightened](../../conditions/frightened.md) or afflicted with other emotion-altering conditions.

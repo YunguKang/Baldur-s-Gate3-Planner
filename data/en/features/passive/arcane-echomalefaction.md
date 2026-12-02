@@ -22,7 +22,7 @@ uids:
 
 ## Description
 
-When the wearer inflicts a condition upon a hostile creature, they also inflict 2 turns of [Reverberation](https://bg3.wiki/wiki/Reverberation).*[See: Bugs]*
+When the wearer inflicts a condition upon a hostile creature, they also inflict 2 turns of [Reverberation](../../conditions/reverberation.md).*[See: Bugs]*
 
 ## Technical details
 
@@ -36,27 +36,27 @@ Stats functor context: `OnDamage`
 
 ## Condition: Reverberation
 
-**[Reverberation](https://bg3.wiki/wiki/Reverberation)**
+**[Reverberation](../../conditions/reverberation.md)**
 
 Duration: 2 turns
 
-- Affected entity has a -1 penalty to [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) per remaining turn.
+- Affected entity has a -1 penalty to [Strength](../../core-rules/abilities/strength.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) per remaining turn.
 
-- When the entity has 5 or more turns of Reverberation, it takes 1d4 [Thunder](https://bg3.wiki/wiki/Thunder)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 10 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone). The condition is removed afterward.
+- When the entity has 5 or more turns of Reverberation, it takes 1d4 [Thunder](../../core-rules/damage-types/thunder.md)[DRS](../../core-rules/damage-mechanics.md) damage and must succeed a [DC](../../core-rules/dice-rolls.md) 10 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md). The condition is removed afterward.
 
-- Creatures [Immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage can't receive Reverberation.
+- Creatures [Immune](../../core-rules/damage.md) to [Thunder](../../core-rules/damage-types/thunder.md) damage can't receive Reverberation.
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Boots of Stormy Clamour](https://bg3.wiki/wiki/Boots_of_Stormy_Clamour)
+- [Boots of Stormy Clamour](../../equipment/footwear/boots-of-stormy-clamour.md)
 
 ## Notes
 
-- Arcane Echomalefaction triggers only once for any action or effect which inflicts a condition and affects only one target per trigger. If an action applies a condition to multiple targets simultaneously or sequentially (such as the persistent [Blinded](https://bg3.wiki/wiki/Blinded) aura from [Lathander's Light](https://bg3.wiki/wiki/Lathander%27s_Light_(condition))), the effect triggers only on the first target to receive the condition, even if additional targets become affected later in the turn.
-- Applying [Reverberation](https://bg3.wiki/wiki/Reverberation) does not trigger this passive.
+- Arcane Echomalefaction triggers only once for any action or effect which inflicts a condition and affects only one target per trigger. If an action applies a condition to multiple targets simultaneously or sequentially (such as the persistent [Blinded](../../conditions/blinded.md) aura from [Lathander's Light](https://bg3.wiki/wiki/Lathander's_Light_(condition))), the effect triggers only on the first target to receive the condition, even if additional targets become affected later in the turn.
+- Applying [Reverberation](../../conditions/reverberation.md) does not trigger this passive.
 
 ## Bugs
 
-- Arcane Echomalefaction triggers under many circumstances where it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](https://bg3.wiki/wiki/Sanctuary) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](https://bg3.wiki/wiki/See_Invisibility).
+- Arcane Echomalefaction triggers under many circumstances where it appears it should not, due to hidden technical conditions, such as when a ranged weapon attack misses, when [Sanctuary](../../spells/level-1/sanctuary.md) is cast near enemies, or when revealing an invisible enemy with [See Invisibility](../../spells/level-2/see-invisibility.md).

@@ -21,9 +21,9 @@ uids:
 
 ## Description
 
-If the item detects that the wearer is [gith](https://bg3.wiki/wiki/Gith), they have [Resistance](https://bg3.wiki/wiki/Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+If the item detects that the wearer is [gith](../../disambiguation/gith.md), they have [Resistance](../../core-rules/resistances.md) to [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
-Whenever the wearer succeeds on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell, they regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Whenever the wearer succeeds on a [Saving Throw](../../core-rules/saving-throws.md) against a spell, they regain 1d4 [Hit Points](../../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -39,12 +39,12 @@ Stats functor context: `OnAttacked`
 
 Granted by the equipment:
 
-- [Psionic Ward Armour](https://bg3.wiki/wiki/Psionic_Ward_Armour)
+- [Psionic Ward Armour](../../equipment/armour/psionic-ward-armour.md)
 
 Used by creatures:
 
-- [Tska'an](https://bg3.wiki/wiki/Tska%27an)
+- [Tska'an](../../creatures/tskaan.md)
 
 ## Brief preview
 
-[Resistance](https://bg3.wiki/wiki/Resistance) to [psychic](https://bg3.wiki/wiki/Psychic) damage. Regain 1d4 [hit points](https://bg3.wiki/wiki/Hit_points) on a successful [saving throw](https://bg3.wiki/wiki/Saving_throw) against a spell.
+[Resistance](../../core-rules/resistances.md) to [psychic](../../core-rules/damage-types/psychic.md) damage. Regain 1d4 [hit points](../../core-rules/hit-points.md) on a successful [saving throw](../../core-rules/saving-throws.md) against a spell.

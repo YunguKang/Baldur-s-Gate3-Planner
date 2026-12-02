@@ -16,13 +16,13 @@ uids:
 
 # Armour of Shadows
 
-**Armour of Shadows** is an [Eldritch Invocation](https://bg3.wiki/wiki/Eldritch_Invocation) from the [Warlock](https://bg3.wiki/wiki/Warlock) class. It allows you to cast **Mage Armour** at will.
+**Armour of Shadows** is an [Eldritch Invocation](../other/eldritch-invocation.md) from the [Warlock](../../classes/warlock.md) class. It allows you to cast **Mage Armour** at will.
 
 ## Description
 
-You can cast [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) on yourself at will, without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots). Mage Armour increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) when you are not wearing armour.
+You can cast [Mage Armour](../../spells/level-1/mage-armour.md) on yourself at will, without expending a [Spell Slot](../../spells/spells.md). Mage Armour increases your [Armour Class](../../core-rules/armour-class.md) when you are not wearing armour.
 
-Mage Armour increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) when you aren't wearing armour.
+Mage Armour increases your [Armour Class](../../core-rules/armour-class.md) when you aren't wearing armour.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 ## Grants:
 
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour)
+- [Mage Armour](../../spells/level-1/mage-armour.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 2: [Warlock](../../classes/warlock.md)

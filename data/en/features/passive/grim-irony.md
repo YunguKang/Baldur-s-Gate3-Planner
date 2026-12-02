@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](https://bg3.wiki/wiki/Hideous_Laughter).
+Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](../../conditions/hideous-laughter.md).
 
 ## Technical details
 
@@ -32,29 +32,29 @@ Stats functor context: `OnDamage`
 
 ## Condition: Hideous Laughter
 
-**[Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter)**
+**[Hideous Laughter](../../conditions/hideous-laughter.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
 - At the end of its turn or when it takes damage, the entity can try to shake off the effect.
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Clown Hammer](https://bg3.wiki/wiki/Clown_Hammer)
+- [Clown Hammer](../../equipment/weapons/clown-hammer.md)
 
 Used by creatures:
 
-- [Dribbles](https://bg3.wiki/wiki/Dribbles)
+- [Dribbles](../../creatures/dribbles.md)
 
 ## Notes
 
-- The wielder can get immunity to the [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter) condition from the critical hit effect via:
+- The wielder can get immunity to the [Hideous Laughter](../../conditions/hideous-laughter.md) condition from the critical hit effect via:
   - [Face-Painting Kit](https://bg3.wiki/wiki/Face-Painting_Kit)
-  - [Sarevok's Horned Helmet](https://bg3.wiki/wiki/Sarevok%27s_Horned_Helmet)
-  - [Cloth of Authority](https://bg3.wiki/wiki/Cloth_of_Authority)
+  - [Sarevok's Horned Helmet](../../equipment/headwear/sarevoks-horned-helmet.md)
+  - [Cloth of Authority](../../equipment/armour/cloth-of-authority.md)

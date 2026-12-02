@@ -24,7 +24,7 @@ properties:
 
 # Halo of Spores
 
-**Halo of Spores** is a [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) druid class action. It releases spores that deal necrotic damage to a nearby target.
+**Halo of Spores** is a [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md) druid class action. It releases spores that deal necrotic damage to a nearby target.
 
 ## Description
 
@@ -32,16 +32,16 @@ Unleash a cloud of necrotic spores upon a target. This uses a reaction, so other
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
-- **Damage: 1~4**: 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Reaction](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 6 m (20 ft)
 
 ## At higher levels
 
-- At level 6 the damage increases to 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic).
-- At level 10 the damage increases to 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic).
+- At level 6 the damage increases to 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md).
+- At level 10 the damage increases to 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md).
 
 ## Technical details
 
@@ -57,4 +57,4 @@ Spell flags
 
 Classes:
 
-- Class level 2: [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores)
+- Class level 2: [Circle of the Spores](../../classes/subclasses/circle-of-the-spores.md)

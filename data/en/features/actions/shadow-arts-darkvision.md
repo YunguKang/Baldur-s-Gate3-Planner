@@ -23,9 +23,9 @@ properties:
 
 # Shadow Arts: Darkvision
 
-> This article is about the Way of Shadows monk action. For the passive feature used by some races and monsters, see [Darkvision](https://bg3.wiki/wiki/Darkvision). For the Transmutation spell, see [Darkvision (spell)](https://bg3.wiki/wiki/Darkvision_(spell)).
+> This article is about the Way of Shadows monk action. For the passive feature used by some races and monsters, see [Darkvision](../passive/darkvision.md). For the Transmutation spell, see [Darkvision (spell)](../../spells/level-2/darkvision-spell.md).
 
-**Shadow Arts: Darkvision** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action. It allows a monk to alter a creature's sight, granting them the ability to see in the dark.
+**Shadow Arts: Darkvision** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action. It allows a monk to alter a creature's sight, granting them the ability to see in the dark.
 
 ## Description
 
@@ -33,11 +33,11 @@ Grant a creature the ability to see in the dark out to a range of 12 m (40 ft).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
   - Targets: Self or ally
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,7 +53,7 @@ Spell flags
 
 **[Darkvision](https://bg3.wiki/wiki/Darkvision_(condition))**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Can see in the dark out to the range of 12 m (40 ft).
 
@@ -61,4 +61,4 @@ Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
 
 Classes:
 
-- Class level 3: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 3: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)

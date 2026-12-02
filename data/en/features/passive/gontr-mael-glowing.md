@@ -19,7 +19,7 @@ properties:
 
 # Gontr Mael: Glowing
 
-**Gontr Mael: Glowing** is a toggleable passive feature granted by [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael). It causes the bow to emit a light around the equipped weapon.
+**Gontr Mael: Glowing** is a toggleable passive feature granted by [Gontr Mael](../../equipment/weapons/gontr-mael.md). It causes the bow to emit a light around the equipped weapon.
 
 ## Description
 
@@ -43,7 +43,7 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 ## Condition: Light
 
-**[Light](https://bg3.wiki/wiki/Light_(condition))**
+**[Light](../../conditions/light-condition.md)**
 
 - This object has an aura of light with a radius of 7.5 m (25 ft).
 
@@ -51,4 +51,4 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 Granted by the weapons:
 
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael)
+- [Gontr Mael](../../equipment/weapons/gontr-mael.md)

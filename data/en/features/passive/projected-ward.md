@@ -19,11 +19,11 @@ uids:
 
 # Projected Ward
 
-**Projected Ward** is a passive feature/reaction feature of the [Abjuration School](https://bg3.wiki/wiki/Abjuration_School) wizard. When a nearby ally takes damage, you can use an [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward_(condition)) charge to reduce the damage.
+**Projected Ward** is a passive feature/reaction feature of the [Abjuration School](../../classes/subclasses/abjuration-school.md) wizard. When a nearby ally takes damage, you can use an [Arcane Ward](../../conditions/arcane-ward-condition.md) charge to reduce the damage.
 
 ## Description
 
-When a nearby ally takes damage and you have an active [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward), you can sacrifice your ward to reduce the damage they take equal to its charges and then lose 1 charge.
+When a nearby ally takes damage and you have an active [Arcane Ward](arcane-ward.md), you can sacrifice your ward to reduce the damage they take equal to its charges and then lose 1 charge.
 
 ## Technical details
 
@@ -46,4 +46,4 @@ When a nearby ally takes damage, you can use your Arcane Ward to reduce the dama
 
 Classes:
 
-- Class level 6: [Abjuration School](https://bg3.wiki/wiki/Abjuration_School)
+- Class level 6: [Abjuration School](../../classes/subclasses/abjuration-school.md)

@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-The wearer gains a **1d4** bonus to [Throw](https://bg3.wiki/wiki/Throw) damage.
+The wearer gains a **1d4** bonus to [Throw](../actions/throw.md) damage.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 Granted by the equipment:
 
-- [Ring of Flinging](https://bg3.wiki/wiki/Ring_of_Flinging)
+- [Ring of Flinging](../../equipment/rings/ring-of-flinging.md)
 
 ## Notes
 
-- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](https://bg3.wiki/wiki/Kushigo%27s_Might) from [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo).
+- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](https://bg3.wiki/wiki/Kushigo's_Might) from [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo).

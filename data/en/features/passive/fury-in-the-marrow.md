@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When you [Rage](https://bg3.wiki/wiki/Rage), hostile creatures in a 3 m (10 ft) radius must succeed a [Weapon Action DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage. The targets receive half damage on a save.*[See: Bugs]*
+When you [Rage](../actions/rage.md), hostile creatures in a 3 m (10 ft) radius must succeed a [Weapon Action DC](../../core-rules/dice-rolls.md) [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) or take 2d4 [Psychic](../../core-rules/damage-types/psychic.md) damage. The targets receive half damage on a save.*[See: Bugs]*
 
 ## Technical details
 
@@ -35,7 +35,7 @@ Stats functor context: `OnStatusApply`
 
 Granted by the equipment:
 
-- [Bonespike Helmet](https://bg3.wiki/wiki/Bonespike_Helmet)
+- [Bonespike Helmet](../../equipment/headwear/bonespike-helmet.md)
 
 ## Notes
 

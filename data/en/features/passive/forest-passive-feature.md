@@ -22,25 +22,25 @@ uids:
 
 > This article is about the passive feature. For the location in Act One, see [Forest](https://bg3.wiki/wiki/Forest).
 
-**Forest** is a passive feature available to [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) Druids that pick this as their Land. It grants a couple extra spells every two levels
+**Forest** is a passive feature available to [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) Druids that pick this as their Land. It grants a couple extra spells every two levels
 
 ## Description
 
-You can cast [Barkskin](https://bg3.wiki/wiki/Barkskin) and [Hold Person](https://bg3.wiki/wiki/Hold_Person).
+You can cast [Barkskin](../../spells/level-2/barkskin.md) and [Hold Person](../../spells/level-2/hold-person.md).
 
 ## At higher levels
 
 ### Level 5
 
-You can cast [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) and [Plant Growth](https://bg3.wiki/wiki/Plant_Growth).
+You can cast [Call Lightning](../../spells/level-3/call-lightning.md) and [Plant Growth](../../spells/level-3/plant-growth.md).
 
 ### Level 7
 
-You can cast [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) and [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine).
+You can cast [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md) and [Grasping Vine](../../spells/level-4/grasping-vine.md).
 
 ### Level 9
 
-You can cast [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) and [Contagion](https://bg3.wiki/wiki/Contagion).
+You can cast [Mass Cure Wounds](../../spells/level-5/mass-cure-wounds.md) and [Contagion](../../spells/level-5/contagion.md).
 
 ## Technical details
 
@@ -58,17 +58,17 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Barkskin](https://bg3.wiki/wiki/Barkskin)
-- [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth)
-- [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
-- [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
-- [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds)
-- [Contagion](https://bg3.wiki/wiki/Contagion)
+- [Barkskin](../../spells/level-2/barkskin.md)
+- [Hold Person](../../spells/level-2/hold-person.md)
+- [Call Lightning](../../spells/level-3/call-lightning.md)
+- [Plant Growth](../../spells/level-3/plant-growth.md)
+- [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md)
+- [Grasping Vine](../../spells/level-4/grasping-vine.md)
+- [Mass Cure Wounds](../../spells/level-5/mass-cure-wounds.md)
+- [Contagion](../../spells/level-5/contagion.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+- Class level 3: [Circle of the Land](../../classes/subclasses/circle-of-the-land.md)

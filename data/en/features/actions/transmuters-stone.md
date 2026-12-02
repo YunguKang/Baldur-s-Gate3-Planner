@@ -16,15 +16,15 @@ properties:
 
 # Transmuter's Stone
 
-> This article is about the ability. For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(disambiguation)).
+> This article is about the ability. For other uses, see [Transmuter's Stone (disambiguation)](https://bg3.wiki/wiki/Transmuter's_Stone_(disambiguation)).
 
-**Transmuter's Stone** is a [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) Wizard free action which allows them to craft Transmuter's Stones. Party members obtain various benefits by holding these stones.
+**Transmuter's Stone** is a [Transmutation School](../../classes/subclasses/transmutation-school.md) Wizard free action which allows them to craft Transmuter's Stones. Party members obtain various benefits by holding these stones.
 
 ## Description
 
 Store some of your transmutation magic in a small stone. A creature carrying the stone gains a benefit of your choice.
 
-Once you have created a stone, you need to cast a [Transmutation](https://bg3.wiki/wiki/Transmutation) spell of Level 1 or higher or take a [Long Rest](https://bg3.wiki/wiki/Long_Rest) before you can create another one.
+Once you have created a stone, you need to cast a [Transmutation](../../lists/transmutation.md) spell of Level 1 or higher or take a [Long Rest](../../core-rules/resting.md) before you can create another one.
 
 ## Properties
 
@@ -32,34 +32,34 @@ Once you have created a stone, you need to cast a [Transmutation](https://bg3.wi
 
 ## Variants
 
-- [Transmuter's Stone: Constitution](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Constitution)
-- [Transmuter's Stone: Darkvision](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Darkvision)
-- [Transmuter's Stone: Speed](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Speed)
-- [Transmuter's Stone: Acid Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Acid_Resistance)
-- [Transmuter's Stone: Cold Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Cold_Resistance)
-- [Transmuter's Stone: Fire Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Fire_Resistance)
-- [Transmuter's Stone: Lightning Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Lightning_Resistance)
-- [Transmuter's Stone: Thunder Resistance](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Thunder_Resistance)
+- [Transmuter's Stone: Constitution](https://bg3.wiki/wiki/Transmuter's_Stone:_Constitution)
+- [Transmuter's Stone: Darkvision](https://bg3.wiki/wiki/Transmuter's_Stone:_Darkvision)
+- [Transmuter's Stone: Speed](https://bg3.wiki/wiki/Transmuter's_Stone:_Speed)
+- [Transmuter's Stone: Acid Resistance](https://bg3.wiki/wiki/Transmuter's_Stone:_Acid_Resistance)
+- [Transmuter's Stone: Cold Resistance](https://bg3.wiki/wiki/Transmuter's_Stone:_Cold_Resistance)
+- [Transmuter's Stone: Fire Resistance](https://bg3.wiki/wiki/Transmuter's_Stone:_Fire_Resistance)
+- [Transmuter's Stone: Lightning Resistance](https://bg3.wiki/wiki/Transmuter's_Stone:_Lightning_Resistance)
+- [Transmuter's Stone: Thunder Resistance](https://bg3.wiki/wiki/Transmuter's_Stone:_Thunder_Resistance)
 
 ## Condition: Transmuter's Stone: Depleted Magic
 
-**[Transmuter's Stone: Depleted Magic](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Depleted_Magic)**
+**[Transmuter's Stone: Depleted Magic](https://bg3.wiki/wiki/Transmuter's_Stone:_Depleted_Magic)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Affected entity has recently created a Transmuter's Stone.
 
-- It needs to cast a Transmutation spell of Level 1 or higher or take a [Long Rest](https://bg3.wiki/wiki/Long_Rest) before it can create another one.
+- It needs to cast a Transmutation spell of Level 1 or higher or take a [Long Rest](../../core-rules/resting.md) before it can create another one.
 
 ## How to learn
 
 Classes:
 
-- Class level 6: [Transmutation School](https://bg3.wiki/wiki/Transmutation_School)
+- Class level 6: [Transmutation School](../../classes/subclasses/transmutation-school.md)
 
 ## Notes
 
-- Casting Transmutation school ritual spells outside of combat (namely [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap), [Feather Fall](https://bg3.wiki/wiki/Feather_Fall), and [Longstrider](https://bg3.wiki/wiki/Longstrider)) refreshes Transmuter's Stone by removing [Transmuter's Stone: Depleted Magic](https://bg3.wiki/wiki/Transmuter%27s_Stone:_Depleted_Magic) without using any spell slots.
+- Casting Transmutation school ritual spells outside of combat (namely [Enhance Leap](../../spells/level-1/enhance-leap.md), [Feather Fall](../../spells/level-1/feather-fall.md), and [Longstrider](../../spells/level-1/longstrider.md)) refreshes Transmuter's Stone by removing [Transmuter's Stone: Depleted Magic](https://bg3.wiki/wiki/Transmuter's_Stone:_Depleted_Magic) without using any spell slots.
 - A character can hold multiple stones from multiple casters, but normally only one stone can be active at a time per casting character *[See: Bugs]*; creating a new stone eliminates the old stone from party's inventory.
 - When the creator of a Transmuter's Stone leaves the active party, the stone they created is destroyed.
 

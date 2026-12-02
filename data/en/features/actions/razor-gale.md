@@ -28,7 +28,7 @@ properties:
 
 # Razor Gale
 
-**Razor Gale** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Larethian's Wrath](https://bg3.wiki/wiki/Larethian%27s_Wrath).
+**Razor Gale** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Larethian's Wrath](../../equipment/weapons/larethians-wrath.md).
 
 ## Description
 
@@ -36,14 +36,14 @@ Swing your weapon in a cyclone of steel that deals razorblade-sharp damage to al
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage**: Normal weapon damage+ [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) [Slashing](https://bg3.wiki/wiki/Slashing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage**: Normal weapon damage+ [Proficiency bonus](../../core-rules/proficiency.md) [Slashing](../../core-rules/damage-types/slashing.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) (On Miss: Targets still take half damage.)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md) (On Miss: Targets still take half damage.)
   - AoE: 4 m (13 ft) Cone
   - Targets: All non-allied creatures and objects in the AoE
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,12 +59,12 @@ Spell flags
 
 Granted by items:
 
-- [Larethian's Wrath](https://bg3.wiki/wiki/Larethian%27s_Wrath)
+- [Larethian's Wrath](../../equipment/weapons/larethians-wrath.md)
 
 ## Notes
 
-- Unlike [Cleave](https://bg3.wiki/wiki/Cleave), Razor Gale does not have a maximum number of targets, nor is its damage halved.
-- Instead, the weapon damage is halved *on a miss*. Same as Cleave's halved damage, bonus damage from sources like [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In) or [Rage](https://bg3.wiki/wiki/Rage) is not halved.
+- Unlike [Cleave](cleave.md), Razor Gale does not have a maximum number of targets, nor is its damage halved.
+- Instead, the weapon damage is halved *on a miss*. Same as Cleave's halved damage, bonus damage from sources like [Great Weapon Master: All In](../passive/great-weapon-master-all-in.md) or [Rage](rage.md) is not halved.
 
 ## Bugs
 

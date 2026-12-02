@@ -21,13 +21,13 @@ properties:
 
 # Metamagic: Twinned Spell
 
-**Metamagic: Twinned Spell** is a toggleable passive feature used by [Sorcerers](https://bg3.wiki/wiki/Sorcerer). This ability allows Sorcerers to target two creatures with certain [Spells](https://bg3.wiki/wiki/Spell).
+**Metamagic: Twinned Spell** is a toggleable passive feature used by [Sorcerers](../../classes/sorcerer.md). This ability allows Sorcerers to target two creatures with certain [Spells](../../spells/spells.md).
 
 ## Description
 
 Spells that only target 1 creature can target an additional creature.
 
-Costs 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) per [Spell Slot](https://bg3.wiki/wiki/Sorcerer#Spell_Slots) level used. [Cantrips](https://bg3.wiki/wiki/Spells#Cantrips) also cost 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+Costs 1 [Sorcery Point](../../core-rules/sorcery-point.md) per [Spell Slot](../../classes/sorcerer.md) level used. [Cantrips](../../spells/spells.md) also cost 1 [Sorcery Point](../../core-rules/sorcery-point.md).
 
 For spells that don't shoot a projectile, the targets need to be close enough together.
 
@@ -53,26 +53,26 @@ Toggle off context: `OnCastResolved`
 
 Classes:
 
-- Class level 2: [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 2: [Sorcerer](../../classes/sorcerer.md)
 
 Used by creatures:
 
-- [Mizora](https://bg3.wiki/wiki/Mizora)
+- [Mizora](../../creatures/mizora.md)
 
 ## Notes
 
 - When twin casting a spell, two separate targets must be chosen. The same creature cannot be targeted twice by the same twinned spell.
-- This passive can be used with [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) to enchant two weapons (requires 3 [Sorcery Points](https://bg3.wiki/wiki/Sorcery_Point)).
+- This passive can be used with [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) to enchant two weapons (requires 3 [Sorcery Points](../../core-rules/sorcery-point.md)).
 - The following spells cannot be twinned:
-  - [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning). However, this restriction does not apply to the version of Chain Lightning granted by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir).
+  - [Chain Lightning](../../spells/level-6/chain-lightning.md). However, this restriction does not apply to the version of Chain Lightning granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md).
   - Summoning spells.
-  - Spells that are able to target multiple creatures, even if those spells are only used to target one creature. This includes spells such as [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) and [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (after 5th level).
-  - Spells that affect an area. This includes spells like [Ice Knife](https://bg3.wiki/wiki/Ice_Knife) which are single target but with an additional area of effect. The only exceptions are [Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) and [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow).
+  - Spells that are able to target multiple creatures, even if those spells are only used to target one creature. This includes spells such as [Magic Missile](../../spells/level-1/magic-missile.md) and [Eldritch Blast](../../spells/level-0/eldritch-blast.md) (after 5th level).
+  - Spells that affect an area. This includes spells like [Ice Knife](../../spells/level-1/ice-knife.md) which are single target but with an additional area of effect. The only exceptions are [Hail of Thorns](../../spells/level-1/hail-of-thorns.md) and [Lightning Arrow](../../spells/level-3/lightning-arrow.md).
   - A spell that targets the caster themselves, even if it only affects the caster.
 
 ## Bugs
 
-- Due to the lack of a `TargetRadius` check for projectile spells, Twinned Spell is compatible with the *ranged* version of certain spells while also being incompatible with the *melee* version. An example of this is [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike).
+- Due to the lack of a `TargetRadius` check for projectile spells, Twinned Spell is compatible with the *ranged* version of certain spells while also being incompatible with the *melee* version. An example of this is [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md).
 
 ## Brief preview
 

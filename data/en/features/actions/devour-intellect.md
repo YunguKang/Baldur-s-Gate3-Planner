@@ -25,18 +25,18 @@ properties:
 
 # Devour Intellect
 
-**Devour Intellect** is an [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer) action that lets them consume the mind of their enemies.
+**Devour Intellect** is an [Intellect Devourer](../../creatures/intellect-devourer.md) action that lets them consume the mind of their enemies.
 
 ## Description
 
-Consume a creature's mind. If its [Intelligence](https://bg3.wiki/wiki/Intelligence) is below 4, it takes damage and is [Stunned](https://bg3.wiki/wiki/Stunned). Otherwise, its Intelligence is reduced by 3.
+Consume a creature's mind. If its [Intelligence](../../core-rules/abilities/intelligence.md) is below 4, it takes damage and is [Stunned](../../conditions/stunned.md). Otherwise, its Intelligence is reduced by 3.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~20**: 2d10 [Psychic](https://bg3.wiki/wiki/Psychic) (If target has less than 4 INT)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~20**: 2d10 [Psychic](../../core-rules/damage-types/psychic.md) (If target has less than 4 INT)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
   - Melee: 1.5 m (5 ft)
 
 ## Technical details
@@ -57,35 +57,35 @@ Spell flags
 
 ## Condition: Devoured Intellect
 
-**[Devoured Intellect](https://bg3.wiki/wiki/Devoured_Intellect)**
+**[Devoured Intellect](../../conditions/devoured-intellect.md)**
 
 Duration: 3 turns
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) has been reduced by 1 per turn.
+- [Intelligence](../../core-rules/abilities/intelligence.md) has been reduced by 1 per turn.
 
 ## Condition: Stunned
 
-**[Stunned](https://bg3.wiki/wiki/Stunned)**
+**[Stunned](../../conditions/stunned.md)**
 
 Duration: 1 turn
 
-[INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../../spells/level-4/freedom-of-movement.md), [Greater Restoration](../../spells/level-5/greater-restoration.md), [Unshackling Strike](unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).
+- Breaks [Concentration](../../core-rules/concentration.md) of target when applied
 
 ## How to learn
 
-Used by creatures: [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer) and [Us](https://bg3.wiki/wiki/Us)
+Used by creatures: [Intellect Devourer](../../creatures/intellect-devourer.md) and [Us](../../creatures/us.md)
 
 ## Notes
 
-- When used by normal Intellect Devourers, the DC is fixed at 12. For [Us](https://bg3.wiki/wiki/Us), it uses [spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC) which is normally 11, but reduced to 9 if Us is [Lobotomised](https://bg3.wiki/wiki/Lobotomised).
-- The duration and effect of subsequent applications of [Devoured Intellect](https://bg3.wiki/wiki/Devoured_Intellect) stack, though cannot reduce Intelligence below 2.
-- This ability was available to [Aberrant Shape](https://bg3.wiki/wiki/Aberrant_Shape) [Druids](https://bg3.wiki/wiki/Druid) in [Early Access](https://bg3.wiki/wiki/Early_Access).
+- When used by normal Intellect Devourers, the DC is fixed at 12. For [Us](../../creatures/us.md), it uses [spell save DC](../../core-rules/dice-rolls.md) which is normally 11, but reduced to 9 if Us is [Lobotomised](https://bg3.wiki/wiki/Lobotomised).
+- The duration and effect of subsequent applications of [Devoured Intellect](../../conditions/devoured-intellect.md) stack, though cannot reduce Intelligence below 2.
+- This ability was available to [Aberrant Shape](https://bg3.wiki/wiki/Aberrant_Shape) [Druids](../../classes/druid.md) in [Early Access](../../meta/early-access.md).
   - In Early Access it reduced INT greater than 4 by 11, did no damage, and did not cause the Devoured Intellect condition.

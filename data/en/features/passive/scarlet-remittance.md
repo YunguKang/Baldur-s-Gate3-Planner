@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Gain a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) for every foe you slay, up to a maximum of +3.
+Gain a +1 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/dice-rolls.md) for every foe you slay, up to a maximum of +3.
 
 ## Technical details
 
@@ -34,26 +34,26 @@ Stats functor context: `OnDamage`
 
 **[Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B1))**
 
-- Affected entity has +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws).
+- Affected entity has +1 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/saving-throws.md).
 
 ## Condition: Scarlet Remittance (+2)
 
 **[Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B2))**
 
-- Affected entity has +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws).
+- Affected entity has +2 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/saving-throws.md).
 
 ## Condition: Scarlet Remittance (+3)
 
-**[Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3))**
+**[Scarlet Remittance](../../conditions/scarlet-remittance-plus-3.md)**
 
-- Affected entity has +3 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws).
+- Affected entity has +3 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Granted by the weapons:
 
-- [Rhapsody](https://bg3.wiki/wiki/Rhapsody)
-- [Sanguine Blade](https://bg3.wiki/wiki/Sanguine_Blade) *(unobtainable)*
+- [Rhapsody](../../equipment/weapons/rhapsody.md)
+- [Sanguine Blade](../../equipment/weapons/sanguine-blade.md) *(unobtainable)*
 
 ## Notes
 

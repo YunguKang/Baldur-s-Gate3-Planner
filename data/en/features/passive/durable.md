@@ -17,11 +17,11 @@ uids:
 
 # Durable
 
-**Durable** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It causes a character to regain full HP every time they [short rest](https://bg3.wiki/wiki/Short_rest).
+**Durable** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It causes a character to regain full HP every time they [short rest](../../core-rules/resting.md).
 
 ## Description
 
-You regain full [hit points](https://bg3.wiki/wiki/Hit_points) when you [Short Rest](https://bg3.wiki/wiki/Short_Rest). Your [Constitution](https://bg3.wiki/wiki/Constitution) score is increased by 1, to a maximum of 20.
+You regain full [hit points](../../core-rules/hit-points.md) when you [Short Rest](../../core-rules/resting.md). Your [Constitution](../../core-rules/abilities/constitution.md) score is increased by 1, to a maximum of 20.
 
 ## Technical details
 
@@ -33,9 +33,9 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Durable (feat)](https://bg3.wiki/wiki/Durable_(feat))
+Granted by the feats: [Durable (feat)](../../feats/feats.md)
 
 ## Bugs
 
-- This passive's ability score increase follows the [priority order](https://bg3.wiki/wiki/Abilities#Priority) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
-- This passive's ability score increase applies even in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and [Slayer Form](https://bg3.wiki/wiki/Slayer_Form).
+- This passive's ability score increase follows the [priority order](../../core-rules/abilities.md) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
+- This passive's ability score increase applies even in [Wild Shape](../actions/wild-shape.md) and [Slayer Form](../../conditions/slayer-form.md).

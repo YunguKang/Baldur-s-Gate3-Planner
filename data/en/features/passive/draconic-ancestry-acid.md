@@ -16,11 +16,11 @@ uids:
 
 # Draconic Ancestry (Acid)
 
-**Draconic Ancestry** is a [Dragonborn](https://bg3.wiki/wiki/Dragonborn) passive feature; it grants them [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+**Draconic Ancestry** is a [Dragonborn](../../races/dragonborn.md) passive feature; it grants them [Resistance](../../core-rules/damage.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Description
 
-The blood of ancient dragons flow through your veins. You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+The blood of ancient dragons flow through your veins. You are [Resistant](../../core-rules/damage.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Technical details
 
@@ -36,4 +36,4 @@ Races:
 
 - Character level 1: [Black Dragonborn](https://bg3.wiki/wiki/Black_Dragonborn) and [Copper Dragonborn](https://bg3.wiki/wiki/Copper_Dragonborn)
 
-([Character level](https://bg3.wiki/wiki/Character_level) is the sum of all class levels for a multi-classed character.)
+([Character level](../../core-rules/character-level.md) is the sum of all class levels for a multi-classed character.)

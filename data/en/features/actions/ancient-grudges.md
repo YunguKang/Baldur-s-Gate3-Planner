@@ -21,18 +21,18 @@ properties:
 
 # Ancient Grudges
 
-**Ancient Grudges** is a bonus action granted by [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet).
+**Ancient Grudges** is a bonus action granted by [Aberration Hunters' Amulet](../../equipment/amulets/aberration-hunters-amulet.md).
 
 ## Description
 
-Touch your amulet to subsume a sliver of the knowledge of the gith. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against [aberrations](https://bg3.wiki/wiki/List_of_Creature_Types#Aberration).
+Touch your amulet to subsume a sliver of the knowledge of the gith. You gain [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against [aberrations](../../lists/list-of-creature-types.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -47,10 +47,10 @@ UID
 Duration: 3 turns
 
 - Filled with a touch of arcane gith knowledge.
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against aberrations.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against aberrations.
 
 ## How to learn
 
 Granted by items:
 
-- [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet)
+- [Aberration Hunters' Amulet](../../equipment/amulets/aberration-hunters-amulet.md)

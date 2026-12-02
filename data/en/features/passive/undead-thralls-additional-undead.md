@@ -17,11 +17,11 @@ uids:
 
 # Undead Thralls: Additional Undead
 
-**Undead Thralls: Additional Undead** is a [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) Wizard passive feature that allows you to raise additional undead when you cast the **Animate Dead** spell.
+**Undead Thralls: Additional Undead** is a [Necromancy School](../../classes/subclasses/necromancy-school.md) Wizard passive feature that allows you to raise additional undead when you cast the **Animate Dead** spell.
 
 ## Description
 
-When you use [Animate Dead](https://bg3.wiki/wiki/Animate_Dead), you can raise an additional corpse.
+When you use [Animate Dead](../../spells/level-3/animate-dead.md), you can raise an additional corpse.
 
 ## Technical details
 
@@ -35,10 +35,10 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 6: [Necromancy School](https://bg3.wiki/wiki/Necromancy_School)
+- Class level 6: [Necromancy School](../../classes/subclasses/necromancy-school.md)
 
 ## Bugs
 
 - This feature does not allow [Animate Dead: Skeleton Squad](https://bg3.wiki/wiki/Animate_Dead:_Skeleton_Squad) and [Animate Dead: Zombie Battalion](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion) to summon an additional undead when immediately acquired at level 6. Increasing to level 7 will allow this feature to work as expected.
 - This feature sets the cast range of Animate Dead to 6 m (20 ft), which is an increase from the base spell's cast range of 3 m (10 ft) but a decrease from the upcast versions' range of 9 m (30 ft).
-- This feature also works with [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre), allowing you to summon an additional ghoul.
+- This feature also works with [Danse Macabre](../../spells/level-5/danse-macabre.md), allowing you to summon an additional ghoul.

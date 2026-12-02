@@ -25,23 +25,23 @@ properties:
 
 # Whirlwind Attack (Weapon Action)
 
-> This article is about the weapon action granted by Belm and The Dancing Breeze. For the version used by Hunters, see [Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack).
+> This article is about the weapon action granted by Belm and The Dancing Breeze. For the version used by Hunters, see [Whirlwind Attack](whirlwind-attack.md).
 
-**Whirlwind Attack** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Belm](https://bg3.wiki/wiki/Belm) and [The Dancing Breeze](https://bg3.wiki/wiki/The_Dancing_Breeze).
+**Whirlwind Attack** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) granted by [Belm](../../equipment/weapons/belm.md) and [The Dancing Breeze](../../equipment/weapons/the-dancing-breeze.md).
 
 ## Description
 
-Strike out at all nearby foes, making separate [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against each target.
+Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Damage**: Normal weapon damage
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - AoE: 2 m (7 ft) Radius
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -57,9 +57,9 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 Granted by items:
 
-- [Belm](https://bg3.wiki/wiki/Belm)
-- [The Dancing Breeze](https://bg3.wiki/wiki/The_Dancing_Breeze)
+- [Belm](../../equipment/weapons/belm.md)
+- [The Dancing Breeze](../../equipment/weapons/the-dancing-breeze.md)
 
 ## Notes
 
-- Other than the once-per-short-rest recharge time, this action is equivalent to the [Hunter version](https://bg3.wiki/wiki/Whirlwind_Attack). Refer there for more detailed notes.
+- Other than the once-per-short-rest recharge time, this action is equivalent to the [Hunter version](whirlwind-attack.md). Refer there for more detailed notes.

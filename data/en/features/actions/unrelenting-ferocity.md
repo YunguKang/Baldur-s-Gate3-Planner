@@ -20,7 +20,7 @@ properties:
 
 # Unrelenting Ferocity
 
-**Unrelenting Ferocity** is an action available to [Wildheart](https://bg3.wiki/wiki/Wildheart) [Barbarians](https://bg3.wiki/wiki/Barbarian) with the [Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart) bestial heart. This ability allows them to heal themselves while raging.
+**Unrelenting Ferocity** is an action available to [Wildheart](../../classes/subclasses/wildheart.md) [Barbarians](../../classes/barbarian.md) with the [Rage: Bear Heart](rage-bear-heart.md) bestial heart. This ability allows them to heal themselves while raging.
 
 ## Description
 
@@ -30,8 +30,8 @@ Can only be used once per Rage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 1~8 + modifiers**: 1d8 + [Constitution modifier](https://bg3.wiki/wiki/Constitution#Constitution_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 1~8 + modifiers**: 1d8 + [Constitution modifier](../../core-rules/abilities/constitution.md) [Healing](../../core-rules/healing.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -44,4 +44,4 @@ UID
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)

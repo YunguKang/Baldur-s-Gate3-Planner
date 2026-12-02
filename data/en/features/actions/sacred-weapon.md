@@ -23,7 +23,7 @@ properties:
 
 # Sacred Weapon
 
-**Sacred Weapon** is a [Channel Oath](https://bg3.wiki/wiki/Channel_Oath_Charge) action available to [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) paladins. This ability allows them to channel positive energy into their weapons, adding their [Charisma Modifier](https://bg3.wiki/wiki/Ability_Modifier) to their attack rolls.
+**Sacred Weapon** is a [Channel Oath](../other/channel-oath-charge.md) action available to [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md) paladins. This ability allows them to channel positive energy into their weapons, adding their [Charisma Modifier](../../core-rules/abilities.md) to their attack rolls.
 
 ## Description
 
@@ -31,7 +31,7 @@ Turn your weapon into a [Sacred Weapon](https://bg3.wiki/wiki/Sacred_Weapon_(con
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Channel Oath Charge](https://bg3.wiki/wiki/Channel_Oath_Charge)
+- **Cost**: [Action](../../core-rules/resources.md) + [Channel Oath Charge](../other/channel-oath-charge.md)
 - **Details**
   - Range: Self
   - Duration: 10 turns
@@ -48,11 +48,11 @@ UID
 
 Duration: 10 turns
 
-- Wielder's [Charisma Modifier](https://bg3.wiki/wiki/Ability_Modifier) is added to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made with this weapon.
+- Wielder's [Charisma Modifier](../../core-rules/abilities.md) is added to [Attack Rolls](../../core-rules/attacks.md) made with this weapon.
 - The weapon has become magical and emits light.
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion)
+- Class level 3: [Oath of Devotion](../../classes/subclasses/oath-of-devotion.md)

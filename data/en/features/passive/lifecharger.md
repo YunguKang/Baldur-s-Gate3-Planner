@@ -21,7 +21,7 @@ uids:
 
 ## Description
 
-When the wearer gains [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges), they also gain 3 [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points). The temporary hit points disappear if the wearer runs out of Lightning Charges.
+When the wearer gains [Lightning Charges](../../conditions/lightning-charges.md), they also gain 3 [Temporary Hit Points](../../core-rules/hit-points.md). The temporary hit points disappear if the wearer runs out of Lightning Charges.
 
 Can only have temporary hit points from one source.
 
@@ -37,13 +37,13 @@ Stats functor context: `OnStatusApplied`, `OnStatusRemoved`
 
 **[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(3))**
 
-- Kept from death's door by a brief magical boost. Gained 3 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Kept from death's door by a brief magical boost. Gained 3 [temporary hit points](../../core-rules/hit-points.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [The Lifebringer](https://bg3.wiki/wiki/The_Lifebringer)
+- [The Lifebringer](../../equipment/headwear/the-lifebringer.md)
 
 ## Bugs
 

@@ -16,13 +16,13 @@ uids:
 
 # Displace
 
-> This article is about the passive illithid power. For the action used by Displacer Beasts, see [Displace (Displacer Beast)](https://bg3.wiki/wiki/Displace_(Displacer_Beast)).
+> This article is about the passive illithid power. For the action used by Displacer Beasts, see [Displace (Displacer Beast)](../actions/displace-displacer-beast.md).
 
-**Displace** is a passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This feature deals an extra 1d8 [Psychic](https://bg3.wiki/wiki/Psychic) damage to any creature that suffers Falling damage as a result of the character's actions.
+**Displace** is a passive feature and [Illithid Power](https://bg3.wiki/wiki/Illithid_Power). This feature deals an extra 1d8 [Psychic](../../core-rules/damage-types/psychic.md) damage to any creature that suffers Falling damage as a result of the character's actions.
 
 ## Description
 
-Creatures suffering Falling damage because of your actions take an additional 1d8 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+Creatures suffering Falling damage because of your actions take an additional 1d8 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -40,15 +40,15 @@ Stats functor context: `OnAttack`
 
 Duration: 1 turn
 
-- Creatures suffering Falling damage as a result of your actions take an additional 1d8 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- Creatures suffering Falling damage as a result of your actions take an additional 1d8 [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## How to learn
 
 Other ways to learn:
 
-- Unlock from the [illithid power](https://bg3.wiki/wiki/Illithid_powers) skill tree with a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) after obtaining the following:
-  - [Force Tunnel](https://bg3.wiki/wiki/Force_Tunnel)
+- Unlock from the [illithid power](illithid-powers.md) skill tree with a [Mind Flayer Parasite Specimen](../../items/consumables/mind-flayer-parasite-specimen.md) after obtaining the following:
+  - [Force Tunnel](force-tunnel.md)
 
 ## Notes
 
-- A creature needs to fall at least 4 m (13 ft) to take fall damage. Refer to [Falling damage](https://bg3.wiki/wiki/Falling_damage) for details of how this damage is determined.
+- A creature needs to fall at least 4 m (13 ft) to take fall damage. Refer to [Falling damage](../../core-rules/falling-damage.md) for details of how this damage is determined.

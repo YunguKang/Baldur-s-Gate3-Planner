@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-When you succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), the foe that caused the throw takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic). [Githyanki](https://bg3.wiki/wiki/Githyanki) also gain a +1 bonus to [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+When you succeed a [Saving Throw](../../core-rules/saving-throws.md), the foe that caused the throw takes 1d4 [Psychic](../../core-rules/damage-types/psychic.md). [Githyanki](../../races/githyanki.md) also gain a +1 bonus to [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -36,15 +36,15 @@ Stats functor context: `StatsFunctorContext`
 
 Granted by the equipment:
 
-- [Circlet of Psionic Revenge](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge)
+- [Circlet of Psionic Revenge](../../equipment/headwear/circlet-of-psionic-revenge.md)
 
 Used by creatures:
 
-- [W'wargaz](https://bg3.wiki/wiki/W%27wargaz)
+- [W'wargaz](https://bg3.wiki/wiki/W'wargaz)
 
 ## Notes
 
-- When Psionic Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](https://bg3.wiki/wiki/Sanctuary), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Psionic Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
 
 ## Brief preview
 

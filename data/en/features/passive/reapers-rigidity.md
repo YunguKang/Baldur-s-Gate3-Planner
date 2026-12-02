@@ -23,7 +23,7 @@ properties:
 
 ## Description
 
-When activated, you can't be moved against your will by any spell or action, but have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+When activated, you can't be moved against your will by any spell or action, but have [Disadvantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
@@ -43,12 +43,12 @@ Property flags: IsToggled, ToggledDefaultAddToHotbar, ToggledDefaultOn
 
 Granted by the equipment:
 
-- [Reaper's Embrace](https://bg3.wiki/wiki/Reaper%27s_Embrace)
+- [Reaper's Embrace](../../equipment/armour/reapers-embrace.md)
 
 Used by creatures:
 
-- [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 
 ## Brief preview
 
-When activated, cannot be moved against its will, but has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [DEX](https://bg3.wiki/wiki/DEX) [saving throws](https://bg3.wiki/wiki/Saving_throw).
+When activated, cannot be moved against its will, but has [disadvantage](../../core-rules/advantage.md) on [DEX](../../core-rules/abilities/dexterity.md) [saving throws](../../core-rules/saving-throws.md).

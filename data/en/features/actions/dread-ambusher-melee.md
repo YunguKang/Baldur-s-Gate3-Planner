@@ -21,9 +21,9 @@ properties:
 
 # Dread Ambusher (Melee)
 
-> This article is about the melee version of the attack. For the ranged version, see [Dread Ambusher (Ranged)](https://bg3.wiki/wiki/Dread_Ambusher_(Ranged)). For the corresponding passive feature, see [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher).
+> This article is about the melee version of the attack. For the ranged version, see [Dread Ambusher (Ranged)](dread-ambusher-ranged.md). For the corresponding passive feature, see [Dread Ambusher](../passive/dread-ambusher.md).
 
-**Dread Ambusher (Melee)** is a [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker) ranger weapon action. It is a free melee weapon attack usable on the first round of combat.
+**Dread Ambusher (Melee)** is a [Gloom Stalker](../../classes/subclasses/gloom-stalker.md) ranger weapon action. It is a free melee weapon attack usable on the first round of combat.
 
 ## Description
 
@@ -31,10 +31,10 @@ On the first turn of each combat, ambush a target with an additional swift and p
 
 ## Properties
 
-Damage: 1~8Normal weapon damage+ 1d8 [Weapon](https://bg3.wiki/wiki/Weapon)
+Damage: 1~8Normal weapon damage+ 1d8 [Weapon](../../equipment/weapons/weapons.md)
 
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
   - Recharge: Per combat
 
@@ -52,7 +52,7 @@ CanDualWield, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMele
 
 Classes:
 
-- Class level 3: [Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+- Class level 3: [Gloom Stalker](../../classes/subclasses/gloom-stalker.md)
 
 Granted by conditions:
 

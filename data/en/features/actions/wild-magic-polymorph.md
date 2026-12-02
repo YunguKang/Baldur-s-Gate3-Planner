@@ -15,7 +15,7 @@ uids:
 
 # Wild Magic: Polymorph
 
-**Wild Magic: Polymorph** is a [Wild Magic sorcerer](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)) free action which is randomly used when triggered by a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) roll; it polymorphs the Sorcerer into a Sheep, similar to the [Polymorph](https://bg3.wiki/wiki/Polymorph) Spell.
+**Wild Magic: Polymorph** is a [Wild Magic sorcerer](../../classes/subclasses/wild-magic-sorcerer-subclass.md) free action which is randomly used when triggered by a [Wild Magic](../passive/wild-magic-passive-feature.md) roll; it polymorphs the Sorcerer into a Sheep, similar to the [Polymorph](../../spells/level-4/polymorph.md) Spell.
 
 ## Description
 
@@ -29,7 +29,7 @@ UID
 
 ## Condition: Polymorphed
 
-**[Polymorphed](https://bg3.wiki/wiki/Polymorphed)**
+**[Polymorphed](../../conditions/polymorphed.md)**
 
 Duration: 2 turns
 
@@ -37,15 +37,15 @@ Duration: 2 turns
 
 ### Creature: Sheep
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **11** |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **11** |
 |---|---|---|
 | Hit Points | Hit Points | 3 |
 | Armour Class | Armour Class | 10 |
 
-- **[Dash](https://bg3.wiki/wiki/Dash) (Action)**: Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- **[Dash](dash.md) (Action)**: Cover more distance this turn: double your [Movement Speed](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass))
+- Class level 1: [Wild Magic (sorcerer subclass)](../../classes/subclasses/wild-magic-sorcerer-subclass.md)

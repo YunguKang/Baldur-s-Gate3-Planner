@@ -22,15 +22,15 @@ properties:
 
 # Step of the Wind: Disengage
 
-**Step of the Wind: Disengage** is a [Monk](https://bg3.wiki/wiki/Monk) bonus action gained at level 2. It allows the monk to spend a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and a [Ki Point](https://bg3.wiki/wiki/Ki_Point) to [Disengage](https://bg3.wiki/wiki/Disengage) and remove the bonus action cost from [Jump](https://bg3.wiki/wiki/Jump) for the rest of the turn.
+**Step of the Wind: Disengage** is a [Monk](../../classes/monk.md) bonus action gained at level 2. It allows the monk to spend a [Bonus Action](../../core-rules/resources.md) and a [Ki Point](../other/ki-point.md) to [Disengage](disengage.md) and remove the bonus action cost from [Jump](jump.md) for the rest of the turn.
 
 ## Description
 
-Move without triggering [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks). Jump no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Move without triggering [Opportunity Attacks](../passive/opportunity-attack.md). Jump no longer requires a [Bonus Action](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Ki Point](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Ki Point](../other/ki-point.md)
 - **Details**
   - Range: Self
   - Duration: 1 turn
@@ -51,22 +51,22 @@ NoCameraMove
 
 Duration: 1 turn
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](../passive/opportunity-attack.md).
 
 ## Condition: Step of the Wind
 
-**[Step of the Wind](https://bg3.wiki/wiki/Step_of_the_Wind)**
+**[Step of the Wind](../../conditions/step-of-the-wind.md)**
 
 Duration: 1 turn
 
-- [Jumping](https://bg3.wiki/wiki/Jump) no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- [Jumping](jump.md) no longer requires a [Bonus Action](../../core-rules/resources.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Monk](https://bg3.wiki/wiki/Monk)
+- Class level 2: [Monk](../../classes/monk.md)
 
 ## Notes
 
-- Because [Jump](https://bg3.wiki/wiki/Jump) no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), Step of the Wind has great synergy with the [Hamarhraft](https://bg3.wiki/wiki/Hamarhraft).
+- Because [Jump](jump.md) no longer requires a [Bonus Action](../../core-rules/resources.md), Step of the Wind has great synergy with the [Hamarhraft](../../equipment/weapons/hamarhraft.md).

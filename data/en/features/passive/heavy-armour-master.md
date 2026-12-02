@@ -18,11 +18,11 @@ uids:
 
 # Heavy Armour Master
 
-**Heavy Armour Master** is a [passive feature](https://bg3.wiki/wiki/Passive_feature) granted by the [feat](https://bg3.wiki/wiki/Feat) of the same name. It increases [Strength](https://bg3.wiki/wiki/Strength) by 1, to a maximum of 20, and while wearing heavy armour it reduces incoming non-magical physical damage by 3.*[See: Bugs]*
+**Heavy Armour Master** is a [passive feature](../../core-rules/passive-feature.md) granted by the [feat](../../feats/feats.md) of the same name. It increases [Strength](../../core-rules/abilities/strength.md) by 1, to a maximum of 20, and while wearing heavy armour it reduces incoming non-magical physical damage by 3.*[See: Bugs]*
 
 ## Description
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) score by 1 (up to a maximum of 20), and reduce incoming damage from non-magical attacks by 3.*[See: Bugs]*
+Increase your [Strength](../../core-rules/abilities/strength.md) score by 1 (up to a maximum of 20), and reduce incoming damage from non-magical attacks by 3.*[See: Bugs]*
 
 ## Technical details
 
@@ -34,15 +34,15 @@ Property flags: Highlighted
 
 ## How to learn
 
-Granted by the feats: [Heavy Armour Master (feat)](https://bg3.wiki/wiki/Heavy_Armour_Master_(feat))
+Granted by the feats: [Heavy Armour Master (feat)](../../feats/feats.md)
 
 ## Notes
 
 - This passive's description does not mention that the damage reduction only takes effect while wearing heavy armour. This requirement is mentioned in the description of the Heavy Armour Master feat.
-- This passive's damage reduction only works if the character is wearing heavy *body* armour. For example, it does not apply if the character is only wearing [Grymskull Helm](https://bg3.wiki/wiki/Grymskull_Helm) which counts as Heavy Armour in terms of required proficiency.
+- This passive's damage reduction only works if the character is wearing heavy *body* armour. For example, it does not apply if the character is only wearing [Grymskull Helm](../../equipment/headwear/grymskull-helm.md) which counts as Heavy Armour in terms of required proficiency.
 
 ## Bugs
 
-- This passive's damage reduction works for all incoming physical damage ([Slashing](https://bg3.wiki/wiki/Slashing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), or [Piercing](https://bg3.wiki/wiki/Piercing)), magical or not. Of note: it does not reduce physical self-damage dealt as a result of [Searing Blood](https://bg3.wiki/wiki/Searing_Blood) or [The Scourge Mistress' Bane](https://bg3.wiki/wiki/The_Scourge_Mistress%27_Bane).
-- This passive's ability score increase follows the [priority order](https://bg3.wiki/wiki/Abilities#Priority) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
-- This passive's ability score increase applies in [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and [Slayer](https://bg3.wiki/wiki/Slayer_Form_(condition)) forms.
+- This passive's damage reduction works for all incoming physical damage ([Slashing](../../core-rules/damage-types/slashing.md), [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), or [Piercing](../../core-rules/damage-types/piercing.md)), magical or not. Of note: it does not reduce physical self-damage dealt as a result of [Searing Blood](../actions/searing-blood.md) or [The Scourge Mistress' Bane](the-scourge-mistress-bane.md).
+- This passive's ability score increase follows the [priority order](../../core-rules/abilities.md) for capped bonuses. If uncapped bonuses have already raised the score to 20 or higher, then this passive's ability score increase is not applied.
+- This passive's ability score increase applies in [Wild Shape](../actions/wild-shape.md) and [Slayer](https://bg3.wiki/wiki/Slayer_Form_(condition)) forms.

@@ -24,33 +24,33 @@ properties:
 
 # Sneak Attack (Ranged)
 
-> This article is about the ranged version of the attack. For the melee version, see [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)). For other uses, see [Sneak Attack (disambiguation)](https://bg3.wiki/wiki/Sneak_Attack_(disambiguation)).
+> This article is about the ranged version of the attack. For the melee version, see [Sneak Attack (Melee)](sneak-attack-melee.md). For other uses, see [Sneak Attack (disambiguation)](../../disambiguation/sneak-attack-disambiguation.md).
 
-**Sneak Attack (Ranged)** is a [rogue](https://bg3.wiki/wiki/Rogue) weapon action and reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with ranged weapons.
+**Sneak Attack (Ranged)** is a [rogue](../../classes/rogue.md) weapon action and reaction. This ability allows the rogue to exploit an enemy's distraction and deal extra damage to their vulnerable spots with ranged weapons.
 
 ## Description
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6**: Normal weapon damage+ 1d6 [Weapon](https://bg3.wiki/wiki/Weapon)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6**: Normal weapon damage+ 1d6 [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
   - Range: Normal weapon range
   - Recharge: Per turn
 
 ## At higher levels
 
-For every 2 [rogue](https://bg3.wiki/wiki/Rogue) levels above 1, Sneak Attack deals an additional 1d6 [Physical](https://bg3.wiki/wiki/Physical) damage, up to 6d6 at level 11:
+For every 2 [rogue](../../classes/rogue.md) levels above 1, Sneak Attack deals an additional 1d6 [Physical](../../core-rules/damage.md) damage, up to 6d6 at level 11:
 
-- 2d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 3
-- 3d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 5
-- 4d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 7
-- 5d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 9
-- 6d6 [Weapon](https://bg3.wiki/wiki/Weapon) at level 11
+- 2d6 [Weapon](../../equipment/weapons/weapons.md) at level 3
+- 3d6 [Weapon](../../equipment/weapons/weapons.md) at level 5
+- 4d6 [Weapon](../../equipment/weapons/weapons.md) at level 7
+- 5d6 [Weapon](../../equipment/weapons/weapons.md) at level 9
+- 6d6 [Weapon](../../equipment/weapons/weapons.md) at level 11
 
 ## Technical details
 
@@ -64,11 +64,11 @@ CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](https://bg
 
 ## Reaction: Sneak Attack (reaction)
 
-[Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(reaction))
+[Sneak Attack](sneak-attack-reaction.md)
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against.
 
-You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_(Condition)) by adjacent allies provided you aren't attacking with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_(Condition)) by adjacent allies provided you aren't attacking with [Disadvantage](../../core-rules/advantage.md).
 
 - Recharge: Per turn
 - UID `Interrupt_SneakAttack`
@@ -77,9 +77,9 @@ You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_
 
 [Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Sneak_Attack_(Critical_Hit))
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal extra damage to a foe you have [Advantage](../../core-rules/advantage.md) against.
 
-You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_(Condition)) by adjacent allies provided you aren't attacking with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_(Condition)) by adjacent allies provided you aren't attacking with [Disadvantage](../../core-rules/advantage.md).
 
 - Recharge: Per turn
 - UID `Interrupt_SneakAttack_Critical`
@@ -88,12 +88,12 @@ You can also Sneak Attack targets [Threatened](https://bg3.wiki/wiki/Threatened_
 
 Classes:
 
-- Class level 1: [Rogue](https://bg3.wiki/wiki/Rogue)
+- Class level 1: [Rogue](../../classes/rogue.md)
 
 ## Notes
 
-- Sneak Attack can either be used directly through this action, or triggered after landing any other ranged weapon attack as a post-strike reaction. This reaction is configured through the [reaction tab](https://bg3.wiki/wiki/Actions#Reactions), but it does not cost a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource.
+- Sneak Attack can either be used directly through this action, or triggered after landing any other ranged weapon attack as a post-strike reaction. This reaction is configured through the [reaction tab](../../core-rules/actions.md), but it does not cost a [Reaction](../../core-rules/resources.md) resource.
 - If Sneak Attack is applied to a triggering attack via the reaction system, it is treated as a [damage rider source](https://bg3.wiki/wiki/Damage_rider_source) (Tactician and lower difficulties only).
-- A Sneak Attack triggered from an off-hand attack uses the damage type of the main hand ranged weapon instead. For example, equipping [Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser) in the main hand causes an offhand Sneak Attack to deal [Force](https://bg3.wiki/wiki/Force) damage.
+- A Sneak Attack triggered from an off-hand attack uses the damage type of the main hand ranged weapon instead. For example, equipping [Ne'er Misser](../../equipment/weapons/neer-misser.md) in the main hand causes an offhand Sneak Attack to deal [Force](../../core-rules/damage-types/force.md) damage.
   - This also applies to a Sneak Attack triggered by a thrown finesse weapon.
-- This action does not automatically trigger an off-hand attack when dual wielding [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows).
+- This action does not automatically trigger an off-hand attack when dual wielding [Hand Crossbows](../../equipment/other/hand-crossbows.md).

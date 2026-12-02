@@ -16,11 +16,11 @@ uids:
 
 # Beast Tamer
 
-**Beast Tamer** is a [Ranger](https://bg3.wiki/wiki/Ranger) passive feature of [Natural Explorer](https://bg3.wiki/wiki/Natural_Explorer). You gain the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) and can cast it as a [ritual](https://bg3.wiki/wiki/Ritual) once per [short rest](https://bg3.wiki/wiki/Short_rest).
+**Beast Tamer** is a [Ranger](../../classes/ranger.md) passive feature of [Natural Explorer](../other/natural-explorer.md). You gain the spell [Find Familiar](../../spells/level-1/find-familiar.md) and can cast it as a [ritual](https://bg3.wiki/wiki/Ritual) once per [short rest](../../core-rules/resting.md).
 
 ## Description
 
-You have cultivated a strong bond with animals. You can cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) without expending a [spell slot](https://bg3.wiki/wiki/Spell_slot).
+You have cultivated a strong bond with animals. You can cast [Find Familiar](../../spells/level-1/find-familiar.md) without expending a [spell slot](../../spells/spells.md).
 
 ## Technical details
 
@@ -32,18 +32,18 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+- [Find Familiar](../../spells/level-1/find-familiar.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 1: [Ranger](https://bg3.wiki/wiki/Ranger)
+- Class level 1: [Ranger](../../classes/ranger.md)
 
 Used by creatures:
 
-- [Ver'yll Wenkiir](https://bg3.wiki/wiki/Ver%27yll_Wenkiir)
+- [Ver'yll Wenkiir](../../creatures/veryll-wenkiir.md)
 
 ## Notes
 
-- The version of [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) granted by this passive is hard-coded to be a [ritual](https://bg3.wiki/wiki/Ritual), and can therefore not be cast in combat.
+- The version of [Find Familiar](../../spells/level-1/find-familiar.md) granted by this passive is hard-coded to be a [ritual](https://bg3.wiki/wiki/Ritual), and can therefore not be cast in combat.

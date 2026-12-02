@@ -16,11 +16,11 @@ uids:
 
 # Improved Divine Smite
 
-**Improved Divine Smite** is a passive feature available to [Paladins](https://bg3.wiki/wiki/Paladin) that adds extra damage to all of their weapon strikes. This damage stacks with all other sources.
+**Improved Divine Smite** is a passive feature available to [Paladins](../../classes/paladin.md) that adds extra damage to all of their weapon strikes. This damage stacks with all other sources.
 
 ## Description
 
-Your attacks are suffused with divine might. Melee weapon attacks deal an additional 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Your attacks are suffused with divine might. Melee weapon attacks deal an additional 1d8 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -34,12 +34,12 @@ Property flags: Highlighted
 
 Classes:
 
-- Class level 11: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 11: [Paladin](../../classes/paladin.md)
 
 Used by creatures:
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Aylin](https://bg3.wiki/wiki/Aylin), [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead), [Faril](https://bg3.wiki/wiki/Faril), [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight), [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch)
+- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), [Aylin](../../creatures/aylin.md), [Devella Fountainhead](../../creatures/devella-fountainhead.md), [Faril](https://bg3.wiki/wiki/Faril), [Ketheric Thorm](../../creatures/ketheric-thorm.md), [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch)
 
 ## Brief preview
 
-Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
+Melee weapon attacks deal +1d8 [Radiant](../../core-rules/damage-types/radiant.md).

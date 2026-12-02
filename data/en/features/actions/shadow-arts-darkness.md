@@ -23,21 +23,21 @@ properties:
 
 # Shadow Arts: Darkness
 
-> This article is about the Way of Shadow monk action. For the equivalent Evocation spell, see [Darkness](https://bg3.wiki/wiki/Darkness).
+> This article is about the Way of Shadow monk action. For the equivalent Evocation spell, see [Darkness](../../spells/level-2/darkness.md).
 
-**Shadow Arts: Darkness** is a [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action. This ability allows these monks to conjure a cloud of darkness in an area within range that obscures and blinds those within it.
+**Shadow Arts: Darkness** is a [Way of Shadow](../../classes/subclasses/way-of-shadow.md) monk class action. This ability allows these monks to conjure a cloud of darkness in an area within range that obscures and blinds those within it.
 
 ## Description
 
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and [Blinds](https://bg3.wiki/wiki/Blinded) creatures within. Creatures cannot make ranged attacks into or out of it.
+Create a cloud of magical darkness that [Heavily Obscures](../../conditions/heavily-obscured.md) and [Blinds](../../conditions/blinded.md) creatures within. Creatures cannot make ranged attacks into or out of it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + 2 [Ki Points](https://bg3.wiki/wiki/Ki_Point)
+- **Cost**: [Action](../../core-rules/resources.md) + 2 [Ki Points](../other/ki-point.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Creates Area: Darkness
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -51,10 +51,10 @@ Spell flags
 
 ## Area: Darkness
 
-**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Blinded **[Blinded](https://bg3.wiki/wiki/Blinded)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+**[Darkness](../../core-rules/surfaces/darkness-cloud.md)**Duration: 10 turnsAoE: 5 m (17 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow)
+- Class level 3: [Way of Shadow](../../classes/subclasses/way-of-shadow.md)

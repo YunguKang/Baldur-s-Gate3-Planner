@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-Reduce incoming [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage by 1.
+Reduce incoming [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage by 1.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the weapons:
 
-- [Defender Flail](https://bg3.wiki/wiki/Defender_Flail)
+- [Defender Flail](../../equipment/weapons/defender-flail.md)

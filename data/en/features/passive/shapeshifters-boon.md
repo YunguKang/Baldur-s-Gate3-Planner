@@ -16,11 +16,11 @@ uids:
 
 # Shapeshifter's Boon
 
-**Shapeshifter's Boon** is a passive feature granted by [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring).
+**Shapeshifter's Boon** is a passive feature granted by [Shapeshifter's Boon Ring](../../equipment/rings/shapeshifters-boon-ring.md).
 
 ## Description
 
-While shapeshifting or disguising yourself, gain a +1d4 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+While shapeshifting or disguising yourself, gain a +1d4 bonus to all [Ability Checks](../../core-rules/abilities.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ Stats functor context: `OnStatusApplied`
 
 **[Mark of the Shifter](https://bg3.wiki/wiki/Mark_of_the_Shifter)**
 
-- While shapeshifting or disguising itself, the affected entity gains a +1d4 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- While shapeshifting or disguising itself, the affected entity gains a +1d4 bonus to all [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Granted by the equipment:
 
-- [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring)
+- [Shapeshifter's Boon Ring](../../equipment/rings/shapeshifters-boon-ring.md)

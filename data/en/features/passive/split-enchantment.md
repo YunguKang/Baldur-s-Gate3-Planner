@@ -20,7 +20,7 @@ properties:
 
 # Split Enchantment
 
-**Split Enchantment** is an [Enchantment School](https://bg3.wiki/wiki/Enchantment_School) Wizard toggleable passive feature that enables you to target 2 creatures when casting an Enchantment school spell that normally only targets 1.
+**Split Enchantment** is an [Enchantment School](../../classes/subclasses/enchantment-school.md) Wizard toggleable passive feature that enables you to target 2 creatures when casting an Enchantment school spell that normally only targets 1.
 
 ## Description
 
@@ -44,32 +44,32 @@ Property flags: Highlighted, IsToggled, ToggledDefaultOn
 
 Classes:
 
-- Class level 10: [Enchantment School](https://bg3.wiki/wiki/Enchantment_School)
+- Class level 10: [Enchantment School](../../classes/subclasses/enchantment-school.md)
 
 ## Notes
 
 - Single-target Enchantment Wizard spells:
-  - [Friends](https://bg3.wiki/wiki/Friends)
-  - [Charm Person](https://bg3.wiki/wiki/Charm_Person)
-  - [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter)
-  - [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness)
-  - [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-  - [Dominate Person](https://bg3.wiki/wiki/Dominate_Person)
-  - [Hold Monster](https://bg3.wiki/wiki/Hold_Monster)
-  - [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance)
+  - [Friends](../../spells/level-0/friends.md)
+  - [Charm Person](../../spells/level-1/charm-person.md)
+  - [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md)
+  - [Crown of Madness](../../spells/level-2/crown-of-madness.md)
+  - [Hold Person](../../spells/level-2/hold-person.md)
+  - [Dominate Person](../../spells/level-5/dominate-person.md)
+  - [Hold Monster](../../spells/level-5/hold-monster.md)
+  - [Otto's Irresistible Dance](../../spells/level-6/ottos-irresistible-dance.md)
 - Other spells that work with Split Enchantment:
-  - [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery)
-  - [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship)
-  - [Command](https://bg3.wiki/wiki/Command)
-  - [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel)
-  - [Dissonant Whispers](https://bg3.wiki/wiki/Dissonant_Whispers)
-  - [Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen)
-  - [Heroism](https://bg3.wiki/wiki/Heroism)
-  - [Hex](https://bg3.wiki/wiki/Hex)
-  - [Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill)
-- This feature allows targeting 2 [humanoids](https://bg3.wiki/wiki/Humanoid) with [Dominate Person](https://bg3.wiki/wiki/Dominate_Person), but does not result in [dominating](https://bg3.wiki/wiki/Dominated_(condition)) both, even with failed saves, as the second instance of domination ends the effect of the first.
-  - [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) exhibits the same behaviour, if it is cast through the [Keepsake Ring](https://bg3.wiki/wiki/Keepsake_Ring).
+  - [Vicious Mockery](../../spells/level-0/vicious-mockery.md)
+  - [Animal Friendship](../../spells/level-1/animal-friendship.md)
+  - [Command](../../spells/level-1/command.md)
+  - [Compelled Duel](../../spells/level-1/compelled-duel.md)
+  - [Dissonant Whispers](../../spells/level-1/dissonant-whispers.md)
+  - [Exhort the Risen](../../spells/level-1/exhort-the-risen.md)
+  - [Heroism](../../spells/level-1/heroism.md)
+  - [Hex](../../spells/level-1/hex.md)
+  - [Power Word Kill](../../spells/level-9/power-word-kill.md)
+- This feature allows targeting 2 [humanoids](../../races/humanoid.md) with [Dominate Person](../../spells/level-5/dominate-person.md), but does not result in [dominating](https://bg3.wiki/wiki/Dominated_(condition)) both, even with failed saves, as the second instance of domination ends the effect of the first.
+  - [Dominate Beast](../../spells/level-4/dominate-beast.md) exhibits the same behaviour, if it is cast through the [Keepsake Ring](../../equipment/rings/keepsake-ring.md).
 
 ## Bugs
 
-- This feature breaks the casting of the cantrip Friends in dialogue dice rolling, and will not result in the roll being made with [Advantage](https://bg3.wiki/wiki/Advantage).
+- This feature breaks the casting of the cantrip Friends in dialogue dice rolling, and will not result in the roll being made with [Advantage](../../core-rules/advantage.md).

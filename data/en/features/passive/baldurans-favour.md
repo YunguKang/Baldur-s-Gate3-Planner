@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-You have a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+You have a +1 bonus to [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran)
+- [Helm of Balduran](../../equipment/headwear/helm-of-balduran.md)

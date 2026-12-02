@@ -23,7 +23,7 @@ uids:
 
 ## Description
 
-When you fail a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to succeed instead.
+When you fail a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md), you can use your [Reaction](../../core-rules/resources.md) to succeed instead.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ UID
 
 Ring of Evasion (Reaction)
 
-When you make a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), you can use your reaction to succeed instead.
+When you make a Dexterity [Saving Throw](../../core-rules/saving-throws.md), you can use your reaction to succeed instead.
 
 - Targets: Self
 - Ask
@@ -45,10 +45,10 @@ When you make a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), yo
 
 Granted by the equipment:
 
-- [Ring of Evasion](https://bg3.wiki/wiki/Ring_of_Evasion)
+- [Ring of Evasion](../../equipment/rings/ring-of-evasion.md)
 
 ## Bugs
 
 - The description for *Dextrous Evasion* in-game is incorrect. It states "When you make" instead of "When you fail" a Dexterity saving throw.
-- This reaction is not triggered by saving throws originating from surfaces such as [Ice](https://bg3.wiki/wiki/Ice) or areas like [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area)).
+- This reaction is not triggered by saving throws originating from surfaces such as [Ice](../../core-rules/surfaces/ice.md) or areas like [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area)).
 - As this reaction simply sets the wearer's saving throw roll to 20, if the save DC is higher than 20, they will still fail the save.

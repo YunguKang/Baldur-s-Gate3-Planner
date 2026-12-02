@@ -20,7 +20,7 @@ uids:
 
 ## Description
 
-[Undead](https://bg3.wiki/wiki/Undead) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_Roll) against you, and you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against their actions and spells.
+[Undead](../../races/undead.md) have [Disadvantage](../../core-rules/advantage.md) on [attack rolls](../../core-rules/attacks.md) against you, and you have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against their actions and spells.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 Granted by the equipment:
 
-- [Veil of the Morning](https://bg3.wiki/wiki/Veil_of_the_Morning)
+- [Veil of the Morning](../../equipment/armour/veil-of-the-morning.md)

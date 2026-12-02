@@ -28,24 +28,24 @@ properties:
 
 # Weakening Strike
 
-**Weakening Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](https://bg3.wiki/wiki/Proficient) in and wielding a [flail](https://bg3.wiki/wiki/Flails), [rapier](https://bg3.wiki/wiki/Rapiers), [warhammer](https://bg3.wiki/wiki/Warhammers), or [war pick](https://bg3.wiki/wiki/War_Picks) in their main hand.
+**Weakening Strike** is a [weapon action](https://bg3.wiki/wiki/Weapon_action) available to characters [proficient](../../core-rules/proficiency.md) in and wielding a [flail](../../equipment/other/flails.md), [rapier](../../equipment/other/rapiers.md), [warhammer](../../equipment/other/warhammers.md), or [war pick](../../equipment/other/war-picks.md) in their main hand.
 
 ## Description
 
-Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](https://bg3.wiki/wiki/Weak_Grip).
+Target an enemy's hands with a non-lethal attack and possibly inflict [Weak Grip](../../conditions/weak-grip.md).
 
 Creatures without weapons can't have Weak Grip.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Weapon](https://bg3.wiki/wiki/Weapon) (Non-lethal)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Weapon](../../equipment/weapons/weapons.md) (Non-lethal)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
   - Range: Normal weapon range
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - Must be [proficient](https://bg3.wiki/wiki/Proficient) with weapon
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - Must be [proficient](../../core-rules/proficiency.md) with weapon
 
 ## Technical details
 
@@ -59,20 +59,20 @@ IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
 
 ## Condition: Weak Grip
 
-**[Weak Grip](https://bg3.wiki/wiki/Weak_Grip)**
+**[Weak Grip](../../conditions/weak-grip.md)**
 
 Duration: 2 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Weapon action DC](https://bg3.wiki/wiki/Dice_rolls#Weapon_action_DC) + 2)
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed if an ally [Helps](help.md) this creature.
 
 ## How to learn
 
-Granted by wielding the following weapon types with [proficiency](https://bg3.wiki/wiki/Proficiency):
+Granted by wielding the following weapon types with [proficiency](../../core-rules/proficiency.md):
 
-- [Flails](https://bg3.wiki/wiki/Flails)
-- [Rapiers](https://bg3.wiki/wiki/Rapiers)
-- [Warhammers](https://bg3.wiki/wiki/Warhammers)
-- [War Picks](https://bg3.wiki/wiki/War_Picks)
+- [Flails](../../equipment/other/flails.md)
+- [Rapiers](../../equipment/other/rapiers.md)
+- [Warhammers](../../equipment/other/warhammers.md)
+- [War Picks](../../equipment/other/war-picks.md)

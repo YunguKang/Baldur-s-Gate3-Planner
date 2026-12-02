@@ -16,11 +16,11 @@ uids:
 
 # Wolf Heart
 
-**Wolf Heart** is a passive feature that grants a [Wildheart](https://bg3.wiki/wiki/Wildheart) Barbarian a special version of Rage and another ability.
+**Wolf Heart** is a passive feature that grants a [Wildheart](../../classes/subclasses/wildheart.md) Barbarian a special version of Rage and another ability.
 
 ## Description
 
-While [Raging](https://bg3.wiki/wiki/Rage_(condition)), you can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl), and your allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against enemies within 2 m (7 ft) of you.
+While [Raging](../../conditions/rage-condition.md), you can use [Inciting Howl](../actions/inciting-howl.md), and your allies have [Advantage](../../core-rules/advantage.md) on melee [Attack Rolls](../../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
 ## Technical details
 
@@ -32,23 +32,23 @@ Property flags: Highlighted
 
 ## Grants:
 
-- [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart)
-- [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl)
+- [Rage: Wolf Heart](../actions/rage-wolf-heart.md)
+- [Inciting Howl](../actions/inciting-howl.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 3: [Wildheart](https://bg3.wiki/wiki/Wildheart)
+- Class level 3: [Wildheart](../../classes/subclasses/wildheart.md)
 
 Used by creatures:
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
+- [Bedi](../../creatures/bedi.md)
 
 ## Notes
 
-- The advantage to ally melee attack rolls is applied to weapons, unarmed hits, and unarmed spells like [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp).
+- The advantage to ally melee attack rolls is applied to weapons, unarmed hits, and unarmed spells like [Shocking Grasp](../../spells/level-0/shocking-grasp.md).
 
 ## Brief preview
 
-Can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl) while [Raging](https://bg3.wiki/wiki/Rage_(condition)), allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee attack rolls against enemies within 2 m (7 ft).
+Can use [Inciting Howl](../actions/inciting-howl.md) while [Raging](../../conditions/rage-condition.md), allies have [Advantage](../../core-rules/advantage.md) on melee attack rolls against enemies within 2 m (7 ft).
