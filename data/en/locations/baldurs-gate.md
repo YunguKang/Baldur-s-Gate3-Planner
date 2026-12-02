@@ -15,36 +15,36 @@ wiki_categories:
 
 # Baldur's Gate
 
-> This article is about the entire city. For the Region it's named as, see [Lower City](https://bg3.wiki/wiki/Lower_City)
+> This article is about the entire city. For the Region it's named as, see [Lower City](lower-city.md)
 
-The city of **Baldur's Gate** is a large [region](https://bg3.wiki/wiki/Region) within [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It is the setting of nearly all of Act Three, and contains many individual locations. It can be seen on the map of the [Over-world](https://bg3.wiki/wiki/Over-world). It was founded by [Balduran](https://bg3.wiki/wiki/Balduran) the seafarer and is located on the [Sword Coast](https://bg3.wiki/wiki/Sword_Coast) on the banks of the [Chionthar](https://bg3.wiki/wiki/Chionthar).
+The city of **Baldur's Gate** is a large [region](https://bg3.wiki/wiki/Region) within [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is the setting of nearly all of Act Three, and contains many individual locations. It can be seen on the map of the [Over-world](https://bg3.wiki/wiki/Over-world). It was founded by [Balduran](https://bg3.wiki/wiki/Balduran) the seafarer and is located on the [Sword Coast](https://bg3.wiki/wiki/Sword_Coast) on the banks of the [Chionthar](https://bg3.wiki/wiki/Chionthar).
 
 ## Notable regions
 
-- [Lower City](https://bg3.wiki/wiki/Lower_City)
+- [Lower City](lower-city.md)
 - [Undercity](https://bg3.wiki/wiki/Undercity)
 - [Upper City](https://bg3.wiki/wiki/Upper_City)
 
 ## Notable locations
 
-- [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple)
-- [Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
+- [Bhaal Temple](bhaal-temple.md)
+- [Blushing Mermaid](the-blushing-mermaid.md)
 - [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 - [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)
 - [Guildhall](https://bg3.wiki/wiki/Guildhall)
-- [High Hall](https://bg3.wiki/wiki/High_Hall)
+- [High Hall](high-hall.md)
 - [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers)
-- [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower)
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
-- [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace)
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House)
+- [Ramazith's Tower](ramaziths-tower.md)
+- [Sorcerous Sundries](sorcerous-sundries.md)
+- [Stormshore Tabernacle](stormshore-tabernacle.md)
+- [Szarr Palace](szarr-palace.md)
+- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House)
 
 ## Quotes
 
 > “ If we kill every suspicious person in Baldur's Gate, we will have more blood on our hands than Bhaal. „
 
-— [Minthara](https://bg3.wiki/wiki/Minthara), on Baldur's Gate[1]
+— [Minthara](../creatures/minthara.md), on Baldur's Gate[1]
 
 ## Notes
 

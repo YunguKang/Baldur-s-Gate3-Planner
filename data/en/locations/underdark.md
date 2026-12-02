@@ -15,30 +15,30 @@ wiki_categories:
 
 # Underdark
 
-The **Underdark** is a [region](https://bg3.wiki/wiki/Region) in [Act One](https://bg3.wiki/wiki/Act_One) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It is a vast series of caverns and tunnels devoid of sunlight but full of dangerous creatures and even more dangerous mushrooms. It also contains a multitude of [alchemical](https://bg3.wiki/wiki/Alchemy) ingredients that are hard to find elsewhere.
+The **Underdark** is a [region](https://bg3.wiki/wiki/Region) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is a vast series of caverns and tunnels devoid of sunlight but full of dangerous creatures and even more dangerous mushrooms. It also contains a multitude of [alchemical](../core-rules/alchemy.md) ingredients that are hard to find elsewhere.
 
 > “ Ah, cries for help... I must be home. „
 
-— [Player character](https://bg3.wiki/wiki/Custom) belonging to an Underdark race, upon hearing [Baelen's](https://bg3.wiki/wiki/Baelen_Bonecloak) wails
+— [Player character](../character-creation/origins.md) belonging to an Underdark race, upon hearing [Baelen's](../creatures/baelen-bonecloak.md) wails
 
 ## Overview
 
-The Underdark in Baldur's Gate 3 is only a small portion of the true Underdark. The [Drow](https://bg3.wiki/wiki/Drow), [Duergar](https://bg3.wiki/wiki/Duergar) and [Deep Gnomes](https://bg3.wiki/wiki/Gnome) are native to the Underdark.
+The Underdark in Baldur's Gate 3 is only a small portion of the true Underdark. The [Drow](../races/drow.md), [Duergar](../races/dwarf.md) and [Deep Gnomes](../races/gnome.md) are native to the Underdark.
 
 ### Locations
 
 - [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
 - [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village)
 - [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow)
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto)
-- [Grymforge](https://bg3.wiki/wiki/Grymforge)
-- [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
+- [Ebonlake Grotto](../unsorted/ebonlake-grotto.md)
+- [Grymforge](grymforge.md)
+- [Selûnite Outpost](selunite-outpost.md)
 - [Storehouse](https://bg3.wiki/wiki/Storehouse)
-- [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove)
+- [The Festering Cove](the-festering-cove.md)
 
 ### Adjacent regions
 
-- [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- [Shadow-Cursed Lands](shadow-cursed-lands.md)
 - [Wilderness](https://bg3.wiki/wiki/Wilderness)
 
 ### Regional Waypoints
@@ -58,10 +58,10 @@ Due to its immense size, there are multiple access points into the Underdark fro
 
 The following are known options to access the Underdark:
 
-- Climbing down a ladder from the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple), arriving in the [Selunite Outpost](https://bg3.wiki/wiki/Selunite_Outpost)
-- Using an elevator from the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout), arriving in the far end of the [Storehouse](https://bg3.wiki/wiki/Storehouse)
-- Using a [Mushroom Circle](https://bg3.wiki/wiki/Mushroom_Circle) in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) to a corresponding circle above the Torchstalk gulch
-- Jumping into the hole in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths), arriving in the Minotaur Hills; [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) must be used, or a cutscene shows the party falling to death.
+- Climbing down a ladder from the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple), arriving in the [Selunite Outpost](selunite-outpost.md)
+- Using an elevator from the [Zhentarim Hideout](zhentarim-basement.md), arriving in the far end of the [Storehouse](https://bg3.wiki/wiki/Storehouse)
+- Using a [Mushroom Circle](https://bg3.wiki/wiki/Mushroom_Circle) in the [Overgrown Tunnel](overgrown-tunnel.md) to a corresponding circle above the Torchstalk gulch
+- Jumping into the hole in the [Whispering Depths](whispering-depths.md), arriving in the Minotaur Hills; [Feather Fall](../spells/level-1/feather-fall.md) must be used, or a cutscene shows the party falling to death.
 
 ## Areas
 
@@ -69,21 +69,21 @@ The following are known options to access the Underdark:
 
 > Main article: [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
 
-The Arcane Tower occupies the south-west corner of the Underdark region. This area is accessible through a neatly built stone entryway which opens to a front garden featuring several [Arcane Cannons](https://bg3.wiki/wiki/Arcane_Cannon). Stains of scorched earth may warn the party members of the danger ahead. The cannons can be destroyed or disabled using the [flowers](https://bg3.wiki/wiki/Sussur_Bloom) of the Sussur Tree from the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) (see below; the latter way grants the [Secrets of the Sussur Tree](https://bg3.wiki/wiki/Sage#Secrets_of_the_Sussur_Tree) inspiration event for party members with the [Sage](https://bg3.wiki/wiki/Sage) background).
+The Arcane Tower occupies the south-west corner of the Underdark region. This area is accessible through a neatly built stone entryway which opens to a front garden featuring several [Arcane Cannons](https://bg3.wiki/wiki/Arcane_Cannon). Stains of scorched earth may warn the party members of the danger ahead. The cannons can be destroyed or disabled using the [flowers](https://bg3.wiki/wiki/Sussur_Bloom) of the Sussur Tree from the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) (see below; the latter way grants the [Secrets of the Sussur Tree](../backgrounds/sage.md) inspiration event for party members with the [Sage](../backgrounds/sage.md) background).
 
 In the front garden several [Bronze Ingots](https://bg3.wiki/wiki/Bronze_Ingot) can be looted, as well as undelivered letter from the tower hostess [Lenore de Hurst](https://bg3.wiki/wiki/Lenore) to her beloved [Yrre the Sparkstruck](https://forgottenrealms.fandom.com/wiki/Yrre).
 
-The tower is forsaken and uninhabited, save for guarding mechanisms and creatures. Its powerbase is deactivated, too, and the party have to solve this riddle in order to explore the building thoroughly. Activating the tower earns the [Regeneration](https://bg3.wiki/wiki/Guild_Artisan#Regeneration) inspiration event for party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+The tower is forsaken and uninhabited, save for guarding mechanisms and creatures. Its powerbase is deactivated, too, and the party have to solve this riddle in order to explore the building thoroughly. Activating the tower earns the [Regeneration](../backgrounds/guild-artisan.md) inspiration event for party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
-The area just in front of the tower garden entrance features dark brown soil and spots of [Torchstalks](https://bg3.wiki/wiki/Torchstalk), as well as several deep burrow holes; DC 15 [Nature](https://bg3.wiki/wiki/Nature) [Check](https://bg3.wiki/wiki/Ability_check) helps to recognize the latter as the traces of a [Bulette](https://bg3.wiki/wiki/Bulette_(creature)), but the beast never appears in this area. The southern cliff of this gulch features several giant mushroom caps, growing on a rock to resemble a makeshift ladder. Some of these, however, are mere illusions (DC 10 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check) to dispel each illusional "step"). The corpse of a [Dead Drow](https://bg3.wiki/wiki/Dead_Drow) scout at the foot of the cliff is a victim of an unexpected fall (DC 10 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_check) to apprehend his wounds). It can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The area just in front of the tower garden entrance features dark brown soil and spots of [Torchstalks](https://bg3.wiki/wiki/Torchstalk), as well as several deep burrow holes; DC 15 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md) helps to recognize the latter as the traces of a [Bulette](https://bg3.wiki/wiki/Bulette_(creature)), but the beast never appears in this area. The southern cliff of this gulch features several giant mushroom caps, growing on a rock to resemble a makeshift ladder. Some of these, however, are mere illusions (DC 10 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) to dispel each illusional "step"). The corpse of a [Dead Drow](https://bg3.wiki/wiki/Dead_Drow) scout at the foot of the cliff is a victim of an unexpected fall (DC 10 [Medicine](../core-rules/skills/medicine.md) [Check](../core-rules/abilities.md) to apprehend his wounds). It can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
-"Upstairs" the party can find an illusional wall, same as they encountered in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel). A DC 20 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check) is required to detect it, but the wall can be walked through even in case of fail. A mushroom circle beyond it at X: 98 Y: -283 leads into the [hag's](https://bg3.wiki/wiki/Auntie_Ethel) domain. Another circle at the cliff top transports the whole party down. This is one of the points of gaining access to the Underdark, but it is locked if the hag is dead or has already fled her swamp. A character wearing a whispering mask may still walk through the door, even after the hag is dead.[*verify*]
+"Upstairs" the party can find an illusional wall, same as they encountered in the [Overgrown Tunnel](overgrown-tunnel.md). A DC 20 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) is required to detect it, but the wall can be walked through even in case of fail. A mushroom circle beyond it at X: 98 Y: -283 leads into the [hag's](../creatures/auntie-ethel.md) domain. Another circle at the cliff top transports the whole party down. This is one of the points of gaining access to the Underdark, but it is locked if the hag is dead or has already fled her swamp. A character wearing a whispering mask may still walk through the door, even after the hag is dead.[*verify*]
 
 ### Festering Cove
 
-> Main article: [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove)
+> Main article: [The Festering Cove](the-festering-cove.md)
 
-Just aside the illusional mushrooms' wall there is a rift half-concealed with a waterfall. Climbing down the Cragged Rock on its opposite side X: 80 Y: -241, the party can reach the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove). It is a hidden location containing a pack of [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature)), led by their priest [Pooldripp](https://bg3.wiki/wiki/Pooldripp) in worshipping their god [BOOOAL](https://bg3.wiki/wiki/BOOOAL).
+Just aside the illusional mushrooms' wall there is a rift half-concealed with a waterfall. Climbing down the Cragged Rock on its opposite side X: 80 Y: -241, the party can reach the [Festering Cove](the-festering-cove.md). It is a hidden location containing a pack of [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature)), led by their priest [Pooldripp](../creatures/pooldripp.md) in worshipping their god [BOOOAL](../creatures/boooal.md).
 
 ### Decrepit Village
 
@@ -93,17 +93,17 @@ The Decrepit Village is the central area of the Underdark, gradually, but marked
 
 The path leading to the village entrance is strewn with the bodies of dead Myconids and Duergar, and the village and its surroundings - with both Duergar and Deep Gnomes corpses.
 
-When first approaching the Decrepit village, a DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) can help to detect an ambush of several Duergar warriors led by [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal). They are searching for [Thulla](https://bg3.wiki/wiki/Thulla), but will attack the party, too, if they are not placated through options of automatically started dialogue. The party may also promise to help Gekh, but if they attack his squad afterwards, it is considered an [Oathbreaking Action](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking) for [Devotion Paladin](https://bg3.wiki/wiki/Oath_of_Devotion) characters.
+When first approaching the Decrepit village, a DC 20 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) can help to detect an ambush of several Duergar warriors led by [Gekh Coal](../creatures/gekh-coal.md). They are searching for [Thulla](https://bg3.wiki/wiki/Thulla), but will attack the party, too, if they are not placated through options of automatically started dialogue. The party may also promise to help Gekh, but if they attack his squad afterwards, it is considered an [Oathbreaking Action](../classes/paladin.md) for [Devotion Paladin](../classes/subclasses/oath-of-devotion.md) characters.
 
-Down on the beach, a skiff rests at one dock, ready to take the party to [Grymforge](https://bg3.wiki/wiki/Grymforge) based on the story path of their choosing. However, it cannot be used until the party somehow deals with Gekh Coal and his squad.
+Down on the beach, a skiff rests at one dock, ready to take the party to [Grymforge](grymforge.md) based on the story path of their choosing. However, it cannot be used until the party somehow deals with Gekh Coal and his squad.
 
-In one of the shackles a [journal](https://bg3.wiki/wiki/Spattered_Diary) belonging to [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle) can be found, asserting his presence in the Underdark and the probability of his being captured by the Duergar.
+In one of the shackles a [journal](https://bg3.wiki/wiki/Spattered_Diary) belonging to [Wulbren Bongle](../creatures/wulbren-bongle.md) can be found, asserting his presence in the Underdark and the probability of his being captured by the Duergar.
 
 ### Carrion crawler nest
 
 > Main article: [Carrion crawler nest](https://bg3.wiki/wiki/Carrion_crawler_nest)
 
-On the opposite to the Duergar's ambush side of the village, at X: 30 Y: -238 a carrion crawler nest can be found, resembling a bunch of holes in a steep rocky slope. Several of them are interactable, and recognizing what is what requires a DC 15 [Survival](https://bg3.wiki/wiki/Survival) [Check](https://bg3.wiki/wiki/Ability_check). Regardless of the result, the player character may also reach into any of holes. If playing as a short race(or disguised as one), a player may reach into the nest and earn the [Nest Egg](https://bg3.wiki/wiki/Outlander#Nest_Egg) inspiration event for party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background and a random precious gem.
+On the opposite to the Duergar's ambush side of the village, at X: 30 Y: -238 a carrion crawler nest can be found, resembling a bunch of holes in a steep rocky slope. Several of them are interactable, and recognizing what is what requires a DC 15 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md). Regardless of the result, the player character may also reach into any of holes. If playing as a short race(or disguised as one), a player may reach into the nest and earn the [Nest Egg](../backgrounds/outlander.md) inspiration event for party members with the [Outlander](../backgrounds/outlander.md) background and a random precious gem.
 
 ### Dread Hollow
 
@@ -115,51 +115,51 @@ If climbing onto a branch of the Sussur Tree at X: -14 Y: -138, the party can ob
 
 The eastern part of the Dread Hollow is one of areas where a [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) can be encountered. Also, at X: -41 Y: -209 here lies the tombstone of [Myrna](https://bg3.wiki/wiki/Myrna), a pet dog of [Lenore de Hurst](https://bg3.wiki/wiki/Lenore).
 
-To the north-east from the Sussur Tree is a vast cave overgrown densely with dangerous [Bibberbang](https://bg3.wiki/wiki/Bibberbang) mushrooms with highly flammable spores. [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) is trapped among their stalks: he fell there from the stone perch engirdling the cave inside, holding a burning torch. The player character must decide whether to help Baelen or not, and also may try to collect a valuable [Noblestalk](https://bg3.wiki/wiki/Noblestalk) mushroom, which grows in the far end of the cave and can easily be destroyed if even a single Bibberbang stalk is triggered to explode while a fire source is nearby.
+To the north-east from the Sussur Tree is a vast cave overgrown densely with dangerous [Bibberbang](https://bg3.wiki/wiki/Bibberbang) mushrooms with highly flammable spores. [Baelen Bonecloak](../creatures/baelen-bonecloak.md) is trapped among their stalks: he fell there from the stone perch engirdling the cave inside, holding a burning torch. The player character must decide whether to help Baelen or not, and also may try to collect a valuable [Noblestalk](../items/other/noblestalk.md) mushroom, which grows in the far end of the cave and can easily be destroyed if even a single Bibberbang stalk is triggered to explode while a fire source is nearby.
 
-Helping Baelen to escape earns the [A Lethal Endeavour](https://bg3.wiki/wiki/Folk_Hero#A_Lethal_Endeavour) inspiration event for party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background. The Noblestalk, if successfully collected, can be used by [Shadowheart](https://bg3.wiki/wiki/Shadowheart) or the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) to recover some lost memories from their past, and grants the [A Noble Endeavour](https://bg3.wiki/wiki/Outlander#A_Noble_Endeavour) inspiration event for party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+Helping Baelen to escape earns the [A Lethal Endeavour](../backgrounds/folk-hero.md) inspiration event for party members with the [Folk Hero](../backgrounds/folk-hero.md) background. The Noblestalk, if successfully collected, can be used by [Shadowheart](../creatures/shadowheart.md) or the [Dark Urge](../creatures/the-dark-urge-origin.md) to recover some lost memories from their past, and grants the [A Noble Endeavour](../backgrounds/outlander.md) inspiration event for party members with the [Outlander](../backgrounds/outlander.md) background.
 
 ### Ebonlake Grotto
 
-> Main article: [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto)
+> Main article: [Ebonlake Grotto](../unsorted/ebonlake-grotto.md)
 
-This is the northern part of the region, most of it occupied by the [Myconid](https://bg3.wiki/wiki/Myconid) colony. Several twisted alleys within it are side-lined by oversized mushrooms, with myconid guards and spore-animated corpses walking back and forth. Along the paths [Barrelstalks](https://bg3.wiki/wiki/Barrelstalk) grow, issuing clouds of spores in the air. Passing through such clouds instills [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)) on any character for one turn.
+This is the northern part of the region, most of it occupied by the [Myconid](../races/myconid.md) colony. Several twisted alleys within it are side-lined by oversized mushrooms, with myconid guards and spore-animated corpses walking back and forth. Along the paths [Barrelstalks](https://bg3.wiki/wiki/Barrelstalk) grow, issuing clouds of spores in the air. Passing through such clouds instills [Haste Spores](../conditions/haste-spores-condition.md) on any character for one turn.
 
-In the colony, the party can meet several notable non-player characters: the colony leader [Sovereign Spaw](https://bg3.wiki/wiki/Spaw), traders [Blurg](https://bg3.wiki/wiki/Blurg) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak), [Thulla](https://bg3.wiki/wiki/Thulla) the deep gnome, as well as illithid [Omeluum](https://bg3.wiki/wiki/Omeluum), who can advance the [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure) quest and act as a merchant, too. Hidden in a cave behind the magical vines, a corpse of a drow wizard [Xargrim](https://bg3.wiki/wiki/Xargrim) lays. Investigating it starts the [Adamantine Forge (quest)](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) (if not started already), or progresses it.
+In the colony, the party can meet several notable non-player characters: the colony leader [Sovereign Spaw](https://bg3.wiki/wiki/Spaw), traders [Blurg](../creatures/blurg.md) and [Derryth Bonecloak](../creatures/derryth-bonecloak.md), [Thulla](https://bg3.wiki/wiki/Thulla) the deep gnome, as well as illithid [Omeluum](../creatures/omeluum.md), who can advance the [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure) quest and act as a merchant, too. Hidden in a cave behind the magical vines, a corpse of a drow wizard [Xargrim](https://bg3.wiki/wiki/Xargrim) lays. Investigating it starts the [Adamantine Forge (quest)](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) (if not started already), or progresses it.
 
 The Ebonlake Grotto can be entered at two points: X: 113 Y: -127 ("main entrance" to its south-east, resembling a rocky ladder and guarded by several Myconids) and X: 34 Y: -123 (with yet another guarded mushroom "ladder") leading to the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow). Between the two entrances stands [Glut](https://bg3.wiki/wiki/Glut) - a myconid sovereign of a extinguished circle, who plans to use the party as a means to kill two birds with one stone: taking vengeance upon the Duergar for murdering his subjects and supporting his coup against Spaw for refusing to intervene while the slaughter of his subjects happened.
 
-The area in front of the first entrance is full of dangerous mushrooms - [Timmasks](https://bg3.wiki/wiki/Timmask) alternated with Torchstalks. Together these species form a dangerous combination, as triggering or destroying any of Torchstalks starts a chain reaction of explosions. Destroying a single specimen from every type of dangerous mushrooms in Underdark (these two and also a Bibberbang) earns the [Mushroom Enthusiast](https://bg3.wiki/wiki/Outlander#Mushroom_Enthusiast) inspiration event for party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.[1] A westward path from the dangerous area leads to the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village).
+The area in front of the first entrance is full of dangerous mushrooms - [Timmasks](https://bg3.wiki/wiki/Timmask) alternated with Torchstalks. Together these species form a dangerous combination, as triggering or destroying any of Torchstalks starts a chain reaction of explosions. Destroying a single specimen from every type of dangerous mushrooms in Underdark (these two and also a Bibberbang) earns the [Mushroom Enthusiast](../backgrounds/outlander.md) inspiration event for party members with the [Outlander](../backgrounds/outlander.md) background.[1] A westward path from the dangerous area leads to the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village).
 
 The narrow rocky cliff right beyond the mushroom field at X: 126 Y: -159 is one of areas where a [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) can be encountered.
 
-At X: 43 Y: -141 the player character may reach the giant bird's nest by series of jumps. Looting the wooden chest inside the nest grants the [Clever Cuckoo](https://bg3.wiki/wiki/Outlander#Clever_Cuckoo) inspiration event for party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+At X: 43 Y: -141 the player character may reach the giant bird's nest by series of jumps. Looting the wooden chest inside the nest grants the [Clever Cuckoo](../backgrounds/outlander.md) inspiration event for party members with the [Outlander](../backgrounds/outlander.md) background.
 
 ### Grymforge
 
-> Main article: [Grymforge](https://bg3.wiki/wiki/Grymforge)
+> Main article: [Grymforge](grymforge.md)
 
-Grymforge is an expansive and abandoned settlement on a separate map, including the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It can be reached for the first time via the skiff from the Decrepit Village beach. Recently it has been found anew by the Duergar [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Some members of the clan have also been swayed to the cause of the [Absolute](https://bg3.wiki/wiki/Absolute) by [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) retainer, drow [Nere](https://bg3.wiki/wiki/Nere), while others remained unconcerned. The player character may settle the conflict between two parts of the clan to their avail or oppose them both. Also, they must resolve the fate of several Deep Gnomes, enslaved by the Duergar. Finally, the party can gain access to the ancient Forge and craft an armour or weapon piece of a Very Rare grade.
+Grymforge is an expansive and abandoned settlement on a separate map, including the [Adamantine Forge](adamantine-forge-location.md). It can be reached for the first time via the skiff from the Decrepit Village beach. Recently it has been found anew by the Duergar [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Some members of the clan have also been swayed to the cause of the [Absolute](../unsorted/absolute.md) by [Ketheric Thorm's](../creatures/ketheric-thorm.md) retainer, drow [Nere](../creatures/nere.md), while others remained unconcerned. The player character may settle the conflict between two parts of the clan to their avail or oppose them both. Also, they must resolve the fate of several Deep Gnomes, enslaved by the Duergar. Finally, the party can gain access to the ancient Forge and craft an armour or weapon piece of a Very Rare grade.
 
-From Grymforge the party can travel into the regions belonging to [Act Two](https://bg3.wiki/wiki/Act_Two) of the game.
+From Grymforge the party can travel into the regions belonging to [Act Two](../quests/acts/act-two.md) of the game.
 
 ### Selûnite Outpost and Petrified Battlefield
 
-> Main article: [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
+> Main article: [Selûnite Outpost](selunite-outpost.md)
 
-The Selûnite Outpost is located in the south-east corner of the Underdark region. It resembles a small fortress with ramparts and portcullis, but looks abandoned long time ago. However, the magical defence remains functional. A statue of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) holds up a bright [Moonstone](https://bg3.wiki/wiki/Moonstone), which channels energy to the two lesser statues just behind the gate to blast any approaching enemy. If any party member comes close to the raised portcullis, one of Minotaurs wandering near the [Storehouse](https://bg3.wiki/wiki/Storehouse) runs to attack them and feels the full impact of its [Radiant](https://bg3.wiki/wiki/Radiant) damage. Shattering the moonstone grants the [Shatter the Moon](https://bg3.wiki/wiki/Acolyte#Shatter_the_Moon) inspiration to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background. By the feet of the statue a tome titled [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong) lies; reading it progresses the [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) quest.
+The Selûnite Outpost is located in the south-east corner of the Underdark region. It resembles a small fortress with ramparts and portcullis, but looks abandoned long time ago. However, the magical defence remains functional. A statue of [Selûne](../creatures/selune.md) holds up a bright [Moonstone](https://bg3.wiki/wiki/Moonstone), which channels energy to the two lesser statues just behind the gate to blast any approaching enemy. If any party member comes close to the raised portcullis, one of Minotaurs wandering near the [Storehouse](https://bg3.wiki/wiki/Storehouse) runs to attack them and feels the full impact of its [Radiant](../core-rules/damage-types/radiant.md) damage. Shattering the moonstone grants the [Shatter the Moon](../backgrounds/acolyte.md) inspiration to party members with the [Acolyte](../backgrounds/acolyte.md) background. By the feet of the statue a tome titled [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong) lies; reading it progresses the [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) quest.
 
-The Outpost is another possible point of accessing the Underdark. It can be reached descending from the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum).
+The Outpost is another possible point of accessing the Underdark. It can be reached descending from the [Shattered Sanctum](shattered-sanctum.md).
 
 By several diaries and documents found around the outpost, as well as scattered wooden barricades and weapons left, it may be concluded that Selûnite devotees tried to establish a foothold in the Underdark, but their endeavour demanded an ever-growing amount of resources from over-world and finally failed due to hostility of local inhabitants (drow, according to diaries, but probably not only them), and also lead to the decline of the temple above.
 
 The surroundings of the outpost is one of areas where a [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) can be encountered.
 
-The high cliff at X: 116 Y: -192 features the remains of a ritual revering the goddess [Eilistraee](https://bg3.wiki/wiki/Eilistraee). Using various checks, the player character can take the [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve) from its stone cradle. Taking it through the intended rite earns the [Last Rites of the Dark Dancer](https://bg3.wiki/wiki/Acolyte#Last_Rites_of_the_Dark_Dancer) inspiration to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.[2]
+The high cliff at X: 116 Y: -192 features the remains of a ritual revering the goddess [Eilistraee](../creatures/eilistraee.md). Using various checks, the player character can take the [Phalar Aluve](../equipment/weapons/phalar-aluve.md) from its stone cradle. Taking it through the intended rite earns the [Last Rites of the Dark Dancer](../backgrounds/acolyte.md) inspiration to party members with the [Acolyte](../backgrounds/acolyte.md) background.[2]
 
-The area to the west of the outpost, accessible through the ruined window section, is remarkable by several [Petrified](https://bg3.wiki/wiki/Petrified) [Drow](https://bg3.wiki/wiki/Drow) and numerous glowing gems. When the party approach it, a cutscene starts, ending in the source of petrification revealing itself - a [Spectator](https://bg3.wiki/wiki/Spectator). After the battle with it is resolved, one of the formerly petrified drow, the wizard [Dhourn](https://bg3.wiki/wiki/Dhourn) (or his corpse), can be spoken with to start the [Adamantine Forge (quest)](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) (if not started already), or to progress it. Otherwise, the player character may try to use the [Memory Shard](https://bg3.wiki/wiki/Memory_Shard) looted from Dhourn.
+The area to the west of the outpost, accessible through the ruined window section, is remarkable by several [Petrified](../conditions/petrified.md) [Drow](../races/drow.md) and numerous glowing gems. When the party approach it, a cutscene starts, ending in the source of petrification revealing itself - a [Spectator](../creatures/spectator.md). After the battle with it is resolved, one of the formerly petrified drow, the wizard [Dhourn](https://bg3.wiki/wiki/Dhourn) (or his corpse), can be spoken with to start the [Adamantine Forge (quest)](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) (if not started already), or to progress it. Otherwise, the player character may try to use the [Memory Shard](https://bg3.wiki/wiki/Memory_Shard) looted from Dhourn.
 
-On a cliff behind several layers of spider webs at X: 84 Y: -207, the party can find a long-forgotten stash of [Lolth-Sworn Drow](https://bg3.wiki/wiki/Lolth-Sworn_Drow). From a locked chest the party can loot [Drow Studded Leather Armour](https://bg3.wiki/wiki/Drow_Studded_Leather_Armour), and read the [On Educating the Faithful](https://bg3.wiki/wiki/On_Educating_the_Faithful) tome by matron Tarrae of Menzoberranzan on the stone "desk" nearby, which earns the [Secrets of the Matron](https://bg3.wiki/wiki/Sage#Secrets_of_the_Matron) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+On a cliff behind several layers of spider webs at X: 84 Y: -207, the party can find a long-forgotten stash of [Lolth-Sworn Drow](../races/drow.md). From a locked chest the party can loot [Drow Studded Leather Armour](../equipment/armour/drow-studded-leather-armour.md), and read the [On Educating the Faithful](https://bg3.wiki/wiki/On_Educating_the_Faithful) tome by matron Tarrae of Menzoberranzan on the stone "desk" nearby, which earns the [Secrets of the Matron](../backgrounds/sage.md) inspiration to party members with the [Sage](../backgrounds/sage.md) background.
 
 ### Storehouse and Minotaur Hills
 
@@ -167,27 +167,27 @@ On a cliff behind several layers of spider webs at X: 84 Y: -207, the party can 
 
 The north-eastern quadrant of the Underdark consists of the **Storehouse** - a named area recognisable for its aging pale wooden interior crammed with various containers, and **Minotaur Hills** (unnamed area), featuring bright green grass and whimsical red mushrooms with swirling paths. The Storehouse is divided from the Minotaur Hills by the rope netting. The ground at the foot of the netting is trapped with [Blast Mines](https://bg3.wiki/wiki/Blast_Mine), and triggering them may destroy the netting. However, it is possible to climb up through a series of jumps onto giant mushroom caps growing aside.
 
-This quadrant has two points where the party can enter the Underdark region. An elevator leads from the over-world's [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout) into the Storehouse. Also, if the party jumps into the hollow within the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) (using means like [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) to avoid immediate death), they land at X: 140 Y: -150, on the fringes of the Minotaur Hills. Entering the Underdark this way grants the [Abyss Jumper](https://bg3.wiki/wiki/Outlander#Abyss_Jumper) inspiration to party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+This quadrant has two points where the party can enter the Underdark region. An elevator leads from the over-world's [Zhentarim Hideout](zhentarim-basement.md) into the Storehouse. Also, if the party jumps into the hollow within the [Whispering Depths](whispering-depths.md) (using means like [Feather Fall](../spells/level-1/feather-fall.md) to avoid immediate death), they land at X: 140 Y: -150, on the fringes of the Minotaur Hills. Entering the Underdark this way grants the [Abyss Jumper](../backgrounds/outlander.md) inspiration to party members with the [Outlander](../backgrounds/outlander.md) background.
 
-The Storehouse can be looted for a large amount of [Valuables](https://bg3.wiki/wiki/Valuables), alchemical resources, [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) and common weapons. If reached from the other part of the Underdark, any party member can recognize the symbols on the crates as belonging to [Zhentarim](https://bg3.wiki/wiki/Zhentarim) (if entering the region through the elevator from the Zhentarim Hideout, the check is not rolled).
+The Storehouse can be looted for a large amount of [Valuables](../items/other/valuables.md), alchemical resources, [Camp Supplies](../items/consumables/camp-supplies.md) and common weapons. If reached from the other part of the Underdark, any party member can recognize the symbols on the crates as belonging to [Zhentarim](https://bg3.wiki/wiki/Zhentarim) (if entering the region through the elevator from the Zhentarim Hideout, the check is not rolled).
 
-The Storehouse is free of any enemies, while the Hills, as per name, feature three wandering [Minotaurs](https://bg3.wiki/wiki/Minotaur), which turn hostile on sight (one of them may attack the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) gate and be burned to death by [Moonstone](https://bg3.wiki/wiki/Moonstone) rays). Neither area has interactable neutral or allied NPCs.
+The Storehouse is free of any enemies, while the Hills, as per name, feature three wandering [Minotaurs](../creatures/minotaur.md), which turn hostile on sight (one of them may attack the [Selûnite Outpost](selunite-outpost.md) gate and be burned to death by [Moonstone](https://bg3.wiki/wiki/Moonstone) rays). Neither area has interactable neutral or allied NPCs.
 
-Most part of the area (all the way to the Selûnite Outpost) is considered as demesne by the [Myconids](https://bg3.wiki/wiki/Myconid) of the nearby [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) colony, seen as purplish speckles in the air. When first entering its boundaries, the party feel the effect of [Rapport Spores](https://bg3.wiki/wiki/Rapport_Spores) and are engaged into the dialogue with myconids (warning them of Minotaurs) through it. A successful DC 14 [Nature](https://bg3.wiki/wiki/Nature) [Check](https://bg3.wiki/wiki/Ability_check) helps to detect the spores, and any party member comments on it regardless of result.
+Most part of the area (all the way to the Selûnite Outpost) is considered as demesne by the [Myconids](../races/myconid.md) of the nearby [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) colony, seen as purplish speckles in the air. When first entering its boundaries, the party feel the effect of [Rapport Spores](https://bg3.wiki/wiki/Rapport_Spores) and are engaged into the dialogue with myconids (warning them of Minotaurs) through it. A successful DC 14 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md) helps to detect the spores, and any party member comments on it regardless of result.
 
 ## Related quests
 
 The following quests may all be found in unnamed areas of the Underdark region (additional quests are available in named locations within the Underdark):
 
 - [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+- [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 - [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure)
-  - [Help Omeluum investigate the parasite](https://bg3.wiki/wiki/Help_Omeluum_investigate_the_parasite)
+  - [Help Omeluum investigate the parasite](../quests/help-omeluum-investigate-the-parasite.md)
 - [Reach Moonrise Towers](https://bg3.wiki/wiki/Reach_Moonrise_Towers)
 
 ## Characters
 
-The list here does not include the characters that might be encountered in [Grymforge](https://bg3.wiki/wiki/Grymforge).
+The list here does not include the characters that might be encountered in [Grymforge](grymforge.md).
 
 ### Notable NPCs
 
@@ -197,27 +197,27 @@ Arcane Tower:
 
 Decrepit Village:
 
-- [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
-- [Garmor](https://bg3.wiki/wiki/Garmor)
+- [Gekh Coal](../creatures/gekh-coal.md)
+- [Garmor](../creatures/garmor.md)
 - [Holvik](https://bg3.wiki/wiki/Holvik)
 - [Lurgan](https://bg3.wiki/wiki/Lurgan)
 
 Dread Hollow:
 
-- [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak)
+- [Baelen Bonecloak](../creatures/baelen-bonecloak.md)
 - [Filro](https://bg3.wiki/wiki/Filro)
 
 Festering Cove:
 
-- [BOOOAL](https://bg3.wiki/wiki/BOOOAL)
-- [Pooldripp](https://bg3.wiki/wiki/Pooldripp)
+- [BOOOAL](../creatures/boooal.md)
+- [Pooldripp](../creatures/pooldripp.md)
 
 Ebonlake Grotto:
 
-- [Blurg](https://bg3.wiki/wiki/Blurg)
-- [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- [Blurg](../creatures/blurg.md)
+- [Derryth Bonecloak](../creatures/derryth-bonecloak.md)
 - [Glut](https://bg3.wiki/wiki/Glut)
-- [Omeluum](https://bg3.wiki/wiki/Omeluum)
+- [Omeluum](../creatures/omeluum.md)
 - [Spaw](https://bg3.wiki/wiki/Spaw)
 - [Thulla](https://bg3.wiki/wiki/Thulla)
 - [Xargrim](https://bg3.wiki/wiki/Xargrim) - deceased
@@ -234,27 +234,27 @@ Petrified Battlefield:
 
 ## Creatures
 
-- [Arcane Turret](https://bg3.wiki/wiki/Arcane_Turret)
+- [Arcane Turret](../creatures/arcane-turret.md)
 - [Animated Armour](https://bg3.wiki/wiki/Animated_Armour_(creature))
 - [Bulette](https://bg3.wiki/wiki/Bulette_(creature))
 - [Deep Rothé (myconid colony)](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony))
 - [Hook Horror (creature)](https://bg3.wiki/wiki/Hook_Horror_(creature))
 - [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature))
-- [Minotaur](https://bg3.wiki/wiki/Minotaur)
+- [Minotaur](../creatures/minotaur.md)
 - [Mossy Myconid](https://bg3.wiki/wiki/Mossy_Myconid)
 - [Noxious Myconid](https://bg3.wiki/wiki/Noxious_Myconid)
 - [Restless Myconid](https://bg3.wiki/wiki/Restless_Myconid)
-- [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Spectator](../creatures/spectator.md)
 
 ## Loot
 
-The list here does not include items that can be obtained in [Grymforge](https://bg3.wiki/wiki/Grymforge).
+The list here does not include items that can be obtained in [Grymforge](grymforge.md).
 
 ### Quest Items
 
 - [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong)
 - [Memory Shard](https://bg3.wiki/wiki/Memory_Shard)
-- [Noblestalk](https://bg3.wiki/wiki/Noblestalk)
+- [Noblestalk](../items/other/noblestalk.md)
 - [Scribbled Note](https://bg3.wiki/wiki/Scribbled_Notes)
 - [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom)
 - [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark)
@@ -263,34 +263,34 @@ The list here does not include items that can be obtained in [Grymforge](https:/
 
 ### Other loot
 
-- [Bloodguzzler Garb](https://bg3.wiki/wiki/Bloodguzzler_Garb) - looted from [Bulette](https://bg3.wiki/wiki/Bulette_(creature))
-- [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength) - after breaking the [Stool of Hill Giant Strength](https://bg3.wiki/wiki/Stool_of_Hill_Giant_Strength) in [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
-- [Dog Collar](https://bg3.wiki/wiki/Dog_Collar) - by digging up the grave in the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow)
-- [Drow Studded Leather Armour](https://bg3.wiki/wiki/Drow_Studded_Leather_Armour) - in a chest in Lolth-Sworn Drow stash
-- [Explorer's Ring](https://bg3.wiki/wiki/Explorer%27s_Ring) - on a skeleton X: -12 Y: -50 on a stone ledge in Bibberbang cave
-- [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator%27s_Axe) - looted from Gekh Coal
+- [Bloodguzzler Garb](../equipment/armour/bloodguzzler-garb.md) - looted from [Bulette](https://bg3.wiki/wiki/Bulette_(creature))
+- [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md) - after breaking the [Stool of Hill Giant Strength](https://bg3.wiki/wiki/Stool_of_Hill_Giant_Strength) in [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
+- [Dog Collar](../equipment/amulets/dog-collar.md) - by digging up the grave in the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow)
+- [Drow Studded Leather Armour](../equipment/armour/drow-studded-leather-armour.md) - in a chest in Lolth-Sworn Drow stash
+- [Explorer's Ring](../equipment/rings/explorers-ring.md) - on a skeleton X: -12 Y: -50 on a stone ledge in Bibberbang cave
+- [Exterminator's Axe](../equipment/weapons/exterminators-axe.md) - looted from Gekh Coal
 - [Icy Crystal](https://bg3.wiki/wiki/Icy_Crystal) - carried by [Filro](https://bg3.wiki/wiki/Filro)
 - [Icy Helve](https://bg3.wiki/wiki/Icy_Helve) - carried by [Dhourn](https://bg3.wiki/wiki/Dhourn)
 - [Icy Metal](https://bg3.wiki/wiki/Icy_Metal) - on the corpse of [Xargrim](https://bg3.wiki/wiki/Xargrim)
-- [Helmet of Autonomy](https://bg3.wiki/wiki/Helmet_of_Autonomy)
-- [Helmet of Smiting](https://bg3.wiki/wiki/Helmet_of_Smiting) - in a locked chest in the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
-- [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation) - looted from [Bernard](https://bg3.wiki/wiki/Bernard)
-- [Luminous Armour](https://bg3.wiki/wiki/Luminous_Armour) - in a hidden section of the Selûnite Outpost
-- [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost) - on combining [Icy Crystal](https://bg3.wiki/wiki/Icy_Crystal), [Icy Helve](https://bg3.wiki/wiki/Icy_Helve) and [Icy Metal](https://bg3.wiki/wiki/Icy_Metal)
-- [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve) X: 117 Y: -192: by passing a [Strength](https://bg3.wiki/wiki/Strength) or [Religion](https://bg3.wiki/wiki/Religion) check to free this sword from a stone
-- [Sickle of BOOOAL](https://bg3.wiki/wiki/Sickle_of_BOOOAL) - in the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove)
-- [Shortsword of First Blood](https://bg3.wiki/wiki/Shortsword_of_First_Blood) looted from the corpse of an executed deep gnome at X: 73 Y: -187
-- [Skybreaker](https://bg3.wiki/wiki/Skybreaker) - in a locked chest in the garden near the Arcane Tower
-- [Slippery Chain Shirt](https://bg3.wiki/wiki/Slippery_Chain_Shirt) - in the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove)
-- [The Blast Pendant](https://bg3.wiki/wiki/The_Blast_Pendant) - worn by [Dhourn](https://bg3.wiki/wiki/Dhourn)
-- [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes) - looted from [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Helmet of Autonomy](../equipment/headwear/helmet-of-autonomy.md)
+- [Helmet of Smiting](../equipment/headwear/helmet-of-smiting.md) - in a locked chest in the [Selûnite Outpost](selunite-outpost.md)
+- [Light of Creation](../equipment/weapons/light-of-creation.md) - looted from [Bernard](https://bg3.wiki/wiki/Bernard)
+- [Luminous Armour](../equipment/armour/luminous-armour.md) - in a hidden section of the Selûnite Outpost
+- [Mourning Frost](../equipment/weapons/mourning-frost.md) - on combining [Icy Crystal](https://bg3.wiki/wiki/Icy_Crystal), [Icy Helve](https://bg3.wiki/wiki/Icy_Helve) and [Icy Metal](https://bg3.wiki/wiki/Icy_Metal)
+- [Phalar Aluve](../equipment/weapons/phalar-aluve.md) X: 117 Y: -192: by passing a [Strength](../core-rules/abilities/strength.md) or [Religion](../core-rules/skills/religion.md) check to free this sword from a stone
+- [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md) - in the [Festering Cove](the-festering-cove.md)
+- [Shortsword of First Blood](../equipment/weapons/shortsword-of-first-blood.md) looted from the corpse of an executed deep gnome at X: 73 Y: -187
+- [Skybreaker](../equipment/weapons/skybreaker.md) - in a locked chest in the garden near the Arcane Tower
+- [Slippery Chain Shirt](../equipment/armour/slippery-chain-shirt.md) - in the [Festering Cove](the-festering-cove.md)
+- [The Blast Pendant](../equipment/amulets/the-blast-pendant.md) - worn by [Dhourn](https://bg3.wiki/wiki/Dhourn)
+- [The Spectator Eyes](../equipment/amulets/the-spectator-eyes.md) - looted from [Spectator](../creatures/spectator.md)
 
 ### Alchemy
 
 The Underdark provides several unique alchemical ingredients that cannot be picked up anywhere else, only bought from various traders. However, collecting these ingredients sometimes requires certain Ability checks or preemptive measures.
 
-- [Nightlight Frond](https://bg3.wiki/wiki/Nightlight_Frond) can be picked up from [Nightlight](https://bg3.wiki/wiki/Nightlight) mushrooms growing around the region after succeeding a DC 14 [Nature](https://bg3.wiki/wiki/Nature) [Check](https://bg3.wiki/wiki/Ability_check)
-- [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)) can be collected around triggered [Timmask](https://bg3.wiki/wiki/Timmask) mushrooms by those party members who succeeded a Saving Throw against [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) caused by these fungi. The spore items disappear in a turn after triggering the mushroom.
+- [Nightlight Frond](../items/other/nightlight-frond.md) can be picked up from [Nightlight](https://bg3.wiki/wiki/Nightlight) mushrooms growing around the region after succeeding a DC 14 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md)
+- [Timmask Spores](../items/other/timmask-spores-ingredient.md) can be collected around triggered [Timmask](https://bg3.wiki/wiki/Timmask) mushrooms by those party members who succeeded a Saving Throw against [Befuddled](../conditions/befuddled-timmask-spores.md) caused by these fungi. The spore items disappear in a turn after triggering the mushroom.
 
 ### Hidden treasure
 
@@ -301,8 +301,8 @@ The Underdark provides several unique alchemical ingredients that cannot be pick
 - Buried Wooden Chest at X: 11 Y: -296, near the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
 - Buried Wooden Chest at X: -2 Y: -238, on beach at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village)
 - Buried Wooden Chest at X: -9 Y: -65, near the center of the Bibberbang Grotto in the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow)
-- Buried Wooden Chest at X: -408 Y: 310, in the [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove)
-- Buried Wooden Chest at X: -413 Y: 241, in the [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove)
+- Buried Wooden Chest at X: -408 Y: 310, in the [The Festering Cove](the-festering-cove.md)
+- Buried Wooden Chest at X: -413 Y: 241, in the [The Festering Cove](the-festering-cove.md)
 
 ## Literature
 
@@ -310,13 +310,13 @@ This list does not include story items mentioned above, as well as books obtaina
 
 Arcane Tower
 
-- [De Hurst's Diary](https://bg3.wiki/wiki/De_Hurst%27s_Diary)
-- [Evil's Ascent](https://bg3.wiki/wiki/Evil%27s_Ascent) - seen as "Dusty Book" until first read
+- [De Hurst's Diary](https://bg3.wiki/wiki/De_Hurst's_Diary)
+- [Evil's Ascent](https://bg3.wiki/wiki/Evil's_Ascent) - seen as "Dusty Book" until first read
 - [Letter from Amarith](https://bg3.wiki/wiki/Letter_from_Amarith) - seen as "Handwritten Letter" until first read
 - [Letter to Yrre](https://bg3.wiki/wiki/Letter_to_Yrre)
 - [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal)
 - [Patched Parchment](https://bg3.wiki/wiki/Patched_Parchment)
-- [The Careful Art of Tir'su Ciphers](https://bg3.wiki/wiki/The_Careful_Art_of_Tir%27su_Ciphers)
+- [The Careful Art of Tir'su Ciphers](https://bg3.wiki/wiki/The_Careful_Art_of_Tir'su_Ciphers)
 - [The Roads to Darkness](https://bg3.wiki/wiki/The_Roads_to_Darkness)
 - [Threadbare Book](https://bg3.wiki/wiki/Threadbare_Book)
 - [Treatise on the Antimagic Properties of Sussur Tree Flowers](https://bg3.wiki/wiki/Treatise_on_the_Antimagic_Properties_of_Sussur_Tree_Flowers)
@@ -325,7 +325,7 @@ Decrepit Village
 
 - [Blood-Smeared Logbook](https://bg3.wiki/wiki/Blood-Smeared_Logbook)
 - [Discarded Journal](https://bg3.wiki/wiki/Discarded_Journal)
-- [Faded Logbook (Meerna)](https://bg3.wiki/wiki/Warden%27s_Workbook)
+- [Faded Logbook (Meerna)](https://bg3.wiki/wiki/Warden's_Workbook)
 - [Spattered Diary](https://bg3.wiki/wiki/Spattered_Diary)
 
 Ebonlake Grotto
@@ -349,13 +349,13 @@ Grymforge
 - [Forge Construction Log](https://bg3.wiki/wiki/Forge_Construction_Log)
 - [Grubby Map](https://bg3.wiki/wiki/Grubby_Map)
 - [Hand-Drawn Map](https://bg3.wiki/wiki/Hand-Drawn_Map)
-- [Magmar's Record](https://bg3.wiki/wiki/Magmar%27s_Record)
+- [Magmar's Record](https://bg3.wiki/wiki/Magmar's_Record)
 - [On Sloth, Gluttony, and Vice](https://bg3.wiki/wiki/On_Sloth,_Gluttony,_and_Vice)
 - [Scribbled Note](https://bg3.wiki/wiki/Scribbled_Note_(Grymforge))
 - [Scroll of Evidence](https://bg3.wiki/wiki/Scroll_of_Evidence)
 - [Sharran Registry](https://bg3.wiki/wiki/Sharran_Registry)
-- [Sharran's Journal](https://bg3.wiki/wiki/Sharran%27s_Journal)
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Sharran's Journal](https://bg3.wiki/wiki/Sharran's_Journal)
+- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver's_Inventory)
 - [Undelivered Letter](https://bg3.wiki/wiki/Undelivered_Letter)
 - [Unfinished Sending](https://bg3.wiki/wiki/Unfinished_Sending)
 

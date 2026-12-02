@@ -20,7 +20,7 @@ wiki_categories:
 |  |  | ↓ |  |  |
 |  |  | [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) |  |  |
 
-The **Szarr Palace** is a [Location](https://bg3.wiki/wiki/Location) within the [Upper City](https://bg3.wiki/wiki/Upper_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3).
+The **Szarr Palace** is a [Location](https://bg3.wiki/wiki/Location) within the [Upper City](https://bg3.wiki/wiki/Upper_City) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ There's the same fading carpet, the same tasteless art... Nothing's changed, but gods, everything feels different. <...> It does feel strange, breaking into your own home. Especially if murder's on your mind. „
 
@@ -28,7 +28,7 @@ The **Szarr Palace** is a [Location](https://bg3.wiki/wiki/Location) within the 
 
 ## Overview
 
-**Szarr Palace** is a large fortress-like building in the gothic style [1] on the border of the the Upper City and [Lower City](https://bg3.wiki/wiki/Lower_City), built adjacent to the [Lower City Central Wall](https://bg3.wiki/wiki/Central_Watch_Tower). Its southern ramparts are actually part of the wall.
+**Szarr Palace** is a large fortress-like building in the gothic style [1] on the border of the the Upper City and [Lower City](lower-city.md), built adjacent to the [Lower City Central Wall](https://bg3.wiki/wiki/Central_Watch_Tower). Its southern ramparts are actually part of the wall.
 
 The palace belongs to the Szarr patriar family of Baldur's Gate; it has been in their possession for at least 354 years prior to the game events.[2] By the start of the game, it has been long owned by the master vampire [Cazador Szarr](../creatures/cazador-szarr.md) and is still home to him, as well as his sired brood and retinue.
 
@@ -43,13 +43,13 @@ Though the palace probably has other entrances available for visitors and attend
 
 The only initial way to get inside Szarr Palace is its ramparts, accessible through the South Tower: the northern end of the Lower City Central Wall butts into it. The tower has two levels; its ground floor contains little of remark.
 
-The first floor of the tower is secured by guards [Jaryd](https://bg3.wiki/wiki/Jaryd), [Reklan](https://bg3.wiki/wiki/Reklan), and [Merony](https://bg3.wiki/wiki/Merony), all [charmed](https://bg3.wiki/wiki/Charm_Person), accompanied by several [Giant Rats](https://bg3.wiki/wiki/Giant_Rat). The party can choose to fight their way through or to convince the guards to let them pass, using various ability checks (the latter being much easier if [Astarion](../creatures/astarion.md) is present - see the Companion interactions section below). If convinced, the guards give the party a [key](https://bg3.wiki/wiki/Key_to_Ramparts_Door) to the palace ramparts. Alternatively, the party can try and remove their enchantments via spells like [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) or [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration); success causes the guards to run away.
+The first floor of the tower is secured by guards [Jaryd](https://bg3.wiki/wiki/Jaryd), [Reklan](https://bg3.wiki/wiki/Reklan), and [Merony](https://bg3.wiki/wiki/Merony), all [charmed](../spells/level-1/charm-person.md), accompanied by several [Giant Rats](https://bg3.wiki/wiki/Giant_Rat). The party can choose to fight their way through or to convince the guards to let them pass, using various ability checks (the latter being much easier if [Astarion](../creatures/astarion.md) is present - see the Companion interactions section below). If convinced, the guards give the party a [key](https://bg3.wiki/wiki/Key_to_Ramparts_Door) to the palace ramparts. Alternatively, the party can try and remove their enchantments via spells like [Calm Emotions](../spells/level-2/calm-emotions.md) or [Greater Restoration](../spells/level-5/greater-restoration.md); success causes the guards to run away.
 
 If spoken with, several [Giant Rats](https://bg3.wiki/wiki/Giant_Rat) in this room warn the party that many others have entered, but were later found dead from the *"large hairy fangy ones"*.
 
-A stairway from the first floor leads up to the top of the tower. An unlocked wooden chest there contains 1 to 3 [Potions of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing) and a [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing).
+A stairway from the first floor leads up to the top of the tower. An unlocked wooden chest there contains 1 to 3 [Potions of Superior Healing](../items/consumables/potion-of-superior-healing.md) and a [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md).
 
-The guard post can also be bypassed, as the top of the South Tower has a convenient breach in its crenellation right above the entrance door. Spells such as [Misty Step](https://bg3.wiki/wiki/Misty_Step), [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) or [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) can be helpful here, but this way may also require use of the Tactical Camera view to target the destination point. The ramparts' side can also be reached by jumping from the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) roof, if the character in question has enough Strength, or uses a [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting) or other means of extended [jumping](../features/actions/jump.md).
+The guard post can also be bypassed, as the top of the South Tower has a convenient breach in its crenellation right above the entrance door. Spells such as [Misty Step](../spells/level-2/misty-step.md), [Dimension Door](../spells/level-4/dimension-door.md) or [Grant Flight](../spells/level-3/grant-flight.md) can be helpful here, but this way may also require use of the Tactical Camera view to target the destination point. The ramparts' side can also be reached by jumping from the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) roof, if the character in question has enough Strength, or uses a [Potion of Glorious Vaulting](../items/consumables/potion-of-glorious-vaulting.md) or other means of extended [jumping](../features/actions/jump.md).
 
 From the top of the South Tower, the party can enter the Upper Tower of the palace. Inside is a locked [Traveller's Chest](../items/other/travellers-chest.md) with gold and random [very rare](https://bg3.wiki/wiki/Very_rare) scroll inside; it requires either DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to lockpick or the [Central Wall Chest Key](https://bg3.wiki/wiki/Central_Wall_Chest_Key) carried by Reklan. On a table, near the [Szarr Palace Servant Etiquette](https://bg3.wiki/wiki/Szarr_Palace_Servant_Etiquette) scroll, is a [Key](https://bg3.wiki/wiki/Key_(Upper_Tower)) which does not unlock anything.
 
@@ -65,13 +65,13 @@ Behind the curtains directly across from the entrance is an [arcane locked](http
 
 If Astarion is present, he mentions he has never seen the door locked, and also that he has seen other similar writings in the palace. He also relates that he and the other spawn were strictly forbidden from learning this language.
 
-To enter, the party must obtain both the [Kozakuran Dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary) and the [Szarr Family Ring](https://bg3.wiki/wiki/Szarr_Family_Ring) elsewhere in the palace.
+To enter, the party must obtain both the [Kozakuran Dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary) and the [Szarr Family Ring](../equipment/rings/szarr-family-ring.md) elsewhere in the palace.
 
 #### Chamberlain's Suite
 
 Past the curtain to the east is a small antechamber with the corridor farther eastwards and the stairs down southwards, leading to the lower floor. On a small table here is a bust which can be interacted with. Examining it prompts a narration comment, calling it a portrait of "Mordoc SeLanmere".[4]
 
-Eastwards, at X: -1267 Y: 987 is the Chamberlain's suite, consisting of a locked bedroom and an office, right-angled to each other. If the party have no clues on how to open the ballroom door, a [note](https://bg3.wiki/wiki/The_Ballroom_Door) lies on the office desk which fills in any gaps on how to do so. Inside the office desk is a [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir); if consumed the imbiber receives the [Feign Death](https://bg3.wiki/wiki/Feign_Death) effect. An [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe) lies on the coach nearby.
+Eastwards, at X: -1267 Y: 987 is the Chamberlain's suite, consisting of a locked bedroom and an office, right-angled to each other. If the party have no clues on how to open the ballroom door, a [note](https://bg3.wiki/wiki/The_Ballroom_Door) lies on the office desk which fills in any gaps on how to do so. Inside the office desk is a [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir); if consumed the imbiber receives the [Feign Death](../spells/level-3/feign-death.md) effect. An [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe) lies on the coach nearby.
 
 In the corner between the two rooms is a secret cubby, which can be accessed through illusory walls (X: -1244 Y: 991 in the office) situated both in the bedroom and office. Accessing the private room from the cubby requires a jump, as the way is partly blocked with a wicker chest. In the cubby is the corpse of a werewolf named [Lurianna Sauvage](https://bg3.wiki/wiki/Lurianna_Sauvage), which can be looted for the [Chamberlain's Private Room Key](https://bg3.wiki/wiki/Chamberlain's_Private_Room_Key). Two unlocked heavy chests here contain gold, a random [very rare](https://bg3.wiki/wiki/Very_rare) spell scroll, and a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md).
 
@@ -81,29 +81,29 @@ In the private room is a coffin leaned against the wall, with the corpse of [Ant
 
 The lower floor of the Palace is called the "vampire spawn level". It consists of several rooms dedicated for the dwelling of Cazador's brood. The level consists of the salon, the dormitories, and a concealed room called "the Kennel".
 
-The salon is the first room along the corridor, after descending the stairs. When the party approach, [Necrotic](https://bg3.wiki/wiki/Necrotic) emanations from under the door are visible; a passive DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) helps discern their nature and prompt a comment from party members.
+The salon is the first room along the corridor, after descending the stairs. When the party approach, [Necrotic](../core-rules/damage-types/necrotic.md) emanations from under the door are visible; a passive DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) helps discern their nature and prompt a comment from party members.
 
-If the party choose to enter the room, turn-based mode automatically begins. In the middle of the room lies the cursed corpse of the young girl [Victoria](https://bg3.wiki/wiki/Victoria). The Sapping Curse it emanates afflicts party members with [Vitality Drain](https://bg3.wiki/wiki/Vitality_Drain), causing 4d6+4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn and halving movement speed. It can be stopped by casting [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) on Victoria's body. The [note](https://bg3.wiki/wiki/Victoria's_Note) looted from her hints on the aforementioned [dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary). The dictionary itself is hidden in the mahogany wardrobe at X: -1291 Y: 957.[5]
+If the party choose to enter the room, turn-based mode automatically begins. In the middle of the room lies the cursed corpse of the young girl [Victoria](https://bg3.wiki/wiki/Victoria). The Sapping Curse it emanates afflicts party members with [Vitality Drain](https://bg3.wiki/wiki/Vitality_Drain), causing 4d6+4 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn and halving movement speed. It can be stopped by casting [Remove Curse](../spells/level-3/remove-curse.md) on Victoria's body. The [note](https://bg3.wiki/wiki/Victoria's_Note) looted from her hints on the aforementioned [dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary). The dictionary itself is hidden in the mahogany wardrobe at X: -1291 Y: 957.[5]
 
 In the rosewood desk here lies the diary of another Cazador's spawn, [Dalyria](https://bg3.wiki/wiki/Dalyria), which sheds light on who the dead girl is and the possible nature of the curse.[6]
 
 Moving or picking up Victoria's body makes those servants who notice it temporarily hostile. Unlike similar situations with other characters (for example, city guards), there is no option for the party to talk themselves out.
 
-A locked opulent chest in this room (requires DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) holds the [Helmet of Grit](https://bg3.wiki/wiki/Helmet_of_Grit).
+A locked opulent chest in this room (requires DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) holds the [Helmet of Grit](../equipment/headwear/helmet-of-grit.md).
 
 To the north of the salon is the dormitory wing. Two wooden chests between bunk beds in the common dormitory contain gold and another spawn's [diary](https://bg3.wiki/wiki/Violet's_Diary). The "Favoured spawn" bedroom is furbished more comfortably. The opulent chest in it contains a precious gem, gold, and the [diary](https://bg3.wiki/wiki/Leon's_Diary) of Victoria's father [Leon Onufrio](https://bg3.wiki/wiki/Leon), who wanted to use the services of [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) to ensure the safety of his daughter. Unfortunately, his plan never came to fruition.
 
 At X: -1293 Y: 986 is a hidden door to the Kennel. It requires a passive DC 10 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md) to find. If this check fails, the room can still be accessed by lighting the brazier immediately north of the room at X: -1293 Y: 989. If Astarion is present, he finds it without a check, and comments on it.
 
-Inside is the skeleton [Godey](https://bg3.wiki/wiki/Godey), initially [Invisible](https://bg3.wiki/wiki/Invisible); he can be found with a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). If the check is failed, Godey reveals himself upon coming close to him or interacting with any object in the room, and initiates a conversation. The layout of the dialogue depends on whether Astarion is present. If he is, the party can either convince Godey to give them the [Szarr Family Ring](https://bg3.wiki/wiki/Szarr_Family_Ring), or fight him and loot it afterwards. If Astarion is not present, Godey attacks after a few words, while the door to the Kennel closes and locks automatically. It can be later opened with the [Key to the Kennel](https://bg3.wiki/wiki/Key_to_the_Kennel) looted from Godey (or with DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)). Alternatively, the signet ring can be pickpocketed from Godey if he is successfully spotted.
+Inside is the skeleton [Godey](https://bg3.wiki/wiki/Godey), initially [Invisible](../conditions/invisible.md); he can be found with a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). If the check is failed, Godey reveals himself upon coming close to him or interacting with any object in the room, and initiates a conversation. The layout of the dialogue depends on whether Astarion is present. If he is, the party can either convince Godey to give them the [Szarr Family Ring](../equipment/rings/szarr-family-ring.md), or fight him and loot it afterwards. If Astarion is not present, Godey attacks after a few words, while the door to the Kennel closes and locks automatically. It can be later opened with the [Key to the Kennel](https://bg3.wiki/wiki/Key_to_the_Kennel) looted from Godey (or with DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)). Alternatively, the signet ring can be pickpocketed from Godey if he is successfully spotted.
 
 The wooden chest in the Kennel contains random minor loot.
 
 ### Ballroom
 
-After obtaining the signet ring and reading the Kozakuran dictionary, the party can unlock the *Sinister Door* and enter the ballroom, which is guarded by three werewolves: [Gheris Hhune](https://bg3.wiki/wiki/Gheris_Hhune), [Blaise Hhune](https://bg3.wiki/wiki/Blaise_Hhune) and [Duver Rillyn](https://bg3.wiki/wiki/Duver_Rillyn), as well as small army of [wolves](https://bg3.wiki/wiki/Wolf), [bats](https://bg3.wiki/wiki/Bat_(creature)), and [giant rats](https://bg3.wiki/wiki/Giant_Rat).
+After obtaining the signet ring and reading the Kozakuran dictionary, the party can unlock the *Sinister Door* and enter the ballroom, which is guarded by three werewolves: [Gheris Hhune](https://bg3.wiki/wiki/Gheris_Hhune), [Blaise Hhune](https://bg3.wiki/wiki/Blaise_Hhune) and [Duver Rillyn](https://bg3.wiki/wiki/Duver_Rillyn), as well as small army of [wolves](../races/wolf.md), [bats](https://bg3.wiki/wiki/Bat_(creature)), and [giant rats](https://bg3.wiki/wiki/Giant_Rat).
 
-The ballroom features the traces of a massacre – pools of blood and broken or turned over furniture. Several corpses named "Party Guest" are strewn about, one of which can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The ballroom features the traces of a massacre – pools of blood and broken or turned over furniture. Several corpses named "Party Guest" are strewn about, one of which can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 When the party enter the ballroom, one of werewolves starts a dialogue. Regardless of options the party choose, they cannot be reasoned with, are always hostile and ultimately start a fight. If any of palace servants come close to the ballroom after the battle starts, they join in against the party.
 
@@ -128,7 +128,7 @@ This secret area is accessed through the dining room in the northwestern corner 
 
 After descending[7] the party find themselves into a room with locked door, which opens after placing items on the two pressure plates.[8]
 
-The following rooms have four more pressure plates tied to the two [vents](https://bg3.wiki/wiki/Vent) with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes) and two [Gargoyle Heads](https://bg3.wiki/wiki/Gargoyle_Head) which hurl [Fire Bolts](https://bg3.wiki/wiki/Fire_Bolt). The trap triggers in various combinations if any two pressure plates are activated, which may possibly turn the room into a fuel-air explosion area. Each element of the trap (either vent or gargoyle head) can be disarmed with a DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md).
+The following rooms have four more pressure plates tied to the two [vents](https://bg3.wiki/wiki/Vent) with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes) and two [Gargoyle Heads](https://bg3.wiki/wiki/Gargoyle_Head) which hurl [Fire Bolts](../spells/level-0/fire-bolt.md). The trap triggers in various combinations if any two pressure plates are activated, which may possibly turn the room into a fuel-air explosion area. Each element of the trap (either vent or gargoyle head) can be disarmed with a DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md).
 
 Once all four pressure plates are pressed, the trap deactivates, and the door to the south opens, while the door behind the party closes. To get out of this area, any single crate must be removed from the pressure plates (this reactivates the trap if not previously disarmed). However, any of the two doors can be lockpicked with the DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md).
 
@@ -203,8 +203,8 @@ Also, the Kennel is the location where Astarion finds himself if he was downed a
 ## Loot
 
 - [Counting House Safe nº1 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA1_Key)
-- [Helmet of Grit](https://bg3.wiki/wiki/Helmet_of_Grit)
-- Many mahogany wardrobes in various rooms of the palace contain random sets of [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing) from Rich to Aristocrat grade, which can be looted without any consequences.
+- [Helmet of Grit](../equipment/headwear/helmet-of-grit.md)
+- Many mahogany wardrobes in various rooms of the palace contain random sets of [Camp Clothing](../equipment/other/camp-clothing.md) from Rich to Aristocrat grade, which can be looted without any consequences.
 
 ## Related literature
 
@@ -246,7 +246,7 @@ Also, the Kennel is the location where Astarion finds himself if he was downed a
 3. ↑ Kozakura is an archipelago in the far eastern part of the Forgotten Realms, with history, nature and culture partly mirroring Japanese. Cazador Szarr's facial features may be a reference to appearance characteristics not uncommon to many peoples of the Far East.
 4. ↑ Mordoc SeLanmere was the main antagonist in *Dark Alliance 2*, the vampire lord also known as "The Pale Knight". See also [Mordoc SeLanmere](https://forgottenrealms.fandom.com/wiki/Mordoc_SeLanmere) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page).
 5. ↑ Upon reading the dictionary the interacting party member utters a comment. This comment differs depending on whether the signet ring has already been obtained, and also on whether any party member succeeded the History check when first interacting with the ballroom door.
-6. ↑ Prior to Patch 5 it was possible to cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on Victoria's body, revealing it was Dalyria who killed her. However, some other lines of her postmortem dialogue contradicted with her synopsis, so this possibility was later removed. In the current game version, Victoria's corpse "has nothing to say"; the now obsolete Speak with Dead lines are available on her page.
+6. ↑ Prior to Patch 5 it was possible to cast [Speak with Dead](../spells/level-3/speak-with-dead.md) on Victoria's body, revealing it was Dalyria who killed her. However, some other lines of her postmortem dialogue contradicted with her synopsis, so this possibility was later removed. In the current game version, Victoria's corpse "has nothing to say"; the now obsolete Speak with Dead lines are available on her page.
 7. ↑ Despite having a level decoration similar to Cazador's Dungeon, this area has a separate map and is not connected to the main dungeon.
 8. ↑ Prior to Patch 5, the secret area used to have a puzzle with levers and was impossible to solve. This was changed later by removing the levers and implementing a series of pressure plates. The patch notes to Patch 5 contain a line which likely refer to this: *"Fixed the puzzle in Cazador's Palace."*
 9. ↑ The elevator is also seen on the Lower floor map, but cannot be reached from there.

@@ -17,7 +17,7 @@ wiki_categories:
 
 # Campsite
 
-The **Campsite** is a [region](https://bg3.wiki/wiki/Region) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3). It is a special location the party discovers when their first [Long Rest](https://bg3.wiki/wiki/Long_Rest) is initiated, and can subsequently be travelled to via the right menu, long resting or fast travel.
+The **Campsite** is a [region](https://bg3.wiki/wiki/Region) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is a special location the party discovers when their first [Long Rest](../core-rules/resting.md) is initiated, and can subsequently be travelled to via the right menu, long resting or fast travel.
 
 > “ Ah, fine. I'll be here eating dirt or whatever. „
 
@@ -25,7 +25,7 @@ The **Campsite** is a [region](https://bg3.wiki/wiki/Region) in [Baldur's Gate 3
 
 ## Overview
 
-The campsite provides a location which serves several purposes. Among them: swapping or speaking to party members, storing or retrieving items from the [Traveller's Chest](../items/other/travellers-chest.md), changing classes or reviving fallen [Companions](../characters/companions.md) via [Withers](../creatures/withers.md), and taking a [Long Rest](https://bg3.wiki/wiki/Long_Rest). Through interacting with the Magic Mirror, Custom, Dark Urge, and Hireling characters (not [Origins](https://bg3.wiki/wiki/Origin)) can change their appearance. In [Multiplayer](https://bg3.wiki/wiki/Multiplayer), Withers' Wardrobe of Wayward Friends spawns near him when player characters are dismissed.
+The campsite provides a location which serves several purposes. Among them: swapping or speaking to party members, storing or retrieving items from the [Traveller's Chest](../items/other/travellers-chest.md), changing classes or reviving fallen [Companions](../characters/companions.md) via [Withers](../creatures/withers.md), and taking a [Long Rest](../core-rules/resting.md). Through interacting with the Magic Mirror, Custom, Dark Urge, and Hireling characters (not [Origins](../character-creation/origins.md)) can change their appearance. In [Multiplayer](https://bg3.wiki/wiki/Multiplayer), Withers' Wardrobe of Wayward Friends spawns near him when player characters are dismissed.
 
 When travelling to camp, all attached party members travel also move there provided they are close enough to the traveller.
 
@@ -37,7 +37,7 @@ The campsite does not contain any waypoints, but can be fast-travelled to from a
 
 > Main article: [Camp Events](../world/camp-events.md)
 
-During *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*, many story-related events happen at the campsite. These are almost always triggered upon starting a partial or long rest, though some of them automatically happen upon activating specific triggers. In some cases, several events can be queued if all of their requirements are met. If multiple camp events are queued, they play in order of priority. [Partial Rests](https://bg3.wiki/wiki/Partial_Rest) trigger camp events without expending resources; a useful mechanic in areas with densely packed story events that might otherwise be missed.
+During *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*, many story-related events happen at the campsite. These are almost always triggered upon starting a partial or long rest, though some of them automatically happen upon activating specific triggers. In some cases, several events can be queued if all of their requirements are met. If multiple camp events are queued, they play in order of priority. [Partial Rests](../core-rules/resting.md) trigger camp events without expending resources; a useful mechanic in areas with densely packed story events that might otherwise be missed.
 
 Most story-related events which occur at the campsite are largely cinematic, there are a few events which allow party members to wander the camp like normal and interact with different characters:
 
@@ -49,7 +49,7 @@ Most story-related events which occur at the campsite are largely cinematic, the
 
 > Main article: [Magic Mirror](../world/magic-mirror.md)
 
-The Magic Mirror can be interacted with to change the appearance of a [custom](../character-creation/origins.md) player character or a [hireling](https://bg3.wiki/wiki/Hirelings), but *not* an [origin character](../character-creation/origins.md). Interacting with the Magic Mirror brings up the "customize your appearance" section of the character creation interface.
+The Magic Mirror can be interacted with to change the appearance of a [custom](../character-creation/origins.md) player character or a [hireling](../core-rules/hirelings.md), but *not* an [origin character](../character-creation/origins.md). Interacting with the Magic Mirror brings up the "customize your appearance" section of the character creation interface.
 
 ## Camp Chest
 
@@ -65,9 +65,9 @@ Items and [containers](../items/other/containers.md) can be placed on the ground
 
 Certain story events can render previous camps permanently inaccessible, which carries the risk of losing items not placed in, or collected by, the camp chest. These include:
 
-- Destroying [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek) – Optional, locks out access to the Crèche campsite
+- Destroying [Crèche Y'llek](creche-yllek.md) – Optional, locks out access to the Crèche campsite
 - Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) – Locks out access to all [Act One](../unsorted/act-one.md) campsites
-- Leaving [Act Two](https://bg3.wiki/wiki/Act_Two) – Locks out access to all Act Two campsites
+- Leaving [Act Two](../quests/acts/act-two.md) – Locks out access to all Act Two campsites
 - Leaving the Wyrm's Lookout campsite – Locks out access to it
 - Setting sail for the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) – Locks out access to all campsites and, consequently, the Traveller's Chest
 
@@ -77,41 +77,41 @@ The appearance of the campsite (tents, furniture, characters, etc.) changes as t
 
 ### Time of day
 
-The daytime version of camp is accessed whenever a party member chooses to go there and is accomplished through fast travel. Active party members also move here once a long rest is started. It is also possible to invite companions to join the party from here. The nighttime version of camp serves as the sole location for long resting. It is also a key location to progress [Origin](https://bg3.wiki/wiki/Origin) and companion stories through camp cut-scenes and their conversations. Party composition can be changed in either.
+The daytime version of camp is accessed whenever a party member chooses to go there and is accomplished through fast travel. Active party members also move here once a long rest is started. It is also possible to invite companions to join the party from here. The nighttime version of camp serves as the sole location for long resting. It is also a key location to progress [Origin](../character-creation/origins.md) and companion stories through camp cut-scenes and their conversations. Party composition can be changed in either.
 
 ### Act One
 
 #### Wilderness
 
 - **Wilderness Campsite:** `WLDMAIN` – The primary campsite for the [Wilderness](https://bg3.wiki/wiki/Wilderness) region and its outdoor locations
-- **Basement Campsite:** `WLDBAS` – The campsite for basements in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) and the [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road_Toll_House)
-- **Granite Cave Campsite:** `WLDCAVGRN` – The campsite for the [Ancient Abode](overgrown-tunnel.md), [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths), [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary's_Cellar) Antechamber, and [Risen Road Cave](https://bg3.wiki/wiki/The_Risen_Road#Cave)
-- **Sandstone Cave Campsite:** `WLDCAVSND` – The campsite for the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement), [Owlbear Cave](https://bg3.wiki/wiki/Owlbear_Cave), and interior areas of the [Emerald Grove](emerald-grove.md)
-- **Overgrown Chapel Campsite:** `WLDDUNABB` – The campsite for the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and interior areas of the [Overgrown Ruins](overgrown-ruins.md)
+- **Basement Campsite:** `WLDBAS` – The campsite for basements in the [Blighted Village](../meta/blighted-village.md) and the [Risen Road Toll House](the-risen-road.md)
+- **Granite Cave Campsite:** `WLDCAVGRN` – The campsite for the [Ancient Abode](overgrown-tunnel.md), [Whispering Depths](whispering-depths.md), [Apothecary's Cellar](apothecarys-cellar.md) Antechamber, and [Risen Road Cave](the-risen-road.md)
+- **Sandstone Cave Campsite:** `WLDCAVSND` – The campsite for the [Zhentarim Basement](zhentarim-basement.md), [Owlbear Cave](owlbear-nest.md), and interior areas of the [Emerald Grove](emerald-grove.md)
+- **Overgrown Chapel Campsite:** `WLDDUNABB` – The campsite for the [Shattered Sanctum](shattered-sanctum.md) and interior areas of the [Overgrown Ruins](overgrown-ruins.md)
 
 #### Underdark
 
-- **Underdark Campsite:** `WLDUND` – The primary campsite for the [Underdark](https://bg3.wiki/wiki/Underdark) region
-- **Grymforge Campsite:** `WLDDUNSHA` – The campsite for [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- **Underdark Campsite:** `WLDUND` – The primary campsite for the [Underdark](underdark.md) region
+- **Grymforge Campsite:** `WLDDUNSHA` – The campsite for [Grymforge](grymforge.md)
 
 #### Rosymorn Monastery
 
 - **Rosymorn Monastery Trail Campsite:** `CREMAIN` – The primary campsite for the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) region
-- **Crèche Y'llek Campsite:** `CREINSIDE` – The campsite for interior areas of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek)[*verify*]
+- **Crèche Y'llek Campsite:** `CREINSIDE` – The campsite for interior areas of [Crèche Y'llek](creche-yllek.md)[*verify*]
 
 ### Act Two
 
-- **Shadow-Cursed Lands Campsite:** `SCLMAIN` – The primary campsite for the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) region and its outdoor locations
-- **Gauntlet of Shar Campsite:** `SHARTEMPLE` – The campsite for the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
-- **Last Light Inn Campsite:** `HAVEN` – The campsite for [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-- **Moonrise Towers Campsite:** `MOONRISE` – The campsite for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- **Shadow-Cursed Lands Campsite:** `SCLMAIN` – The primary campsite for the [Shadow-Cursed Lands](shadow-cursed-lands.md) region and its outdoor locations
+- **Gauntlet of Shar Campsite:** `SHARTEMPLE` – The campsite for the [Gauntlet of Shar](gauntlet-of-shar.md)
+- **Last Light Inn Campsite:** `HAVEN` – The campsite for [Last Light Inn](last-light-inn.md)
+- **Moonrise Towers Campsite:** `MOONRISE` – The campsite for [Moonrise Towers](moonrise-towers.md)
 
 ### Act Three
 
-- **Wyrm's Lookout Campsite:** `INTMAIN` – A campsite visited only once[1] as an intermezzo between leaving [Act Two](https://bg3.wiki/wiki/Act_Two) and reaching [Rivington](https://bg3.wiki/wiki/Rivington)
-- **Rivington Campsite:** `FARM` – The sole campsite for [Rivington](https://bg3.wiki/wiki/Rivington), [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm's_Crossing), and [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress)
-- **Baldur's Gate Alley Campsite:** `SLUMS` – The primary campsite for the [Lower City](https://bg3.wiki/wiki/Lower_City)
-- **Elfsong Tavern Campsite:** `ELFSONG` – An optional[2] campsite that replaces the Baldur's Gate Alley Campsite as the primary campsite for the [Lower City](https://bg3.wiki/wiki/Lower_City), obtained by paying or convincing [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth) in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+- **Wyrm's Lookout Campsite:** `INTMAIN` – A campsite visited only once[1] as an intermezzo between leaving [Act Two](../quests/acts/act-two.md) and reaching [Rivington](rivington.md)
+- **Rivington Campsite:** `FARM` – The sole campsite for [Rivington](rivington.md), [Wyrm's Crossing](wyrms-crossing.md), and [Wyrm's Rock Fortress](wyrms-rock-fortress.md)
+- **Baldur's Gate Alley Campsite:** `SLUMS` – The primary campsite for the [Lower City](lower-city.md)
+- **Elfsong Tavern Campsite:** `ELFSONG` – An optional[2] campsite that replaces the Baldur's Gate Alley Campsite as the primary campsite for the [Lower City](lower-city.md), obtained by paying or convincing [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth) in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Related quests
 
@@ -132,35 +132,35 @@ The presence of any of the following characters is dependent upon story choices 
 
 - [Astarion](../creatures/astarion.md)
 - [Gale](https://bg3.wiki/wiki/Gale)
-- [Halsin](https://bg3.wiki/wiki/Halsin)
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Halsin](../creatures/halsin.md)
+- [Jaheira](../creatures/jaheira.md)
 - [Karlach](../creatures/karlach.md)
-- [Lae'zel](https://bg3.wiki/wiki/Lae'zel)
-- [Minsc](https://bg3.wiki/wiki/Minsc)
-- [Minthara](https://bg3.wiki/wiki/Minthara)
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
-- [Wyll](https://bg3.wiki/wiki/Wyll)
+- [Lae'zel](../creatures/laezel.md)
+- [Minsc](../creatures/minsc.md)
+- [Minthara](../creatures/minthara.md)
+- [Shadowheart](../creatures/shadowheart.md)
+- [Wyll](../creatures/wyll.md)
 
 ### Other characters
 
 > Main article: [Camp followers](../characters/camp-followers.md)
 
-- [Arabella](https://bg3.wiki/wiki/Arabella)
+- [Arabella](../creatures/arabella.md)
 - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
 - [Dame Aylin](../creatures/aylin.md)
 - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
 - [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
 - [Grub](https://bg3.wiki/wiki/Grub)
-- [Isobel](https://bg3.wiki/wiki/Isobel)
-- [Mizora](https://bg3.wiki/wiki/Mizora)
-- [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight)
+- [Isobel](../creatures/isobel.md)
+- [Mizora](../creatures/mizora.md)
+- [Oathbreaker Knight](../creatures/oathbreaker-knight.md)
 - [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub)
-- [Scratch](https://bg3.wiki/wiki/Scratch)
+- [Scratch](../creatures/scratch.md)
 - [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel)
 - [Tara](https://bg3.wiki/wiki/Tara)
 - [Thaniel](https://bg3.wiki/wiki/Thaniel)
-- [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
-- [Volothamp Geddarm](https://bg3.wiki/wiki/Volo)
+- [Ulder Ravengard](../creatures/ulder-ravengard.md)
+- [Volothamp Geddarm](../creatures/volo.md)
 - [Withers](../creatures/withers.md)
 - [Yenna](https://bg3.wiki/wiki/Yenna)
 
@@ -170,7 +170,7 @@ The presence of any of the following characters is dependent upon story choices 
 - Three of the campsites include specific locations where a fully orchestrated and vocalized version of *[I Want To Live](https://www.youtube.com/watch?v=-5oVZjtm4YY)* plays:
   - A rock above [Astarion's](../creatures/astarion.md) tent in the [Wilderness](https://bg3.wiki/wiki/Wilderness) camp at X: -643 Y: -199
   - A cliff overlooking a canyon from the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) camp at X: -389 Y: -1031
-  - A vista overlooking [Wyrm's Rock](https://bg3.wiki/wiki/Wyrm's_Rock) from the Wyrm's Lookout camp at X: 363 Y: 51
+  - A vista overlooking [Wyrm's Rock](wyrms-rock-fortress.md) from the Wyrm's Lookout camp at X: 363 Y: 51
 
 ## Notes and references
 

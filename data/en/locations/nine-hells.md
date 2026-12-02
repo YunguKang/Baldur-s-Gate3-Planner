@@ -19,7 +19,7 @@ The Nine Hells are locked into a never-ending [Blood War](https://forgottenrealm
 
 ## Layers of Hell
 
-1. [Avernus](https://bg3.wiki/wiki/Avernus), ruled by Archduchess [Zariel](https://bg3.wiki/wiki/Zariel)
+1. [Avernus](https://bg3.wiki/wiki/Avernus), ruled by Archduchess [Zariel](../creatures/zariel.md)
 2. [Dis](https://forgottenrealms.fandom.com/wiki/Dis), ruled by Archduke [Dispater](https://forgottenrealms.fandom.com/wiki/Dispater)
 3. [Minauros](https://forgottenrealms.fandom.com/wiki/Minauros), ruled by Archduke [Mammon](https://forgottenrealms.fandom.com/wiki/Mammon)[1]
 4. [Phlegethos](https://forgottenrealms.fandom.com/wiki/Phlegethos), ruled by Archduchess [Fierna](https://forgottenrealms.fandom.com/wiki/Fierna) and her father, Archduke [Belial](https://forgottenrealms.fandom.com/wiki/Belial)
@@ -38,5 +38,5 @@ The Nine Hells are locked into a never-ending [Blood War](https://forgottenrealm
 
 ## Notes and references
 
-1. ↑ [Helsik](https://bg3.wiki/wiki/Helsik) is a warlock pacted to Mammon.
+1. ↑ [Helsik](../creatures/helsik.md) is a warlock pacted to Mammon.
 2. ↑ From whose bloodline [Asmodeus Tieflings](../races/tiefling.md) descend.

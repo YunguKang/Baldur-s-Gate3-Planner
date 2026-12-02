@@ -14,15 +14,15 @@ wiki_categories:
 
 # The Singing Lute
 
-| [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) | [Lower City](https://bg3.wiki/wiki/Lower_City) |
+| [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) | [Lower City](lower-city.md) |
 |---|---|---|---|---|
-|  |  | [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) |  |  |
+|  |  | [The Blushing Mermaid](the-blushing-mermaid.md) |  |  |
 |  |  | ↑ |  |  |
 | [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) | ← | **Singing Lute** | → | [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile) |
 |  |  | ↓ |  |  |
-|  |  | [The Counting House](https://bg3.wiki/wiki/The_Counting_House) |  |  |
+|  |  | [The Counting House](the-counting-house.md) |  |  |
 
-The **Singing Lute** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+The **Singing Lute** is a [Location](https://bg3.wiki/wiki/Location) within the [Lower City](lower-city.md) in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ LIVE MUSIC at The Singing Lute. They sing for their supper while you eat yours! „
 
@@ -30,7 +30,7 @@ The **Singing Lute** is a [Location](https://bg3.wiki/wiki/Location) within the 
 
 ## Overview
 
-**The Singing Lute** is a small restaurant in the Steeps district of Baldur's Gate. Unlike bustling and boisterous [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) tavern across the street, this eatery seems to be somewhat of a romantic spot. Despite the modest size of the establishment, its cuisine is considered exquisite by some patrons.[1]
+**The Singing Lute** is a small restaurant in the Steeps district of Baldur's Gate. Unlike bustling and boisterous [Blushing Mermaid](the-blushing-mermaid.md) tavern across the street, this eatery seems to be somewhat of a romantic spot. Despite the modest size of the establishment, its cuisine is considered exquisite by some patrons.[1]
 
 The building has three stories, with several tables placed around, where the patrons can look upon the [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks) and the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar).
 
@@ -38,15 +38,15 @@ The entrance to the taproom is from the Stormshore street, at X: -133 Y: -137.
 
 ## Restaurant layout
 
-From the entrance, the first floor of the restaurant is available. Inside, the owner [Tender Henk](https://bg3.wiki/wiki/Henk) can be found. He sells [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) (only beverages - many sorts of wine, and beer and water as well). If he is killed, [Tender Honk](https://bg3.wiki/wiki/Honk) takes his place, but he does not act as a trader.
+From the entrance, the first floor of the restaurant is available. Inside, the owner [Tender Henk](https://bg3.wiki/wiki/Henk) can be found. He sells [Camp Supplies](../items/consumables/camp-supplies.md) (only beverages - many sorts of wine, and beer and water as well). If he is killed, [Tender Honk](https://bg3.wiki/wiki/Honk) takes his place, but he does not act as a trader.
 
-The ground floor with the separate red-outlined entrance from the harbour side is the restaurant's kitchen, where more [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) can be looted. The upper floor is Henk's dwelling, or *"HENKHOUSE"*, as the platter at the door says. Books and documents found in there, as well as in the mailbox, point out Henk's creativity and love for music.
+The ground floor with the separate red-outlined entrance from the harbour side is the restaurant's kitchen, where more [Camp Supplies](../items/consumables/camp-supplies.md) can be looted. The upper floor is Henk's dwelling, or *"HENKHOUSE"*, as the platter at the door says. Books and documents found in there, as well as in the mailbox, point out Henk's creativity and love for music.
 
 ## Involvement
 
 Under the first floor balcony [Manip Leythim](https://bg3.wiki/wiki/Leythim) can be found. He prepares himself to take a beating from some thugs whom the father of his secret fiancee, a daughter to a patriar [Hhune](https://bg3.wiki/wiki/Hhune) family, allegedly has set on his track. Thus, he asks the party to give him a health potion (any grade would do, but Leythim takes the least one possible). Sharing a potion to him can earn a small amount of approval from some companions.[2]
 
-The Singing Lute is also the location where the romantic scene with [Karlach](https://bg3.wiki/wiki/Karlach) available in [Act Three](https://bg3.wiki/wiki/Act_Three) takes place, if the player character is in a partnership with her. Unlike the second floor terrace where the couple's dinner is served, the room where the cutscene continues cannot be found in regular playthrough.
+The Singing Lute is also the location where the romantic scene with [Karlach](../creatures/karlach.md) available in [Act Three](../quests/acts/act-three.md) takes place, if the player character is in a partnership with her. Unlike the second floor terrace where the couple's dinner is served, the room where the cutscene continues cannot be found in regular playthrough.
 
 The location also features several minor NPC vignettes.
 
@@ -70,11 +70,11 @@ The location also features several minor NPC vignettes.
 - [Employment Opportunities](https://bg3.wiki/wiki/Employment_Opportunities)
 - [Lyrical Draft](https://bg3.wiki/wiki/Lyrical_Draft)
 - [More food please!](https://bg3.wiki/wiki/More_food_please!)
-- [Moxy's Mixology Manual](https://bg3.wiki/wiki/Moxy%27s_Mixology_Manual)
-- [Music and Lyrics: 'Bard Dance'](https://bg3.wiki/wiki/Music_and_Lyrics:_%27Bard_Dance%27)
+- [Moxy's Mixology Manual](https://bg3.wiki/wiki/Moxy's_Mixology_Manual)
+- [Music and Lyrics: 'Bard Dance'](https://bg3.wiki/wiki/Music_and_Lyrics:_'Bard_Dance')
 - [READ HENK](https://bg3.wiki/wiki/READ_HENK)
 - [Sheet Music](https://bg3.wiki/wiki/Sheet_Music_(The_Singing_Lute))
-- [The Gate's Pub Crawl Guide](https://bg3.wiki/wiki/The_Gate%27s_Pub_Crawl_Guide)
+- [The Gate's Pub Crawl Guide](https://bg3.wiki/wiki/The_Gate's_Pub_Crawl_Guide)
 
 ## Achievement
 
