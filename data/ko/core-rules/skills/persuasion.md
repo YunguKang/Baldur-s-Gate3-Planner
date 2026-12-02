@@ -53,7 +53,7 @@ wiki_categories:
 
 | 이름 | 보너스 또는<br> 페널티 | 비고 |
 |---|---|---|
-| [드래곤본의 기량 영약: 산성](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)<br> [드래곤본의 기량 영약: 화염](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)<br> [드래곤본의 기량 영약: 냉기](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)<br> [드래곤본의 기량 영약: 번개](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)<br> [드래곤본의 기량 영약: 독](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison) | 이점 | 협박 및 설득 판정 |
+| [드래곤본의 기량 영약: 산성](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)<br> [드래곤본의 기량 영약: 화염](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)<br> [드래곤본의 기량 영약: 서리](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)<br> [드래곤본의 기량 영약: 번개](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)<br> [드래곤본의 기량 영약: 독](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison) | 이점 | 협박 및 설득 판정 |
 | [하플링의 행운 영약](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | 이점 | 모든 능력 판정 |
 | [인간의 다재다능 영약](https://bg3.wiki/wiki/Elixir_of_Human_Versatility) | 숙련 | 모든 기술 |
 | [사절의 목걸이](https://bg3.wiki/wiki/Envoy's_Amulet) | +2 | 아군에게 10턴 동안 ([회합의 목소리](https://bg3.wiki/wiki/Voice_of_the_Circle)를 통해) |

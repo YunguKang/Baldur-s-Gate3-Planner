@@ -62,7 +62,7 @@ wiki_categories:
 | [뼈가시 투구](https://bg3.wiki/wiki/Bonespike_Helmet) | +2 |  |
 | [용사의 사슬](https://bg3.wiki/wiki/Champion's_Chain) | +2 | 아군 하나에게 10턴 동안 ([폭군의 혀](https://bg3.wiki/wiki/Tyrant_Tongue) 사용) |
 | [어둠의 심판관 가면](https://bg3.wiki/wiki/Dark_Justiciar_Mask) | +1 |  |
-| [드래곤본의 기량 영약: 산성](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)<br> [드래곤본의 기량 영약: 화염](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)<br> [드래곤본의 기량 영약: 냉기](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)<br> [드래곤본의 기량 영약: 번개](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)<br> [드래곤본의 기량 영약: 독](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison) | 이점 | 협박/설득 기술 판정 |
+| [드래곤본의 기량 영약: 산성](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)<br> [드래곤본의 기량 영약: 화염](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)<br> [드래곤본의 기량 영약: 서리](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)<br> [드래곤본의 기량 영약: 번개](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)<br> [드래곤본의 기량 영약: 독](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison) | 이점 | 협박/설득 기술 판정 |
 | [하플링의 행운 영약](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | 이점 | 모든 능력 판정 |
 | [인간의 다재다능 영약](https://bg3.wiki/wiki/Elixir_of_Human_Versatility) | 숙련 | 모든 기술 |
 | [변신술사의 은총 반지](https://bg3.wiki/wiki/Shapeshifter's_Boon_Ring) | +1d4 | 변신/변장 중 모든 능력 판정 |

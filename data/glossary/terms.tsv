@@ -75,11 +75,13 @@ Abjuration Savant	방호술 전문가	draft	low	feature
 Abjuration School	방호술 학파	draft	medium	subclass
 Abjuration spells	방호술 주문	draft	medium	rule
 Abjure Enemy	적 배척	draft	low	feature
+Ablaze	불타오름	draft	low	feature
 Absolute	절대자	draft	high	character
 Absolute Confidence Amulet	절대적 확신의 목걸이	draft	low	item
 Absolute Consumption	절대자의 잠식	draft	low	condition
 Absolute Devastation	절대적 파괴	draft	low	feature
 Absolute Power	절대적인 힘	draft	low	action
+Absolute Questioner	절대자 심문관	draft	low	character
 Absolute''s Talisman: Aid	절대자의 부적: 원조	draft	low	spell
 Absolute's Talisman	절대자의 부적	draft	medium	item
 Absolute's Talisman: Aid	절대자의 부적: 원조	draft	low	spell
@@ -332,6 +334,7 @@ Ascendant Bite	승천자의 물기	draft	low	feature
 Ascension	승천	draft	medium	rule
 Ascension Ritual	승천 의식	draft	medium	rule
 Ash	재	draft	low	rule
+Ask	묻기	draft	low	rule
 Asleep	수면	draft	medium	condition
 Asmodeus	아스모데우스	draft	high	character
 Asmodeus Tiefling	아스모데우스 티플링	draft	high	race
@@ -374,6 +377,7 @@ Athlete	운동선수	draft	medium	feature; 재주
 Athlete: Standing Up	운동선수: 일어서기	draft	low	feature
 Athletics	운동	draft	high	skill
 Atrophied	위축	draft	low	condition
+Atrophy	위축	draft	low	rule
 Attached Followers	동행 추종자	draft	low	character
 Attack	공격	draft	high	rule
 attack roll	명중 굴림	draft	high	rule
@@ -476,6 +480,7 @@ Bat (vampire)	박쥐 (뱀파이어)	draft	medium	creature
 Battle Manoeuvres	전투 기법	draft	medium	feature
 Battle Master	전투의 대가	draft	medium	class
 Battleaxes	전투 도끼	draft	medium	item
+Battlemage's Power	전투마법사의 힘	draft	low	feature
 Beacon of Hope	희망의 등불	draft	medium	spell
 Beak Attack	부리 공격	draft	low	feature
 Bear	곰	draft	high	race
@@ -484,6 +489,7 @@ Bear Heart	곰의 심장	draft	medium	feature
 Bear's Endurance	곰의 인내력	draft	medium	spell
 Bearclaw	베어클로	draft	low	character
 beast	야수	draft	high	other; creature type
+Beast companion	야수 동료	draft	medium	feature
 Beast Master	야수 조련사	draft	medium	subclass
 Beast Speech	야수의 말	draft	low	feature
 Beast Tamer	야수 길들이기	draft	low	feature
@@ -536,6 +542,7 @@ Betrayal	배신	draft	low	spell
 Bex	벡스	draft	medium	character
 Bhaal	바알	draft	high	character
 Bhaal Temple	바알 신전	draft	medium	location
+Bhaal's Edict	바알의 칙령	draft	low	feature
 Bhaal's Power Word Kill Ritual	바알의 권능어: 죽음 의식	draft	medium	feature
 Bhaalist	바알 신도	draft	medium	other
 Bhaalspawn	바알스폰	draft	medium	rule
@@ -655,6 +662,7 @@ Bolstering Magic: Level 1 Spell Slot	마법 강화: 1레벨 주문 슬롯	draft	
 Bolstering Magic: Level 2 Spell Slot	마법 강화: 2레벨 주문 슬롯	draft	low	feature
 Bolstering Magic: Level 3 Spell Slot	마법 강화: 3레벨 주문 슬롯	draft	low	feature
 Bolstering Smite	강화의 강타	draft	low	feature
+Bolt	볼트	draft	low	character
 Bolt of Celestial Light	천상의 빛줄기	draft	low	action
 Bolt of Light	빛줄기	draft	low	action
 Bolts of Doom	파멸의 화살	draft	low	spell
@@ -681,6 +689,7 @@ BOOOAL's Benediction	부우알의 은총	draft	low	feature
 BOOOAL's Faithful	부우알의 신도	draft	low	condition
 Boot of the Giants	거인의 장화	draft	low	item
 Boots of Aid and Comfort	원조와 위안의 장화	draft	low	item
+Boots of Apparent Death	가사의 장화	draft	low	item
 Boots of Dimension Door	차원문의 장화	draft	low	spell
 Boots of Elemental Momentum	원소 추진력의 장화	draft	low	item
 Boots of Persistence	끈기의 장화	draft	low	item
@@ -884,6 +893,7 @@ Charm	매혹	draft	high	feature
 Charm Animals and Plants	동식물 매혹	draft	low	feature
 Charm Person	인간형 매혹	draft	medium	spell
 Charmed	매혹	draft	medium	condition
+Charming Latham	매력적인 레이섬	draft	low	character
 Chasm Creeper	협곡 덩굴	draft	low	item
 Chatterteeth	딱딱이빨	draft	low	character
 Cheater's Folly	사기꾼의 어리석음	draft	low	condition
@@ -936,6 +946,7 @@ Circle of the Spores	포자의 회합	draft	high	class
 Circle of the Stars	별의 회합	draft	low	subclass
 Circle Spell	회합 주문	draft	medium	rule
 Circle Spells	회합 주문	draft	medium	feature
+Circlet of Blasting	폭파의 머리띠	draft	low	item
 Circlet of Psionic Revenge	초능력 복수의 머리띠	draft	low	item
 circus	서커스	draft	medium	location
 Circus of the Last Days	최후의 날 서커스	draft	low	location
@@ -1030,6 +1041,7 @@ Companion's Bond	동료의 유대	draft	low	feature
 Compelled Duel	결투 강요	draft	medium	spell
 CON	건강	draft	high	rule
 Concentrated Blast	집중 폭발	draft	low	action
+Concentrating	집중 중	draft	medium	condition
 Concentration	집중	draft	high	rule
 Concentration check	집중 판정	draft	medium	rule
 concentration saving throws	집중 내성 굴림	draft	medium	rule
@@ -1044,6 +1056,7 @@ Confiscated Works	압수된 작품	draft	low	feature
 Confront the Elder Brain	엘더 브레인과 맞서기	draft	low	quest
 Confuse	혼란시키기	draft	low	spell
 Confused	혼란	draft	medium	condition
+Confused Stupor	혼란의 혼미	draft	low	condition
 Confusion	혼란	draft	medium	spell
 Confusion Ray	혼란 광선	draft	low	action
 Conjuration	소환술	draft	medium	other; 마법 학파
@@ -1129,6 +1142,7 @@ Cosmic Omen of Woe: Saving Throw	흉한 우주의 징조: 내성 굴림	draft	me
 Cosmic Omen: Ability Check	우주의 징조: 능력 판정	draft	low	feature
 Cosmic Omens	우주의 징조	draft	low	feature
 Cost	비용	draft	high	rule
+Cost on hit	명중 시 비용	draft	medium	rule
 Counsellor Florrick	플로릭 고문	draft	medium	character
 Countercharm	대항 매혹	draft	low	feature
 Countermeasure	대응책	draft	low	character
@@ -1153,6 +1167,7 @@ Create Spell Slot	주문 슬롯 생성	draft	medium	feature
 Create Undead	언데드 생성	draft	medium	spell
 Create Water	물 생성	draft	medium	spell
 Create Water (variant)	물 생성 (변형)	draft	low	spell
+Creates Area	범위 생성	draft	low	rule
 creature	크리처	draft	medium	rule
 Creature size	크리처 크기	draft	low	rule
 creature type	크리처 유형	draft	medium	rule
@@ -1278,6 +1293,7 @@ Dark One's Blessing	어둠의 존재의 축복	draft	low	feature
 Dark One's Own Luck	어둠의 존재의 행운	draft	medium	feature
 Dark Tendrils	어둠의 촉수	draft	low	feature
 Dark Urge	어둠의 충동	draft	medium	official name of the origin character
+Darkfire Shortbow	암흑불 단궁	draft	low	item
 Darkmaw the Wicked	사악한 다크모	draft	low	character
 Darkness	어둠	draft	high	spell
 Darkness (cloud)	어둠 (구름)	draft	medium	rule
@@ -1406,6 +1422,7 @@ Difficulty Class	난이도	draft	medium	rule; DC
 Dig Deep	깊이 파기	draft	low	feature
 Dilophosaurus	딜로포사우루스	draft	medium	creature
 Diluted Oil of Sharpness	희석된 예리함의 기름	draft	low	item
+dim light	희미한 빛	draft	medium	rule
 Dimension Door	차원문	draft	medium	spell
 Dip	담그기	draft	medium	rule
 Diplomatic Rescue	외교적 구출	draft	low	inspiration
@@ -1525,6 +1542,7 @@ Domain Spells	권역 주문	draft	medium	feature
 Dominate Beast	야수 지배	draft	medium	spell
 Dominate Person	인간형 지배	draft	medium	spell
 Dominated	지배됨	draft	low	condition
+Dominica Arsetz	도미니카 아르세츠	draft	low	character
 Donations Chest	기부함	draft	low	item
 Donations Means 'Free'	기부는 '공짜'라는 뜻	draft	low	feature
 Doom Hammer	파멸의 망치	draft	low	item
@@ -1553,6 +1571,7 @@ Dragon's Hoard	드래곤의 보물	draft	low	inspiration
 Dragonborn	드래곤본	draft	high	race
 Drakethroat Glaive	드레이크스로트 글레이브	draft	low	item
 Drama Sleuth	드라마 탐정	draft	low	inspiration
+Drar	드라르	draft	low	character
 Dread Ambusher	공포의 매복자	draft	low	feature
 Dread Ambusher (Melee)	공포의 매복자 (근접)	draft	medium	feature
 Dread Ambusher (Ranged)	공포의 매복자 (원거리)	draft	medium	feature
@@ -1696,7 +1715,7 @@ Elixir of Darkvision	암시야의 영약	draft	medium	item
 Elixir of Dragonborn Prowess	드래곤본의 기량 영약	draft	low	family base (align)
 Elixir of Dragonborn Prowess: Acid	드래곤본의 기량 영약: 산성	draft	low	item
 Elixir of Dragonborn Prowess: Fire	드래곤본의 기량 영약: 화염	draft	low	item
-Elixir of Dragonborn Prowess: Frost	드래곤본의 기량 영약: 냉기	draft	low	item
+Elixir of Dragonborn Prowess: Frost	드래곤본의 기량 영약: 서리	draft	low	item
 Elixir of Dragonborn Prowess: Lightning	드래곤본의 기량 영약: 번개	draft	low	item
 Elixir of Dragonborn Prowess: Poison	드래곤본의 기량 영약: 독	draft	low	item
 Elixir of Dwarven Resilience	드워프의 회복력 영약	draft	low	item
@@ -1715,6 +1734,7 @@ Elixir of Viciousness	흉포함의 영약	draft	low	item
 Elixir of Vigilance	경계의 영약	draft	medium	item
 elixirs	영약	draft	high	item
 Elk Heart	엘크의 심장	draft	medium	feature
+Ellyka	엘리카	draft	low	character
 Elminster	엘민스터	draft	high	character
 Elminster Aumar	엘민스터 아우마르	draft	high	character
 Elven Chain	엘프의 사슬 갑옷	draft	low	item
@@ -2025,6 +2045,8 @@ Flesh to Gold: Stage 2	살점을 황금으로: 2단계	draft	low	condition
 Flesh to Gold: Stage 3	살점을 황금으로: 3단계	draft	low	condition
 Flesh to Stone	살점을 돌로	draft	low	spell
 Flesh to Stone: Restrained Stage 1	살점을 돌로: 포박 1단계	draft	low	condition
+Flesh to Stone: Restrained Stage 2	살점을 돌로: 포박 2단계	draft	low	condition
+Flesh to Stone: Restrained Stage 3	살점을 돌로: 포박 3단계	draft	low	condition
 Fleshmelter Cloak	살점 용해 망토	draft	low	item
 Flexible Diplomacy	유연한 외교	draft	low	background goal
 Flight	비행	draft	medium	feature
@@ -2103,10 +2125,13 @@ Frigid Blade	혹한의 칼날	draft	low	action
 Frog	개구리	draft	medium	creature
 From Head to Toe	머리부터 발끝까지	draft	low	feature
 From One Hero to Another	영웅이 영웅에게	draft	low	inspiration
+Frost	서리	draft	medium	condition
 Frost Breath	서리 숨결	draft	medium	feature
 Frost of Dark Winter	어두운 겨울의 서리	draft	low	spell
+Frost Prince	서리 왕자	draft	low	item
 Frost Salamander Tongue	서리 샐러맨더 혀	draft	low	item
 Frozen	빙결	draft	medium	condition
+Fuffi Fuffers	퍼피 퍼퍼스	draft	low	character
 Fugitive	도망자	draft	low	condition
 Fugue Plane	푸가 차원	draft	low	location
 full caster	완전 시전자	draft	low	rule
@@ -2293,6 +2318,7 @@ Grappled	붙잡힘	draft	low	condition
 Grasp of the Forest	숲의 손아귀	draft	low	feature
 Grasping Arrow	붙잡는 화살	draft	low	feature
 Grasping Arrow: Entangled	붙잡는 화살: 얽힘	draft	low	condition
+Grasping Pull	움켜쥐고 당기기	draft	low	feature
 Grasping Vine	움켜쥐는 덩굴	draft	medium	spell
 Grassland	초원	draft	low	other
 Grat	그랫	draft	low	character
@@ -2347,6 +2373,7 @@ Grovetender Boots	숲지기 장화	draft	low	item
 Grub	그럽	draft	low	character
 Gruel	귀리죽	draft	low	item
 Grukkoh	그루코	draft	low	character
+Grundril	그런드릴	draft	low	character
 Gruumsh	그럼쉬	draft	medium	character
 Grym	그림	draft	medium	character
 Grymforge	그림포지	draft	medium	location
@@ -2368,6 +2395,7 @@ Guildhall	길드홀	draft	low	location
 Gujj	구즈	draft	low	character
 Gur	구르족	draft	medium	other
 Gurgon	거곤	draft	low	character
+Gurk	거크	draft	low	character
 Gushing Air	분출하는 공기	draft	low	action
 Gust of Wind	돌풍	draft	medium	spell
 Gut	거트	draft	medium	character
@@ -2396,6 +2424,7 @@ Halsin	할신	draft	high	character
 Hamarhraft	하마르흐라프트	draft	low	item
 Hamate	하메이트	draft	low	character
 Hammer of the Just	정의로운 자의 망치	draft	low	item
+Hammergrim Mist Amulet	해머그림 안개 목걸이	draft	low	item
 Hand Crossbow	핸드 크로스보우	draft	low	item
 Hand Crossbows	핸드 크로스보우	draft	low	item
 Handaxe	손도끼	draft	high	item
@@ -2415,6 +2444,7 @@ Harper Chelvin	하퍼 첼빈	draft	low	character
 Harper Lassandra	하퍼 라산드라	draft	low	character
 Harper Leistine	하퍼 레이스틴	draft	low	character
 Harper Leysin	하퍼 레이신	draft	low	character
+Harper Sacredstriker	하퍼 신성타격자	draft	low	item
 Harper Thonos	하퍼 토노스	draft	low	character
 Harpers	하퍼	draft	high	other
 harpies	하피	draft	medium	creature
@@ -2485,6 +2515,7 @@ Hellfire Curse	지옥불 저주	draft	low	condition
 Hellfire Engine Crossbow	지옥불 엔진 석궁	draft	low	item
 Hellfire Exhaust	지옥불 배기	draft	low	feature
 Hellfire Greataxe	지옥불 대도끼	draft	low	item
+Hellfire Hand Crossbow	지옥불 핸드 크로스보우	draft	low	item
 Hellfire Missiles	지옥불 미사일	draft	low	feature
 Hellfire Orb	지옥불 보주	draft	low	spell
 Hellfire Watcher	지옥불 감시자	draft	medium	creature
@@ -2573,6 +2604,7 @@ Holli Dylford	홀리 딜퍼드	draft	low	character
 Hollow Armour	텅 빈 갑옷	draft	low	creature
 Hollow's Staff	공허의 지팡이	draft	low	item
 Hollyphant	홀리펀트	draft	medium	creature
+Holvik	홀빅	draft	low	character
 Holy Fire	성스러운 불	draft	low	other
 Holy Hand Soap	성스러운 손 비누	draft	low	item
 Holy Lance Helm	성스러운 창의 투구	draft	low	item
@@ -2625,10 +2657,13 @@ Hunger Never Fades	허기는 결코 가시지 않는다	draft	low	feature
 Hunger of Hadar	하다르의 굶주림	draft	medium	spell
 Hunger of Hadar (aura)	하다르의 굶주림 (오라)	draft	medium	condition
 Hungry Ox	배고픈 황소	draft	low	character
+Hunt Completed	사냥 완료	draft	low	condition
 Hunted	사냥당함	draft	low	condition
 Hunter	사냥꾼	draft	medium	class; subclass
 Hunter's Mark	사냥꾼의 표식	draft	high	spell
+Hunter's Mark Quarry	사냥꾼의 표식 사냥감	draft	low	condition
 Hunter's Prey	사냥꾼의 먹잇감	draft	low	feature
+Hunting Shortbow	사냥용 단궁	draft	low	item
 Hybrid save DC	혼합 내성 난이도	draft	low	rule
 Hydrangea Wubb	하이드레인지아 웁	draft	low	character
 Hyena	하이에나	draft	high	creature
@@ -2742,6 +2777,7 @@ Innovations in Volatility	불안정성의 혁신	draft	low	feature
 Inquisitor's Chamber	심문관의 방	draft	low	location
 Inquisitor's Might	심문관의 힘	draft	medium	feature
 Insect Plague	곤충 떼	draft	low	spell
+Insect Plague (aura)	곤충 떼 (오라)	draft	low	condition
 Insight	통찰	draft	high	skill
 Inspiration	고양감	draft	medium	rule; 영감 표기 가능성
 Inspiration Point	고양감 점수	draft	medium	rule
@@ -2774,6 +2810,7 @@ Invisible	투명	draft	medium	condition
 Invocation	영창	draft	medium	feature
 Invocation of Eternal Debt	영원한 빚의 영창	draft	low	spell
 Invoke Duplicity	분신 소환	draft	low	feature
+Invokers of Bhaal	바알의 기원자	draft	low	character
 Irenicus	이레니쿠스	draft	medium	character
 Iron Consul Mian	강철 집정관 미안	draft	low	character
 Iron Flask	강철 플라스크	draft	low	item
@@ -2815,6 +2852,7 @@ Jeera	지라	draft	low	character
 Jelliwig	젤리위그	draft	low	character
 Jeorna	조르나	draft	low	character
 Jhaam	자암	draft	low	character
+Jivin Mizzrym	지빈 미즈림	draft	low	character
 Jord	요르드	draft	low	character
 Jug of Water	물 주전자	draft	low	item
 Juicy Apple	즙 많은 사과	draft	low	item
@@ -2829,6 +2867,7 @@ Justiciar Soulhunter	심판관 영혼 사냥꾼	draft	low	creature
 Justiciar's Greatshield	심판관의 대형 방패	draft	low	item
 Justiciar's Scimitar	집행관의 시미터	draft	low	item
 Kagha	카가	draft	high	character
+Kaldani	칼다니	draft	low	character
 Kanon	카논	draft	low	character
 Kansif	칸시프	draft	low	character
 Kar'niss	카르니스	draft	medium	character
@@ -2847,6 +2886,7 @@ Keeper's Fee	관리인의 수수료	draft	low	spell
 Keeping Your Hands Clean	손을 더럽히지 않기	draft	low	inspiration
 Kelemvor	켈렘보르	draft	medium	character
 Keren	케렌	draft	low	character
+Kereska	케레스카	draft	medium	character
 Kereska's Favour	케레스카의 호의	draft	low	spell
 Keris	케리스	draft	low	character
 Kerri's	케리의	draft	low	character
@@ -3089,6 +3129,7 @@ Loosened Gravity	느슨해진 중력	draft	low	condition
 Lora	로라	draft	medium	character
 Lord Enver Gortash	엔버 고타쉬 경	draft	medium	character
 Lord of Murder	살인의 군주	draft	medium	character
+Lord Shattershield's Attendant	섀터실드 경의 수행원	draft	low	character
 lordly cat	귀족 고양이	draft	low	character
 Lorroakan	로로아칸	draft	medium	character
 Lorroakan's Firestorm	로로아칸의 화염 폭풍	draft	low	feature
@@ -3216,6 +3257,7 @@ Manoeuvring Attack	기동 공격	draft	medium	feature
 Manoeuvring Attack (Melee)	기동 공격 (근접)	draft	low	feature
 Mantle of Inspiration	고양감의 망토	draft	medium	Inspiration family unified on 고양감
 Mantle of Majesty: Command	위엄의 망토: 명령	draft	low	feature
+Manus	마누스	draft	low	character
 Mapped Terror	지도화된 공포	draft	low	spell
 Mapped Terror: Spiders	지도화된 공포: 거미	draft	low	spell
 Mapped Terror: Wolves	지도화된 공포: 늑대	draft	low	spell
@@ -3570,6 +3612,7 @@ Non-player characters	NPC	draft	medium	keep NPC
 non-spellcaster	비주문시전자	draft	low	rule
 Nonabune	노나분	draft	low	character
 Normal weapon damage	일반 무기 피해	draft	medium	rule
+Normal weapon range	일반 무기 사거리	draft	medium	rule
 Not Another Soul	단 한 명도 더는 안 된다	draft	low	inspiration
 Not My First Time	처음이 아니거든	draft	low	background goal
 Not On My Watch	내가 지켜보는 한 안 돼	draft	low	feature
@@ -3642,6 +3685,7 @@ Olodan	올로단	draft	low	character
 Omeluum	오멜룸	draft	medium	character
 Omeluum's	오멜룸의	draft	medium	character
 On Black Wings	검은 날개로	draft	low	feature
+On Miss	빗나갈 시	draft	medium	rule
 On Save	내성 성공 시	draft	medium	rule
 One For The Ages	길이 남을 한 판	draft	low	feature
 One of Us	우리 중 하나	draft	low	background goal
@@ -3670,6 +3714,7 @@ Ormn	오름	draft	low	character
 Orphan Camaraderie	고아들의 동지애	draft	low	feature
 Orpheus	오르페우스	draft	high	character
 Orphic Hammer	오르페우스의 망치	draft	low	item
+Orphic Ring	오르페우스의 반지	draft	low	item
 Orsu	오르수	draft	low	character
 orthon	오르손	draft	low	creature
 Orthonic Handbomb	오르손 수류탄	draft	low	item
@@ -3711,6 +3756,7 @@ Pact of the Chain	사슬의 계약	draft	medium	feature
 Pact of the Tome	고서의 계약	draft	medium	feature
 pact slot	계약 슬롯	draft	low	rule
 Pact Weapon	계약 무기	draft	medium	feature
+Pactsplitter	계약 분열자	draft	low	character
 Padded Armour	누비 갑옷	draft	medium	item
 Paid the Price	대가를 치름	draft	low	condition
 Painted Hero	그림 속 영웅	draft	low	inspiration
@@ -3719,6 +3765,7 @@ Paladin Oaths and their Tenets	팔라딘의 맹세와 그 교리	draft	low	item
 Paladin of Shar	샤의 팔라딘	draft	medium	feature
 paladin spell	팔라딘 주문	draft	low	other
 Paladins	팔라딘	draft	high	class
+Pale Oak	창백한 참나무	draft	low	item
 Panache	위풍당당	draft	low	feature
 Panache: Disadvantage	위풍당당: 불리점	draft	low	condition
 Pandirna	판디르나	draft	low	character
@@ -3894,12 +3941,14 @@ Prayer of Healing	치유의 기도	draft	medium	spell
 Precision Attack	정밀 공격	draft	medium	feature
 Predator Werewolf	포식자 늑대인간	draft	low	creature
 Prelate Lir'i'c	고위 성직자 리리크	draft	low	character
-Prepared	준비 태세	draft	low	feature; weapon action
+Prepare	준비	draft	low	feature
+Prepared	준비 태세 [상태] | 준비된 [주문 준비]	draft	medium	homonym
 prepared spellcaster	준비형 주문시전자	draft	low	rule
 prepared spells	준비된 주문	draft	medium	rule
 Preserve Life	생명 보존	draft	medium	feature
 Press Release	보도 자료	draft	low	inspiration
 Prey's Scent	사냥감의 냄새	draft	low	feature
+Prey's Scent (Swarmkeeper)	사냥감의 냄새 (무리지기)	draft	low	feature
 Price of Freedom	자유의 값	draft	low	feature
 Priestess Gut	여사제 거트	draft	medium	character
 Primal Stampede	원초의 쇄도	draft	low	feature
@@ -3972,6 +4021,7 @@ Punish the Wicked	악인 응징	draft	low	feature
 Purity of Body	신체의 순수	draft	medium	feature
 Purple Worm Poison	퍼플 웜 독	draft	low	rule
 Purple Worm Toxin	퍼플 웜 독소	draft	low	item
+Pushes	밀어냄	draft	low	rule
 Pushing Attack	밀치기 공격	draft	medium	feature
 Putrefied Tumour	부패한 종양	draft	low	item
 Putrid Bog	악취 나는 늪	draft	low	location
@@ -4020,6 +4070,7 @@ Rage: Wolf Heart	격노: 늑대의 심장	draft	medium	feature
 Raging	격노 중	draft	low	condition
 Raging Vortex	격노의 소용돌이	draft	low	feature
 Ragzlin	라즐린	draft	medium	character
+Rahir	라히르	draft	low	character
 Rain Dancer	비의 춤꾼	draft	low	item
 Rainforest's Home	레인포레스트의 집	draft	low	location
 Rakath Glitterbeard	라카스 글리터비어드	draft	low	character
@@ -4192,6 +4243,7 @@ Ring Mail Armour +1	고리 갑옷 +1	draft	low	item
 Ring Mail Armour +2	고리 갑옷 +2	draft	low	item
 Ring of Absolute Force	절대적인 힘의 반지	draft	low	item
 Ring of Arcane Synergy	비전 시너지의 반지	draft	medium	item
+Ring of Blink	점멸의 반지	draft	low	item
 Ring of Elemental Infusion	원소 주입의 반지	draft	medium	item
 Ring of Evasion	회피의 반지	draft	low	item
 Ring of Exalted Marrow	고귀한 골수의 반지	draft	low	item
@@ -4245,8 +4297,8 @@ Rogues	로그	draft	high	class
 Roiling Hellfire	들끓는 지옥불	draft	low	condition
 Rolan	롤란	draft	medium	character
 Rolan's Colour Spray	롤란의 색 분사	draft	low	spell
-Rolan's Fireball	롤런의 화염구	draft	low	spell
-Rolan's Firestorm	롤런의 화염 폭풍	draft	low	feature
+Rolan's Fireball	롤란의 화염구	draft	low	spell
+Rolan's Firestorm	롤란의 화염 폭풍	draft	low	feature
 Rolan's Mage Armour	롤란의 마법사의 갑옷	draft	low	spell
 Rolan's Magic Missile	롤란의 마법 화살	draft	low	spell
 Rolan's Thunderwave	롤란의 천둥파	draft	low	spell
@@ -4361,20 +4413,29 @@ Scroll of Arcane Eye	비전 눈 주문서	draft	low	item
 Scroll of Armour of Agathys	아가시스의 갑옷 두루마리	draft	medium	item
 Scroll of Artistry of War	전쟁의 기예 두루마리	draft	medium	item
 Scroll of Bestial Communion	야수와의 교감 두루마리	draft	low	item
+Scroll of Blink	점멸 두루마리	draft	medium	item
 Scroll of Blur	흐려짐 두루마리	draft	medium	item
 Scroll of Cloudkill	죽음의 구름 두루마리	draft	medium	item
+Scroll of Confusion	혼란 두루마리	draft	medium	item
 Scroll of Counterspell	주문 반격 주문서	draft	medium	item
 Scroll of Darkness	어둠 두루마리	draft	medium	item
 Scroll of Disguise Self	변장 두루마리	draft	high	item
 Scroll of Dispel Magic	마법 무효화 주문서	draft	low	item
 Scroll of Enlarge	확대 두루마리	draft	medium	item
+Scroll of Evard's Black Tentacles	에바드의 검은 촉수 두루마리	draft	medium	item
 Scroll of Feather Fall	깃털 낙하 주문서	draft	medium	item
+Scroll of Feign Death	죽음 가장 두루마리	draft	low	item
 Scroll of Find Familiar	패밀리어 찾기 주문서	draft	medium	item
 Scroll of Fire Shield: Chill	화염 방패: 냉기 주문서	draft	low	item
 Scroll of Flame Blade	화염 검 주문서	draft	medium	item
+Scroll of Flaming Sphere	화염 구체 두루마리	draft	medium	item
+Scroll of Flesh to Stone	살점을 돌로 두루마리	draft	low	item
+Scroll of Fog Cloud	안개구름 두루마리	draft	medium	item
 Scroll of Gaseous Form	기체 형상 두루마리	draft	medium	item
 Scroll of Goodberry	마법 열매 주문서	draft	medium	item
+Scroll of Haste	가속 두루마리	draft	medium	item
 Scroll of Heat Metal	금속 가열 두루마리	draft	medium	item
+Scroll of Ice Knife	얼음 칼 두루마리	draft	medium	item
 Scroll of Jump	도약 주문서	draft	medium	item
 Scroll of Longstrider	성큼걸음 주문서	draft	medium	item
 Scroll of Mage Armour	마법사의 갑옷 주문서	draft	medium	item
@@ -4386,10 +4447,15 @@ Scroll of Otto's Irresistible Dance	오토의 참을 수 없는 춤 두루마리
 Scroll of Phantasmal Force	환영의 힘 주문서	draft	medium	item
 Scroll of Revivify	소생 주문서	draft	medium	item
 Scroll of Scorching Ray	작열 광선 두루마리	draft	low	item
+Scroll of Shield	방패 두루마리	draft	medium	item
 Scroll of Speak with Dead	망자와 대화 주문서	draft	medium	item
+Scroll of Spike Growth	가시 성장 두루마리	draft	medium	item
 Scroll of Summon Quasit	쿼짓 소환 주문서	draft	low	item
 Scroll of Sunbeam	태양 광선 주문서	draft	medium	item
+Scroll of Telekinesis	염동력 두루마리	draft	medium	item
 Scroll of True Resurrection	진정한 부활 주문서	draft	medium	item
+Scroll of Vampiric Touch	흡혈의 손길 두루마리	draft	medium	item
+Scroll of Wall of Fire	화염 벽 두루마리	draft	medium	item
 Scrolls	두루마리	draft	high	item
 Scrying Eye	감시의 눈	draft	medium	character
 Sculpt Spells	주문 조형	draft	low	feature
@@ -4476,6 +4542,7 @@ Shadow Arts: Pass Without Trace	그림자 기예: 흔적 없는 이동	draft	low
 Shadow Arts: Silence	그림자 기예: 침묵	draft	low	feature
 Shadow Battleaxe	그림자 전투 도끼	draft	low	item
 Shadow Blade	그림자 검	draft	medium	spell
+Shadow Blade Ring	그림자 검 반지	draft	medium	item
 Shadow Creature	그림자 크리처	draft	low	rule
 Shadow Creeper	섀도 크리퍼	draft	low	creature
 Shadow Curse	그림자 저주	draft	high	rule
@@ -4561,10 +4628,12 @@ Shield of Devotion	헌신의 방패	draft	medium	item
 Shield of Devotion: Aid	헌신의 방패: 원조	draft	low	spell
 Shield of Faith	신앙의 방패	draft	medium	spell
 Shield of Screams	비명의 방패	draft	low	spell
+Shield of Shielding	방어의 방패	draft	low	item
 Shield of the Moon	달의 방패	draft	low	feature
 Shield of the Undevout	불신자의 방패	draft	low	spell
 Shield of Thralls	노예의 방패	draft	low	feature
 shields	방패	draft	high	item
+Shields (equipment)	방패 (장비)	draft	medium	item
 Shifting Corpus Ring	변화하는 육체의 반지	draft	low	item
 Shillelagh	실레일리	draft	low	spell
 Shining Staver-of-Skulls	빛나는 두개골 분쇄기	draft	low	item
@@ -4613,6 +4682,7 @@ Silver Dragonborn	실버 드래곤본	draft	medium	race
 Silver Sword of the Astral Plane	아스트랄계의 은검	draft	low	item
 Silver-Tongue's Better Than Any Key	은빛 혀가 어떤 열쇠보다 낫다	draft	low	background goal
 Silvered Bulwark	은빛 방벽	draft	low	spell
+Simple	단순	draft	medium	rule
 Simple Boots	단순한 장화	draft	low	item
 Simple Jerkin	간소한 저킨	draft	low	item
 Simple Robe	단순한 로브	draft	low	item
@@ -4695,6 +4765,7 @@ Sneak Attack (Melee)	암습 (근접)	draft	medium	feature
 Sneak Attack (Ranged)	암습 (원거리)	draft	medium	feature
 Snicker	스니커	draft	low	character
 Snipping the Chords	현을 끊다	draft	low	background goal
+Snow-Dusted Monastery Gloves	눈 덮인 수도원 장갑	draft	low	item
 Snowburst Ring	눈보라 반지	draft	low	item
 Snuffed Spark	꺼진 불꽃	draft	low	inspiration
 Soap Bar	비누	draft	low	item
@@ -4753,6 +4824,7 @@ Spear of Night	밤의 창	draft	medium	item
 Spear of Rampant Night	만연한 밤의 창	draft	low	item
 Spears	창	draft	medium	item
 Special Iced Arsenic... Brew?	특제 얼음 비소... 양조주?	draft	low	feature
+Special properties	특수 속성	draft	medium	rule
 Spectator	스펙테이터	draft	medium	creature
 Spectral Aspect	유령의 형상	draft	low	feature
 Spectral Flumph	유령 플럼프	draft	low	creature
@@ -4763,6 +4835,7 @@ spell attack roll	주문 명중 굴림	draft	medium	rule
 spell attack roll (melee)	근접 주문 명중 굴림	draft	medium	rule
 Spell changes	주문 변경점	draft	medium	rule
 spell flag	주문 플래그	draft	low	rule
+Spell flags	주문 플래그	draft	low	rule
 Spell levels	주문 레벨	draft	high	rule
 spell list	주문 목록	draft	medium	other
 Spell Rot	주문 부패	draft	low	condition
@@ -4907,6 +4980,7 @@ Strahd von Zarovich	스트라드 폰 자로비치	draft	medium	character
 Strange Conduit Ring	기이한 도관 반지	draft	low	item
 Strange Gas	수상한 가스	draft	low	other
 Strange Ox	이상한 황소	draft	medium	character
+Strange Tendril Amulet	기이한 촉수 목걸이	draft	low	item
 Strategist	전략가	draft	low	feature
 Strength	근력	draft	high	ability
 Strength Drain	근력 흡수	draft	high	align with Strength (근력)
@@ -5303,6 +5377,7 @@ Treasure Table	보물 표	draft	low	rule
 Treefather's Sorrow	나무 아버지의 슬픔	draft	low	inspiration
 Trembling Legs	떨리는 다리	draft	low	condition
 Trepan	천공기	draft	low	item
+Tressym Collar	트레심 목걸이	draft	low	item
 Tribunal Ghost	재판소 유령	draft	low	creature
 Trickery	속임수	draft	medium	other
 Trickery Domain	속임수 권역	draft	medium	subclass
@@ -5327,8 +5402,11 @@ True Strike Riposte	정밀 타격 반격	draft	low	feature; align with True Stri
 Trust and a Little Pixie Dust	믿음과 약간의 픽시 가루	draft	low	feature
 Trusting Your Instincts	직감을 믿어라	draft	low	inspiration
 Truth Shines Through	진실은 빛난다	draft	low	inspiration
+Trynn	트린	draft	low	character
+Tska'an	츠카안	draft	low	character
 Tu'narath	투나라스	draft	medium	location
 Tu'narath's Embrace	투나라스의 포옹	draft	low	feature
+Tud	터드	draft	low	character
 Tuffet	터펫	draft	low	character
 turn	턴	draft	high	rule
 Turn Magic	턴 마법	draft	low	feature
@@ -5439,6 +5517,7 @@ Ursa Ingens	우르사 인겐스	draft	low	character
 Ursa Major	우르사 마요르	draft	low	character
 Ursine Reinforcements	곰 지원군	draft	low	feature
 Us	어스	draft	medium	character
+Use an Object	물체 사용	draft	low	rule
 Use Inspiration	고양감 사용	draft	low	rule
 Uses	어스	draft	medium	align plural
 Using the Proper Means	올바른 수단 사용하기	draft	low	inspiration
@@ -5523,6 +5602,7 @@ Visage of Obedience	복종의 형상	draft	low	creature
 Visage of Regret	후회의 형상	draft	low	creature
 vision cone	시야 원뿔	draft	low	ui
 Vision of the Absolute	절대자의 환영	draft	low	item
+Vital Conduit	생명의 도관	draft	low	feature
 Vital Conduit Boots	생명 도관 장화	draft	low	item
 Vitiligo pigmentation	백반증 색소	draft	low	rule
 Vivacious Cloak	활기찬 망토	draft	low	item
@@ -5647,6 +5727,7 @@ What Do We Have Here?	이게 뭘까?	draft	low	feature
 What Price Dignity?	존엄의 값은?	draft	low	feature
 What Remains of the Dead	망자가 남긴 것	draft	low	inspiration
 What's Yours is Mine	네 것은 내 것	draft	low	feature
+Whilst on surface	지면 효과 위에 있는 동안	draft	low	rule
 Whirlwind Attack	회오리 공격	draft	medium	feature
 Whispering Depths	속삭이는 심연	draft	medium	location
 Whispering Mask	속삭이는 가면	draft	low	item
@@ -5746,6 +5827,7 @@ Wounding Ray	상처의 광선	draft	low	spell
 Woyy	워이	draft	low	character
 Wraith	레이스	draft	low	creature
 Wraiths	레이스	draft	medium	align plural
+Wrath	분노	draft	low	condition
 Wrath of the Storm	폭풍의 분노	draft	low	feature
 Wrath of the Storm: Lightning	폭풍의 분노: 번개	draft	medium	feature
 Wrath of the Storm: Thunder	폭풍의 분노: 천둥	draft	medium	feature

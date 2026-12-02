@@ -71,7 +71,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [노틸로이드 공습](https://bg3.wiki/wiki/Nautiloid_Airstrike)
 - [성운 블랙홀](https://bg3.wiki/wiki/Nebulous_Black_Hole)
 - [반발파 (일리시드 능력)](https://bg3.wiki/wiki/Repulsor_(Illithid_Power))
-- [롤런의 화염 폭풍](https://bg3.wiki/wiki/Rolan's_Firestorm)
+- [롤란의 화염 폭풍](https://bg3.wiki/wiki/Rolan's_Firestorm)
 - [룬가루 통 폭발](https://bg3.wiki/wiki/Runepowder_Barrel_Explosion)
 - [룬가루 유리병 폭발](https://bg3.wiki/wiki/Runepowder_Vial_Explosion)
 - [강화된 역장 터널](https://bg3.wiki/wiki/Strengthened_Force_Tunnel)
