@@ -13,170 +13,170 @@ wiki_categories:
 
 # Eldritch Knight
 
-**Eldritch Knight** is one of the [Subclasses](https://bg3.wiki/wiki/Fighter#Level_3) of [Fighter](https://bg3.wiki/wiki/Fighter). These Fighters specialize in [spellcasting](https://bg3.wiki/wiki/Spells), using their martial prowess and magic to attack enemies or support allies in combat. Eldritch Knights use [Intelligence](https://bg3.wiki/wiki/Intelligence) as their [Spellcasting Ability](https://bg3.wiki/wiki/Spells#Spellcasting_Ability_and_Proficiency), and learn spells from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells), favouring the schools of [Evocation](https://bg3.wiki/wiki/Evocation) and [Abjuration](https://bg3.wiki/wiki/Abjuration).
+**Eldritch Knight** is one of the [Subclasses](../fighter.md) of [Fighter](../fighter.md). These Fighters specialize in [spellcasting](../../spells/spells.md), using their martial prowess and magic to attack enemies or support allies in combat. Eldritch Knights use [Intelligence](../../core-rules/abilities/intelligence.md) as their [Spellcasting Ability](../../spells/spells.md), and learn spells from the [Wizard spell list](../../spells/lists/list-of-wizard-spells.md), favouring the schools of [Evocation](../../lists/evocation.md) and [Abjuration](../../lists/abjuration.md).
 
 > “ You are a warrior of spell and sword, weaving incantations that supplement your extensive martial expertise. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Fighter](https://bg3.wiki/wiki/Fighter), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Fighter](../fighter.md), in addition to its unique features outlined below.*
 
 ### Level 3
 
-- **[Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond) (Action)**: Ritually bind the weapon in your main hand. The weapon can't be knocked out of your hand, and it automatically returns to you when [thrown](https://bg3.wiki/wiki/Throw).
+- **[Weapon Bond](../../features/actions/weapon-bond.md) (Action)**: Ritually bind the weapon in your main hand. The weapon can't be knocked out of your hand, and it automatically returns to you when [thrown](../../features/actions/throw.md).
 
-- **Spellcasting Ability**: [Intelligence](https://bg3.wiki/wiki/Intelligence) Level 1 Spell Slots Unlocked: 2 You gain two Level 1 Spell Slots. Cantrips Known: 2 Choose 2 Cantrips from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells).
+- **Spellcasting Ability**: [Intelligence](../../core-rules/abilities/intelligence.md) Level 1 Spell Slots Unlocked: 2 You gain two Level 1 Spell Slots. Cantrips Known: 2 Choose 2 Cantrips from the [Wizard spell list](../../spells/lists/list-of-eldritch-knight-spells.md).
 
 - **Prepared spells**: Eldritch Knight Spells are **Always Prepared**.
 - **Known Spells**
-  - Choose 2 Spells from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells) (schools of [Abjuration](https://bg3.wiki/wiki/Abjuration) or [Evocation](https://bg3.wiki/wiki/Evocation) only), up to Level 1. These spells are **Always Prepared**.
-  - Choose 1 Spell from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells) (any spell school) up to Level 1. This spell is **Always Prepared**.
+  - Choose 2 Spells from the [Wizard spell list](../../spells/lists/list-of-eldritch-knight-spells.md) (schools of [Abjuration](../../lists/abjuration.md) or [Evocation](../../lists/evocation.md) only), up to Level 1. These spells are **Always Prepared**.
+  - Choose 1 Spell from the [Wizard spell list](../../spells/lists/list-of-wizard-spells.md) (any spell school) up to Level 1. This spell is **Always Prepared**.
 
 - **New Cantrips available**
 
-- [Acid Splash](https://bg3.wiki/wiki/Acid_Splash)
-- [Blade Ward](https://bg3.wiki/wiki/Blade_Ward)
-- [Bone Chill](https://bg3.wiki/wiki/Bone_Chill)
-- [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)
-- [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew)
-- [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights)
-- [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt)
-- [Friends](https://bg3.wiki/wiki/Friends)
-- [Light](https://bg3.wiki/wiki/Light)
-- [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)
-- [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
-- [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost)
-- [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp)
-- [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-- [True Strike](https://bg3.wiki/wiki/True_Strike)
+- [Acid Splash](../../spells/level-0/acid-splash.md)
+- [Blade Ward](../../spells/level-0/blade-ward.md)
+- [Bone Chill](../../spells/level-0/bone-chill.md)
+- [Booming Blade](../../spells/level-0/booming-blade.md)
+- [Bursting Sinew](../../spells/level-0/bursting-sinew.md)
+- [Dancing Lights](../../spells/level-0/dancing-lights.md)
+- [Fire Bolt](../../spells/level-0/fire-bolt.md)
+- [Friends](../../spells/level-0/friends.md)
+- [Light](../../spells/level-0/light.md)
+- [Mage Hand](../../spells/level-0/mage-hand.md)
+- [Minor Illusion](../../spells/level-0/minor-illusion.md)
+- [Poison Spray](../../spells/level-0/poison-spray.md)
+- [Ray of Frost](../../spells/level-0/ray-of-frost.md)
+- [Shocking Grasp](../../spells/level-0/shocking-grasp.md)
+- [Toll the Dead](../../spells/level-0/toll-the-dead.md)
+- [True Strike](../../spells/level-0/true-strike.md)
 
-- **New Level 1 [Abjuration](https://bg3.wiki/wiki/Abjuration) and [Evocation](https://bg3.wiki/wiki/Evocation) spells available**
+- **New Level 1 [Abjuration](../../lists/abjuration.md) and [Evocation](../../lists/evocation.md) spells available**
 
-- [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)
-- [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
-- [Magic Missile](https://bg3.wiki/wiki/Magic_Missile)
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour)
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)
-- [Shield](https://bg3.wiki/wiki/Shield_(spell))
-- [Thunderwave](https://bg3.wiki/wiki/Thunderwave)
-- [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt)
+- [Burning Hands](../../spells/level-1/burning-hands.md)
+- [Chromatic Orb](../../spells/level-1/chromatic-orb.md)
+- [Magic Missile](../../spells/level-1/magic-missile.md)
+- [Mage Armour](../../spells/level-1/mage-armour.md)
+- [Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md)
+- [Shield](../../spells/level-1/shield-spell.md)
+- [Thunderwave](../../spells/level-1/thunderwave.md)
+- [Witch Bolt](../../spells/level-1/witch-bolt.md)
 
 - **New 1st Level Spells available**
 
-- [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)
-- [Charm Person](https://bg3.wiki/wiki/Charm_Person)
-- [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
-- [Colour Spray](https://bg3.wiki/wiki/Colour_Spray)
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
-- [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
-- [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat)
-- [False Life](https://bg3.wiki/wiki/False_Life)
-- [Feather Fall](https://bg3.wiki/wiki/Feather_Fall)
-- [Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
-- [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)
-- [Grease](https://bg3.wiki/wiki/Grease)
-- [Ice Knife](https://bg3.wiki/wiki/Ice_Knife)
-- [Longstrider](https://bg3.wiki/wiki/Longstrider)
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour)
-- [Magic Missile](https://bg3.wiki/wiki/Magic_Missile)
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)
-- [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-- [Shield](https://bg3.wiki/wiki/Shield_(spell))
-- [Sleep](https://bg3.wiki/wiki/Sleep)
-- [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter)
-- [Thunderwave](https://bg3.wiki/wiki/Thunderwave)
-- [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt)
+- [Burning Hands](../../spells/level-1/burning-hands.md)
+- [Charm Person](../../spells/level-1/charm-person.md)
+- [Chromatic Orb](../../spells/level-1/chromatic-orb.md)
+- [Colour Spray](../../spells/level-1/colour-spray.md)
+- [Disguise Self](../../spells/level-1/disguise-self.md)
+- [Enhance Leap](../../spells/level-1/enhance-leap.md)
+- [Expeditious Retreat](../../spells/level-1/expeditious-retreat.md)
+- [False Life](../../spells/level-1/false-life.md)
+- [Feather Fall](../../spells/level-1/feather-fall.md)
+- [Find Familiar](../../spells/level-1/find-familiar.md)
+- [Fog Cloud](../../spells/level-1/fog-cloud.md)
+- [Grease](../../spells/level-1/grease.md)
+- [Ice Knife](../../spells/level-1/ice-knife.md)
+- [Longstrider](../../spells/level-1/longstrider.md)
+- [Mage Armour](../../spells/level-1/mage-armour.md)
+- [Magic Missile](../../spells/level-1/magic-missile.md)
+- [Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md)
+- [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
+- [Shield](../../spells/level-1/shield-spell.md)
+- [Sleep](../../spells/level-1/sleep.md)
+- [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md)
+- [Thunderwave](../../spells/level-1/thunderwave.md)
+- [Witch Bolt](../../spells/level-1/witch-bolt.md)
 
 ### Level 4
 
 - **Spellcasting**: Level 1 Spell Slots Unlocked: 3 You gain an additional Level 1 Spell Slot.
 
-- **Known Spells**: Choose 1 Spell from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells) (schools of Abjuration or Evocation only). This spell is **Always Prepared**.
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 1.
+- **Known Spells**: Choose 1 Spell from the [Wizard spell list](../../spells/lists/list-of-eldritch-knight-spells.md) (schools of Abjuration or Evocation only). This spell is **Always Prepared**.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 1.
 
 ### Level 5
 
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 1.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 1.
 
 ### Level 6
 
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 1.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 1.
 
 ### Level 7
 
 - **Spellcasting**: Level 1 Spell Slots Unlocked: 4 You gain an additional Level 1 Spell Slot. Level 2 Spell Slots Unlocked: 2 You gain two Level 2 Spell Slots.
 
-- **[War Magic](https://bg3.wiki/wiki/War_Magic)**: You have honed your body and magic for war. After you cast a cantrip, you can make a weapon attack using a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[War Magic](../../features/passive/war-magic.md)**: You have honed your body and magic for war. After you cast a cantrip, you can make a weapon attack using a [Bonus Action](../../core-rules/resources.md).
 
-- **Known Spells**: Choose 2 Spells from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells) (schools of Abjuration or Evocation only). These spells are [Always Prepared](https://bg3.wiki/wiki/Known_spells).
+- **Known Spells**: Choose 2 Spells from the [Wizard spell list](../../spells/lists/list-of-eldritch-knight-spells.md) (schools of Abjuration or Evocation only). These spells are [Always Prepared](../../spells/spells.md).
 
-- **New Level 2 [Abjuration](https://bg3.wiki/wiki/Abjuration) and [Evocation](https://bg3.wiki/wiki/Evocation) spells available**
+- **New Level 2 [Abjuration](../../lists/abjuration.md) and [Evocation](../../lists/evocation.md) spells available**
 
-- [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock)
-- [Darkness](https://bg3.wiki/wiki/Darkness)
-- [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)
-- [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
-- [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray)
-- [Shatter](https://bg3.wiki/wiki/Shatter)
+- [Arcane Lock](../../spells/level-2/arcane-lock.md)
+- [Darkness](../../spells/level-2/darkness.md)
+- [Gust of Wind](../../spells/level-2/gust-of-wind.md)
+- [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)
+- [Scorching Ray](../../spells/level-2/scorching-ray.md)
+- [Shatter](../../spells/level-2/shatter.md)
 
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 1.[1]
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 1.[1]
 
 ### Level 8
 
-- **Known Spells**: Choose 1 Spell from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells) (any spell school) up to Level 2. This spell is **Always Prepared**.
+- **Known Spells**: Choose 1 Spell from the [Wizard spell list](../../spells/lists/list-of-wizard-spells.md) (any spell school) up to Level 2. This spell is **Always Prepared**.
 
 - **New Level 2 spells available**
 
-- [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock)
-- [Blindness](https://bg3.wiki/wiki/Blindness)
-- [Blur](https://bg3.wiki/wiki/Blur)
-- [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers)
-- [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness)
-- [Darkness](https://bg3.wiki/wiki/Darkness)
-- [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell))
-- [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts)
-- [Enlarge/Reduce](https://bg3.wiki/wiki/Enlarge/Reduce)
-- [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)
-- [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)
-- [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-- [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell))
-- [Knock](https://bg3.wiki/wiki/Knock)
-- [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon)
-- [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
-- [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-- [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force)
-- [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement)
-- [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray)
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility)
-- [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade)
-- [Shatter](https://bg3.wiki/wiki/Shatter)
-- [Web](https://bg3.wiki/wiki/Web)
+- [Arcane Lock](../../spells/level-2/arcane-lock.md)
+- [Blindness](../../spells/level-2/blindness.md)
+- [Blur](../../spells/level-2/blur.md)
+- [Cloud of Daggers](../../spells/level-2/cloud-of-daggers.md)
+- [Crown of Madness](../../spells/level-2/crown-of-madness.md)
+- [Darkness](../../spells/level-2/darkness.md)
+- [Darkvision](../../spells/level-2/darkvision-spell.md)
+- [Detect Thoughts](../../spells/level-2/detect-thoughts.md)
+- [Enlarge/Reduce](../../spells/level-2/enlarge-reduce.md)
+- [Flaming Sphere](../../spells/level-2/flaming-sphere.md)
+- [Gust of Wind](../../spells/level-2/gust-of-wind.md)
+- [Hold Person](../../spells/level-2/hold-person.md)
+- [Invisibility](../../spells/level-2/invisibility-spell.md)
+- [Knock](../../spells/level-2/knock.md)
+- [Magic Weapon](../../spells/level-2/magic-weapon.md)
+- [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)
+- [Mirror Image](../../spells/level-2/mirror-image.md)
+- [Misty Step](../../spells/level-2/misty-step.md)
+- [Phantasmal Force](../../spells/level-2/phantasmal-force.md)
+- [Ray of Enfeeblement](../../spells/level-2/ray-of-enfeeblement.md)
+- [Scorching Ray](../../spells/level-2/scorching-ray.md)
+- [See Invisibility](../../spells/level-2/see-invisibility.md)
+- [Shadow Blade](../../spells/level-2/shadow-blade.md)
+- [Shatter](../../spells/level-2/shatter.md)
+- [Web](../../spells/level-2/web.md)
 
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 2 or below.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 2 or below.
 
 ### Level 9
 
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 2 or below.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 2 or below.
 
 ### Level 10
 
-- **[Eldritch Strike](https://bg3.wiki/wiki/Eldritch_Strike)**: When you hit a creature with a weapon attack, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell you cast before the end of your next turn.
+- **[Eldritch Strike](../../features/passive/eldritch-strike.md)**: When you hit a creature with a weapon attack, it has [Disadvantage](../../core-rules/advantage.md) on its next [Saving Throw](../../core-rules/saving-throws.md) against a spell you cast before the end of your next turn.
 
-- **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 3 Choose 1 Cantrip from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells).
+- **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 3 Choose 1 Cantrip from the [Wizard spell list](../../spells/lists/list-of-eldritch-knight-spells.md).
 
-- **Known Spells**: Choose 1 Spell from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells) (schools of Abjuration or Evocation only). This spell is **Always Prepared**.
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 2 or below.
+- **Known Spells**: Choose 1 Spell from the [Wizard spell list](../../spells/lists/list-of-eldritch-knight-spells.md) (schools of Abjuration or Evocation only). This spell is **Always Prepared**.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 2 or below.
 
 ### Level 11
 
-- **Known Spells**: Choose 1 Spell from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells) (schools of Abjuration or Evocation only). This spell is **Always Prepared**.
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 2 or below.
+- **Known Spells**: Choose 1 Spell from the [Wizard spell list](../../spells/lists/list-of-wizard-spells.md) (schools of Abjuration or Evocation only). This spell is **Always Prepared**.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 2 or below.
 
 ### Level 12
 
-- **Replacement Spell *(Optional)***: Choose 1 [known spell](https://bg3.wiki/wiki/Known_spells) and replace it with another Spell from the full [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells). The replacement spell must be Level 2 or below.
+- **Replacement Spell *(Optional)***: Choose 1 [known spell](../../spells/spells.md) and replace it with another Spell from the full [Wizard spell list](../../spells/lists/list-of-wizard-spells.md). The replacement spell must be Level 2 or below.
 
 ## Eldritch Knight spellcasting chart
 
@@ -194,8 +194,8 @@ wiki_categories:
 | 11th | 3 | 9 | 4 | 3 |
 | 12th | 3 | 9 | 4 | 3 |
 
-**One spell learned at this level can be from [the entire Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells), the chosen spell must still be of a level for which the Eldritch Knight has spell slots for. (This is in contrast to the normal Eldritch Knight Spell List, which only contains the Abjuration and Evocation spells of the Wizard Spell List)*
+**One spell learned at this level can be from [the entire Wizard Spell List](../../spells/lists/list-of-wizard-spells.md), the chosen spell must still be of a level for which the Eldritch Knight has spell slots for. (This is in contrast to the normal Eldritch Knight Spell List, which only contains the Abjuration and Evocation spells of the Wizard Spell List)*
 
 ## Notes and references
 
-1. ↑ As of [4.1.1.3748643](https://bg3.wiki/wiki/Patch_notes), the replacement spell at Fighter Level 7 must be of Level 1, even though the player character just unlocked Level 2 Eldritch Knight spells
+1. ↑ As of [4.1.1.3748643](../../meta/patch-notes.md), the replacement spell at Fighter Level 7 must be of Level 1, even though the player character just unlocked Level 2 Eldritch Knight spells

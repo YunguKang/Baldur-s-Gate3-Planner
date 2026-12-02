@@ -13,22 +13,22 @@ wiki_categories:
 
 # Thief
 
-**Thief** is a [subclass](https://bg3.wiki/wiki/Rogue#Level_3) of [Rogue](https://bg3.wiki/wiki/Rogue). Most notably, its [Fast Hands](https://bg3.wiki/wiki/Fast_Hands) passive grants a second [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action). Together with the cunning actions the rogue gains at level 2, this subclass allows for exceptional mobility and enhanced versatility.
+**Thief** is a [subclass](../rogue.md) of [Rogue](../rogue.md). Most notably, its [Fast Hands](../../features/passive/fast-hands.md) passive grants a second [Bonus Action](../../core-rules/resources.md). Together with the cunning actions the rogue gains at level 2, this subclass allows for exceptional mobility and enhanced versatility.
 
 > “ Your quick hands and mastery of the larcenous arts make stealing second nature - be it from a third floor window or a forgotten ruin. „
 
-The extra bonus action from Fast Hands allows thieves to use [Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) twice to triple their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) without sacrificing an action. Cunning Action: Dash combined with [Cunning Action: Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage) allows for moving between enemies without triggering [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack). This extra bonus action can also be paired with the same from [items](https://bg3.wiki/wiki/Sorrowful_Lash), [weapon actions](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)), and [other classes](https://bg3.wiki/wiki/War_Magic).
+The extra bonus action from Fast Hands allows thieves to use [Cunning Action: Dash](../../features/actions/cunning-action-dash.md) twice to triple their [Movement Speed](../../core-rules/resources.md) without sacrificing an action. Cunning Action: Dash combined with [Cunning Action: Disengage](../../features/actions/cunning-action-disengage.md) allows for moving between enemies without triggering [Opportunity Attacks](../../features/passive/opportunity-attack.md). This extra bonus action can also be paired with the same from [items](../../spells/level-0/sorrowful-lash.md), [weapon actions](../../features/actions/off-hand-attack-melee.md), and [other classes](../../features/passive/war-magic.md).
 
 ## Subclass features
 
-This subclass obtains all the features from its base class, [Rogue](https://bg3.wiki/wiki/Rogue), in addition to its unique features outlined below.
+This subclass obtains all the features from its base class, [Rogue](../rogue.md), in addition to its unique features outlined below.
 
 ### Level 3
 
-- **[Fast Hands](https://bg3.wiki/wiki/Fast_Hands)**: You gain an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), which you can use with any of your existing Bonus Actions.
+- **[Fast Hands](../../features/passive/fast-hands.md)**: You gain an extra [Bonus Action](../../core-rules/resources.md), which you can use with any of your existing Bonus Actions.
 
-- **[Second-Story Work: Falling](https://bg3.wiki/wiki/Second-Story_Work:_Falling)**: You've mastered the art of falling and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- **[Second-Story Work: Falling](../../features/passive/second-story-work-falling.md)**: You've mastered the art of falling and gain [Resistance](../../core-rules/resistances.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ### Level 9
 
-- **[Supreme Sneak](https://bg3.wiki/wiki/Supreme_Sneak) (Action)**: Blend into the environment so completely that you become [Invisible](https://bg3.wiki/wiki/Invisible_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Supreme Sneak](../../features/actions/supreme-sneak.md) (Action)**: Blend into the environment so completely that you become [Invisible](../../conditions/invisible.md). (Recharge: [Short rest](../../core-rules/resting.md).)

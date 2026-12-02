@@ -13,48 +13,48 @@ wiki_categories:
 
 # Light Domain
 
-**Light Domain** is one of the [Subclasses](https://bg3.wiki/wiki/Cleric#Subclasses) of [Cleric](https://bg3.wiki/wiki/Cleric). These Clerics are charged with chasing away lies and burning away darkness.
+**Light Domain** is one of the [Subclasses](../cleric.md) of [Cleric](../cleric.md). These Clerics are charged with chasing away lies and burning away darkness.
 
-Player selectable [Deities](https://bg3.wiki/wiki/Deities) associated with this domain: [Corellon Larethian](https://bg3.wiki/wiki/Corellon_Larethian), [Eilistraee](https://bg3.wiki/wiki/Eilistraee), [Helm](https://bg3.wiki/wiki/Helm_(deity)), and [Lathander](https://bg3.wiki/wiki/Lathander).
+Player selectable [Deities](../../lore/deities.md) associated with this domain: [Corellon Larethian](../../creatures/corellon-larethian.md), [Eilistraee](../../creatures/eilistraee.md), [Helm](../../creatures/helm-deity.md), and [Lathander](../../creatures/lathander.md).
 
 > “ Gods of primordial flame bathe you in resplendent light, providing magics to dispel darkness and immolate enemies. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Cleric](https://bg3.wiki/wiki/Cleric), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Cleric](../cleric.md), in addition to its unique features outlined below.*
 
 ### Level 1
 
-- **[Warding Flare](https://bg3.wiki/wiki/Warding_Flare) (Reaction)**: Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+- **[Warding Flare](../../features/passive/warding-flare.md) (Reaction)**: Impose [Disadvantage](../../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Light](https://bg3.wiki/wiki/Light)<br>• [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)<br>• [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Light](../../spells/level-0/light.md)<br>• [Burning Hands](../../spells/level-1/burning-hands.md)<br>• [Faerie Fire](../../spells/level-1/faerie-fire.md)
 
 ### Level 2
 
-- **[Radiance of the Dawn](https://bg3.wiki/wiki/Radiance_of_the_Dawn) (Action + Channel Divinity Charge)**: The sun's divine power dispels any magical darkness.
+- **[Radiance of the Dawn](../../features/actions/radiance-of-the-dawn.md) (Action + Channel Divinity Charge)**: The sun's divine power dispels any magical darkness.
 
 This ability allows the Cleric to channel divine power and deal 2d10 + character level Radiant damage to enemies.
 
 ### Level 3
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)<br>• [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Flaming Sphere](../../spells/level-2/flaming-sphere.md)<br>• [Scorching Ray](../../spells/level-2/scorching-ray.md)
 
 ### Level 5
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Daylight](https://bg3.wiki/wiki/Daylight)<br>• [Fireball](https://bg3.wiki/wiki/Fireball)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Daylight](../../spells/level-3/daylight.md)<br>• [Fireball](../../spells/level-3/fireball.md)
 
 ### Level 6
 
-- **[Improved Warding Flare](https://bg3.wiki/wiki/Improved_Warding_Flare) (Reaction)**: Impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an ally's attacker, possibly causing their attack to miss.
+- **[Improved Warding Flare](../../features/passive/improved-warding-flare.md) (Reaction)**: Impose [Disadvantage](../../core-rules/advantage.md) on an ally's attacker, possibly causing their attack to miss.
 
 ### Level 7
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith)<br>• [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Guardian of Faith](../../spells/level-4/guardian-of-faith.md)<br>• [Wall of Fire](../../spells/level-4/wall-of-fire.md)
 
 ### Level 8
 
-- **[Potent Spellcasting](https://bg3.wiki/wiki/Potent_Spellcasting)**: Your god grants you even more intense power. You can add your Wisdom Modifier to the damage you deal with Cleric cantrips.
+- **[Potent Spellcasting](../../features/passive/potent-spellcasting.md)**: Your god grants you even more intense power. You can add your Wisdom Modifier to the damage you deal with Cleric cantrips.
 
 ### Level 9
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave)<br>• [Flame Strike](https://bg3.wiki/wiki/Flame_Strike)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Destructive Wave](../../spells/level-5/destructive-wave.md)<br>• [Flame Strike](../../spells/level-5/flame-strike.md)

@@ -13,7 +13,7 @@ wiki_categories:
 
 # Druid
 
-**Druid** is a character [class](classes.md) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*.
+**Druid** is a character [class](classes.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Druids channel the elemental forces of nature and share a deep kinship with animals. Mastery of Wild Shape allows them to transform into beasts from all over the Realms. „
 
@@ -25,10 +25,10 @@ Druids are closely attuned with nature and the animals that live in it. They uti
 
 The druid subclasses are:
 
-- [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
-- [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
-- [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores)
-- [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- [Circle of the Land](subclasses/circle-of-the-land.md)
+- [Circle of the Moon](subclasses/circle-of-the-moon.md)
+- [Circle of the Spores](subclasses/circle-of-the-spores.md)
+- [Circle of the Stars](subclasses/circle-of-the-stars.md)
 
 ## Class Progression
 
@@ -37,17 +37,17 @@ The druid subclasses are:
 | 1st | +2 | Spellcasting | 2 | 2 | - | - | - | - | - |
 | 2nd | +2 | [Wild Shape](../features/actions/wild-shape.md), Choose a subclass | 2 | 3 | - | - | - | - | - |
 | 3rd | +2 | - | 2 | 4 | 2 | - | - | - | - |
-| 4th | +2 | [Feat](../feats/feats.md), [Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement) | 3 | 4 | 3 | - | - | - | - |
-| 5th | +3 | [Wild Strike](https://bg3.wiki/wiki/Wild_Strike) | 3 | 4 | 3 | 2 | - | - | - |
+| 4th | +2 | [Feat](../feats/feats.md), [Wild Shape Improvement](../features/actions/wild-shape.md) | 3 | 4 | 3 | - | - | - | - |
+| 5th | +3 | [Wild Strike](../features/passive/wild-strike.md) | 3 | 4 | 3 | 2 | - | - | - |
 | 6th | +3 | Subclass feature | 3 | 4 | 3 | 3 | - | - | - |
 | 7th | +3 | - | 3 | 4 | 3 | 3 | 1 | - | - |
-| 8th | +3 | [Feat](../feats/feats.md), [Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement) | 3 | 4 | 3 | 3 | 2 | - | - |
+| 8th | +3 | [Feat](../feats/feats.md), [Wild Shape Improvement](../features/actions/wild-shape.md) | 3 | 4 | 3 | 3 | 2 | - | - |
 | 9th | +4 | - | 3 | 4 | 3 | 3 | 3 | 1 | - |
-| 10th | +4 | Subclass feature, [Improved Wild Strike](https://bg3.wiki/wiki/Improved_Wild_Strike) | 4 | 4 | 3 | 3 | 3 | 2 | - |
+| 10th | +4 | Subclass feature, [Improved Wild Strike](../features/passive/improved-wild-strike.md) | 4 | 4 | 3 | 3 | 3 | 2 | - |
 | 11th | +4 | - | 4 | 4 | 3 | 3 | 3 | 2 | 1 |
-| 12th | +4 | [Feat](../feats/feats.md), [Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement) | 4 | 4 | 3 | 3 | 3 | 2 | 1 |
+| 12th | +4 | [Feat](../feats/feats.md), [Wild Shape Improvement](../features/actions/wild-shape.md) | 4 | 4 | 3 | 3 | 3 | 2 | 1 |
 
-**Note:** [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is based on [character level](../core-rules/character-level.md), not class level. It is included in the table for convenience.
+**Note:** [Proficiency bonus](../core-rules/proficiency.md) is based on [character level](../core-rules/character-level.md), not class level. It is included in the table for convenience.
 
 ## Class information
 
@@ -63,7 +63,7 @@ The druid subclasses are:
 - **[Spellcasting](../spells/spells.md) ability**: [Wisdom](../core-rules/abilities/wisdom.md)
 - **Prepared spells**
 
-> For a list of spells available to druids, see: [List of Druid spells](https://bg3.wiki/wiki/List_of_Druid_spells).
+> For a list of spells available to druids, see: [List of Druid spells](../spells/lists/list-of-druid-spells.md).
 
 - You may swap your prepared spells at any time while out of combat, but can only have a certain number of spells prepared at a time. The spells must be of a level for which you have spell slots.
 - Number of Prepared Spells = Druid Level + [Wisdom](../core-rules/abilities/wisdom.md) Modifier *(minimum of 1 spell.)*
@@ -72,20 +72,20 @@ The druid subclasses are:
 
 - **Saving throw proficiencies**: [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md)
 - **Equipment proficiencies**
-  - [Clubs](https://bg3.wiki/wiki/Clubs), [Daggers](https://bg3.wiki/wiki/Daggers), [Javelins](https://bg3.wiki/wiki/Javelins), [Maces](https://bg3.wiki/wiki/Maces)
-  - [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves), [Scimitars](https://bg3.wiki/wiki/Scimitars), [Sickles](https://bg3.wiki/wiki/Sickles), [Spears](https://bg3.wiki/wiki/Spears)
-  - [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-  - [Shields](https://bg3.wiki/wiki/Shields)
+  - [Clubs](../equipment/other/clubs.md), [Daggers](../equipment/other/daggers.md), [Javelins](../equipment/other/javelins.md), [Maces](../equipment/other/maces.md)
+  - [Quarterstaves](../equipment/other/quarterstaves.md), [Scimitars](../equipment/other/scimitars.md), [Sickles](../equipment/other/sickles.md), [Spears](../equipment/other/spears.md)
+  - [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md)
+  - [Shields](../equipment/other/shields-equipment.md)
 - **Skills with proficiency (choose 2)**
   - [Arcana](../core-rules/skills/arcana.md), [Animal Handling](../core-rules/skills/animal-handling.md), [Insight](../core-rules/skills/insight.md), [Medicine](../core-rules/skills/medicine.md), [Nature](../core-rules/skills/nature.md), [Perception](../core-rules/skills/perception.md), [Religion](../core-rules/skills/religion.md), [Survival](../core-rules/skills/survival.md)
-  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
-- **Starting Equipment**: [Druid Quarterstaff](../equipment/weapons/quarterstaff.md), [Druid Leather Armour](https://bg3.wiki/wiki/Druid_Leather_Armour), [Grovetender Boots](https://bg3.wiki/wiki/Grovetender_Boots)
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](../core-rules/proficiency.md) is +2.
+- **Starting Equipment**: [Druid Quarterstaff](../equipment/weapons/quarterstaff.md), [Druid Leather Armour](../equipment/armour/druid-leather-armour.md), [Grovetender Boots](../equipment/footwear/grovetender-boots.md)
 
 ### Multiclass Proficiencies
 
 - **Equipment proficiencies**
-  - [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-  - [Shields](https://bg3.wiki/wiki/Shields)
+  - [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md)
+  - [Shields](../equipment/other/shields-equipment.md)
 
 ## Level progression
 
@@ -93,33 +93,33 @@ Through experience, you acquire new powers. You gain the following traits:
 
 ### Level 1
 
-- **Spellcasting**: Level 1 spell slots unlocked: 2 You gain two Level 1 spell slots. Cantrips Known: 2 Choose 2 cantrips from the [druid spell list](https://bg3.wiki/wiki/List_of_Druid_spells).
+- **Spellcasting**: Level 1 spell slots unlocked: 2 You gain two Level 1 spell slots. Cantrips Known: 2 Choose 2 cantrips from the [druid spell list](../spells/lists/list-of-druid-spells.md).
 
 - **Prepared spells**: Choose a number of Spells = 1 (Druid Level) + [Wisdom](../core-rules/abilities/wisdom.md) Modifier *(Minimum of 1 spell)*
 
 - **New cantrips available**
 
 - [Guidance](../spells/level-0/guidance.md)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
-- [Produce Flame](https://bg3.wiki/wiki/Produce_Flame)
-- [Resistance](https://bg3.wiki/wiki/Resistance_(cantrip))
+- [Poison Spray](../spells/level-0/poison-spray.md)
+- [Produce Flame](../spells/level-0/produce-flame.md)
+- [Resistance](../spells/level-0/resistance-cantrip.md)
 - [Shillelagh](../spells/level-0/shillelagh.md)
-- [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip)
+- [Thorn Whip](../spells/level-0/thorn-whip.md)
 
 - **New 1st level spells**
 
-- [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship)
-- [Charm Person](https://bg3.wiki/wiki/Charm_Person)
-- [Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water)
-- [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds)
-- [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
-- [Entangle](https://bg3.wiki/wiki/Entangle)
-- [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)
+- [Animal Friendship](../spells/level-1/animal-friendship.md)
+- [Charm Person](../spells/level-1/charm-person.md)
+- [Create or Destroy Water](../spells/level-1/create-or-destroy-water.md)
+- [Cure Wounds](../spells/level-1/cure-wounds.md)
+- [Enhance Leap](../spells/level-1/enhance-leap.md)
+- [Entangle](../spells/level-1/entangle.md)
+- [Faerie Fire](../spells/level-1/faerie-fire.md)
 - [Fog Cloud](../spells/level-1/fog-cloud.md)
-- [Goodberry](https://bg3.wiki/wiki/Goodberry)
-- [Healing Word](https://bg3.wiki/wiki/Healing_Word)
+- [Goodberry](../spells/level-1/goodberry.md)
+- [Healing Word](../spells/level-1/healing-word.md)
 - [Ice Knife](../spells/level-1/ice-knife.md)
-- [Longstrider](https://bg3.wiki/wiki/Longstrider)
+- [Longstrider](../spells/level-1/longstrider.md)
 - [Speak with Animals](../spells/level-1/speak-with-animals.md)
 - [Thunderwave](../spells/level-1/thunderwave.md)
 
@@ -131,15 +131,15 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - **[Wild Shape](../features/actions/wild-shape.md)**
   - Magically assume the shape of a beast.
-  - [Wild Shape: Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger) (Action + Wild Shape Charge) Assume the shape of a giant badger that can [Burrow](https://bg3.wiki/wiki/Burrow_(Badger)) into the ground. The badger has a starting health of 13 [hit points](../core-rules/hit-points.md) that increases every two druid levels. [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat) (Action + Wild Shape Charge) Take the shape of a cat that can avoid attention and [Meow](https://bg3.wiki/wiki/Meow) to distract enemies. It has 2 [hit points](../core-rules/hit-points.md). [Wild Shape: Spider](https://bg3.wiki/wiki/Wild_Shape:_Spider) (Action + Wild Shape Charge) Assume the shape of of a giant spider that can [Enweb](https://bg3.wiki/wiki/Web_(Spider)) enemies. The giant spider has a starting health of 20 [hit points](../core-rules/hit-points.md) that increases every two druid levels. [Wild Shape: Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf) (Action + Wild Shape Charge) Assume the shape of a dire wolf that can [Incite](https://bg3.wiki/wiki/Inciting_Howl_(Wolf)) allies and [Distract](https://bg3.wiki/wiki/Exposing_Bite) enemies. The dire wolf has a starting health of 18 [hit points](../core-rules/hit-points.md) that increase every two druid levels.
+  - [Wild Shape: Badger](../features/actions/wild-shape-badger.md) (Action + Wild Shape Charge) Assume the shape of a giant badger that can [Burrow](../features/actions/burrow-badger.md) into the ground. The badger has a starting health of 13 [hit points](../core-rules/hit-points.md) that increases every two druid levels. [Wild Shape: Cat](../features/actions/wild-shape-cat.md) (Action + Wild Shape Charge) Take the shape of a cat that can avoid attention and [Meow](../features/actions/meow.md) to distract enemies. It has 2 [hit points](../core-rules/hit-points.md). [Wild Shape: Spider](../features/actions/wild-shape-spider.md) (Action + Wild Shape Charge) Assume the shape of of a giant spider that can [Enweb](../features/actions/web-spider.md) enemies. The giant spider has a starting health of 20 [hit points](../core-rules/hit-points.md) that increases every two druid levels. [Wild Shape: Wolf](../features/actions/wild-shape-wolf.md) (Action + Wild Shape Charge) Assume the shape of a dire wolf that can [Incite](../features/actions/inciting-howl-wolf.md) allies and [Distract](../features/actions/exposing-bite.md) enemies. The dire wolf has a starting health of 18 [hit points](../core-rules/hit-points.md) that increase every two druid levels.
 
-- **[Wild Shape Charges](https://bg3.wiki/wiki/Wild_Shape_Charge): 2**: The number of times you can use your Wild Shape. Replenished with a [Short](https://bg3.wiki/wiki/Short_Rest) or [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- **[Wild Shape Charges](../features/other/wild-shape-charge.md): 2**: The number of times you can use your Wild Shape. Replenished with a [Short](../core-rules/resting.md) or [Long Rest](../core-rules/resting.md).
 
 #### Select a subclass
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| • [Natural Recovery](https://bg3.wiki/wiki/Natural_Recovery) Choose an additional cantrip: • [Guidance](../spells/level-0/guidance.md)<br>• [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)<br>• [Produce Flame](https://bg3.wiki/wiki/Produce_Flame)<br>• [Resistance](https://bg3.wiki/wiki/Resistance_(cantrip))<br>• [Shillelagh](../spells/level-0/shillelagh.md)<br>• [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) | • [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape)<br>• [Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) Gain an additional **Wild Shape**: [Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear) | • [Halo of Spores](https://bg3.wiki/wiki/Halo_of_Spores)<br>• [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) Gain an additional cantrip: • [Bone Chill](https://bg3.wiki/wiki/Bone_Chill) | [Starry Form](https://bg3.wiki/wiki/Starry_Form) • [Starry Form: Archer](https://bg3.wiki/wiki/Starry_Form:_Archer)<br>• [Starry Form: Chalice](https://bg3.wiki/wiki/Starry_Form:_Chalice)<br>• [Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon) Circle of the Stars spells • [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt)<br>• [Star Map: Guiding Bolt](https://bg3.wiki/wiki/Star_Map:_Guiding_Bolt) Gain an additional cantrip: • [Guidance](../spells/level-0/guidance.md) |
+| • [Natural Recovery](../features/actions/natural-recovery.md) Choose an additional cantrip: • [Guidance](../spells/level-0/guidance.md)<br>• [Poison Spray](../spells/level-0/poison-spray.md)<br>• [Produce Flame](../spells/level-0/produce-flame.md)<br>• [Resistance](../spells/level-0/resistance-cantrip.md)<br>• [Shillelagh](../spells/level-0/shillelagh.md)<br>• [Thorn Whip](../spells/level-0/thorn-whip.md) | • [Combat Wild Shape](../features/actions/combat-wild-shape.md)<br>• [Lunar Mend](../features/actions/lunar-mend.md) Gain an additional **Wild Shape**: [Wild Shape: Bear](../features/actions/wild-shape-bear.md) | • [Halo of Spores](../features/actions/halo-of-spores.md)<br>• [Symbiotic Entity](../features/actions/symbiotic-entity.md) Gain an additional cantrip: • [Bone Chill](../spells/level-0/bone-chill.md) | [Starry Form](../features/passive/starry-form.md) • [Starry Form: Archer](../features/actions/starry-form-archer.md)<br>• [Starry Form: Chalice](../features/actions/starry-form-chalice.md)<br>• [Starry Form: Dragon](../features/actions/starry-form-dragon.md) Circle of the Stars spells • [Guiding Bolt](../spells/level-1/guiding-bolt.md)<br>• [Star Map: Guiding Bolt](../spells/level-1/star-map-guiding-bolt.md) Gain an additional cantrip: • [Guidance](../spells/level-0/guidance.md) |
 
 ### Level 3
 
@@ -149,25 +149,25 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - **New 2nd Level Spells**
 
-- [Barkskin](https://bg3.wiki/wiki/Barkskin)
-- [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell))
-- [Enhance Ability](https://bg3.wiki/wiki/Enhance_Ability)
-- [Flame Blade](https://bg3.wiki/wiki/Flame_Blade)
-- [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)
-- [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)
-- [Heat Metal](https://bg3.wiki/wiki/Heat_Metal)
-- [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-- [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration)
-- [Moonbeam](https://bg3.wiki/wiki/Moonbeam)
-- [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace)
-- [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison)
-- [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
+- [Barkskin](../spells/level-2/barkskin.md)
+- [Darkvision](../spells/level-2/darkvision-spell.md)
+- [Enhance Ability](../spells/level-2/enhance-ability.md)
+- [Flame Blade](../spells/level-2/flame-blade.md)
+- [Flaming Sphere](../spells/level-2/flaming-sphere.md)
+- [Gust of Wind](../spells/level-2/gust-of-wind.md)
+- [Heat Metal](../spells/level-2/heat-metal.md)
+- [Hold Person](../spells/level-2/hold-person.md)
+- [Lesser Restoration](../spells/level-2/lesser-restoration.md)
+- [Moonbeam](../spells/level-2/moonbeam.md)
+- [Pass Without Trace](../spells/level-2/pass-without-trace.md)
+- [Protection from Poison](../spells/level-2/protection-from-poison.md)
+- [Spike Growth](../spells/level-2/spike-growth.md)
 
 #### Subclass features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| Gain 2nd level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Land) Choose a land type, these spells are always prepared: Arctic [Hold Person](https://bg3.wiki/wiki/Hold_Person) [Spike Growth](https://bg3.wiki/wiki/Spike_Growth) Coast [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)* [Misty Step](https://bg3.wiki/wiki/Misty_Step)* Desert [Blur](https://bg3.wiki/wiki/Blur) * [Silence](https://bg3.wiki/wiki/Silence) * Forest [Barkskin](https://bg3.wiki/wiki/Barkskin) [Hold Person](https://bg3.wiki/wiki/Hold_Person) Grassland [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) * [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace) Mountain [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)* [Spike Growth](https://bg3.wiki/wiki/Spike_Growth) Swamp [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf's_Acid_Arrow)* [Darkness](../spells/level-2/darkness.md) * Underdark [Web](https://bg3.wiki/wiki/Web) * [Misty Step](https://bg3.wiki/wiki/Misty_Step)* | (none) | Gain 2nd level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Spores) • [Blindness](https://bg3.wiki/wiki/Blindness)*<br>• [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) * | (none) |
+| Gain 2nd level [Circle Spells](subclasses/circle-of-the-land.md) Choose a land type, these spells are always prepared: Arctic [Hold Person](../spells/level-2/hold-person.md) [Spike Growth](../spells/level-2/spike-growth.md) Coast [Mirror Image](../spells/level-2/mirror-image.md)* [Misty Step](../spells/level-2/misty-step.md)* Desert [Blur](../spells/level-2/blur.md) * [Silence](../spells/level-2/silence.md) * Forest [Barkskin](../spells/level-2/barkskin.md) [Hold Person](../spells/level-2/hold-person.md) Grassland [Invisibility](../spells/level-2/invisibility-spell.md) * [Pass Without Trace](../spells/level-2/pass-without-trace.md) Mountain [Mirror Image](../spells/level-2/mirror-image.md)* [Spike Growth](../spells/level-2/spike-growth.md) Swamp [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md)* [Darkness](../spells/level-2/darkness.md) * Underdark [Web](../spells/level-2/web.md) * [Misty Step](../spells/level-2/misty-step.md)* | (none) | Gain 2nd level [Circle Spells](subclasses/circle-of-the-spores.md) • [Blindness](../spells/level-2/blindness.md)*<br>• [Detect Thoughts](../spells/level-2/detect-thoughts.md) * | (none) |
 
 *Denotes a spell not otherwise part of the Druid spell list.
 
@@ -175,23 +175,23 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - Choose a [Feat](../feats/feats.md).
 
-- **[Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement)**: Wild Shape attack damage increased.
+- **[Wild Shape Improvement](../features/actions/wild-shape.md)**: Wild Shape attack damage increased.
 
-- **[Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9) (Action + Wild Shape Charge)**: Assume the shape of a [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) that casts [Dancing Lights (Deep Rothé)](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9)) and [Charges](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9)) its enemies. The deep rothé has a starting health of 23 [hit points](../core-rules/hit-points.md) that increase every two druid levels.
+- **[Wild Shape: Deep Rothé](../features/actions/wild-shape-deep-rothe.md) (Action + Wild Shape Charge)**: Assume the shape of a [Deep Rothé](../creatures/deep-rothe.md) that casts [Dancing Lights (Deep Rothé)](../features/actions/dancing-lights-deep-rothe.md) and [Charges](../features/actions/charge-deep-rothe.md) its enemies. The deep rothé has a starting health of 23 [hit points](../core-rules/hit-points.md) that increase every two druid levels.
 
-- **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 3 Choose 1 additional Cantrip from the [Druid Spell List](https://bg3.wiki/wiki/List_of_Druid_spells).
+- **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 3 Choose 1 additional Cantrip from the [Druid Spell List](../spells/lists/list-of-druid-spells.md).
 
 - **Prepared Spells**: Choose a number of Spells = 4 (Druid Level) + [Wisdom](../core-rules/abilities/wisdom.md) Modifier *(Minimum of 1 spell)*
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| (none) | Gain a Wild Shape: [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven) | (none) | (none) |
+| (none) | Gain a Wild Shape: [Wild Shape: Dire Raven](../features/actions/wild-shape-dire-raven.md) | (none) | (none) |
 
 ### Level 5
 
-- **[Wild Strike](https://bg3.wiki/wiki/Wild_Strike)**: You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
+- **[Wild Strike](../features/passive/wild-strike.md)**: You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
 
 - **Spellcasting**: Level 3 Spell Slots Unlocked: 2 You gain two Level 3 Spell Slots.
 
@@ -199,26 +199,26 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - **New 3rd Level Spells**
 
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Daylight](https://bg3.wiki/wiki/Daylight)
-- [Feign Death](https://bg3.wiki/wiki/Feign_Death)
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth)
-- [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy)
-- [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
+- [Call Lightning](../spells/level-3/call-lightning.md)
+- [Daylight](../spells/level-3/daylight.md)
+- [Feign Death](../spells/level-3/feign-death.md)
+- [Plant Growth](../spells/level-3/plant-growth.md)
+- [Protection from Energy](../spells/level-3/protection-from-energy.md)
+- [Sleet Storm](../spells/level-3/sleet-storm.md)
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| Gain 3rd level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Land) Choose a land type, these spells are always prepared: Arctic [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm) [Haste](../spells/level-3/haste.md) * Coast [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm) [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) Desert [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy) [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) * Forest [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) [Plant Growth](https://bg3.wiki/wiki/Plant_Growth) Grassland [Daylight](https://bg3.wiki/wiki/Daylight) [Haste](../spells/level-3/haste.md) * Mountain [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)* [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) * Swamp [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) * [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) * Underdark [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) * [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) * | (none) | Gain 3rd level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Spores) • [Animate Dead](https://bg3.wiki/wiki/Animate_Dead)*<br>• [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) * | (none) |
+| Gain 3rd level [Circle Spells](subclasses/circle-of-the-land.md) Choose a land type, these spells are always prepared: Arctic [Sleet Storm](../spells/level-3/sleet-storm.md) [Haste](../spells/level-3/haste.md) * Coast [Sleet Storm](../spells/level-3/sleet-storm.md) [Call Lightning](../spells/level-3/call-lightning.md) Desert [Protection from Energy](../spells/level-3/protection-from-energy.md) [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) * Forest [Call Lightning](../spells/level-3/call-lightning.md) [Plant Growth](../spells/level-3/plant-growth.md) Grassland [Daylight](../spells/level-3/daylight.md) [Haste](../spells/level-3/haste.md) * Mountain [Lightning Bolt](../spells/level-3/lightning-bolt.md)* [Grant Flight](../spells/level-3/grant-flight.md) * Swamp [Stinking Cloud](../spells/level-3/stinking-cloud.md) * [Vampiric Touch](../spells/level-3/vampiric-touch.md) * Underdark [Gaseous Form](../spells/level-3/gaseous-form.md) * [Stinking Cloud](../spells/level-3/stinking-cloud.md) * | (none) | Gain 3rd level [Circle Spells](subclasses/circle-of-the-spores.md) • [Animate Dead](../spells/level-3/animate-dead.md)*<br>• [Gaseous Form](../spells/level-3/gaseous-form.md) * | (none) |
 
 *Denotes a spell not otherwise part of the Druid spell list.
 
 ### Level 6
 
-- **[Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther) (Action + Wild Shape Charge)**: Take the shape of a panther that can [Prowl](https://bg3.wiki/wiki/Prowl_(Panther)) around invisibly.
+- **[Wild Shape: Panther](../features/actions/wild-shape-panther.md) (Action + Wild Shape Charge)**: Take the shape of a panther that can [Prowl](../features/actions/prowl.md) around invisibly.
 
-- **[Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) (Action + Wild Shape Charge)**: Take the shape of an **Owlbear** that can [Rupture](https://bg3.wiki/wiki/Rupture) the ground and become [Enraged](https://bg3.wiki/wiki/Enrage).
+- **[Wild Shape: Owlbear](../features/actions/wild-shape-owlbear.md) (Action + Wild Shape Charge)**: Take the shape of an **Owlbear** that can [Rupture](../features/actions/rupture.md) the ground and become [Enraged](../features/actions/enrage.md).
 
 - **Spellcasting**: Level 3 Spell Slots Unlocked: 3 You gain an additional Level 3 Spell Slots.
 
@@ -226,9 +226,9 @@ Through experience, you acquire new powers. You gain the following traits:
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| [Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land's_Stride:_Difficult_Terrain) | [Primal Strike](https://bg3.wiki/wiki/Primal_Strike) | [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) | [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen) |
+| [Land's Stride: Difficult Terrain](../features/passive/lands-stride-difficult-terrain.md) | [Primal Strike](../features/passive/primal-strike.md) | [Fungal Infestation](../features/actions/fungal-infestation.md) | [Cosmic Omen](../features/passive/cosmic-omen.md) |
 
 ### Level 7
 
@@ -238,23 +238,23 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - **New 4th Level Spells**
 
-- [Blight](https://bg3.wiki/wiki/Blight)
-- [Confusion](https://bg3.wiki/wiki/Confusion)
-- [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
-- [Conjure Woodland Being](https://bg3.wiki/wiki/Conjure_Woodland_Being)
-- [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)
-- [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
-- [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
-- [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
-- [Polymorph](https://bg3.wiki/wiki/Polymorph)
-- [Stoneskin](https://bg3.wiki/wiki/Stoneskin)
-- [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
+- [Blight](../spells/level-4/blight.md)
+- [Confusion](../spells/level-4/confusion.md)
+- [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md)
+- [Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md)
+- [Dominate Beast](../spells/level-4/dominate-beast.md)
+- [Freedom of Movement](../spells/level-4/freedom-of-movement.md)
+- [Grasping Vine](../spells/level-4/grasping-vine.md)
+- [Ice Storm](../spells/level-4/ice-storm.md)
+- [Polymorph](../spells/level-4/polymorph.md)
+- [Stoneskin](../spells/level-4/stoneskin.md)
+- [Wall of Fire](../spells/level-4/wall-of-fire.md)
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| Gain 4th level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Land) Choose a land type, these spells are always prepared. Arctic [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) Coast [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) [Confusion](https://bg3.wiki/wiki/Confusion) Desert [Blight](https://bg3.wiki/wiki/Blight) [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) Forest [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine) Grassland [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) [Polymorph](https://bg3.wiki/wiki/Polymorph) Mountain [Stoneskin](https://bg3.wiki/wiki/Stoneskin) [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) Swamp [Blight](https://bg3.wiki/wiki/Blight) [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine) Underdark [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) * [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) | (none) | Gain 4th level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Spores) • [Blight](https://bg3.wiki/wiki/Blight)<br>• [Confusion](https://bg3.wiki/wiki/Confusion) | (none) |
+| Gain 4th level [Circle Spells](subclasses/circle-of-the-land.md) Choose a land type, these spells are always prepared. Arctic [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md) [Ice Storm](../spells/level-4/ice-storm.md) Coast [Freedom of Movement](../spells/level-4/freedom-of-movement.md) [Confusion](../spells/level-4/confusion.md) Desert [Blight](../spells/level-4/blight.md) [Wall of Fire](../spells/level-4/wall-of-fire.md) Forest [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md) [Grasping Vine](../spells/level-4/grasping-vine.md) Grassland [Freedom of Movement](../spells/level-4/freedom-of-movement.md) [Polymorph](../spells/level-4/polymorph.md) Mountain [Stoneskin](../spells/level-4/stoneskin.md) [Dominate Beast](../spells/level-4/dominate-beast.md) Swamp [Blight](../spells/level-4/blight.md) [Grasping Vine](../spells/level-4/grasping-vine.md) Underdark [Greater Invisibility](../spells/level-4/greater-invisibility.md) * [Dominate Beast](../spells/level-4/dominate-beast.md) | (none) | Gain 4th level [Circle Spells](subclasses/circle-of-the-spores.md) • [Blight](../spells/level-4/blight.md)<br>• [Confusion](../spells/level-4/confusion.md) | (none) |
 
 *Denotes a spell not otherwise part of the Druid spell list.
 
@@ -262,7 +262,7 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - Choose a [Feat](../feats/feats.md).
 
-- **[Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement)**: Wild Shape attack damage increased.
+- **[Wild Shape Improvement](../features/actions/wild-shape.md)**: Wild Shape attack damage increased.
 
 - **Spellcasting**: Level 4 Spell Slots Unlocked: 2 You gain an additional Level 4 Spell Slot.
 
@@ -270,9 +270,9 @@ Through experience, you acquire new powers. You gain the following traits:
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| (none) | [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger) | (none) | (none) |
+| (none) | [Wild Shape: Sabre-Toothed Tiger](../features/actions/wild-shape-sabre-toothed-tiger.md) | (none) | (none) |
 
 ### Level 9
 
@@ -282,37 +282,37 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - **New 5th Level Spells**
 
-- [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
-- [Contagion](https://bg3.wiki/wiki/Contagion)
-- [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
-- [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
-- [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds)
-- [Planar Binding](https://bg3.wiki/wiki/Planar_Binding)
-- [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
+- [Conjure Elemental](../spells/level-5/conjure-elemental.md)
+- [Contagion](../spells/level-5/contagion.md)
+- [Greater Restoration](../spells/level-5/greater-restoration.md)
+- [Insect Plague](../spells/level-5/insect-plague.md)
+- [Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md)
+- [Planar Binding](../spells/level-5/planar-binding.md)
+- [Wall of Stone](../spells/level-5/wall-of-stone.md)
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| Gain 5th level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Land) Choose a land type, these spells are always prepared. Arctic [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)* [Contagion](https://bg3.wiki/wiki/Contagion) Coast [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) Desert [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone) [Insect Plague](https://bg3.wiki/wiki/Insect_Plague) Forest [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) [Contagion](https://bg3.wiki/wiki/Contagion) Grassland [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) [Insect Plague](https://bg3.wiki/wiki/Insect_Plague) Mountain [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone) [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) Swamp [Insect Plague](https://bg3.wiki/wiki/Insect_Plague) [Cloudkill](https://bg3.wiki/wiki/Cloudkill) * Underdark [Contagion](https://bg3.wiki/wiki/Contagion) [Cloudkill](https://bg3.wiki/wiki/Cloudkill) * | (none) | Gain 5th level [Circle Spells](https://bg3.wiki/wiki/Circle_of_the_Spores) • [Contagion](https://bg3.wiki/wiki/Contagion)<br>• [Cloudkill](https://bg3.wiki/wiki/Cloudkill) * | (none) |
+| Gain 5th level [Circle Spells](subclasses/circle-of-the-land.md) Choose a land type, these spells are always prepared. Arctic [Cone of Cold](../spells/level-5/cone-of-cold.md)* [Contagion](../spells/level-5/contagion.md) Coast [Conjure Elemental](../spells/level-5/conjure-elemental.md) [Greater Restoration](../spells/level-5/greater-restoration.md) Desert [Wall of Stone](../spells/level-5/wall-of-stone.md) [Insect Plague](../spells/level-5/insect-plague.md) Forest [Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) [Contagion](../spells/level-5/contagion.md) Grassland [Greater Restoration](../spells/level-5/greater-restoration.md) [Insect Plague](../spells/level-5/insect-plague.md) Mountain [Wall of Stone](../spells/level-5/wall-of-stone.md) [Conjure Elemental](../spells/level-5/conjure-elemental.md) Swamp [Insect Plague](../spells/level-5/insect-plague.md) [Cloudkill](../spells/level-5/cloudkill.md) * Underdark [Contagion](../spells/level-5/contagion.md) [Cloudkill](../spells/level-5/cloudkill.md) * | (none) | Gain 5th level [Circle Spells](subclasses/circle-of-the-spores.md) • [Contagion](../spells/level-5/contagion.md)<br>• [Cloudkill](../spells/level-5/cloudkill.md) * | (none) |
 
 *Denotes a spell not otherwise part of the Druid spell list.
 
 ### Level 10
 
-- **[Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus) (Action + Wild Shape Charge)**: Take the shape of a dilophosaurus whose [Corrosive Spit](https://bg3.wiki/wiki/Corrosive_Spit) can dissolve a target's [Armour Class](../core-rules/armour-class.md).
+- **[Wild Shape: Dilophosaurus](../features/actions/wild-shape-dilophosaurus.md) (Action + Wild Shape Charge)**: Take the shape of a dilophosaurus whose [Corrosive Spit](../features/actions/corrosive-spit.md) can dissolve a target's [Armour Class](../core-rules/armour-class.md).
 
-- **[Improved Wild Strike](https://bg3.wiki/wiki/Improved_Wild_Strike)**: You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
+- **[Improved Wild Strike](../features/passive/improved-wild-strike.md)**: You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
 
-- **Spellcasting**: Level 5 Spell Slots Unlocked: 2 You gain an additional Level 5 Spell Slot. Cantrips Known: 4 Choose 1 additional Cantrip from the [Druid Spell List](https://bg3.wiki/wiki/List_of_Druid_spells).
+- **Spellcasting**: Level 5 Spell Slots Unlocked: 2 You gain an additional Level 5 Spell Slot. Cantrips Known: 4 Choose 1 additional Cantrip from the [Druid Spell List](../spells/lists/list-of-druid-spells.md).
 
 - **Prepared Spells**: Choose a number of Spells = 10 (Druid Level) + [Wisdom](../core-rules/abilities/wisdom.md) Modifier *(Minimum of 1 spell)*
 
 #### Subclass Features
 
-| [Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land) | [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) | [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) | [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) |
+| [Circle of the Land](subclasses/circle-of-the-land.md) | [Circle of the Moon](subclasses/circle-of-the-moon.md) | [Circle of the Spores](subclasses/circle-of-the-spores.md) | [Circle of the Stars](subclasses/circle-of-the-stars.md) |
 |---|---|---|---|
-| [Nature's Ward](https://bg3.wiki/wiki/Nature's_Ward) | Gain a Wild Shape: • [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)<br>• [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)<br>• [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon)<br>• [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon) | [Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores) | [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations) |
+| [Nature's Ward](../features/passive/natures-ward.md) | Gain a Wild Shape: • [Wild Shape: Air Myrmidon](../features/actions/wild-shape-air-myrmidon.md)<br>• [Wild Shape: Earth Myrmidon](../features/actions/wild-shape-earth-myrmidon.md)<br>• [Wild Shape: Fire Myrmidon](../features/actions/wild-shape-fire-myrmidon.md)<br>• [Wild Shape: Water Myrmidon](../features/actions/wild-shape-water-myrmidon.md) | [Spreading Spores](../features/actions/spreading-spores.md) | [Twinkling Constellations](../features/passive/twinkling-constellations.md) |
 
 ### Level 11
 
@@ -322,33 +322,33 @@ Through experience, you acquire new powers. You gain the following traits:
 
 - **New 6th Level Spells available**
 
-- [Heal](https://bg3.wiki/wiki/Heal)
-- [Heroes' Feast](https://bg3.wiki/wiki/Heroes'_Feast)
-- [Sunbeam](https://bg3.wiki/wiki/Sunbeam)
-- [Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns)
-- [Wind Walk](https://bg3.wiki/wiki/Wind_Walk)
+- [Heal](../spells/level-6/heal.md)
+- [Heroes' Feast](../spells/level-6/heroes-feast.md)
+- [Sunbeam](../spells/level-6/sunbeam.md)
+- [Wall of Thorns](../spells/level-6/wall-of-thorns.md)
+- [Wind Walk](../spells/level-6/wind-walk.md)
 
 ### Level 12
 
 - Choose a [Feat](../feats/feats.md).
 
-- **[Wild Shape Improvement](https://bg3.wiki/wiki/Wild_Shape_Improvement)**: Wild Shape attack damage increased.
+- **[Wild Shape Improvement](../features/actions/wild-shape.md)**: Wild Shape attack damage increased.
 
 - **Prepared Spells**: Choose a number of Spells = 12 (Druid Level) + [Wisdom](../core-rules/abilities/wisdom.md) Modifier *(Minimum of 1 spell)*
 
 ## Notable Druids
 
-- [Apikusis](https://bg3.wiki/wiki/Apikusis)
-- [Findal](https://bg3.wiki/wiki/Findal)
-- [Halsin](https://bg3.wiki/wiki/Halsin)
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
-- [Jeorna](https://bg3.wiki/wiki/Jeorna)
-- [Kagha](https://bg3.wiki/wiki/Kagha)
-- [Nettie](https://bg3.wiki/wiki/Nettie)
-- [Olodan](https://bg3.wiki/wiki/Olodan)
-- [Rath](https://bg3.wiki/wiki/Rath)
+- [Apikusis](../creatures/apikusis.md)
+- [Findal](../creatures/findal.md)
+- [Halsin](../creatures/halsin.md)
+- [Jaheira](../creatures/jaheira.md)
+- [Jeorna](../creatures/jeorna.md)
+- [Kagha](../creatures/kagha.md)
+- [Nettie](../creatures/nettie.md)
+- [Olodan](../creatures/olodan.md)
+- [Rath](../creatures/rath.md)
 
 ## See also
 
 - List of all Druids
-- [List of features that work in Wild Shape](https://bg3.wiki/wiki/List_of_features_that_work_in_Wild_Shape)
+- [List of features that work in Wild Shape](../lists/list-of-features-that-work-in-wild-shape.md)

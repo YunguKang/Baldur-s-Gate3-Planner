@@ -14,7 +14,7 @@ wiki_categories:
 
 # Bladesinging
 
-> This article is about the subclass of Wizard. For the condition applied by [Bladesong](https://bg3.wiki/wiki/Bladesong), see [Bladesinging (condition)](https://bg3.wiki/wiki/Bladesinging_(condition)).
+> This article is about the subclass of Wizard. For the condition applied by [Bladesong](../../features/actions/bladesong.md), see [Bladesinging (condition)](https://bg3.wiki/wiki/Bladesinging_(condition)).
 
 **Bladesinger** is one of the [subclasses](../wizard.md) of [Wizard](../wizard.md). It uses an elegant combination of sword and spell to defeat enemies. Released as part of Patch 8 in 2025.[url 1]
 
@@ -26,29 +26,29 @@ wiki_categories:
 
 ### Level 2
 
-- **[Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 2**: Used to cast Bladesong. Replenished on a [Long Rest](https://bg3.wiki/wiki/Long_Rest). Bladesinging is not possible in Medium or Heavy armor, even if proficient; you will receive the "Bladesong Impeded" Condition while wearing them.
+- **[Bladesong Power](../../features/other/bladesong-power.md): 2**: Used to cast Bladesong. Replenished on a [Long Rest](../../core-rules/resting.md). Bladesinging is not possible in Medium or Heavy armor, even if proficient; you will receive the "Bladesong Impeded" Condition while wearing them.
 
-- **[Bladesong](https://bg3.wiki/wiki/Bladesong) (Bladesong Power)**: Invoke the Bladesong. You gain a +2 bonus to [Armour Class](../../core-rules/armour-class.md) and your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft). You also gain [Advantage](../../core-rules/advantage.md) in [Acrobatics](../../core-rules/skills/acrobatics.md) and a +2 to [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Bladesong](../../features/actions/bladesong.md) (Bladesong Power)**: Invoke the Bladesong. You gain a +2 bonus to [Armour Class](../../core-rules/armour-class.md) and your [movement speed](../../core-rules/resources.md) increases by 3 m (10 ft). You also gain [Advantage](../../core-rules/advantage.md) in [Acrobatics](../../core-rules/skills/acrobatics.md) and a +2 to [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Training in War and Song](https://bg3.wiki/wiki/Training_in_War_and_Song)**: You gain [proficiency](../../core-rules/proficiency.md) with [Light armour](../../equipment/armour/armour.md) and in the [Performance](../../core-rules/skills/performance.md) skill. You also gain proficiency with [Daggers](https://bg3.wiki/wiki/Daggers), [Longswords](https://bg3.wiki/wiki/Longswords), [Rapiers](https://bg3.wiki/wiki/Rapiers), [Scimitars](https://bg3.wiki/wiki/Scimitars), [Shortswords](https://bg3.wiki/wiki/Shortswords), and [Sickles](https://bg3.wiki/wiki/Sickles).
+- **[Training in War and Song](../../features/passive/training-in-war-and-song.md)**: You gain [proficiency](../../core-rules/proficiency.md) with [Light armour](../../equipment/armour/armour.md) and in the [Performance](../../core-rules/skills/performance.md) skill. You also gain proficiency with [Daggers](../../equipment/other/daggers.md), [Longswords](../../equipment/other/longswords.md), [Rapiers](../../equipment/other/rapiers.md), [Scimitars](../../equipment/other/scimitars.md), [Shortswords](../../equipment/other/shortswords.md), and [Sickles](../../equipment/other/sickles.md).
 
 ### Level 5
 
-- **[Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 3**: Gain an additional use of Bladesong.
-- **[Bladesong](https://bg3.wiki/wiki/Bladesong)**: Bonus to AC and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) increases to +3.
+- **[Bladesong Power](../../features/other/bladesong-power.md): 3**: Gain an additional use of Bladesong.
+- **[Bladesong](../../features/actions/bladesong.md)**: Bonus to AC and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) increases to +3.
 
 ### Level 6
 
-- **[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)**: You can make an additional free attack after making an unarmed or weapon attack.
+- **[Extra Attack](../../features/passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 
 ### Level 9
 
-- **[Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 4**: Gain an additional use of Bladesong.
-- **[Bladesong](https://bg3.wiki/wiki/Bladesong)**: Bonus to AC and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) increases to +4.
+- **[Bladesong Power](../../features/other/bladesong-power.md): 4**: Gain an additional use of Bladesong.
+- **[Bladesong](../../features/actions/bladesong.md)**: Bonus to AC and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) increases to +4.
 
 ### Level 10
 
-- **[Song of Defence](https://bg3.wiki/wiki/Song_of_Defence)**: When you take damage during your [Bladesong](https://bg3.wiki/wiki/Bladesong), you can expend a spell slot to subtract 5 damage per spell slot.
+- **[Song of Defence](../../features/passive/song-of-defence.md)**: When you take damage during your [Bladesong](../../features/actions/bladesong.md), you can expend a spell slot to subtract 5 damage per spell slot.
 
 ## Bugs
 

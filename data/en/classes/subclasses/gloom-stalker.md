@@ -13,42 +13,42 @@ wiki_categories:
 
 # Gloom Stalker
 
-**Gloom Stalker** is a [subclass](https://bg3.wiki/wiki/Subclass) of [Ranger](https://bg3.wiki/wiki/Ranger). Gloom Stalkers specialize in taking out foes swiftly and ruthlessly from the shadows, gaining damage bonuses and increased movement speed.
+**Gloom Stalker** is a [subclass](https://bg3.wiki/wiki/Subclass) of [Ranger](../ranger.md). Gloom Stalkers specialize in taking out foes swiftly and ruthlessly from the shadows, gaining damage bonuses and increased movement speed.
 
 > “ Emerging like a horrible gift from the envelope of darkness and shadow, you ambush and put down your foes before they can even scream. „
 
 ## Subclass features
 
-This subclass obtains all the features from its base class, [Ranger](https://bg3.wiki/wiki/Ranger), in addition to its unique features outlined below.
+This subclass obtains all the features from its base class, [Ranger](../ranger.md), in addition to its unique features outlined below.
 
 ### Level 3
 
-You gain the following spell. It is [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells):
+You gain the following spell. It is [Always Prepared](../../spells/spells.md):
 
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
+- [Disguise Self](../../spells/level-1/disguise-self.md)
 
-- **[Umbral Shroud](https://bg3.wiki/wiki/Umbral_Shroud) (Action)**: Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Umbral_Shroud_(Condition)) if you are obscured. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Umbral Shroud](../../features/actions/umbral-shroud.md) (Action)**: Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Umbral_Shroud_(Condition)) if you are obscured. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Superior Darkvision](https://bg3.wiki/wiki/Superior_Darkvision)**: Can see in the dark up to 24 m (80 ft).
+- **[Superior Darkvision](../../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
-- [Dread Ambusher (Melee)](https://bg3.wiki/wiki/Dread_Ambusher_(Melee)) On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.) [Dread Ambusher (Ranged)](https://bg3.wiki/wiki/Dread_Ambusher_(Ranged)) On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.) [Dread Ambusher: Hide](https://bg3.wiki/wiki/Dread_Ambusher:_Hide) (Bonus Action) Hide from enemies by succeeding at [Stealth checks](https://bg3.wiki/wiki/Stealth). Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location.
+- [Dread Ambusher (Melee)](../../features/actions/dread-ambusher-melee.md) On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.) [Dread Ambusher (Ranged)](../../features/actions/dread-ambusher-ranged.md) On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.) [Dread Ambusher: Hide](../../features/actions/dread-ambusher-hide.md) (Bonus Action) Hide from enemies by succeeding at [Stealth checks](../../core-rules/skills/stealth.md). Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location.
 
 ### Level 5
 
-You gain the following spell. It is [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells):
+You gain the following spell. It is [Always Prepared](../../spells/spells.md):
 
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
+- [Misty Step](../../spells/level-2/misty-step.md)
 
 ### Level 7
 
-- **[Iron Mind](https://bg3.wiki/wiki/Iron_Mind)**: You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Iron Mind](../../features/passive/iron-mind.md)**: You gain [Proficiency](../../core-rules/proficiency.md) in [Wisdom](../../core-rules/abilities/wisdom.md) and [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throws](../../core-rules/saving-throws.md).
 
 ### Level 9
 
-You gain the following spell. It is [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells):
+You gain the following spell. It is [Always Prepared](../../spells/spells.md):
 
-- [Fear](https://bg3.wiki/wiki/Fear)
+- [Fear](../../spells/level-3/fear.md)
 
 ### Level 11
 
-- **[Stalker's Flurry](https://bg3.wiki/wiki/Stalker%27s_Flurry)**: When you miss with a weapon attack, you can make another one for free.
+- **[Stalker's Flurry](../../features/passive/stalkers-flurry.md)**: When you miss with a weapon attack, you can make another one for free.

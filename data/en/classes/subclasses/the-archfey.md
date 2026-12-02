@@ -23,29 +23,29 @@ wiki_categories:
 
 ### Level 1
 
-- **[Fey Presence](https://bg3.wiki/wiki/Fey_Presence) (Action)**: [Charm](../../conditions/charmed.md) or [Frighten](../../conditions/frightened.md) nearby foes with the feywild's beguiling, disturbing magics. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Fey Presence](../../features/actions/fey-presence.md) (Action)**: [Charm](../../conditions/charmed.md) or [Frighten](../../conditions/frightened.md) nearby foes with the feywild's beguiling, disturbing magics. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **Expanded Spell List**: 1st Level Spells • [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)<br>• [Sleep](https://bg3.wiki/wiki/Sleep)
+- **Expanded Spell List**: 1st Level Spells • [Faerie Fire](../../spells/level-1/faerie-fire.md)<br>• [Sleep](../../spells/level-1/sleep.md)
 
 ### Level 3
 
-- **Expanded Spell List**: 2nd Level Spells • [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions)<br>• [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force)
+- **Expanded Spell List**: 2nd Level Spells • [Calm Emotions](../../spells/level-2/calm-emotions.md)<br>• [Phantasmal Force](../../spells/level-2/phantasmal-force.md)
 
 ### Level 5
 
-- **Expanded Spell List**: 3rd Level Spells • [Blink](https://bg3.wiki/wiki/Blink)<br>• [Plant Growth](https://bg3.wiki/wiki/Plant_Growth)
+- **Expanded Spell List**: 3rd Level Spells • [Blink](../../spells/level-3/blink.md)<br>• [Plant Growth](../../spells/level-3/plant-growth.md)
 
 ### Level 6
 
-- **[Misty Escape](https://bg3.wiki/wiki/Misty_Escape) (Reaction)**: Upon taking damage, become [Invisible](https://bg3.wiki/wiki/Invisible_(Misty_Escape)_(Condition)). On your next turn, you can cast [Misty Step](https://bg3.wiki/wiki/Misty_Step), though this will break your invisibility.
+- **[Misty Escape](../../features/passive/misty-escape.md) (Reaction)**: Upon taking damage, become [Invisible](../../conditions/invisible-misty-escape.md). On your next turn, you can cast [Misty Step](../../spells/level-2/misty-step.md), though this will break your invisibility.
 
 ### Level 7
 
-- **Expanded Spell List**: 4th Level Spells • [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)<br>• [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility)
+- **Expanded Spell List**: 4th Level Spells • [Dominate Beast](../../spells/level-4/dominate-beast.md)<br>• [Greater Invisibility](../../spells/level-4/greater-invisibility.md)
 
 ### Level 9
 
-- **Expanded Spell List**: 5th Level Spells • [Dominate Person](https://bg3.wiki/wiki/Dominate_Person)<br>• [Seeming](https://bg3.wiki/wiki/Seeming)
+- **Expanded Spell List**: 5th Level Spells • [Dominate Person](../../spells/level-5/dominate-person.md)<br>• [Seeming](../../spells/level-5/seeming.md)
 
 ### Level 10
 

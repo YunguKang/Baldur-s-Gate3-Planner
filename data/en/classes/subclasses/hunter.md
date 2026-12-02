@@ -28,9 +28,9 @@ This subclass obtains all the features from its base class, [Ranger](../ranger.m
 
 | Hunter's Prey | Description | Actions |
 |---|---|---|
-| [Colossus Slayer](https://bg3.wiki/wiki/Colossus_Slayer) | Once per turn, your weapon attack deals an extra **1d8** damage if the target is below its [Hit Point](https://bg3.wiki/wiki/Hit_Points) maximum. | - |
-| [Giant Killer](https://bg3.wiki/wiki/Giant_Killer) | If a [Large](https://bg3.wiki/wiki/Creature_Size) or bigger creature attacks you, you can use your [Reaction](../../core-rules/resources.md) to make a melee attack. | - |
-| [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker) | Target two creatures standing close to each other, attacking them in quick succession. | • [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee))<br>• [Horde Breaker (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_(Ranged)) |
+| [Colossus Slayer](../../features/passive/colossus-slayer.md) | Once per turn, your weapon attack deals an extra **1d8** damage if the target is below its [Hit Point](../../core-rules/hit-points.md) maximum. | - |
+| [Giant Killer](../../features/passive/giant-killer.md) | If a [Large](https://bg3.wiki/wiki/Creature_Size) or bigger creature attacks you, you can use your [Reaction](../../core-rules/resources.md) to make a melee attack. | - |
+| [Horde Breaker](../../features/passive/horde-breaker.md) | Target two creatures standing close to each other, attacking them in quick succession. | • [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee))<br>• [Horde Breaker (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_(Ranged)) |
 
 ### Level 7
 
@@ -38,12 +38,12 @@ This subclass obtains all the features from its base class, [Ranger](../ranger.m
 
 | Defensive Tactics | Description |
 |---|---|
-| [Escape the Horde](https://bg3.wiki/wiki/Escape_the_Horde) | [Opportunity Attacks](../../features/passive/opportunity-attack.md) against you have [Disadvantage](../../core-rules/advantage.md). |
-| [Steel Will](https://bg3.wiki/wiki/Steel_Will) | [Advantage](../../core-rules/advantage.md) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Frightened](../../conditions/frightened.md). |
-| [Multiattack Defence](https://bg3.wiki/wiki/Multiattack_Defence) | When an enemy attacks you, they suffer -4 penalty to additional [Attack Rolls](../../core-rules/attacks.md) against you until start of their next turn. |
+| [Escape the Horde](../../features/passive/escape-the-horde.md) | [Opportunity Attacks](../../features/passive/opportunity-attack.md) against you have [Disadvantage](../../core-rules/advantage.md). |
+| [Steel Will](../../features/passive/steel-will.md) | [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md). |
+| [Multiattack Defence](../../features/passive/multiattack-defence.md) | When an enemy attacks you, they suffer -4 penalty to additional [Attack Rolls](../../core-rules/attacks.md) against you until start of their next turn. |
 
 ### Level 11
 
-- **[Volley](https://bg3.wiki/wiki/Volley) (Action)**: Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
+- **[Volley](../../features/actions/volley.md) (Action)**: Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
-- **[Whirlwind Attack](https://bg3.wiki/wiki/Whirlwind_Attack) (Action)**: Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target.
+- **[Whirlwind Attack](../../features/actions/whirlwind-attack.md) (Action)**: Strike out at all nearby foes, making separate [Attack Rolls](../../core-rules/attacks.md) against each target.

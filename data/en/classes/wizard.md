@@ -13,7 +13,7 @@ wiki_categories:
 
 # Wizard
 
-**Wizard** is a character [class](classes.md) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3).
+**Wizard** is a character [class](classes.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Wizards master the arcane by specialising in individual schools of magic, combining ancient spells with modern research. „
 
@@ -32,15 +32,15 @@ The Wizard subclasses, also known as **Schools**, are:
 
 - [Enchantment](subclasses/enchantment-school.md)
 - [Evocation](subclasses/evocation-school.md)
-- [Illusion](https://bg3.wiki/wiki/Illusion_School)
-- [Necromancy](https://bg3.wiki/wiki/Necromancy_School)
-- [Transmutation](https://bg3.wiki/wiki/Transmutation_School)
+- [Illusion](subclasses/illusion-school.md)
+- [Necromancy](subclasses/necromancy-school.md)
+- [Transmutation](subclasses/transmutation-school.md)
 
 ## Class Progression
 
-| Level | Proficiency Bonus | Features | [Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge) | Cantrips Known | Spells Learned | 1st | 2nd | 3rd | 4th | 5th | 6th |
+| Level | Proficiency Bonus | Features | [Arcane Recovery Charges](../features/other/arcane-recovery-charge.md) | Cantrips Known | Spells Learned | 1st | 2nd | 3rd | 4th | 5th | 6th |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1st | +2 | Spellcasting, [Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery), [Transcribing scrolls](../core-rules/transcribing-scrolls.md) | 1 | 3 | 6 | 2 | - | - | - | - | - |
+| 1st | +2 | Spellcasting, [Arcane Recovery](../features/actions/arcane-recovery.md), [Transcribing scrolls](../core-rules/transcribing-scrolls.md) | 1 | 3 | 6 | 2 | - | - | - | - | - |
 | 2nd | +2 | Choose a subclass | 1 | 3 | 8 | 3 | - | - | - | - | - |
 | 3rd | +2 | - | 2 | 3 | 10 | 4 | 2 | - | - | - | - |
 | 4th | +2 | [Feat](../feats/feats.md) | 2 | 4 | 12 | 4 | 3 | - | - | - | - |
@@ -53,7 +53,7 @@ The Wizard subclasses, also known as **Schools**, are:
 | 11th | +4 | - | 6 | 5 | 26 | 4 | 3 | 3 | 3 | 2 | 1 |
 | 12th | +4 | [Feat](../feats/feats.md) | 6 | 5 | 28 | 4 | 3 | 3 | 3 | 2 | 1 |
 
-**Note:** [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is based on [character level](../core-rules/character-level.md), not class level. It is included in the table for convenience.
+**Note:** [Proficiency bonus](../core-rules/proficiency.md) is based on [character level](../core-rules/character-level.md), not class level. It is included in the table for convenience.
 
 ## Class information
 
@@ -67,17 +67,17 @@ The Wizard subclasses, also known as **Schools**, are:
   - [Constitution](../core-rules/abilities/constitution.md) for Hit Points and [Concentration](../core-rules/concentration.md) checks
   - [Dexterity](../core-rules/abilities/dexterity.md) for [Armour Class](../core-rules/armour-class.md)
 - **Spellcasting Ability**: [Intelligence](../core-rules/abilities/intelligence.md)
-- **[Prepared spells](https://bg3.wiki/wiki/Prepared_spells)**: You may swap your Prepared Spells at any time while out of combat, but can only have a certain number of Spells prepared at a time. The Spells must be of a level for which you have Spell Slots. For a list of spells available to the Wizard, see: [List of Wizard spells](https://bg3.wiki/wiki/List_of_Wizard_spells).
-- **[Transcribing scrolls](../core-rules/transcribing-scrolls.md)**: A Wizard who finds a [scroll](https://bg3.wiki/wiki/Scroll) for a spell they do not know may permanently copy that spell into their spellbook at the cost of the scroll and 50 gp per level of the spell. The spell must be on the [Wizard class spell list](https://bg3.wiki/wiki/List_of_Wizard_spells), and be one for which the Wizard has a spell slot, even if they obtained it by multiclassing (so a L4 Cleric / L1 Wizard can transcribe Level 3 spells). For information about how this interacts with [multiclassing](https://bg3.wiki/wiki/Multiclassing), class changes, and unobtainable scrolls, see [the dedicated page for this feature](../core-rules/transcribing-scrolls.md).
+- **[Prepared spells](../spells/spells.md)**: You may swap your Prepared Spells at any time while out of combat, but can only have a certain number of Spells prepared at a time. The Spells must be of a level for which you have Spell Slots. For a list of spells available to the Wizard, see: [List of Wizard spells](../spells/lists/list-of-wizard-spells.md).
+- **[Transcribing scrolls](../core-rules/transcribing-scrolls.md)**: A Wizard who finds a [scroll](../disambiguation/scroll.md) for a spell they do not know may permanently copy that spell into their spellbook at the cost of the scroll and 50 gp per level of the spell. The spell must be on the [Wizard class spell list](../spells/lists/list-of-wizard-spells.md), and be one for which the Wizard has a spell slot, even if they obtained it by multiclassing (so a L4 Cleric / L1 Wizard can transcribe Level 3 spells). For information about how this interacts with [multiclassing](classes.md), class changes, and unobtainable scrolls, see [the dedicated page for this feature](../core-rules/transcribing-scrolls.md).
 
 ### Starting Proficiencies
 
 - **Saving throw proficiencies**: [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md)
-- **Equipment proficiencies**: [Daggers](https://bg3.wiki/wiki/Daggers), [Quarterstaves](https://bg3.wiki/wiki/Quarterstaves), [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+- **Equipment proficiencies**: [Daggers](../equipment/other/daggers.md), [Quarterstaves](../equipment/other/quarterstaves.md), [Light Crossbows](../equipment/other/light-crossbows.md)
 - **Skills with proficiency (Choose 2)**
   - [Arcana](../core-rules/skills/arcana.md), [History](../core-rules/skills/history.md), [Investigation](../core-rules/skills/investigation.md), [Insight](../core-rules/skills/insight.md), [Medicine](../core-rules/skills/medicine.md), [Religion](../core-rules/skills/religion.md)
-  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is +2.
-- **Starting Equipment**: [Quarterstaff](../equipment/weapons/quarterstaff.md), [Simple Robe](https://bg3.wiki/wiki/Simple_Robe) (green variant), [Simple Boots](https://bg3.wiki/wiki/Simple_Boots)
+  - You receive a bonus to every [Skill](../character-creation/character-creation.md) that you are [Proficient](../core-rules/proficiency.md) in. At character level 1 the [Proficiency Bonus](../core-rules/proficiency.md) is +2.
+- **Starting Equipment**: [Quarterstaff](../equipment/weapons/quarterstaff.md), [Simple Robe](../equipment/armour/simple-robe.md) (green variant), [Simple Boots](../equipment/footwear/simple-boots.md)
 
 ### Multiclass Proficiencies
 
@@ -89,210 +89,210 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 1
 
-[Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery) (Action + Arcane Recovery Charge) Replenish [Spell Slots](../spells/spells.md) while out of combat. You cannot restore spell slots above 5th level.
+[Arcane Recovery](../features/actions/arcane-recovery.md) (Action + Arcane Recovery Charge) Replenish [Spell Slots](../spells/spells.md) while out of combat. You cannot restore spell slots above 5th level.
 
 - Once per day out of combat, you can recover expended Spell Slots.
-- **[Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 1**: The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spell_Slots) the Arcane Recovery action can restore.
+- **[Arcane Recovery Charges](../features/other/arcane-recovery-charge.md): 1**: The combined number and level of [Spell Slots](../spells/spells.md) the Arcane Recovery action can restore.
 
-- **Spellcasting**: Level 1 Spell Slots Unlocked: 2 You gain two Level 1 Spell Slots. Cantrips Known: 3 Choose 3 Cantrips from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spellcasting**: Level 1 Spell Slots Unlocked: 2 You gain two Level 1 Spell Slots. Cantrips Known: 3 Choose 3 Cantrips from the [Wizard spell list](../spells/lists/list-of-wizard-spells.md).
 
-- **Spells Learned: 6**: Choose 6 Spells from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 6**: Choose 6 Spells from the [Wizard spell list](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells = 1 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell.)*
 
 - **New Cantrips available**
 
-- [Acid Splash](https://bg3.wiki/wiki/Acid_Splash)
-- [Blade Ward](https://bg3.wiki/wiki/Blade_Ward)
-- [Bone Chill](https://bg3.wiki/wiki/Bone_Chill)
-- [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)
-- [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew)
-- [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights)
-- [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt)
-- [Friends](https://bg3.wiki/wiki/Friends)
-- [Light](https://bg3.wiki/wiki/Light)
-- [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)
-- [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
-- [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost)
-- [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp)
-- [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead)
-- [True Strike](https://bg3.wiki/wiki/True_Strike)
+- [Acid Splash](../spells/level-0/acid-splash.md)
+- [Blade Ward](../spells/level-0/blade-ward.md)
+- [Bone Chill](../spells/level-0/bone-chill.md)
+- [Booming Blade](../spells/level-0/booming-blade.md)
+- [Bursting Sinew](../spells/level-0/bursting-sinew.md)
+- [Dancing Lights](../spells/level-0/dancing-lights.md)
+- [Fire Bolt](../spells/level-0/fire-bolt.md)
+- [Friends](../spells/level-0/friends.md)
+- [Light](../spells/level-0/light.md)
+- [Mage Hand](../spells/level-0/mage-hand.md)
+- [Minor Illusion](../spells/level-0/minor-illusion.md)
+- [Poison Spray](../spells/level-0/poison-spray.md)
+- [Ray of Frost](../spells/level-0/ray-of-frost.md)
+- [Shocking Grasp](../spells/level-0/shocking-grasp.md)
+- [Toll the Dead](../spells/level-0/toll-the-dead.md)
+- [True Strike](../spells/level-0/true-strike.md)
 
 - **New 1st Level Spells available**
 
-- [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)
-- [Charm Person](https://bg3.wiki/wiki/Charm_Person)
-- [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
-- [Colour Spray](https://bg3.wiki/wiki/Colour_Spray)
+- [Burning Hands](../spells/level-1/burning-hands.md)
+- [Charm Person](../spells/level-1/charm-person.md)
+- [Chromatic Orb](../spells/level-1/chromatic-orb.md)
+- [Colour Spray](../spells/level-1/colour-spray.md)
 - [Disguise Self](../spells/level-1/disguise-self.md)
-- [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
-- [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat)
-- [False Life](https://bg3.wiki/wiki/False_Life)
-- [Feather Fall](https://bg3.wiki/wiki/Feather_Fall)
+- [Enhance Leap](../spells/level-1/enhance-leap.md)
+- [Expeditious Retreat](../spells/level-1/expeditious-retreat.md)
+- [False Life](../spells/level-1/false-life.md)
+- [Feather Fall](../spells/level-1/feather-fall.md)
 - [Find Familiar](../spells/level-1/find-familiar.md)
 - [Fog Cloud](../spells/level-1/fog-cloud.md)
-- [Grease](https://bg3.wiki/wiki/Grease)
+- [Grease](../spells/level-1/grease.md)
 - [Ice Knife](../spells/level-1/ice-knife.md)
-- [Longstrider](https://bg3.wiki/wiki/Longstrider)
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour)
+- [Longstrider](../spells/level-1/longstrider.md)
+- [Mage Armour](../spells/level-1/mage-armour.md)
 - [Magic Missile](../spells/level-1/magic-missile.md)
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)
-- [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-- [Shield](https://bg3.wiki/wiki/Shield_(spell))
-- [Sleep](https://bg3.wiki/wiki/Sleep)
-- [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha's_Hideous_Laughter)
+- [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md)
+- [Ray of Sickness](../spells/level-1/ray-of-sickness.md)
+- [Shield](../spells/level-1/shield-spell.md)
+- [Sleep](../spells/level-1/sleep.md)
+- [Tasha's Hideous Laughter](../spells/level-1/tashas-hideous-laughter.md)
 - [Thunderwave](../spells/level-1/thunderwave.md)
-- [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt)
+- [Witch Bolt](../spells/level-1/witch-bolt.md)
 
 ### Level 2
 
 - **Spellcasting**: Level 1 Spell Slots Unlocked: 3 You gain an additional Level 1 Spell Slot.
 
-- **Spells Learned: 8**: Learn 2 additional **1st Level Spells** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 8**: Learn 2 additional **1st Level Spells** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 2 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell.)*
 
 #### Select a Subclass (School)
 
 | [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](subclasses/bladesinging.md) | [Conjuration School](subclasses/conjuration-school.md) |
 |---|---|---|
-| [Abjuration Savant](subclasses/abjuration-school.md) Halves the cost to learn [Abjuration spells](../lists/abjuration.md) from [scrolls](../items/consumables/scrolls.md). [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) | • [Bladesong](https://bg3.wiki/wiki/Bladesong)<br>• [Training in War and Song](https://bg3.wiki/wiki/Training_in_War_and_Song) | [Conjuration Savant](subclasses/conjuration-school.md) Halves the cost to learn [Conjuration spells](../lists/conjuration.md) from [scrolls](../items/consumables/scrolls.md). • [Minor Conjuration: Create Water](https://bg3.wiki/wiki/Minor_Conjuration:_Create_Water) |
+| [Abjuration Savant](subclasses/abjuration-school.md) Halves the cost to learn [Abjuration spells](../lists/abjuration.md) from [scrolls](../items/consumables/scrolls.md). [Arcane Ward](../features/passive/arcane-ward.md) | • [Bladesong](../features/actions/bladesong.md)<br>• [Training in War and Song](../features/passive/training-in-war-and-song.md) | [Conjuration Savant](subclasses/conjuration-school.md) Halves the cost to learn [Conjuration spells](../lists/conjuration.md) from [scrolls](../items/consumables/scrolls.md). • [Minor Conjuration: Create Water](../features/actions/minor-conjuration-create-water.md) |
 
 | [Divination School](subclasses/divination-school.md) | [Enchantment School](subclasses/enchantment-school.md) | [Evocation School](subclasses/evocation-school.md) |
 |---|---|---|
-| [Divination Savant](subclasses/divination-school.md) Halves the cost to learn [Divination spells](../lists/divination.md) from [scrolls](../items/consumables/scrolls.md). • [Portent](https://bg3.wiki/wiki/Portent) | [Enchantment Savant](subclasses/enchantment-school.md) Halves the cost to learn [Enchantment spells](../lists/enchantment-school.md) from [scrolls](../items/consumables/scrolls.md). • [Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze) | [Evocation Savant](subclasses/evocation-school.md) Halves the cost to learn [Evocation spells](../lists/evocation.md) from [scrolls](../items/consumables/scrolls.md). • [Sculpt Spells](https://bg3.wiki/wiki/Sculpt_Spells) |
+| [Divination Savant](subclasses/divination-school.md) Halves the cost to learn [Divination spells](../lists/divination.md) from [scrolls](../items/consumables/scrolls.md). • [Portent](../features/passive/portent.md) | [Enchantment Savant](subclasses/enchantment-school.md) Halves the cost to learn [Enchantment spells](../lists/enchantment-school.md) from [scrolls](../items/consumables/scrolls.md). • [Hypnotic Gaze](../features/actions/hypnotic-gaze.md) | [Evocation Savant](subclasses/evocation-school.md) Halves the cost to learn [Evocation spells](../lists/evocation.md) from [scrolls](../items/consumables/scrolls.md). • [Sculpt Spells](../features/passive/sculpt-spells.md) |
 
-| [Illusion School](https://bg3.wiki/wiki/Illusion_School) | [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) | [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) |
+| [Illusion School](subclasses/illusion-school.md) | [Necromancy School](subclasses/necromancy-school.md) | [Transmutation School](subclasses/transmutation-school.md) |
 |---|---|---|
-| [Illusion Savant](https://bg3.wiki/wiki/Illusion_Savant) Halves the cost to learn [Illusion spells](https://bg3.wiki/wiki/Illusion_spells) from [scrolls](../items/consumables/scrolls.md). • [Improved Minor Illusion](https://bg3.wiki/wiki/Improved_Minor_Illusion) | [Necromancy Savant](https://bg3.wiki/wiki/Necromancy_Savant) Halves the cost to learn [Necromancy spells](https://bg3.wiki/wiki/Necromancy_spells) from [scrolls](../items/consumables/scrolls.md). • [Grim Harvest](https://bg3.wiki/wiki/Grim_Harvest) | [Transmutation Savant](https://bg3.wiki/wiki/Transmutation_Savant) Halves the cost to learn [Transmutation spells](https://bg3.wiki/wiki/Transmutation_spells) from [scrolls](../items/consumables/scrolls.md). • [Experimental Alchemy](https://bg3.wiki/wiki/Experimental_Alchemy) |
+| [Illusion Savant](subclasses/illusion-school.md) Halves the cost to learn [Illusion spells](../lists/illusion.md) from [scrolls](../items/consumables/scrolls.md). • [Improved Minor Illusion](../spells/level-0/improved-minor-illusion.md) | [Necromancy Savant](subclasses/necromancy-school.md) Halves the cost to learn [Necromancy spells](../lists/necromancy.md) from [scrolls](../items/consumables/scrolls.md). • [Grim Harvest](../features/passive/grim-harvest.md) | [Transmutation Savant](subclasses/transmutation-school.md) Halves the cost to learn [Transmutation spells](../lists/transmutation.md) from [scrolls](../items/consumables/scrolls.md). • [Experimental Alchemy](../features/passive/experimental-alchemy.md) |
 
 ### Level 3
 
-- **[Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 2**: The combined number and level of [Spell slots](https://bg3.wiki/wiki/Spell_slots) the Arcane Recovery action can restore.
+- **[Arcane Recovery Charges](../features/other/arcane-recovery-charge.md): 2**: The combined number and level of [Spell slots](../spells/spells.md) the Arcane Recovery action can restore.
 
 - **Spellcasting**: Level 1 Spell Slots Unlocked: 4 You gain an additional Level 1 Spell Slots. Level 2 Spell Slots Unlocked: 2 You gain two Level 2 Spell Slots.
 
-- **Spells Learned: 10**: Learn 2 additional **1st or 2nd Level Spells** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 10**: Learn 2 additional **1st or 2nd Level Spells** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 3 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell.)*
 
 - **New 2nd Level Spells available**
 
-- [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock)
-- [Blindness](https://bg3.wiki/wiki/Blindness)
-- [Blur](https://bg3.wiki/wiki/Blur)
-- [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers)
-- [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness)
+- [Arcane Lock](../spells/level-2/arcane-lock.md)
+- [Blindness](../spells/level-2/blindness.md)
+- [Blur](../spells/level-2/blur.md)
+- [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md)
+- [Crown of Madness](../spells/level-2/crown-of-madness.md)
 - [Darkness](../spells/level-2/darkness.md)
-- [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell))
-- [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts)
-- [Enlarge/Reduce](https://bg3.wiki/wiki/Enlarge/Reduce)
-- [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)
-- [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)
-- [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-- [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell))
-- [Knock](https://bg3.wiki/wiki/Knock)
-- [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon)
-- [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf's_Acid_Arrow)
-- [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-- [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force)
-- [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement)
-- [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray)
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility)
-- [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade)
-- [Shatter](https://bg3.wiki/wiki/Shatter)
-- [Web](https://bg3.wiki/wiki/Web)
+- [Darkvision](../spells/level-2/darkvision-spell.md)
+- [Detect Thoughts](../spells/level-2/detect-thoughts.md)
+- [Enlarge/Reduce](../spells/level-2/enlarge-reduce.md)
+- [Flaming Sphere](../spells/level-2/flaming-sphere.md)
+- [Gust of Wind](../spells/level-2/gust-of-wind.md)
+- [Hold Person](../spells/level-2/hold-person.md)
+- [Invisibility](../spells/level-2/invisibility-spell.md)
+- [Knock](../spells/level-2/knock.md)
+- [Magic Weapon](../spells/level-2/magic-weapon.md)
+- [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md)
+- [Mirror Image](../spells/level-2/mirror-image.md)
+- [Misty Step](../spells/level-2/misty-step.md)
+- [Phantasmal Force](../spells/level-2/phantasmal-force.md)
+- [Ray of Enfeeblement](../spells/level-2/ray-of-enfeeblement.md)
+- [Scorching Ray](../spells/level-2/scorching-ray.md)
+- [See Invisibility](../spells/level-2/see-invisibility.md)
+- [Shadow Blade](../spells/level-2/shadow-blade.md)
+- [Shatter](../spells/level-2/shatter.md)
+- [Web](../spells/level-2/web.md)
 
 ### Level 4
 
 - Choose a [Feat](../feats/feats.md).
 
-- **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 4 Choose 1 additional Cantrip from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spellcasting**: Level 2 Spell Slots Unlocked: 3 You gain an additional Level 2 Spell Slot. Cantrips Known: 4 Choose 1 additional Cantrip from the [Wizard spell list](../spells/lists/list-of-wizard-spells.md).
 
-- **Spells Learned: 12**: Learn 2 additional **1st or 2nd Level Spells** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 12**: Learn 2 additional **1st or 2nd Level Spells** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 4 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell.*
 
 ### Level 5
 
-- **[Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 3**: The combined number and level of [Spell slots](https://bg3.wiki/wiki/Spell_slots) the Arcane Recovery action can restore.
+- **[Arcane Recovery Charges](../features/other/arcane-recovery-charge.md): 3**: The combined number and level of [Spell slots](../spells/spells.md) the Arcane Recovery action can restore.
 
 - **Spellcasting**: Level 3 Spell Slots Unlocked: 2 You gain two Level 3 Spell Slots.
 
-- **Spells Learned: 14**: Learn 2 additional Spells up to **3rd Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 14**: Learn 2 additional Spells up to **3rd Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 5 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 - **New 3rd Level Spells available**
 
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
-- [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)
-- [Blink](https://bg3.wiki/wiki/Blink)
-- [Counterspell](https://bg3.wiki/wiki/Counterspell)
-- [Fear](https://bg3.wiki/wiki/Fear)
-- [Feign Death](https://bg3.wiki/wiki/Feign_Death)
+- [Animate Dead](../spells/level-3/animate-dead.md)
+- [Bestow Curse](../spells/level-3/bestow-curse.md)
+- [Blink](../spells/level-3/blink.md)
+- [Counterspell](../spells/level-3/counterspell.md)
+- [Fear](../spells/level-3/fear.md)
+- [Feign Death](../spells/level-3/feign-death.md)
 - [Fireball](../spells/level-3/fireball.md)
-- [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form)
-- [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding)
-- [Grant Flight](https://bg3.wiki/wiki/Grant_Flight)
+- [Gaseous Form](../spells/level-3/gaseous-form.md)
+- [Glyph of Warding](../spells/level-3/glyph-of-warding.md)
+- [Grant Flight](../spells/level-3/grant-flight.md)
 - [Haste](../spells/level-3/haste.md)
-- [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern)
-- [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)
-- [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy)
-- [Remove Curse](https://bg3.wiki/wiki/Remove_Curse)
-- [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-- [Slow](https://bg3.wiki/wiki/Slow)
-- [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud)
-- [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
+- [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md)
+- [Lightning Bolt](../spells/level-3/lightning-bolt.md)
+- [Protection from Energy](../spells/level-3/protection-from-energy.md)
+- [Remove Curse](../spells/level-3/remove-curse.md)
+- [Sleet Storm](../spells/level-3/sleet-storm.md)
+- [Slow](../spells/level-3/slow.md)
+- [Stinking Cloud](../spells/level-3/stinking-cloud.md)
+- [Vampiric Touch](../spells/level-3/vampiric-touch.md)
 
 #### Subclass Features
 
 - [Bladesinging](subclasses/bladesinging.md)
-- • [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 3
+- • [Bladesong Power](../features/other/bladesong-power.md): 3
 
 ### Level 6
 
 - **Spellcasting**: Level 3 Spell Slots Unlocked: 3 You gain one Level 3 Spell Slot.
 
-- **Spells Learned: 16**: Learn 2 additional Spells up to **3rd Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 16**: Learn 2 additional Spells up to **3rd Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 6 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 #### Subclass features
 
 | [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](subclasses/bladesinging.md) | [Conjuration School](subclasses/conjuration-school.md) |
 |---|---|---|
-| [Projected Ward](https://bg3.wiki/wiki/Projected_Ward) | [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) | [Benign Transposition](../features/actions/benign-transposition-teleport.md) |
+| [Projected Ward](../features/passive/projected-ward.md) | [Extra Attack](../features/passive/extra-attack.md) | [Benign Transposition](../features/actions/benign-transposition-teleport.md) |
 
 | [Divination School](subclasses/divination-school.md) | [Enchantment School](subclasses/enchantment-school.md) | [Evocation School](subclasses/evocation-school.md) |
 |---|---|---|
-| [Expert Divination](https://bg3.wiki/wiki/Expert_Divination) | [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) | [Potent Cantrip](https://bg3.wiki/wiki/Potent_Cantrip) |
+| [Expert Divination](../features/passive/expert-divination.md) | [Instinctive Charm](../features/passive/instinctive-charm.md) | [Potent Cantrip](../features/passive/potent-cantrip.md) |
 
-| [Illusion School](https://bg3.wiki/wiki/Illusion_School) | [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) | [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) |
+| [Illusion School](subclasses/illusion-school.md) | [Necromancy School](subclasses/necromancy-school.md) | [Transmutation School](subclasses/transmutation-school.md) |
 |---|---|---|
-| [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(class_action)) | • [Undead Thralls: Animate Dead](https://bg3.wiki/wiki/Undead_Thralls:_Animate_Dead)<br>• [Undead Thralls: Additional Undead](https://bg3.wiki/wiki/Undead_Thralls:_Additional_Undead)<br>• [Undead Thralls: Better Summons](https://bg3.wiki/wiki/Undead_Thralls:_Better_Summons) | [Transmuter's Stone](https://bg3.wiki/wiki/Transmuter's_Stone) |
+| [See Invisibility](../features/actions/see-invisibility-class-action.md) | • [Undead Thralls: Animate Dead](../features/passive/undead-thralls-animate-dead.md)<br>• [Undead Thralls: Additional Undead](../features/passive/undead-thralls-additional-undead.md)<br>• [Undead Thralls: Better Summons](../features/passive/undead-thralls-better-summons.md) | [Transmuter's Stone](../features/actions/transmuters-stone.md) |
 
 ### Level 7
 
-- **[Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 4**: The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spell_Slots) the Arcane Recovery action can restore.
+- **[Arcane Recovery Charges](../features/other/arcane-recovery-charge.md): 4**: The combined number and level of [Spell Slots](../spells/spells.md) the Arcane Recovery action can restore.
 
 - **Spellcasting**: Level 4 Spell Slots Unlocked: 1 You gain one Level 4 Spell Slot.
 
-- **Spells Learned: 18**: Learn 2 additional Spells up to **4th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 18**: Learn 2 additional Spells up to **4th Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 7 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 - **New 4th Level Spells available**
 
-- [Banishment](https://bg3.wiki/wiki/Banishment)
-- [Blight](https://bg3.wiki/wiki/Blight)
-- [Confusion](https://bg3.wiki/wiki/Confusion)
-- [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
-- [Dimension Door](https://bg3.wiki/wiki/Dimension_Door)
-- [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard's_Black_Tentacles)
-- [Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
-- [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility)
-- [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
-- [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke's_Resilient_Sphere)
-- [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer)
-- [Polymorph](https://bg3.wiki/wiki/Polymorph)
-- [Stoneskin](https://bg3.wiki/wiki/Stoneskin)
-- [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
+- [Banishment](../spells/level-4/banishment.md)
+- [Blight](../spells/level-4/blight.md)
+- [Confusion](../spells/level-4/confusion.md)
+- [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md)
+- [Dimension Door](../spells/level-4/dimension-door.md)
+- [Evard's Black Tentacles](../spells/level-4/evards-black-tentacles.md)
+- [Fire Shield](../spells/level-4/fire-shield.md)
+- [Greater Invisibility](../spells/level-4/greater-invisibility.md)
+- [Ice Storm](../spells/level-4/ice-storm.md)
+- [Otiluke's Resilient Sphere](../spells/level-4/otilukes-resilient-sphere.md)
+- [Phantasmal Killer](../spells/level-4/phantasmal-killer.md)
+- [Polymorph](../spells/level-4/polymorph.md)
+- [Stoneskin](../spells/level-4/stoneskin.md)
+- [Wall of Fire](../spells/level-4/wall-of-fire.md)
 
 ### Level 8
 
@@ -300,96 +300,96 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **Spellcasting**: Level 4 Spell Slots Unlocked: 2 You gain one Level 4 Spell Slot.
 
-- **Spells Learned: 20**: Learn 2 additional Spells up to **4th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 20**: Learn 2 additional Spells up to **4th Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 8 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 ### Level 9
 
-- **[Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 5**: The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spell_Slots) the Arcane Recovery action can restore.
+- **[Arcane Recovery Charges](../features/other/arcane-recovery-charge.md): 5**: The combined number and level of [Spell Slots](../spells/spells.md) the Arcane Recovery action can restore.
 
 - **Spellcasting**: Level 4 Spell Slots Unlocked: 3 You gain one Level 4 Spell Slot. Level 5 Spell Slots Unlocked: 1 You gain one Level 5 Spell Slot.
 
-- **Spells Learned: 22**: Learn 2 additional Spells up to **5th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 22**: Learn 2 additional Spells up to **5th Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 9 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 - **New 5th Level Spells available**
 
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill)
-- [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)
-- [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
-- [Dominate Person](https://bg3.wiki/wiki/Dominate_Person)
-- [Hold Monster](https://bg3.wiki/wiki/Hold_Monster)
-- [Planar Binding](https://bg3.wiki/wiki/Planar_Binding)
-- [Seeming](https://bg3.wiki/wiki/Seeming)
-- [Telekinesis](https://bg3.wiki/wiki/Telekinesis)
-- [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
+- [Cloudkill](../spells/level-5/cloudkill.md)
+- [Cone of Cold](../spells/level-5/cone-of-cold.md)
+- [Conjure Elemental](../spells/level-5/conjure-elemental.md)
+- [Dominate Person](../spells/level-5/dominate-person.md)
+- [Hold Monster](../spells/level-5/hold-monster.md)
+- [Planar Binding](../spells/level-5/planar-binding.md)
+- [Seeming](../spells/level-5/seeming.md)
+- [Telekinesis](../spells/level-5/telekinesis.md)
+- [Wall of Stone](../spells/level-5/wall-of-stone.md)
 
 #### Subclass Features
 
 - [Bladesinging](subclasses/bladesinging.md)
-- [Bladesong Power](https://bg3.wiki/wiki/Bladesong_Power): 4
+- [Bladesong Power](../features/other/bladesong-power.md): 4
 
 ### Level 10
 
-- **Spellcasting**: Level 5 Spell Slots Unlocked: 2 You gain one Level 5 Spell Slot. Cantrips Known: 5 Choose 1 additional Cantrip from the [Wizard spell list](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spellcasting**: Level 5 Spell Slots Unlocked: 2 You gain one Level 5 Spell Slot. Cantrips Known: 5 Choose 1 additional Cantrip from the [Wizard spell list](../spells/lists/list-of-wizard-spells.md).
 
-- **Spells Learned: 24**: Learn 2 additional Spells up to **5th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 24**: Learn 2 additional Spells up to **5th Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 10 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 #### Subclass features
 
 | [Abjuration School](subclasses/abjuration-school.md) | [Bladesinging](subclasses/bladesinging.md) | [Conjuration School](subclasses/conjuration-school.md) |
 |---|---|---|
-| [Improved Abjuration](https://bg3.wiki/wiki/Improved_Abjuration) | [Song of Defence](https://bg3.wiki/wiki/Song_of_Defence) | [Focused Conjuration](https://bg3.wiki/wiki/Focused_Conjuration) |
+| [Improved Abjuration](../features/passive/improved-abjuration.md) | [Song of Defence](../features/passive/song-of-defence.md) | [Focused Conjuration](../features/passive/focused-conjuration.md) |
 
 | [Divination School](subclasses/divination-school.md) | [Enchantment School](subclasses/enchantment-school.md) | [Evocation School](subclasses/evocation-school.md) |
 |---|---|---|
-| • [Third Eye: Darkvision](https://bg3.wiki/wiki/Third_Eye:_Darkvision)<br>• [Third Eye: See Invisibility](https://bg3.wiki/wiki/Third_Eye:_See_Invisibility) | [Split Enchantment](https://bg3.wiki/wiki/Split_Enchantment) | [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation) |
+| • [Third Eye: Darkvision](../features/actions/third-eye-darkvision.md)<br>• [Third Eye: See Invisibility](../features/actions/third-eye-see-invisibility.md) | [Split Enchantment](../features/passive/split-enchantment.md) | [Empowered Evocation](../features/passive/empowered-evocation.md) |
 
-| [Illusion School](https://bg3.wiki/wiki/Illusion_School) | [Necromancy School](https://bg3.wiki/wiki/Necromancy_School) | [Transmutation School](https://bg3.wiki/wiki/Transmutation_School) |
+| [Illusion School](subclasses/illusion-school.md) | [Necromancy School](subclasses/necromancy-school.md) | [Transmutation School](subclasses/transmutation-school.md) |
 |---|---|---|
-| [Illusory Self](https://bg3.wiki/wiki/Illusory_Self) | [Inured to Undeath](https://bg3.wiki/wiki/Inured_to_Undeath) | [Shapechanger](https://bg3.wiki/wiki/Shapechanger) |
+| [Illusory Self](../features/passive/illusory-self.md) | [Inured to Undeath](../features/passive/inured-to-undeath.md) | [Shapechanger](../features/actions/shapechanger.md) |
 
 ### Level 11
 
-- **[Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery_Charge): 6**: The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spell_Slots) the Arcane Recovery action can restore.
+- **[Arcane Recovery Charges](../features/other/arcane-recovery-charge.md): 6**: The combined number and level of [Spell Slots](../spells/spells.md) the Arcane Recovery action can restore.
 
 - **Spellcasting**: Level 6 Spell Slots Unlocked: 1 You gain one Level 6 Spell Slot.
 
-- **Spells Learned: 26**: Learn 2 additional Spells up to **6th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 26**: Learn 2 additional Spells up to **6th Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 11 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 - New **6th Level Spells** available:
 
-- [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate)
-- [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning)
-- [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death)
-- [Create Undead](https://bg3.wiki/wiki/Create_Undead)
-- [Disintegrate](https://bg3.wiki/wiki/Disintegrate)
-- [Eyebite](https://bg3.wiki/wiki/Eyebite)
-- [Flesh to Stone](https://bg3.wiki/wiki/Flesh_to_Stone)
-- [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability)
-- [Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Otiluke's_Freezing_Sphere)
-- [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto's_Irresistible_Dance)
-- [Sunbeam](https://bg3.wiki/wiki/Sunbeam)
-- [Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice)
+- [Arcane Gate](../spells/level-6/arcane-gate.md)
+- [Chain Lightning](../spells/level-6/chain-lightning.md)
+- [Circle of Death](../spells/level-6/circle-of-death.md)
+- [Create Undead](../spells/level-6/create-undead.md)
+- [Disintegrate](../spells/level-6/disintegrate.md)
+- [Eyebite](../spells/level-6/eyebite.md)
+- [Flesh to Stone](../spells/level-6/flesh-to-stone.md)
+- [Globe of Invulnerability](../spells/level-6/globe-of-invulnerability.md)
+- [Otiluke's Freezing Sphere](../spells/level-6/otilukes-freezing-sphere.md)
+- [Otto's Irresistible Dance](../spells/level-6/ottos-irresistible-dance.md)
+- [Sunbeam](../spells/level-6/sunbeam.md)
+- [Wall of Ice](../spells/level-6/wall-of-ice.md)
 
 ### Level 12
 
 - Choose a [Feat](../feats/feats.md).
 
-- **Spells Learned: 28**: Learn 2 additional Spells up to **6th Level** from the [Wizard Spell List](https://bg3.wiki/wiki/List_of_Wizard_spells).
+- **Spells Learned: 28**: Learn 2 additional Spells up to **6th Level** from the [Wizard Spell List](../spells/lists/list-of-wizard-spells.md).
 - **Prepared Spells**: Choose a number of Spells to prepare = 12 (Wizard Level) + [Intelligence](../core-rules/abilities/intelligence.md) Modifier *(Minimum of 1 spell)*
 
 ## Notable wizards
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Balthazar](../creatures/balthazar.md)
 - [Elminster](../creatures/elminster.md)
 - [Florrick](../creatures/florrick.md)
 - [Gale](https://bg3.wiki/wiki/Gale)
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
-- [Rolan](https://bg3.wiki/wiki/Rolan)
-- [Sir Fuzzalump](https://bg3.wiki/wiki/Sir_Fuzzalump)
+- [Lorroakan](../creatures/lorroakan.md)
+- [Rolan](../creatures/rolan.md)
+- [Sir Fuzzalump](../creatures/sir-fuzzalump.md)
 
 ## See also
 

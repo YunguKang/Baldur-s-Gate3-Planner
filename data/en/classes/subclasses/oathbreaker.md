@@ -13,7 +13,7 @@ wiki_categories:
 
 # Oathbreaker
 
-**Oathbreaker** is one of the [subclasses](https://bg3.wiki/wiki/Paladin#Becoming_an_Oathbreaker) of [Paladin](https://bg3.wiki/wiki/Paladin). These Paladins draw power from the darkness within to destroy their foes.
+**Oathbreaker** is one of the [subclasses](../paladin.md) of [Paladin](../paladin.md). These Paladins draw power from the darkness within to destroy their foes.
 
 > “ You have broken your sacred Oath in pursuit of power and ambition. Only darkness remains to fuel you now. „
 
@@ -21,39 +21,39 @@ wiki_categories:
 
 > “ To know the reason for your fall is, perhaps, to know the shape of things to come. „
 
-— [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight) talking to the fallen Paladin
+— [Oathbreaker Knight](../../creatures/oathbreaker-knight.md) talking to the fallen Paladin
 
-Unlike other Paladins, Oathbreakers have broken their original oath. For more details, see [Oaths and Oathbreaking](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking).
+Unlike other Paladins, Oathbreakers have broken their original oath. For more details, see [Oaths and Oathbreaking](../paladin.md).
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Paladin](https://bg3.wiki/wiki/Paladin), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Paladin](../paladin.md), in addition to its unique features outlined below.*
 
 ### Level 1
 
-- **[Spiteful Suffering](https://bg3.wiki/wiki/Spiteful_Suffering) (Action + Channel Oath Charge)**: Steep an enemy in the darkness that churns within you. The target takes 1d4 + [Charisma Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Spiteful Suffering](../../features/actions/spiteful-suffering.md) (Action + Channel Oath Charge)**: Steep an enemy in the darkness that churns within you. The target takes 1d4 + [Charisma Modifier](../../core-rules/abilities.md) [Necrotic](../../core-rules/damage-types/necrotic.md) damage each turn and [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md).
 
 ### Level 3
 
-- **[Control Undead](https://bg3.wiki/wiki/Control_Undead) (Action + Channel Oath Charge)**: Use the power of your Oath to gain control over an [undead](https://bg3.wiki/wiki/Undead) creature. The undead will follow you around and attack your enemies.
+- **[Control Undead](../../features/actions/control-undead.md) (Action + Channel Oath Charge)**: Use the power of your Oath to gain control over an [undead](../../races/undead.md) creature. The undead will follow you around and attack your enemies.
 
-- **[Dreadful Aspect](https://bg3.wiki/wiki/Dreadful_Aspect) (Action + Channel Oath Charge)**: Let your darkest emotions burst forth as a menacing pulse to [Frighten](https://bg3.wiki/wiki/Frightened_(Condition)) nearby enemies.
+- **[Dreadful Aspect](../../features/actions/dreadful-aspect.md) (Action + Channel Oath Charge)**: Let your darkest emotions burst forth as a menacing pulse to [Frighten](../../conditions/frightened.md) nearby enemies.
 
-- **Oath Spells**: You gain additional spells from the darkness within. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)<br>• [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds)
+- **Oath Spells**: You gain additional spells from the darkness within. They are [Always Prepared](../../spells/spells.md). • [Hellish Rebuke](../../spells/level-1/hellish-rebuke.md)<br>• [Inflict Wounds](../../spells/level-1/inflict-wounds.md)
 
 ### Level 5
 
-- **Oath Spells**: You gain additional spells from the darkness within. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness)<br>• [Darkness](https://bg3.wiki/wiki/Darkness)
+- **Oath Spells**: You gain additional spells from the darkness within. They are [Always Prepared](../../spells/spells.md). • [Crown of Madness](../../spells/level-2/crown-of-madness.md)<br>• [Darkness](../../spells/level-2/darkness.md)
 
 ### Level 7
 
-- **[Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate)**: You and any nearby [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) gain additional damage to melee weapon attacks equal to your [Charisma](https://bg3.wiki/wiki/Charisma) Modifier.
+- **[Aura of Hate](../../features/actions/aura-of-hate.md)**: You and any nearby [fiends](../../races/fiend.md) and [undead](../../races/undead.md) gain additional damage to melee weapon attacks equal to your [Charisma](../../core-rules/abilities/charisma.md) Modifier.
 
 ### Level 9
 
-- **Oath Spells**: You gain additional spells from the darkness within. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)<br>• [Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
+- **Oath Spells**: You gain additional spells from the darkness within. They are [Always Prepared](../../spells/spells.md). • [Bestow Curse](../../spells/level-3/bestow-curse.md)<br>• [Animate Dead](../../spells/level-3/animate-dead.md)
 
 ## See also
 
-- [Becoming an Oathbreaker](https://bg3.wiki/wiki/Paladin#Becoming_an_Oathbreaker)
-- [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight)
+- [Becoming an Oathbreaker](../paladin.md)
+- [Oathbreaker Knight](../../creatures/oathbreaker-knight.md)

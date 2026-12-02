@@ -14,30 +14,30 @@ wiki_categories:
 
 # College of Glamour
 
-**College of Glamour** is one of the [subclasses](https://bg3.wiki/wiki/Bard#Level_3) of [Bard](https://bg3.wiki/wiki/Bard). It can inspire multiple allies simultaneously with temporary hit points and influence enemies. Released as part of Patch 8 in 2025.[url 1]
+**College of Glamour** is one of the [subclasses](../bard.md) of [Bard](../bard.md). It can inspire multiple allies simultaneously with temporary hit points and influence enemies. Released as part of Patch 8 in 2025.[url 1]
 
 > “ You mastered your craft under the tutelage of fey creatures, whose captivating magic swirls within you, ready to be released. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Bard](https://bg3.wiki/wiki/Bard), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Bard](../bard.md), in addition to its unique features outlined below.*
 
 ### Level 3
 
-- **[Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration) (Bonus Action + Bardic Inspiration)**: Imbue 2 allies with your vigour and grant them 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If they're hit with a melee attack, the attacker becomes [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)).
+- **[Mantle of Inspiration](../../features/actions/mantle-of-inspiration.md) (Bonus Action + Bardic Inspiration)**: Imbue 2 allies with your vigour and grant them 5 [temporary hit points](../../core-rules/hit-points.md). If they're hit with a melee attack, the attacker becomes [Charmed](../../conditions/charmed.md).
 
 ### Level 6
 
-- **[Mantle of Majesty: Command](https://bg3.wiki/wiki/Mantle_of_Majesty:_Command) (Bonus Action)**: Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon. Targets that are [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)) automatically fail their Saving Throw. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Mantle of Majesty: Command](../../features/actions/mantle-of-majesty-command.md) (Bonus Action)**: Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon. Targets that are [Charmed](../../conditions/charmed.md) automatically fail their Saving Throw. (Recharge: [Long rest](../../core-rules/resting.md).)
 
 - **Mantle of Inspiration**
-  - Bonus increases to 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+  - Bonus increases to 8 [temporary hit points](../../core-rules/hit-points.md).
   - Number of targets increases to 3.
 
 ### Level 10
 
 - **Mantle of Inspiration**
-  - Bonus increases to 11 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+  - Bonus increases to 11 [temporary hit points](../../core-rules/hit-points.md).
   - Number of targets increases to 4.
 
 ## References

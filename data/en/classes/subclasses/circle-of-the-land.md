@@ -13,208 +13,208 @@ wiki_categories:
 
 # Circle of the Land
 
-**Circle of the Land** is one of the [subclasses](https://bg3.wiki/wiki/Druid#Subclass) of [Druid](https://bg3.wiki/wiki/Druid). These Druids are more specialized in [spellcasting](https://bg3.wiki/wiki/Spells) to attack enemies or support allies in combat. They also have the ability to recover a certain amount of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) once per day.
+**Circle of the Land** is one of the [subclasses](../druid.md) of [Druid](../druid.md). These Druids are more specialized in [spellcasting](../../spells/spells.md) to attack enemies or support allies in combat. They also have the ability to recover a certain amount of [Spell Slots](../../spells/spells.md) once per day.
 
 > “ You channel the natural arcana flowing through the earth and creatures atop it to cast powerful druidic magic. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Druid](https://bg3.wiki/wiki/Druid), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Druid](../druid.md), in addition to its unique features outlined below.*
 
 ### Level 2
 
-- **[Natural Recovery](https://bg3.wiki/wiki/Natural_Recovery) (Action + Natural Recovery Charge)**: Replenish expended [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_slots) while out of combat.
+- **[Natural Recovery](../../features/actions/natural-recovery.md) (Action + Natural Recovery Charge)**: Replenish expended [Spell Slots](../../spells/spells.md) while out of combat.
 
-- **[Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge): 1**
-  - The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) the Natural Recovery action can restore.
-  - Replenished by [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- **[Natural Recovery Charges](../../features/other/natural-recovery-charge.md): 1**
+  - The combined number and level of [Spell Slots](../../spells/spells.md) the Natural Recovery action can restore.
+  - Replenished by [Long Rest](../../core-rules/resting.md)
 
-- **Bonus Cantrip**: Choose an additional Cantrip from the [Druid spell list](https://bg3.wiki/wiki/List_of_Druid_spells).
+- **Bonus Cantrip**: Choose an additional Cantrip from the [Druid spell list](../../spells/lists/list-of-druid-spells.md).
 
-- [Guidance](https://bg3.wiki/wiki/Guidance)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
-- [Produce Flame](https://bg3.wiki/wiki/Produce_Flame)
-- [Resistance](https://bg3.wiki/wiki/Resistance_(cantrip))
-- [Shillelagh](https://bg3.wiki/wiki/Shillelagh)
-- [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip)
+- [Guidance](../../spells/level-0/guidance.md)
+- [Poison Spray](../../spells/level-0/poison-spray.md)
+- [Produce Flame](../../spells/level-0/produce-flame.md)
+- [Resistance](../../spells/level-0/resistance-cantrip.md)
+- [Shillelagh](../../spells/level-0/shillelagh.md)
+- [Thorn Whip](../../spells/level-0/thorn-whip.md)
 
 ### Level 3
 
-- **[Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge): 2**: The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) the Natural Recovery action can restore.
+- **[Natural Recovery Charges](../../features/other/natural-recovery-charge.md): 2**: The combined number and level of [Spell Slots](../../spells/spells.md) the Natural Recovery action can restore.
 
-- **2nd Level Circle of the Land Spells**: Gain access to [Spells](https://bg3.wiki/wiki/Spells) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
+- **2nd Level Circle of the Land Spells**: Gain access to [Spells](../../spells/spells.md) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
 
-- **[Arctic](https://bg3.wiki/wiki/Arctic)**
-  - [Hold Person](https://bg3.wiki/wiki/Hold_Person)
-  - [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
+- **[Arctic](../../features/passive/arctic.md)**
+  - [Hold Person](../../spells/level-2/hold-person.md)
+  - [Spike Growth](../../spells/level-2/spike-growth.md)
 
-- **[Coast](https://bg3.wiki/wiki/Coast)**
-  - [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)*
-  - [Misty Step](https://bg3.wiki/wiki/Misty_Step)*
+- **[Coast](../../features/passive/coast.md)**
+  - [Mirror Image](../../spells/level-2/mirror-image.md)*
+  - [Misty Step](../../spells/level-2/misty-step.md)*
 
-- **[Desert](https://bg3.wiki/wiki/Desert)**
-  - [Blur](https://bg3.wiki/wiki/Blur) *
-  - [Silence](https://bg3.wiki/wiki/Silence) *
+- **[Desert](../../features/passive/desert.md)**
+  - [Blur](../../spells/level-2/blur.md) *
+  - [Silence](../../spells/level-2/silence.md) *
 
-- **[Forest](https://bg3.wiki/wiki/Forest_(passive_feature))**
-  - [Barkskin](https://bg3.wiki/wiki/Barkskin)
-  - [Hold Person](https://bg3.wiki/wiki/Hold_Person)
+- **[Forest](../../features/passive/forest-passive-feature.md)**
+  - [Barkskin](../../spells/level-2/barkskin.md)
+  - [Hold Person](../../spells/level-2/hold-person.md)
 
-- **[Grassland](https://bg3.wiki/wiki/Grassland)**
-  - [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) *
-  - [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace)
+- **[Grassland](../../features/passive/grassland.md)**
+  - [Invisibility](../../spells/level-2/invisibility-spell.md) *
+  - [Pass Without Trace](../../spells/level-2/pass-without-trace.md)
 
-- **[Mountain](https://bg3.wiki/wiki/Mountain)**
-  - [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)*
-  - [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
+- **[Mountain](../../features/passive/mountain.md)**
+  - [Mirror Image](../../spells/level-2/mirror-image.md)*
+  - [Spike Growth](../../spells/level-2/spike-growth.md)
 
-- **[Swamp](https://bg3.wiki/wiki/Swamp)**
-  - [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)*
-  - [Darkness](https://bg3.wiki/wiki/Darkness) *
+- **[Swamp](../../features/passive/swamp.md)**
+  - [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)*
+  - [Darkness](../../spells/level-2/darkness.md) *
 
-- **[Underdark](https://bg3.wiki/wiki/Underdark_(passive_feature))**
-  - [Web](https://bg3.wiki/wiki/Web) *
-  - [Misty Step](https://bg3.wiki/wiki/Misty_Step)*
+- **[Underdark](../../features/passive/underdark-passive-feature.md)**
+  - [Web](../../spells/level-2/web.md) *
+  - [Misty Step](../../spells/level-2/misty-step.md)*
 
 - *Spells marked with * are not on the druid spell list.*
 - *(Note: Circle of the Land is chosen at levels 3, 5, 7 and 9. At each of these levels, you can select any of the 8 Land choices, regardless of what you have chosen previously)*
 
 ### Level 5
 
-- **[Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge): 3**
-  - The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) the Natural Recovery action can restore.
-  - Replenished by [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- **[Natural Recovery Charges](../../features/other/natural-recovery-charge.md): 3**
+  - The combined number and level of [Spell Slots](../../spells/spells.md) the Natural Recovery action can restore.
+  - Replenished by [Long Rest](../../core-rules/resting.md)
 
-- **3rd Level Circle of the Land Spells**: Gain access to [Spells](https://bg3.wiki/wiki/Spells) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
+- **3rd Level Circle of the Land Spells**: Gain access to [Spells](../../spells/spells.md) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
 
-- **[Arctic](https://bg3.wiki/wiki/Arctic)**
-  - [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-  - [Haste](https://bg3.wiki/wiki/Haste) *
+- **[Arctic](../../features/passive/arctic.md)**
+  - [Sleet Storm](../../spells/level-3/sleet-storm.md)
+  - [Haste](../../spells/level-3/haste.md) *
 
-- **[Coast](https://bg3.wiki/wiki/Coast)**
-  - [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
-  - [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
+- **[Coast](../../features/passive/coast.md)**
+  - [Sleet Storm](../../spells/level-3/sleet-storm.md)
+  - [Call Lightning](../../spells/level-3/call-lightning.md)
 
-- **[Desert](https://bg3.wiki/wiki/Desert)**
-  - [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy)
-  - [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) *
+- **[Desert](../../features/passive/desert.md)**
+  - [Protection from Energy](../../spells/level-3/protection-from-energy.md)
+  - [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md) *
 
-- **[Forest](https://bg3.wiki/wiki/Forest_(passive_feature))**
-  - [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-  - [Plant Growth](https://bg3.wiki/wiki/Plant_Growth)
+- **[Forest](../../features/passive/forest-passive-feature.md)**
+  - [Call Lightning](../../spells/level-3/call-lightning.md)
+  - [Plant Growth](../../spells/level-3/plant-growth.md)
 
-- **[Grassland](https://bg3.wiki/wiki/Grassland)**
-  - [Daylight](https://bg3.wiki/wiki/Daylight)
-  - [Haste](https://bg3.wiki/wiki/Haste) *
+- **[Grassland](../../features/passive/grassland.md)**
+  - [Daylight](../../spells/level-3/daylight.md)
+  - [Haste](../../spells/level-3/haste.md) *
 
-- **[Mountain](https://bg3.wiki/wiki/Mountain)**
-  - [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)*
-  - [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) *
+- **[Mountain](../../features/passive/mountain.md)**
+  - [Lightning Bolt](../../spells/level-3/lightning-bolt.md)*
+  - [Grant Flight](../../spells/level-3/grant-flight.md) *
 
-- **[Swamp](https://bg3.wiki/wiki/Swamp)**
-  - [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) *
-  - [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) *
+- **[Swamp](../../features/passive/swamp.md)**
+  - [Stinking Cloud](../../spells/level-3/stinking-cloud.md) *
+  - [Vampiric Touch](../../spells/level-3/vampiric-touch.md) *
 
-- **[Underdark](https://bg3.wiki/wiki/Underdark_(passive_feature))**
-  - [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) *
-  - [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) *
+- **[Underdark](../../features/passive/underdark-passive-feature.md)**
+  - [Gaseous Form](../../spells/level-3/gaseous-form.md) *
+  - [Stinking Cloud](../../spells/level-3/stinking-cloud.md) *
 
 ### Level 6
 
-- **[Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)**: You have become an expert at moving through the wilderness. [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) no longer slows you down.
+- **[Land's Stride: Difficult Terrain](../../features/passive/lands-stride-difficult-terrain.md)**: You have become an expert at moving through the wilderness. [Difficult Terrain](../../conditions/difficult-terrain.md) no longer slows you down.
 
 The following features are not listed anywhere, but are nonetheless granted:
 
-- **[Land's Stride: Advantage](https://bg3.wiki/wiki/Land%27s_Stride:_Advantage)**: You have become an expert at moving through the wilderness. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against plants that are magically created to impede your movement.*[[See Notes](https://bg3.wiki/wiki/Land%27s_Stride:_Advantage#Notes)]*
+- **[Land's Stride: Advantage](https://bg3.wiki/wiki/Land's_Stride:_Advantage)**: You have become an expert at moving through the wilderness. You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against plants that are magically created to impede your movement.*[[See Notes](https://bg3.wiki/wiki/Land's_Stride:_Advantage#Notes)]*
 
-- **[Land's Stride: Plants](https://bg3.wiki/wiki/Land%27s_Stride:_Plants)**: You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
+- **[Land's Stride: Plants](../../features/passive/lands-stride-plants.md)**: You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
 
 ### Level 7
 
-- **[Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge): 4**
-  - The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) the Natural Recovery action can restore.
-  - Replenished by [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- **[Natural Recovery Charges](../../features/other/natural-recovery-charge.md): 4**
+  - The combined number and level of [Spell Slots](../../spells/spells.md) the Natural Recovery action can restore.
+  - Replenished by [Long Rest](../../core-rules/resting.md)
 
-- **4th Level Circle of the Land Spells**: Gain access to [Spells](https://bg3.wiki/wiki/Spells) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
+- **4th Level Circle of the Land Spells**: Gain access to [Spells](../../spells/spells.md) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
 
-- **[Arctic](https://bg3.wiki/wiki/Arctic)**
-  - [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
-  - [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
+- **[Arctic](../../features/passive/arctic.md)**
+  - [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md)
+  - [Ice Storm](../../spells/level-4/ice-storm.md)
 
-- **[Coast](https://bg3.wiki/wiki/Coast)**
-  - [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
-  - [Confusion](https://bg3.wiki/wiki/Confusion)
+- **[Coast](../../features/passive/coast.md)**
+  - [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)
+  - [Confusion](../../spells/level-4/confusion.md)
 
-- **[Desert](https://bg3.wiki/wiki/Desert)**
-  - [Blight](https://bg3.wiki/wiki/Blight)
-  - [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
+- **[Desert](../../features/passive/desert.md)**
+  - [Blight](../../spells/level-4/blight.md)
+  - [Wall of Fire](../../spells/level-4/wall-of-fire.md)
 
-- **[Forest](https://bg3.wiki/wiki/Forest_(passive_feature))**
-  - [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
-  - [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
+- **[Forest](../../features/passive/forest-passive-feature.md)**
+  - [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md)
+  - [Grasping Vine](../../spells/level-4/grasping-vine.md)
 
-- **[Grassland](https://bg3.wiki/wiki/Grassland)**
-  - [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
-  - [Polymorph](https://bg3.wiki/wiki/Polymorph)
+- **[Grassland](../../features/passive/grassland.md)**
+  - [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)
+  - [Polymorph](../../spells/level-4/polymorph.md)
 
-- **[Mountain](https://bg3.wiki/wiki/Mountain)**
-  - [Stoneskin](https://bg3.wiki/wiki/Stoneskin)
-  - [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)
+- **[Mountain](../../features/passive/mountain.md)**
+  - [Stoneskin](../../spells/level-4/stoneskin.md)
+  - [Dominate Beast](../../spells/level-4/dominate-beast.md)
 
-- **[Swamp](https://bg3.wiki/wiki/Swamp)**
-  - [Blight](https://bg3.wiki/wiki/Blight)
-  - [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
+- **[Swamp](../../features/passive/swamp.md)**
+  - [Blight](../../spells/level-4/blight.md)
+  - [Grasping Vine](../../spells/level-4/grasping-vine.md)
 
-- **[Underdark](https://bg3.wiki/wiki/Underdark_(passive_feature))**
-  - [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) *
-  - [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast)
+- **[Underdark](../../features/passive/underdark-passive-feature.md)**
+  - [Greater Invisibility](../../spells/level-4/greater-invisibility.md) *
+  - [Dominate Beast](../../spells/level-4/dominate-beast.md)
 
 ### Level 9
 
-- **[Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge): 5**
-  - The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) the Natural Recovery action can restore.
-  - Replenished by [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- **[Natural Recovery Charges](../../features/other/natural-recovery-charge.md): 5**
+  - The combined number and level of [Spell Slots](../../spells/spells.md) the Natural Recovery action can restore.
+  - Replenished by [Long Rest](../../core-rules/resting.md)
 
-- **5th Level Circle of the Land Spells**: Gain access to [Spells](https://bg3.wiki/wiki/Spells) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
+- **5th Level Circle of the Land Spells**: Gain access to [Spells](../../spells/spells.md) associated with one of eight Lands (even if those Spells are not Druid Spells). These Spells are always prepared and do not count against the number of Spells you can prepare.
 
-- **[Arctic](https://bg3.wiki/wiki/Arctic)**
-  - [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)*
-  - [Contagion](https://bg3.wiki/wiki/Contagion)
+- **[Arctic](../../features/passive/arctic.md)**
+  - [Cone of Cold](../../spells/level-5/cone-of-cold.md)*
+  - [Contagion](../../spells/level-5/contagion.md)
 
-- **[Coast](https://bg3.wiki/wiki/Coast)**
-  - [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
-  - [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
+- **[Coast](../../features/passive/coast.md)**
+  - [Conjure Elemental](../../spells/level-5/conjure-elemental.md)
+  - [Greater Restoration](../../spells/level-5/greater-restoration.md)
 
-- **[Desert](https://bg3.wiki/wiki/Desert)**
-  - [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
-  - [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
+- **[Desert](../../features/passive/desert.md)**
+  - [Wall of Stone](../../spells/level-5/wall-of-stone.md)
+  - [Insect Plague](../../spells/level-5/insect-plague.md)
 
-- **[Forest](https://bg3.wiki/wiki/Forest_(passive_feature))**
-  - [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds)
-  - [Contagion](https://bg3.wiki/wiki/Contagion)
+- **[Forest](../../features/passive/forest-passive-feature.md)**
+  - [Mass Cure Wounds](../../spells/level-5/mass-cure-wounds.md)
+  - [Contagion](../../spells/level-5/contagion.md)
 
-- **[Grassland](https://bg3.wiki/wiki/Grassland)**
-  - [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration)
-  - [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
+- **[Grassland](../../features/passive/grassland.md)**
+  - [Greater Restoration](../../spells/level-5/greater-restoration.md)
+  - [Insect Plague](../../spells/level-5/insect-plague.md)
 
-- **[Mountain](https://bg3.wiki/wiki/Mountain)**
-  - [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
-  - [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+- **[Mountain](../../features/passive/mountain.md)**
+  - [Wall of Stone](../../spells/level-5/wall-of-stone.md)
+  - [Conjure Elemental](../../spells/level-5/conjure-elemental.md)
 
-- **[Swamp](https://bg3.wiki/wiki/Swamp)**
-  - [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
-  - [Cloudkill](https://bg3.wiki/wiki/Cloudkill) *
+- **[Swamp](../../features/passive/swamp.md)**
+  - [Insect Plague](../../spells/level-5/insect-plague.md)
+  - [Cloudkill](../../spells/level-5/cloudkill.md) *
 
-- **[Underdark](https://bg3.wiki/wiki/Underdark_(passive_feature))**
-  - [Contagion](https://bg3.wiki/wiki/Contagion)
-  - [Cloudkill](https://bg3.wiki/wiki/Cloudkill) *
+- **[Underdark](../../features/passive/underdark-passive-feature.md)**
+  - [Contagion](../../spells/level-5/contagion.md)
+  - [Cloudkill](../../spells/level-5/cloudkill.md) *
 
 ### Level 10
 
-- **[Nature's Ward](https://bg3.wiki/wiki/Nature%27s_Ward)**: You can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Disease and poison also no longer affect you.
+- **[Nature's Ward](../../features/passive/natures-ward.md)**: You can't be [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) by elementals and fey. Disease and poison also no longer affect you.
 
 ### Level 11
 
-- **[Natural Recovery Charges](https://bg3.wiki/wiki/Natural_Recovery_Charge): 6**
-  - The combined number and level of [Spell Slots](https://bg3.wiki/wiki/Spells#Spell_Slots) the Natural Recovery action can restore.
-  - Replenished by [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- **[Natural Recovery Charges](../../features/other/natural-recovery-charge.md): 6**
+  - The combined number and level of [Spell Slots](../../spells/spells.md) the Natural Recovery action can restore.
+  - Replenished by [Long Rest](../../core-rules/resting.md)

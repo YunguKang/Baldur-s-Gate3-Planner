@@ -15,7 +15,7 @@ wiki_categories:
 
 **Knowledge Domain** is one of the [Subclasses](../cleric.md) of [Cleric](../cleric.md). These Clerics are more specialized in arcane magic.
 
-Player selectable [Deities](../../lore/deities.md) associated with this domain: [Moradin](https://bg3.wiki/wiki/Moradin), [Mystra](../../characters/mystra.md), [Oghma](https://bg3.wiki/wiki/Oghma), and [Selûne](../../unsorted/selune.md).
+Player selectable [Deities](../../lore/deities.md) associated with this domain: [Moradin](../../lore/deities.md), [Mystra](../../characters/mystra.md), [Oghma](../../lore/deities.md), and [Selûne](../../unsorted/selune.md).
 
 > “ Adaptable and adroit in all manner of languages and skills, your mind is an intellectual cup brimming with exquisite knowing. „
 
@@ -25,36 +25,36 @@ Player selectable [Deities](../../lore/deities.md) associated with this domain: 
 
 ### Level 1
 
-- **[Blessings of Knowledge](https://bg3.wiki/wiki/Blessings_of_Knowledge)**: Gain [Expertise](../../core-rules/proficiency.md) in two of the following Skills: [Arcana](../../core-rules/skills/arcana.md), [History](../../core-rules/skills/history.md), [Nature](../../core-rules/skills/nature.md), or [Religion](../../core-rules/skills/religion.md). Your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) is doubled for [Ability Checks](../../core-rules/abilities.md) made using these Skills.
+- **[Blessings of Knowledge](../../features/passive/blessings-of-knowledge.md)**: Gain [Expertise](../../core-rules/proficiency.md) in two of the following Skills: [Arcana](../../core-rules/skills/arcana.md), [History](../../core-rules/skills/history.md), [Nature](../../core-rules/skills/nature.md), or [Religion](../../core-rules/skills/religion.md). Your [Proficiency Bonus](../../core-rules/proficiency.md) is doubled for [Ability Checks](../../core-rules/abilities.md) made using these Skills.
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Command](https://bg3.wiki/wiki/Command)<br>• [Sleep](https://bg3.wiki/wiki/Sleep)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Command](../../spells/level-1/command.md)<br>• [Sleep](../../spells/level-1/sleep.md)
 
 ### Level 2
 
-- **[Knowledge of the Ages](https://bg3.wiki/wiki/Knowledge_of_the_Ages) (Action + Channel Divinity Charge)**: Gain [Proficiency](../../core-rules/proficiency.md) in all [Skills](https://bg3.wiki/wiki/Skills) of a chosen [Ability](../../core-rules/abilities.md).
+- **[Knowledge of the Ages](../../features/actions/knowledge-of-the-ages.md) (Action + Channel Divinity Charge)**: Gain [Proficiency](../../core-rules/proficiency.md) in all [Skills](../../core-rules/abilities.md) of a chosen [Ability](../../core-rules/abilities.md).
 
 ### Level 3
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions)<br>• [Hold Person](https://bg3.wiki/wiki/Hold_Person)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Calm Emotions](../../spells/level-2/calm-emotions.md)<br>• [Hold Person](../../spells/level-2/hold-person.md)
 
 ### Level 5
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Slow](https://bg3.wiki/wiki/Slow)<br>• [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Slow](../../spells/level-3/slow.md)<br>• [Speak with Dead](../../spells/level-3/speak-with-dead.md)
 
 ### Level 6
 
-- **[Read Thoughts](https://bg3.wiki/wiki/Read_Thoughts) (Action + Channel Divinity Charge)**: Read the thoughts of certain creatures while talking to them.
+- **[Read Thoughts](../../features/actions/read-thoughts.md) (Action + Channel Divinity Charge)**: Read the thoughts of certain creatures while talking to them.
 
-- **[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(cleric)) (Action + Channel Divinity Charge)**: Gain the ability to comprehend and communicate with beasts.
+- **[Speak with Animals](../../features/actions/speak-with-animals-cleric.md) (Action + Channel Divinity Charge)**: Gain the ability to comprehend and communicate with beasts.
 
 ### Level 7
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Confusion](https://bg3.wiki/wiki/Confusion)<br>• [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke's_Resilient_Sphere)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Confusion](../../spells/level-4/confusion.md)<br>• [Otiluke's Resilient Sphere](../../spells/level-4/otilukes-resilient-sphere.md)
 
 ### Level 8
 
-- **[Potent Spellcasting](https://bg3.wiki/wiki/Potent_Spellcasting)**: Your god grants you even more intense power. You can add your Wisdom Modifier to the damage you deal with Cleric cantrips.
+- **[Potent Spellcasting](../../features/passive/potent-spellcasting.md)**: Your god grants you even more intense power. You can add your Wisdom Modifier to the damage you deal with Cleric cantrips.
 
 ### Level 9
 
-- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Dominate Person](https://bg3.wiki/wiki/Dominate_Person)<br>• [Telekinesis](https://bg3.wiki/wiki/Telekinesis)
+- **Domain Spells**: You gain spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Dominate Person](../../spells/level-5/dominate-person.md)<br>• [Telekinesis](../../spells/level-5/telekinesis.md)

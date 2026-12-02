@@ -13,20 +13,20 @@ wiki_categories:
 
 # College of Lore
 
-**College of Lore** is one of the [Subclasses](https://bg3.wiki/wiki/Bard#Level_3) of [Bard](https://bg3.wiki/wiki/Bard). These Bards gain the ability to hinder their foes with their performances, 3 more Skill Proficiencies, and additional pick of [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets) spells.
+**College of Lore** is one of the [Subclasses](../bard.md) of [Bard](../bard.md). These Bards gain the ability to hinder their foes with their performances, 3 more Skill Proficiencies, and additional pick of [Magical Secrets](../../features/other/magical-secrets.md) spells.
 
 > “ You pursue beauty and truth, collecting knowledge from scholarly tomes to peasants' tales, and use your gifts to hold both audiences and enemies spellbound. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Bard](https://bg3.wiki/wiki/Bard), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Bard](../bard.md), in addition to its unique features outlined below.*
 
 ### Level 3
 
-- Gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in 3 [Skills](https://bg3.wiki/wiki/Skill).
+- Gain [Proficiency](../../core-rules/proficiency.md) in 3 [Skills](../../core-rules/abilities.md).
 
-- **[Cutting Words](https://bg3.wiki/wiki/Cutting_Words) (Reaction + Bardic Inspiration)**: The target receives a -1d6 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check) or damage dealt.
+- **[Cutting Words](../../features/passive/cutting-words.md) (Reaction + Bardic Inspiration)**: The target receives a -1d6 penalty to [Attack Rolls](../../core-rules/attacks.md), [Ability Checks](../../core-rules/abilities.md) or damage dealt.
 
 ### Level 6
 
-- **[Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets)**: Learn 2 non-Bard [Spells](https://bg3.wiki/wiki/Spells) from the **[Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets)** list of level 3 or lower.
+- **[Magical Secrets](../../features/other/magical-secrets.md)**: Learn 2 non-Bard [Spells](../../spells/spells.md) from the **[Magical Secrets](../../features/other/magical-secrets.md)** list of level 3 or lower.

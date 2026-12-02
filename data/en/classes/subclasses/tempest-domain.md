@@ -13,51 +13,51 @@ wiki_categories:
 
 # Tempest Domain
 
-**Tempest Domain** is one of the [cleric subclasses](https://bg3.wiki/wiki/Cleric#Subclasses), with a focus on [Thunder](https://bg3.wiki/wiki/Damage_Types#Thunder) and [Lightning](https://bg3.wiki/wiki/Damage_Types#Lightning) damage, weather themed spells, and martial combat.
+**Tempest Domain** is one of the [cleric subclasses](../cleric.md), with a focus on [Thunder](../../core-rules/damage.md) and [Lightning](../../core-rules/damage.md) damage, weather themed spells, and martial combat.
 
-Player selectable [Deities](https://bg3.wiki/wiki/Deities) associated with this domain: [Gruumsh](https://bg3.wiki/wiki/Gruumsh) and [Talos](https://bg3.wiki/wiki/Talos).
+Player selectable [Deities](../../lore/deities.md) associated with this domain: [Gruumsh](../../lore/deities.md) and [Talos](../../lore/deities.md).
 
 > “ Your faith has made you the very thunder that quakes the black firmament, the lightning coursing through the veins of a terrible storm. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Cleric](https://bg3.wiki/wiki/Cleric), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Cleric](../cleric.md), in addition to its unique features outlined below.*
 
 ### Level 1
 
-- Gain [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour) Proficiency
-- Gain [Martial weapons](https://bg3.wiki/wiki/Martial_weapons) Proficiency
+- Gain [Heavy Armour](../../equipment/armour/armour.md) Proficiency
+- Gain [Martial weapons](../../equipment/weapons/weapons.md) Proficiency
 
-- **[Wrath of the Storm](https://bg3.wiki/wiki/Wrath_of_the_Storm)**
-  - As a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) strike back at an attacking creature, dealing 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) damage or 2d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage. The target takes half damage on a successful [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-  - [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm) (Reaction)If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) that deals 2d8 [Lightning](https://bg3.wiki/wiki/Lightning). [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm) (Reaction)If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder) that deals 2d8 [Thunder](https://bg3.wiki/wiki/Thunder).
+- **[Wrath of the Storm](../../features/passive/wrath-of-the-storm.md)**
+  - As a [Reaction](../../core-rules/resources.md) strike back at an attacking creature, dealing 2d8 [Lightning](../../core-rules/damage-types/lightning.md) damage or 2d8 [Thunder](../../core-rules/damage-types/thunder.md) damage. The target takes half damage on a successful [Saving Throw](../../core-rules/saving-throws.md).
+  - [Wrath of the Storm: Lightning](../../features/passive/wrath-of-the-storm.md) (Reaction)If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) that deals 2d8 [Lightning](../../core-rules/damage-types/lightning.md). [Wrath of the Storm: Thunder](../../features/passive/wrath-of-the-storm.md) (Reaction)If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder) that deals 2d8 [Thunder](../../core-rules/damage-types/thunder.md).
 
-- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Thunderwave](https://bg3.wiki/wiki/Thunderwave)<br>• [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)
+- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Thunderwave](../../spells/level-1/thunderwave.md)<br>• [Fog Cloud](../../spells/level-1/fog-cloud.md)
 
 ### Level 2
 
-- **[Destructive Wrath](https://bg3.wiki/wiki/Destructive_Wrath) (Channel Divinity Charge)**: When you roll Thunder or Lightning damage, you can use your [Channel Divinity Charge](https://bg3.wiki/wiki/Channel_Divinity_Charge) to deal maximum damage instead.
+- **[Destructive Wrath](../../features/passive/destructive-wrath.md) (Channel Divinity Charge)**: When you roll Thunder or Lightning damage, you can use your [Channel Divinity Charge](../../features/other/channel-divinity-charge.md) to deal maximum damage instead.
 
 ### Level 3
 
-- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)<br>• [Shatter](https://bg3.wiki/wiki/Shatter)
+- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Gust of Wind](../../spells/level-2/gust-of-wind.md)<br>• [Shatter](../../spells/level-2/shatter.md)
 
 ### Level 5
 
-- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)<br>• [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm)
+- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Call Lightning](../../spells/level-3/call-lightning.md)<br>• [Sleet Storm](../../spells/level-3/sleet-storm.md)
 
 ### Level 6
 
-- **[Thunderbolt Strike](https://bg3.wiki/wiki/Thunderbolt_Strike)**: When you deal [Thunder](https://bg3.wiki/wiki/Thunder) or [Lightning](https://bg3.wiki/wiki/Lightning) damage to a creature that is [Large](https://bg3.wiki/wiki/Creature_Size) or smaller, you can also push it up to 3 m (10 ft).
+- **[Thunderbolt Strike](../../features/passive/thunderbolt-strike.md)**: When you deal [Thunder](../../core-rules/damage-types/thunder.md) or [Lightning](../../core-rules/damage-types/lightning.md) damage to a creature that is [Large](https://bg3.wiki/wiki/Creature_Size) or smaller, you can also push it up to 3 m (10 ft).
 
 ### Level 7
 
-- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)<br>• [Ice Storm](https://bg3.wiki/wiki/Ice_Storm)
+- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)<br>• [Ice Storm](../../spells/level-4/ice-storm.md)
 
 ### Level 8
 
-- **[Divine Strike: Thunder](https://bg3.wiki/wiki/Divine_Strike:_Thunder) (Action)**: Once per turn deal 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) in addition to your weapon's damage when you make a melee attack. (Recharge: Per turn.)
+- **[Divine Strike: Thunder](../../features/actions/divine-strike-thunder.md) (Action)**: Once per turn deal 1d8 [Thunder](../../core-rules/damage-types/thunder.md) in addition to your weapon's damage when you make a melee attack. (Recharge: Per turn.)
 
 ### Level 9
 
-- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](https://bg3.wiki/wiki/Spells#Known_Spells). • [Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave)<br>• [Insect Plague](https://bg3.wiki/wiki/Insect_Plague)
+- **Domain Spells**: You gain additional spells from your domain. They are [Always Prepared](../../spells/spells.md). • [Destructive Wave](../../spells/level-5/destructive-wave.md)<br>• [Insect Plague](../../spells/level-5/insect-plague.md)

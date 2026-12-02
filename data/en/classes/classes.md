@@ -14,7 +14,7 @@ wiki_categories:
 
 # Classes
 
-A character's class in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3) is one of their primary defining features. Each class represents a different calling, and each offers a number of unique abilities, powers, and skills which influence how that character interacts with the world. Classes determine most of a character's abilities - both in and out of combat. As a character advances in levels in a class they gain remarkable new powers and abilities.
+A character's class in [Baldur's Gate 3](../meta/baldurs-gate-3.md) is one of their primary defining features. Each class represents a different calling, and each offers a number of unique abilities, powers, and skills which influence how that character interacts with the world. Classes determine most of a character's abilities - both in and out of combat. As a character advances in levels in a class they gain remarkable new powers and abilities.
 
 The maximum character level in Baldur's Gate 3 is level 12.
 
@@ -154,5 +154,5 @@ Note that each new class gained through multiclassing begins at level one, and a
 
 ## See also
 
-- [D&D 5e class changes](../features/other/d-and-d-5e-class-changes.md) for a summary of all changes to classes in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3) from the 5e ruleset.
+- [D&D 5e class changes](../features/other/d-and-d-5e-class-changes.md) for a summary of all changes to classes in [Baldur's Gate 3](../meta/baldurs-gate-3.md) from the 5e ruleset.
 - [Multiclassing Guide by Phantomsplit](https://bg3.wiki/wiki/Guide:Multiclassing_Guide_by_Phantomsplit) for multiclassing ideas.

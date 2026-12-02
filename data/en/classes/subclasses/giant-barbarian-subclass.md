@@ -14,7 +14,7 @@ wiki_categories:
 
 # Giant (barbarian subclass)
 
-> This article is about the barbarian subclass. For the creature type, see [Giant](https://bg3.wiki/wiki/Giant).
+> This article is about the barbarian subclass. For the creature type, see [Giant](../../races/giant.md).
 
 **Path of Giants** is one of the [subclasses](../barbarian.md) of [Barbarian](../barbarian.md). They can grow in size while raging and kick and throw other creatures. Released as part of Patch 8 in 2025. [url 1]
 
@@ -26,23 +26,23 @@ wiki_categories:
 
 ### Level 3
 
-- **[Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage) (Bonus Action + Rage Charge)**: Enter a [Rage](https://bg3.wiki/wiki/Giant's_Rage_(Condition)) and increase in size. Your Rage damage bonus is doubled on Throw attacks.
+- **[Giant's Rage](../../features/actions/giants-rage.md) (Bonus Action + Rage Charge)**: Enter a [Rage](https://bg3.wiki/wiki/Giant's_Rage_(Condition)) and increase in size. Your Rage damage bonus is doubled on Throw attacks.
 
-- **[Vaprak's Greed](https://bg3.wiki/wiki/Vaprak's_Greed)**: Your [carrying capacity](../../core-rules/carrying-capacity.md) is increased by a quarter.
+- **[Vaprak's Greed](../../features/passive/vapraks-greed.md)**: Your [carrying capacity](../../core-rules/carrying-capacity.md) is increased by a quarter.
 
-- **[Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy) (Action)**: Gain [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) and [Performance](../../core-rules/skills/performance.md) [Checks](https://bg3.wiki/wiki/Skill_Check).
+- **[Thaumaturgy](../../spells/level-0/thaumaturgy.md) (Action)**: Gain [Advantage](../../core-rules/advantage.md) on [Intimidation](../../core-rules/skills/intimidation.md) and [Performance](../../core-rules/skills/performance.md) [Checks](https://bg3.wiki/wiki/Skill_Check).
 
 ### Level 5
 
-- **[Boot of the Giants](https://bg3.wiki/wiki/Boot_of_the_Giants) (Bonus Action)**: Try to kick a target away. Your chances depend on your [Athletics](../../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
+- **[Boot of the Giants](../../features/actions/boot-of-the-giants.md) (Bonus Action)**: Try to kick a target away. Your chances depend on your [Athletics](../../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
 ### Level 6
 
-- **[Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver)**: Channel primordial might into your weapon. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(Condition)), your weapon will deal 1d6 additional [Acid](https://bg3.wiki/wiki/Acid), [Cold](../../unsorted/cold.md), [Fire](../../unsorted/fire.md), [Lightning](../../unsorted/lightning.md), or [Thunder](https://bg3.wiki/wiki/Thunder) damage, and gain the [Thrown](../../unsorted/thrown.md) property. If thrown, it will immediately reappear in your hand.
+- **[Elemental Cleaver](../../features/actions/elemental-cleaver.md)**: Channel primordial might into your weapon. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(Condition)), your weapon will deal 1d6 additional [Acid](../../core-rules/damage-types/acid.md), [Cold](../../unsorted/cold.md), [Fire](../../unsorted/fire.md), [Lightning](../../unsorted/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage, and gain the [Thrown](../../unsorted/thrown.md) property. If thrown, it will immediately reappear in your hand.
 
 ### Level 10
 
-- **[Mighty Impel](https://bg3.wiki/wiki/Mighty_Impel) (Bonus Action)**: Throw a creature or object that is Medium-sized or smaller.
+- **[Mighty Impel](../../features/actions/mighty-impel.md) (Bonus Action)**: Throw a creature or object that is Medium-sized or smaller.
 
 ## References
 

@@ -13,40 +13,40 @@ wiki_categories:
 
 # The Fiend
 
-**The Fiend** is one of the [subclasses](https://bg3.wiki/wiki/Warlock#Level_1) of [Warlock](https://bg3.wiki/wiki/Warlock). These Warlocks are servants of chaotic and destructive beings such as demons or devils and traded their souls to these dark forces in exchange for power. They also have the ability to gain additional [Hit Points](https://bg3.wiki/wiki/Hit_Points) upon dealing the finishing blow to enemies.
+**The Fiend** is one of the [subclasses](../warlock.md) of [Warlock](../warlock.md). These Warlocks are servants of chaotic and destructive beings such as demons or devils and traded their souls to these dark forces in exchange for power. They also have the ability to gain additional [Hit Points](../../core-rules/hit-points.md) upon dealing the finishing blow to enemies.
 
 > “ You have pledged your soul to the Hells or Abyss in return for a deadly arsenal of fiendish arcana. „
 
 ## Subclass features
 
-*This subclass obtains all the features from its base class, [Warlock](https://bg3.wiki/wiki/Warlock), in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Warlock](../warlock.md), in addition to its unique features outlined below.*
 
 ### Level 1
 
-- **[Dark One's Blessing](https://bg3.wiki/wiki/Dark_One%27s_Blessing)**: Whenever you reduce a hostile creature to 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), this gift from your patron grants you [Charisma](https://bg3.wiki/wiki/Charisma) modifier + [Warlock](https://bg3.wiki/wiki/Warlock) level [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[Dark One's Blessing](../../features/passive/dark-ones-blessing.md)**: Whenever you reduce a hostile creature to 0 [Hit Points](../../core-rules/hit-points.md), this gift from your patron grants you [Charisma](../../core-rules/abilities/charisma.md) modifier + [Warlock](../warlock.md) level [temporary hit points](../../core-rules/hit-points.md).
 
-- **Expanded Spell List**: 1st Level Spells • [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)<br>• [Command](https://bg3.wiki/wiki/Command)
+- **Expanded Spell List**: 1st Level Spells • [Burning Hands](../../spells/level-1/burning-hands.md)<br>• [Command](../../spells/level-1/command.md)
 
 ### Level 3
 
-- **Expanded Spell List**: 2nd Level Spells • [Blindness](https://bg3.wiki/wiki/Blindness)<br>• [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray)
+- **Expanded Spell List**: 2nd Level Spells • [Blindness](../../spells/level-2/blindness.md)<br>• [Scorching Ray](../../spells/level-2/scorching-ray.md)
 
 ### Level 5
 
-- **Expanded Spell List**: 3rd Level Spells • [Fireball](https://bg3.wiki/wiki/Fireball)<br>• [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud)
+- **Expanded Spell List**: 3rd Level Spells • [Fireball](../../spells/level-3/fireball.md)<br>• [Stinking Cloud](../../spells/level-3/stinking-cloud.md)
 
 ### Level 6
 
-- **[Dark One's Own Luck](https://bg3.wiki/wiki/Dark_One%27s_Own_Luck)**: Call on your patron to change your fate and add a 1d10 to an [Ability Check](https://bg3.wiki/wiki/Ability_Check).
+- **[Dark One's Own Luck](../../features/passive/dark-ones-own-luck.md)**: Call on your patron to change your fate and add a 1d10 to an [Ability Check](../../core-rules/abilities.md).
 
 ### Level 7
 
-- **Expanded Spell List**: 4th Level Spells • [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)<br>• [Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
+- **Expanded Spell List**: 4th Level Spells • [Wall of Fire](../../spells/level-4/wall-of-fire.md)<br>• [Fire Shield](../../spells/level-4/fire-shield.md)
 
 ### Level 9
 
-- **Expanded Spell List**: 5th Level Spells • [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)<br>• [Flame Strike](https://bg3.wiki/wiki/Flame_Strike)
+- **Expanded Spell List**: 5th Level Spells • [Cone of Cold](../../spells/level-5/cone-of-cold.md)<br>• [Flame Strike](../../spells/level-5/flame-strike.md)
 
 ### Level 10
 
-- **[Fiendish Resilience](https://bg3.wiki/wiki/Fiendish_Resilience)**: Choose a damage type and become [Resistant](https://bg3.wiki/wiki/Resistance) to it. You can pick a new damage type each [Short Rest](https://bg3.wiki/wiki/Short_Rest). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Fiendish Resilience](../../features/actions/fiendish-resilience.md)**: Choose a damage type and become [Resistant](../../core-rules/resistances.md) to it. You can pick a new damage type each [Short Rest](../../core-rules/resting.md). (Recharge: [Short rest](../../core-rules/resting.md).)
