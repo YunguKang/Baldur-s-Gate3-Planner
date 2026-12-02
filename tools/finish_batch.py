@@ -3,7 +3,8 @@
 
   python3 tools/finish_batch.py <batch.txt> [newterms.tsv]
 
-1. merge the batch's new terms into the glossary (add-only)
+1. merge the batch's new terms into the glossary (add-only), then align
+   name families (terms.py align) and apply the renames to data/ko
 2. enforce glossary link texts on the batch's Korean pages (particles fixed)
 3. promote pages from .cache/ko-staging into data/ko (only if verify passes)
 4. print verify results for the batch's pages in data/ko
@@ -29,6 +30,13 @@ def main(argv: list[str]) -> int:
     rels = [l.strip()[len("data/en/"):] for l in batch.read_text().splitlines() if l.strip()]
     if len(argv) > 1 and Path(argv[1]).exists():
         print(run("tools/terms.py", "merge", argv[1]).splitlines()[-1])
+    print("align:", run("tools/terms.py", "align", "--apply").splitlines()[-1])
+    pairs = ROOT / ".cache" / "align_pairs.tsv"
+    if pairs.exists():
+        for line in pairs.read_text(encoding="utf-8").splitlines():
+            old, _, new = line.partition("\t")
+            if old and new:
+                run("tools/termfix.py", "replace", old, new, "--apply", str(KO))
     staged = [str(STAGING / r) for r in rels if (STAGING / r).exists()]
     in_ko = [str(KO / r) for r in rels if (KO / r).exists() and not (STAGING / r).exists()]
     targets = staged + in_ko
