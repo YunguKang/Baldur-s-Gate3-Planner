@@ -17,7 +17,7 @@ wiki_categories:
 | Ability scores | [Classes](https://bg3.wiki/wiki/List_of_equipment_sets/Classes) | [Races](https://bg3.wiki/wiki/List_of_equipment_sets/Races) | [Damage types](https://bg3.wiki/wiki/List_of_equipment_sets/Damage_types) | [Game mechanics](https://bg3.wiki/wiki/List_of_equipment_sets/Game_mechanics) | [Other](https://bg3.wiki/wiki/List_of_equipment_sets/Other) |
 |---|---|---|---|---|---|
 
-This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) score.
+This page lists equipment sets by [ability](../core-rules/abilities.md) score.
 
 ## Ability Score Effect
 
@@ -27,18 +27,18 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Increase | Found in Act |
 |---|---|---|---|---|
-| [Birthright](https://bg3.wiki/wiki/Birthright) | [Headgear](https://bg3.wiki/wiki/Headgear) | [Charisma](https://bg3.wiki/wiki/Charisma) | +2 (up to 22) | 3 |
-| [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask) | [Headgear](https://bg3.wiki/wiki/Headgear) | [Strength](https://bg3.wiki/wiki/Strength) | +1 per nearby mask [1] | 1 |
-| [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Charisma](https://bg3.wiki/wiki/Charisma) | +2 | 3 |
-| [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Constitution](https://bg3.wiki/wiki/Constitution) | +2 (up to 20) | 2 |
-| [Enraging Heart Garb](https://bg3.wiki/wiki/Enraging_Heart_Garb) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Constitution](https://bg3.wiki/wiki/Constitution) | +2 (up to 20) | 2 |
-| [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Constitution](https://bg3.wiki/wiki/Constitution) | +2 (up to 20) | 3 |
-| [Harmonium Halberd](https://bg3.wiki/wiki/Harmonium_Halberd) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Strength](https://bg3.wiki/wiki/Strength) | +2 (up to 23) [2] | 2 |
-| [Khalid's Gift](https://bg3.wiki/wiki/Khalid%27s_Gift) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Wisdom](https://bg3.wiki/wiki/Wisdom) | +1 (up to 21) | 3 |
-| [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Dexterity](https://bg3.wiki/wiki/Dexterity) | +2 for [gnomes](https://bg3.wiki/wiki/Gnome) <br>+1 for [halflings](https://bg3.wiki/wiki/Halfling) & [dwarves](https://bg3.wiki/wiki/Dwarf) | 3 |
-| [Smuggler's Ring](https://bg3.wiki/wiki/Smuggler%27s_Ring) | [Ring](https://bg3.wiki/wiki/Ring) | [Charisma](https://bg3.wiki/wiki/Charisma) | -1 | 1 |
-| [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Dexterity](https://bg3.wiki/wiki/Dexterity) | +2 (up to 20) | 1 |
-| [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Strength](https://bg3.wiki/wiki/Strength) | +2 (up to 20) | 2 |
+| [Birthright](../equipment/headwear/birthright.md) | [Headgear](../equipment/other/headwear.md) | [Charisma](../core-rules/abilities/charisma.md) | +2 (up to 22) | 3 |
+| [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md) | [Headgear](../equipment/other/headwear.md) | [Strength](../core-rules/abilities/strength.md) | +1 per nearby mask [1] | 1 |
+| [Duke Ravengard's Longsword](../equipment/weapons/duke-ravengards-longsword.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Charisma](../core-rules/abilities/charisma.md) | +2 | 3 |
+| [Dwarven Splintmail](../equipment/armour/dwarven-splintmail.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
+| [Enraging Heart Garb](../equipment/armour/enraging-heart-garb.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
+| [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) | [Gloves](../equipment/other/handwear.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 3 |
+| [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 23) [2] | 2 |
+| [Khalid's Gift](../equipment/amulets/khalids-gift.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Wisdom](../core-rules/abilities/wisdom.md) | +1 (up to 21) | 3 |
+| [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 for [gnomes](../races/gnome.md) <br>+1 for [halflings](../races/halfling.md) & [dwarves](../races/dwarf.md) | 3 |
+| [Smuggler's Ring](../equipment/rings/smugglers-ring.md) | [Ring](../equipment/other/rings.md) | [Charisma](../core-rules/abilities/charisma.md) | -1 | 1 |
+| [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 (up to 20) | 1 |
+| [The Mighty Cloth](../equipment/armour/the-mighty-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 20) | 2 |
 
 ### Set Ability Score
 
@@ -46,12 +46,12 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Value | Found in Act |
 |---|---|---|---|---|
-| [Amulet of Greater Health](https://bg3.wiki/wiki/Amulet_of_Greater_Health) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Constitution](https://bg3.wiki/wiki/Constitution) | 23 | 3 |
-| [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Strength](https://bg3.wiki/wiki/Strength) | 19 | 1 |
-| [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Strength](https://bg3.wiki/wiki/Strength) | 23 | 3 |
-| [Gloves of Dexterity](https://bg3.wiki/wiki/Gloves_of_Dexterity) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Dexterity](https://bg3.wiki/wiki/Dexterity) | 18 | 1 |
-| [Handmaiden's Mace](https://bg3.wiki/wiki/Handmaiden%27s_Mace) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Strength](https://bg3.wiki/wiki/Strength) | 18 | 3 |
-| [Warped Headband of Intellect](https://bg3.wiki/wiki/Warped_Headband_of_Intellect) | [Headgear](https://bg3.wiki/wiki/Headgear) | [Intelligence](https://bg3.wiki/wiki/Intelligence) | 17 | 1 |
+| [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Constitution](../core-rules/abilities/constitution.md) | 23 | 3 |
+| [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | 19 | 1 |
+| [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) | [Gloves](../equipment/other/handwear.md) | [Strength](../core-rules/abilities/strength.md) | 23 | 3 |
+| [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | 18 | 1 |
+| [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | 18 | 3 |
+| [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md) | [Headgear](../equipment/other/headwear.md) | [Intelligence](../core-rules/abilities/intelligence.md) | 17 | 1 |
 
 ## Ability Score Type
 
@@ -61,12 +61,12 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask) | [Headgear](https://bg3.wiki/wiki/Headgear) | [Strength](https://bg3.wiki/wiki/Strength) | +1 per nearby mask [1] | 1 |
-| [Harmonium Halberd](https://bg3.wiki/wiki/Harmonium_Halberd) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Strength](https://bg3.wiki/wiki/Strength) | +2 (up to 23) [2] | 2 |
-| [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Strength](https://bg3.wiki/wiki/Strength) | +2 (up to 20) | 2 |
-| [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Strength](https://bg3.wiki/wiki/Strength) | Set to 19 | 1 |
-| [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Strength](https://bg3.wiki/wiki/Strength) | Set to 23 | 3 |
-| [Handmaiden's Mace](https://bg3.wiki/wiki/Handmaiden%27s_Mace) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Strength](https://bg3.wiki/wiki/Strength) | Set to 18 | 3 |
+| [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md) | [Headgear](../equipment/other/headwear.md) | [Strength](../core-rules/abilities/strength.md) | +1 per nearby mask [1] | 1 |
+| [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 23) [2] | 2 |
+| [The Mighty Cloth](../equipment/armour/the-mighty-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Strength](../core-rules/abilities/strength.md) | +2 (up to 20) | 2 |
+| [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | Set to 19 | 1 |
+| [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) | [Gloves](../equipment/other/handwear.md) | [Strength](../core-rules/abilities/strength.md) | Set to 23 | 3 |
+| [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Strength](../core-rules/abilities/strength.md) | Set to 18 | 3 |
 
 ### Dexterity set
 
@@ -74,9 +74,9 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Dexterity](https://bg3.wiki/wiki/Dexterity) | +2 for [gnomes](https://bg3.wiki/wiki/Gnome) <br>+1 for [halflings](https://bg3.wiki/wiki/Halfling) & [dwarves](https://bg3.wiki/wiki/Dwarf) | 3 |
-| [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Dexterity](https://bg3.wiki/wiki/Dexterity) | +2 (up to 20) | 1 |
-| [Gloves of Dexterity](https://bg3.wiki/wiki/Gloves_of_Dexterity) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Dexterity](https://bg3.wiki/wiki/Dexterity) | Set to 18 | 1 |
+| [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 for [gnomes](../races/gnome.md) <br>+1 for [halflings](../races/halfling.md) & [dwarves](../races/dwarf.md) | 3 |
+| [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md) | [Clothing](../equipment/armour/clothing.md) | [Dexterity](../core-rules/abilities/dexterity.md) | +2 (up to 20) | 1 |
+| [Gloves of Dexterity](../equipment/handwear/gloves-of-dexterity.md) | [Gloves](../equipment/other/handwear.md) | [Dexterity](../core-rules/abilities/dexterity.md) | Set to 18 | 1 |
 
 ### Constitution set
 
@@ -84,10 +84,10 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Constitution](https://bg3.wiki/wiki/Constitution) | +2 (up to 20) | 2 |
-| [Enraging Heart Garb](https://bg3.wiki/wiki/Enraging_Heart_Garb) | [Clothing](https://bg3.wiki/wiki/Clothing) | [Constitution](https://bg3.wiki/wiki/Constitution) | +2 (up to 20) | 2 |
-| [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Constitution](https://bg3.wiki/wiki/Constitution) | +2 (up to 20) | 3 |
-| [Amulet of Greater Health](https://bg3.wiki/wiki/Amulet_of_Greater_Health) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Constitution](https://bg3.wiki/wiki/Constitution) | Set to 23 | 3 |
+| [Dwarven Splintmail](../equipment/armour/dwarven-splintmail.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
+| [Enraging Heart Garb](../equipment/armour/enraging-heart-garb.md) | [Clothing](../equipment/armour/clothing.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 2 |
+| [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) | [Gloves](../equipment/other/handwear.md) | [Constitution](../core-rules/abilities/constitution.md) | +2 (up to 20) | 3 |
+| [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Constitution](../core-rules/abilities/constitution.md) | Set to 23 | 3 |
 
 ### Intelligence set
 
@@ -95,7 +95,7 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Warped Headband of Intellect](https://bg3.wiki/wiki/Warped_Headband_of_Intellect) | [Headgear](https://bg3.wiki/wiki/Headgear) | [Intelligence](https://bg3.wiki/wiki/Intelligence) | Set to 17 | 1 |
+| [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md) | [Headgear](../equipment/other/headwear.md) | [Intelligence](../core-rules/abilities/intelligence.md) | Set to 17 | 1 |
 
 ### Wisdom set
 
@@ -103,7 +103,7 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Khalid's Gift](https://bg3.wiki/wiki/Khalid%27s_Gift) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Wisdom](https://bg3.wiki/wiki/Wisdom) | +1 (up to 21) | 3 |
+| [Khalid's Gift](../equipment/amulets/khalids-gift.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Wisdom](../core-rules/abilities/wisdom.md) | +1 (up to 21) | 3 |
 
 ### Charisma set
 
@@ -111,9 +111,9 @@ This page lists equipment sets by [ability](https://bg3.wiki/wiki/Abilities) sco
 
 | Equipment | Slot | Ability | Score Effect | Found in Act |
 |---|---|---|---|---|
-| [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) | [Charisma](https://bg3.wiki/wiki/Charisma) | +2 | 3 |
-| [Birthright](https://bg3.wiki/wiki/Birthright) | [Headgear](https://bg3.wiki/wiki/Headgear) | [Charisma](https://bg3.wiki/wiki/Charisma) | +2 (up to 22) | 3 |
-| [Smuggler's Ring](https://bg3.wiki/wiki/Smuggler%27s_Ring) | [Ring](https://bg3.wiki/wiki/Ring) | [Charisma](https://bg3.wiki/wiki/Charisma) | -1 | 1 |
+| [Duke Ravengard's Longsword](../equipment/weapons/duke-ravengards-longsword.md) | [Main Hand Melee](../equipment/weapons/weapons.md) | [Charisma](../core-rules/abilities/charisma.md) | +2 | 3 |
+| [Birthright](../equipment/headwear/birthright.md) | [Headgear](../equipment/other/headwear.md) | [Charisma](../core-rules/abilities/charisma.md) | +2 (up to 22) | 3 |
+| [Smuggler's Ring](../equipment/rings/smugglers-ring.md) | [Ring](../equipment/other/rings.md) | [Charisma](../core-rules/abilities/charisma.md) | -1 | 1 |
 
-1. ↑ 1.0 1.1 Increases the wearer's [Strength](https://bg3.wiki/wiki/Strength) by 1 per nearby mask (within 20m / 67ft). Consequently decreases the wearer's [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) by 1.
-2. ↑ 2.0 2.1 Consequently decreases the wearer's [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) by 1.
+1. ↑ 1.0 1.1 Increases the wearer's [Strength](../core-rules/abilities/strength.md) by 1 per nearby mask (within 20m / 67ft). Consequently decreases the wearer's [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) by 1.
+2. ↑ 2.0 2.1 Consequently decreases the wearer's [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) by 1.

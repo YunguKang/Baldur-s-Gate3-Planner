@@ -17,6 +17,6 @@ wiki_categories: []
 
 **Magic items** are broken down by act:
 
-- [List of magic items in Act One](https://bg3.wiki/wiki/List_of_magic_items_in_Act_One)
-- [List of magic items in Act Two](https://bg3.wiki/wiki/List_of_magic_items_in_Act_Two)
-- [List of magic items in Act Three](https://bg3.wiki/wiki/List_of_magic_items_in_Act_Three)
+- [List of magic items in Act One](list-of-magic-items-in-act-one.md)
+- [List of magic items in Act Two](list-of-magic-items-in-act-two.md)
+- [List of magic items in Act Three](list-of-magic-items-in-act-three.md)

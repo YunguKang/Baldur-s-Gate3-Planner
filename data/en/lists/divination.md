@@ -19,20 +19,20 @@ wiki_categories:
 
 - [Spells](../spells/spells.md)
 - Lists of spells by level
-- • [All spells](../spells/list-of-all-spells.md)<br>• [Cantrips](../spells/lists/list-of-cantrips.md)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../spells/list-of-all-spells.md)<br>• [Cantrips](../spells/lists/list-of-cantrips.md)<br>• [1st level](../spells/lists/list-of-1st-level-spells.md)<br>• [2nd level](../spells/lists/list-of-2nd-level-spells.md)<br>• [3rd level](../spells/lists/list-of-3rd-level-spells.md)<br>• [4th level](../spells/lists/list-of-4th-level-spells.md)<br>• [5th level](../spells/lists/list-of-5th-level-spells.md)<br>• [6th level](../spells/lists/list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](abjuration.md)<br>• [Conjuration](conjuration.md)<br>• Divination<br>• [Enchantment](enchantment-school.md)<br>• [Evocation](evocation.md)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](abjuration.md)<br>• [Conjuration](conjuration.md)<br>• Divination<br>• [Enchantment](enchantment-school.md)<br>• [Evocation](evocation.md)<br>• [Illusion](illusion.md)<br>• [Necromancy](necromancy.md)<br>• [Transmutation](transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](../spells/lists/list-of-bard-spells.md)<br>• [Cleric](../spells/lists/list-of-cleric-spells.md)<br>• [Druid](../spells/lists/list-of-druid-spells.md)<br>• [Paladin](../spells/lists/list-of-paladin-spells.md)<br>• [Ranger](../spells/lists/list-of-ranger-spells.md)<br>• [Sorcerer](../spells/lists/list-of-sorcerer-spells.md)<br>• [Warlock](../spells/lists/list-of-warlock-spells.md)<br>• [Wizard](../spells/lists/list-of-wizard-spells.md)<br>• [Arcane Trickster](../spells/lists/list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](../spells/lists/list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](../items/consumables/scrolls.md)
+- • [Upcastable spells](../core-rules/upcasting.md)<br>• [Healing spells](../spells/lists/list-of-healing-spells.md)<br>• [NPC spells](list-of-npc-spells.md)<br>• [Ritual spells](../spells/lists/list-of-ritual-spells.md)<br>• [Scrolls](../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
 **Divination** is a school of [magic](../spells/spells.md).
 
 ## Overview
 
-Divination magic tends to involve divination and insight. Very few Divination spells exist in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3), and fewer still can be learned by [Wizards](../classes/wizard.md).
+Divination magic tends to involve divination and insight. Very few Divination spells exist in [Baldur's Gate 3](../meta/baldurs-gate-3.md), and fewer still can be learned by [Wizards](../classes/wizard.md).
 
 The [Divination School](../classes/subclasses/divination-school.md) is a [Wizard](../classes/wizard.md) subclass that specializes in Divination spells.
 
@@ -41,11 +41,11 @@ The [Divination School](../classes/subclasses/divination-school.md) is a [Wizard
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Guidance](../spells/level-0/guidance.md) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
-| [True Strike](https://bg3.wiki/wiki/True_Strike) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
-| [Hunter's Mark](https://bg3.wiki/wiki/Hunter's_Mark) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) |
+| [True Strike](../spells/level-0/true-strike.md) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
+| [Hunter's Mark](../spells/level-1/hunters-mark.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Weapon](../equipment/weapons/weapons.md) |
 | [Speak with Animals](../spells/level-1/speak-with-animals.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
-| [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Detect Thoughts](../spells/level-2/detect-thoughts.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
+| [See Invisibility](../spells/level-2/see-invisibility.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
 
 ## List of divination spells granted by items
 
@@ -57,6 +57,6 @@ The [Divination School](../classes/subclasses/divination-school.md) is a [Wizard
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth) | 6 |  | Bonus Action | 2 turns | 18 m (60 ft) | - | - |
+| [Promise of Wealth](../spells/level-6/promise-of-wealth.md) | 6 |  | Bonus Action | 2 turns | 18 m (60 ft) | - | - |
 
 ￪ Back to top

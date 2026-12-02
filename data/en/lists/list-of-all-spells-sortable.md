@@ -12,240 +12,240 @@ wiki_categories: []
 
 # List of all spells (sortable)
 
-- [Spells](https://bg3.wiki/wiki/Spells)
+- [Spells](../spells/spells.md)
 - Lists of spells by level
-- • [All spells](https://bg3.wiki/wiki/List_of_all_spells)<br>• [Cantrips](https://bg3.wiki/wiki/List_of_cantrips)<br>• [1st level](https://bg3.wiki/wiki/List_of_1st_level_spells)<br>• [2nd level](https://bg3.wiki/wiki/List_of_2nd_level_spells)<br>• [3rd level](https://bg3.wiki/wiki/List_of_3rd_level_spells)<br>• [4th level](https://bg3.wiki/wiki/List_of_4th_level_spells)<br>• [5th level](https://bg3.wiki/wiki/List_of_5th_level_spells)<br>• [6th level](https://bg3.wiki/wiki/List_of_6th_level_spells)
+- • [All spells](../spells/list-of-all-spells.md)<br>• [Cantrips](../spells/lists/list-of-cantrips.md)<br>• [1st level](../spells/lists/list-of-1st-level-spells.md)<br>• [2nd level](../spells/lists/list-of-2nd-level-spells.md)<br>• [3rd level](../spells/lists/list-of-3rd-level-spells.md)<br>• [4th level](../spells/lists/list-of-4th-level-spells.md)<br>• [5th level](../spells/lists/list-of-5th-level-spells.md)<br>• [6th level](../spells/lists/list-of-6th-level-spells.md)
 - Lists of spells by school
-- • [Abjuration](https://bg3.wiki/wiki/Abjuration)<br>• [Conjuration](https://bg3.wiki/wiki/Conjuration)<br>• [Divination](https://bg3.wiki/wiki/Divination)<br>• [Enchantment](https://bg3.wiki/wiki/Enchantment_(school))<br>• [Evocation](https://bg3.wiki/wiki/Evocation)<br>• [Illusion](https://bg3.wiki/wiki/Illusion)<br>• [Necromancy](https://bg3.wiki/wiki/Necromancy)<br>• [Transmutation](https://bg3.wiki/wiki/Transmutation)
+- • [Abjuration](abjuration.md)<br>• [Conjuration](conjuration.md)<br>• [Divination](divination.md)<br>• [Enchantment](enchantment-school.md)<br>• [Evocation](evocation.md)<br>• [Illusion](illusion.md)<br>• [Necromancy](necromancy.md)<br>• [Transmutation](transmutation.md)
 - Lists of spells by class
-- • [Bard](https://bg3.wiki/wiki/List_of_Bard_spells)<br>• [Cleric](https://bg3.wiki/wiki/List_of_Cleric_spells)<br>• [Druid](https://bg3.wiki/wiki/List_of_Druid_spells)<br>• [Paladin](https://bg3.wiki/wiki/List_of_Paladin_spells)<br>• [Ranger](https://bg3.wiki/wiki/List_of_Ranger_spells)<br>• [Sorcerer](https://bg3.wiki/wiki/List_of_Sorcerer_spells)<br>• [Warlock](https://bg3.wiki/wiki/List_of_Warlock_spells)<br>• [Wizard](https://bg3.wiki/wiki/List_of_Wizard_spells)<br>• [Arcane Trickster](https://bg3.wiki/wiki/List_of_Arcane_Trickster_spells)<br>• [Eldritch Knight](https://bg3.wiki/wiki/List_of_Eldritch_Knight_spells)
+- • [Bard](../spells/lists/list-of-bard-spells.md)<br>• [Cleric](../spells/lists/list-of-cleric-spells.md)<br>• [Druid](../spells/lists/list-of-druid-spells.md)<br>• [Paladin](../spells/lists/list-of-paladin-spells.md)<br>• [Ranger](../spells/lists/list-of-ranger-spells.md)<br>• [Sorcerer](../spells/lists/list-of-sorcerer-spells.md)<br>• [Warlock](../spells/lists/list-of-warlock-spells.md)<br>• [Wizard](../spells/lists/list-of-wizard-spells.md)<br>• [Arcane Trickster](../spells/lists/list-of-arcane-trickster-spells.md)<br>• [Eldritch Knight](../spells/lists/list-of-eldritch-knight-spells.md)
 - Other lists
-- • [Upcastable spells](https://bg3.wiki/wiki/Upcasting)<br>• [Healing spells](https://bg3.wiki/wiki/List_of_Healing_spells)<br>• [NPC spells](https://bg3.wiki/wiki/List_of_NPC_spells)<br>• [Ritual spells](https://bg3.wiki/wiki/List_of_Ritual_spells)<br>• [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- • [Upcastable spells](../core-rules/upcasting.md)<br>• [Healing spells](../spells/lists/list-of-healing-spells.md)<br>• [NPC spells](list-of-npc-spells.md)<br>• [Ritual spells](../spells/lists/list-of-ritual-spells.md)<br>• [Scrolls](../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Spells) | [All spells](https://bg3.wiki/wiki/List_of_all_spells) | [Cantrips](https://bg3.wiki/wiki/List_of_cantrips) | [Level 1](https://bg3.wiki/wiki/List_of_1st_level_spells) | [Level 2](https://bg3.wiki/wiki/List_of_2nd_level_spells) | [Level 3](https://bg3.wiki/wiki/List_of_3rd_level_spells) | [Level 4](https://bg3.wiki/wiki/List_of_4th_level_spells) | [Level 5](https://bg3.wiki/wiki/List_of_5th_level_spells) | [Level 6](https://bg3.wiki/wiki/List_of_6th_level_spells) |
+| [Overview](../spells/spells.md) | [All spells](../spells/list-of-all-spells.md) | [Cantrips](../spells/lists/list-of-cantrips.md) | [Level 1](../spells/lists/list-of-1st-level-spells.md) | [Level 2](../spells/lists/list-of-2nd-level-spells.md) | [Level 3](../spells/lists/list-of-3rd-level-spells.md) | [Level 4](../spells/lists/list-of-4th-level-spells.md) | [Level 5](../spells/lists/list-of-5th-level-spells.md) | [Level 6](../spells/lists/list-of-6th-level-spells.md) |
 |---|---|---|---|---|---|---|---|---|
 
-This is a list of all [spells](https://bg3.wiki/wiki/Spells) in *Baldur's Gate 3*.
+This is a list of all [spells](../spells/spells.md) in *Baldur's Gate 3*.
 
 ## List of all spells
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Acid Splash](https://bg3.wiki/wiki/Acid_Splash) | C |  | Action | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d6 [Acid](https://bg3.wiki/wiki/Acid) |
-| [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) | C |  | Action | 2 turns | Self | - | - |
-| [Bone Chill](https://bg3.wiki/wiki/Bone_Chill) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) | C |  | Action | 1 turn | Weapon Range | - | Normal weapon damage<br>1d8 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew) | C |  | Action | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
-| [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Force](https://bg3.wiki/wiki/Force) |
-| [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Friends](https://bg3.wiki/wiki/Friends) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
-| [Guidance](https://bg3.wiki/wiki/Guidance) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
-| [Light](https://bg3.wiki/wiki/Light) | C |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
-| [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Poison Spray](https://bg3.wiki/wiki/Poison_Spray) | C |  | Action | - | 3 m (10 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d12 [Poison](https://bg3.wiki/wiki/Poison) |
-| [Produce Flame](https://bg3.wiki/wiki/Produce_Flame) | C |  | Action | Until long rest | Self | - | 1d8 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Resistance (cantrip)](https://bg3.wiki/wiki/Resistance_(cantrip)) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
-| [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) | C |  | Action | - | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Shillelagh](https://bg3.wiki/wiki/Shillelagh) | C |  | Bonus Action | 10 turns | Self | - | - |
-| [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy) | C |  | Action | 10 turns | Self | - | - |
-| [Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Toll the Dead](https://bg3.wiki/wiki/Toll_the_Dead) | C |  | Action | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [True Strike](https://bg3.wiki/wiki/True_Strike) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
-| [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) | C |  | Action | 1 turn | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | 5 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 3 m (10 ft) Radius | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Bane (spell)](https://bg3.wiki/wiki/Bane_(spell)) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Bless](https://bg3.wiki/wiki/Bless) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
-| [Burning Hands](https://bg3.wiki/wiki/Burning_Hands) | 1 |  | Action + Level 1 Spell Slot | - | Self<br> 5 m (17 ft) Cone | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 3d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Charm Person](https://bg3.wiki/wiki/Charm_Person) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Colour Spray](https://bg3.wiki/wiki/Colour_Spray) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 5 m (17 ft) Cone | - | - |
-| [Command](https://bg3.wiki/wiki/Command) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | 9 m (30 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water) | 1 |  | Action + Level 1 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | - | - |
-| [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Dissonant Whispers](https://bg3.wiki/wiki/Dissonant_Whispers) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 3d6 [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Divine Favour](https://bg3.wiki/wiki/Divine_Favour) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | Self | - | - |
-| [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | - | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>1d6 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Entangle](https://bg3.wiki/wiki/Entangle) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 3 m (10 ft) Radius | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [False Life](https://bg3.wiki/wiki/False_Life) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
-| [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 4.5 m (15 ft) Radius | - | - |
-| [Goodberry](https://bg3.wiki/wiki/Goodberry) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Grease](https://bg3.wiki/wiki/Grease) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | 4d6 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>1d10 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Healing Word](https://bg3.wiki/wiki/Healing_Word) | 1 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d4 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke) | 1 |  | Reaction + Level 1 Spell Slot | - | - | - | 2d10 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Heroism](https://bg3.wiki/wiki/Heroism) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Hex](https://bg3.wiki/wiki/Hex) | 1 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) |
-| [Ice Knife](https://bg3.wiki/wiki/Ice_Knife) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 1d10 [Piercing](https://bg3.wiki/wiki/Piercing)<br>2d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Longstrider](https://bg3.wiki/wiki/Longstrider) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d4 + 1 [Force](https://bg3.wiki/wiki/Force)<br>1d4 + 1 [Force](https://bg3.wiki/wiki/Force)<br>1d4 + 1 [Force](https://bg3.wiki/wiki/Force) |
-| [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d8 [Poison](https://bg3.wiki/wiki/Poison) |
-| [Sanctuary](https://bg3.wiki/wiki/Sanctuary) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>1d6 [Fire](https://bg3.wiki/wiki/Fire)<br>1d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Shield (spell)](https://bg3.wiki/wiki/Shield_(spell)) | 1 |  | Reaction + Level 1 Spell Slot | 1 turn | Self | - | - |
-| [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Sleep](https://bg3.wiki/wiki/Sleep) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | - |
-| [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
-| [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 1 turn | Weapon Range | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>2d6 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Thunderwave](https://bg3.wiki/wiki/Thunderwave) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft)<br> 5 m (17 ft) Cube | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d8 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 2 turns | Weapon Range | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>1d6 [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Aid](https://bg3.wiki/wiki/Aid) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
-| [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Barkskin](https://bg3.wiki/wiki/Barkskin) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Blindness](https://bg3.wiki/wiki/Blindness) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Blur](https://bg3.wiki/wiki/Blur) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Branding Smite](https://bg3.wiki/wiki/Branding_Smite) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | - | - |
-| [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) |
-| [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Darkness](https://bg3.wiki/wiki/Darkness) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Darkvision (spell)](https://bg3.wiki/wiki/Darkvision_(spell)) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
-| [Enhance Ability](https://bg3.wiki/wiki/Enhance_Ability) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Enlarge/Reduce](https://bg3.wiki/wiki/Enlarge/Reduce) | 2 |  | Action + Level 2 Spell Slot | - | 9 m (30 ft) | - | - |
-| [Enthrall](https://bg3.wiki/wiki/Enthrall) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 6 m (20 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) | 2 |  | Action + Level 2 Spell Slot | 1 turn | Self<br> 12 m (40 ft) Line | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Heat Metal](https://bg3.wiki/wiki/Heat_Metal) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d8 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Hold Person](https://bg3.wiki/wiki/Hold_Person) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Invisibility (spell)](https://bg3.wiki/wiki/Invisibility_(spell)) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Knock](https://bg3.wiki/wiki/Knock) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) | 2 |  | Action + Level 2 Spell Slot | 1 turn | 18 m (60 ft) | - | 4d4 [Acid](https://bg3.wiki/wiki/Acid)<br>2d4 [Acid](https://bg3.wiki/wiki/Acid) |
-| [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Misty Step](https://bg3.wiki/wiki/Misty_Step) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Moonbeam](https://bg3.wiki/wiki/Moonbeam) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 1 m (3 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d10 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Pass Without Trace](https://bg3.wiki/wiki/Pass_Without_Trace) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
-| [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Prayer of Healing](https://bg3.wiki/wiki/Prayer_of_Healing) | 2 |  | Action + Level 2 Spell Slot | - | Self<br> 9 m (30 ft) Radius | - | 2d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | 2d6 [Fire](https://bg3.wiki/wiki/Fire)<br>2d6 [Fire](https://bg3.wiki/wiki/Fire)<br>2d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Shadow Blade](https://bg3.wiki/wiki/Shadow_Blade) | 2 |  | Bonus Action + Level 2 Spell Slot | Until long rest | Self | - | 2d8 + [Strength or Dexterity modifier](https://bg3.wiki/wiki/Finesse) [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Shatter](https://bg3.wiki/wiki/Shatter) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) |
-| [Silence](https://bg3.wiki/wiki/Silence) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
-| [Spike Growth](https://bg3.wiki/wiki/Spike_Growth) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Force](https://bg3.wiki/wiki/Force) |
-| [Warding Bond](https://bg3.wiki/wiki/Warding_Bond) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Web](https://bg3.wiki/wiki/Web) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) | 3 |  | Action + Level 3 Spell Slot | - | 3 m (10 ft) | - | - |
-| [Beacon of Hope](https://bg3.wiki/wiki/Beacon_of_Hope) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
-| [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite) | 3 |  | Action + Bonus Action + Level 3 Spell Slot | 10 turns | Weapon Range | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>3d8 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Blink](https://bg3.wiki/wiki/Blink) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
-| [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 3d10 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Conjure Barrage](https://bg3.wiki/wiki/Conjure_Barrage) | 3 |  | Action + Level 3 Spell Slot | - | Self<br> 9 m (30 ft) Cone | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | Normal weapon damage<br>2d8 [Weapon](https://bg3.wiki/wiki/Weapon) |
-| [Counterspell](https://bg3.wiki/wiki/Counterspell) | 3 |  | Reaction + Level 3 Spell Slot | - | - | - | - |
-| [Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Daylight](https://bg3.wiki/wiki/Daylight) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Acid Splash](../spells/level-0/acid-splash.md) | C |  | Action | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 1d6 [Acid](../core-rules/damage-types/acid.md) |
+| [Blade Ward](../spells/level-0/blade-ward.md) | C |  | Action | 2 turns | Self | - | - |
+| [Bone Chill](../spells/level-0/bone-chill.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Booming Blade](../spells/level-0/booming-blade.md) | C |  | Action | 1 turn | Weapon Range | - | Normal weapon damage<br>1d8 [Thunder](../core-rules/damage-types/thunder.md) |
+| [Bursting Sinew](../spells/level-0/bursting-sinew.md) | C |  | Action | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 1d10 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Dancing Lights](../spells/level-0/dancing-lights.md) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
+| [Eldritch Blast](../spells/level-0/eldritch-blast.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Force](../core-rules/damage-types/force.md) |
+| [Fire Bolt](../spells/level-0/fire-bolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../core-rules/damage-types/fire.md) |
+| [Friends](../spells/level-0/friends.md) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
+| [Guidance](../spells/level-0/guidance.md) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
+| [Light](../spells/level-0/light.md) | C |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
+| [Mage Hand](../spells/level-0/mage-hand.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
+| [Minor Illusion](../spells/level-0/minor-illusion.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
+| [Poison Spray](../spells/level-0/poison-spray.md) | C |  | Action | - | 3 m (10 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 1d12 [Poison](../core-rules/damage-types/poison.md) |
+| [Produce Flame](../spells/level-0/produce-flame.md) | C |  | Action | Until long rest | Self | - | 1d8 [Fire](../core-rules/damage-types/fire.md) |
+| [Ray of Frost](../spells/level-0/ray-of-frost.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](../core-rules/damage-types/cold.md) |
+| [Resistance (cantrip)](../spells/level-0/resistance-cantrip.md) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
+| [Sacred Flame](../spells/level-0/sacred-flame.md) | C |  | Action | - | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 1d8 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Shillelagh](../spells/level-0/shillelagh.md) | C |  | Bonus Action | 10 turns | Self | - | - |
+| [Shocking Grasp](../spells/level-0/shocking-grasp.md) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Thaumaturgy](../spells/level-0/thaumaturgy.md) | C |  | Action | 10 turns | Self | - | - |
+| [Thorn Whip](../spells/level-0/thorn-whip.md) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Toll the Dead](../spells/level-0/toll-the-dead.md) | C |  | Action | - | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 1d12 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [True Strike](../spells/level-0/true-strike.md) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
+| [Vicious Mockery](../spells/level-0/vicious-mockery.md) | C |  | Action | 1 turn | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 1d4 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Animal Friendship](../spells/level-1/animal-friendship.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Armour of Agathys](../spells/level-1/armour-of-agathys.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | 5 [Cold](../core-rules/damage-types/cold.md) |
+| [Arms of Hadar](../spells/level-1/arms-of-hadar.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 3 m (10 ft) Radius | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | 2d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Bane (spell)](../spells/level-1/bane-spell.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | - |
+| [Bless](../spells/level-1/bless.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
+| [Burning Hands](../spells/level-1/burning-hands.md) | 1 |  | Action + Level 1 Spell Slot | - | Self<br> 5 m (17 ft) Cone | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 3d6 [Fire](../core-rules/damage-types/fire.md) |
+| [Charm Person](../spells/level-1/charm-person.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Chromatic Orb](../spells/level-1/chromatic-orb.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Colour Spray](../spells/level-1/colour-spray.md) | 1 |  | Action + Level 1 Spell Slot | 1 turn | Self<br> 5 m (17 ft) Cone | - | - |
+| [Command](../spells/level-1/command.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Compelled Duel](../spells/level-1/compelled-duel.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | 9 m (30 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Create or Destroy Water](../spells/level-1/create-or-destroy-water.md) | 1 |  | Action + Level 1 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | - | - |
+| [Cure Wounds](../spells/level-1/cure-wounds.md) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 1d8 + [Spellcasting modifier](../spells/spells.md) [Healing](../core-rules/healing.md) |
+| [Disguise Self](../spells/level-1/disguise-self.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Dissonant Whispers](../spells/level-1/dissonant-whispers.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 3d6 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Divine Favour](../spells/level-1/divine-favour.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 3 turns | Self | - | - |
+| [Enhance Leap](../spells/level-1/enhance-leap.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Ensnaring Strike](../spells/level-1/ensnaring-strike.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | - | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | Normal weapon damage<br>1d6 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Entangle](../spells/level-1/entangle.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 3 m (10 ft) Radius | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | - |
+| [Expeditious Retreat](../spells/level-1/expeditious-retreat.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Faerie Fire](../spells/level-1/faerie-fire.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [False Life](../spells/level-1/false-life.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Feather Fall](../spells/level-1/feather-fall.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
+| [Find Familiar](../spells/level-1/find-familiar.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Fog Cloud](../spells/level-1/fog-cloud.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft)<br> 4.5 m (15 ft) Radius | - | - |
+| [Goodberry](../spells/level-1/goodberry.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Grease](../spells/level-1/grease.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Guiding Bolt](../spells/level-1/guiding-bolt.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | 4d6 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Hail of Thorns](../spells/level-1/hail-of-thorns.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | Normal weapon damage<br>1d10 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Healing Word](../spells/level-1/healing-word.md) | 1 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d4 + [Spellcasting modifier](../spells/spells.md) [Healing](../core-rules/healing.md) |
+| [Hellish Rebuke](../spells/level-1/hellish-rebuke.md) | 1 |  | Reaction + Level 1 Spell Slot | - | - | - | 2d10 [Fire](../core-rules/damage-types/fire.md) |
+| [Heroism](../spells/level-1/heroism.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Hex](../spells/level-1/hex.md) | 1 |  | Bonus Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Hunter's Mark](../spells/level-1/hunters-mark.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | 1d6 [Weapon](../equipment/weapons/weapons.md) |
+| [Ice Knife](../spells/level-1/ice-knife.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 1d10 [Piercing](../core-rules/damage-types/piercing.md)<br>2d6 [Cold](../core-rules/damage-types/cold.md) |
+| [Inflict Wounds](../spells/level-1/inflict-wounds.md) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft) | - | 3d10 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Longstrider](../spells/level-1/longstrider.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Mage Armour](../spells/level-1/mage-armour.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Magic Missile](../spells/level-1/magic-missile.md) | 1 |  | Action + Level 1 Spell Slot | - | 18 m (60 ft) | - | 1d4 + 1 [Force](../core-rules/damage-types/force.md)<br>1d4 + 1 [Force](../core-rules/damage-types/force.md)<br>1d4 + 1 [Force](../core-rules/damage-types/force.md) |
+| [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Ray of Sickness](../spells/level-1/ray-of-sickness.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 2d8 [Poison](../core-rules/damage-types/poison.md) |
+| [Sanctuary](../spells/level-1/sanctuary.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Searing Smite](../spells/level-1/searing-smite.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>1d6 [Fire](../core-rules/damage-types/fire.md)<br>1d6 [Fire](../core-rules/damage-types/fire.md) |
+| [Shield (spell)](../spells/level-1/shield-spell.md) | 1 |  | Reaction + Level 1 Spell Slot | 1 turn | Self | - | - |
+| [Shield of Faith](../spells/level-1/shield-of-faith.md) | 1 |  | Bonus Action + Level 1 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Sleep](../spells/level-1/sleep.md) | 1 |  | Action + Level 1 Spell Slot | 2 turns | 18 m (60 ft) | - | - |
+| [Speak with Animals](../spells/level-1/speak-with-animals.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | - |
+| [Tasha's Hideous Laughter](../spells/level-1/tashas-hideous-laughter.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Thunderous Smite](../spells/level-1/thunderous-smite.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 1 turn | Weapon Range | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | Normal weapon damage<br>2d6 [Thunder](../core-rules/damage-types/thunder.md) |
+| [Thunderwave](../spells/level-1/thunderwave.md) | 1 |  | Action + Level 1 Spell Slot | - | 1.5 m (5 ft)<br> 5 m (17 ft) Cube | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 2d8 [Thunder](../core-rules/damage-types/thunder.md) |
+| [Witch Bolt](../spells/level-1/witch-bolt.md) | 1 |  | Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d12 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Wrathful Smite](../spells/level-1/wrathful-smite.md) | 1 |  | Action + Bonus Action + Level 1 Spell Slot | 2 turns | Weapon Range | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | Normal weapon damage<br>1d6 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Aid](../spells/level-2/aid.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
+| [Arcane Lock](../spells/level-2/arcane-lock.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Barkskin](../spells/level-2/barkskin.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Blindness](../spells/level-2/blindness.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
+| [Blur](../spells/level-2/blur.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
+| [Branding Smite](../spells/level-2/branding-smite.md) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Calm Emotions](../spells/level-2/calm-emotions.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | - | - |
+| [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 4d4 [Slashing](../core-rules/damage-types/slashing.md) |
+| [Crown of Madness](../spells/level-2/crown-of-madness.md) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Darkness](../spells/level-2/darkness.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Darkvision (spell)](../spells/level-2/darkvision-spell.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Detect Thoughts](../spells/level-2/detect-thoughts.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
+| [Enhance Ability](../spells/level-2/enhance-ability.md) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Enlarge/Reduce](../spells/level-2/enlarge-reduce.md) | 2 |  | Action + Level 2 Spell Slot | - | 9 m (30 ft) | - | - |
+| [Enthrall](../spells/level-2/enthrall.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 6 m (20 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Flame Blade](../spells/level-2/flame-blade.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | Self | - | - |
+| [Flaming Sphere](../spells/level-2/flaming-sphere.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 2d6 [Fire](../core-rules/damage-types/fire.md) |
+| [Gust of Wind](../spells/level-2/gust-of-wind.md) | 2 |  | Action + Level 2 Spell Slot | 1 turn | Self<br> 12 m (40 ft) Line | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | - |
+| [Heat Metal](../spells/level-2/heat-metal.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 2d8 [Fire](../core-rules/damage-types/fire.md) |
+| [Hold Person](../spells/level-2/hold-person.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Invisibility (spell)](../spells/level-2/invisibility-spell.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Knock](../spells/level-2/knock.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Lesser Restoration](../spells/level-2/lesser-restoration.md) | 2 |  | Action + Level 2 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Magic Weapon](../spells/level-2/magic-weapon.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) | 2 |  | Action + Level 2 Spell Slot | 1 turn | 18 m (60 ft) | - | 4d4 [Acid](../core-rules/damage-types/acid.md)<br>2d4 [Acid](../core-rules/damage-types/acid.md) |
+| [Mirror Image](../spells/level-2/mirror-image.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
+| [Misty Step](../spells/level-2/misty-step.md) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Moonbeam](../spells/level-2/moonbeam.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 1 m (3 ft) Radius | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 2d10 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Pass Without Trace](../spells/level-2/pass-without-trace.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
+| [Phantasmal Force](../spells/level-2/phantasmal-force.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md) | - |
+| [Prayer of Healing](../spells/level-2/prayer-of-healing.md) | 2 |  | Action + Level 2 Spell Slot | - | Self<br> 9 m (30 ft) Radius | - | 2d8 + [Spellcasting modifier](../spells/spells.md) [Healing](../core-rules/healing.md) |
+| [Protection from Poison](../spells/level-2/protection-from-poison.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Ray of Enfeeblement](../spells/level-2/ray-of-enfeeblement.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Scorching Ray](../spells/level-2/scorching-ray.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | 2d6 [Fire](../core-rules/damage-types/fire.md)<br>2d6 [Fire](../core-rules/damage-types/fire.md)<br>2d6 [Fire](../core-rules/damage-types/fire.md) |
+| [See Invisibility](../spells/level-2/see-invisibility.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Shadow Blade](../spells/level-2/shadow-blade.md) | 2 |  | Bonus Action + Level 2 Spell Slot | Until long rest | Self | - | 2d8 + [Strength or Dexterity modifier](../equipment/weapon-properties/finesse.md) [Psychic](../core-rules/damage-types/psychic.md) |
+| [Shatter](../spells/level-2/shatter.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 3d8 [Thunder](../core-rules/damage-types/thunder.md) |
+| [Silence](../spells/level-2/silence.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
+| [Spike Growth](../spells/level-2/spike-growth.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | 2d4 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Spiritual Weapon](../spells/level-2/spiritual-weapon.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells/spells.md) [Force](../core-rules/damage-types/force.md) |
+| [Warding Bond](../spells/level-2/warding-bond.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Web](../spells/level-2/web.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Animate Dead](../spells/level-3/animate-dead.md) | 3 |  | Action + Level 3 Spell Slot | - | 3 m (10 ft) | - | - |
+| [Beacon of Hope](../spells/level-3/beacon-of-hope.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
+| [Bestow Curse](../spells/level-3/bestow-curse.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Blinding Smite](../spells/level-3/blinding-smite.md) | 3 |  | Action + Bonus Action + Level 3 Spell Slot | 10 turns | Weapon Range | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | Normal weapon damage<br>3d8 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Blink](../spells/level-3/blink.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
+| [Call Lightning](../spells/level-3/call-lightning.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 3d10 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Conjure Barrage](../spells/level-3/conjure-barrage.md) | 3 |  | Action + Level 3 Spell Slot | - | Self<br> 9 m (30 ft) Cone | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | Normal weapon damage<br>2d8 [Weapon](../equipment/weapons/weapons.md) |
+| [Counterspell](../spells/level-3/counterspell.md) | 3 |  | Reaction + Level 3 Spell Slot | - | - | - | - |
+| [Crusader's Mantle](../spells/level-3/crusaders-mantle.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | 1d4 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Daylight](../spells/level-3/daylight.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon](../spells/level-3/elemental-weapon.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Acid](https://bg3.wiki/wiki/Elemental_Weapon:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Lightning](https://bg3.wiki/wiki/Elemental_Weapon:_Lightning) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Fear](https://bg3.wiki/wiki/Fear) | 3 |  | Action + Level 3 Spell Slot | 2 turns | Self<br> 9 m (30 ft) Cone | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Feign Death](https://bg3.wiki/wiki/Feign_Death) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Fireball](https://bg3.wiki/wiki/Fireball) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d6 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Haste](https://bg3.wiki/wiki/Haste) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
-| [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d6 [Cold](https://bg3.wiki/wiki/Cold)<br>2d6 [Acid](https://bg3.wiki/wiki/Acid) |
-| [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 4d8 [Lightning](https://bg3.wiki/wiki/Lightning)<br>2d8 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) | 3 |  | Action + Level 3 Spell Slot | - | Self<br> 30 m (100 ft) Line | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d6 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) | 3 |  | Bonus Action + Level 3 Spell Slot | - | Self<br> 18 m (60 ft) Radius | - | 1d4 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Revivify](https://bg3.wiki/wiki/Revivify) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 9 m (30 ft) Radius | - | - |
-| [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Slow](https://bg3.wiki/wiki/Slow) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
-| [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 3 m (10 ft) Radius | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
-| [Banishment](https://bg3.wiki/wiki/Banishment) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Blight](https://bg3.wiki/wiki/Blight) | 4 |  | Action + Level 4 Spell Slot | - | 9 m (30 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Confusion](https://bg3.wiki/wiki/Confusion) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) | 4 |  | Action + Level 4 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Conjure Woodland Being](https://bg3.wiki/wiki/Conjure_Woodland_Being) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Death Ward](https://bg3.wiki/wiki/Death_Ward) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) | 4 |  | Action + Level 4 Spell Slot | - | 50 m (167 ft) | - | - |
-| [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) |
-| [Fire Shield](https://bg3.wiki/wiki/Fire_Shield) | 4 |  | Action + Level 4 Spell Slot | - | Self | - | - |
-| [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine) | 4 |  | Bonus Action + Level 4 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
-| [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
-| [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
-| [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning)<br>4d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke%27s_Resilient_Sphere) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 9 m (30 ft) | - | - |
-| [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | 4d10 [Psychic](https://bg3.wiki/wiki/Psychic) |
-| [Polymorph](https://bg3.wiki/wiki/Polymorph) | 4 |  | Action + Level 4 Spell Slot | 5 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Stoneskin](https://bg3.wiki/wiki/Stoneskin) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 5d8 [Fire](https://bg3.wiki/wiki/Fire) |
-| [Cloudkill](https://bg3.wiki/wiki/Cloudkill) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | - | 5d8 [Poison](https://bg3.wiki/wiki/Poison) |
-| [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold) | 5 |  | Action + Level 5 Spell Slot | - | Self<br> 9 m (30 ft) Cone | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d8 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Contagion](https://bg3.wiki/wiki/Contagion) | 5 |  | Action + Level 5 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good) | 5 |  | Action + Level 5 Spell Slot | 10 turns | Self | - | - |
-| [Dominate Person](https://bg3.wiki/wiki/Dominate_Person) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Flame Strike](https://bg3.wiki/wiki/Flame_Strike) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 5d6 [Fire](https://bg3.wiki/wiki/Fire)<br>5d6 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) | 5 |  | Action + Level 5 Spell Slot | - | 1.5 m (5 ft) | - | - |
-| [Hold Monster](https://bg3.wiki/wiki/Hold_Monster) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Insect Plague](https://bg3.wiki/wiki/Insect_Plague) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 4d10 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | 3d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing) |
-| [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Seeming](https://bg3.wiki/wiki/Seeming) | 5 |  | Action + Level 5 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Telekinesis](https://bg3.wiki/wiki/Telekinesis) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d10 [Slashing](https://bg3.wiki/wiki/Slashing) |
-| [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d8 [Lightning](https://bg3.wiki/wiki/Lightning) |
-| [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft)<br> 9 m (30 ft) Radius | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 8d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Create Undead](https://bg3.wiki/wiki/Create_Undead) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 3 m (10 ft) | - | - |
-| [Disintegrate](https://bg3.wiki/wiki/Disintegrate) | 6 |  | Action + Level 6 Spell Slot | - | 9 m (30 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 + 40 [Force](https://bg3.wiki/wiki/Force) |
-| [Eyebite](https://bg3.wiki/wiki/Eyebite) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Flesh to Stone](https://bg3.wiki/wiki/Flesh_to_Stone) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 3 m (10 ft)<br> 3 m (10 ft) Radius | - | - |
-| [Harm](https://bg3.wiki/wiki/Harm) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 14d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) |
-| [Heal](https://bg3.wiki/wiki/Heal) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | 70 [Healing](https://bg3.wiki/wiki/Healing) |
-| [Heroes' Feast](https://bg3.wiki/wiki/Heroes%27_Feast) | 6 |  | Action + Level 6 Spell Slot | 10 turns | Self<br> 18 m (60 ft) Radius | - | - |
-| [Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 9 m (30 ft) | [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) | - |
-| [Planar Ally](https://bg3.wiki/wiki/Planar_Ally) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Sunbeam](https://bg3.wiki/wiki/Sunbeam) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) Line | [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) | 6d8 [Radiant](https://bg3.wiki/wiki/Radiant) |
-| [Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 10d6 [Cold](https://bg3.wiki/wiki/Cold)<br>10d6 [Cold](https://bg3.wiki/wiki/Cold) |
-| [Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) | 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) |
-| [Wind Walk](https://bg3.wiki/wiki/Wind_Walk) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
+| [Fear](../spells/level-3/fear.md) | 3 |  | Action + Level 3 Spell Slot | 2 turns | Self<br> 9 m (30 ft) Cone | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Feign Death](../spells/level-3/feign-death.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Fireball](../spells/level-3/fireball.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 8d6 [Fire](../core-rules/damage-types/fire.md) |
+| [Gaseous Form](../spells/level-3/gaseous-form.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Glyph of Warding](../spells/level-3/glyph-of-warding.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
+| [Grant Flight](../spells/level-3/grant-flight.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Haste](../spells/level-3/haste.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
+| [Hunger of Hadar](../spells/level-3/hunger-of-hadar.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 2d6 [Cold](../core-rules/damage-types/cold.md)<br>2d6 [Acid](../core-rules/damage-types/acid.md) |
+| [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Lightning Arrow](../spells/level-3/lightning-arrow.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 4d8 [Lightning](../core-rules/damage-types/lightning.md)<br>2d8 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Lightning Bolt](../spells/level-3/lightning-bolt.md) | 3 |  | Action + Level 3 Spell Slot | - | Self<br> 30 m (100 ft) Line | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 8d6 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Mass Healing Word](../spells/level-3/mass-healing-word.md) | 3 |  | Bonus Action + Level 3 Spell Slot | - | Self<br> 18 m (60 ft) Radius | - | 1d4 + [Spellcasting modifier](../spells/spells.md) [Healing](../core-rules/healing.md) |
+| [Plant Growth](../spells/level-3/plant-growth.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
+| [Protection from Energy](../spells/level-3/protection-from-energy.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Remove Curse](../spells/level-3/remove-curse.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Revivify](../spells/level-3/revivify.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 9 m (30 ft) Radius | - | - |
+| [Sleet Storm](../spells/level-3/sleet-storm.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
+| [Slow](../spells/level-3/slow.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Speak with Dead](../spells/level-3/speak-with-dead.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
+| [Spirit Guardians](../spells/level-3/spirit-guardians.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 3 m (10 ft) Radius | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Stinking Cloud](../spells/level-3/stinking-cloud.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
+| [Vampiric Touch](../spells/level-3/vampiric-touch.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Warden of Vitality](../spells/level-3/warden-of-vitality.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |
+| [Banishment](../spells/level-4/banishment.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md) | - |
+| [Blight](../spells/level-4/blight.md) | 4 |  | Action + Level 4 Spell Slot | - | 9 m (30 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Confusion](../spells/level-4/confusion.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md) | 4 |  | Action + Level 4 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Death Ward](../spells/level-4/death-ward.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Dimension Door](../spells/level-4/dimension-door.md) | 4 |  | Action + Level 4 Spell Slot | - | 50 m (167 ft) | - | - |
+| [Dominate Beast](../spells/level-4/dominate-beast.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Evard's Black Tentacles](../spells/level-4/evards-black-tentacles.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) |
+| [Fire Shield](../spells/level-4/fire-shield.md) | 4 |  | Action + Level 4 Spell Slot | - | Self | - | - |
+| [Freedom of Movement](../spells/level-4/freedom-of-movement.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Grasping Vine](../spells/level-4/grasping-vine.md) | 4 |  | Bonus Action + Level 4 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
+| [Greater Invisibility](../spells/level-4/greater-invisibility.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
+| [Guardian of Faith](../spells/level-4/guardian-of-faith.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
+| [Ice Storm](../spells/level-4/ice-storm.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 2d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)<br>4d6 [Cold](../core-rules/damage-types/cold.md) |
+| [Otiluke's Resilient Sphere](../spells/level-4/otilukes-resilient-sphere.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 9 m (30 ft) | - | - |
+| [Phantasmal Killer](../spells/level-4/phantasmal-killer.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | 4d10 [Psychic](../core-rules/damage-types/psychic.md) |
+| [Polymorph](../spells/level-4/polymorph.md) | 4 |  | Action + Level 4 Spell Slot | 5 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Stoneskin](../spells/level-4/stoneskin.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Wall of Fire](../spells/level-4/wall-of-fire.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Fire](../core-rules/damage-types/fire.md) |
+| [Cloudkill](../spells/level-5/cloudkill.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | - | 5d8 [Poison](../core-rules/damage-types/poison.md) |
+| [Cone of Cold](../spells/level-5/cone-of-cold.md) | 5 |  | Action + Level 5 Spell Slot | - | Self<br> 9 m (30 ft) Cone | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 8d8 [Cold](../core-rules/damage-types/cold.md) |
+| [Conjure Elemental](../spells/level-5/conjure-elemental.md) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Contagion](../spells/level-5/contagion.md) | 5 |  | Action + Level 5 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Dispel Evil And Good](../spells/level-5/dispel-evil-and-good.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | Self | - | - |
+| [Dominate Person](../spells/level-5/dominate-person.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Flame Strike](../spells/level-5/flame-strike.md) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d6 [Fire](../core-rules/damage-types/fire.md)<br>5d6 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Greater Restoration](../spells/level-5/greater-restoration.md) | 5 |  | Action + Level 5 Spell Slot | - | 1.5 m (5 ft) | - | - |
+| [Hold Monster](../spells/level-5/hold-monster.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Insect Plague](../spells/level-5/insect-plague.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 4d10 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | 3d8 + [Spellcasting modifier](../spells/spells.md) [Healing](../core-rules/healing.md) |
+| [Planar Binding](../spells/level-5/planar-binding.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Seeming](../spells/level-5/seeming.md) | 5 |  | Action + Level 5 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Telekinesis](../spells/level-5/telekinesis.md) | 5 |  | Action + Level 5 Spell Slot | 10 turns | 18 m (60 ft) | [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) | - |
+| [Wall of Stone](../spells/level-5/wall-of-stone.md) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Arcane Gate](../spells/level-6/arcane-gate.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Blade Barrier](../spells/level-6/blade-barrier.md) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 6d10 [Slashing](../core-rules/damage-types/slashing.md) |
+| [Chain Lightning](../spells/level-6/chain-lightning.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 10d8 [Lightning](../core-rules/damage-types/lightning.md) |
+| [Circle of Death](../spells/level-6/circle-of-death.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft)<br> 9 m (30 ft) Radius | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 8d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Create Undead](../spells/level-6/create-undead.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 3 m (10 ft) | - | - |
+| [Disintegrate](../spells/level-6/disintegrate.md) | 6 |  | Action + Level 6 Spell Slot | - | 9 m (30 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 10d6 + 40 [Force](../core-rules/damage-types/force.md) |
+| [Eyebite](../spells/level-6/eyebite.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Flesh to Stone](../spells/level-6/flesh-to-stone.md) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | - |
+| [Globe of Invulnerability](../spells/level-6/globe-of-invulnerability.md) | 6 |  | Action + Level 6 Spell Slot | 3 turns | 3 m (10 ft)<br> 3 m (10 ft) Radius | - | - |
+| [Harm](../spells/level-6/harm.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 14d6 [Necrotic](../core-rules/damage-types/necrotic.md) |
+| [Heal](../spells/level-6/heal.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | 70 [Healing](../core-rules/healing.md) |
+| [Heroes' Feast](../spells/level-6/heroes-feast.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | Self<br> 18 m (60 ft) Radius | - | - |
+| [Otiluke's Freezing Sphere](../spells/level-6/otilukes-freezing-sphere.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 10d6 [Cold](../core-rules/damage-types/cold.md) |
+| [Otto's Irresistible Dance](../spells/level-6/ottos-irresistible-dance.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 9 m (30 ft) | [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) | - |
+| [Planar Ally](../spells/level-6/planar-ally.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Sunbeam](../spells/level-6/sunbeam.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) Line | [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) | 6d8 [Radiant](../core-rules/damage-types/radiant.md) |
+| [Wall of Ice](../spells/level-6/wall-of-ice.md) | 6 |  | Action + Level 6 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 10d6 [Cold](../core-rules/damage-types/cold.md)<br>10d6 [Cold](../core-rules/damage-types/cold.md) |
+| [Wall of Thorns](../spells/level-6/wall-of-thorns.md) | 6 |  | Action + Level 6 Spell Slot | 60 turns | 18 m (60 ft) | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 7d8 [Piercing](../core-rules/damage-types/piercing.md) |
+| [Wind Walk](../spells/level-6/wind-walk.md) | 6 |  | Action + Level 6 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
 
 ## See also
 
-- [List of all spells](https://bg3.wiki/wiki/List_of_all_spells)
+- [List of all spells](../spells/list-of-all-spells.md)
 - [List of all non-player character spells](https://bg3.wiki/wiki/List_of_all_non-player_character_spells)

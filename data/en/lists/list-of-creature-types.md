@@ -17,7 +17,7 @@ This page lists the various creature types found throughout Baldur's Gate 3.
 
 ## Aberration
 
-> Main article: [Aberration](https://bg3.wiki/wiki/Aberration)
+> Main article: [Aberration](../races/aberration.md)
 
 > “ Warped, alien beings that have come to Faerûn from beyond the multiverse. „
 
@@ -47,7 +47,7 @@ Celestials are the inhabitants of the Upper Planes, and the cosmological counter
 
 ## Construct
 
-> Main article: [Construct](https://bg3.wiki/wiki/Construct)
+> Main article: [Construct](../creatures/construct.md)
 
 > “ Creatures that are made instead of born. Some only follow a simple set of instructions, while others are imbued with sentience. „
 
@@ -57,7 +57,7 @@ Constructs are mechanical and non-biological creatures.
 
 ## Dragon
 
-> Main article: [Dragon](https://bg3.wiki/wiki/Dragon)
+> Main article: [Dragon](../races/dragon.md)
 
 > “ Immensely intelligent, ancient, and powerful reptiles that covet wealth. 
 > 
@@ -69,7 +69,7 @@ Dragons are ancient reptilian creatures, usually with elemental abilities and re
 
 ## Elemental
 
-> Main article: [Elemental](https://bg3.wiki/wiki/Elemental)
+> Main article: [Elemental](../races/elemental.md)
 
 > “ Creatures native to the Elemental Planes. They range from simple masses of a specific element to beings infused with elemental energy. „
 
@@ -79,7 +79,7 @@ Elementals are the inhabitants of the Elemental Planes.
 
 ## Fey
 
-> Main article: [Fey](https://bg3.wiki/wiki/Fey)
+> Main article: [Fey](../creatures/fey.md)
 
 > “ Mystical creatures that dwell in twilight groves and misty forests. They have close ties to nature - and like nature, not all fey are good. „
 
@@ -99,7 +99,7 @@ Fiends are the inhabitants of the Lower Planes.
 
 ## Giant
 
-> Main article: [Giant](https://bg3.wiki/wiki/Giant)
+> Main article: [Giant](../races/giant.md)
 
 > “ Though giantkind comes in many varieties, each with its own culture, all of them are huge, loud, heavy, and, most importantly, strong. „
 
@@ -109,7 +109,7 @@ Giants are enormous creatures that may resemble Humanoids, but often have monstr
 
 ## Humanoid
 
-> Main article: [Humanoid](https://bg3.wiki/wiki/Humanoid)
+> Main article: [Humanoid](../races/humanoid.md)
 
 > “ A collection of bipedal races, ranging from humans, elves, and halflings to goblins, gnolls, and kobolds. „
 
@@ -119,7 +119,7 @@ Humanoids primarily consist of non-monstrous, bipedal and intelligent creatures.
 
 ## Monstrosity
 
-> Main article: [Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+> Main article: [Monstrosity](../creatures/monstrosity.md)
 
 > “ Frightening creatures that are not ordinary, not truly natural, and almost never benign. „
 
@@ -129,7 +129,7 @@ Monstrosities are monsters, usually magical in ability or creation.
 
 ## Ooze
 
-> Main article: [Ooze](https://bg3.wiki/wiki/Ooze)
+> Main article: [Ooze](../creatures/ooze.md)
 
 > “ These gelatinous creatures usually dwell in caves and dungeons, feeding on refuse, carrion, and ill-fated adventurers. „
 
@@ -139,7 +139,7 @@ Oozes are amorphous, gelatinous creatures. Usually minimally intelligent, they a
 
 ## Plant
 
-> Main article: [Plant](https://bg3.wiki/wiki/Plant)
+> Main article: [Plant](../races/plant.md)
 
 > “ Vegetative or fungal creatures. Most can walk and move - and some are carnivorous. „
 
@@ -149,7 +149,7 @@ Plants, plant-like creatures and fungal creatures (despite fungi not being class
 
 ## Undead
 
-> Main article: [Undead](https://bg3.wiki/wiki/Undead)
+> Main article: [Undead](../races/undead.md)
 
 > “ Remnants of the once-living that are trapped between life and death. „
 
