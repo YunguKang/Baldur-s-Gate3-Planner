@@ -19,7 +19,7 @@ There are many different permanent character enhancements or bonuses that can be
 
 ## Act One
 
-The following permanent character bonuses can be obtained in [Act One](../unsorted/act-one.md) of the game.
+The following permanent character bonuses can be obtained in [Act One](../quests/acts/act-one.md) of the game.
 
 ### Auntie Ethel's Hair
 
@@ -189,7 +189,7 @@ Convince [Astarion](../creatures/astarion.md) to bite [Araj Oblodra](../creature
 
 #### How to unlock
 
-Only available while playing the [Dark Urge](../characters/the-dark-urge-origin.md) Origin.
+Only available while playing the [Dark Urge](../creatures/the-dark-urge-origin.md) Origin.
 
 Kill either [Isobel](../creatures/isobel.md), their lover, or the companion with the highest approval toward them, as part of [The Urge](../quests/the-urge.md) quest. Alternatively, it can be acquired alongside the one-time-use spell [Power Word Kill](../spells/level-9/power-word-kill.md) by agreeing to become [Bhaal's](../creatures/bhaal.md) Chosen after defeating [Orin](../creatures/orin.md) in Act Three.
 
@@ -217,7 +217,7 @@ The following permanent character bonuses can be obtained in [Act Three](../ques
 
 Offer enough gold to one of the [deities](../lore/deities.md) in the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) to ask for a blessing. The exact amount of gold required depends on the [character's level](character-level.md) and the [difficulty](difficulty.md) settings. This can be done for every character, but an offering must be made for each of them.
 
-Alternatively, [Gale](https://bg3.wiki/wiki/Gale) can get this permanent bonus through dialogue. If Gale chooses to ask for [Mystra's](../characters/mystra.md) forgiveness during their meeting at the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) in the [Lower City](../locations/lower-city.md), she grants him [Anointed in Splendour](../conditions/anointed-in-splendour.md).
+Alternatively, [Gale](https://bg3.wiki/wiki/Gale) can get this permanent bonus through dialogue. If Gale chooses to ask for [Mystra's](../creatures/mystra.md) forgiveness during their meeting at the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) in the [Lower City](../locations/lower-city.md), she grants him [Anointed in Splendour](../conditions/anointed-in-splendour.md).
 
 ### Partial Ceremorphosis
 
@@ -263,7 +263,7 @@ The interacting character receives the [Patriar's Memory](../features/passive/pa
 
 [Regarding the Slayer](../items/books/regarding-the-slayer.md) - gain advantage against Slayer abilities.
 
-When playing as the [Dark Urge](../characters/the-dark-urge-origin.md) with the [Slayer](../creatures/slayer.md) form unlocked, it also grants the [Piercing Growl](../features/actions/piercing-growl.md) skill.
+When playing as the [Dark Urge](../creatures/the-dark-urge-origin.md) with the [Slayer](../creatures/slayer.md) form unlocked, it also grants the [Piercing Growl](../features/actions/piercing-growl.md) skill.
 
 #### How to unlock
 

@@ -218,7 +218,7 @@ Male
 
 `EQP_Staff_Robe`
 
-**Elminster Aumar**, commonly known as **Elminster**, is a legendary wizard who appears in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. He is one of the current Chosen of the Goddess [Mystra](../characters/mystra.md) and plays a key recurring role in the story of [Gale](https://bg3.wiki/wiki/Gale). He is first encountered under the name **Weary Traveller.**
+**Elminster Aumar**, commonly known as **Elminster**, is a legendary wizard who appears in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. He is one of the current Chosen of the Goddess [Mystra](mystra.md) and plays a key recurring role in the story of [Gale](https://bg3.wiki/wiki/Gale). He is first encountered under the name **Weary Traveller.**
 
 > “ Ho there, wanderer. Stay thy course a moment to indulge an old man. „
 
@@ -242,7 +242,7 @@ Though bearing his normal appearance, the Elminster who appears in game is a [co
 
 For Elminster to appear, Gale must have consumed at least one magic item. Elminster can then be encountered near the entrance to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or inside the Shadow-Cursed Lands in the Sharran ruins into which the elevator from [Grymforge](../locations/grymforge.md) exits.[2] He remains at both locations even after appearing at the bridge to Moonrise Towers in Act Two, until spoken with (or attacked).
 
-At camp, Elminster delivers [Mystra's](../characters/mystra.md) message to Gale, entrusting him with a mission of detonating the Netherese orb within his chest in order to destroy "the Heart of the [Absolute](../unsorted/absolute.md)" in a suicidal attack. To help ease the task, Elminster also imparts a stabilising enchantment on Gale's orb, negating its need to consume more magical items. He then departs as quickly as he arrived, leaving [Karlach](karlach.md) (should she be in the camp) wondering if he was "Gale's grandad".
+At camp, Elminster delivers [Mystra's](mystra.md) message to Gale, entrusting him with a mission of detonating the Netherese orb within his chest in order to destroy "the Heart of the [Absolute](../unsorted/absolute.md)" in a suicidal attack. To help ease the task, Elminster also imparts a stabilising enchantment on Gale's orb, negating its need to consume more magical items. He then departs as quickly as he arrived, leaving [Karlach](karlach.md) (should she be in the camp) wondering if he was "Gale's grandad".
 
 After enchanting Gale, Elminster disappears from both locations and cannot be seen again until Act Three. If Elminster's construct is defeated, he does not appear again.
 

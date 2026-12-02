@@ -36,7 +36,7 @@ Used by creatures:
 
 ## Notes
 
-- Grants immunity to the [Blinded](../../unsorted/blinded-status-group.md) status group and prevents disadvantage against targets affected by the [Blur](../../spells/level-2/blur.md) spell.
+- Grants immunity to the [Blinded](../../conditions/technical/blinded-status-group.md) status group and prevents disadvantage against targets affected by the [Blur](../../spells/level-2/blur.md) spell.
 
 ## Bugs
 

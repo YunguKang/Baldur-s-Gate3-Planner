@@ -71,13 +71,13 @@ wiki_categories:
 
 - 1d6(평균 3.5)(무기 피해 주사위) + 1(무기 강화) + 5(근력 수정치) [관통](damage-types/piercing.md), [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber) 투척 무기 공격, [DS]
   - [투척의 반지](https://bg3.wiki/wiki/Ring_of_Flinging)의 [관통](damage-types/piercing.md) 피해 +1d4(평균 2.5), [DR]
-  - [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)의 [번개](../unsorted/lightning.md) 피해 +1, [DR]
+  - [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)의 [번개](damage-types/lightning.md) 피해 +1, [DR]
   - [주술](https://bg3.wiki/wiki/Hex)의 [사령](damage-types/necrotic.md) 피해 +1d6(평균 3.5), [DR]
   - 근력 20인 캐릭터의 [술집 싸움꾼](https://bg3.wiki/wiki/Tavern_Brawler)에 의한 [관통](damage-types/piercing.md) 피해 +5, [DR]
 
-- [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber)를 던질 때의 추가 효과에 의한 [번개](../unsorted/lightning.md) 피해 +1d4(평균 2.5), [DRS]
+- [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber)를 던질 때의 추가 효과에 의한 [번개](damage-types/lightning.md) 피해 +1d4(평균 2.5), [DRS]
   - [투척의 반지](https://bg3.wiki/wiki/Ring_of_Flinging)의 [관통](damage-types/piercing.md) 피해 +1d4(평균 2.5), [DR]
-  - [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)의 [번개](../unsorted/lightning.md) 피해 +1, [DR]
+  - [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)의 [번개](damage-types/lightning.md) 피해 +1, [DR]
   - [주술](https://bg3.wiki/wiki/Hex)의 [사령](damage-types/necrotic.md) 피해 +1d6(평균 3.5), [DR]
   - 근력 20인 캐릭터의 [술집 싸움꾼](https://bg3.wiki/wiki/Tavern_Brawler)에 의한 [관통](damage-types/piercing.md) 피해 +5, [DR]
 
@@ -85,10 +85,10 @@ wiki_categories:
 
 - 1d6(평균 3.5)(무기 피해 주사위) + 1(무기 강화) + 5(근력 수정치) [관통](damage-types/piercing.md), [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber) 투척 무기 공격, [DS]
   - [투척의 반지](https://bg3.wiki/wiki/Ring_of_Flinging)의 [관통](damage-types/piercing.md) 피해 +1d4(평균 2.5), [DR]
-  - [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)의 [번개](../unsorted/lightning.md) 피해 +1, [DR]
+  - [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)의 [번개](damage-types/lightning.md) 피해 +1, [DR]
   - [주술](https://bg3.wiki/wiki/Hex)의 [사령](damage-types/necrotic.md) 피해 +1d6(평균 3.5), [DR]
   - 근력 20인 캐릭터의 [술집 싸움꾼](https://bg3.wiki/wiki/Tavern_Brawler)에 의한 [관통](damage-types/piercing.md) 피해 +5, [DR]
-  - [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber)를 던질 때의 추가 효과에 의한 [번개](../unsorted/lightning.md) 피해 +1d4(평균 2.5), 이것이 일반적인 피해 라이더로 취급되는 *가상의* 상황 [DR]
+  - [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber)를 던질 때의 추가 효과에 의한 [번개](damage-types/lightning.md) 피해 +1d4(평균 2.5), 이것이 일반적인 피해 라이더로 취급되는 *가상의* 상황 [DR]
 
 이것은 기본 원리를 보여 주기 위한 간단한 예시다. 여러 DR과 DRS 효과를 조합하면 한 번의 공격으로 수백(조건이 갖춰진 극단적인 경우에는 수천 이상)의 피해를 줄 수 있다.
 
@@ -99,25 +99,25 @@ wiki_categories:
 | 아이템 | 획득 막 | 관련 효과 | 비고 |
 |---|---|---|---|
 | [산성 화살](https://bg3.wiki/wiki/Arrow_of_Acid) | 모든 막 | 무기 피해 + 2d4 [산성](damage-types/acid.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). 영구적인 [산성](surfaces/acid-surface.md) 표면을 만든다. | 해당 없음 |
-| [화염 화살](https://bg3.wiki/wiki/Arrow_of_Fire) | 모든 막 | 무기 피해 + 2d4 [화염](../unsorted/fire.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). 2턴 동안 [화염](surfaces/fire-surface.md) 표면을 만든다. | 해당 없음 |
-| [얼음 화살](https://bg3.wiki/wiki/Arrow_of_Ice) | 모든 막 | 무기 피해 + 2d4 [냉기](../unsorted/cold.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). 2턴 동안 [얼음](surfaces/ice.md)을 만든다. | 해당 없음 |
-| [번개 화살](https://bg3.wiki/wiki/Arrow_of_Lightning) | 모든 막 | 무기 피해 + 2d4 [번개](../unsorted/lightning.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). | 해당 없음 |
+| [화염 화살](https://bg3.wiki/wiki/Arrow_of_Fire) | 모든 막 | 무기 피해 + 2d4 [화염](damage-types/fire.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). 2턴 동안 [화염](surfaces/fire-surface.md) 표면을 만든다. | 해당 없음 |
+| [얼음 화살](https://bg3.wiki/wiki/Arrow_of_Ice) | 모든 막 | 무기 피해 + 2d4 [냉기](damage-types/cold.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). 2턴 동안 [얼음](surfaces/ice.md)을 만든다. | 해당 없음 |
+| [번개 화살](https://bg3.wiki/wiki/Arrow_of_Lightning) | 모든 막 | 무기 피해 + 2d4 [번개](damage-types/lightning.md) 피해를 준다 ([민첩 내성 굴림](saving-throws.md)으로 무효화). | 해당 없음 |
 | [준비 태세](https://bg3.wiki/wiki/Prepared) | 모든 막 | [이동](resources.md) 6 m / 20 ft를 소모해, 턴이 끝날 때까지 무기 공격이 명중할 때마다 추가 물리 피해(최소 1)를 준다. | 모든 [대형 도끼](https://bg3.wiki/wiki/Greataxes)에서 사용할 수 있는 [무기 행동](https://bg3.wiki/wiki/Weapon_actions). 짧은 휴식 때 재충전된다 |
 | [암살자의 손길](https://bg3.wiki/wiki/Assassin's_Touch) | 1막 | **죽음 같은 잠:** [의식 불명](https://bg3.wiki/wiki/Knocked_Out) 또는 [수면](https://bg3.wiki/wiki/Sleeping) 상태인 크리처에게 추가로 **1d4 [사령](damage-types/necrotic.md)** 피해를 준다. | 해당 없음 |
 | [깊은 굴착자: 깊이 파기](https://bg3.wiki/wiki/Deep_Delver) | 1막 | 명중 시 **파쇄**를 건다. **파쇄** 상태인 대상을 공격하면 추가로 1d4 [관통](damage-types/piercing.md) 피해를 준다. | 해당 없음 |
 | [용의 손아귀: 산 채로 불태우기](https://bg3.wiki/wiki/Dragon's_Grasp) | 1막 | [연소](https://bg3.wiki/wiki/Burning) 상태인 대상에게 추가로 1d4 [참격](damage-types/slashing.md) 피해를 준다. | 여러 번 적용될 수 있다. |
-| [박멸자의 도끼: 애완동물의 재앙](https://bg3.wiki/wiki/Exterminator's_Axe) | 1막 | 식물, 곤충 또는 소형 크리처에게 추가로 1d6 [화염](../unsorted/fire.md) 피해를 준다. | 해당 없음 |
+| [박멸자의 도끼: 애완동물의 재앙](https://bg3.wiki/wiki/Exterminator's_Axe) | 1막 | 식물, 곤충 또는 소형 크리처에게 추가로 1d6 [화염](damage-types/fire.md) 피해를 준다. | 해당 없음 |
 | [불지피개: 산 채로 불태우기](https://bg3.wiki/wiki/Firestoker) | 1막 | [연소](https://bg3.wiki/wiki/Burning) 상태인 대상에게 추가로 1d4 [관통](damage-types/piercing.md) 피해를 준다. | 여러 번 적용될 수 있다. |
 | [호피: 활력의 일격](https://bg3.wiki/wiki/Hoppy) | 1막 | **활력의 일격:** 적을 강타해 상처를 입히고 자신의 부상을 치유합니다. 명중 시 [생명력](hit-points.md)을 1d6 치유합니다. [숙련 보너스](proficiency.md)만큼 추가 [사령](damage-types/necrotic.md) 피해를 줍니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
 | [로비아타의 채찍: 자발적 채찍질](https://bg3.wiki/wiki/Loviatar's_Scourge) | 1막 | **자발적 채찍질:** [사령](damage-types/necrotic.md) 피해에 대한 저항을 부여한다. 사용자를 포함한 주변 대상에게 추가로 1d6 [사령](damage-types/necrotic.md) 피해를 준다. | 이 피해는 기본 무기 공격에 적용되는 여러 피해 라이더의 혜택을 받지 못한다. 예를 들어 강타 공격의 일부로 사용할 때, 주문에 적용되는 추가 피해는 자발적 채찍질 능력이 주는 피해에 적용되지 않는다. |
 | [의식 단검: 피의 희생](https://bg3.wiki/wiki/Ritual_Dagger) | 1막 | **피의 희생:** 고통은 힘으로 가는 길입니다. 1d4 [참격](damage-types/slashing.md) 피해를 받고 [명중 굴림](attacks.md)과 [내성 굴림](saving-throws.md)에 +1d4 보너스를 받습니다. | 스스로 입는 피해에 피해 라이더가 적용된다. |
 | [첫 피의 소검](https://bg3.wiki/wiki/Shortsword_of_First_Blood) | 1막 | **온전한 자 꺾기:** 생명력이 가득 찬 대상에게 추가로 1d8 [관통](damage-types/piercing.md) 피해를 준다. | 대상의 생명력이 최대여야 한다. 이 무기 자체로 하는 공격에만 적용된다. |
-| [폭발 펜던트: 번개 폭발](https://bg3.wiki/wiki/The_Blast_Pendant) | 1막 | **번개 폭발:** [긴 휴식](resting.md)당 한 번, 추가 행동으로 혈관 속의 전기를 집중시킬 수 있습니다. 다음 번개 주문이나 소마법이 남은 [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)만큼 추가 [번개](../unsorted/lightning.md) 번개 피해를 줍니다. 명중 시 번개 충전을 모두 소모합니다. | 긴 휴식당 한 번 사용할 수 있으며 번개 주문이나 소마법에만 적용된다. |
+| [폭발 펜던트: 번개 폭발](https://bg3.wiki/wiki/The_Blast_Pendant) | 1막 | **번개 폭발:** [긴 휴식](resting.md)당 한 번, 추가 행동으로 혈관 속의 전기를 집중시킬 수 있습니다. 다음 번개 주문이나 소마법이 남은 [번개 충전](https://bg3.wiki/wiki/Lightning_Charges)만큼 추가 [번개](damage-types/lightning.md) 번개 피해를 줍니다. 명중 시 번개 충전을 모두 소모합니다. | 긴 휴식당 한 번 사용할 수 있으며 번개 주문이나 소마법에만 적용된다. |
 | [매우 무거운 대형 도끼: 거대한 가르기](https://bg3.wiki/wiki/Very_Heavy_Greataxe) | 1막 또는 2막 | **거대한 가르기:** 온 힘을 다해 무기를 휘두릅니다. 여러 대상을 공격할 수 있지만 [균형 상실](https://bg3.wiki/wiki/Off_Balance) 상태가 됩니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
 | [피 묻은 대형 도끼: 끈질긴 복수](https://bg3.wiki/wiki/Blooded_Greataxe) | 1막 | 사용자의 [생명력](hit-points.md)이 50% 이하이면 추가로 1d4 [참격](damage-types/slashing.md) 피해를 준다. | 해당 없음 |
 | [팔라 알루브: 비명](https://bg3.wiki/wiki/Phalar_Aluve) | 1막 | 6m 범위 안의 모든 적은 매력, 지혜, 지능 내성 굴림에 1d4 페널티를 받는다. 영향을 받은 크리처는 추가로 1d4 [천둥](damage-types/thunder.md) 피해를 받는다. 장착을 해제하면 검은 비명을 멈춘다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
 | [영혼파괴자 대검: 영혼파괴자](https://bg3.wiki/wiki/Soulbreaker_Greatsword) | 1막 | **영혼파괴자:** 적의 육체와 영혼을 찢어 추가로 4 [정신](damage-types/psychic.md) 피해를 주고, [기절](https://bg3.wiki/wiki/Stunned)시킬 수도 있습니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
-| [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber) | 2막 | **투척: 번개 피해:** 대상에게 던지면 추가로 1d4 [번개](../unsorted/lightning.md) 피해를 준다. | 던졌을 때만 작동한다. |
+| [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber) | 2막 | **투척: 번개 피해:** 대상에게 던지면 추가로 1d4 [번개](damage-types/lightning.md) 피해를 준다. | 던졌을 때만 작동한다. |
 | [정신과 육체의 분쇄자: 정신 강철의 거장](https://bg3.wiki/wiki/Render_of_Mind_and_Body) | 2막 | 사용자가 [이점](advantage.md)을 받고 공격하면 추가로 1d8 [정신](damage-types/psychic.md) 피해를 준다 | 이 무기 자체로 하는 공격에만 적용된다. |
 | [쥐 방망이](https://bg3.wiki/wiki/Rat_Bat) | 2막 | 이름 없는 능력이 모든 일반 공격에 1d6 [관통](damage-types/piercing.md)을 더한다 | 기본 무기는 타격 피해를 주지만 DRS는 관통 피해를 준다 |
 | [달빛 글레이브: 달빛 나비](https://bg3.wiki/wiki/Moonlight_Glaive) | 2막 | **달빛 나비:** 적을 타격해 달처럼 창백한 환영 나비 떼를 불러내고, 대상에 대한 공격에 [이점](advantage.md)을 얻습니다. [숙련 보너스](proficiency.md)만큼 추가 [정신](damage-types/psychic.md) 피해를 줍니다. 대상이 환영에서 멀어지면 1d6 [정신](damage-types/psychic.md) 피해를 받습니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
@@ -127,7 +127,7 @@ wiki_categories:
 | [언데드의 파멸: 불경한 징벌](https://bg3.wiki/wiki/The_Undead_Bane) | 3막 | **불경한 징벌:** 굴복시키는 분노로 타격하며 피해 굴림에 [숙련 보너스](proficiency.md)를 더합니다. [악마](https://bg3.wiki/wiki/Fiend)나 [언데드](https://bg3.wiki/wiki/Undead) 크리처에 명중하면 추가로 2d6 [참격](damage-types/slashing.md) 피해를 주고 [억압](https://bg3.wiki/wiki/Bane_(condition))을 걸 수도 있습니다. 언데드와 [구조물](https://bg3.wiki/wiki/Construct)은 [출혈](https://bg3.wiki/wiki/Bleeding)하지 않습니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. 이 무기의 언데드 및 악마 대상 특수 추가 피해는 무기의 기본 피해와 불경한 징벌 무기 행동이 주는 피해 양쪽에 적용된다. |
 | [분화구 살점 장갑: 분화구 같은 상처](https://bg3.wiki/wiki/Craterflesh_Gloves) | 3막 | [치명타](critical-hit.md)를 낼 때마다 추가로 1d6 [역장](damage-types/force.md) 피해를 준다. | 해당 없음 |
 | [추적자 장갑: 속임수 공격](https://bg3.wiki/wiki/Stalker_Gloves) | 3막 | [암습](https://bg3.wiki/wiki/Sneak_Attack_(Melee))이 추가로 1d4 [역장](damage-types/force.md) 피해를 준다 | 해당 없음 |
-| [지옥불 대형 도끼: 지옥화염 가르기](https://bg3.wiki/wiki/Hellfire_Greataxe) | 3막 | **지옥화염 가르기:** 지옥의 화염을 내뿜으며 적을 타격합니다. 내성 성공 시: 대상은 절반의 피해를 받습니다. 지옥불은 [화염](../unsorted/fire.md) 피해에 대한 [저항](damage.md)과 [면역](damage.md)을 무시합니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. 이 무기 행동은 주문에 추가 피해를 더하는 효과에 대해 주문으로 간주된다. 추가 피해는 기본 무기 피해와 추가 화염 피해에 각각 따로 적용된다. |
+| [지옥불 대형 도끼: 지옥화염 가르기](https://bg3.wiki/wiki/Hellfire_Greataxe) | 3막 | **지옥화염 가르기:** 지옥의 화염을 내뿜으며 적을 타격합니다. 내성 성공 시: 대상은 절반의 피해를 받습니다. 지옥불은 [화염](damage-types/fire.md) 피해에 대한 [저항](damage.md)과 [면역](damage.md)을 무시합니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. 이 무기 행동은 주문에 추가 피해를 더하는 효과에 대해 주문으로 간주된다. 추가 피해는 기본 무기 피해와 추가 화염 피해에 각각 따로 적용된다. |
 | [신성한 별: 여명 폭발 타격](https://bg3.wiki/wiki/The_Sacred_Star) | 3막 | **여명 폭발 타격:** [숙련 보너스](proficiency.md)만큼 추가 [광휘](damage-types/radiant.md) 피해를 줍니다. 명중 시 주위 3m / 10ft 범위에 빛이 터져 나옵니다. 빛 속의 적은 난이도 13 [건강](abilities/constitution.md) [내성 굴림](saving-throws.md)에 성공하지 못하면 [실명](https://bg3.wiki/wiki/Blinded) 상태가 됩니다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
 | [발두란의 거인 학살자: 큰 놈 쓰러뜨리기](https://bg3.wiki/wiki/Balduran's_Giantslayer) | 3막 | [숙련 보너스](proficiency.md)만큼 추가 피해를 준다. 명중 시 대형, 거대형, 초대형 크리처는 추가로 2d6 [참격](damage-types/slashing.md) 피해를 받고 [근력](abilities/strength.md) [내성 굴림](saving-throws.md)에 성공하지 못하면 [넘어짐](https://bg3.wiki/wiki/Prone) 상태가 된다. | 이 무기 고유의 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)이다. 다른 모든 무기 행동과 마찬가지로 짧은 휴식 때 재충전된다. |
 | [진홍빛 장난: 붉은 핏줄의 야만](https://bg3.wiki/wiki/Crimson_Mischief) | 3막 | (주 무기 손에 들었을 때만) [이점](advantage.md)을 받고 공격하면 대상이 추가로 7 [관통](damage-types/piercing.md) 피해를 받는다. | 기본 공격의 피해 원천 대부분에 적용된다. 레인저의 거한 학살자 능력 등 일부 DRS에는 적용되지 않는다. |
@@ -150,22 +150,22 @@ wiki_categories:
 | [올가미 타격 (근접)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)) 및 [올가미 타격 (원거리)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 공격이 가시 덩굴을 소환해 무기 피해를 주고 대상을 [속박](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike))할 수도 있습니다. 속박된 크리처는 이동할 수 없고 매 턴 시작 시 1d6 [관통](damage-types/piercing.md) 피해를 받습니다. 아군이 [돕기 행동](https://bg3.wiki/wiki/Help)을 사용해 덩굴을 뜯어내려 할 수 있습니다. | 올가미 타격는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. 대부분의 피해 라이더는 지속 피해에 적용되지 않는다. |
 | [가시 우박](https://bg3.wiki/wiki/Hail_of_Thorns) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 가시를 일제히 쏩니다. 가시는 무기 피해 [물리](damage.md)를 주고 폭발해, 대상과 주변 크리처에게 추가로 1d10 [관통](damage-types/piercing.md) 피해를 줍니다. | 최초 명중과 폭발은 별개의 피해 원천이다. |
 | [사냥꾼의 표식](https://bg3.wiki/wiki/Hunter's_Mark) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 크리처를 사냥감으로 표시해, 무기 공격으로 명중할 때마다 추가로 1d6 [물리](damage.md) 피해를 줍니다. | 투척 무기 공격과 함께 사용할 때만 해당한다. |
-| [얼음 칼](https://bg3.wiki/wiki/Ice_Knife) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 얼음 조각을 던져 1d10 [관통](damage-types/piercing.md) 피해를 줍니다. 조각은 폭발해 근처의 모두에게 2d6 [냉기](../unsorted/cold.md) 피해를 줍니다. [얼음](surfaces/ice.md) 표면을 남깁니다. 빗나가도 얼음 조각은 폭발합니다. | 관통 피해와 냉기 피해는 별개의 피해 원천이다. |
+| [얼음 칼](https://bg3.wiki/wiki/Ice_Knife) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 얼음 조각을 던져 1d10 [관통](damage-types/piercing.md) 피해를 줍니다. 조각은 폭발해 근처의 모두에게 2d6 [냉기](damage-types/cold.md) 피해를 줍니다. [얼음](surfaces/ice.md) 표면을 남깁니다. 빗나가도 얼음 조각은 폭발합니다. | 관통 피해와 냉기 피해는 별개의 피해 원천이다. |
 | [마법 화살](https://bg3.wiki/wiki/Magic_Missile) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 마법 역장으로 된 화살 **세** 발을 만들어, 각각 대상에게 1d4 + 1 [역장](damage-types/force.md) 피해를 줍니다. 화살은 항상 대상에 명중하며 각각 따로 대상을 지정할 수 있습니다. | 발사하는 화살 각각이 별개의 피해 원천이다. |
-| [타오르는 강타](https://bg3.wiki/wiki/Searing_Smite) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 무기가 백열하는 빛으로 타오릅니다. 무기 피해에 더해 추가로 1d6 [화염](../unsorted/fire.md) 피해를 주고 대상에게 [타오르는 강타](https://bg3.wiki/wiki/Searing_Smite_(condition)) 표식을 남깁니다. **타오르는 강타** 상태인 대상은 [건강](abilities/constitution.md) [내성 굴림](saving-throws.md)에 성공할 때까지 매 턴 1d6 [화염](../unsorted/fire.md) 피해를 받습니다. | 무기 피해와 추가 화염 피해는 별개의 피해 원천이다. 타오르는 강타는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. 대부분의 피해 라이더는 지속 피해에 적용되지 않는다. |
+| [타오르는 강타](https://bg3.wiki/wiki/Searing_Smite) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 무기가 백열하는 빛으로 타오릅니다. 무기 피해에 더해 추가로 1d6 [화염](damage-types/fire.md) 피해를 주고 대상에게 [타오르는 강타](https://bg3.wiki/wiki/Searing_Smite_(condition)) 표식을 남깁니다. **타오르는 강타** 상태인 대상은 [건강](abilities/constitution.md) [내성 굴림](saving-throws.md)에 성공할 때까지 매 턴 1d6 [화염](damage-types/fire.md) 피해를 받습니다. | 무기 피해와 추가 화염 피해는 별개의 피해 원천이다. 타오르는 강타는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. 대부분의 피해 라이더는 지속 피해에 적용되지 않는다. |
 | [천둥의 강타](https://bg3.wiki/wiki/Thunderous_Smite) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 타격할 때 무기가 천둥소리를 울려 대상을 3 m (10 ft) 밀어내고 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수도 있습니다. 또한 무기가 추가로 2d6 [천둥](damage-types/thunder.md) 피해를 줍니다. | 무기 피해와 추가 천둥 피해는 별개의 피해 원천이다. 천둥의 강타는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. |
-| [마녀의 화살](https://bg3.wiki/wiki/Witch_Bolt) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 번개 줄기로 자신과 대상을 연결합니다. 매 턴 발동해 추가로 1d12 [번개](../unsorted/lightning.md) 피해를 줍니다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
+| [마녀의 화살](https://bg3.wiki/wiki/Witch_Bolt) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 번개 줄기로 자신과 대상을 연결합니다. 매 턴 발동해 추가로 1d12 [번개](damage-types/lightning.md) 피해를 줍니다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
 | [분노의 강타](https://bg3.wiki/wiki/Wrathful_Smite) | 1레벨 [주문](https://bg3.wiki/wiki/Spells) | 타격할 때 무기가 분노를 흡수해 대상을 [공포](https://bg3.wiki/wiki/Frightened)에 빠뜨릴 수도 있습니다. 또한 무기가 추가로 1d6 [정신](damage-types/psychic.md) 피해를 줍니다. | 무기 피해와 추가 정신 피해는 별개의 피해 원천이다. 분노의 강타는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. |
 | [낙인의 강타](https://bg3.wiki/wiki/Branding_Smite) | 2레벨 [주문](https://bg3.wiki/wiki/Spells) | 타격할 때 무기가 아스트랄 광채로 빛나며 대상에게 빛의 표식을 남겨 [투명](https://bg3.wiki/wiki/Invisible) 상태가 되지 못하게 할 수도 있습니다. 또한 무기가 추가로 2d6 [광휘](damage-types/radiant.md) 피해를 줍니다. | 무기 피해와 추가 광휘 피해는 별개의 피해 원천이다. 낙인의 강타는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. |
-| [금속 가열](https://bg3.wiki/wiki/Heat_Metal) | 2레벨 [주문](https://bg3.wiki/wiki/Spells) | 금속 [무기](https://bg3.wiki/wiki/Weapons)나 [갑옷](https://bg3.wiki/wiki/Armour)을 벌겋게 달궈, 닿아 있는 크리처가 그것을 놓거나 [명중 굴림](attacks.md)과 [능력 판정](abilities.md)에 [불리점](advantage.md)을 받게 합니다. 크리처가 금속 방어구만 착용하고 있다면 항상 불리점을 받습니다. 크리처가 여전히 금속에 닿아 있으면, 이후 턴에 [추가 행동](resources.md)으로 [금속 가열 재적용](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage)을 사용해 다시 2d8 [화염](../unsorted/fire.md) 피해를 주고 크리처가 놓거나 불리점을 받게 할 수 있습니다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
-| [작열 광선](https://bg3.wiki/wiki/Scorching_Ray) | 2레벨 [주문](https://bg3.wiki/wiki/Spells) | 화염 광선 **3**개를 쏩니다. 각 광선은 2d6 [화염](../unsorted/fire.md) 피해를 줍니다. | 각 광선은 별개의 피해 원천이다. |
+| [금속 가열](https://bg3.wiki/wiki/Heat_Metal) | 2레벨 [주문](https://bg3.wiki/wiki/Spells) | 금속 [무기](https://bg3.wiki/wiki/Weapons)나 [갑옷](https://bg3.wiki/wiki/Armour)을 벌겋게 달궈, 닿아 있는 크리처가 그것을 놓거나 [명중 굴림](attacks.md)과 [능력 판정](abilities.md)에 [불리점](advantage.md)을 받게 합니다. 크리처가 금속 방어구만 착용하고 있다면 항상 불리점을 받습니다. 크리처가 여전히 금속에 닿아 있으면, 이후 턴에 [추가 행동](resources.md)으로 [금속 가열 재적용](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage)을 사용해 다시 2d8 [화염](damage-types/fire.md) 피해를 주고 크리처가 놓거나 불리점을 받게 할 수 있습니다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
+| [작열 광선](https://bg3.wiki/wiki/Scorching_Ray) | 2레벨 [주문](https://bg3.wiki/wiki/Spells) | 화염 광선 **3**개를 쏩니다. 각 광선은 2d6 [화염](damage-types/fire.md) 피해를 줍니다. | 각 광선은 별개의 피해 원천이다. |
 | [실명의 강타](https://bg3.wiki/wiki/Blinding_Smite) | 3레벨 [주문](https://bg3.wiki/wiki/Spells) | 천상의 섬광을 일으켜 대상을 [실명](https://bg3.wiki/wiki/Blinded)시킬 수도 있습니다. 또한 무기가 추가로 3d8 [광휘](damage-types/radiant.md) 피해를 줍니다. | 무기 피해와 추가 광휘 피해는 별개의 피해 원천이다. 실명의 강타는 주문 기반 추가 피해가 무기 기반 피해 라이더와 함께 원천으로서 따라붙게 한다. |
-| [번개 소환](https://bg3.wiki/wiki/Call_Lightning) | 3레벨 [주문](https://bg3.wiki/wiki/Spells) | 번개를 불러 내려 사거리와 효과 범위 안의 모든 대상에게 3d10 [번개](../unsorted/lightning.md) 피해를 줍니다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
+| [번개 소환](https://bg3.wiki/wiki/Call_Lightning) | 3레벨 [주문](https://bg3.wiki/wiki/Spells) | 번개를 불러 내려 사거리와 효과 범위 안의 모든 대상에게 3d10 [번개](damage-types/lightning.md) 피해를 줍니다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
 | [번개 화살](https://bg3.wiki/wiki/Lightning_Arrow) | 3레벨 [주문](https://bg3.wiki/wiki/Spells) | 이 주문으로 시전자는 명중 시 터지는 전기 화살을 쏘아 주변 크리처에게 추가 번개 피해를 줄 수 있다. | 최초 명중과 폭발은 별개의 피해 원천이다. |
-| [얼음 폭풍](https://bg3.wiki/wiki/Ice_Storm) | 4레벨 [주문](https://bg3.wiki/wiki/Spells) | 우박과 얼음의 폭풍을 하늘에서 쏟아지게 해 땅을 뒤덮고 범위 안의 모든 물체와 크리처를 타격하여 [타격](damage-types/bludgeoning.md) 및 [냉기](../unsorted/cold.md) 피해를 줍니다. 또한 2턴 동안 지속되는 [얼음](surfaces/ice.md) 표면을 만듭니다. | 타격 피해와 냉기 피해는 별개의 피해 원천이다. |
+| [얼음 폭풍](https://bg3.wiki/wiki/Ice_Storm) | 4레벨 [주문](https://bg3.wiki/wiki/Spells) | 우박과 얼음의 폭풍을 하늘에서 쏟아지게 해 땅을 뒤덮고 범위 안의 모든 물체와 크리처를 타격하여 [타격](damage-types/bludgeoning.md) 및 [냉기](damage-types/cold.md) 피해를 줍니다. 또한 2턴 동안 지속되는 [얼음](surfaces/ice.md) 표면을 만듭니다. | 타격 피해와 냉기 피해는 별개의 피해 원천이다. |
 | [전략 교과: 전쟁의 기예](https://bg3.wiki/wiki/Curriculum_of_Strategy:_Artistry_of_War) | 5레벨 [주문](https://bg3.wiki/wiki/Spells) | 전략의 대가 6명의 환영을 소환합니다. 각 환영은 선택한 대상을 타격해 2d6 + 6 [역장](damage-types/force.md) 피해를 줍니다(총 12d6 + 36 [역장](damage-types/force.md)). | 여섯 환영 각각이 별개의 피해 원천이다. |
 | [파괴의 파도](https://bg3.wiki/wiki/Destructive_Wave) | 5레벨 [주문](https://bg3.wiki/wiki/Spells) | 신성하거나 사악한 천둥의 충격파를 일으켜 주변 크리처에게 피해를 주고 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수도 있습니다. 이 주문은 5d6 [천둥](damage-types/thunder.md) 피해와 5d6 [광휘](damage-types/radiant.md) 또는 5d6 [사령](damage-types/necrotic.md) 피해를 줍니다. | 천둥 피해와 광휘 또는 사령 피해는 별개의 피해 원천이다. |
-| [화염 강타](https://bg3.wiki/wiki/Flame_Strike) | 5레벨 [주문](https://bg3.wiki/wiki/Spells) | 이 주문으로 시전자는 선택한 위치에 신성한 화염 기둥을 만들어 5d6 [화염](../unsorted/fire.md) 피해와 5d6 [광휘](damage-types/radiant.md) 피해를 줄 수 있다. | 화염 피해와 광휘 피해는 별개의 피해 원천이다. |
+| [화염 강타](https://bg3.wiki/wiki/Flame_Strike) | 5레벨 [주문](https://bg3.wiki/wiki/Spells) | 이 주문으로 시전자는 선택한 위치에 신성한 화염 기둥을 만들어 5d6 [화염](damage-types/fire.md) 피해와 5d6 [광휘](damage-types/radiant.md) 피해를 줄 수 있다. | 화염 피해와 광휘 피해는 별개의 피해 원천이다. |
 | [태양 광선](https://bg3.wiki/wiki/Sunbeam) | 6레벨 [주문](https://bg3.wiki/wiki/Spells) | 이 주문으로 시전자는 빛줄기를 쏘아 그 경로에 있는 모든 것을 실명시키고 6d8 [광휘](damage-types/radiant.md) 피해를 줄 수 있다. 이후 턴에는 주문 슬롯을 소모하지 않고 [태양 광선 재시전](https://bg3.wiki/wiki/Recast_Sunbeam)을 사용할 수 있다. | 추가 발동은 대부분의 피해 라이더가 적용되며 별개의 피해 원천이다. |
 
 ## 기술적 세부 사항

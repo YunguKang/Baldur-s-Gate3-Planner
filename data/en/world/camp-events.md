@@ -82,8 +82,8 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Astarion's second romance night (no scene)](act-one-camp-events.md) | Romance | • [Astarion](../creatures/astarion.md) |  | 1,2 |
 | [Lae'zel's love duel](act-one-camp-events.md) | Romance | • [Lae'zel](../creatures/laezel.md) |  | 1,2 |
 | [Lae'zel's second romance night (no scene)](act-one-camp-events.md) | Romance | • [Lae'zel](../creatures/laezel.md) |  | 1,2 |
-| [Sceleritas Fel visits camp](act-one-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) |  | 1,2 |
-| [Alfira appears at camp](act-one-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) |  | 1,2 |
+| [Sceleritas Fel visits camp](act-one-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) |  | 1,2 |
+| [Alfira appears at camp](act-one-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) |  | 1,2 |
 | [Karlach's engine keeps her up](act-one-camp-events.md) | Origin | • [Karlach](../creatures/karlach.md) |  | 1,2 |
 | [Lae'zel realizes she needs to visit the Crèche](act-one-camp-events.md) | Origin | • [Lae'zel](../creatures/laezel.md) | • Having met [Vlaakith](../creatures/vlaakith.md) at [Crèche Y'llek](../locations/creche-yllek.md) | 1,2 |
 | [Gale is grateful for the first magic item](act-one-camp-events.md) | Companion | • [Gale](https://bg3.wiki/wiki/Gale) |  | 1,2 |
@@ -105,9 +105,9 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Forging of the heart](act-two-camp-events.md) | Romance | • [Karlach](../creatures/karlach.md) |  | 2 |
 | [Wyll's courtship dance](act-two-camp-events.md) | Romance | • [Wyll](../creatures/wyll.md) |  | 2 |
 | [Astarion's scar nightmare](act-two-camp-events.md) | Origin | • [Astarion](../creatures/astarion.md) |  | 2 |
-| [Ordered to kill Isobel](act-two-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) | • Killing [Isobel](../creatures/isobel.md)<br>• Letting her get kidnapped before Long Resting<br>• Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) | 2 |
-| [Granted the Slayer form](act-two-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) |  | 2 |
-| [Perils of resisting Bhaal](act-two-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) | • Leaving the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) | 2 |
+| [Ordered to kill Isobel](act-two-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) | • Killing [Isobel](../creatures/isobel.md)<br>• Letting her get kidnapped before Long Resting<br>• Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) | 2 |
+| [Granted the Slayer form](act-two-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) |  | 2 |
+| [Perils of resisting Bhaal](act-two-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) | • Leaving the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) | 2 |
 | [Gale reflects on Elminster's visit](act-two-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 2 |
 | [Gale reflects on Elminster's letter](act-two-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 2 |
 | [Gale's last night alive (Origin)](act-two-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 2 |
@@ -139,9 +139,9 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Selûnite Shadowheart goes swimming](act-three-camp-events.md) | Romance | • [Shadowheart](../creatures/shadowheart.md) |  | 3 |
 | [Wyll proposes at the Wilden Oak](act-three-camp-events.md) | Romance | • [Wyll](../creatures/wyll.md) |  | 3 |
 | [Astarion's attempted abduction (Origin)](act-three-camp-events.md) | Origin | • [Astarion](../creatures/astarion.md) | • Entering [Cazador's Palace](../locations/szarr-palace.md). | 3 |
-| [Jaheira confronts the Dark Urge](act-three-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md)<br>• [Jaheira](../creatures/jaheira.md)<br>• [Minsc](../creatures/minsc.md) | • Long Resting while Jaheira is not in the party after experiencing the vision. | 3 |
-| [Bhaal sends his spawn a vision](act-three-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) | • Entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). | 3 |
-| [Orin is defeated without the Dark Urge present](act-three-camp-events.md) | Origin | • [The Dark Urge](../characters/the-dark-urge-origin.md) |  | 3 |
+| [Jaheira confronts the Dark Urge](act-three-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md)<br>• [Jaheira](../creatures/jaheira.md)<br>• [Minsc](../creatures/minsc.md) | • Long Resting while Jaheira is not in the party after experiencing the vision. | 3 |
+| [Bhaal sends his spawn a vision](act-three-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) | • Entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). | 3 |
+| [Orin is defeated without the Dark Urge present](act-three-camp-events.md) | Origin | • [The Dark Urge](../creatures/the-dark-urge-origin.md) |  | 3 |
 | [Gale reflects on seeing the Crown of Karsus](act-three-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
 | [Gale is informed the Crown of Karsus exists](act-three-camp-events.md) | Origin | • [Gale](https://bg3.wiki/wiki/Gale) |  | 3 |
 | [Karlach reflects on the House of Hope (Origin)](act-three-camp-events.md) | Origin | • [Karlach](../creatures/karlach.md) |  | 3 |
@@ -158,7 +158,7 @@ What exactly is or is not a camp event is a blurred line, sometimes multiple dia
 | [Gortash died without Karlach present](act-three-camp-events.md) | Companion | • [Karlach](../creatures/karlach.md) |  | 3 |
 | [Karlach reflects on the House of Hope](act-three-camp-events.md) | Companion | • [Karlach](../creatures/karlach.md) |  | 3 |
 | [Vlaakith visits camp](act-three-camp-events.md) | Companion | • [Lae'zel](../creatures/laezel.md) |  | 3 |
-| [Shadowheart reflects on leaving Shar](act-three-camp-events.md) | Companion | • [Shadowheart](../creatures/shadowheart.md) | • Allowing Shadowheart to sacrifice her parents in [Shar's](../unsorted/shar.md) name or another party member kill the parents themselves | 3 |
+| [Shadowheart reflects on leaving Shar](act-three-camp-events.md) | Companion | • [Shadowheart](../creatures/shadowheart.md) | • Allowing Shadowheart to sacrifice her parents in [Shar's](../creatures/shar.md) name or another party member kill the parents themselves | 3 |
 | [Shadowheart leaves after her parents are killed](act-three-camp-events.md) | Companion | • [Shadowheart](../creatures/shadowheart.md) |  | 3 |
 | [Wyll's choice: father or freedom?](act-three-camp-events.md) | Companion | • [Wyll](../creatures/wyll.md) |  | 3 |
 | [Aylin's attempted abduction](act-three-camp-events.md) | Camp follower | • [Aylin](../creatures/aylin.md) | • Aylin leaving camp to confront [Lorroakan](../creatures/lorroakan.md). | 3 |

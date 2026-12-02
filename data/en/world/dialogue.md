@@ -29,9 +29,9 @@ Banter describes overhead conversations between two or more companions outside o
 
 See below for pages detailing each companion's banter
 
-[Astarion Banter](../unsorted/astarion-banter.md)
+[Astarion Banter](../characters/banter/astarion-banter.md)
 
-[Gale Banter](../unsorted/gale-banter.md)
+[Gale Banter](../characters/banter/gale-banter.md)
 
 [Halsin Banter](../characters/banter/halsin-banter.md)
 

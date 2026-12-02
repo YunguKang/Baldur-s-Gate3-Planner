@@ -38,7 +38,7 @@ wiki_categories:
 
 ### Level 6
 
-- **[Elemental Cleaver](../../features/actions/elemental-cleaver.md)**: Channel primordial might into your weapon. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(Condition)), your weapon will deal 1d6 additional [Acid](../../core-rules/damage-types/acid.md), [Cold](../../unsorted/cold.md), [Fire](../../unsorted/fire.md), [Lightning](../../unsorted/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage, and gain the [Thrown](../../unsorted/thrown.md) property. If thrown, it will immediately reappear in your hand.
+- **[Elemental Cleaver](../../features/actions/elemental-cleaver.md)**: Channel primordial might into your weapon. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(Condition)), your weapon will deal 1d6 additional [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage, and gain the [Thrown](../../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand.
 
 ### Level 10
 

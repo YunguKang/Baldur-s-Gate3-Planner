@@ -28,7 +28,7 @@ Unlike [companions](companions.md), they cannot be asked to join the party. They
 - [Mizora](../creatures/mizora.md) – loitering outside the grand hall of [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), provided she was rescued from the [Mind Flayer Colony](../locations/mind-flayer-colony.md)
 - [Ulder Ravengard](../creatures/ulder-ravengard.md) – imprisoned in the [Iron Throne](../locations/iron-throne.md)
 - [Volo](../creatures/volo.md)
-  - [Act One](../unsorted/act-one.md) – is first located in the [Emerald Grove](../locations/emerald-grove.md), but does not join the party's campsite unless freed from the [Goblin Camp](../locations/goblin-camp.md)
+  - [Act One](../quests/acts/act-one.md) – is first located in the [Emerald Grove](../locations/emerald-grove.md), but does not join the party's campsite unless freed from the [Goblin Camp](../locations/goblin-camp.md)
   - [Act Three](../quests/acts/act-three.md) – tied to a rail cart at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)
 - [Withers](../creatures/withers.md) – in a sarcophagus within the [Dank Crypt](../locations/overgrown-ruins.md)
 - [Yenna](https://bg3.wiki/wiki/Yenna) – at the entrance to [Rivington](../locations/rivington.md)

@@ -32,7 +32,7 @@ uids:
 **Encrusted with Frost**
 
 - Affected entity has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
-- When there are 7 or more turns remaining, the entity must succeed a [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or take 1d4 [Cold](../unsorted/cold.md)[DRS](../core-rules/damage-mechanics.md) and become [Frozen](frozen.md). On a successful save, it only takes half damage. Afterward, the frost sloughs away.
+- When there are 7 or more turns remaining, the entity must succeed a [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or take 1d4 [Cold](../core-rules/damage-types/cold.md)[DRS](../core-rules/damage-mechanics.md) and become [Frozen](frozen.md). On a successful save, it only takes half damage. Afterward, the frost sloughs away.
 - Removed by [Burning](burning.md).
 
 ## Technical details
@@ -53,7 +53,7 @@ Duration: 2 turns
 
 - Affected entity is utterly enamelled in ice and is [Incapacitated](technical/incapacitated-status-group.md). If it is dealt Bludgeoning, Thunder, or Force damage, the ice shatters, ending the condition.
 - Gains [Vulnerability](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Thunder](../core-rules/damage-types/thunder.md), and [Force](../core-rules/damage-types/force.md) damage.
-- Gains [Resistance](../core-rules/resistances.md) to [Fire](../unsorted/fire.md) damage.
+- Gains [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 - Gains immunity to [Burning](burning.md) and Encrusted with Frost.
 
 ## Notes
@@ -63,7 +63,7 @@ Duration: 2 turns
 
 ## Bugs
 
-- The in-game description is not entirely correct: failing the [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) results in the entity becoming [Frozen](frozen.md), whereas succeeding it causes it to take 1d4 [Cold](../unsorted/cold.md) damage. Contrary to what the description states, this damage is not halved.
+- The in-game description is not entirely correct: failing the [DC](../core-rules/dice-rolls.md) 12 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) results in the entity becoming [Frozen](frozen.md), whereas succeeding it causes it to take 1d4 [Cold](../core-rules/damage-types/cold.md) damage. Contrary to what the description states, this damage is not halved.
 
 ## Sources of Encrusted with Frost
 

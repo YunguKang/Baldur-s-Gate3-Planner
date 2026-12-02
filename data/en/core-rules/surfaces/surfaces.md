@@ -34,13 +34,13 @@ Ice, Lava and Web surfaces also impose [Difficult Terrain](../../conditions/diff
 | [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles) | • [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)) - Take 3d6 [Bludgeoning](../damage-types/bludgeoning.md) damage per turn.<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine) | • [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition)) - Take 1d4 [Acid](../damage-types/acid.md) damage per turn. |
 | [Deep Water](https://bg3.wiki/wiki/Deep_Water) | • [Wet](../../conditions/wet.md)<br>• [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) |
-| [Electrified Water](electrified-water.md) | • [Electrocuted](../../conditions/electrocuted.md) - Take 1d4 [Lightning](../../unsorted/lightning.md) damage per turn. |
-| [Fire](fire-surface.md) | • [Burning](../../conditions/burning.md) - Take 1d4 [Fire](../../unsorted/fire.md) damage per turn.<br>• [Dippable](../../features/actions/dip.md): 1d4 Fire |
+| [Electrified Water](electrified-water.md) | • [Electrocuted](../../conditions/electrocuted.md) - Take 1d4 [Lightning](../damage-types/lightning.md) damage per turn. |
+| [Fire](fire-surface.md) | • [Burning](../../conditions/burning.md) - Take 1d4 [Fire](../damage-types/fire.md) damage per turn.<br>• [Dippable](../../features/actions/dip.md): 1d4 Fire |
 | [Grease](grease-surface.md) | • [Prone](../../conditions/prone.md)<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
-| [Hellfire](hellfire.md) | • [Roiling Hellfire](../../conditions/roiling-hellfire.md) - Take 6d6 [Fire](../../unsorted/fire.md) damage per turn.<br>• [Dippable](../../features/actions/dip.md): 1d4 Fire |
+| [Hellfire](hellfire.md) | • [Roiling Hellfire](../../conditions/roiling-hellfire.md) - Take 6d6 [Fire](../damage-types/fire.md) damage per turn.<br>• [Dippable](../../features/actions/dip.md): 1d4 Fire |
 | [Holy Fire](https://bg3.wiki/wiki/Holy_Fire) | • [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) - Take 1d4 [Radiant](../damage-types/radiant.md) damage per turn. |
 | [Ice](ice.md) | • Turns into Water surface if exposed to Fire damage<br>• [Prone](../../conditions/prone.md)<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
-| [Lava](https://bg3.wiki/wiki/Lava) | • [Melting](https://bg3.wiki/wiki/Melting) - Take 10d6 [Fire](../../unsorted/fire.md) damage per turn.<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
+| [Lava](https://bg3.wiki/wiki/Lava) | • [Melting](https://bg3.wiki/wiki/Melting) - Take 10d6 [Fire](../damage-types/fire.md) damage per turn.<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Mind Flayer Blood](https://bg3.wiki/wiki/Mind_Flayer_Blood) | • Turns into Ice surface if exposed to Cold damage |
 | [Mud](https://bg3.wiki/wiki/Mud) | • [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Mysterious Liquid](https://bg3.wiki/wiki/Mysterious_Liquid) | • Explodes when lit by Fire damage, creating a Fire surface |
@@ -51,7 +51,7 @@ Ice, Lava and Web surfaces also impose [Difficult Terrain](../../conditions/diff
 | [Sewage](https://bg3.wiki/wiki/Sewage) | • [Prone](../../conditions/prone.md)<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) | • [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) - Can't move and takes 1d4 [Necrotic](../damage-types/necrotic.md) per turn.<br>• [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) |
 | [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)) | • Deals 1d4 [Poison](../damage-types/poison.md) damage each round.<br>• [Dippable](../../features/actions/dip.md): 1d4 Poison |
-| [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) | • Explodes when lit by Fire damage, creating a Fire surface and dealing 2d6 [Fire](../../unsorted/fire.md) + 2d6 [Force](../damage-types/force.md) damage |
+| [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) | • Explodes when lit by Fire damage, creating a Fire surface and dealing 2d6 [Fire](../damage-types/fire.md) + 2d6 [Force](../damage-types/force.md) damage |
 | [Spikes](https://bg3.wiki/wiki/Spikes) | • Takes 2d4 [Piercing](../damage-types/piercing.md) for every 1.5 m (5 ft) travelled.<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) | • [Entangled](../../conditions/entangled.md)<br>• [Difficult Terrain](../../conditions/difficult-terrain.md) |
 | [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)) | • Explodes when lit by Fire damage, creating a Fire surface |

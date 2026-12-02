@@ -41,7 +41,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Dart** is a common variant of the [Darts](../other/darts.md) family of weapons. It is a [simple ranged weapon](weapons.md) that's wielded with both hands. As a [finesse](../../unsorted/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength.
+**Dart** is a common variant of the [Darts](../other/darts.md) family of weapons. It is a [simple ranged weapon](weapons.md) that's wielded with both hands. As a [finesse](../weapon-properties/finesse.md) weapon, it can benefit from the wielder's Dexterity and not just their Strength.
 
 A well-used dart, its stained feathers slightly bent.
 
@@ -53,7 +53,7 @@ A well-used dart, its stained feathers slightly bent.
   - Rarity: Common
   - Enchantment: None
   - [Two-Handed](../weapon-properties/two-handed.md)
-  - [Finesse](../../unsorted/finesse.md)
+  - [Finesse](../weapon-properties/finesse.md)
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.225 kg (0.45 lb)

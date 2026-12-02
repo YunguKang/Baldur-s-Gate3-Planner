@@ -116,7 +116,7 @@ wiki_categories:
 | [변장](https://bg3.wiki/wiki/Disguise_Self) | 지속 시간 증가: [긴 휴식](resting.md)까지. | [의식](https://bg3.wiki/wiki/Spells) 주문이 되었다. 시전자는 미리 정해진 외형 32개 중에서 골라야 하며, 그중 게임 속 NPC와 닮은 것은 없다. 크기 분류가 충분히 작은 변장을 쓰면 원래 더 작은 크리처만 갈 수 있는 지역에 들어갈 수 있고, 변장을 통해 [드워프 투척 망치](https://bg3.wiki/wiki/Dwarven_Thrower)처럼 종족에 따라 달라지는 마법 효과도 받을 수 있어, 완전 변이(True Polymorph)의 약한 버전에 더 가깝게 작동한다. |
 | [불협화음의 속삭임](https://bg3.wiki/wiki/Dissonant_Whispers) | - | [공포](https://bg3.wiki/wiki/Frightened) 상태를 부여하며, 이 상태는 크리처를 움직이지 못하게 한다. |
 | [신성한 은총](https://bg3.wiki/wiki/Divine_Favour) | 지속 시간 축소: 3턴. | - |
-| [도약 강화](https://bg3.wiki/wiki/Enhance_Leap) | - | [도약](https://bg3.wiki/wiki/Jump) 행동과 혼동하지 않도록 '도약'(Jump)에서 이름이 변경되었다. [의식](https://bg3.wiki/wiki/Spells) 주문이 되었다. 시전자의 *기본 도약 거리*에만 영향을 준다. 도약 거리를 늘리는 다른 수정치([운동선수](https://bg3.wiki/wiki/Feats)와 [상급 비무장 이동](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)의 효과 등)는 3배가 되지 않는다. |
+| [도약 강화](https://bg3.wiki/wiki/Enhance_Leap) | - | [도약](https://bg3.wiki/wiki/Jump) 행동과 혼동하지 않도록 '도약'(Jump)에서 이름이 변경되었다. [의식](https://bg3.wiki/wiki/Spells) 주문이 되었다. 시전자의 *기본 도약 거리*에만 영향을 준다. 도약 거리를 늘리는 다른 수정치([운동선수](https://bg3.wiki/wiki/Feats)와 [상급 무갑 이동](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)의 효과 등)는 3배가 되지 않는다. |
 | [올가미 타격](https://bg3.wiki/wiki/Ensnaring_Strike) | - | 이 주문은 공격 행동의 일부이며, 공격이 명중했을 때만 추가 행동과 주문 슬롯을 소모한다. [돕기](https://bg3.wiki/wiki/Help) 행동을 쓰면 판정 없이 대상이 자동으로 풀려난다. |
 | [얽힘](https://bg3.wiki/wiki/Entangle) | 효과 범위: 반경 3 m (10 ft) (원형). | 크리처는 주문 지역 안에 있는 턴마다 포박될 수 있다. |
 | [신속한 후퇴](https://bg3.wiki/wiki/Expeditious_Retreat) | 지속 시간 증가: [긴 휴식](resting.md)까지 ([집중](concentration.md)). | - |
@@ -178,7 +178,7 @@ wiki_categories:
 | [인간형 포박](https://bg3.wiki/wiki/Hold_Person) | - | 주문 자체는 변경되지 않았지만, 이 효과를 포함하는 *모든* [마비](https://bg3.wiki/wiki/Paralyzed_(status_group)) 계열 상태에서 자동 치명타가 되는 거리가 10 ft (3 m)로 늘었다. |
 | [투명](https://bg3.wiki/wiki/Invisibility_(spell)) | 지속 시간 축소: 10턴. | - |
 | [문 열기](https://bg3.wiki/wiki/Knock) | - | [비전 자물쇠](https://bg3.wiki/wiki/Arcane_Lock)가 시전된 것은 열 수 없다. |
-| [하급 회복](https://bg3.wiki/wiki/Lesser_Restoration) | - | [질병 상태](../unsorted/diseased-status-group.md)도 제거할 수 있다. (귀먹음 상태는 구현되지 않았다.) |
+| [하급 회복](https://bg3.wiki/wiki/Lesser_Restoration) | - | [질병 상태](https://bg3.wiki/wiki/Diseased_(status_group))도 제거할 수 있다. (귀먹음 상태는 구현되지 않았다.) |
 | [마법 무기](https://bg3.wiki/wiki/Magic_Weapon) | 지속 시간 증가: [긴 휴식](resting.md)까지 ([집중](concentration.md)). | 이미 마법 무기인 무기에도 적용할 수 있으며, 그 무기의 마법 보너스와 중첩된다. 원거리 무기에는 적용할 수 없다. |
 | [멜프의 산성 화살](https://bg3.wiki/wiki/Melf's_Acid_Arrow) | 사거리 축소: 18 m (60 ft). | 다른 효과에 더해 대상 아래 지면에 반경 7 ft (2 m)의 원형 [산성](surfaces/acid-surface.md) 표면을 만든다. |
 | [거울 분신](https://bg3.wiki/wiki/Mirror_Image) | - | 이 주문은 여전히 환영 분신 3개를 부여하지만, 각 분신이 시전자의 방어도(AC)에 +3 보너스를 준다. 공격이 빗나갈 때마다 분신 하나가 사라진다. |
@@ -190,7 +190,7 @@ wiki_categories:
 | [독으로부터의 보호](https://bg3.wiki/wiki/Protection_from_Poison) | 지속 시간 증가: [긴 휴식](resting.md)까지. | 대상에게 영향을 주는 모든 독을 중화한다. |
 | [작열 광선](https://bg3.wiki/wiki/Scorching_Ray) | 사거리 축소: 18 m (60 ft). | - |
 | [투명체 감지](https://bg3.wiki/wiki/See_Invisibility) | 지속 시간 증가: [긴 휴식](resting.md)까지. | 에테르 차원을 들여다보는 능력은 주지 않는다. 에테르 차원은 BG3에 전반적으로 구현되지 않았다. |
-| [그림자 검](https://bg3.wiki/wiki/Shadow_Blade) | 지속 시간 증가: [긴 휴식](resting.md)까지. | 소환된 검에는 [투척](../unsorted/thrown.md) 속성이 없으며 유지하는 데 집중이 필요 없다. 장착을 해제할 수 있지만(주문이 끝날 때까지 캐릭터의 소지품에 남는다) 바닥에 내려놓을 수는 없다. |
+| [그림자 검](https://bg3.wiki/wiki/Shadow_Blade) | 지속 시간 증가: [긴 휴식](resting.md)까지. | 소환된 검에는 [투척](https://bg3.wiki/wiki/Thrown) 속성이 없으며 유지하는 데 집중이 필요 없다. 장착을 해제할 수 있지만(주문이 끝날 때까지 캐릭터의 소지품에 남는다) 바닥에 내려놓을 수는 없다. |
 | [분쇄](https://bg3.wiki/wiki/Shatter) | - | - |
 | [침묵](https://bg3.wiki/wiki/Silence) | 사거리 축소: 18 m (60 ft). | 영향을 받은 개체에게 [침묵](https://bg3.wiki/wiki/Silenced)을 부여한다. BG3에는 주문 구성요소가 구현되지 않았지만, 일부 주문은 침묵 상태에서도 시전할 수 있다고 명시되어 *있다*. 이들은 대체로 5E에서 음성 구성요소가 없는 주문이다. |
 | [영체 무기](https://bg3.wiki/wiki/Spiritual_Weapon) | - | 무기는 소환된 크리처다. 주문을 상위 시전하면 피해 증가에 더해 추가 슬롯 레벨 2마다 생명력이 8 늘어난다. 시전자 한 명당 한 번에 하나만 소환할 수 있다. 사용할 수 있는 무기 종류는 대형 도끼, 대검, 미늘창, 대형 망치, 창, 삼지창으로 제한된다. 무기는 선택한 무기 종류에 딸린 [무기 행동](https://bg3.wiki/wiki/Weapon_actions)을 사용할 수 있다. 다만 이들의 내성 난이도는 꽤 낮고(12로 고정) 주문 슬롯 레벨이나 시전자의 능력치에 따라 오르지 않는다. |
@@ -275,7 +275,7 @@ wiki_categories:
 | [선악 퇴치](https://bg3.wiki/wiki/Dispel_Evil_And_Good) | - | 기괴체와 원소에게도 영향을 준다. 이계의 크리처를 본래 차원으로 돌려보내는 선택지는 없다. |
 | [인간형 지배](https://bg3.wiki/wiki/Dominate_Person) | - | 시전자의 행동을 쓰지 않고도 항상 대상을 완전히 조종할 수 있다. 적에게만 사용할 수 있다. |
 | [화염 강타](https://bg3.wiki/wiki/Flame_Strike) | - | 각 유형의 피해를 1d6 더 준다. 상위 시전하면 두 피해 유형이 모두 늘어난다. |
-| [상급 회복](https://bg3.wiki/wiki/Greater_Restoration) | - | [저주](../unsorted/cursed-status-group.md) 및 [기절](https://bg3.wiki/wiki/Stunned_(status_group)) 상태도 제거할 수 있다. 대상에게 걸린 그런 효과를 모두 없앤다. |
+| [상급 회복](https://bg3.wiki/wiki/Greater_Restoration) | - | [저주](https://bg3.wiki/wiki/Cursed_(status_group)) 및 [기절](https://bg3.wiki/wiki/Stunned_(status_group)) 상태도 제거할 수 있다. 대상에게 걸린 그런 효과를 모두 없앤다. |
 | [괴물 포박](https://bg3.wiki/wiki/Hold_Monster) | 사거리 축소: 18 m (60 ft). | 주문 자체는 변경되지 않았지만, 이 효과를 포함하는 *모든* [마비](https://bg3.wiki/wiki/Paralyzed_(status_group)) 계열 상태에서 자동 치명타가 되는 거리가 10 ft (3 m)로 늘었다. |
 | [곤충 떼](https://bg3.wiki/wiki/Insect_Plague) | 사거리 축소: 18 m (60 ft). | - |
 | [집단 상처 치료](https://bg3.wiki/wiki/Mass_Cure_Wounds) | - | - |
@@ -306,7 +306,7 @@ wiki_categories:
 | [오토의 참을 수 없는 춤](https://bg3.wiki/wiki/Otto's_Irresistible_Dance) | - | - |
 | [이계의 조력자](https://bg3.wiki/wiki/Planar_Ally) | 지속 시간 축소: [긴 휴식](resting.md)까지. | 진니, 데바, 캠비온의 세 가지 선택지를 제공하는 일반적인 소환 주문으로 단순화되었다. |
 | [태양 광선](https://bg3.wiki/wiki/Sunbeam) | - | - |
-| [얼음 벽](https://bg3.wiki/wiki/Wall_of_Ice) | 사거리 축소: 18 m (60 ft). | 벽의 일부가 파괴되면 남는 혹한의 공기가 10d6 [냉기](../unsorted/cold.md) 피해를 준다. |
+| [얼음 벽](https://bg3.wiki/wiki/Wall_of_Ice) | 사거리 축소: 18 m (60 ft). | 벽의 일부가 파괴되면 남는 혹한의 공기가 10d6 [냉기](damage-types/cold.md) 피해를 준다. |
 | [가시 벽](https://bg3.wiki/wiki/Wall_of_Thorns) | 사거리 축소: 18 m (60 ft). | 벽을 통과하려다 민첩 내성 굴림에 실패한 크리처는 피해를 받는 데 더해 [얽힘](https://bg3.wiki/wiki/Entangled) 상태가 된다. |
 | [바람 걸음](https://bg3.wiki/wiki/Wind_Walk) | 지속 시간 증가: [긴 휴식](resting.md)까지. | 사거리 내의 모든 파티원에게 영향을 준다. 효과는 [기체 형상](https://bg3.wiki/wiki/Gaseous_Form)과 동일하다. |
 

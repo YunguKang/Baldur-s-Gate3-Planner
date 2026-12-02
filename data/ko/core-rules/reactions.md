@@ -121,7 +121,7 @@ wiki_categories:
 | [방벽의 질책](https://bg3.wiki/wiki/Rebuke_of_the_Mighty) | 반응 | 크리처가 자신에게 피해를 주면 그 크리처에게 2d4 [역장](damage-types/force.md) 피해를 주고 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수 있다. |
 | [배우자 소환](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort_(condition)) |  | 전투에서 자신을 지키도록 [짝을 소환](https://bg3.wiki/wiki/Call_Consort)한다. |
 | [매혹](https://bg3.wiki/wiki/Charm) | 반응 | 자신을 공격하는 적을 [매혹](https://bg3.wiki/wiki/Charmed)하여 그 적의 다음 턴까지 자신을 공격하지 못하게 한다. |
-| [해파리 구름: 공격](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack) |  | 무리를 이용해 같은 대상을 공격하고 1d6 [번개](../unsorted/lightning.md) 피해를 준다. |
+| [해파리 구름: 공격](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack) |  | 무리를 이용해 같은 대상을 공격하고 1d6 [번개](damage-types/lightning.md) 피해를 준다. |
 | [해파리 구름: 강력한 감전 침](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting) |  | 무리를 이용해 대상을 [감전](https://bg3.wiki/wiki/Shocked)시키고 [무장 해제](https://bg3.wiki/wiki/Disarmed)한다. |
 | [해파리 구름: 강력한 순간이동](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport) |  | 무리를 이용해 5 m (17 ft) 이내의 새 위치로 [순간이동](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action))하고 [방어력](armour-class.md)에 일시적으로 +2 보너스를 얻는다. |
 | [해파리 구름: 감전 침](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting) |  | 무리를 이용해 대상을 [감전](https://bg3.wiki/wiki/Shocked)시킨다. |
@@ -146,18 +146,18 @@ wiki_categories:
 | [신성한 응징](https://bg3.wiki/wiki/Divine_Retaliation) |  | 자신이나 아군을 공격한 적에게 반격한다. |
 | [신성한 강타](https://bg3.wiki/wiki/Divine_Smite_(reaction)) | 1레벨 주문 슬롯 | 무기가 2d8 [광휘](damage-types/radiant.md) 피해를 추가로 주며, [악마](https://bg3.wiki/wiki/Fiend)나 [언데드](https://bg3.wiki/wiki/Undead)를 공격할 때는 [광휘](damage-types/radiant.md) 피해가 1d8 늘어난다. |
 | [치명타 시 신성한 강타](https://bg3.wiki/wiki/Divine_Smite_on_Critical_Hit) | 1레벨 주문 슬롯 | 무기가 4d8 [광휘](damage-types/radiant.md) 피해를 추가로 주며, [악마](https://bg3.wiki/wiki/Fiend)나 [언데드](https://bg3.wiki/wiki/Undead)를 공격할 때는 [광휘](damage-types/radiant.md) 피해가 2d8 늘어난다. |
-| [치명타 시 신성한 일격: 냉기](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold) |  | 추가로 2d8 [냉기](../unsorted/cold.md) 피해를 준다. |
-| [치명타 시 신성한 일격: 화염](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire) |  | 추가로 2d8 [화염](../unsorted/fire.md) 피해를 준다. |
-| [치명타 시 신성한 일격: 번개](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning) |  | 추가로 2d8 [번개](../unsorted/lightning.md) 피해를 준다. |
+| [치명타 시 신성한 일격: 냉기](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold) |  | 추가로 2d8 [냉기](damage-types/cold.md) 피해를 준다. |
+| [치명타 시 신성한 일격: 화염](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire) |  | 추가로 2d8 [화염](damage-types/fire.md) 피해를 준다. |
+| [치명타 시 신성한 일격: 번개](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning) |  | 추가로 2d8 [번개](damage-types/lightning.md) 피해를 준다. |
 | [치명타 시 신성한 일격: 사령](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Necrotic) |  | 추가로 2d8 [사령](damage-types/necrotic.md) 피해를 준다. |
 | [치명타 시 신성한 일격: 독](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Poison) |  | 추가로 2d8 [독](damage-types/poison.md) 피해를 준다. |
 | [치명타 시 신성한 일격: 광휘](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Radiant) |  | 추가로 2d8 [광휘](damage-types/radiant.md) 피해를 준다. |
 | [치명타 시 신성한 일격: 천둥](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Thunder) |  | 추가로 2d8 [천둥](damage-types/thunder.md) 피해를 준다. |
 | [치명타 시 신성한 일격: 무기 (근접)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Melee)) |  | 추가로 2d8 [무기](https://bg3.wiki/wiki/Weapons) 피해를 준다. |
 | [치명타 시 신성한 일격: 무기 (원거리)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Ranged)) |  | 추가로 2d8 [무기](https://bg3.wiki/wiki/Weapons) 피해를 준다. |
-| [신성한 일격: 냉기](https://bg3.wiki/wiki/Divine_Strike:_Cold) |  | 추가로 1d8 [냉기](../unsorted/cold.md) 피해를 준다. |
-| [신성한 일격: 화염](https://bg3.wiki/wiki/Divine_Strike:_Fire) |  | 추가로 1d8 [화염](../unsorted/fire.md) 피해를 준다. |
-| [신성한 일격: 번개](https://bg3.wiki/wiki/Divine_Strike:_Lightning) |  | 추가로 1d8 [번개](../unsorted/lightning.md) 피해를 준다. |
+| [신성한 일격: 냉기](https://bg3.wiki/wiki/Divine_Strike:_Cold) |  | 추가로 1d8 [냉기](damage-types/cold.md) 피해를 준다. |
+| [신성한 일격: 화염](https://bg3.wiki/wiki/Divine_Strike:_Fire) |  | 추가로 1d8 [화염](damage-types/fire.md) 피해를 준다. |
+| [신성한 일격: 번개](https://bg3.wiki/wiki/Divine_Strike:_Lightning) |  | 추가로 1d8 [번개](damage-types/lightning.md) 피해를 준다. |
 | [신성한 일격: 사령](https://bg3.wiki/wiki/Divine_Strike:_Necrotic) |  | 추가로 1d8 [사령](damage-types/necrotic.md) 피해를 준다. |
 | [신성한 일격: 독](https://bg3.wiki/wiki/Divine_Strike:_Poison) |  | 추가로 1d8 [독](damage-types/poison.md) 피해를 준다. |
 | [신성한 일격: 광휘](https://bg3.wiki/wiki/Divine_Strike:_Radiant) |  | 추가로 1d8 [광휘](damage-types/radiant.md) 피해를 준다. |
@@ -183,10 +183,10 @@ wiki_categories:
 | [거미줄 무덤](https://bg3.wiki/wiki/Legendary_Action:_Gossamer_Tomb_(condition)) |  | 자신의 새끼를 공격하는 크리처를 [기생충 감염](https://bg3.wiki/wiki/Infested_(Ettercap)) 거미줄 덩어리로 [가둔다](https://bg3.wiki/wiki/Gossamer_Tomb). |
 | [상급 쿠시고 반격](https://bg3.wiki/wiki/Greater_Kushigo_Counter) | 반응 | 착용자는 반응을 써서 공격이 빗나간 공격자에게 비무장 타격을 할 수 있다. |
 | [인도된 일격](https://bg3.wiki/wiki/Guided_Strike) | 신성 변환 충전 | 자신의 [명중 굴림](attacks.md)에 +10 보너스를 얻는다. |
-| [폭풍의 심장: 번개](https://bg3.wiki/wiki/Heart_of_the_Storm) |  | [번개](../unsorted/lightning.md) 피해를 주는 1레벨 이상의 주문을 시전하면 작은 국지성 폭풍을 일으킨다. 6 m (20 ft) 이내의 모든 적이 (소서러 레벨 / 2)의 [번개](../unsorted/lightning.md) 피해를 받는다. |
+| [폭풍의 심장: 번개](https://bg3.wiki/wiki/Heart_of_the_Storm) |  | [번개](damage-types/lightning.md) 피해를 주는 1레벨 이상의 주문을 시전하면 작은 국지성 폭풍을 일으킨다. 6 m (20 ft) 이내의 모든 적이 (소서러 레벨 / 2)의 [번개](damage-types/lightning.md) 피해를 받는다. |
 | [폭풍의 심장: 천둥](https://bg3.wiki/wiki/Heart_of_the_Storm) |  | [천둥](damage-types/thunder.md) 피해를 주는 1레벨 이상의 주문을 시전하면 작은 국지성 폭풍을 일으킨다. 6 m (20 ft) 이내의 모든 적이 (소서러 레벨 / 2)의 [천둥](damage-types/thunder.md) 피해를 받는다. |
 | [심장 비틀기](https://bg3.wiki/wiki/Legendary_Action:_Heartwrench_(condition)) |  | 자신이나 아군이 [심장 형상 파악](https://bg3.wiki/wiki/Heartform_Mapped) 상태의 크리처에게 맞은 뒤 정신 탄막으로 대상을 [찢는다](https://bg3.wiki/wiki/Heartwrench). |
-| [지옥의 질책](https://bg3.wiki/wiki/Hellish_Rebuke) | 반응 + 1레벨 주문 슬롯 | 다음 공격자에게 2d10 [화염](../unsorted/fire.md) 피해를 주는 불꽃으로 대응한다. |
+| [지옥의 질책](https://bg3.wiki/wiki/Hellish_Rebuke) | 반응 + 1레벨 주문 슬롯 | 다음 공격자에게 2d10 [화염](damage-types/fire.md) 피해를 주는 불꽃으로 대응한다. |
 | [무리의 일격](https://bg3.wiki/wiki/Legendary_Action:_Hordestrike_(condition)) |  | 하수인이 자신의 명령에 따라 공격할 때 [억압](https://bg3.wiki/wiki/Bane_(condition))을 걸고 4d8 [역장](damage-types/force.md) 피해를 주는 유령 망치를 날린다. |
 | [환영 분신](https://bg3.wiki/wiki/Illusory_Self) | 반응 | 자신과 공격자의 타격 사이에 자신의 환영 분신을 끼워 넣어 공격이 빗나가게 한다. |
 | [향상된 수호의 섬광](https://bg3.wiki/wiki/Improved_Warding_Flare) | 반응 | 아군의 공격자에게 [불리점](advantage.md)을 주어 공격이 빗나가게 할 수 있다. |
@@ -195,7 +195,7 @@ wiki_categories:
 | [본능적 매혹](https://bg3.wiki/wiki/Instinctive_Charm) | 반응 | 자신을 공격하는 적을 [매혹](https://bg3.wiki/wiki/Charmed)한다. 그 적은 가능하면 새로운 대상을 공격한다. |
 | [끼어드는 수호자](https://bg3.wiki/wiki/Interposing_Protector) | 반응 | 성스러운 정의로 공격자에게 [셀루네의 분노](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(spell))로 반격한다. |
 | [쿠시고 반격](https://bg3.wiki/wiki/Kushigo_Counter) | 반응 | [끈기 있는 방어](https://bg3.wiki/wiki/Patient_Defence_(condition))가 활성화된 동안: 착용자는 반응을 써서 공격이 빗나간 공격자에게 비무장 타격을 할 수 있다. |
-| [도약하는 정전기](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static_(condition)) |  | 공격자를 번개로 쳐서 3d8 [번개](../unsorted/lightning.md) 피해를 준다. 대상에게서 번개 줄기가 세 개 더 튀어 나가 18 m (60 ft) 이내의 다른 캐릭터를 최대 세 명까지 감전시킨다. |
+| [도약하는 정전기](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static_(condition)) |  | 공격자를 번개로 쳐서 3d8 [번개](damage-types/lightning.md) 피해를 준다. 대상에게서 번개 줄기가 세 개 더 튀어 나가 18 m (60 ft) 이내의 다른 캐릭터를 최대 세 명까지 감전시킨다. |
 | [전설적 저항](https://bg3.wiki/wiki/Legendary_Resistance) |  | 자신의 [내성 굴림](saving-throws.md) 결과를 10 올린다. |
 | [전설적 저항](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation) |  | 자신의 군중 제어 [내성 굴림](saving-throws.md) 결과를 10 올린다. |
 | [벌 군단: 공격](https://bg3.wiki/wiki/Legion_of_Bees:_Attack) |  | 무리를 이용해 같은 대상을 공격하고 1d6 [관통](damage-types/piercing.md) 피해를 준다. |
@@ -278,7 +278,7 @@ wiki_categories:
 | [전쟁 신의 축복](https://bg3.wiki/wiki/War_God's_Blessing) | 반응 + 신성 변환 충전 | 근처의 아군의 [명중 굴림](attacks.md)에 +10 보너스를 준다. |
 | [수호의 섬광](https://bg3.wiki/wiki/Warding_Flare) | 반응 | 공격자에게 [불리점](advantage.md)을 주어 공격이 빗나가게 할 수 있다. |
 | [시드는 베기](https://bg3.wiki/wiki/Withering_Cut) | 반응 | 근접 무기로 크리처를 적중시키면 반응을 써서 [숙련 보너스](proficiency.md)만큼 추가 사령 피해를 줄 수 있다. |
-| [폭풍의 분노: 번개](https://bg3.wiki/wiki/Wrath_of_the_Storm) | 반응 | 근처의 적이 자신을 공격하면 2d8 [번개](../unsorted/lightning.md) 피해를 주는 [폭풍의 분노: 번개](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning)로 반격할 수 있다. |
+| [폭풍의 분노: 번개](https://bg3.wiki/wiki/Wrath_of_the_Storm) | 반응 | 근처의 적이 자신을 공격하면 2d8 [번개](damage-types/lightning.md) 피해를 주는 [폭풍의 분노: 번개](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning)로 반격할 수 있다. |
 | [폭풍의 분노: 천둥](https://bg3.wiki/wiki/Wrath_of_the_Storm) | 반응 | 근처의 적이 자신을 공격하면 2d8 [천둥](damage-types/thunder.md) 피해를 주는 [폭풍의 분노: 천둥](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder)으로 반격할 수 있다. |
 
 ## 버그

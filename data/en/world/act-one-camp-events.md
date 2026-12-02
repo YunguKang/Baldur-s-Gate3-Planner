@@ -190,10 +190,10 @@ uids:
 
 # Act One/Camp Events
 
-| [Overview](../unsorted/act-one.md) | [Approval](https://bg3.wiki/wiki/Act_One/Approval) | [Inspiration](../quests/acts/act-one-inspiration.md) | Camp Events |
+| [Overview](../quests/acts/act-one.md) | [Approval](https://bg3.wiki/wiki/Act_One/Approval) | [Inspiration](../quests/acts/act-one-inspiration.md) | Camp Events |
 |---|---|---|---|
 
-This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act One](../unsorted/act-one.md). Below is a list of camp events and their requirements.
+This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act One](../quests/acts/act-one.md). Below is a list of camp events and their requirements.
 
 ## General
 
@@ -1379,7 +1379,7 @@ Dialogue:
 
 **Result:**
 
-- Elminster gives Gale a message from [Mystra](../characters/mystra.md) about the orb and stabilises it.
+- Elminster gives Gale a message from [Mystra](../creatures/mystra.md) about the orb and stabilises it.
 
 **Achievement:**
 
@@ -1433,7 +1433,7 @@ Origin Dialogue:
 
 **Result:**
 
-- The player character finds Gale sorrowfully gazing upon the magically conjured image of [Mystra](../characters/mystra.md). If asked about her, Gale first tries to put on a good face, but after a successful DC 5 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) tells the player character that it was a portrait of Mystra. He offers to help the player character experience the Weave with him. He shows them how to put into effect all three components necessary for a person to invite the Weave inside and channel it through: the physical, the verbal and the spiritual component.
+- The player character finds Gale sorrowfully gazing upon the magically conjured image of [Mystra](../creatures/mystra.md). If asked about her, Gale first tries to put on a good face, but after a successful DC 5 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) tells the player character that it was a portrait of Mystra. He offers to help the player character experience the Weave with him. He shows them how to put into effect all three components necessary for a person to invite the Weave inside and channel it through: the physical, the verbal and the spiritual component.
 
 ## Technical details
 
@@ -2181,7 +2181,7 @@ Dialogue:
 
 - The player character and Minthara two meet later at night at the campsite altar. After the sex cutscene, the player character wakes up with Minthara in their arms. They can choose to focus on her desire, or do a DC 15 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) to push deeper into her fears. Minthara admits she did not feel the presence of the [Absolute](../unsorted/absolute.md) and confesses she felt strangely comfortable in her moments free from it.
 
-- The [The Dark Urge](../characters/the-dark-urge-origin.md) can choose to give in to The Urge and kill her - granting the player character her [Mind Flayer tadpole](../items/consumables/mind-flayer-parasite-specimen.md).
+- The [The Dark Urge](../creatures/the-dark-urge-origin.md) can choose to give in to The Urge and kill her - granting the player character her [Mind Flayer tadpole](../items/consumables/mind-flayer-parasite-specimen.md).
 
 ## Technical details
 
@@ -2443,7 +2443,7 @@ Dialogue:
 
 **Result:**
 
-- Shadowheart's wound suddenly flares one night as punishment by [Shar](../unsorted/shar.md) for trusting in the player character. By talking to her about it, it can be revealed that Shadowheart worships Shar.
+- Shadowheart's wound suddenly flares one night as punishment by [Shar](../creatures/shar.md) for trusting in the player character. By talking to her about it, it can be revealed that Shadowheart worships Shar.
 
 ## Technical details
 
@@ -3103,7 +3103,7 @@ Dialogue:
 
 > See also: [The Urge](../quests/the-urge.md)
 
-**Alfira appears at camp** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Alfira appears at camp** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 
@@ -3155,7 +3155,7 @@ Pre-Dialogue:
 
 > See also: [The Urge](../quests/the-urge.md)
 
-**Sceleritas Fel visits camp** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Sceleritas Fel visits camp** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 

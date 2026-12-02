@@ -21,7 +21,7 @@ wiki_categories:
 
 ## 1막
 
-다음 영구 캐릭터 보너스는 게임의 [1막](../unsorted/act-one.md)에서 얻을 수 있다.
+다음 영구 캐릭터 보너스는 게임의 [1막](https://bg3.wiki/wiki/Act_One)에서 얻을 수 있다.
 
 ### 에델 아주머니의 머리카락
 
@@ -191,7 +191,7 @@ wiki_categories:
 
 #### 획득 방법
 
-[어둠의 충동](../characters/the-dark-urge-origin.md) 오리진으로 플레이할 때만 얻을 수 있다.
+[어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) 오리진으로 플레이할 때만 얻을 수 있다.
 
 퀘스트 [충동](https://bg3.wiki/wiki/The_Urge)의 일부로 [이소벨](https://bg3.wiki/wiki/Isobel), 자신의 연인, 또는 자신에 대한 호감도가 가장 높은 동료 중 하나를 죽인다. 또는 3막에서 [오린](https://bg3.wiki/wiki/Orin)을 쓰러뜨린 뒤 [바알](https://bg3.wiki/wiki/Bhaal)의 선택받은 자가 되는 데 동의하면 일회용 주문 [권능어: 죽음](https://bg3.wiki/wiki/Power_Word_Kill)과 함께 얻을 수 있다.
 
@@ -219,7 +219,7 @@ wiki_categories:
 
 [스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle)에서 [신](https://bg3.wiki/wiki/Deities) 중 하나에게 금화를 충분히 바쳐 축복을 청한다. 필요한 금화의 정확한 양은 [캐릭터의 레벨](character-level.md)과 [난이도](difficulty.md) 설정에 따라 다르다. 모든 캐릭터가 할 수 있지만 캐릭터마다 따로 봉헌해야 한다.
 
-또는 [게일](https://bg3.wiki/wiki/Gale)은 대화를 통해 이 영구 보너스를 얻을 수 있다. [하부 도시](https://bg3.wiki/wiki/Lower_City)의 [스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle)에서 만났을 때 게일이 [미스트라](../characters/mystra.md)에게 용서를 구하기로 하면, 미스트라가 그에게 [찬란한 축성](https://bg3.wiki/wiki/Anointed_in_Splendour)을 내린다.
+또는 [게일](https://bg3.wiki/wiki/Gale)은 대화를 통해 이 영구 보너스를 얻을 수 있다. [하부 도시](https://bg3.wiki/wiki/Lower_City)의 [스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle)에서 만났을 때 게일이 [미스트라](https://bg3.wiki/wiki/Mystra)에게 용서를 구하기로 하면, 미스트라가 그에게 [찬란한 축성](https://bg3.wiki/wiki/Anointed_in_Splendour)을 내린다.
 
 ### 부분 세레모포시스
 
@@ -265,7 +265,7 @@ wiki_categories:
 
 [학살자에 관하여](https://bg3.wiki/wiki/Regarding_the_Slayer) - 학살자의 능력에 대해 이점을 얻는다.
 
-[학살자](https://bg3.wiki/wiki/Slayer) 형상을 해금한 [어둠의 충동](../characters/the-dark-urge-origin.md)으로 플레이할 때는 [관통하는 포효](https://bg3.wiki/wiki/Piercing_Growl) 기술도 얻는다.
+[학살자](https://bg3.wiki/wiki/Slayer) 형상을 해금한 [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))으로 플레이할 때는 [관통하는 포효](https://bg3.wiki/wiki/Piercing_Growl) 기술도 얻는다.
 
 #### 획득 방법
 

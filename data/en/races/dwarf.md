@@ -69,7 +69,7 @@ Dwarven culture is diverse across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), 
 
 - **[Superior Darkvision](../features/passive/superior-darkvision.md)**: Can see in the dark up to 24 m (80 ft).
 
-- **[Duergar Resilience](../features/passive/duergar-resilience.md)**: An affected creature has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Illusions](../lists/illusion.md) and against being [Charmed](../unsorted/charmed-status-group.md) or [Paralysed](../conditions/paralysed.md).
+- **[Duergar Resilience](../features/passive/duergar-resilience.md)**: An affected creature has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Illusions](../lists/illusion.md) and against being [Charmed](../conditions/technical/charmed-status-group.md) or [Paralysed](../conditions/paralysed.md).
 
 - **Duergar Magic**: You gain the access to the following [Cantrips](../spells/lists/list-of-cantrips.md): • Level 3: [Enlarge](../spells/level-0/enlarge-duergar.md) (Recharge: [Long rest](../core-rules/resting.md), does not require [Concentration](../core-rules/concentration.md) and does not use Spell Slots).<br>• Level 5: [Invisibility](../spells/level-0/invisibility-duergar.md) (Recharge: Per combat, does not use Spell Slots).
 

@@ -182,7 +182,7 @@ d20 굴림에서 수정치를 적용하지 않은 1이나 20이 나오는 것을
 
 - 파이터와 로그를 제외한 각 클래스에는 주문 시전 능력치가 있으며, 이는 클래스 특성(주문책에서 해당 클래스 탭 아래에 나타나는 특성)과 주문 시전 능력치 수정치를 요구하는 주문에 쓰인다. 클래스 특성이 아닌 일부 특성도 이 주문 시전 능력치를 사용하는데, 아이템([두루마리](https://bg3.wiki/wiki/Scrolls) 포함)을 통해 시전하는 주문, 재시전 가능한 주문의 무료 재시전(출처와 무관), [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) 등이 그렇다. 멀티클래스 캐릭터는 클래스 특성이 아닌 특성에 가장 새로운 클래스(가장 최근에 레벨 1에 도달한 클래스)의 주문 시전 능력치를 사용한다. 일부 클래스 특성은 버그가 있어 가장 새로운 클래스의 주문 시전 능력치를 잘못 사용하며, 이는 해당 특성의 문서에 적혀 있다.
 
-- 파이터와 로그는 주문 시전 능력치가 제대로 정의되어 있지 않아 시전자의 기본 주문 시전 능력치를 사용한다. 기본 주문 시전 능력치는 사용자 지정 캐릭터와 오리진 캐릭터 [아스타리온](https://bg3.wiki/wiki/Astarion), [어둠의 충동](../characters/the-dark-urge-origin.md), [게일](https://bg3.wiki/wiki/Gale), [카를라크](https://bg3.wiki/wiki/Karlach), [레이젤](https://bg3.wiki/wiki/Lae'zel)의 경우 지능이다. [할신](https://bg3.wiki/wiki/Halsin), [자헤이라](https://bg3.wiki/wiki/Jaheira), [민스크](https://bg3.wiki/wiki/Minsc), [민타라](https://bg3.wiki/wiki/Minthara), [섀도하트](https://bg3.wiki/wiki/Shadowheart)는 지혜를 사용하고, 마지막으로 [윌](https://bg3.wiki/wiki/Wyll)은 매력을 사용한다. 단일 클래스 캐릭터라면 이는 예상대로 작동하지만, 멀티클래스이고 가장 최근에 선택한 클래스가 파이터나 로그라면 그다음으로 최근인 클래스의 주문 시전 능력치가 대신 쓰인다.
+- 파이터와 로그는 주문 시전 능력치가 제대로 정의되어 있지 않아 시전자의 기본 주문 시전 능력치를 사용한다. 기본 주문 시전 능력치는 사용자 지정 캐릭터와 오리진 캐릭터 [아스타리온](https://bg3.wiki/wiki/Astarion), [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), [게일](https://bg3.wiki/wiki/Gale), [카를라크](https://bg3.wiki/wiki/Karlach), [레이젤](https://bg3.wiki/wiki/Lae'zel)의 경우 지능이다. [할신](https://bg3.wiki/wiki/Halsin), [자헤이라](https://bg3.wiki/wiki/Jaheira), [민스크](https://bg3.wiki/wiki/Minsc), [민타라](https://bg3.wiki/wiki/Minthara), [섀도하트](https://bg3.wiki/wiki/Shadowheart)는 지혜를 사용하고, 마지막으로 [윌](https://bg3.wiki/wiki/Wyll)은 매력을 사용한다. 단일 클래스 캐릭터라면 이는 예상대로 작동하지만, 멀티클래스이고 가장 최근에 선택한 클래스가 파이터나 로그라면 그다음으로 최근인 클래스의 주문 시전 능력치가 대신 쓰인다.
 
 - 그러나 비전 괴도와 비술 기사 하위 클래스는 지능을 주문 시전 능력치로 제대로 *정의하고 있으므로*, 두 하위 클래스 모두 멀티클래스 캐릭터에서 예상대로 작동한다. 이 하위 클래스들의 주문 시전 능력치는 레벨 3 이후에야 정의되지만, 가장 새로운 클래스는 여전히 가장 최근에 레벨 1에 도달한 클래스다.
 
@@ -220,7 +220,7 @@ d20 굴림에서 수정치를 적용하지 않은 1이나 20이 나오는 것을
 
 - 비무장 공격, 근접 무기 공격, 투척 무기 공격은 대체로 공격하는 크리처의 [근력](abilities/strength.md) 수정치를 더한다.
 - 원거리 무기로 하는 공격은 크리처의 [민첩](abilities/dexterity.md) 수정치를 더한다.
-- [교묘함](../unsorted/finesse.md) 속성이 있는 무기의 공격, 또는 [무술: 날렵한 공격](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)을 가진 크리처의 [몽크](https://bg3.wiki/wiki/Monk) 무기 공격과 비무장 공격은 공격자의 근력 수정치와 민첩 수정치 중 높은 쪽을 더한다.
+- [교묘함](https://bg3.wiki/wiki/Finesse) 속성이 있는 무기의 공격, 또는 [무술: 날렵한 공격](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)을 가진 크리처의 [몽크](https://bg3.wiki/wiki/Monk) 무기 공격과 비무장 공격은 공격자의 근력 수정치와 민첩 수정치 중 높은 쪽을 더한다.
 - 주문 공격은 시전자의 [주문 시전 능력치 수정치](https://bg3.wiki/wiki/Spells)를 더하며, 이는 대체로 [클래스](https://bg3.wiki/wiki/Classes)에 따라 정해진다.
 
 주문 공격, 비무장 공격, 공격자가 숙련된 무기로 하는 공격은 [숙련](proficiency.md) 보너스도 더한다. 특정 공격은 추가 수정치도 더한다:
@@ -291,7 +291,7 @@ d20 굴림에서 수정치를 적용하지 않은 1이나 20이 나오는 것을
 
 ## 피해 굴림
 
-[무기](https://bg3.wiki/wiki/Weapons), [주문](https://bg3.wiki/wiki/Spells), 클래스 [행동](resources.md), [상태](conditions.md)가 주는 기본 피해는 보통 피해 굴림으로 정해진다. 피해 굴림에는 항상 연관된 [피해 유형](damage.md)이 있으며 주사위 표기로 나타낸다(예: 1d4 [관통](damage-types/piercing.md) 또는 2d6 [화염](../unsorted/fire.md)).
+[무기](https://bg3.wiki/wiki/Weapons), [주문](https://bg3.wiki/wiki/Spells), 클래스 [행동](resources.md), [상태](conditions.md)가 주는 기본 피해는 보통 피해 굴림으로 정해진다. 피해 굴림에는 항상 연관된 [피해 유형](damage.md)이 있으며 주사위 표기로 나타낸다(예: 1d4 [관통](damage-types/piercing.md) 또는 2d6 [화염](damage-types/fire.md)).
 
 ### 피해 수정치
 
@@ -452,7 +452,7 @@ Padv(i)=2P(i)∑j=1iP(j)−P(i)2=21n⋅in−1n2=2i−1n2
 1. ↑ 일부 무기에는 [근접 시전자](https://bg3.wiki/wiki/Melee_Caster) 지속 효과가 있어, 대신 주문 시전 능력치 수정치를 사용할 수 있다. 주문 [실레일리](https://bg3.wiki/wiki/Shillelagh)도 비슷한 효과가 있다. [워락](../classes/warlock.md)의 [칼날의 계약](https://bg3.wiki/wiki/Pact_of_the_Blade_(passive_feature)) 특성은 무기 공격에 매력을 사용할 수 있게 한다.
 2. ↑ 2.0 2.1 2.2 [하플링의 행운](https://bg3.wiki/wiki/Halfling_Luck)은 거의 모든 내추럴 1 굴림을 처음 한 번 다시 굴리게 해 준다. 다시 1이 나올 수도 있지만 이는 드물며, 따라서 이 종족 재주는 대부분의 치명적 실패를 무효로 한다.
 3. ↑ 커뮤니티에서는 이 굴림을 흔히 "기술 판정"이라 부르지만, 게임 안에서는 그렇게 부르지 않는다.
-4. ↑ [어둠의 충동](../characters/the-dark-urge-origin.md)에 저항하는 일부 판정처럼, 특정 스토리 이벤트에서는 이런 식으로 보너스를 추가할 수 없다.
+4. ↑ [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))에 저항하는 일부 판정처럼, 특정 스토리 이벤트에서는 이런 식으로 보너스를 추가할 수 없다.
 5. ↑ [노틸로이드](https://bg3.wiki/wiki/Nautiloid)에 있는 동안에는 파티원과 그 소환수가 치명적 실패를 하지 않는다.
 6. ↑ [평갑 숙련자](https://bg3.wiki/wiki/Feats#Medium_Armour_Master) 재주는 이 제한을 +2에서 +3으로 올린다.
 7. ↑ 희귀한 평갑 네 가지에는 [특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 지속 효과가 있어, 착용자가 민첩 수정치 전체를 방어력에 더할 수 있다: [민첩의 갑옷](https://bg3.wiki/wiki/Armour_of_Agility), [날 선 올가미 흉갑](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass), [원치 않는 걸작 미늘 갑옷](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail), [유안티 미늘 갑옷](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail).

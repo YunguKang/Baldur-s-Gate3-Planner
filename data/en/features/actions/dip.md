@@ -52,7 +52,7 @@ Spell flags
 
 Duration: 3 turns
 
-- Weapon deals additional 1d4 [Fire](../../unsorted/fire.md) damage.
+- Weapon deals additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Condition: Coated in Toxin
 

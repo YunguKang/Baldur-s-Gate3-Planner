@@ -35,7 +35,7 @@ wiki_categories:
 
 ### 재료 찾기
 
-재료는 탐험 중 야생에서 찾거나 일부 상인에게서 살 수 있다. 필드에서 한 번 채집한 재료는 다시 생기지 않는다. 재료를 찾기 좋은 곳으로는 [1막](../unsorted/act-one.md)의 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village)에 있는 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village#Apothecary)과 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar), [2막](https://bg3.wiki/wiki/Act_Two)의 [기우는 달](https://bg3.wiki/wiki/The_Waning_Moon), [3막](https://bg3.wiki/wiki/Act_Three)의 [본클록의 약방](https://bg3.wiki/wiki/Bonecloak's_Apothecary)과 지하실이 있다.
+재료는 탐험 중 야생에서 찾거나 일부 상인에게서 살 수 있다. 필드에서 한 번 채집한 재료는 다시 생기지 않는다. 재료를 찾기 좋은 곳으로는 [1막](https://bg3.wiki/wiki/Act_One)의 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village)에 있는 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village#Apothecary)과 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar), [2막](https://bg3.wiki/wiki/Act_Two)의 [기우는 달](https://bg3.wiki/wiki/The_Waning_Moon), [3막](https://bg3.wiki/wiki/Act_Three)의 [본클록의 약방](https://bg3.wiki/wiki/Bonecloak's_Apothecary)과 지하실이 있다.
 
 ### 연금술 상인
 
@@ -164,7 +164,7 @@ wiki_categories:
 2. ↑ 추출물 제조법이 일관되지 않게 해금되어, 플레이어가 재료를 세 개 가지고 있어도 쓸 수 없게 되는 문제가 있다. 이럴 때는 보통 재료를 바닥에 떨어뜨렸다가 다시 주우면 해당 추출물 제조법을 강제로 해금할 수 있다.
 3. ↑ [2막](https://bg3.wiki/wiki/Act_Two)에서 그녀에게 피를 기증했을 경우.
 4. ↑ [기스양키 알 절도](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg) 중 [레이디 에스더](https://bg3.wiki/wiki/Esther)에게 진짜 기스양키 알을 주지 않았을 경우.
-5. ↑ [1막](../unsorted/act-one.md)의 [버섯 채집꾼 찾기](https://bg3.wiki/wiki/Find_the_Mushroom_Picker) 중 [노블스토크](https://bg3.wiki/wiki/Noblestalk)를 누구에게 넘기느냐에 따라 달라진다.
+5. ↑ [1막](https://bg3.wiki/wiki/Act_One)의 [버섯 채집꾼 찾기](https://bg3.wiki/wiki/Find_the_Mushroom_Picker) 중 [노블스토크](https://bg3.wiki/wiki/Noblestalk)를 누구에게 넘기느냐에 따라 달라진다.
 6. ↑ 6.0 6.1 6.2 6.3 여기서 제작 레벨은 해당 연금술 재료를 사는 데 필요한 레벨을 뜻한다.
 7. ↑ 7.0 7.1 7.2 7.3 여기서 거래 레벨은 해당 소모품을 사는 데 필요한 레벨을 뜻한다.
 8. ↑ 8.0 8.1 8.2 8.3 여기서 가격 비율은 아이템의 가격을 그것을 제작하는 데 드는 재료를 모두 사는 가격으로 나눈 값을 뜻한다. 즉 가격 비율=가격아이템3(가격원재료+가격일반 원재료)이다. 일반 원재료로는 가장 싼 것을 썼다. 다만 황산염은 검은 협죽도(4 gp) 대신 뼈갓버섯(5 gp)을 썼는데, 검은 협죽도는 3막에서만 살 수 있기 때문이다. 가격 비율이 1보다 작으면 재료를 사서 제작하는 것보다 아이템을 사는 편이 싸다는 뜻이다. 굴림에 성공한 변환술사에게 가격 비율을 적용하려면 값을 두 배로 한다.

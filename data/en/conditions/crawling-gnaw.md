@@ -28,7 +28,7 @@ uids:
 - Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](../core-rules/hit-points.md), and they have the condition [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie), causing them to take 1 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn.
 - Newborn Zombies will follow the original Summoned Zombie.
 
-[Diseased](../unsorted/diseased-status-group.md)
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 

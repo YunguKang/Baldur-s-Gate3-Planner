@@ -52,7 +52,7 @@ Interactions with Gyldro Angleiron depend heavily on whether Orin has taken his 
 
 ### Angleiron's Cellar
 
-This large cellar has become a base of operations to the [Ironhand gnomes](https://bg3.wiki/wiki/Clan_Ironhand) led by [Wulbren Bongle](../creatures/wulbren-bongle.md), who were exiled from the city. The cellar can be explored only if the deep gnomes of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) survived the events of [Act One](../unsorted/act-one.md) and [Act Two](../quests/acts/act-two.md). If they were killed in [Grymforge](grymforge.md) or perished in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the cellar will be inaccessible.
+This large cellar has become a base of operations to the [Ironhand gnomes](https://bg3.wiki/wiki/Clan_Ironhand) led by [Wulbren Bongle](../creatures/wulbren-bongle.md), who were exiled from the city. The cellar can be explored only if the deep gnomes of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) survived the events of [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). If they were killed in [Grymforge](grymforge.md) or perished in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the cellar will be inaccessible.
 
 There are two possible points of access, but only one of them can be used initially: a cave mouth at X: 30 Y: 29. Inside the cellar there is an iron ladder leading to a hatch at X: -2 Y: -63 (it is blocked from within until a lever is pulled in the cellar beneath).
 
@@ -170,7 +170,7 @@ There are several NPC vignettes placed around the armour shop and the smithy.
 2. ↑ Answering Orin's question about killing someone close to them, the interacting party member must choose the line *"Perhaps. If there was no other option"*. Other possible answers to this question do not have the *"WYR_OrinsImpersonation_DescribedPerfectWeapon"* tag (dialogue file `Wyrm/WYR_OrinsImpersonation_SmithOrin`). Of all Origins, only Gale and Shadowheart have their unique formulations of this line, which give this inspiration as well. All others, including the Dark Urge, must use the said generic line.
 3. ↑ A character belonging to an Underdark race, i.e. a [Drow](../races/drow.md), [Duergar](../races/dwarf.md) or a [Deep Gnome](../races/gnome.md) unmistakably recognizes them as footprints of a deep gnome.
 4. ↑ Both these inspirations can be earned only if taking the yes/no decision in the initial dialogue with Wulbren. If the party changes their mind afterwards, they cannot earn them anymore.[*verify*]
-5. ↑ 5.0 5.1 Can only be encountered if only two of the Ironhand Gnomes in [Act One](../unsorted/act-one.md) and [Act Two](../quests/acts/act-two.md) have survived.
+5. ↑ 5.0 5.1 Can only be encountered if only two of the Ironhand Gnomes in [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md) have survived.
 6. ↑ Given by Wulbren, or stolen from his desk
 7. ↑ 2x near the stellage at X: -241 Y: -1078 in Angleiron's Cellar
 8. ↑ At least 8x (in Angleiron's Cellar

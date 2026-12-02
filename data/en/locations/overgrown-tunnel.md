@@ -16,7 +16,7 @@ wiki_categories:
 
 > Not to be confused with [Underground Passage](underground-passage.md)
 
-The **Overgrown Tunnel** is a [Location](https://bg3.wiki/wiki/Location) within the [Sunlit Wetlands](sunlit-wetlands.md) in [Act One](../unsorted/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Overgrown Tunnel** is a [Location](https://bg3.wiki/wiki/Location) within the [Sunlit Wetlands](sunlit-wetlands.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ My word, this is a place where nightmares come to die. „
 

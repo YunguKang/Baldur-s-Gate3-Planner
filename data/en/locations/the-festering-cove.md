@@ -14,7 +14,7 @@ wiki_categories:
 
 # The Festering Cove
 
-The **Festering Cove** is a [Location](https://bg3.wiki/wiki/Location) within the [Underdark](underdark.md) in [Act One](../unsorted/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Festering Cove** is a [Location](https://bg3.wiki/wiki/Location) within the [Underdark](underdark.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ We will spread word of Mahkloompah. Your glory will sing from ten thousand throats! „
 

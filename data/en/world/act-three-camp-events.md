@@ -221,7 +221,7 @@ The following events form chains:
 
 **Requirements:**
 
-- The tieflings must be saved in [Act One](../unsorted/act-one.md)
+- The tieflings must be saved in [Act One](../quests/acts/act-one.md)
 - Zevlor survived
 - The party must find and interact with the pod containing Zevlor in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in [Act Two](../quests/acts/act-two.md), but choose to not free him.
 
@@ -572,7 +572,7 @@ Dialogue:
 **Requirements:**
 
 - Having read [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus)
-- Being summoned to [Mystra](../characters/mystra.md) by [Elminster](../creatures/elminster.md)
+- Being summoned to [Mystra](../creatures/mystra.md) by [Elminster](../creatures/elminster.md)
 
 **Cancelled by:** None
 
@@ -1424,7 +1424,7 @@ Dialogue:
 
 **Result:**
 
-- Romance scene with Shadowheart. Shadowheart explains to the player character that she wants to do a Nightfall ritual to gain [Shar's](../unsorted/shar.md) blessing. This ritual requires the participants do a wicked deed, followed by a feast. In this case, the wicked dead is smearing [Aylin's](../creatures/aylin.md) blood onto a statue of [Selune](../creatures/selune.md). This is followed by Shadowheart and the player character having sex.
+- Romance scene with Shadowheart. Shadowheart explains to the player character that she wants to do a Nightfall ritual to gain [Shar's](../creatures/shar.md) blessing. This ritual requires the participants do a wicked deed, followed by a feast. In this case, the wicked dead is smearing [Aylin's](../creatures/aylin.md) blood onto a statue of [Selune](../creatures/selune.md). This is followed by Shadowheart and the player character having sex.
 
 ## Technical details
 
@@ -1462,15 +1462,15 @@ Dialogue:
 
 **Requirements:**
 
-- Complete [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness) by either saving Shadowheart's parents or send them to [Selûne's](../unsorted/selune.md) light
+- Complete [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness) by either saving Shadowheart's parents or send them to [Selûne's](../creatures/selune.md) light
 
 **Cancelled by:**
 
-- Allowing Shadowheart to sacrifice her parents in [Shar's](../unsorted/shar.md) name or another party member kill the parents themselves
+- Allowing Shadowheart to sacrifice her parents in [Shar's](../creatures/shar.md) name or another party member kill the parents themselves
 
 **Result:**
 
-- After dealing with [Viconia](../creatures/viconia-devir.md) and turning away from [Shar](../unsorted/shar.md), Shadowheart stands near a statue of [Selûne](../unsorted/selune.md) and reflects on how she feels after permanently leaving Shar. After a brief dialogue, she breaks down crying. The player has an option to hug her. This scene changes based on whether or not she saved her parents.
+- After dealing with [Viconia](../creatures/viconia-devir.md) and turning away from [Shar](../creatures/shar.md), Shadowheart stands near a statue of [Selûne](../creatures/selune.md) and reflects on how she feels after permanently leaving Shar. After a brief dialogue, she breaks down crying. The player has an option to hug her. This scene changes based on whether or not she saved her parents.
 
 - If her parents are alive, Shadowheart proclaims she is not worthy of being called their daughter after all she has done in following Shar for so long. Her parents then appear and tell her that she is and will always be their daughter and that they are happy she is finally free from Shar. Shadowheart then asks whether they would call her Shadowheart rather than by her real name, Jenevelle, because she feels she can no longer be that girl after everything that has happened. Her parents agree and the reunited family hugs.
 
@@ -1910,7 +1910,7 @@ Dialogue:
 
 ## Bhaal sends his spawn a vision
 
-**Bhaal sends his spawn a vision** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Bhaal sends his spawn a vision** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 
@@ -1960,7 +1960,7 @@ Dialogue:
 
 ## Jaheira confronts the Dark Urge
 
-**Jaheira confronts the Dark Urge** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md), [Jaheira](../creatures/jaheira.md), and [Minsc](../creatures/minsc.md).
+**Jaheira confronts the Dark Urge** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md), [Jaheira](../creatures/jaheira.md), and [Minsc](../creatures/minsc.md).
 
 ## Details
 
@@ -2012,7 +2012,7 @@ Dialogue:
 
 ## Orin is defeated without the Dark Urge present
 
-**Orin is defeated without the Dark Urge present** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Orin is defeated without the Dark Urge present** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 

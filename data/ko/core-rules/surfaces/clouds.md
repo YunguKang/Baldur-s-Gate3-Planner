@@ -33,10 +33,10 @@ wiki_categories:
 | [크롤러 점액](https://bg3.wiki/wiki/Crawler_Mucus_(cloud)) | • 안에 있는 대상을 [중독](https://bg3.wiki/wiki/Poisoned)시키고 [마비](https://bg3.wiki/wiki/Paralysed)시킨다 |
 | [어둠](darkness-cloud.md) | • 안에 있는 대상을 [실명 유발](https://bg3.wiki/wiki/Blinded)시키고 안팎으로의 원거리 공격을 막는다. |
 | [드로우 독 구름](https://bg3.wiki/wiki/Drow_Poison_Cloud) | • 안에 있는 대상은 [중독](https://bg3.wiki/wiki/Poisoned)되고 [수면](https://bg3.wiki/wiki/Sleeping)에 빠질 수 있다 |
-| [감전된 증기](https://bg3.wiki/wiki/Electrified_Steam) | • 안에 있는 크리처에게 [젖음](https://bg3.wiki/wiki/Wet)을 적용한다.<br>• [감전](https://bg3.wiki/wiki/Electrocuted) - 턴마다 1d4 [번개](../../unsorted/lightning.md) 피해를 받는다. |
+| [감전된 증기](https://bg3.wiki/wiki/Electrified_Steam) | • 안에 있는 크리처에게 [젖음](https://bg3.wiki/wiki/Wet)을 적용한다.<br>• [감전](https://bg3.wiki/wiki/Electrocuted) - 턴마다 1d4 [번개](../damage-types/lightning.md) 피해를 받는다. |
 | [안개](https://bg3.wiki/wiki/Fog) | • 안에 있는 대상을 [실명 유발](https://bg3.wiki/wiki/Blinded)시키고 안팎으로의 원거리 공격을 막는다. |
 | [가속 포자](https://bg3.wiki/wiki/Haste_Spores_(cloud)) | • 안에 있는 대상에게 +2 [방어력](../armour-class.md), 두 배의 이동 속도, 추가 행동 하나를 부여한다. |
-| [얼음 구름](https://bg3.wiki/wiki/Ice_Cloud) | • 구름 안에 있는 대상에게 10d6 [냉기](../../unsorted/cold.md) 피해를 준다. |
+| [얼음 구름](https://bg3.wiki/wiki/Ice_Cloud) | • 구름 안에 있는 대상에게 10d6 [냉기](../damage-types/cold.md) 피해를 준다. |
 | [악의](https://bg3.wiki/wiki/Malice_(cloud)) | • 안에 있는 대상은 [중독](https://bg3.wiki/wiki/Poisoned)되고 [실명](https://bg3.wiki/wiki/Blinded)될 수 있다 |
 | [유독 연기](https://bg3.wiki/wiki/Noxious_Fumes) | • 턴마다 1d4 [독](../damage-types/poison.md) + 2d4 [독](../damage-types/poison.md) (건강 내성 성공 시 절반) 피해를 준다. |
 | [진정 포자](https://bg3.wiki/wiki/Pacifying_Spores_(cloud)) | • 구름 안에 있는 대상이 행동, 추가 행동, 반응을 취하지 못하게 한다. |
@@ -49,7 +49,7 @@ wiki_categories:
 | [악취 구름](https://bg3.wiki/wiki/Stinking_Cloud_(cloud)) | • 안에 있는 크리처가 행동을 취하지 못하게 한다. |
 | [수상한 가스](https://bg3.wiki/wiki/Strange_Gas) | • 기스가 아닌 크리처에게 타격, 관통, 참격 피해에 대한 [취약](../resistances.md)을 부여해 약화시킨다.<br>• 기스 크리처에게 타격, 관통, 참격 피해에 대한 [저항](../resistances.md)을 부여해 강화시킨다. |
 | [팀마스크 포자](https://bg3.wiki/wiki/Timmask_Spores_(cloud)) | • 안에 있는 크리처를 일정 확률로 [혼미](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) 알 수 없는 상태로 만든다. |
-| [공허](https://bg3.wiki/wiki/Void) | • 안에 있는 크리처를 일정 확률로 [실명](https://bg3.wiki/wiki/Blinded)시킨다.<br>• 캐릭터는 매 턴 종료 시 [냉기](../../unsorted/cold.md) 피해도 받는다. |
+| [공허](https://bg3.wiki/wiki/Void) | • 안에 있는 크리처를 일정 확률로 [실명](https://bg3.wiki/wiki/Blinded)시킨다.<br>• 캐릭터는 매 턴 종료 시 [냉기](../damage-types/cold.md) 피해도 받는다. |
 
 ## 함께 보기
 

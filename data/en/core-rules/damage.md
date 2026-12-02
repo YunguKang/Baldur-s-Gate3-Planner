@@ -23,7 +23,7 @@ Damage is *dealt* with [attacks](attacks.md) and other harmful [actions](actions
 
 > This section is an excerpt from [Dice rolls § Damage rolls](dice-rolls.md).[edit]
 
-The base damage dealt by a [weapon](../equipment/weapons/weapons.md), [spell](../spells/spells.md), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](damage-types/piercing.md) or 2d6 [Fire](../unsorted/fire.md).
+The base damage dealt by a [weapon](../equipment/weapons/weapons.md), [spell](../spells/spells.md), class [action](resources.md), or [condition](conditions.md) is usually determined by a damage roll. Damage rolls always have an associated [damage type](damage.md) that is given in dice notation, e.g., 1d4 [Piercing](damage-types/piercing.md) or 2d6 [Fire](damage-types/fire.md).
 
 ### Damage modifiers
 
@@ -38,7 +38,7 @@ Proficiency bonuses are not added to damage rolls unless the attack being used s
 
 #### Example
 
-A successful attack with a [dagger](../equipment/other/daggers.md) does a base of 1d4 [Piercing](damage-types/piercing.md) damage. This means a single four-sided die is rolled to determine the damage, for a total of 1 to 4 Piercing damage. Most weapons use a single damage die, but some weapons use two: a successful attack with a [greatsword](../equipment/other/greatswords.md) does 2d6 [Slashing](damage-types/slashing.md) damage, rolling two six-sided dice for a total of 2 to 12 Slashing damage. Damaging spells typically roll more dice, for example, a creature caught in a [Fireball](../spells/level-3/fireball.md) takes 8d6 [Fire](../unsorted/fire.md) damage, though a successful [saving throw](saving-throws.md) can reduce it to half.
+A successful attack with a [dagger](../equipment/other/daggers.md) does a base of 1d4 [Piercing](damage-types/piercing.md) damage. This means a single four-sided die is rolled to determine the damage, for a total of 1 to 4 Piercing damage. Most weapons use a single damage die, but some weapons use two: a successful attack with a [greatsword](../equipment/other/greatswords.md) does 2d6 [Slashing](damage-types/slashing.md) damage, rolling two six-sided dice for a total of 2 to 12 Slashing damage. Damaging spells typically roll more dice, for example, a creature caught in a [Fireball](../spells/level-3/fireball.md) takes 8d6 [Fire](damage-types/fire.md) damage, though a successful [saving throw](saving-throws.md) can reduce it to half.
 
 ### Attacks
 
@@ -52,7 +52,7 @@ Attack rolls are always made using an associated ability:
 
 - Unarmed attacks, melee weapon attacks, and thrown weapon attacks generally add the attacking creature's [Strength](abilities/strength.md) modifier.
 - Attacks made with ranged weapons add the creature's [Dexterity](abilities/dexterity.md) modifier.
-- Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](../features/passive/martial-arts-dextrous-attacks.md), add either the attacker's Strength or Dexterity modifier, whichever is higher.
+- Attacks from weapons with the [Finesse](../equipment/weapon-properties/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](../features/passive/martial-arts-dextrous-attacks.md), add either the attacker's Strength or Dexterity modifier, whichever is higher.
 - Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](../classes/classes.md).
 
 Spell attacks, unarmed attacks, and attacks with weapons that the attacker is proficient with also add their [proficiency](proficiency.md) bonus. Certain attacks add extra modifiers as well:
@@ -93,7 +93,7 @@ Bludgeoning, Piercing, and Slashing damage are sometimes collectively referred t
 
 This wiki sometimes uses the term **Weapon damage** when the damage type is based on the *primary* damage type of the weapon being used. Almost all weapons, melee or ranged, deal one of the physical damage types, although there are exceptions, such as the [Ne'er Misser](../equipment/weapons/neer-misser.md). For example, after casting [Hunter's Mark](../spells/level-1/hunters-mark.md) on an enemy, an attack with most longswords deals additional Slashing damage, and an attack with most hand crossbows deals additional Piercing damage. However, an attack with the Ne'er Misser deals additional Force damage because the Ne'er Misser uses Force as its primary damage type. Another example is using [Sneak Attack](../features/actions/sneak-attack-melee.md) with a [Flame Blade](../equipment/weapons/flame-blade-weapon.md) or [Shadow Blade](../equipment/weapons/shadow-blade-weapon.md), which makes the sneak attack deal Fire or Psychic damage, respectively.
 
-If a source of damage mixes different sizes of dice or damage types, they are listed separately with a plus sign between them, e.g., 1d8 [Piercing](damage-types/piercing.md) + 1d4 [Fire](../unsorted/fire.md). Each damage type is dealt separately; see [damage mechanics](damage-mechanics.md) for more details.
+If a source of damage mixes different sizes of dice or damage types, they are listed separately with a plus sign between them, e.g., 1d8 [Piercing](damage-types/piercing.md) + 1d4 [Fire](damage-types/fire.md). Each damage type is dealt separately; see [damage mechanics](damage-mechanics.md) for more details.
 
 ### Resistance, Vulnerability and Immunity
 

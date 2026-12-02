@@ -39,7 +39,7 @@ Flying creatures can't be Maimed.
 ## Properties
 
 - **Cost**: [Action](../../core-rules/resources.md)
-- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](../../unsorted/finesse.md) [Weapon](../../equipment/weapons/weapons.md)
+- **Damage: 1~4 + modifiers**: 1d4 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Weapon](../../equipment/weapons/weapons.md)
 - **Details**
   - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Weapon action DC](../../core-rules/dice-rolls.md) + 2)

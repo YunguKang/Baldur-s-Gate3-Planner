@@ -31,7 +31,7 @@ uids:
 - It must run from the source of its fear and cannot take any additional actions.
 - Targets can make a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
-[Frightened](../unsorted/frightened-status-group.md)
+[Frightened](technical/frightened-status-group.md)
 
 ## Technical details
 

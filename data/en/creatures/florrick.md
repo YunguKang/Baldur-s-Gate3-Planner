@@ -406,7 +406,7 @@ Female
 
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
-**Counsellor Florrick** is an [elven](../races/elf.md) [wizard](../classes/wizard.md) and advisor to the Archduke. Her loyalty to [Grand Duke Ravengard](ulder-ravengard.md) is beyond question. Steady as [Tyr's](../unsorted/tyr.md) heartbeat, as upstanding as the Sword Mountains,[1] Florrick plays a notable role in the politics brewing within [Baldur's Gate](../locations/baldurs-gate.md), mainly through the questline [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
+**Counsellor Florrick** is an [elven](../races/elf.md) [wizard](../classes/wizard.md) and advisor to the Archduke. Her loyalty to [Grand Duke Ravengard](ulder-ravengard.md) is beyond question. Steady as [Tyr's](tyr.md) heartbeat, as upstanding as the Sword Mountains,[1] Florrick plays a notable role in the politics brewing within [Baldur's Gate](../locations/baldurs-gate.md), mainly through the questline [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
 
 > “ A scorched throat, a few hairs singed off. Nothing a bit of time and fresh air can't cure. „
 
@@ -509,7 +509,7 @@ Make a flurry of frost, crisp air, and condensed snow crystals erupt from your h
 
 [Fire Shield](../spells/level-4/fire-shield.md) (Action + Level 4 Spell Slot)
 
-Wreathe your body in flames that shed light in a 3 m (10 ft) radius, provide [Resistance](../core-rules/resistances.md) to [Fire](../unsorted/fire.md) or [Cold](../unsorted/cold.md) damage, and retaliate against melee attacks.
+Wreathe your body in flames that shed light in a 3 m (10 ft) radius, provide [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) or [Cold](../core-rules/damage-types/cold.md) damage, and retaliate against melee attacks.
 
 - Range: Self
 

@@ -33,7 +33,7 @@ Using the "Extract All Ingredients" button will convert all your raw ingredients
 
 ### Finding ingredients
 
-Ingredients can be found out in the wild while exploring, or bought from some traders. Once an ingredient is harvested from the overworld, it will not regenerate. Some good places to search for ingredients include the [Apothecary](../meta/blighted-village.md) and [Apothecary's Cellar](../locations/apothecarys-cellar.md) in the [Blighted Village](../meta/blighted-village.md) in [Act One](../unsorted/act-one.md), [the Waning Moon](../locations/the-waning-moon.md) in [Act Two](../quests/acts/act-two.md), and [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) and cellar in [Act Three](../quests/acts/act-three.md).
+Ingredients can be found out in the wild while exploring, or bought from some traders. Once an ingredient is harvested from the overworld, it will not regenerate. Some good places to search for ingredients include the [Apothecary](../meta/blighted-village.md) and [Apothecary's Cellar](../locations/apothecarys-cellar.md) in the [Blighted Village](../meta/blighted-village.md) in [Act One](../quests/acts/act-one.md), [the Waning Moon](../locations/the-waning-moon.md) in [Act Two](../quests/acts/act-two.md), and [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) and cellar in [Act Three](../quests/acts/act-three.md).
 
 ### Alchemy traders
 
@@ -162,7 +162,7 @@ List of the total number of consumable recipes:
 2. ↑ An issue exists where the recipes for extracts can be inconsistently unlocked, making ingredients unusable even if the player possesses three of them. When this happens, the relevant extract recipe can usually be forced to unlock by dropping the ingredient onto the ground, and then picking it back up.
 3. ↑ If blood was donated to her in [Act Two](../quests/acts/act-two.md).
 4. ↑ If [Lady Esther](../creatures/esther.md) is not given the genuine Githyanki egg as part of [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md).
-5. ↑ Depending on whom you hand over the [Noblestalk](../items/other/noblestalk.md) to, as part of [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md) in [Act One](../unsorted/act-one.md).
+5. ↑ Depending on whom you hand over the [Noblestalk](../items/other/noblestalk.md) to, as part of [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md) in [Act One](../quests/acts/act-one.md).
 6. ↑ 6.0 6.1 6.2 6.3 Craft level means here the level requirement for buying the alchemical ingredient.
 7. ↑ 7.0 7.1 7.2 7.3 Trade level means here the level requirement for buying the consumable item.
 8. ↑ 8.0 8.1 8.2 8.3 Price Ratio means here the price of the item divided by the price of buying all the ingredients for crafting it, that is, Price Ratio=PriceItem3(PriceSource Ingredient+PriceGeneric Source Ingredient). For the generic source ingredient, the cheapest possible choice has been used, except for Vitriols, for which Bonecap (5 gp) has been use instead of Black Oleander (4 gp), because the latter can only be bought in Act Three. Price Ratio value less than one means, that it is cheaper to buy the item than to buy the ingredients for crafting it. To apply Price Ratio to Transmuters with a succesfull roll, double the value.

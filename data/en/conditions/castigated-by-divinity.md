@@ -27,7 +27,7 @@ uids:
 
 - Affected entity is cursed by transgressed and irritable gods. When it falls unconscious, it immediately dies. Moreover, when it dies, a terrible envoy of the offended deity is conjured from the entity's corpse.
 
-[Cursed](../unsorted/cursed-status-group.md)
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 

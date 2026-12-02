@@ -221,7 +221,7 @@ xp
 - BypassedCombatMedium (UUID `86b0c895-49cd-4152-9b1e-dc2acd224025`)
 - CloseMain (UUID `572cc0bc-ecf3-4a85-84be-10bdd2d60f3b`)
 
-예를 들어 [1막](../unsorted/act-one.md)의 퀘스트 [라센더의 피 찾기](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)에는 *"강력한 성유물인 라센더의 피가 근처 어딘가에 있을지도 모른다는 사실을 알게 됐다. 수도원을 탐험하면서 잘 살펴봐야겠다."*라는 단계가 있다. 이 단계의 보상 분류는 "ProgressMajor"이고, 레벨 5 지역인 [로지몬 수도원](https://bg3.wiki/wiki/Rosymorn_Monastery) 안에서 완료가 발동된다. 따라서 이 단계를 완료하면 경험치 30을 준다.
+예를 들어 [1막](https://bg3.wiki/wiki/Act_One)의 퀘스트 [라센더의 피 찾기](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)에는 *"강력한 성유물인 라센더의 피가 근처 어딘가에 있을지도 모른다는 사실을 알게 됐다. 수도원을 탐험하면서 잘 살펴봐야겠다."*라는 단계가 있다. 이 단계의 보상 분류는 "ProgressMajor"이고, 레벨 5 지역인 [로지몬 수도원](https://bg3.wiki/wiki/Rosymorn_Monastery) 안에서 완료가 발동된다. 따라서 이 단계를 완료하면 경험치 30을 준다.
 
 일부 단계는 경험치를 주지만 퀘스트 일지에 나타나지 않는다. 내부적으로 이런 단계는 목표에 `HIDDEN_` 접두사가 붙고, 설명이 `%%% EMPTY`이며, 보상 분류가 "Booster" 계열 중 하나라는 점으로 구별된다. 예를 들어 [크레쉬 일렉](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek)의 교실에 숨겨진 단계가 있다. 파티가 교사를 말로 진정시키거나 비살상 부상을 입은 [바를](https://bg3.wiki/wiki/Varrl)을 치료해 구하면 이 단계가 완료되며, 퀘스트 일지에는 언급되지 않는다. 보상 분류는 "CloseBoosterEasy"이고 레벨 5 지역에서 완료가 발동되므로, 이 숨겨진 단계를 완료하면 경험치 35를 받는다.
 

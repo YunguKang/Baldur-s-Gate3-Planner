@@ -41,7 +41,7 @@ UID
 
 ## Bugs
 
-- This variant of Charmed lacks the proper [Charmed status group](../unsorted/charmed-status-group.md), and as such will not be removed or prevented by typical means.
+- This variant of Charmed lacks the proper [Charmed status group](technical/charmed-status-group.md), and as such will not be removed or prevented by typical means.
 
 ## Sources of Beguiled
 

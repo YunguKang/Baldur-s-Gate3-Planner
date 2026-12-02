@@ -176,7 +176,7 @@ When choosing whether to use a reaction, players have access to more information
 | [Hold Person](../spells/level-2/hold-person.md) | - | The spell itself is not changed, but the range for automatic critical hits is increased to 10 ft (3 m) for *all* [Paralysed](../conditions/technical/paralyzed-status-group.md)-type conditions which include this effect. |
 | [Invisibility](../spells/level-2/invisibility-spell.md) | Reduced Duration: 10 turns. | - |
 | [Knock](../spells/level-2/knock.md) | - | Cannot be used to open something which has had [Arcane Lock](../spells/level-2/arcane-lock.md) cast on it. |
-| [Lesser Restoration](../spells/level-2/lesser-restoration.md) | - | Can also remove [disease conditions](../unsorted/diseased-status-group.md). (Deafened condition is not implemented.) |
+| [Lesser Restoration](../spells/level-2/lesser-restoration.md) | - | Can also remove [disease conditions](../conditions/technical/diseased-status-group.md). (Deafened condition is not implemented.) |
 | [Magic Weapon](../spells/level-2/magic-weapon.md) | Increased Duration: Until [long rest](resting.md) ([Concentration](concentration.md)). | Can be applied to a weapon that is already magical, and stacks with any magical bonuses from that weapon. Cannot be applied to ranged weapons. |
 | [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) | Reduced Range: 18 m (60 ft). | Creates an [Acid](surfaces/acid-surface.md) surface in a 7 ft (2 m) radius circle on the ground under the target in addition to its other effects. |
 | [Mirror Image](../spells/level-2/mirror-image.md) | - | The spell still grants three illusory duplicates, but each gives the caster a +3 bonus to AC. Each time an attack misses, one of these duplicates disappears. |
@@ -188,7 +188,7 @@ When choosing whether to use a reaction, players have access to more information
 | [Protection from Poison](../spells/level-2/protection-from-poison.md) | Increased Duration: Until [long rest](resting.md). | Neutralizes all poisons affecting the targets. |
 | [Scorching Ray](../spells/level-2/scorching-ray.md) | Reduced Range: 18 m (60 ft). | - |
 | [See Invisibility](../spells/level-2/see-invisibility.md) | Increased Duration: Until [long rest](resting.md). | Does not provide the ability to see into the Ethereal Plane, which in general is not implemented in BG3. |
-| [Shadow Blade](../spells/level-2/shadow-blade.md) | Increased Duration: Until [long rest](resting.md). | The summoned blade does not have the [Thrown](../unsorted/thrown.md) property and does not require concentration to maintain. It can be unequipped (and remains in the character's inventory until the spell ends), but not dropped. |
+| [Shadow Blade](../spells/level-2/shadow-blade.md) | Increased Duration: Until [long rest](resting.md). | The summoned blade does not have the [Thrown](../equipment/weapon-properties/thrown.md) property and does not require concentration to maintain. It can be unequipped (and remains in the character's inventory until the spell ends), but not dropped. |
 | [Shatter](../spells/level-2/shatter.md) | - | - |
 | [Silence](../spells/level-2/silence.md) | Reduced Range: 18 m (60 ft). | Inflicts [Silenced](../conditions/silenced.md) on affected entities. Although spell components are not implemented in BG3, some spells *can* explicitly be cast while Silenced; these are generally spells which lack verbal components in 5E. |
 | [Spiritual Weapon](../spells/level-2/spiritual-weapon.md) | - | The weapon is a summoned creature. Upcasting the spell adds 8 HP for every 2 extra slot levels, in addition to the damage increase. Only one can be summoned by each caster at a time. A limited set of weapon types are available: greataxe, greatsword, halberd, maul, spear, and trident. The weapon can use the [weapon actions](../features/actions/weapon-actions.md) associated with the selected weapon type. However, the save DC for these is fairly low (fixed at 12) and they do not scale with the spell slot level or any of the caster's stats. |
@@ -273,7 +273,7 @@ When choosing whether to use a reaction, players have access to more information
 | [Dispel Evil and Good](../spells/level-5/dispel-evil-and-good.md) | - | Also affects aberrations and elementals. Does not offer the option to send extraplanar creatures back to their home plane. |
 | [Dominate Person](../spells/level-5/dominate-person.md) | - | Always grants full control over the target without using the caster's actions to do so. Can only be used on enemies. |
 | [Flame Strike](../spells/level-5/flame-strike.md) | - | Deals 1d6 more damage of each type. Both damage types are increased when upcast. |
-| [Greater Restoration](../spells/level-5/greater-restoration.md) | - | Can also remove [Cursed](../unsorted/cursed-status-group.md) and [Stunned](../conditions/technical/stunned-status-group.md) conditions. Eliminates all such effects on the target. |
+| [Greater Restoration](../spells/level-5/greater-restoration.md) | - | Can also remove [Cursed](../conditions/technical/cursed-status-group.md) and [Stunned](../conditions/technical/stunned-status-group.md) conditions. Eliminates all such effects on the target. |
 | [Hold Monster](../spells/level-5/hold-monster.md) | Reduced Range: 18 m (60 ft). | The spell itself is not changed, but the range for automatic critical hits is increased to 10 ft (3 m) for *all* [Paralysed](../conditions/technical/paralyzed-status-group.md)-type conditions which include this effect. |
 | [Insect Plague](../spells/level-5/insect-plague.md) | Reduced Range: 18 m (60 ft). | - |
 | [Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) | - | - |
@@ -304,7 +304,7 @@ Upcasting benefits are not listed for any sixth level spells, as it is not possi
 | [Otto's Irresistible Dance](../spells/level-6/ottos-irresistible-dance.md) | - | - |
 | [Planar Ally](../spells/level-6/planar-ally.md) | Reduced Duration: Until [long rest](resting.md). | Simplified into a typical summoning spell offering three options: Djinni. Deva, or Cambion. |
 | [Sunbeam](../spells/level-6/sunbeam.md) | - | - |
-| [Wall of Ice](../spells/level-6/wall-of-ice.md) | Reduced Range: 18 m (60 ft). | The frigid air left behind by a destroyed section of wall deals 10d6 [Cold](../unsorted/cold.md) damage. |
+| [Wall of Ice](../spells/level-6/wall-of-ice.md) | Reduced Range: 18 m (60 ft). | The frigid air left behind by a destroyed section of wall deals 10d6 [Cold](damage-types/cold.md) damage. |
 | [Wall of Thorns](../spells/level-6/wall-of-thorns.md) | Reduced Range: 18 m (60 ft). | In addition to taking damage, creatures which fail the Dexterity save while trying to move through the wall become [Entangled](../conditions/entangled.md). |
 | [Wind Walk](../spells/level-6/wind-walk.md) | Increased Duration: Until [long rest](resting.md). | Affects all party members within range. The effect is identical to [Gaseous Form](../spells/level-3/gaseous-form.md). |
 

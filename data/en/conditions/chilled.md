@@ -28,7 +28,7 @@ uids:
 
 **Chilled**
 
-- Affected entity is [vulnerable](../core-rules/resistances.md) to [Cold](../unsorted/cold.md) damage and [resistant](../core-rules/resistances.md) to [Fire](../unsorted/fire.md) damage.
+- Affected entity is [vulnerable](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage and [resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 - Applying [Wet](wet.md) to a chilled entity will make it [Frozen](frozen.md) for Duration: 1 turn.
 
 ## Technical details
@@ -51,7 +51,7 @@ Duration: 1 turn
 
 - Affected entity is utterly enamelled in ice and is [Incapacitated](technical/incapacitated-status-group.md). If it is dealt Bludgeoning, Thunder, or Force damage, the ice shatters, ending the condition.
 - Gains [Vulnerability](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Thunder](../core-rules/damage-types/thunder.md), and [Force](../core-rules/damage-types/force.md) damage.
-- Gains [Resistance](../core-rules/resistances.md) to [Fire](../unsorted/fire.md) damage.
+- Gains [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 - Gains immunity to [Burning](burning.md) and [Encrusted with Frost](encrusted-with-frost.md).
 
 ## Notes

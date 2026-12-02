@@ -111,7 +111,7 @@ Baldur's Gate 3
 
 ## Act One
 
-Quests that occur during [Act One](../unsorted/act-one.md), taking place in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and the [Underdark](../locations/underdark.md).
+Quests that occur during [Act One](acts/act-one.md), taking place in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and the [Underdark](../locations/underdark.md).
 
 ### Ravaged Beach
 

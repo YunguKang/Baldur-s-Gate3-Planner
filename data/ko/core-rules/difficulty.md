@@ -31,7 +31,7 @@ wiki_categories:
 - 상인에게서 사는 아이템이 20% 할인된다.
 - 모든 [숙련 보너스](proficiency.md)(아군과 적 포함)가 2 증가한다.
 - 탐험가 난이도에서는 멀티클래스가 허용되지 않는다. 난이도를 탐험가로 낮추더라도 이전에 얻은 멀티클래스 레벨은 유지된다.
-  - 이 때문에 팔방미인 [도전 과제](../unsorted/achievements.md)는 달성할 수 없다.
+  - 이 때문에 팔방미인 [도전 과제](https://bg3.wiki/wiki/Achievements)는 달성할 수 없다.
 - [강철 왕좌](https://bg3.wiki/wiki/Iron_Throne)의 제한 시간이 6턴에서 8턴으로 늘어난다.
 
 ## 균형 모드
@@ -57,7 +57,7 @@ wiki_categories:
 
 #### 보상
 
-전술가 모드로 게임을 클리어한 플레이어는 **치명타** [도전 과제](../unsorted/achievements.md)를 달성한다.
+전술가 모드로 게임을 클리어한 플레이어는 **치명타** [도전 과제](https://bg3.wiki/wiki/Achievements)를 달성한다.
 
 ## 명예 모드
 
@@ -83,7 +83,7 @@ wiki_categories:
 
 #### 보상
 
-명예 모드로 게임을 클리어한 플레이어는 게임 내 황금 [D20 스킨](https://bg3.wiki/wiki/Die_designs) "빛나는 명예"와 **적의 망치** [도전 과제](../unsorted/achievements.md)를 얻는다.
+명예 모드로 게임을 클리어한 플레이어는 게임 내 황금 [D20 스킨](https://bg3.wiki/wiki/Die_designs) "빛나는 명예"와 **적의 망치** [도전 과제](https://bg3.wiki/wiki/Achievements)를 얻는다.
 
 ## 사용자 지정 모드
 

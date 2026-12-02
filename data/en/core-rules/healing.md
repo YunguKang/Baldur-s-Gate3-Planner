@@ -21,7 +21,7 @@ Healing can never restore more hit points than a creature's hit point maximum, a
 
 Most healing effects use a [dice roll](dice-rolls.md), similar to a [damage roll](damage.md), to determine how many hit points are restored; for example [Cure Wounds](../spells/level-1/cure-wounds.md) cast as a level 1 spell 1d8 [Hit Points](hit-points.md) plus the caster's [spellcasting modifier](../spells/spells.md) as a flat bonus. More rarely, an effect may heal a fixed amount, like the [Heal](../spells/level-6/heal.md) spell.
 
-Any amount of healing removes the [Downed](../conditions/downed.md) or [Bleeding](../conditions/bleeding.md) conditions, and many sources of healing also have other beneficial effects; for example [healing potions](../items/consumables/potions.md) also remove the [Burning](../conditions/burning.md) condition when drunk, and some [healing spells](../spells/lists/list-of-healing-spells.md) also remove [diseases](../unsorted/diseased-status-group.md).
+Any amount of healing removes the [Downed](../conditions/downed.md) or [Bleeding](../conditions/bleeding.md) conditions, and many sources of healing also have other beneficial effects; for example [healing potions](../items/consumables/potions.md) also remove the [Burning](../conditions/burning.md) condition when drunk, and some [healing spells](../spells/lists/list-of-healing-spells.md) also remove [diseases](../conditions/technical/diseased-status-group.md).
 
 ## Sources of healing
 

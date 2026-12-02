@@ -38,7 +38,7 @@ wiki_categories:
 | [Protective Lights](https://bg3.wiki/wiki/Wild_Magic:_Protective_Lights) | You, and any allies within 3 m (10 ft) of you, have a +1 bonus to [Armour Class](../../core-rules/armour-class.md). |
 | [Teleport](https://bg3.wiki/wiki/Wild_Magic:_Teleport_(barbarian)) | Each turn, as a [Bonus Action](../../core-rules/resources.md), choose to Teleport to an unoccupied space you can see within 18 m (60 ft) |
 | [Vine Growth](https://bg3.wiki/wiki/Wild_Magic:_Vine_Growth) | Flowers and vines spread outward from you in a radius of 4.5 m (15 ft) creating [Difficult Terrain](../../conditions/difficult-terrain.md) for everyone other than you. |
-| [Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) | Magic infuses your weapon. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and gains the [Light](../../equipment/weapon-properties/light-weapon-property.md) and [Thrown](../../unsorted/thrown.md) properties. If thrown, it immediately reappears in your hand. |
+| [Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) | Magic infuses your weapon. It deals an additional 1d6 [Force](../../core-rules/damage-types/force.md) damage and gains the [Light](../../equipment/weapon-properties/light-weapon-property.md) and [Thrown](../../equipment/weapon-properties/thrown.md) properties. If thrown, it immediately reappears in your hand. |
 
 - **[Magic Awareness](../../features/actions/magic-awareness.md) (Bonus Action)**: Anyone within range adds a 1d4 bonus to [Saving Throws](../../core-rules/saving-throws.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 

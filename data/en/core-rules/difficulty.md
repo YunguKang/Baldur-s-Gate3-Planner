@@ -29,7 +29,7 @@ The difficulty modes are the preset Explorer, Balanced, Tactician, and Honour mo
 - Items purchased from a merchant are at a 20% discount.
 - All [proficiency bonuses](proficiency.md) (including allies' and enemies') are increased by 2.
 - Multiclassing is not allowed on Explorer difficulty. Multiclass levels previously gained will stay if the difficulty is lowered to Explorer.
-  - This makes the Jack-of-all-Trades [achievement](../unsorted/achievements.md) unobtainable.
+  - This makes the Jack-of-all-Trades [achievement](../meta/achievements.md) unobtainable.
 - The [Iron Throne](../locations/iron-throne.md)'s timer is set to 8 turns, up from 6.
 
 ## Balanced Mode
@@ -55,7 +55,7 @@ Balanced mode is the baseline mode to which all other modes are compared.
 
 #### Reward
 
-Players who beat the game in Tactician Mode earn the **Critical Hit** [achievement](../unsorted/achievements.md).
+Players who beat the game in Tactician Mode earn the **Critical Hit** [achievement](../meta/achievements.md).
 
 ## Honour mode
 
@@ -81,7 +81,7 @@ Players who beat the game in Tactician Mode earn the **Critical Hit** [achieveme
 
 #### Rewards
 
-Players who beat the game in Honour Mode receive an in-game golden [D20 skin](../meta/die-designs.md), "Shining Honour", and the **Foehammer** [achievement](../unsorted/achievements.md).
+Players who beat the game in Honour Mode receive an in-game golden [D20 skin](../meta/die-designs.md), "Shining Honour", and the **Foehammer** [achievement](../meta/achievements.md).
 
 ## Custom mode
 

@@ -27,7 +27,7 @@ uids:
 
 - Instilled with magical madness. Will attack the nearest creature, other than the spellcaster.
 
-[Charmed](../unsorted/charmed-status-group.md)
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 

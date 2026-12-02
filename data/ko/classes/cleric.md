@@ -103,32 +103,32 @@ wiki_categories:
 - **[신](https://bg3.wiki/wiki/Deities) 선택**
 
 - [바하무트](https://bg3.wiki/wiki/Deities)
-- [코렐론 라레시안](../unsorted/corellon-larethian.md)
-- [일리스트레이](../unsorted/eilistraee.md)
+- [코렐론 라레시안](https://bg3.wiki/wiki/Corellon_Larethian)
+- [일리스트레이](https://bg3.wiki/wiki/Eilistraee)
 - [갈 글리터골드](https://bg3.wiki/wiki/Deities)
 - [그럼쉬](https://bg3.wiki/wiki/Deities#Gruumsh)
-- [헬름](../unsorted/helm-deity.md)
-- [일메이터](../unsorted/ilmater.md)
+- [헬름](https://bg3.wiki/wiki/Helm_(deity))
+- [일메이터](https://bg3.wiki/wiki/Ilmater)
 - [켈렘보르](https://bg3.wiki/wiki/Deities#Kelemvor)
 - [라두게르](https://bg3.wiki/wiki/Deities#Laduguer)
-- [라센더](../unsorted/lathander.md)
-- [롤스](../unsorted/lolth.md)
+- [라센더](https://bg3.wiki/wiki/Lathander)
+- [롤스](https://bg3.wiki/wiki/Lolth)
 - [미엘리키](https://bg3.wiki/wiki/Deities#Mielikki)
 - [모라딘](https://bg3.wiki/wiki/Deities#Moradin)
-- [미스트라](../characters/mystra.md)
+- [미스트라](https://bg3.wiki/wiki/Mystra)
 - [오그마](https://bg3.wiki/wiki/Deities#Oghma)
-- [셀루네](../unsorted/selune.md)
+- [셀루네](https://bg3.wiki/wiki/Sel%C3%BBne)
 - [탈로스](https://bg3.wiki/wiki/Deities#Talos)
 - [템퍼스](https://bg3.wiki/wiki/Deities#Tempus)
 - [티아마트](https://bg3.wiki/wiki/Deities#Tiamat)
 - [티모라](https://bg3.wiki/wiki/Deities#Tymora)
-- [티르](../unsorted/tyr.md)
+- [티르](https://bg3.wiki/wiki/Tyr)
 - [블라키스](https://bg3.wiki/wiki/Vlaakith)
 - [욘달라](https://bg3.wiki/wiki/Deities#Yondalla)
 
 클레릭이 선택한 신에 따라 게임 전반에서 몇몇 고유한 대화 선택지가 열리지만, 그 밖에 게임플레이에 미치는 영향은 거의 없다. 고유 선택지가 가장 많이 생기는 신은 셀루네와 미스트라인데, 주로 각각 [섀도하트](https://bg3.wiki/wiki/Shadowheart), [게일](https://bg3.wiki/wiki/Gale)과의 상호작용 때문이다. 일부 클레릭 주문에는 선택한 신의 상징이 들어간 시각 효과가 있다.
 
-신 선택은 클레릭의 종족과 하위 종족에 따라 제한된다는 점에 유의한다. [기스양키](https://bg3.wiki/wiki/Githyanki)만 블라키스를 신으로 선택할 수 있고, [두에르가](https://bg3.wiki/wiki/Dwarf)만 라두게르를 신으로 선택할 수 있으며, [롤스의 맹신자](https://bg3.wiki/wiki/Drow#Lolth-sworn_drow) [드로우](https://bg3.wiki/wiki/Drow)는 롤스만 신으로 선택할 수 있고, [셀다린](https://bg3.wiki/wiki/Drow#Seldarine_drow) 드로우는 롤스를 신으로 선택할 수 없다. [섀도하트](https://bg3.wiki/wiki/Shadowheart)의 신은 고정되어 있어, 클레릭 클래스를 선택해도 신 선택 화면이 나타나지 않는다. 섀도하트의 신은 [샤](../unsorted/shar.md)로 정해져 있다.
+신 선택은 클레릭의 종족과 하위 종족에 따라 제한된다는 점에 유의한다. [기스양키](https://bg3.wiki/wiki/Githyanki)만 블라키스를 신으로 선택할 수 있고, [두에르가](https://bg3.wiki/wiki/Dwarf)만 라두게르를 신으로 선택할 수 있으며, [롤스의 맹신자](https://bg3.wiki/wiki/Drow#Lolth-sworn_drow) [드로우](https://bg3.wiki/wiki/Drow)는 롤스만 신으로 선택할 수 있고, [셀다린](https://bg3.wiki/wiki/Drow#Seldarine_drow) 드로우는 롤스를 신으로 선택할 수 없다. [섀도하트](https://bg3.wiki/wiki/Shadowheart)의 신은 고정되어 있어, 클레릭 클래스를 선택해도 신 선택 화면이 나타나지 않는다. 섀도하트의 신은 [샤](https://bg3.wiki/wiki/Shar)로 정해져 있다.
 
 - **주문 시전**: 1레벨 주문 슬롯 해금: 2 1레벨 주문 슬롯 2개를 얻는다. 습득한 소마법: 3 [클레릭 주문 목록](https://bg3.wiki/wiki/List_of_Cleric_spells)에서 소마법 3개를 선택한다.
 

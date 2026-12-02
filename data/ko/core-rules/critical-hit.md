@@ -15,7 +15,7 @@ wiki_categories:
 
 # 치명타 (Critical hit)
 
-> 도전 과제는 [치명타](../unsorted/achievements.md)를 참고한다.
+> 도전 과제는 [치명타](https://bg3.wiki/wiki/Achievements)를 참고한다.
 
 **치명타**는 공격자가 [명중 굴림](attacks.md)에서 [내추럴 20을 굴릴](dice-rolls.md) 때 발생한다. 치명타는 대상의 [방어력](armour-class.md)과 관계없이 자동으로 명중하며, 공격자는 피해를 정할 때 평소의 두 배만큼 주사위를 굴린다.
 

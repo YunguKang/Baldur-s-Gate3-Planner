@@ -58,4 +58,4 @@ Half-orcs are born of both human and orc ancestry and bear traits of both lineag
 ## Notes and references
 
 1. ↑ See [Adopters of Culture](https://bg3.wiki/wiki/Adopters_of_Culture).
-2. ↑ Despite being known for having no fixed home and living everywhere, no half-orcs are seen in [Act One](../unsorted/act-one.md).
+2. ↑ Despite being known for having no fixed home and living everywhere, no half-orcs are seen in [Act One](../quests/acts/act-one.md).

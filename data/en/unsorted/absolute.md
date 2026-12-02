@@ -24,7 +24,7 @@ wiki_categories:
 
 ### Act One
 
-The Absolute is first mentioned in [Act One](act-one.md). Most of the goblins in the area have converted to worshiping the Absolute, and are gathering as an army under their banner. Followers of the Absolute can be found searching the [Wilderness](https://bg3.wiki/wiki/Wilderness) for survivors of the wreck.
+The Absolute is first mentioned in [Act One](../quests/acts/act-one.md). Most of the goblins in the area have converted to worshiping the Absolute, and are gathering as an army under their banner. Followers of the Absolute can be found searching the [Wilderness](https://bg3.wiki/wiki/Wilderness) for survivors of the wreck.
 
 The Absolute seems to be tied to the mass abductions and [Illithid](../races/mind-flayer.md) activity. Those infected with a Mind Flayer Parasite are known in the cult as [True Souls](absolute.md). Other followers of the Absolute are branded with the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md).[1] Those who are infected with a Mind Flayer Parasite can exert some degree of control over people who are branded.
 
@@ -63,7 +63,7 @@ The members of the **Cult of the Absolute** are the primary antagonists of [Bald
 Leaders of the Cult of the Absolute, the Chosen of the Dead Three lead the movement from the shadows.
 
 - [Enver Gortash](../creatures/enver-gortash.md)
-- [Dark Urge](../characters/the-dark-urge-origin.md) (former)
+- [Dark Urge](../creatures/the-dark-urge-origin.md) (former)
 - [Ketheric Thorm](../creatures/ketheric-thorm.md)
 - [Orin the Red](../creatures/orin.md)
 
@@ -122,7 +122,7 @@ Rank and file members of the Absolute's army that have yet to be granted an 'aud
 - Packs of [gnolls](../races/gnoll.md)[7]
 - Hordes of [undead](../races/undead.md)[8]
 
-The majority of the Absolute's forces are being led by an officer corps primarily composed of [drow](../races/drow.md) warriors, often former [Lolth](lolth.md)-adhering veterans that have been tadpoled.[9][10] The overwhelming majority of cultists adhering to the Absolute legitimately believe that they are serving a new goddess, having fallen into the religious hoax.[11][12][13]
+The majority of the Absolute's forces are being led by an officer corps primarily composed of [drow](../races/drow.md) warriors, often former [Lolth](../creatures/lolth.md)-adhering veterans that have been tadpoled.[9][10] The overwhelming majority of cultists adhering to the Absolute legitimately believe that they are serving a new goddess, having fallen into the religious hoax.[11][12][13]
 
 ## Related items
 

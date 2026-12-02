@@ -30,7 +30,7 @@ Throw a character or item from the world or your inventory.
 
 Your [Strength](../../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](../../unsorted/thrown.md) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 ## Properties
 
@@ -43,7 +43,7 @@ The damage of weapons with the [thrown](../../unsorted/thrown.md) property is th
 The range depends on the weight of the object, see below. Range for picking up objects from the ground is AoE: 1 m (3 ft) Radius
 
 - Damage:
-  - For weapons with the [Thrown](../../unsorted/thrown.md) property, the damage and damage type are the same as the weapon's melee damage.
+  - For weapons with the [Thrown](../../equipment/weapon-properties/thrown.md) property, the damage and damage type are the same as the weapon's melee damage.
   - For other objects and creatures, damage is determined by the weight[1] of the object being thrown:
     - Light objects, under Weight: 10 kg (20 lb):<br>1 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage
     - Medium objects, Weight: 10 kg (20 lb) - 50 kg / 100 lb:<br>1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage
@@ -75,11 +75,11 @@ Duration: 1 turn
 
 ## Notes
 
-- Throw is an explicitly defined action with an exhaustive list of interactions in the game's code. Throw is its own type of action, separate from weapon attacks, even when used with [Thrown](../../unsorted/thrown.md) weapons. [Weapon actions](weapon-actions.md) are explicitly defined to work with weapon attacks, and so cannot be used with Throw. Another major consequence of this is that thrown weapons do not trigger most 'on-hit' passives, except for those mentioned below. In addition, thrown weapons do not apply any innate extra damage (e.g., the 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage from the [Shining Staver-of-Skulls](../../equipment/weapons/shining-staver-of-skulls.md)) or any damage from [coatings](../../items/consumables/coatings.md) or [dipping](dip.md).
+- Throw is an explicitly defined action with an exhaustive list of interactions in the game's code. Throw is its own type of action, separate from weapon attacks, even when used with [Thrown](../../equipment/weapon-properties/thrown.md) weapons. [Weapon actions](weapon-actions.md) are explicitly defined to work with weapon attacks, and so cannot be used with Throw. Another major consequence of this is that thrown weapons do not trigger most 'on-hit' passives, except for those mentioned below. In addition, thrown weapons do not apply any innate extra damage (e.g., the 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage from the [Shining Staver-of-Skulls](../../equipment/weapons/shining-staver-of-skulls.md)) or any damage from [coatings](../../items/consumables/coatings.md) or [dipping](dip.md).
   - The following interactions are explicitly coded to work with Throw:
     - [Slinging Shoes](../../equipment/footwear/slinging-shoes.md) deal an additional 2d4 [Psychic](../../core-rules/damage-types/psychic.md) damage when thrown, even on a miss.
     - [Nyrulna](../../equipment/weapons/nyrulna.md) deals 3d4 [Thunder](../../core-rules/damage-types/thunder.md) damage in a 6 m (20 ft) blast when thrown, even on a miss.
-    - [Lightning Jabber](../../equipment/weapons/lightning-jabber.md) deals an additional 1d4 [Lightning](../../unsorted/lightning.md) damage when thrown, even on a miss.
+    - [Lightning Jabber](../../equipment/weapons/lightning-jabber.md) deals an additional 1d4 [Lightning](../../core-rules/damage-types/lightning.md) damage when thrown, even on a miss.
     - [Boo](https://bg3.wiki/wiki/Boo) can [Blind](../../conditions/blinded.md) a target that fails a [DC](../../core-rules/dice-rolls.md) 15 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) when thrown, though the duration lasts for less than one full combat round, ending at the start of the Blinded target's [turn](../../core-rules/turn-based-mode.md).
     - A [dwarf](../../races/dwarf.md) throwing the [Dwarven Thrower](../../equipment/weapons/dwarven-thrower.md) deals an additional 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage to targets of Medium [size](../../core-rules/creature-size.md) or smaller. For targets larger than Medium, this damage increases to 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
     - Creatures marked with [Hunter's Mark](../../spells/level-1/hunters-mark.md) take an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage when hit by a thrown weapon from the spell's caster.
@@ -92,7 +92,7 @@ Duration: 1 turn
 - Throw triggers [Extra Attack](../passive/extra-attack.md) and can be used without an [Action](../../core-rules/resources.md) after triggering Extra Attack.
 - [Berserker](../../classes/subclasses/berserker.md) Barbarians have the improved throwing ability [Enraged Throw](enraged-throw.md).
 - The [Tavern Brawler](../passive/tavern-brawler.md) feat significantly improves throwing damage.
-- Throw can trigger a [Sneak Attack](sneak-attack-reaction.md) reaction when using weapons with the [Finesse](../../unsorted/finesse.md) property. The damage type is that of the ranged weapon equipped in the main hand (usually [Piercing](../../core-rules/damage-types/piercing.md)). It does not trigger if no ranged weapon is equipped.
+- Throw can trigger a [Sneak Attack](sneak-attack-reaction.md) reaction when using weapons with the [Finesse](../../equipment/weapon-properties/finesse.md) property. The damage type is that of the ranged weapon equipped in the main hand (usually [Piercing](../../core-rules/damage-types/piercing.md)). It does not trigger if no ranged weapon is equipped.
 - Thrown objects and creatures take [falling damage](../../core-rules/falling-damage.md) (and can inflict crushing damage) if thrown from a sufficient height.
 - [Bound Weapons](../../conditions/bound-weapon.md) return to their wielder when thrown, but do *not* receive the Thrown property if they do not already have it.
 - Throwing a [homing weapon](../../equipment/sets/homing-weapons.md) or Bound Weapon from a character's inventory causes them to equip it to their main hand without expending an action.

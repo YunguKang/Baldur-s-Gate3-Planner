@@ -25,7 +25,7 @@ wiki_categories:
 
 > 이 문단은 [주사위 굴림 § 피해 굴림](dice-rolls.md)에서 발췌한 것이다.[편집]
 
-[무기](https://bg3.wiki/wiki/Weapons), [주문](https://bg3.wiki/wiki/Spells), 클래스 [행동](resources.md), [상태](conditions.md)가 주는 기본 피해는 보통 피해 굴림으로 정해진다. 피해 굴림에는 항상 연관된 [피해 유형](damage.md)이 있으며 주사위 표기로 나타낸다(예: 1d4 [관통](damage-types/piercing.md) 또는 2d6 [화염](../unsorted/fire.md)).
+[무기](https://bg3.wiki/wiki/Weapons), [주문](https://bg3.wiki/wiki/Spells), 클래스 [행동](resources.md), [상태](conditions.md)가 주는 기본 피해는 보통 피해 굴림으로 정해진다. 피해 굴림에는 항상 연관된 [피해 유형](damage.md)이 있으며 주사위 표기로 나타낸다(예: 1d4 [관통](damage-types/piercing.md) 또는 2d6 [화염](damage-types/fire.md)).
 
 ### 피해 수정치
 
@@ -40,7 +40,7 @@ wiki_categories:
 
 #### 예시
 
-[단검](https://bg3.wiki/wiki/Daggers)으로 공격에 성공하면 기본 1d4 [관통](damage-types/piercing.md) 피해를 준다. 이는 사면체 주사위 하나를 굴려 피해를 정한다는 뜻이며, 합계 1에서 4의 관통 피해가 된다. 대부분의 무기는 피해 주사위를 하나 쓰지만 두 개를 쓰는 무기도 있다. [대검](https://bg3.wiki/wiki/Greatswords)으로 공격에 성공하면 2d6 [참격](damage-types/slashing.md) 피해를 주며, 육면체 주사위 두 개를 굴려 합계 2에서 12의 참격 피해가 된다. 피해를 주는 주문은 대개 더 많은 주사위를 굴린다. 예를 들어 [화염구](https://bg3.wiki/wiki/Fireball)에 휘말린 크리처는 8d6 [화염](../unsorted/fire.md) 피해를 받지만, [내성 굴림](saving-throws.md)에 성공하면 절반으로 줄일 수 있다.
+[단검](https://bg3.wiki/wiki/Daggers)으로 공격에 성공하면 기본 1d4 [관통](damage-types/piercing.md) 피해를 준다. 이는 사면체 주사위 하나를 굴려 피해를 정한다는 뜻이며, 합계 1에서 4의 관통 피해가 된다. 대부분의 무기는 피해 주사위를 하나 쓰지만 두 개를 쓰는 무기도 있다. [대검](https://bg3.wiki/wiki/Greatswords)으로 공격에 성공하면 2d6 [참격](damage-types/slashing.md) 피해를 주며, 육면체 주사위 두 개를 굴려 합계 2에서 12의 참격 피해가 된다. 피해를 주는 주문은 대개 더 많은 주사위를 굴린다. 예를 들어 [화염구](https://bg3.wiki/wiki/Fireball)에 휘말린 크리처는 8d6 [화염](damage-types/fire.md) 피해를 받지만, [내성 굴림](saving-throws.md)에 성공하면 절반으로 줄일 수 있다.
 
 ### 공격
 
@@ -54,7 +54,7 @@ wiki_categories:
 
 - 비무장 공격, 근접 무기 공격, 투척 무기 공격은 대체로 공격하는 크리처의 [근력](abilities/strength.md) 수정치를 더한다.
 - 원거리 무기로 하는 공격은 크리처의 [민첩](abilities/dexterity.md) 수정치를 더한다.
-- [교묘함](../unsorted/finesse.md) 속성이 있는 무기의 공격, 또는 [무술: 날렵한 공격](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)을 가진 크리처의 [몽크](https://bg3.wiki/wiki/Monk) 무기 공격과 비무장 공격은 공격자의 근력 수정치와 민첩 수정치 중 높은 쪽을 더한다.
+- [교묘함](https://bg3.wiki/wiki/Finesse) 속성이 있는 무기의 공격, 또는 [무술: 날렵한 공격](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)을 가진 크리처의 [몽크](https://bg3.wiki/wiki/Monk) 무기 공격과 비무장 공격은 공격자의 근력 수정치와 민첩 수정치 중 높은 쪽을 더한다.
 - 주문 공격은 시전자의 [주문 시전 능력치 수정치](https://bg3.wiki/wiki/Spells)를 더하며, 이는 대체로 [클래스](https://bg3.wiki/wiki/Classes)에 따라 정해진다.
 
 주문 공격, 비무장 공격, 공격자가 숙련된 무기로 하는 공격은 [숙련](proficiency.md) 보너스도 더한다. 특정 공격은 추가 수정치도 더한다:
@@ -95,7 +95,7 @@ wiki_categories:
 
 이 위키는 피해 유형이 사용 중인 무기의 *주* 피해 유형에 따라 정해질 때 **무기 피해**라는 용어를 쓰기도 한다. 근접이든 원거리든 거의 모든 무기는 물리 피해 유형 중 하나를 주지만, [네어 미서](https://bg3.wiki/wiki/Ne'er_Misser) 같은 예외도 있다. 예를 들어 적에게 [사냥꾼의 표식](https://bg3.wiki/wiki/Hunter's_Mark)을 시전한 뒤 대부분의 장검으로 공격하면 추가 참격 피해를 주고, 대부분의 핸드 크로스보우로 공격하면 추가 관통 피해를 준다. 그러나 네어 미서는 주 피해 유형이 역장이므로 네어 미서로 공격하면 추가 역장 피해를 준다. 또 다른 예는 [화염 검](https://bg3.wiki/wiki/Flame_Blade_(weapon))이나 [그림자 검](https://bg3.wiki/wiki/Shadow_Blade_(weapon))으로 [암습](https://bg3.wiki/wiki/Sneak_Attack_(Melee))을 쓰는 경우로, 이때 암습은 각각 화염 피해나 정신 피해를 준다.
 
-피해의 출처에 크기가 다른 주사위나 서로 다른 피해 유형이 섞여 있으면, 사이에 더하기 기호를 두고 따로 적는다(예: 1d8 [관통](damage-types/piercing.md) + 1d4 [화염](../unsorted/fire.md)). 각 피해 유형은 따로 적용된다. 자세한 내용은 [피해 메커니즘](damage-mechanics.md)을 참고한다.
+피해의 출처에 크기가 다른 주사위나 서로 다른 피해 유형이 섞여 있으면, 사이에 더하기 기호를 두고 따로 적는다(예: 1d8 [관통](damage-types/piercing.md) + 1d4 [화염](damage-types/fire.md)). 각 피해 유형은 따로 적용된다. 자세한 내용은 [피해 메커니즘](damage-mechanics.md)을 참고한다.
 
 ### 저항, 취약, 면역
 

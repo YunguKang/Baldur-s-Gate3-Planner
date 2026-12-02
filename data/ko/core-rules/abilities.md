@@ -152,7 +152,7 @@ wiki_categories:
 
 - 파이터와 로그를 제외한 각 클래스에는 주문 시전 능력치가 있으며, 이는 클래스 특성(주문서에서 해당 클래스 탭 아래에 나오는 특성)과 주문 시전 능력치 수정치를 요구하는 주문에 쓰인다. 일부 비클래스 특성도 이 주문 시전 능력치를 사용하는데, 아이템([두루마리](https://bg3.wiki/wiki/Scrolls) 포함)으로 시전하는 주문, 재시전 가능한 주문의 무료 재시전(출처와 무관), [일리시드 능력](https://bg3.wiki/wiki/Illithid_powers) 등이 그렇다. 멀티클래스 캐릭터는 비클래스 특성에 가장 새로운 클래스(가장 최근에 레벨 1에 도달한 클래스)의 주문 시전 능력치를 사용한다. 일부 클래스 특성은 버그로 인해 가장 새로운 클래스의 주문 시전 능력치를 잘못 사용하며, 이는 해당 특성의 문서에 적혀 있다.
 
-- 파이터와 로그는 주문 시전 능력치가 제대로 정의되어 있지 않아 시전자의 기본 주문 시전 능력치를 사용한다. 기본 주문 시전 능력치는 사용자 지정 캐릭터와 오리진 캐릭터 [아스타리온](https://bg3.wiki/wiki/Astarion), [어둠의 충동](../characters/the-dark-urge-origin.md), [게일](https://bg3.wiki/wiki/Gale), [카를라크](https://bg3.wiki/wiki/Karlach), [레이젤](https://bg3.wiki/wiki/Lae'zel)의 경우 지능이고, [할신](https://bg3.wiki/wiki/Halsin), [자헤이라](https://bg3.wiki/wiki/Jaheira), [민스크](https://bg3.wiki/wiki/Minsc), [민타라](https://bg3.wiki/wiki/Minthara), [섀도하트](https://bg3.wiki/wiki/Shadowheart)는 지혜를 사용하며, 마지막으로 [윌](https://bg3.wiki/wiki/Wyll)은 매력을 사용한다. 단일 클래스 캐릭터라면 예상대로 작동하지만, 멀티클래스이고 가장 최근에 고른 클래스가 파이터나 로그라면 그다음으로 최근인 클래스의 주문 시전 능력치가 대신 쓰인다.
+- 파이터와 로그는 주문 시전 능력치가 제대로 정의되어 있지 않아 시전자의 기본 주문 시전 능력치를 사용한다. 기본 주문 시전 능력치는 사용자 지정 캐릭터와 오리진 캐릭터 [아스타리온](https://bg3.wiki/wiki/Astarion), [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), [게일](https://bg3.wiki/wiki/Gale), [카를라크](https://bg3.wiki/wiki/Karlach), [레이젤](https://bg3.wiki/wiki/Lae'zel)의 경우 지능이고, [할신](https://bg3.wiki/wiki/Halsin), [자헤이라](https://bg3.wiki/wiki/Jaheira), [민스크](https://bg3.wiki/wiki/Minsc), [민타라](https://bg3.wiki/wiki/Minthara), [섀도하트](https://bg3.wiki/wiki/Shadowheart)는 지혜를 사용하며, 마지막으로 [윌](https://bg3.wiki/wiki/Wyll)은 매력을 사용한다. 단일 클래스 캐릭터라면 예상대로 작동하지만, 멀티클래스이고 가장 최근에 고른 클래스가 파이터나 로그라면 그다음으로 최근인 클래스의 주문 시전 능력치가 대신 쓰인다.
 
 - 다만 비전 괴도와 비술 기사 하위 클래스는 지능을 주문 시전 능력치로 제대로 정의*하고 있으므로*, 두 하위 클래스 모두 멀티클래스 캐릭터에서 예상대로 작동한다. 이 하위 클래스들의 주문 시전 능력치는 레벨 3 이후에야 정의되지만, 가장 새로운 클래스는 여전히 가장 최근에 레벨 1에 도달한 클래스다.
 
@@ -228,7 +228,7 @@ wiki_categories:
 
 민첩은 크리처의 날렵함과 반사 신경을 나타내며, [몽크](https://bg3.wiki/wiki/Monk), [레인저](https://bg3.wiki/wiki/Ranger), [로그](https://bg3.wiki/wiki/Rogue)에게 게임이 추천하는 주 능력치다.
 
-- **명중 및 피해 굴림**: 크리처는 원거리 무기의 명중 및 피해 굴림 결과에 민첩 수정치를 더하며, 민첩 수치가 근력 수치보다 높으면 [교묘함](../unsorted/finesse.md) 속성이 있는 근접 무기에도 더한다.
+- **명중 및 피해 굴림**: 크리처는 원거리 무기의 명중 및 피해 굴림 결과에 민첩 수정치를 더하며, 민첩 수치가 근력 수치보다 높으면 [교묘함](https://bg3.wiki/wiki/Finesse) 속성이 있는 근접 무기에도 더한다.
 - **방어력**: 크리처는 [방어력](armour-class.md) (AC)에도 민첩 수정치를 더해 공격에 맞기 더 어려워진다. 이 보너스는 평갑 [갑옷](https://bg3.wiki/wiki/Armour)을 입으면 최대 *+2*까지만 적용되고([특이한 재질](https://bg3.wiki/wiki/Exotic_Material) 특성이 있는 방어구는 제외), 중갑을 입으면 무시된다.
 - **우선권**: 크리처는 전투 중 [턴 순서](turn-based-mode.md)를 정하는 [우선권](initiative.md)을 굴릴 때 민첩 수정치를 더한다.
 
@@ -416,7 +416,7 @@ wiki_categories:
 
 1. ↑ 능력치 수정치는 해당 능력치 수치가 더 올라가더라도 *+10*을 넘을 수 없다.
 2. ↑ 커뮤니티에서는 이 굴림을 흔히 "기술 판정"이라고 부르지만, 게임 내에서는 그렇게 부르지 않는다.
-3. ↑ [어둠의 충동](../characters/the-dark-urge-origin.md)에 저항하는 일부 판정처럼, 특정 스토리 이벤트에서는 이런 방식으로 보너스를 추가할 수 없다.
+3. ↑ [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))에 저항하는 일부 판정처럼, 특정 스토리 이벤트에서는 이런 방식으로 보너스를 추가할 수 없다.
 4. ↑ 시전 클래스의 주 능력치는 항상 주문 시전 능력치와 일치한다. 단, 레인저와 하위 클래스의 클래스 특성으로 주문 시전을 얻는 클래스는 예외다.
 5. ↑ 종족 주문은 따로 지정된 능력치를 사용할 수 있다. 예를 들어 [엘프](https://bg3.wiki/wiki/Elf)와 [하프엘프](https://bg3.wiki/wiki/Half-elf) 종족이 캐릭터 생성 때 부여하는 [소마법](https://bg3.wiki/wiki/List_of_cantrips)은 캐릭터의 클래스와 관계없이 항상 지능을 사용한다.
 6. ↑ 6.0 6.1 [상실의 거울](https://bg3.wiki/wiki/Mirror_of_Loss)은 능력치 수치를 영구적으로 올릴 수도, 일시적으로 낮출 수도 있다.

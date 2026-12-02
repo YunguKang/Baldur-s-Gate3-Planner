@@ -746,7 +746,7 @@ Dialogue:
 
 **Result:**
 
-- Unable to sleep, Gale sits up on his bedroll and reflects on Elminster's visit. He thinks about his fallen status, his connection to the goddess [Mystra](../characters/mystra.md), and the dangerous Netherese magic inside him.
+- Unable to sleep, Gale sits up on his bedroll and reflects on Elminster's visit. He thinks about his fallen status, his connection to the goddess [Mystra](../creatures/mystra.md), and the dangerous Netherese magic inside him.
 
 ## Technical details
 
@@ -947,7 +947,7 @@ Dialogue:
 
 **Result:**
 
-- Shadowheart will speak up at camp noticing she is not affected by the [Shadow Curse](../lore/shadow-curse.md). She thinks [Shar](../unsorted/shar.md) is protecting her and that she must be blessed.
+- Shadowheart will speak up at camp noticing she is not affected by the [Shadow Curse](../lore/shadow-curse.md). She thinks [Shar](../creatures/shar.md) is protecting her and that she must be blessed.
 
 ## Technical details
 
@@ -1170,7 +1170,7 @@ Dialogue:
 
 > See also: [The Urge](../quests/the-urge.md)
 
-**Ordered to kill Isobel** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Ordered to kill Isobel** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 
@@ -1220,7 +1220,7 @@ Dialogue:
 
 > See also: [The Urge](../quests/the-urge.md)
 
-**Granted the Slayer form** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Granted the Slayer form** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 
@@ -1268,7 +1268,7 @@ Dialogue:
 
 > See also: [The Urge](../quests/the-urge.md)
 
-**Perils of resisting Bhaal** is a **origin** camp night featuring [The Dark Urge](../characters/the-dark-urge-origin.md).
+**Perils of resisting Bhaal** is a **origin** camp night featuring [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 ## Details
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 **Knowledge Domain** is one of the [Subclasses](../cleric.md) of [Cleric](../cleric.md). These Clerics are more specialized in arcane magic.
 
-Player selectable [Deities](../../lore/deities.md) associated with this domain: [Moradin](../../lore/deities.md), [Mystra](../../characters/mystra.md), [Oghma](../../lore/deities.md), and [Selûne](../../unsorted/selune.md).
+Player selectable [Deities](../../lore/deities.md) associated with this domain: [Moradin](../../lore/deities.md), [Mystra](../../creatures/mystra.md), [Oghma](../../lore/deities.md), and [Selûne](../../creatures/selune.md).
 
 > “ Adaptable and adroit in all manner of languages and skills, your mind is an intellectual cup brimming with exquisite knowing. „
 

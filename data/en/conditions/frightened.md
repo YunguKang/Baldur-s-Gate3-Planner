@@ -29,7 +29,7 @@ uids:
 
 - Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-[Frightened](../unsorted/frightened-status-group.md)
+[Frightened](technical/frightened-status-group.md)
 
 ## Technical details
 

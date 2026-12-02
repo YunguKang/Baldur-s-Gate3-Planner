@@ -83,7 +83,7 @@ DRUNK
 | Condition | Effects |
 |---|---|
 | Drunk | • Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md). |
-| [Firewine Belly](https://bg3.wiki/wiki/Firewine_Belly) | • Drunk on Firewine. Has [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md)<br>• If the drunk entity is killed with [Fire](../unsorted/fire.md), a [Firewine Explosion](https://bg3.wiki/wiki/Firewine_Explosion) occurs. |
+| [Firewine Belly](https://bg3.wiki/wiki/Firewine_Belly) | • Drunk on Firewine. Has [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md)<br>• If the drunk entity is killed with [Fire](../core-rules/damage-types/fire.md), a [Firewine Explosion](https://bg3.wiki/wiki/Firewine_Explosion) occurs. |
 | [Hungover](https://bg3.wiki/wiki/Hungover) | • You have [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md).<br>• You tell yourself 'I'm never drinking again'. You're a liar. |
 | [Ingested Karabasan's Gift](https://bg3.wiki/wiki/Ingested_Karabasan's_Gift) | • After 1 turn the affected entity will become [Paralysed](paralysed.md) |
 

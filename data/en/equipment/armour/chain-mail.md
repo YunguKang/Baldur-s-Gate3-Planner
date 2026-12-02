@@ -43,4 +43,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) in [Act One](../../unsorted/act-one.md)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) in [Act One](../../quests/acts/act-one.md)

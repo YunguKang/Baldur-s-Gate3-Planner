@@ -15,7 +15,7 @@ wiki_categories:
 
 **Life Domain** is one of the [Subclasses](../cleric.md) of [Cleric](../cleric.md). These Clerics are more specialized in preserving life, and their healing spells are more potent.
 
-Player-selectable [deities](../../lore/deities.md) associated with this domain include [Bahamut](../../lore/deities.md), [Corellon Larethian](../../unsorted/corellon-larethian.md), [Eilistraee](../../unsorted/eilistraee.md), [Helm](../../unsorted/helm-deity.md), [Ilmater](../../unsorted/ilmater.md), [Lathander](../../unsorted/lathander.md), [Selûne](../../unsorted/selune.md), and [Yondalla](../../lore/deities.md).
+Player-selectable [deities](../../lore/deities.md) associated with this domain include [Bahamut](../../lore/deities.md), [Corellon Larethian](../../creatures/corellon-larethian.md), [Eilistraee](../../creatures/eilistraee.md), [Helm](../../creatures/helm-deity.md), [Ilmater](../../creatures/ilmater.md), [Lathander](../../creatures/lathander.md), [Selûne](../../creatures/selune.md), and [Yondalla](../../lore/deities.md).
 
 > “ Tasked with the holy edict of preserving the body, mind, and soul, your god grants you a plethora of healing magics. „
 

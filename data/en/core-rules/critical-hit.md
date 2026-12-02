@@ -13,7 +13,7 @@ wiki_categories:
 
 # Critical hit
 
-> For the achievement, see [Critical Hit](../unsorted/achievements.md).
+> For the achievement, see [Critical Hit](../meta/achievements.md).
 
 **Critical hits** occur when an attacker [rolls a natural 20](dice-rolls.md) on their [attack roll](attacks.md). Critical hits automatically land regardless of the target's [armour class](armour-class.md), and the attacker also rolls twice the normal number of dice to determine damage dealt.
 

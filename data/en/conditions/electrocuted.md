@@ -25,7 +25,7 @@ uids:
 
 **Electrocuted**
 
-- Takes 1d4 [Lightning](../unsorted/lightning.md) damage at the start of each turn.
+- Takes 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage at the start of each turn.
 
 ## Technical details
 
@@ -58,5 +58,5 @@ SHOCKED
 
 | Condition | Effects |
 |---|---|
-| Electrocuted | • Takes 1d4 [Lightning](../unsorted/lightning.md) damage at the start of each turn. |
+| Electrocuted | • Takes 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage at the start of each turn. |
 | [Shocked](shocked.md) | • Cannot take [Reactions](../core-rules/resources.md) and has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Dexterity](../core-rules/abilities/dexterity.md). |

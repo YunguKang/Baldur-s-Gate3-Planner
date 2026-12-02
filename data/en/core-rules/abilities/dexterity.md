@@ -14,7 +14,7 @@ wiki_categories:
 
 # Dexterity
 
-**Dexterity** is an [ability score](../abilities.md) and a key ability of [Rogues](../../classes/rogue.md), [Rangers](../../classes/ranger.md), [Monks](../../classes/monk.md), and other wielders of [finesse](../../unsorted/finesse.md) weapons.
+**Dexterity** is an [ability score](../abilities.md) and a key ability of [Rogues](../../classes/rogue.md), [Rangers](../../classes/ranger.md), [Monks](../../classes/monk.md), and other wielders of [finesse](../../equipment/weapon-properties/finesse.md) weapons.
 
 Dexterity affects your [Acrobatics](../skills/acrobatics.md), [Sleight of Hand](../skills/sleight-of-hand.md), and [Stealth](../skills/stealth.md) skills, as well as your [attack rolls](../attacks.md) for ranged weapons and finesse weapons. It also affects your [Initiative](../initiative.md) and [Armour Class](../armour-class.md).
 

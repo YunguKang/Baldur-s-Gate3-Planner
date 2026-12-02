@@ -42,7 +42,7 @@ The [Abjuration School](../classes/subclasses/abjuration-school.md) is a [Wizard
 |---|---|---|---|---|---|---|---|
 | [Blade Ward](../spells/level-0/blade-ward.md) | C |  | Action | 2 turns | Self | - | - |
 | [Resistance (Cantrip)](https://bg3.wiki/wiki/Resistance_(Cantrip)) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
-| [Armour of Agathys](../spells/level-1/armour-of-agathys.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | 5 [Cold](../unsorted/cold.md) |
+| [Armour of Agathys](../spells/level-1/armour-of-agathys.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | Self | - | 5 [Cold](../core-rules/damage-types/cold.md) |
 | [Mage Armour](../spells/level-1/mage-armour.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) | 1 |  | Action + Level 1 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Sanctuary](../spells/level-1/sanctuary.md) | 1 |  | Bonus Action + Level 1 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
@@ -57,10 +57,10 @@ The [Abjuration School](../classes/subclasses/abjuration-school.md) is a [Wizard
 | [Beacon of Hope](../spells/level-3/beacon-of-hope.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | - |
 | [Counterspell](../spells/level-3/counterspell.md) | 3 |  | Reaction + Level 3 Spell Slot | - | - | - | - |
 | [Glyph of Warding: Acid](https://bg3.wiki/wiki/Glyph_of_Warding:_Acid) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Acid](../core-rules/damage-types/acid.md) |
-| [Glyph of Warding: Cold](https://bg3.wiki/wiki/Glyph_of_Warding:_Cold) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Cold](../unsorted/cold.md) |
+| [Glyph of Warding: Cold](https://bg3.wiki/wiki/Glyph_of_Warding:_Cold) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Cold](../core-rules/damage-types/cold.md) |
 | [Glyph of Warding: Detonation](https://bg3.wiki/wiki/Glyph_of_Warding:_Detonation) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
-| [Glyph of Warding: Fire](https://bg3.wiki/wiki/Glyph_of_Warding:_Fire) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Fire](../unsorted/fire.md) |
-| [Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Lightning](../unsorted/lightning.md) |
+| [Glyph of Warding: Fire](https://bg3.wiki/wiki/Glyph_of_Warding:_Fire) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Fire](../core-rules/damage-types/fire.md) |
+| [Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Lightning](../core-rules/damage-types/lightning.md) |
 | [Glyph of Warding: Sleep](https://bg3.wiki/wiki/Glyph_of_Warding:_Sleep) | 3 |  | Action + Level 3 Spell Slot | 2 turns | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | - |
 | [Glyph of Warding: Thunder](https://bg3.wiki/wiki/Glyph_of_Warding:_Thunder) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 4 m (13 ft) Radius | [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) | 5d8 [Thunder](../core-rules/damage-types/thunder.md) |
 | [Protection from Energy: Acid](https://bg3.wiki/wiki/Protection_from_Energy:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |

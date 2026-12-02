@@ -35,12 +35,12 @@ properties:
 
 ## Description
 
-Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../../unsorted/fire.md) damage.
+Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
 - **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
-- **Damage: 8~48**: 8d6 [Fire](../../unsorted/fire.md)
+- **Damage: 8~48**: 8d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
   - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
@@ -48,7 +48,7 @@ Shoot a bright flame from your fingers that explodes upon contact, torching ever
 
 ## At higher levels
 
-When the spell is cast using a 4th level slot or higher, damage increases by 1d6 [Fire](../../unsorted/fire.md) for each spell slot level above 3rd.
+When the spell is cast using a 4th level slot or higher, damage increases by 1d6 [Fire](../../core-rules/damage-types/fire.md) for each spell slot level above 3rd.
 
 ## Technical details
 

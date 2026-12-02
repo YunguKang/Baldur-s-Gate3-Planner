@@ -70,7 +70,7 @@ There are 12 [hirelings](../core-rules/hirelings.md) available to recruit after 
 - [Halsin](../creatures/halsin.md) is held prisoner in the Goblin Camp. He joins the party if he is freed and the party did not attack the Grove. He can become a full companion during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse).
 - [Jaheira](../creatures/jaheira.md) is the [Last Light Inn](../locations/last-light-inn.md). She becomes available as a possible companion during the assault on [Moonrise Towers](../locations/moonrise-towers.md), so long as she is alive and not hostile.
 - [Minsc](../creatures/minsc.md) can first be encountered in the [Counting House](../locations/the-counting-house.md). He becomes available as a companion if Jaheira is alive and he survives the battle in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
-- [Minthara](../creatures/minthara.md) is one of the three leaders of the Goblin Camp in [Act One](../unsorted/act-one.md). Minthara can be recruited by siding with her and raiding the Emerald Grove or by fighting against her and [knocking her out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks). After the other goblin leaders are killed, she journeys to Moonrise Towers and faces judgment, where she is then able to be rescued and recruited.
+- [Minthara](../creatures/minthara.md) is one of the three leaders of the Goblin Camp in [Act One](../quests/acts/act-one.md). Minthara can be recruited by siding with her and raiding the Emerald Grove or by fighting against her and [knocking her out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks). After the other goblin leaders are killed, she journeys to Moonrise Towers and faces judgment, where she is then able to be rescued and recruited.
 
 ### Temporary companions
 
@@ -90,7 +90,7 @@ Once they join the party, companions remain by the player character's side in mo
 
 - Universal:
   - A companion is sacrificed to [BOOOAL](../creatures/boooal.md)
-  - As the [Dark Urge](the-dark-urge-origin.md), after [Isobel](../creatures/isobel.md) is spared, the player character is instructed to [kill their closest companion](the-dark-urge-origin.md); if they are not woken up (or are allowed to go back to sleep), the Urge murders their targeted companion in their sleep off screen
+  - As the [Dark Urge](../creatures/the-dark-urge-origin.md), after [Isobel](../creatures/isobel.md) is spared, the player character is instructed to [kill their closest companion](../creatures/the-dark-urge-origin.md); if they are not woken up (or are allowed to go back to sleep), the Urge murders their targeted companion in their sleep off screen
     - If a companion is killed here, all other companions turn hostile unless talked down with a DC 30 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)
   - As [origin](../character-creation/origins.md) [Astarion](../creatures/astarion.md), a cutscene plays during a long rest if the party does not know he is a vampire. He then has the option to drink a companion's blood. If he does so and either chooses to continue or fails the saving throw to stop, that companion dies permanently.
   - If a companion trapped in a [Profane Womb](https://bg3.wiki/wiki/Profane_Womb) in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) is turned into a [Zombie](../races/zombie.md) by Balthazar's ritual, they cannot be resurrected after leaving the Colony
@@ -103,18 +103,18 @@ Once they join the party, companions remain by the player character's side in mo
   - Failing to stop [Cazador](../creatures/cazador-szarr.md) from becoming a Vampire Ascendant
   - Interrupting Astarion while he performs the Rite of Profane Ascension
 - [Gale](https://bg3.wiki/wiki/Gale):
-  - As the [Dark Urge](the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive and approval with Gale is not at least 20 (Medium)
+  - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive and approval with Gale is not at least 20 (Medium)
 - [Halsin](../creatures/halsin.md):
   - *No special mechanisms*
 - [Jaheira](../creatures/jaheira.md):
   - Attacking any of her children while she is in the active party
   - Telling her to leave after defeating [Ketheric Thorm](../creatures/ketheric-thorm.md) and then entering the [Lower City](../locations/lower-city.md) without interacting with her again
   - Sacrificing her to [Sarevok's](../creatures/sarevok-anchev.md) [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal)
-  - As the [Dark Urge](the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen[17]
+  - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen[17]
 - [Karlach](../creatures/karlach.md):
   - Allowing [Wyll](../creatures/wyll.md) to kill her when he confronts her at camp, or attacking her under the false impression that she is an agent of [Zariel](../creatures/zariel.md)
   - Siding with [Anders](../creatures/anders.md) against her
-  - As the [Dark Urge](the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive and approval with Karlach is not at least 40 (High)
+  - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive and approval with Karlach is not at least 40 (High)
   - Leaving her behind in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison) after she attempts to interrupt [Gortash's](../creatures/enver-gortash.md) ceremony[18]
 - [Lae'zel](../creatures/laezel.md):
   - During the cutscene before meeting the [Dream Guardian](../creatures/dream-guardian.md) for the first time, there are several ways to permanently kill Lae'zel: passing a Deception check to trick Lae'zel into killing herself first, attacking her, or having the player character kill her when she reveals her intent to mercy kill the rest of their companions
@@ -131,7 +131,7 @@ Once they join the party, companions remain by the player character's side in mo
 - [Minsc](../creatures/minsc.md):
   - Attacking any of Jaheira's children with him present
   - Sacrificing him and / or Jaheira to [Sarevok's](../creatures/sarevok-anchev.md) Murder Tribunal
-  - As the [Dark Urge](the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen
+  - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen
 - [Minthara](../creatures/minthara.md):
   - *No special mechanisms*
 - [Shadowheart](../creatures/shadowheart.md):
@@ -142,7 +142,7 @@ Once they join the party, companions remain by the player character's side in mo
 - [Wyll](../creatures/wyll.md):
   - Choosing to defend [Karlach](../creatures/karlach.md) from him when he confronts her
   - Making [Ulder Ravengard](../creatures/ulder-ravengard.md) hostile in any way once he is in camp
-  - As the [Dark Urge](the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive
+  - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive
   - Choosing to raid the Emerald Grove[20]
 
 ### Departure
@@ -170,7 +170,7 @@ Once they join the party, companions remain by the player character's side in mo
   - Causing Minsc to leave the party
   - Attacking any of her children without her in the active party
   - Killing [Minsc](../creatures/minsc.md) upon encountering him in the sewers rather than knocking him out *or* refusing to recruit him after he is freed
-  - If the [Dark Urge](the-dark-urge-origin.md) has obtained the [Slayer](../creatures/slayer.md) form prior to confronting [Orin](../creatures/orin.md) at the [Temple of Bhaal](../locations/bhaal-temple.md), Jaheira and Minsc can appear in a cutscene during the first long rest in [Act Three](../quests/acts/act-three.md). Succeeding on an Intimidation check causes them to leave
+  - If the [Dark Urge](../creatures/the-dark-urge-origin.md) has obtained the [Slayer](../creatures/slayer.md) form prior to confronting [Orin](../creatures/orin.md) at the [Temple of Bhaal](../locations/bhaal-temple.md), Jaheira and Minsc can appear in a cutscene during the first long rest in [Act Three](../quests/acts/act-three.md). Succeeding on an Intimidation check causes them to leave
   - Sacrificing Minsc to [Sarevok's](../creatures/sarevok-anchev.md) Murder Tribunal without her in the party
 - [Karlach](../creatures/karlach.md):
   - Heading to [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without resolving [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
@@ -180,7 +180,7 @@ Once they join the party, companions remain by the player character's side in mo
   - Leaving her on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) when the party enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
 - [Minsc](../creatures/minsc.md):
   - Causing Jaheira to leave the party
-  - If the [Dark Urge](the-dark-urge-origin.md) has obtained the [Slayer](../creatures/slayer.md) form, Jaheira and Minsc can appear in a cutscene during the first long rest in [Act Three](../quests/acts/act-three.md). Succeeding on an Intimidation check causes them to leave
+  - If the [Dark Urge](../creatures/the-dark-urge-origin.md) has obtained the [Slayer](../creatures/slayer.md) form, Jaheira and Minsc can appear in a cutscene during the first long rest in [Act Three](../quests/acts/act-three.md). Succeeding on an Intimidation check causes them to leave
 - [Minthara](../creatures/minthara.md):
   - Insisting she leave after [Ketheric Thorm](../creatures/ketheric-thorm.md) is defeated
 - [Shadowheart](../creatures/shadowheart.md):
@@ -195,7 +195,7 @@ Once they join the party, companions remain by the player character's side in mo
 ## Notes and references
 
 1. ↑ Quote source: Minthara_InParty_Nested_PartyMemberThoughts
-2. ↑ Since the release of patch 7, Alfira can be recruited as a temporary companion. However, per Larian's [notes](https://baldursgate3.game/news/patch-7-now-live_121/) for this patch, she is only recruitable if the [Dark Urge](the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md) and there is room for her in the active party. Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character.
+2. ↑ Since the release of patch 7, Alfira can be recruited as a temporary companion. However, per Larian's [notes](https://baldursgate3.game/news/patch-7-now-live_121/) for this patch, she is only recruitable if the [Dark Urge](../creatures/the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md) and there is room for her in the active party. Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character.
 3. ↑ Losiir is only available if [Lae'zel](../creatures/laezel.md) is chosen as [origin](../character-creation/origins.md).
 4. ↑ Us is available as an attached follower during the prologue and in [Act Three](../quests/acts/act-three.md) if it is un-mutilated and rescued from the [Mind Flayer Colony](../locations/mind-flayer-colony.md). During the Early Access Version of the game, Us was a temporary companion.
 5. ↑ Scratch is available as an attached follower in all three acts.

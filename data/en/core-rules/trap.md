@@ -29,7 +29,7 @@ Traps are environmental hazards that the party can encounter. They range from si
 Common trap mechanisms include:
 
 - [Tripwires](https://bg3.wiki/wiki/Tripwire), which trigger themselves or nearby traps when crossed
-- [Blast Mines](https://bg3.wiki/wiki/Blast_Mine), which explode when triggered (three kinds, causing [Fire](../unsorted/fire.md) or [Fire](../unsorted/fire.md) + [Poison](damage-types/poison.md) damage)
+- [Blast Mines](https://bg3.wiki/wiki/Blast_Mine), which explode when triggered (three kinds, causing [Fire](damage-types/fire.md) or [Fire](damage-types/fire.md) + [Poison](damage-types/poison.md) damage)
 - [Vents](https://bg3.wiki/wiki/Vent), which can release harmful substances or create dangerous surfaces (for example [Grease](surfaces/grease-surface.md) or [Cloudkill](../spells/level-5/cloudkill.md))
 - [Gargoyle Statues](https://bg3.wiki/wiki/Gargoyle_Statue) and [Gargoyle Heads](https://bg3.wiki/wiki/Gargoyle_Head), which attack creatures that enter their area
 - [Marble Plates](https://bg3.wiki/wiki/Marble_Plate) and other trigger mechanisms, which can activate one or more nearby traps
@@ -78,7 +78,7 @@ This section contains a list of all known traps throughout Baldur's Gate 3.
 | Name | [Sleight of Hand](skills/sleight-of-hand.md) [Check](abilities.md) | Location | Effect | Notes |
 |---|---|---|---|---|
 | [Tripwire](https://bg3.wiki/wiki/Tripwire) | 10+ | Common | Triggers itself or nearby traps when crossed. | - |
-| [Blast Mine](https://bg3.wiki/wiki/Blast_Mine) | 15+ | Common | Explodes when triggered, dealing Fire damage. Some variants additionally deal Poison damage. | Three kinds, causing [Fire](../unsorted/fire.md) or [Fire](../unsorted/fire.md) + [Poison](damage-types/poison.md) damage |
+| [Blast Mine](https://bg3.wiki/wiki/Blast_Mine) | 15+ | Common | Explodes when triggered, dealing Fire damage. Some variants additionally deal Poison damage. | Three kinds, causing [Fire](damage-types/fire.md) or [Fire](damage-types/fire.md) + [Poison](damage-types/poison.md) damage |
 | [Vent](https://bg3.wiki/wiki/Vent) | 10+ | Common | Releases a harmful substance, cloud, surface, or area effect. The exact effect varies by location and variant. | Various variations of vent traps exists, like [Sanguine Vent](https://bg3.wiki/wiki/Sanguine_Vent) and [Stunner Vent](https://bg3.wiki/wiki/Stunner_Vent) |
 | [Gargoyle Head](https://bg3.wiki/wiki/Gargoyle_Head) | 10+ | Common | Attacks creatures that enter its area. Gargoyle Heads in Ramazith's Tower can fire Fire Bolts or cold attacks. | - |
 | [Gargoyle Statue](https://bg3.wiki/wiki/Gargoyle_Statue) | 10+ | Common | Attacks creatures that enter its area. | - |

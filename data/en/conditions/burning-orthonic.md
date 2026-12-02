@@ -27,7 +27,7 @@ uids:
 
 **Burning**
 
-- Takes 1d4 [Fire](../unsorted/fire.md) damage per turn.
+- Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn.
 
 ## Technical details
 
@@ -65,10 +65,10 @@ BURNING
 
 | Condition | Effects |
 |---|---|
-| [Burning](burning.md) | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
-| Burning | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
-| [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../unsorted/fire.md) damage per turn. |
+| [Burning](burning.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| Burning | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
 | [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. |
-| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../unsorted/fire.md) damage per turn. |
-| [Roiling Hellfire](roiling-hellfire.md) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../unsorted/fire.md) damage per turn. |
-| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../unsorted/fire.md) damage unless it is made [Wet](wet.md). |
+| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Roiling Hellfire](roiling-hellfire.md) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../core-rules/damage-types/fire.md) damage unless it is made [Wet](wet.md). |

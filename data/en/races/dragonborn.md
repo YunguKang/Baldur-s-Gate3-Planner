@@ -53,9 +53,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Lightning Breath](../features/actions/lightning-breath.md)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
+- **[Lightning Breath](../features/actions/lightning-breath.md)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../core-rules/damage-types/lightning.md) damage
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../core-rules/damage-types/lightning.md) damage.
 
 ### Brass dragonborn
 
@@ -65,9 +65,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Fire Breath (Line)](../features/actions/fire-breath-line.md)**: Spew forth a column of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
+- **[Fire Breath (Line)](../features/actions/fire-breath-line.md)**: Spew forth a column of fire, dealing 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ### Bronze dragonborn
 
@@ -77,9 +77,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Lightning Breath](../features/actions/lightning-breath.md)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../unsorted/lightning.md) damage
+- **[Lightning Breath](../features/actions/lightning-breath.md)**: Spew forth a column of lightning, dealing 2d6 [Lightning](../core-rules/damage-types/lightning.md) damage
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../unsorted/lightning.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-lightning.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Lightning](../core-rules/damage-types/lightning.md) damage.
 
 ### Copper dragonborn
 
@@ -101,9 +101,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Fire Breath (Cone)](../features/actions/fire-breath-cone.md)**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
+- **[Fire Breath (Cone)](../features/actions/fire-breath-cone.md)**: Spew forth a cone of fire, dealing 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ### Green dragonborn
 
@@ -125,9 +125,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Fire Breath (Cone)](../features/actions/fire-breath-cone.md)**: Spew forth a cone of fire, dealing 2d6 [Fire](../unsorted/fire.md) damage.
+- **[Fire Breath (Cone)](../features/actions/fire-breath-cone.md)**: Spew forth a cone of fire, dealing 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../unsorted/fire.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-fire.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ### Silver dragonborn
 
@@ -137,9 +137,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Frost Breath](../features/actions/frost-breath.md)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
+- **[Frost Breath](../features/actions/frost-breath.md)**: Spew forth a cone of ice, dealing 2d6 [Cold](../core-rules/damage-types/cold.md) damage.
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ### White dragonborn
 
@@ -149,9 +149,9 @@ Frequently defined by clan loyalty and individual honor, most dragonborn hold se
 
 #### Subrace features
 
-- **[Frost Breath](../features/actions/frost-breath.md)**: Spew forth a cone of ice, dealing 2d6 [Cold](../unsorted/cold.md) damage.
+- **[Frost Breath](../features/actions/frost-breath.md)**: Spew forth a cone of ice, dealing 2d6 [Cold](../core-rules/damage-types/cold.md) damage.
 
-- **[Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../unsorted/cold.md) damage.
+- **[Draconic Ancestry](../features/passive/draconic-ancestry-cold.md)**: The blood of ancient dragons flow through your veins. You are [Resistant](../core-rules/damage.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Equipment
 
@@ -161,7 +161,7 @@ Certain items have unique bonuses when wielded or worn by a Dragonborn.
 
 ## Notable dragonborn
 
-- [The Dark Urge](../characters/the-dark-urge-origin.md) (default race)
+- [The Dark Urge](../creatures/the-dark-urge-origin.md) (default race)
 - [Droralias Dryselis](https://bg3.wiki/wiki/Droralias_Dryselis)
 - [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap)
 - [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)

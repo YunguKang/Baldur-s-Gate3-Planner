@@ -131,4 +131,4 @@ If Lae'zel remains loyal to Vlaakith and leaves to ascend, she meets Vlaakith in
 
 ## Notes
 
-- [Warlocks](../classes/warlock.md) have a unique bit of dialogue when Vlaakith is first encountered in [Act One](../unsorted/act-one.md). The Warlock's Patron takes a distinct interest in Vlaakith and sizes her up, saying *"Not quite a god, but not far off"*, and advises caution.
+- [Warlocks](../classes/warlock.md) have a unique bit of dialogue when Vlaakith is first encountered in [Act One](../quests/acts/act-one.md). The Warlock's Patron takes a distinct interest in Vlaakith and sizes her up, saying *"Not quite a god, but not far off"*, and advises caution.

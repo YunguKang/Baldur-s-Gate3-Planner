@@ -31,10 +31,10 @@ Unlike surfaces, clouds are not [dippable](../../features/actions/dip.md).
 | [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus_(cloud)) | • [Poisons](../../conditions/poisoned.md) and [Paralyses](../../conditions/paralysed.md) those within |
 | [Darkness](darkness-cloud.md) | • [Blinds](../../conditions/blinded.md) those within and blocks ranged attacks in/out. |
 | [Drow Poison Cloud](https://bg3.wiki/wiki/Drow_Poison_Cloud) | • Those within may become [Poisoned](../../conditions/poisoned.md) and fall [Asleep](../../conditions/sleeping.md) |
-| [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam) | • Applies [Wet](../../conditions/wet.md) to creatures within.<br>• [Electrocuted](../../conditions/electrocuted.md) - Take 1d4 [Lightning](../../unsorted/lightning.md) damage per turn. |
+| [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam) | • Applies [Wet](../../conditions/wet.md) to creatures within.<br>• [Electrocuted](../../conditions/electrocuted.md) - Take 1d4 [Lightning](../damage-types/lightning.md) damage per turn. |
 | [Fog](https://bg3.wiki/wiki/Fog) | • [Blinds](../../conditions/blinded.md) those within and blocks ranged attacks in/out. |
 | [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud)) | • Grants +2 [Armour Class](../armour-class.md), double movement speed and an extra Action to those within. |
-| [Ice Cloud](https://bg3.wiki/wiki/Ice_Cloud) | • Deals 10d6 [Cold](../../unsorted/cold.md) damage to those within the cloud. |
+| [Ice Cloud](https://bg3.wiki/wiki/Ice_Cloud) | • Deals 10d6 [Cold](../damage-types/cold.md) damage to those within the cloud. |
 | [Malice](https://bg3.wiki/wiki/Malice_(cloud)) | • Those within may become [Poisoned](../../conditions/poisoned.md) and [Blinded](../../conditions/blinded.md) |
 | [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes) | • Deals 1d4 [Poison](../damage-types/poison.md) + 2d4 [Poison](../damage-types/poison.md) (CON save for half) damage per turn. |
 | [Pacifying Spores](https://bg3.wiki/wiki/Pacifying_Spores_(cloud)) | • Prevents actions, bonus actions, and reactions from those inside the cloud. |
@@ -47,7 +47,7 @@ Unlike surfaces, clouds are not [dippable](../../features/actions/dip.md).
 | [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud_(cloud)) | • Prevents creatures within from taking Actions. |
 | [Strange Gas](https://bg3.wiki/wiki/Strange_Gas) | • Weakens non-Gith creatures by granting them [vulnerability](../resistances.md) to Bludgeoning, Piercing, and Slashing damage.<br>• Strengthens Gith creatures by granting them [resistance](../resistances.md) to Bludgeoning, Piercing, and Slashing damage. |
 | [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud)) | • Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) Unknown condition creatures within. |
-| [Void](https://bg3.wiki/wiki/Void) | • Chance to [Blind](../../conditions/blinded.md) creatures within.<br>• Characters will also take [Cold](../../unsorted/cold.md) damage at the end of each turn. |
+| [Void](https://bg3.wiki/wiki/Void) | • Chance to [Blind](../../conditions/blinded.md) creatures within.<br>• Characters will also take [Cold](../damage-types/cold.md) damage at the end of each turn. |
 
 ## See Also
 

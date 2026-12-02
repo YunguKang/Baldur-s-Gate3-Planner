@@ -44,7 +44,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 - The hatred and pain of a captured soul fuels [Karlach's](../../creatures/karlach.md) infernal machine.
 
-- Her weapon and unarmed attacks deal an additional 1d4 [Fire](../../unsorted/fire.md) damage when she is [Raging](../../conditions/rage-condition.md) or when her [Hit Points](../../core-rules/hit-points.md) drop below 25%.
+- Her weapon and unarmed attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage when she is [Raging](../../conditions/rage-condition.md) or when her [Hit Points](../../core-rules/hit-points.md) drop below 25%.
 
 ## Where to find
 
@@ -77,6 +77,6 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Bugs
 
-- Karlach deals *two* extra instances of 1d4 [Fire](../../unsorted/fire.md) damage (for a total of 2d4) when making an [Unarmed Strike](../../features/actions/unarmed-strike.md) with the [Infernal Fury](../../conditions/infernal-fury.md) buff active. She deals this extra damage regardless of her class, raging status, and current hit points.
+- Karlach deals *two* extra instances of 1d4 [Fire](../../core-rules/damage-types/fire.md) damage (for a total of 2d4) when making an [Unarmed Strike](../../features/actions/unarmed-strike.md) with the [Infernal Fury](../../conditions/infernal-fury.md) buff active. She deals this extra damage regardless of her class, raging status, and current hit points.
 
 - When a party member picks up the Soul Coin on the balcony at the [Risen Road](../../locations/the-risen-road.md), it is somehow possible to pick it up from the ground floor. This causes the interacting party member to go out of bounds. This issue can be resolved by teleporting to the campsite and back.

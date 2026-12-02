@@ -26,8 +26,8 @@ uids:
 **Wet**
 
 - [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](../core-rules/resistances.md) to [Fire](../unsorted/fire.md) damage.
-- [Vulnerable](../core-rules/resistances.md) to [Lightning](../unsorted/lightning.md) and [Cold](../unsorted/cold.md) damage.
+- [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) and [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Technical details
 
@@ -42,7 +42,7 @@ uids:
 ## Notes
 
 - If a already [Chilled](chilled.md) creature is made Wet, both conditions are replaced with [Frozen](frozen.md).
-- Wet entities who are resistant to [Lightning](../unsorted/lightning.md) or [Cold](../unsorted/cold.md) damage have their resistances negated instead of becoming vulnerable.
+- Wet entities who are resistant to [Lightning](../core-rules/damage-types/lightning.md) or [Cold](../core-rules/damage-types/cold.md) damage have their resistances negated instead of becoming vulnerable.
 - Becoming wet breaks normal [invisibility](invisible.md) immediately.
 - Wet washes off any blood and dirt that has accumulated on characters and their armour.
 - Wet removes any [coating](../items/consumables/coatings.md) from the character's equipped weapons.
@@ -80,4 +80,4 @@ WET
 | [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-3)) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 3. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
 | [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-1)) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
 | [Drenched](https://bg3.wiki/wiki/Drenched) | • Your melee attacks inflict Wet on the target. |
-| Wet | • [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).<br>• [Resistant](../core-rules/resistances.md) to [Fire](../unsorted/fire.md) damage.<br>• [Vulnerable](../core-rules/resistances.md) to [Lightning](../unsorted/lightning.md) and [Cold](../unsorted/cold.md) damage. |
+| Wet | • [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).<br>• [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.<br>• [Vulnerable](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) and [Cold](../core-rules/damage-types/cold.md) damage. |

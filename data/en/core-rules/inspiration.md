@@ -43,7 +43,7 @@ See each individual background's page for a list of actions which grant Inspirat
 - [Entertainer](../backgrounds/entertainer.md) - [Brinna Brightsong](../creatures/brinna-brightsong.md)
 - [Folk Hero](../backgrounds/folk-hero.md) - [Wyll](../creatures/wyll.md), [Minsc](../creatures/minsc.md) and [Danton](../creatures/danton.md)
 - [Guild Artisan](../backgrounds/guild-artisan.md) - [Jacelyn](../creatures/jacelyn.md)
-- [Haunted One](../backgrounds/haunted-one.md) - [The Dark Urge](../characters/the-dark-urge-origin.md) only
+- [Haunted One](../backgrounds/haunted-one.md) - [The Dark Urge](../creatures/the-dark-urge-origin.md) only
 - [Noble](../backgrounds/noble.md) - [Minthara](../creatures/minthara.md) and [Kerz](../creatures/kerz.md)
 - [Outlander](../backgrounds/outlander.md) - [Karlach](../creatures/karlach.md), [Halsin](../creatures/halsin.md), [Eldra Luthrinn](../creatures/eldra-luthrinn.md) and [Sina'zith](../creatures/sinazith.md)
 - [Sage](../backgrounds/sage.md) - [Gale](https://bg3.wiki/wiki/Gale) and [Sir Fuzzalump](../creatures/sir-fuzzalump.md)

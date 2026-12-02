@@ -53,7 +53,7 @@ Used by creatures:
 
 ## Bugs
 
-- While a two-handed melee weapon is equipped and the melee weapon slot is active, this passive also triggers damage rerolls on all [Throw](../actions/throw.md) attacks using weapons with the [Thrown](../../unsorted/thrown.md) property that are not equipped (i.e., in the character's inventory, in a container, or on the ground).
+- While a two-handed melee weapon is equipped and the melee weapon slot is active, this passive also triggers damage rerolls on all [Throw](../actions/throw.md) attacks using weapons with the [Thrown](../../equipment/weapon-properties/thrown.md) property that are not equipped (i.e., in the character's inventory, in a container, or on the ground).
 
 ## Brief preview
 

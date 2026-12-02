@@ -31,7 +31,7 @@ wiki_categories:
 흔한 함정 장치는 다음과 같다.
 
 - [인계철선](https://bg3.wiki/wiki/Tripwire): 넘어가면 자신 또는 근처의 함정을 발동시킨다
-- [폭발 지뢰](https://bg3.wiki/wiki/Blast_Mine): 발동되면 폭발한다 (세 종류가 있으며 [화염](../unsorted/fire.md) 또는 [화염](../unsorted/fire.md) + [독](damage-types/poison.md) 피해를 준다)
+- [폭발 지뢰](https://bg3.wiki/wiki/Blast_Mine): 발동되면 폭발한다 (세 종류가 있으며 [화염](damage-types/fire.md) 또는 [화염](damage-types/fire.md) + [독](damage-types/poison.md) 피해를 준다)
 - [환기구](https://bg3.wiki/wiki/Vent): 해로운 물질을 내뿜거나 위험한 표면을 만들 수 있다 (예: [기름칠](surfaces/grease-surface.md) 또는 [죽음의 구름](https://bg3.wiki/wiki/Cloudkill))
 - [가고일 석상](https://bg3.wiki/wiki/Gargoyle_Statue)과 [가고일 머리](https://bg3.wiki/wiki/Gargoyle_Head): 자신의 영역에 들어온 크리처를 공격한다
 - [대리석 판](https://bg3.wiki/wiki/Marble_Plate)과 기타 발동 장치: 근처의 함정을 하나 이상 작동시킬 수 있다
@@ -80,7 +80,7 @@ wiki_categories:
 | 이름 | [손재주](skills/sleight-of-hand.md) [판정](abilities.md) | 위치 | 효과 | 비고 |
 |---|---|---|---|---|
 | [인계철선](https://bg3.wiki/wiki/Tripwire) | 10+ | 흔함 | 넘어가면 자신 또는 근처의 함정을 발동시킨다. | - |
-| [폭발 지뢰](https://bg3.wiki/wiki/Blast_Mine) | 15+ | 흔함 | 발동되면 폭발해 화염 피해를 준다. 일부 변형은 독 피해도 준다. | 세 종류가 있으며 [화염](../unsorted/fire.md) 또는 [화염](../unsorted/fire.md) + [독](damage-types/poison.md) 피해를 준다 |
+| [폭발 지뢰](https://bg3.wiki/wiki/Blast_Mine) | 15+ | 흔함 | 발동되면 폭발해 화염 피해를 준다. 일부 변형은 독 피해도 준다. | 세 종류가 있으며 [화염](damage-types/fire.md) 또는 [화염](damage-types/fire.md) + [독](damage-types/poison.md) 피해를 준다 |
 | [환기구](https://bg3.wiki/wiki/Vent) | 10+ | 흔함 | 해로운 물질, 구름, 표면 또는 범위 효과를 내보낸다. 정확한 효과는 위치와 변형에 따라 다르다. | [핏빛 환기구](https://bg3.wiki/wiki/Sanguine_Vent)와 [기절 환기구](https://bg3.wiki/wiki/Stunner_Vent)처럼 환기구 함정에는 여러 변형이 있다 |
 | [가고일 머리](https://bg3.wiki/wiki/Gargoyle_Head) | 10+ | 흔함 | 자신의 영역에 들어온 크리처를 공격한다. 라마지스의 탑에 있는 가고일 머리는 화염살이나 냉기 공격을 쏠 수 있다. | - |
 | [가고일 석상](https://bg3.wiki/wiki/Gargoyle_Statue) | 10+ | 흔함 | 자신의 영역에 들어온 크리처를 공격한다. | - |

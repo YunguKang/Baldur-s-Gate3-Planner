@@ -43,7 +43,7 @@ wiki_categories:
 - 멀티클래스에는 능력치 요구 조건이 없다.
 - 게임 1막 초반에 [위더스](https://bg3.wiki/wiki/Withers)를 만난 뒤에는 파티원을 재분배할 수 있다. 파티원은 [클래스](https://bg3.wiki/wiki/Classes), 하위 클래스, [주문](https://bg3.wiki/wiki/Spells), 그 밖의 클래스 관련 선택(예: [전투 방식](https://bg3.wiki/wiki/Fighting_style)), 능력치, 클래스에서 얻은 [기술](abilities.md) 숙련을 재분배할 수 있다([출신](https://bg3.wiki/wiki/Backgrounds)에서 얻은 숙련은 제외). 캐릭터의 [종족](https://bg3.wiki/wiki/Races)이나 출신은 바꿀 수 없다.
   - [오리진](https://bg3.wiki/wiki/Origins) 캐릭터나 [동료](https://bg3.wiki/wiki/Companions)의 시작 클래스(또는 하위 클래스)를 바꿔도, 고유 대화와 퀘스트는 여전히 그 캐릭터를 원래 클래스의 일원으로 취급한다. 새 클래스의 표준 클래스 기반 대화 선택지는 그대로 얻는다.
-  - 이 덕분에 사용 가능한 12개 클래스에서 1레벨씩 올려 레벨 상한에 도달할 수 있으며, 한 번도 재분배하지 않고 이렇게 하면 [도전 과제](../unsorted/achievements.md)를 얻는다.
+  - 이 덕분에 사용 가능한 12개 클래스에서 1레벨씩 올려 레벨 상한에 도달할 수 있으며, 한 번도 재분배하지 않고 이렇게 하면 [도전 과제](https://bg3.wiki/wiki/Achievements)를 얻는다.
 - 도구, 탈것, 언어 숙련은 구현되지 않았다. 무기, 갑옷, 기술, 악기 숙련만 있다.
   - 따라서 출신은 기술 두 가지의 숙련만 제공한다.
   - 악기마다 따로 숙련이 있는 대신 모든 악기에 대한 숙련 하나만 있다. 이 숙련은 어떤 출신에도 포함되지 않지만 [바드](https://bg3.wiki/wiki/Bard) 클래스, [공연가](https://bg3.wiki/wiki/Feats#Performer) 재주, [특별한 대화 상호작용](https://bg3.wiki/wiki/Alfira)으로 얻을 수 있다.
@@ -86,7 +86,7 @@ wiki_categories:
 - 엄폐 메커니즘은 구현되지 않았지만, 원거리 무기 공격, [던지기](https://bg3.wiki/wiki/Throw) 공격, 투사체 주문에는 여전히 대상까지의 시야가 필요하다.
 - 대상보다 10ft 이상 높은 곳에 있는 크리처가 원거리 공격을 하면 [고지대](high-ground-rules.md) 덕분에 명중 굴림에 +2 보너스를 받는다. 대상보다 10ft 이상 낮은 곳에 있는 크리처가 원거리 공격을 하면 저지대 때문에 명중 굴림에 -2 페널티를 받는다. [명사수](https://bg3.wiki/wiki/Feats#Sharpshooter) 재주는 저지대 페널티를 없앤다.
 - 청각 기반 감지 규칙은 구현되지 않았으며, NPC는 눈에 보이는 것만 감지할 수 있다. 캐릭터가 어떤 크리처의 시야 원뿔에도 들어 있지 않을 때 [숨으면](https://bg3.wiki/wiki/Hide) 자동으로 성공한다. 크리처의 시야 원뿔 안에서 숨으려 하거나, 이미 숨은 상태에서 크리처의 시야 원뿔에 들어가면, 크리처의 감각(암시야나 [맹안시](https://bg3.wiki/wiki/Blindsight) 등)과 숨는 쪽의 [가려짐](obscurity.md) 정도에 따라 자동으로 발각되거나 크리처의 수동 포착을 상대로 [은신](skills/stealth.md) 판정을 굴릴 수 있다.
-- [교묘함](../unsorted/finesse.md)과 [투척](../unsorted/thrown.md) 속성을 모두 가진 무기로 원거리 공격을 할 때, 명중 굴림은 공격자의 근력과 [민첩](abilities/dexterity.md) 수정치 중 높은 쪽을 고르는 대신 [근력](abilities/strength.md) 수정치를 사용한다(의도된 것이 아니라 개발진의 실수일 가능성이 높다). 하지만 피해 굴림은 공격자의 근력과 민첩 수정치 중 높은 쪽을 사용한다.
+- [교묘함](https://bg3.wiki/wiki/Finesse)과 [투척](https://bg3.wiki/wiki/Thrown) 속성을 모두 가진 무기로 원거리 공격을 할 때, 명중 굴림은 공격자의 근력과 [민첩](abilities/dexterity.md) 수정치 중 높은 쪽을 고르는 대신 [근력](abilities/strength.md) 수정치를 사용한다(의도된 것이 아니라 개발진의 실수일 가능성이 높다). 하지만 피해 굴림은 공격자의 근력과 민첩 수정치 중 높은 쪽을 사용한다.
 
 ### 주문 시전
 
@@ -153,8 +153,8 @@ wiki_categories:
 - 원거리 공격은 대상이 5ft가 아니라 10ft 안에 있으면 불리점을 받는다.
 - 크로스보우에는 장전 속성 제한이 없다. 사거리가 균일해진 것과 맞물려, 비마법 크로스보우가 대개 활보다 우수하다.
   - 이 덕분에 캐릭터는 핸드 크로스보우를 쌍수로 들 수도 있다. 다만 핸드 크로스보우를 방패와 함께 들 수는 없는데, 크로스보우는 원거리 세트에, 방패는 근접 세트에 들어가기 때문이다. 하지만 위에서 다룬 것처럼 캐릭터는 원거리 세트를 쓰는 동안에도 근접 세트에 장착한 방패의 방어력 보너스를 얻는다.
-- [무거움](../unsorted/heavy-weapon-property.md) 무기 속성은 처음에 게임에 포함되어 있었지만, 소형 캐릭터의 명중 굴림에 불리점을 주지 않았고 이후 업데이트에서 게임에서 제거되었다.
-- [추가 긴 간격](../unsorted/extra-reach.md) 무기의 유효 사거리는 10ft가 아니라 2.5m/8.3ft다.
+- [무거움](https://bg3.wiki/wiki/Heavy_(weapon_property)) 무기 속성은 처음에 게임에 포함되어 있었지만, 소형 캐릭터의 명중 굴림에 불리점을 주지 않았고 이후 업데이트에서 게임에서 제거되었다.
+- [추가 긴 간격](https://bg3.wiki/wiki/Extra_Reach) 무기의 유효 사거리는 10ft가 아니라 2.5m/8.3ft다.
 - 슬링, 다트, 바람총, 랜스, 그물, 채찍은 게임에 없다.
   - [슬링](https://bg3.wiki/wiki/Sling)과 [다트](https://bg3.wiki/wiki/Dart)는 코드에 존재하지만 일반적인 플레이로는 얻을 수 없다. 서드파티 도구나 모드를 통해 접근할 수 있다.
 - 여러 장비의 무게가 바뀌었다. 예를 들어 [사슬 갑옷](https://bg3.wiki/wiki/Chain_Mail)의 무게는 55lbs가 아니라 36lbs다.
@@ -176,7 +176,7 @@ wiki_categories:
 - [마비](https://bg3.wiki/wiki/Paralysed): 5ft 안에서의 명중이 자동으로 치명타가 되는 것이 아니라, 10ft 안에서의 공격이 자동으로 명중하고 항상 치명타가 된다.
 - [넘어짐](https://bg3.wiki/wiki/Prone): 넘어짐 상태에서는 [근력](abilities/strength.md)과 [민첩](abilities/dexterity.md) [내성 굴림](saving-throws.md)에 불리점을 받고, 넘어진 크리처에 대한 공격은 5ft가 아니라 10ft 거리까지 [이점](advantage.md)을 받으며, 넘어진 크리처에 대한 원거리 공격은 불리점을 받지 않는다. 크리처는 넘어져 있는 동안 아무것도 할 수 없다. 넘어진 채로 턴을 시작하면 크리처는 자동으로 이동의 절반을 써서 일어난다. 크리처가 자신의 턴 중에 넘어지면 턴이 자동으로 끝난다. 넘어짐 상태가 되면 크리처는 주문이나 집중이 필요한 비슷한 능력에 대한 집중도 멈춘다.
 - [퇴치됨](https://bg3.wiki/wiki/Turned): 퇴치된 크리처는 회피하지 않는다. 회피가 행동으로 구현되지 않았기 때문이다. 퇴치된 크리처가 이동할 수 없으면 그 자리에 머물며 아무것도 하지 않는다.
-- [젖음](https://bg3.wiki/wiki/Wet): 새로 생긴 상태로, 캐릭터가 [연소](https://bg3.wiki/wiki/Burning) 상태가 되는 것을 막고 [화염](../unsorted/fire.md) 피해에 [저항](resistances.md)을 주지만, 크리처를 [번개](../unsorted/lightning.md)와 [냉기](../unsorted/cold.md) 피해에 [취약](resistances.md)하게도 만든다.
+- [젖음](https://bg3.wiki/wiki/Wet): 새로 생긴 상태로, 캐릭터가 [연소](https://bg3.wiki/wiki/Burning) 상태가 되는 것을 막고 [화염](damage-types/fire.md) 피해에 [저항](resistances.md)을 주지만, 크리처를 [번개](damage-types/lightning.md)와 [냉기](damage-types/cold.md) 피해에 [취약](resistances.md)하게도 만든다.
 - [위협받음](https://bg3.wiki/wiki/Threatened): 대상의 10ft 안에서 하는 원거리 공격에 불리점을 준다. 5e에서는 이 페널티의 범위가 5ft다.
 
 ### 기타

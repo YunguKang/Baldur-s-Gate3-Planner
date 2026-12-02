@@ -27,7 +27,7 @@ uids:
 - Affected entity has been driven to a frenzy by magical madness. It will attack the nearest creature on its turn.
 - At the end of each turn, the affected entity makes a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md). On a successful save, the condition is removed.
 
-[Charmed](../unsorted/charmed-status-group.md)
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 

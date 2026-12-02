@@ -26,7 +26,7 @@ wiki_categories:
 
 Fiends come in a variety of forms and sizes. Some are intelligent, while others are not. They are so long-lived that they have an unknown lifespan; as such they do not grow old. With the possible exceptions of [Shovel](../creatures/shovel-familiar.md) and [Haarlep](https://bg3.wiki/wiki/Haarlep), most fiends in the game are from the (nine) Hells, rather than the Abyss.[1]
 
-Most fiend creatures are resistant or immune to [Fire](../unsorted/fire.md) damage, due to coming from the Lower Planes.
+Most fiend creatures are resistant or immune to [Fire](../core-rules/damage-types/fire.md) damage, due to coming from the Lower Planes.
 
 ## Types of fiends
 

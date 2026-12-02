@@ -39,7 +39,7 @@ Attack rolls are always made using an associated ability:
 
 - Unarmed attacks, melee weapon attacks, and thrown weapon attacks generally add the attacking creature's [Strength](abilities/strength.md) modifier.
 - Attacks made with ranged weapons add the creature's [Dexterity](abilities/dexterity.md) modifier.
-- Attacks from weapons with the [Finesse](../unsorted/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](../features/passive/martial-arts-dextrous-attacks.md), add either the attacker's Strength or Dexterity modifier, whichever is higher.
+- Attacks from weapons with the [Finesse](../equipment/weapon-properties/finesse.md) property or [monk](../classes/monk.md) weapons and unarmed attacks from creatures with [Martial Arts: Dextrous Attacks](../features/passive/martial-arts-dextrous-attacks.md), add either the attacker's Strength or Dexterity modifier, whichever is higher.
 - Spell attacks add the caster's [spellcasting ability modifier](../spells/spells.md), generally determined by their [class](../classes/classes.md).
 
 Spell attacks, unarmed attacks, and attacks with weapons that the attacker is proficient with also add their [proficiency](proficiency.md) bonus. Certain attacks add extra modifiers as well:
@@ -112,7 +112,7 @@ The spell [Barkskin](../spells/level-2/barkskin.md) sets the affected creature's
 
 ### Weapons
 
-Melee and ranged weapon attacks use Strength or Dexterity, depending on the weapon: usually Strength for melee weapons and Dexterity for ranged weapons. The exceptions to this rule are [Finesse](../unsorted/finesse.md) weapons, which automatically select Strength or Dexterity, whichever score is higher; and [Thrown](../unsorted/thrown.md) weapons, which use Strength for both melee and ranged attacks. If a weapon is both Finesse and Thrown, and is used to make a ranged attack (i.e. thrown), it uses Strength for the attack roll, but the higher of Strength and Dexterity for the damage roll. This is likely a developer oversight, as it [deviates](d-and-d-5e-rule-changes.md) from standard 5e rules.
+Melee and ranged weapon attacks use Strength or Dexterity, depending on the weapon: usually Strength for melee weapons and Dexterity for ranged weapons. The exceptions to this rule are [Finesse](../equipment/weapon-properties/finesse.md) weapons, which automatically select Strength or Dexterity, whichever score is higher; and [Thrown](../equipment/weapon-properties/thrown.md) weapons, which use Strength for both melee and ranged attacks. If a weapon is both Finesse and Thrown, and is used to make a ranged attack (i.e. thrown), it uses Strength for the attack roll, but the higher of Strength and Dexterity for the damage roll. This is likely a developer oversight, as it [deviates](d-and-d-5e-rule-changes.md) from standard 5e rules.
 
 Some examples, to make the possible combinations of Finesse and Thrown easier to understand:
 

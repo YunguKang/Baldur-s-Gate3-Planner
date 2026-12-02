@@ -150,7 +150,7 @@ In time, he became known as a "Military Advisor" to Baldur's Gate Elite.[19] In 
 
 ### Chosen of Bane
 
-At some point, Gortash became the Chosen of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and began taking more ambitious endeavors, further expanding his power and influence within the political structures of Baldur's Gate. After meeting the [Dark Urge](../characters/the-dark-urge-origin.md), the then leader of the cult of [Bhaal](bhaal.md) in [Baldur's Gate](../locations/baldurs-gate.md), they conspired together until they had a close and ambiguous relationship.
+At some point, Gortash became the Chosen of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and began taking more ambitious endeavors, further expanding his power and influence within the political structures of Baldur's Gate. After meeting the [Dark Urge](the-dark-urge-origin.md), the then leader of the cult of [Bhaal](bhaal.md) in [Baldur's Gate](../locations/baldurs-gate.md), they conspired together until they had a close and ambiguous relationship.
 
 Around this time, Gortash formed an alliance with [Ketheric Thorm](ketheric-thorm.md), Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul), and the Dark Urge, the then Chosen of Bhaal. The Dark Urge was eventually deposed by his second in command [Orin the Red](orin.md) and Gortash approved her joining the alliance in place of her predecessor.
 
@@ -182,7 +182,7 @@ Gortash can explain the Chosen of the [Dead Three's](https://bg3.wiki/wiki/Dead_
 
 As parting words, Gortash warns the party not to return without [Orin's Netherstone](https://bg3.wiki/wiki/Orin's_Netherstone).
 
-If the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), Gortash gives a much warmer welcome and greets his "favourite assassin".[21] He reveals that the original Chosen of Bhaal was not Orin, who he barely tolerates, but in fact the Dark Urge themselves, who he likes. Gortash continues, saying he and the Urge initiated the plot to steal the [Crown of Karsus](../items/other/crown-of-karsus.md) and use it to manipulate the Netherbrain, a plot that was going well until the Urge vanished and Orin proclaimed she would henceforth be speaking for the temple of Bhaal.
+If the [Dark Urge](the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), Gortash gives a much warmer welcome and greets his "favourite assassin".[21] He reveals that the original Chosen of Bhaal was not Orin, who he barely tolerates, but in fact the Dark Urge themselves, who he likes. Gortash continues, saying he and the Urge initiated the plot to steal the [Crown of Karsus](../items/other/crown-of-karsus.md) and use it to manipulate the Netherbrain, a plot that was going well until the Urge vanished and Orin proclaimed she would henceforth be speaking for the temple of Bhaal.
 
 Gortash then invites the party to witness his coronation where [Duke Ravengard](https://bg3.wiki/wiki/Duke_Ravengard), under the Absolute's influence, crowns Gortash as Archduke. Witnessing the coronation grants the following inspiration:
 
@@ -414,7 +414,7 @@ Gortash serves as one of the main antagonists of Act 3 of the game alongside Ori
 18. ↑ [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
 19. ↑ Dialogue with [Wyll](wyll.md).
 20. ↑ [Perfumed Days, Passionate Nights](https://bg3.wiki/wiki/Perfumed_Days,_Passionate_Nights)
-21. ↑ If the [Urge](../characters/the-dark-urge-origin.md) is [disguised](../conditions/disguise-self-condition.md) when they meet here, Gortash proceeds with his normal dialogue instead.
+21. ↑ If the [Urge](the-dark-urge-origin.md) is [disguised](../conditions/disguise-self-condition.md) when they meet here, Gortash proceeds with his normal dialogue instead.
 22. ↑ If [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) is completed before the [Iron Throne](../locations/iron-throne.md) infiltration, Iron Throne-related quests close and cannot be pursued. If Gortash is otherwise made hostile before the Iron Throne and the [Steel Watch Foundry](../locations/steel-watch-foundry.md), the quests remain intact.[*verify*]
 23. ↑ Dialogue file: [Act3/Wyrm/WYR_KillDirectorGortash_Gortash_Dead](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_KillDirectorGortash_Gortash_Dead.html)
 24. ↑ Gortash's Hand is available only if he is defeated before Orin.

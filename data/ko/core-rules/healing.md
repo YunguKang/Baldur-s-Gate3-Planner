@@ -23,7 +23,7 @@ wiki_categories:
 
 대부분의 치유 효과는 [피해 굴림](damage.md)과 비슷하게 [주사위 굴림](dice-rolls.md)으로 회복되는 생명력의 양을 정한다. 예를 들어 1레벨 주문으로 시전한 [상처 치료](https://bg3.wiki/wiki/Cure_Wounds)는 1d8 [생명력](hit-points.md)에 시전자의 [주문 시전 수정치](https://bg3.wiki/wiki/Spells#Spellcasting_ability)를 고정 보너스로 더한다. 더 드물게는 [치유](https://bg3.wiki/wiki/Heal) 주문처럼 고정된 양을 치유하는 효과도 있다.
 
-치유는 양에 관계없이 [쓰러짐](https://bg3.wiki/wiki/Downed) 또는 [출혈](https://bg3.wiki/wiki/Bleeding) 상태를 제거하며, 많은 치유 수단에는 다른 이로운 효과도 있다. 예를 들어 [치유 물약](https://bg3.wiki/wiki/Potions)은 마시면 [연소](https://bg3.wiki/wiki/Burning) 상태도 제거하고, 일부 [치유 주문](https://bg3.wiki/wiki/List_of_Healing_spells)은 [질병](../unsorted/diseased-status-group.md)도 제거한다.
+치유는 양에 관계없이 [쓰러짐](https://bg3.wiki/wiki/Downed) 또는 [출혈](https://bg3.wiki/wiki/Bleeding) 상태를 제거하며, 많은 치유 수단에는 다른 이로운 효과도 있다. 예를 들어 [치유 물약](https://bg3.wiki/wiki/Potions)은 마시면 [연소](https://bg3.wiki/wiki/Burning) 상태도 제거하고, 일부 [치유 주문](https://bg3.wiki/wiki/List_of_Healing_spells)은 [질병](https://bg3.wiki/wiki/Diseased_(status_group))도 제거한다.
 
 ## 치유 수단
 

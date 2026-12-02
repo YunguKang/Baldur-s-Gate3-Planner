@@ -130,7 +130,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Divine Sense](../features/actions/divine-sense.md) (Bonus Action)**: Tap into your spiritual awareness to gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against [celestials](../races/celestial.md), [fiends](../races/fiend.md), and [undead](../races/undead.md). (Recharge: [Short rest](../core-rules/resting.md).)
 
-- **[Lay on Hands](../features/actions/lay-on-hands.md) (Action + Lay on Hands Charge)**: Use your blessed touch to heal a creature or cure it of all [diseases](../unsorted/diseased-status-group.md) and [poisons](../conditions/technical/poisoned-status-group.md).
+- **[Lay on Hands](../features/actions/lay-on-hands.md) (Action + Lay on Hands Charge)**: Use your blessed touch to heal a creature or cure it of all [diseases](../conditions/technical/diseased-status-group.md) and [poisons](../conditions/technical/poisoned-status-group.md).
 
 #### Select a subclass
 
@@ -165,7 +165,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 ### Level 3
 
-- **[Divine Health](../features/passive/divine-health.md)**: The divine magic flowing within you prevents [disease](../unsorted/diseased-status-group.md) from affecting you.
+- **[Divine Health](../features/passive/divine-health.md)**: The divine magic flowing within you prevents [disease](../conditions/technical/diseased-status-group.md) from affecting you.
 
 - **Level 1 Spell Slots Unlocked: 3**: You gain an additional Level 1 Spell Slot.
 - **Prepared Spells**: Choose a number of Spells = 3 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
@@ -266,7 +266,7 @@ Through experience, you acquire new power. You gain the following traits.
 
 - **[Lay on Hands Charges](../features/other/lay-on-hands-charge.md): 5**: You gain +1 Lay on Hands Charge.
 
-- **[Aura of Courage](../features/actions/aura-of-courage.md)**: You and any nearby allies can't be [Frightened](../unsorted/frightened-status-group.md). The aura disappears if you fall unconscious.
+- **[Aura of Courage](../features/actions/aura-of-courage.md)**: You and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md). The aura disappears if you fall unconscious.
 
 - **Prepared Spells**: Choose a number of Spells = 10 (Paladin Level) + [Charisma](../core-rules/abilities/charisma.md) Modifier *(Minimum of 1 spell.)*
 

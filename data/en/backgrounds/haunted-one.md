@@ -13,7 +13,7 @@ wiki_categories:
 
 # Haunted One
 
-**Haunted One** is a character [background](backgrounds.md) unique to the [Dark Urge](../characters/the-dark-urge-origin.md) with [inspirations](../core-rules/inspiration.md) themed around embracing (or sometimes resisting) [The Urge](../quests/the-urge.md).
+**Haunted One** is a character [background](backgrounds.md) unique to the [Dark Urge](../creatures/the-dark-urge-origin.md) with [inspirations](../core-rules/inspiration.md) themed around embracing (or sometimes resisting) [The Urge](../quests/the-urge.md).
 
 > “ A wicked moment, person, or thing that cannot be slain by sword or spell haunts your mind and flickers in your peripheral vision. You carry it wherever your adventure takes you - or perhaps it carries you. „
 
@@ -24,7 +24,7 @@ wiki_categories:
 
 ## Background goals
 
-Performing certain actions that align with this background rewards [Inspiration](../core-rules/inspiration.md) Points. These goals can be accomplished by any member of the active party, and Inspiration Points are pooled, up to a maximum of 4. Completing an inspiration event also grants experience to the [Dark Urge](../characters/the-dark-urge-origin.md). While not necessarily all-inclusive, listed below are known events which grant inspiration points to Dark Urge characters.
+Performing certain actions that align with this background rewards [Inspiration](../core-rules/inspiration.md) Points. These goals can be accomplished by any member of the active party, and Inspiration Points are pooled, up to a maximum of 4. Completing an inspiration event also grants experience to the [Dark Urge](../creatures/the-dark-urge-origin.md). While not necessarily all-inclusive, listed below are known events which grant inspiration points to Dark Urge characters.
 
 | General | General | General | General |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Performing certain actions that align with this background rewards [Inspiration]
 | [Emerald Grove](../locations/emerald-grove.md) | 50 | **Camaraderie in Bloodthirst** | **[Spill the blood](../quests/raid-the-emerald-grove.md) of the tieflings.** • When [Minthara](../creatures/minthara.md) comes to assault the grove, side with her.<br>• Mutually exclusive with Morally Acceptable Massacre, [A Headless Horde](soldier.md), and [Guardian of the Forgotten](folk-hero.md). |
 | [Emerald Grove](../locations/emerald-grove.md) | 50 | **Morally Acceptable Massacre** | **[Spill the blood](https://bg3.wiki/wiki/Defeat_the_Goblins) of the goblins.** • When [Minthara](../creatures/minthara.md) comes to assault the grove, pick [Zevlor's](../creatures/zevlor.md) side.<br>• Mutually exclusive with [Slaughter's Prize](criminal.md) and Camaraderie in Bloodthirst. |
 | [Goblin Camp](../locations/goblin-camp.md) | 25 | **Good Ol' Long Pig** | **Eat a chunk of the [cooked dwarf](https://bg3.wiki/wiki/Roasted_Dwarf_Belly).** • The inspiration is granted upon eating specifically the piece which is tended on the roaster skewer. The Dark Urge character only must eat the dwarf meat.<br>• The meat on the skewer is read-outlined. Taking it in plain sight is considered a theft. Taking and eating it after killing goblins still grants the inspiration. |
-| [Goblin Camp](../locations/goblin-camp.md) | 25 | **Now It's a Party!** | **Poison the [stolen ale](../world/booze-tub.md), slaughtering the goblins.** |
+| [Goblin Camp](../locations/goblin-camp.md) | 25 | **Now It's a Party!** | **Poison the [stolen ale](../meta/booze-tub.md), slaughtering the goblins.** |
 | [Grymforge](../locations/grymforge.md) | 50 | **Head of the Snake** | **Take [Nere's](../creatures/nere.md) [head](https://bg3.wiki/wiki/Nere's_Head).** • The interacting party member must pass the [Strength](../core-rules/abilities/strength.md) check to cut off the head from Nere's corpse. Not necessary the Dark Urge themselves. |
 | [Ravaged Beach](../locations/ravaged-beach.md) | 20 | **To Sleep, Perchance To Dream Tentacled Dreams** | **Close the [pinned mind flayer's](https://bg3.wiki/wiki/Mind_Flayer_(nautiloid_wreck)) eyes forever.** • Resist the mind flayer's mental influence, then kill it.[5] |
 | [Shattered Sanctum](../locations/shattered-sanctum.md) | 25 | **Grabbing the Poker with Both Hands** | **Torture [Liam](https://bg3.wiki/wiki/Liam).** • The option to torture Liam is not available to [Drow](../races/drow.md) characters or those [disguised](../spells/level-1/disguise-self.md) as such. To do this, they must be disguised as anyone but a drow (or change the disguise accordingly).<br>• It is possible to torture but not kill, and then save Liam. |

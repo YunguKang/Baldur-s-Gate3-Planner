@@ -66,7 +66,7 @@ Items and [containers](../items/other/containers.md) can be placed on the ground
 Certain story events can render previous camps permanently inaccessible, which carries the risk of losing items not placed in, or collected by, the camp chest. These include:
 
 - Destroying [Crèche Y'llek](creche-yllek.md) – Optional, locks out access to the Crèche campsite
-- Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) – Locks out access to all [Act One](../unsorted/act-one.md) campsites
+- Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) – Locks out access to all [Act One](../quests/acts/act-one.md) campsites
 - Leaving [Act Two](../quests/acts/act-two.md) – Locks out access to all Act Two campsites
 - Leaving the Wyrm's Lookout campsite – Locks out access to it
 - Setting sail for the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) – Locks out access to all campsites and, consequently, the Traveller's Chest

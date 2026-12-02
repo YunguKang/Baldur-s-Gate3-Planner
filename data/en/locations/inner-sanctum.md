@@ -15,7 +15,7 @@ wiki_categories:
 
 # Inner Sanctum
 
-The **Inner Sanctum** is a [Location](https://bg3.wiki/wiki/Location) within the [Emerald Grove](emerald-grove.md) in [Act One](../unsorted/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Inner Sanctum** is a [Location](https://bg3.wiki/wiki/Location) within the [Emerald Grove](emerald-grove.md) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ The power to... protect my people... sanctuary... „
 
@@ -74,7 +74,7 @@ To the north of the central cavern is a large chamber behind another movable sto
 
 The healer [Nettie](../creatures/nettie.md) can be found here, tending to a [Wounded Bird](https://bg3.wiki/wiki/Wounded_Bird). After casting a spell[3], Nettie leaves the bird alone and is ready to speak with the player character. After explaining their problem, Nettie invites them into the Enclave Library, where she intends to poison them; she sees death as the only solution to prevent them from turning into an illithid. However, she can be convinced to give the party a chance or relent while trying to poison them (see Nettie's page for all interactions).
 
-A player character using [Speak with Animals](../spells/level-1/speak-with-animals.md) can also talk to the exhausted bird Nettie healed. They can let her rest or prod her wounded wing, forcing her to speak and subsequently die of exhaustion. Doing this is considered an [oathbreaking action](../classes/paladin.md) for [Paladins](../classes/paladin.md) of any Oath. [Dark Urge](../characters/the-dark-urge-origin.md) characters have a unique dialogue option to *"tear her wings off"*. Doing so grants them the [Indulge Thine Appetites](../backgrounds/haunted-one.md) inspiration, if it was not yet obtained.
+A player character using [Speak with Animals](../spells/level-1/speak-with-animals.md) can also talk to the exhausted bird Nettie healed. They can let her rest or prod her wounded wing, forcing her to speak and subsequently die of exhaustion. Doing this is considered an [oathbreaking action](../classes/paladin.md) for [Paladins](../classes/paladin.md) of any Oath. [Dark Urge](../creatures/the-dark-urge-origin.md) characters have a unique dialogue option to *"tear her wings off"*. Doing so grants them the [Indulge Thine Appetites](../backgrounds/haunted-one.md) inspiration, if it was not yet obtained.
 
 Near one of the stone beds lies a [Druid Notebook](https://bg3.wiki/wiki/Druid_Notebook). Its text contains one of the first mentions of the [Shadow Curse](../lore/shadow-curse.md) and its effects.
 
@@ -115,7 +115,7 @@ Characters with certain classes can recognise what a mural depicts without a ski
 
 Succeeding all checks grants the [Roots of the Grove](../backgrounds/sage.md) inspiration for characters with the [Sage](../backgrounds/sage.md) background. However, it is not necessary to pass all the checks with a single party member to earn the inspiration point, nor does the one with the Sage background need to pass the checks. Recovering the whole story also earns the [A Story for the Ages](../backgrounds/entertainer.md) inspiration for characters with the [Entertainer](../backgrounds/entertainer.md) background (the second possible way to obtain it). Understanding all the frescos can provide unique dialogue options and additional leverage in dealing with Kagha when the Shadow Druids are revealed.
 
-Examining the grove murals with [Shadowheart](../creatures/shadowheart.md) in the party can progress her personal quest, either [companion](https://bg3.wiki/wiki/Daughter_of_Darkness) or [origin](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin)), but only if the party already know she is a disciple of [Shar](../unsorted/shar.md). Seeing the murals, she recalls the [Dark Justiciars](../races/dark-justiciar.md), an order of elite Sharran warriors, and her dreams of becoming one herself.
+Examining the grove murals with [Shadowheart](../creatures/shadowheart.md) in the party can progress her personal quest, either [companion](https://bg3.wiki/wiki/Daughter_of_Darkness) or [origin](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin)), but only if the party already know she is a disciple of [Shar](../creatures/shar.md). Seeing the murals, she recalls the [Dark Justiciars](../races/dark-justiciar.md), an order of elite Sharran warriors, and her dreams of becoming one herself.
 
 ## Related Locations
 

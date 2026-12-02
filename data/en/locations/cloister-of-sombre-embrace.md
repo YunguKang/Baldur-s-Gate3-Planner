@@ -22,7 +22,7 @@ The **Cloister of Sombre Embrace** is a [Location](https://bg3.wiki/wiki/Locatio
 
 ## Overview
 
-The **Cloister of Sombre Embrace** is the regional base of operations for the devout followers of [Shar](../unsorted/shar.md), the goddess of darkness, void and loss. It was founded and developed by [Viconia DeVir](../creatures/viconia-devir.md), who is currently its leader, under the title of Mother Superior.
+The **Cloister of Sombre Embrace** is the regional base of operations for the devout followers of [Shar](../creatures/shar.md), the goddess of darkness, void and loss. It was founded and developed by [Viconia DeVir](../creatures/viconia-devir.md), who is currently its leader, under the title of Mother Superior.
 
 The cloister lies deep beneath the cover named the [House of Grief](house-of-grief.md), nominally a healing establishment located in the Steeps district of Baldur's Gate city. It is available only through a secret passage inside this building. The House of Grief allows devotees to raise funds for the cloister and gather information which may prove useful for strengthening Shar's influence in Baldur's Gate and beyond.
 
@@ -82,7 +82,7 @@ In the ruins along the southern edge of the cave at X: -453 Y: -1674 lies a skel
 
 ## Companion interactions
 
-The Cloister of Sombre Embrace is the focal point of [Shadowheart's](../creatures/shadowheart.md) personal quest, both [origin](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin)) and [companion](https://bg3.wiki/wiki/Daughter_of_Darkness). Thus, all interactions within the cloister depend heavily on Shadowheart's ultimate choice between [Shar](../unsorted/shar.md) and [Selûne](../unsorted/selune.md) in the end of [Act Two](../quests/acts/act-two.md). Shadowheart's passing comments uttered along exploring various areas within the cloister differ as well.
+The Cloister of Sombre Embrace is the focal point of [Shadowheart's](../creatures/shadowheart.md) personal quest, both [origin](https://bg3.wiki/wiki/Daughter_of_Darkness_(Origin)) and [companion](https://bg3.wiki/wiki/Daughter_of_Darkness). Thus, all interactions within the cloister depend heavily on Shadowheart's ultimate choice between [Shar](../creatures/shar.md) and [Selûne](../creatures/selune.md) in the end of [Act Two](../quests/acts/act-two.md). Shadowheart's passing comments uttered along exploring various areas within the cloister differ as well.
 
 If the party gain access into the cloister without Shadowheart present, they meet no hostility (unless they killed the staff in the House of Grief). However, some areas will remain inaccessible for them. Once they reach Viconia de Vir in the main chamber, a cut-scene starts. In this scene, Viconia demands the party bring Shadowheart to the Cloister, which starts the [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia) quest.
 
@@ -120,7 +120,7 @@ Regardless of the outcome, Shadowheart can find [Nocturne](https://bg3.wiki/wiki
 - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
 - [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
 - [Nocturne](https://bg3.wiki/wiki/Nocturne)
-- [Shar](../unsorted/shar.md)
+- [Shar](../creatures/shar.md)
 - [Viconia DeVir](../creatures/viconia-devir.md)
 
 ### Followers of Shar
@@ -196,7 +196,7 @@ Regardless of the outcome, Shadowheart can find [Nocturne](https://bg3.wiki/wiki
 
 ## Notes and references
 
-1. ↑ Exploring various interactive items anywhere further around the cloister has the same priority. Shadowheart's comments vary depending on her loyalty either to [Shar](../unsorted/shar.md) or [Selûne](../unsorted/selune.md).
+1. ↑ Exploring various interactive items anywhere further around the cloister has the same priority. Shadowheart's comments vary depending on her loyalty either to [Shar](../creatures/shar.md) or [Selûne](../creatures/selune.md).
 2. ↑ If Shadowheart swayed to Selûne, Nocturne indeed disappears after a long rest. If she remains loyal to Shar, Nocturne stays in the dormitories and can be traded with until the endgame.
 3. ↑ This is the only place where the party can pick up no less than eight flowers for free.
 4. ↑ The [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar) journal at the chamber entrance mentions a githyanki "T'reshk Lir". However, this might be a name or misspelled words for *"Crèche K'liir"*

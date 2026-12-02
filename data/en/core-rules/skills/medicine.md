@@ -27,7 +27,7 @@ Characters who are **proficient** in Medicine can add their [Proficiency Bonus](
 
 The following backgrounds grant proficiency in **Medicine**:
 
-- [Haunted One](../../backgrounds/haunted-one.md) ([Dark Urge](../../characters/the-dark-urge-origin.md) only)
+- [Haunted One](../../backgrounds/haunted-one.md) ([Dark Urge](../../creatures/the-dark-urge-origin.md) only)
 
 The following classes can choose to select **Medicine** as a proficient skill at Level 1:
 

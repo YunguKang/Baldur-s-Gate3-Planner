@@ -365,7 +365,7 @@ The powers below are for those gained at level 1. See Level 6 below for subclass
 - [Jacelyn](../creatures/jacelyn.md)
 - [Klaus](../creatures/klaus.md)
 - [Mizora](../creatures/mizora.md)
-- [The Dark Urge](../characters/the-dark-urge-origin.md) (default class)
+- [The Dark Urge](../creatures/the-dark-urge-origin.md) (default class)
 
 ## See also
 

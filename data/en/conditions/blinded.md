@@ -36,7 +36,7 @@ uids:
 - Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
 - Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
-[Blinded](../unsorted/blinded-status-group.md)
+[Blinded](technical/blinded-status-group.md)
 
 ## Technical details
 

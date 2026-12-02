@@ -282,7 +282,7 @@ Engaging in the primary scene has no effect on other ongoing romances, even when
 
 The Emperor's existence confirms the [Dream Guardian](dream-guardian.md) as being an illithid influence, albeit in a different way.
 
-In [Early Access](../meta/early-access.md), the Dream Guardian (known then as Dream Visitor) was implied to be a mental manifestation of the player character's tadpole, or even the [Absolute](../unsorted/absolute.md) itself, as it eased them towards using their powers more, as well as showing them a future of domination and control. During this time the player character also felt urges of violence towards the Dream Visitor which are slightly reminiscent of the [Dark Urge](../characters/the-dark-urge-origin.md)'s unique interactions in the final game.
+In [Early Access](../meta/early-access.md), the Dream Guardian (known then as Dream Visitor) was implied to be a mental manifestation of the player character's tadpole, or even the [Absolute](../unsorted/absolute.md) itself, as it eased them towards using their powers more, as well as showing them a future of domination and control. During this time the player character also felt urges of violence towards the Dream Visitor which are slightly reminiscent of the [Dark Urge](the-dark-urge-origin.md)'s unique interactions in the final game.
 
 In the Full Release, the Emperor plays a similar role, in the sense that it also encourages the player to expand their potential through using the tadpole's power, but is much less aggressive. In addition, its interests seem to be aligned against the [Absolute](../unsorted/absolute.md).
 

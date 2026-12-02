@@ -57,7 +57,7 @@ All healing potions also remove the condition [Burning](../../conditions/burning
 | [Potion of Mind Reading](potion-of-mind-reading.md) | [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) | Until long rest | 20 | 1 | No | 3 [Mergrass](../other/mergrass.md) + any [Sublimate](../../core-rules/alchemy.md) |
 | [Potion of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep) | [Sleeping](../../conditions/sleeping.md) | 3 | 25 | –[4] | Yes | - |
 | [Potion of Speed](potion-of-speed.md) | [Hastened](../../conditions/hastened-condition.md) | 3 | 20 | 1[5] | Yes | 3 [Hyena Ear](../other/hyena-ear.md) + any [Salt](../../core-rules/alchemy.md) |
-| [Remedial Potion](remedial-potion.md) | Removes [blindness](../../unsorted/blinded-status-group.md), [disease](../../unsorted/diseased-status-group.md), [poisoned](../../conditions/technical/poisoned-status-group.md), [paralyzation](../../conditions/technical/paralyzed-status-group.md), [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)), and [Silenced](../../conditions/silenced.md) | - | 25 | 6 | Yes | 3 [Xorn Scales](../other/xorn-scales.md) + any [Suspension](../../core-rules/alchemy.md) |
+| [Remedial Potion](remedial-potion.md) | Removes [blindness](../../conditions/technical/blinded-status-group.md), [disease](../../conditions/technical/diseased-status-group.md), [poisoned](../../conditions/technical/poisoned-status-group.md), [paralyzation](../../conditions/technical/paralyzed-status-group.md), [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)), and [Silenced](../../conditions/silenced.md) | - | 25 | 6 | Yes | 3 [Xorn Scales](../other/xorn-scales.md) + any [Suspension](../../core-rules/alchemy.md) |
 
 1. ↑ Trade level means here the level requirement for buying the consumable item.
 2. ↑ Potions of Angelic Reprieve can only be bought from [Koll](https://bg3.wiki/wiki/Koll_(kobold)), [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv), and [Lucretious](https://bg3.wiki/wiki/Lucretious).
@@ -67,7 +67,7 @@ All healing potions also remove the condition [Burning](../../conditions/burning
 
 ## Hag's potions
 
-These potions are at the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md) in the Acrid Workshop in [Act One](../../unsorted/act-one.md). Some are also in her lair under the [Blushing Mermaid](../../locations/the-blushing-mermaid.md) in [Act Three](../../quests/acts/act-three.md). Unlike other potions, most of these do not have positive effects. While they primarily exist as background flavour for [Auntie Ethel](../../creatures/auntie-ethel.md) and their related actions, they may also be useful when utilized judiciously for certain battles (e.g., bosses).
+These potions are at the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md) in the Acrid Workshop in [Act One](../../quests/acts/act-one.md). Some are also in her lair under the [Blushing Mermaid](../../locations/the-blushing-mermaid.md) in [Act Three](../../quests/acts/act-three.md). Unlike other potions, most of these do not have positive effects. While they primarily exist as background flavour for [Auntie Ethel](../../creatures/auntie-ethel.md) and their related actions, they may also be useful when utilized judiciously for certain battles (e.g., bosses).
 
 Aside from the effects listed in their in-game descriptions, these all have unlisted negative/positive effects (see individual wiki pages for details).
 
@@ -109,11 +109,11 @@ These potions are one-of-a-kind, some of which have powerful effects.
 | Name | Condition | Duration | Effect |
 |---|---|---|---|
 | [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote) | [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote_(condition)) | 10 | Grants [Poison](../../core-rules/damage-types/poison.md) resistance and nullifies certain [Duergar](../../races/dwarf.md) poisons. |
-| [Elixir of Health](https://bg3.wiki/wiki/Elixir_of_Health) | - | - | Neutralize all [poisons](../../conditions/technical/poisoned-status-group.md), [blindness](../../unsorted/blinded-status-group.md), [petrification](../../conditions/technical/petrified-status-group.md), and [diseases](../../unsorted/diseased-status-group.md). |
+| [Elixir of Health](https://bg3.wiki/wiki/Elixir_of_Health) | - | - | Neutralize all [poisons](../../conditions/technical/poisoned-status-group.md), [blindness](../../conditions/technical/blinded-status-group.md), [petrification](../../conditions/technical/petrified-status-group.md), and [diseases](../../conditions/technical/diseased-status-group.md). |
 | [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus) | [Curative Antidote](https://bg3.wiki/wiki/Curative_Antidote) | 1 | Neutralizes all [poisons](../../conditions/technical/poisoned-status-group.md) and grant [Advantage](../../core-rules/advantage.md) on Saving Throws against poisons. |
-| [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir) | [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | 10 | Goes into a protective coma. They become [Resistant](../../core-rules/resistances.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md). [Disease](../../unsorted/diseased-status-group.md) and [poison](../../conditions/technical/poisoned-status-group.md) no longer have any effect. |
+| [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir) | [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | 10 | Goes into a protective coma. They become [Resistant](../../core-rules/resistances.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md). [Disease](../../conditions/technical/diseased-status-group.md) and [poison](../../conditions/technical/poisoned-status-group.md) no longer have any effect. |
 | [Potion of Everlasting Vigour](potion-of-everlasting-vigour.md) | - | Permanent | Increases your [Strength](../../core-rules/abilities/strength.md) by 2. |
-| [Potion of Vitality](https://bg3.wiki/wiki/Potion_of_Vitality) | - | - | Cures any [Poisoned](../../conditions/technical/poisoned-status-group.md) or [Diseased](../../unsorted/diseased-status-group.md) |
+| [Potion of Vitality](https://bg3.wiki/wiki/Potion_of_Vitality) | - | - | Cures any [Poisoned](../../conditions/technical/poisoned-status-group.md) or [Diseased](../../conditions/technical/diseased-status-group.md) |
 
 ## Legacy potions
 

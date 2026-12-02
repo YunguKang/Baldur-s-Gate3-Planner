@@ -57,13 +57,13 @@ Weapons can have various special properties.[2]
 | Can't Dual Wield | Cannot be dual wielded with another weapon, even if there is a hand free. |
 | [Dippable](../../features/actions/dip.md) | This weapon can be [Dipped](../../features/actions/dip.md) into various surfaces to receive temporary bonuses. |
 | [Enchantment](../../core-rules/enchantment.md) (+1, +2, +3) | This weapon is magically enchanted. You also add the corresponding bonuses (+1, +2, etc.) to any attack and damage rolls made with this weapon. |
-| [Finesse](../../unsorted/finesse.md) | You use the higher of your Strength and Dexterity for attack and damage rolls. |
+| [Finesse](../weapon-properties/finesse.md) | You use the higher of your Strength and Dexterity for attack and damage rolls. |
 | [Light](../weapon-properties/light-weapon-property.md) | Can be wielded in your off-hand as a secondary weapon, if your main-hand weapon is also light. |
 | Range | Every ranged weapon has a normal range and a long range. Creatures beyond normal range but within long range can be attacked, albeit with [Disadvantage](../../core-rules/advantage.md). Creatures outside of long range cannot be attacked. |
-| [Extra Reach](../../unsorted/extra-reach.md) | A melee weapon with this property can be used to attack enemies up to 2.5 m (8 ft) away, instead of the regular 1.5 m (5 ft). |
+| [Extra Reach](../weapon-properties/extra-reach.md) | A melee weapon with this property can be used to attack enemies up to 2.5 m (8 ft) away, instead of the regular 1.5 m (5 ft). |
 | Silvered | (Not implemented.) Some monsters are immune or resistant to nonmagical weapons, but susceptible to silver weapons. |
 | Special | Various special rules apply to the weapon, explained in its description. |
-| [Thrown](../../unsorted/thrown.md) | A melee weapon with this property can be thrown[3][4][5] for a ranged attack, and benefits from the [Ability Score Modifier](../../core-rules/abilities.md) (Strength) and [Proficiency Bonus](../../core-rules/proficiency.md) as usual, instead of being treated as an Improvised Weapon. This combines with the Finesse property: if throwing a [Dagger](dagger.md), which has both Thrown and Finesse, the thrower's Dexterity Modifier is used for the attack and damage rolls. |
+| [Thrown](../weapon-properties/thrown.md) | A melee weapon with this property can be thrown[3][4][5] for a ranged attack, and benefits from the [Ability Score Modifier](../../core-rules/abilities.md) (Strength) and [Proficiency Bonus](../../core-rules/proficiency.md) as usual, instead of being treated as an Improvised Weapon. This combines with the Finesse property: if throwing a [Dagger](dagger.md), which has both Thrown and Finesse, the thrower's Dexterity Modifier is used for the attack and damage rolls. |
 | [Two-Handed](../weapon-properties/two-handed.md) | Indicates this is a two-handed weapon. It must be wielded with both hands when making an attack with it, but can still be just carried in one. |
 | [Versatile](../weapon-properties/versatile.md) | Indicates this is a versatile weapon. It can be used with one hand or both hands. Typically, using a versatile weapon with both hands offers higher maximum damage. |
 
@@ -288,10 +288,10 @@ List of all weapons categorized by rarity:
 ## Notes and references
 
 1. ↑ The Dual Wielder [feat](../../feats/feats.md) removes this limitation and also allows dual-wielding of versatile weapons, which are never light.
-2. ↑ In [Early Access](../../meta/early-access.md) there were two properties called [Heavy](../../unsorted/heavy-weapon-property.md) and Loading. These are properties in the tabletop game, but their effects were never implemented and did not make it into the final game.
-3. ↑ In most circumstances, throwing a weapon with the [Thrown](../../unsorted/thrown.md) tag only adds that weapon's [base damage](../../unsorted/thrown.md) along with the wielder's [Ability Score Modifier](../../core-rules/abilities.md) (Strength) and [Proficiency Bonus](../../core-rules/proficiency.md) as usual. Additional damage properties, such as [radiant](../../core-rules/damage-types/radiant.md) damage from the [Shining Staver-of-Skulls](shining-staver-of-skulls.md), are not applied.
-4. ↑ In most circumstances, throwing a weapon with the [Thrown](../../unsorted/thrown.md) tag does not add additional effects from [weapon actions](../../features/actions/weapon-actions.md).
-5. ↑ Items which specifically state they add a particular type of extra damage when thrown, such as [lightning](../../unsorted/lightning.md) damage from a [Lightning Jabber](lightning-jabber.md), will add their extra damage.
+2. ↑ In [Early Access](../../meta/early-access.md) there were two properties called [Heavy](../weapon-properties/heavy-weapon-property.md) and Loading. These are properties in the tabletop game, but their effects were never implemented and did not make it into the final game.
+3. ↑ In most circumstances, throwing a weapon with the [Thrown](../weapon-properties/thrown.md) tag only adds that weapon's [base damage](../weapon-properties/thrown.md) along with the wielder's [Ability Score Modifier](../../core-rules/abilities.md) (Strength) and [Proficiency Bonus](../../core-rules/proficiency.md) as usual. Additional damage properties, such as [radiant](../../core-rules/damage-types/radiant.md) damage from the [Shining Staver-of-Skulls](shining-staver-of-skulls.md), are not applied.
+4. ↑ In most circumstances, throwing a weapon with the [Thrown](../weapon-properties/thrown.md) tag does not add additional effects from [weapon actions](../../features/actions/weapon-actions.md).
+5. ↑ Items which specifically state they add a particular type of extra damage when thrown, such as [lightning](../../core-rules/damage-types/lightning.md) damage from a [Lightning Jabber](lightning-jabber.md), will add their extra damage.
 6. ↑ The distance added by extended range has not been measured to exactness, but the addition is not more than 5% of standard range.
 
 ￪ Back to top

@@ -253,7 +253,7 @@ Male
 
 > “ Lord... baaaack. Many-many die. „
 
-— 'Barnabus', greeting the male [Dark Urge](../characters/the-dark-urge-origin.md) character
+— 'Barnabus', greeting the male [Dark Urge](the-dark-urge-origin.md) character
 
 ## Involvement
 
@@ -273,7 +273,7 @@ After seeing a demonstration of Linsella's abilities, her controlling connection
 
 Asking Linsella to have 'Barnabus' speak, then failing the DC 16 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) results in 'Barnabus' dying from a heart attack.
 
-If the [Dark Urge](../characters/the-dark-urge-origin.md) severs Linsella's control over 'Barnabus', he grovels to his "Lord" (or "Lady"), and he and the two other gnolls become allies.
+If the [Dark Urge](the-dark-urge-origin.md) severs Linsella's control over 'Barnabus', he grovels to his "Lord" (or "Lady"), and he and the two other gnolls become allies.
 
 Resolving the situation in different ways may grant one or more of the following inspirations:
 

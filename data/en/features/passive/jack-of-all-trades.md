@@ -16,7 +16,7 @@ uids:
 
 # Jack of All Trades
 
-> For the similarly named achievement, see [Jack-of-all-Trades](../../unsorted/achievements.md).
+> For the similarly named achievement, see [Jack-of-all-Trades](../../meta/achievements.md).
 
 **Jack of All Trades** is a [Bard](../../classes/bard.md) passive feature. It adds half of their [Proficiency Bonus](../../core-rules/proficiency.md) to [Ability Checks](../../core-rules/abilities.md) they are not [Proficient](../../core-rules/proficiency.md) in.
 

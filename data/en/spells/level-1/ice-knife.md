@@ -49,14 +49,14 @@ properties:
 
 ## Description
 
-Throw a shard of ice that deals 1d10 [Piercing](../../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../../unsorted/cold.md) damage to anyone nearby. It leaves an [Ice](../../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
 This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 ## Properties
 
 - **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
-- **Damage: 3~22**: 1d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 2d6 [Cold](../../unsorted/cold.md)
+- **Damage: 3~22**: 1d10 [Piercing](../../core-rules/damage-types/piercing.md)+ 2d6 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
   - [Attack Roll](../../core-rules/attacks.md) (On Miss: The shard of ice still explodes.)
   - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: The damage from the explosion is negated)
@@ -66,7 +66,7 @@ This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
 ## At higher levels
 
-[Upcast](../spells.md): Casting this spell at a higher level deals an extra 1d6 [Cold](../../unsorted/cold.md) damage for each [Spell Slot Level](../spells.md) above 1st.
+[Upcast](../spells.md): Casting this spell at a higher level deals an extra 1d6 [Cold](../../core-rules/damage-types/cold.md) damage for each [Spell Slot Level](../spells.md) above 1st.
 
 ## Technical details
 

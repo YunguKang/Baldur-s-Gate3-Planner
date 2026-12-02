@@ -51,7 +51,7 @@ Female
 
 ### Family
 
-[Isobel Thorm](isobel.md) (partner)<br>[Selûne](../unsorted/selune.md) (mother)<br>[Shar](../unsorted/shar.md) (aunt)
+[Isobel Thorm](isobel.md) (partner)<br>[Selûne](selune.md) (mother)<br>[Shar](shar.md) (aunt)
 
 ## Stats
 
@@ -103,7 +103,7 @@ Female
 
 `SHA_Nightsong`
 
-**Dame Aylin**, also known by the moniker **Nightsong**, is an [Aasimar](../races/aasimar.md) and daughter of [Selûne](../unsorted/selune.md) who appears in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. She is first introduced during [Act Two](../quests/acts/act-two.md), and her story plays a key role in the mysteries surrounding the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Moonrise Towers](../locations/moonrise-towers.md). She can become a [Camp Follower](../characters/camp-followers.md) and later an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower).
+**Dame Aylin**, also known by the moniker **Nightsong**, is an [Aasimar](../races/aasimar.md) and daughter of [Selûne](selune.md) who appears in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. She is first introduced during [Act Two](../quests/acts/act-two.md), and her story plays a key role in the mysteries surrounding the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Moonrise Towers](../locations/moonrise-towers.md). She can become a [Camp Follower](../characters/camp-followers.md) and later an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower).
 
 > “ Our Lady of Silver. Hear me! She Who Guides, the Moonmaiden Selûne - MOTHER OF THE SO-CALLED NIGHTSONG. THE NIGHTSONG IS NO MORE! „
 
@@ -113,7 +113,7 @@ Female
 
 ### Background
 
-Dame Aylin is a daughter of the goddess [Selûne](../unsorted/selune.md), and therefore is effectively immortal. Many characters, including the [necromancer](https://bg3.wiki/wiki/Necromancer) [Balthazar](balthazar.md), sought to or participated in the imprisonment of Aylin to exploit this immortality for their own purposes.
+Dame Aylin is a daughter of the goddess [Selûne](selune.md), and therefore is effectively immortal. Many characters, including the [necromancer](https://bg3.wiki/wiki/Necromancer) [Balthazar](balthazar.md), sought to or participated in the imprisonment of Aylin to exploit this immortality for their own purposes.
 
 Aylin's story is closely intertwined with that of cleric [Isobel](isobel.md). At the conclusion of Act Two, under the right circumstances, it is revealed that Aylin and Isobel are lovers.
 
@@ -131,7 +131,7 @@ If *Find the Nightsong* is completed with Aylin freed, she becomes an ally as pa
 
 Over a hundred years ago, Aylin was sent by her mother Selûne as an emissary to Isobel's town. The two met and fell in love at first sight.
 
-[Ketheric Thorm](ketheric-thorm.md), Isobel's father, was distrustful of Aylin's intentions. Aylin believed he was threatened by her and Isobel's love for each other, but both understood he was concerned for Aylin's status as an immortal. After Isobel died, a grief-stricken Ketheric turned to [Shar](../unsorted/shar.md). Under the influence of the Lady of Loss, he and Balthazar lured Aylin to the Shadowfell where they trapped and caged her.
+[Ketheric Thorm](ketheric-thorm.md), Isobel's father, was distrustful of Aylin's intentions. Aylin believed he was threatened by her and Isobel's love for each other, but both understood he was concerned for Aylin's status as an immortal. After Isobel died, a grief-stricken Ketheric turned to [Shar](shar.md). Under the influence of the Lady of Loss, he and Balthazar lured Aylin to the Shadowfell where they trapped and caged her.
 
 While trapped in the Shadowfell, Ketheric fed on Aylin's immortality as she was murdered again and again by Shar's [Dark Justiciars](../races/dark-justiciar.md) as part of their trials to become anointed. Though imprisoned and having seen Isobel's dead body, she never stopped hoping the two would be reunited, dreaming each night that Isobel would return to her.
 
@@ -229,7 +229,7 @@ Her equipment is not lootable or pickpocketable but can be accessed via mods / t
 
 > Main article: [Aylin/Cut content](https://bg3.wiki/wiki/Aylin/Cut_content)
 
-According to the datamined content, the **Nightsong** was a [cleric](../classes/cleric.md) of [Shar](../unsorted/shar.md) and was supposed to be a potential boss fight, her abilities and voice lines can be seen on YouTube.[3]
+According to the datamined content, the **Nightsong** was a [cleric](../classes/cleric.md) of [Shar](shar.md) and was supposed to be a potential boss fight, her abilities and voice lines can be seen on YouTube.[3]
 
 ## Notes
 

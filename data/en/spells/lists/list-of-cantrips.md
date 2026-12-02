@@ -41,19 +41,19 @@ This is a list of all **cantrips** in *Baldur's Gate 3*. Cantrips are level 0 sp
 | [Bursting Sinew](../level-0/bursting-sinew.md) | C |  | Action | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d10 [Piercing](../../core-rules/damage-types/piercing.md) |
 | [Dancing Lights](../level-0/dancing-lights.md) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
 | [Eldritch Blast](../level-0/eldritch-blast.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Force](../../core-rules/damage-types/force.md) |
-| [Fire Bolt](../level-0/fire-bolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../unsorted/fire.md) |
+| [Fire Bolt](../level-0/fire-bolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../core-rules/damage-types/fire.md) |
 | [Friends](../level-0/friends.md) | C |  | Action | 10 turns | 9 m (30 ft) | - | - |
 | [Guidance](../level-0/guidance.md) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
 | [Light](../level-0/light.md) | C |  | Action | Until long rest | 1.5 m (5 ft) | - | - |
 | [Mage Hand](../level-0/mage-hand.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
 | [Minor Illusion](../level-0/minor-illusion.md) | C |  | Action | 10 turns | 18 m (60 ft) | - | - |
 | [Poison Spray](../level-0/poison-spray.md) | C |  | Action | - | 3 m (10 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Poison](../../core-rules/damage-types/poison.md) |
-| [Produce Flame](../level-0/produce-flame.md) | C |  | Action | Until long rest | Self | - | 1d8 [Fire](../../unsorted/fire.md) |
-| [Ray of Frost](../level-0/ray-of-frost.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](../../unsorted/cold.md) |
+| [Produce Flame](../level-0/produce-flame.md) | C |  | Action | Until long rest | Self | - | 1d8 [Fire](../../core-rules/damage-types/fire.md) |
+| [Ray of Frost](../level-0/ray-of-frost.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](../../core-rules/damage-types/cold.md) |
 | [Resistance (Cantrip)](https://bg3.wiki/wiki/Resistance_(Cantrip)) | C |  | Action | 10 turns | 1.5 m (5 ft) | - | - |
 | [Sacred Flame](../level-0/sacred-flame.md) | C |  | Action | - | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d8 [Radiant](../../core-rules/damage-types/radiant.md) |
 | [Shillelagh](../level-0/shillelagh.md) | C |  | Bonus Action | 10 turns | Self | - | - |
-| [Shocking Grasp](../level-0/shocking-grasp.md) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](../../unsorted/lightning.md) |
+| [Shocking Grasp](../level-0/shocking-grasp.md) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](../../core-rules/damage-types/lightning.md) |
 | [Thaumaturgy](../level-0/thaumaturgy.md) | C |  | Action | 10 turns | Self | - | - |
 | [Thorn Whip](../level-0/thorn-whip.md) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../../core-rules/damage-types/piercing.md) |
 | [Toll the Dead](../level-0/toll-the-dead.md) | C |  | Action | - | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) |
@@ -66,13 +66,13 @@ This is a list of all **cantrips** in *Baldur's Gate 3*. Cantrips are level 0 sp
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Conjure Us](https://bg3.wiki/wiki/Conjure_Us) | C |  | Action | - | 18 m (60 ft) | - | - |
-| [Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) | C |  | Bonus Action | 4 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Lightning](../../unsorted/lightning.md) |
-| [Firebolt?](../level-0/firebolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../unsorted/fire.md) |
-| [Hellflame Cleave](../level-0/hellflame-cleave.md) | C |  | Action | 1 turn | 3 m (10 ft) Cone | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>2d6 [Fire](../../unsorted/fire.md) |
+| [Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) | C |  | Bonus Action | 4 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Firebolt?](../level-0/firebolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../core-rules/damage-types/fire.md) |
+| [Hellflame Cleave](../level-0/hellflame-cleave.md) | C |  | Action | 1 turn | 3 m (10 ft) Cone | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>2d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Howl of the Dead](../level-0/howl-of-the-dead.md) | C |  | Bonus Action | 3 turns | 3 m (10 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Moonmote](../level-0/moonmote.md) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
 | [Pulling Web](https://bg3.wiki/wiki/Pulling_Web) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../../core-rules/damage-types/piercing.md) |
-| [Rays of Fire (Cantrip)](../level-0/rays-of-fire-cantrip.md) | C |  | Action | - | 18 m (60 ft) | - | 3d6 [Fire](../../unsorted/fire.md)<br>3d6 [Fire](../../unsorted/fire.md)<br>3d6 [Fire](../../unsorted/fire.md) |
+| [Rays of Fire (Cantrip)](../level-0/rays-of-fire-cantrip.md) | C |  | Action | - | 18 m (60 ft) | - | 3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Selûne's Dream](../level-0/selunes-dream.md) | C |  | Action | 2 turns | 1.5 m (5 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d8 [Healing](../../core-rules/healing.md) |
 | [Sorrowful Lash](../level-0/sorrowful-lash.md) | C |  | Bonus Action | - | 9 m (30 ft) | - | 1d4 + [Spellcasting modifier](../spells.md) [Piercing](../../core-rules/damage-types/piercing.md) |
 | [Stand Like Stone](https://bg3.wiki/wiki/Stand_Like_Stone) | C |  | Bonus Action | 1 turn | Self | - | - |
@@ -82,7 +82,7 @@ This is a list of all **cantrips** in *Baldur's Gate 3*. Cantrips are level 0 sp
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror) | C |  | Bonus Action | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 + 1 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Fiery Bolt](https://bg3.wiki/wiki/Fiery_Bolt) | C |  | Action | - | 8 m (27 ft) | - | 1d4 [Fire](../../unsorted/fire.md) |
+| [Fiery Bolt](https://bg3.wiki/wiki/Fiery_Bolt) | C |  | Action | - | 8 m (27 ft) | - | 1d4 [Fire](../../core-rules/damage-types/fire.md) |
 | [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) | C |  | Action | 3 turns | 18 m (60 ft) | [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) | 2d8 + 3 [Psychic](../../core-rules/damage-types/psychic.md) |
 | [Reach from Beyond](https://bg3.wiki/wiki/Reach_from_Beyond) | C |  | Action | - | 18 m (60 ft) | - | 2d4 + [Spellcasting modifier](../spells.md) [Necrotic](../../core-rules/damage-types/necrotic.md) |
 | [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) | C |  | Bonus Action | 10 turns | Self | - | - |

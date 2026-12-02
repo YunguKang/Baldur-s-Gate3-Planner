@@ -22,7 +22,7 @@ wiki_categories:
 |  |  | ↓ |  |  |
 |  |  | [Ravaged Beach](ravaged-beach.md) |  |  |
 
-The **Overgrown Ruins** is a [Location](https://bg3.wiki/wiki/Location) within the [Wilderness](https://bg3.wiki/wiki/Wilderness) in [Act One](../unsorted/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Overgrown Ruins** is a [Location](https://bg3.wiki/wiki/Location) within the [Wilderness](https://bg3.wiki/wiki/Wilderness) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Nothing but dust. Perhaps the faithful abandoned their god. Or their god abandoned them. „
 

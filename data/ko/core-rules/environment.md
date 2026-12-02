@@ -75,7 +75,7 @@ wiki_categories:
 
 환경 시스템은 자주 겹쳐서 전장을 바꾼다. 한 위치에 위험한 지면 효과, 시야를 가리는 구름, 험지가 동시에 있을 수 있다. 또한 지면 효과와 구름은 원소 피해 유형과 동적으로 상호작용한다.
 
-- *연쇄 반응:* [기름칠](surfaces/grease-surface.md)이나 [기름](https://bg3.wiki/wiki/Oil) 지면 효과에 [화염](../unsorted/fire.md) 피해를 가하면 불이 붙어 [화염](surfaces/fire-surface.md)이 되고, [물](surfaces/water-surface.md)에 [냉기](../unsorted/cold.md) 피해를 가하면 얼어서 [얼음](surfaces/ice.md)이 된다.
+- *연쇄 반응:* [기름칠](surfaces/grease-surface.md)이나 [기름](https://bg3.wiki/wiki/Oil) 지면 효과에 [화염](damage-types/fire.md) 피해를 가하면 불이 붙어 [화염](surfaces/fire-surface.md)이 되고, [물](surfaces/water-surface.md)에 [냉기](damage-types/cold.md) 피해를 가하면 얼어서 [얼음](surfaces/ice.md)이 된다.
 - *전술적 통제:* 구름으로 시야를 제한하면 원거리 전투원을 근접 거리로 끌어들일 수 있고, 험지에 위험한 지면 효과를 겹치면 적이 효과적으로 거리를 좁히지 못한다.
 
 환경을 효과적으로 활용하는 것은 전투 전과 전투 중 모두 매우 중요하다. 크리처의 이동을 통제하고, 시야를 제한하고, 위험 요소를 관리하면 직접 피해를 주는 것만큼, 어쩌면 그 이상으로 가치 있는 전술적 우위를 얻을 수 있다.

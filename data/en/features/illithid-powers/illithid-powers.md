@@ -21,7 +21,7 @@ wiki_categories:
 
 ## Overview
 
-Upon first crossing the bridge leading to the [Goblin Camp](../../locations/goblin-camp.md) in [Act One](../../unsorted/act-one.md), a cutscene involving the [Mysterious Artefact](../../items/other/mysterious-artefact.md) triggers. During the next [Long Rest](../../core-rules/resting.md), the player character and their companions are visited by the [Dream Guardian](../../creatures/dream-guardian.md) who encourages them to accept and wield the powers the tadpoles give. This dream starts the [Embrace Your Potential](../../quests/embrace-your-potential.md) quest, enabling the party to consume tadpoles in exchange for illithid powers.
+Upon first crossing the bridge leading to the [Goblin Camp](../../locations/goblin-camp.md) in [Act One](../../quests/acts/act-one.md), a cutscene involving the [Mysterious Artefact](../../items/other/mysterious-artefact.md) triggers. During the next [Long Rest](../../core-rules/resting.md), the player character and their companions are visited by the [Dream Guardian](../../creatures/dream-guardian.md) who encourages them to accept and wield the powers the tadpoles give. This dream starts the [Embrace Your Potential](../../quests/embrace-your-potential.md) quest, enabling the party to consume tadpoles in exchange for illithid powers.
 
 Once started, consuming a [parasite](../../items/consumables/mind-flayer-parasite-specimen.md) or recruiting Minthara unlocks the Illithid Powers skill tree.[2] Once unlocked, all Mind Flayer Parasite Specimens in the inventories of the player character and their companions are removed and added to the skill tree interface, where they can be used to unlock new Illithid Powers.
 

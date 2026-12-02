@@ -23,7 +23,7 @@ wiki_categories:
 
 ## About drow
 
-Drow are shaped by life in the subterranean [Underdark](../locations/underdark.md). Also known as dark elves, they possess keen senses adapted to its bioluminescent shadows and a natural affinity for magic. While many drow are bound to the ruthless, matriarchal society of the [Spider Queen](https://forgottenrealms.fandom.com/wiki/Spider_Queen) [Lolth](../unsorted/lolth.md), others – such as the Seldarine drow – reject her cruelty. While surface fear of Lolth-Sworn tyranny is well-earned, Seldarine drow who venture above must still endure that same hostility, forced to overcome a dark legacy they actively oppose.[1]
+Drow are shaped by life in the subterranean [Underdark](../locations/underdark.md). Also known as dark elves, they possess keen senses adapted to its bioluminescent shadows and a natural affinity for magic. While many drow are bound to the ruthless, matriarchal society of the [Spider Queen](https://forgottenrealms.fandom.com/wiki/Spider_Queen) [Lolth](../creatures/lolth.md), others – such as the Seldarine drow – reject her cruelty. While surface fear of Lolth-Sworn tyranny is well-earned, Seldarine drow who venture above must still endure that same hostility, forced to overcome a dark legacy they actively oppose.[1]
 
 ## Racial features
 
@@ -74,11 +74,11 @@ While player-characters do not, certain NPC drow characters have the following p
 
 ### The cult of Lolth
 
-The much-reviled matriarch of the drow pantheon, [Lolth](../unsorted/lolth.md) holds sway over spiders, the Underdark, and the wicked creatures of the Demonweb Pits. Her primary goal is to corrupt all drow, transforming them into heartless cultists.[2]
+The much-reviled matriarch of the drow pantheon, [Lolth](../creatures/lolth.md) holds sway over spiders, the Underdark, and the wicked creatures of the Demonweb Pits. Her primary goal is to corrupt all drow, transforming them into heartless cultists.[2]
 
 ### The clergy of Eilistraee
 
-[Eilistraee](../unsorted/eilistraee.md) is the goddess of the Seldarine drow, beauty, song, and freedom. The Dark Maiden desires balance between all races, and struggles against her mother Lolth's corrupt aims.
+[Eilistraee](../creatures/eilistraee.md) is the goddess of the Seldarine drow, beauty, song, and freedom. The Dark Maiden desires balance between all races, and struggles against her mother Lolth's corrupt aims.
 
 ### The cult of the Absolute
 
@@ -86,7 +86,7 @@ Various Lolth-sworn drow and at least one Seldarine drow can be found among the 
 
 ### Cleric deities
 
-Due to this split in religions among the drow, [Clerics](../classes/cleric.md) have their deities restricted based on their respective subrace. Lolth-sworn drow can only pick [Lolth](../unsorted/lolth.md), whereas Seldarine drow can pick the usual set of deities except for Lolth.
+Due to this split in religions among the drow, [Clerics](../classes/cleric.md) have their deities restricted based on their respective subrace. Lolth-sworn drow can only pick [Lolth](../creatures/lolth.md), whereas Seldarine drow can pick the usual set of deities except for Lolth.
 
 ## Equipment
 
@@ -98,7 +98,7 @@ The following items are drow-themed, but don't grant any associated bonuses in t
 
 - [Dostrealt's Piccolo](https://bg3.wiki/wiki/Dostrealt's_Piccolo) - a [flute](https://bg3.wiki/wiki/Flute) themed around [Captain Dostrealt](https://forgottenrealms.fandom.com/wiki/Dostrealt), a drow wizard.
 - [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md) - a [mace](../equipment/other/maces.md) themed around followers of Lolth.
-- [Phalar Aluve](../equipment/weapons/phalar-aluve.md) - a [longsword](../equipment/other/longswords.md) with [finesse](../unsorted/finesse.md) themed around Eilistraee and the Seldarine drow.
+- [Phalar Aluve](../equipment/weapons/phalar-aluve.md) - a [longsword](../equipment/other/longswords.md) with [finesse](../equipment/weapon-properties/finesse.md) themed around Eilistraee and the Seldarine drow.
 - [Ring of Salving](../equipment/rings/ring-of-salving.md) - a healing [ring](../equipment/other/rings.md) themed around followers of Eilistraee.
 - [Shadow of Menzoberranzan](../equipment/headwear/shadow-of-menzoberranzan.md) - a [cowl](../equipment/other/headwear.md) with a reference to the drow city of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan).
 - [Swordmaster Gloves](https://bg3.wiki/wiki/Swordmaster_Gloves) - a pair of [gloves](../equipment/other/handwear.md) themed around [Drizzt Do'Urden](https://bg3.wiki/wiki/Drizzt_Do'Urden), a famous drow adventurer.

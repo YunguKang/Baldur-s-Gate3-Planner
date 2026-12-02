@@ -79,5 +79,5 @@ Performing certain actions that align with this background rewards [Inspiration]
 
 1. ↑ It is possible to let Lae'zel make Zorru bow or kneel once to get [approval](../core-rules/approval.md), and then step in after.
 2. ↑ Unlike the letter, this way does not grant the similar inspiration for [Sage](sage.md) characters as well.
-3. ↑ The line itself may be general, or unique for [Bards](../classes/bard.md), [Barbarians](../classes/barbarian.md), [Rogues](../classes/rogue.md), [Halflings](../races/halfling.md) and for the [Dark Urge](../characters/the-dark-urge-origin.md). Using it inevitably starts a fight against Dolor and his doppelgangers.
+3. ↑ The line itself may be general, or unique for [Bards](../classes/bard.md), [Barbarians](../classes/barbarian.md), [Rogues](../classes/rogue.md), [Halflings](../races/halfling.md) and for the [Dark Urge](../creatures/the-dark-urge-origin.md). Using it inevitably starts a fight against Dolor and his doppelgangers.
 4. ↑ The dialogue file with real Lens does not have the *"WYR_OrinsImpersonation_CompletedLensInterview"* tag (Source files: `WYR_OrinsImpersonation_OrinJournalist`, `WYR_OrinsImpersonation_Journalist`.)

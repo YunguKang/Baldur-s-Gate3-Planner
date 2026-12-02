@@ -14,7 +14,7 @@ wiki_categories:
 
 # Dark Justiciar set
 
-The *Dark Justiciar* equipment is a set of armour themed after [Shar's](../../unsorted/shar.md) [Dark Justiciars](../../races/dark-justiciar.md). Their bonuses revolve around being [obscured](../../core-rules/obscurity.md).
+The *Dark Justiciar* equipment is a set of armour themed after [Shar's](../../creatures/shar.md) [Dark Justiciars](../../races/dark-justiciar.md). Their bonuses revolve around being [obscured](../../core-rules/obscurity.md).
 
 ### Discoverable
 

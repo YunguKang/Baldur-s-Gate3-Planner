@@ -39,4 +39,4 @@ Classes:
 ## Notes
 
 - Beguiling Defences does not reflect charm as it does in 5e. There is also an icon for the reflection portion in the game files, leading to a misconception that it was, in fact, implemented:
-- Prevents any condition in the [Charmed](../../unsorted/charmed-status-group.md) status group, not just the *Charmed* condition.
+- Prevents any condition in the [Charmed](../../conditions/technical/charmed-status-group.md) status group, not just the *Charmed* condition.

@@ -45,7 +45,7 @@ wiki_categories:
 - [예능인](https://bg3.wiki/wiki/Entertainer) - [브리나 브라이트송](https://bg3.wiki/wiki/Brinna_Brightsong)
 - [민중 영웅](https://bg3.wiki/wiki/Folk_Hero) - [윌](https://bg3.wiki/wiki/Wyll), [민스크](https://bg3.wiki/wiki/Minsc), [단톤](https://bg3.wiki/wiki/Danton)
 - [길드 장인](https://bg3.wiki/wiki/Guild_Artisan) - [재슬린](https://bg3.wiki/wiki/Jacelyn)
-- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One) - [어둠의 충동](../characters/the-dark-urge-origin.md) 전용
+- [귀신 들린 자](https://bg3.wiki/wiki/Haunted_One) - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) 전용
 - [귀족](https://bg3.wiki/wiki/Noble) - [민타라](https://bg3.wiki/wiki/Minthara)와 [케르즈](https://bg3.wiki/wiki/Kerz)
 - [이방인](https://bg3.wiki/wiki/Outlander) - [카를라크](https://bg3.wiki/wiki/Karlach), [할신](https://bg3.wiki/wiki/Halsin), [엘드라 루스린](https://bg3.wiki/wiki/Eldra_Luthrinn), [시나지스](https://bg3.wiki/wiki/Sina'zith)
 - [현자](https://bg3.wiki/wiki/Sage) - [게일](https://bg3.wiki/wiki/Gale)과 [퍼잘럼프 경](https://bg3.wiki/wiki/Sir_Fuzzalump)

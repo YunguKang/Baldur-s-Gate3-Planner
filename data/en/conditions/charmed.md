@@ -23,13 +23,13 @@ uids:
 
 # Charmed
 
-> "Charmed" redirects here. For the group of conditions, see [Charmed (status group)](../unsorted/charmed-status-group.md). For the condition granted by Charm Animals and Plants, see [Charmed (Charm Animals and Plants)](https://bg3.wiki/wiki/Charmed_(Charm_Animals_and_Plants)).
+> "Charmed" redirects here. For the group of conditions, see [Charmed (status group)](technical/charmed-status-group.md). For the condition granted by Charm Animals and Plants, see [Charmed (Charm Animals and Plants)](https://bg3.wiki/wiki/Charmed_(Charm_Animals_and_Plants)).
 
 **Charmed**
 
 - Cannot attack the spellcaster. The spellcaster has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) in dialogue.
 
-[Charmed](../unsorted/charmed-status-group.md)
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 

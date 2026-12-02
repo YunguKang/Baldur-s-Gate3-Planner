@@ -23,7 +23,7 @@ wiki_categories:
 |  |  | ↓ |  |  |
 |  |  | [Roadside Cliffs](https://bg3.wiki/wiki/Roadside_Cliffs) |  |  |
 
-The **Emerald Grove** (also known as the **Druid's Grove**) is a [Location](https://bg3.wiki/wiki/Location) within the [Wilderness](https://bg3.wiki/wiki/Wilderness) in [Act One](../unsorted/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+The **Emerald Grove** (also known as the **Druid's Grove**) is a [Location](https://bg3.wiki/wiki/Location) within the [Wilderness](https://bg3.wiki/wiki/Wilderness) in [Act One](../quests/acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ By Silvanus, the Forest Father, we are granted balance.
 > By Silvanus, the Old Oak, all death begets life.
@@ -59,7 +59,7 @@ Near the main entrance of the Emerald Grove, [Nadira](../creatures/nadira.md) is
 
 From Nadira's lookout post, a path winds down from the hill toward an elevator to the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool). The elevator is initially blocked in its lower position by the slumbering bear [Tuffet](https://bg3.wiki/wiki/Tuffet), who must be coaxed to move. Otherwise, [Feather Fall](../spells/level-1/feather-fall.md) can be used to descend. At X: 262 Y: 467 is a buried chest which contains gold and random [alchemical ingredients](../core-rules/alchemy.md). It requires a DC 12 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) to detect it.
 
-Near the upper level of the elevator at X: 239 Y: 467, an aggressively territorial squirrel named [Timber](https://bg3.wiki/wiki/Timber) hops around. The party can decide whether to placate the squirrel or punt her into the nearby rocks. The [Dark Urge](../characters/the-dark-urge-origin.md) can only control this choice if [Speak with Animals](../spells/level-1/speak-with-animals.md) is active. Otherwise, their Urge acts for them. Killing Timber in this way awards [Indulge Thine Appetites](../backgrounds/haunted-one.md), if it has not been obtained yet. If placated, Timber gives the party a rare alchemical ingredient, a [Hyena Ear](../items/other/hyena-ear.md).
+Near the upper level of the elevator at X: 239 Y: 467, an aggressively territorial squirrel named [Timber](https://bg3.wiki/wiki/Timber) hops around. The party can decide whether to placate the squirrel or punt her into the nearby rocks. The [Dark Urge](../creatures/the-dark-urge-origin.md) can only control this choice if [Speak with Animals](../spells/level-1/speak-with-animals.md) is active. Otherwise, their Urge acts for them. Killing Timber in this way awards [Indulge Thine Appetites](../backgrounds/haunted-one.md), if it has not been obtained yet. If placated, Timber gives the party a rare alchemical ingredient, a [Hyena Ear](../items/other/hyena-ear.md).
 
 ### The Hollow
 
@@ -105,7 +105,7 @@ The area offers the quest [Investigate the Beach](https://bg3.wiki/wiki/Investig
 
 > Main article: [Underground Passage](underground-passage.md)
 
-The Underground Passage is a tunnel connecting the Hollow and the Enclave Library with the [Forest](https://bg3.wiki/wiki/Forest). It is trapped with several guardian statues which hurl flames at any trespassers in sight. The flames deal 2d6 [Fire](../unsorted/fire.md) damage and also inflict 3 turns of [Burning](../conditions/burning.md) on a failed [DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
+The Underground Passage is a tunnel connecting the Hollow and the Enclave Library with the [Forest](https://bg3.wiki/wiki/Forest). It is trapped with several guardian statues which hurl flames at any trespassers in sight. The flames deal 2d6 [Fire](../core-rules/damage-types/fire.md) damage and also inflict 3 turns of [Burning](../conditions/burning.md) on a failed [DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
 
 In the passage the party can save [Findal](../creatures/findal.md) from several goblins scouts searching a path inside the grove.
 
@@ -117,7 +117,7 @@ The frescos in the [Inner Sanctum](inner-sanctum.md) depict the legacy of the Em
 
 Having claimed the land, the Druids set to drive out the monsters from their new demesne. They mustered all the might of nature to prevail.
 
-However, their strife was not over. Referred to as the *"Darkest Hour"*, the Druids enter a concord with the [Harpers](https://bg3.wiki/wiki/Harpers) to fight "the shade" - the growing aggressive presence of the followers of [Shar](../unsorted/shar.md) in the region, led by the general [Ketheric Thorm](../creatures/ketheric-thorm.md).
+However, their strife was not over. Referred to as the *"Darkest Hour"*, the Druids enter a concord with the [Harpers](https://bg3.wiki/wiki/Harpers) to fight "the shade" - the growing aggressive presence of the followers of [Shar](../creatures/shar.md) in the region, led by the general [Ketheric Thorm](../creatures/ketheric-thorm.md).
 
 Together, they battled against Sharran army. The final fresco depicts a group of victorious allies, a Sharran helmet lying broken at their feet.
 

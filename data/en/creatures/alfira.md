@@ -154,7 +154,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../unsorted/fire.md).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -210,7 +210,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../unsorted/fire.md).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -266,7 +266,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../unsorted/fire.md).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -354,7 +354,7 @@ During [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md), Alfira's c
 
 #### The Dark Urge
 
-If the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), after crossing the bridge to the [Blighted Village](../meta/blighted-village.md), whether she has been spoken with or not, Alfira visits the camp once the party prepares to long rest. Regardless of the player character's choice to allow her to spend the night at camp or not, they wake up to find her disemboweled by their own hands, earning the [Snipping the Chords](../backgrounds/haunted-one.md) inspiration. They can decide whether or not to hide the evidence, embrace their handiwork (which causes [Paladins](../classes/paladin.md) to break their Oath) or be horrified by it.
+If the [Dark Urge](the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), after crossing the bridge to the [Blighted Village](../meta/blighted-village.md), whether she has been spoken with or not, Alfira visits the camp once the party prepares to long rest. Regardless of the player character's choice to allow her to spend the night at camp or not, they wake up to find her disemboweled by their own hands, earning the [Snipping the Chords](../backgrounds/haunted-one.md) inspiration. They can decide whether or not to hide the evidence, embrace their handiwork (which causes [Paladins](../classes/paladin.md) to break their Oath) or be horrified by it.
 
 To keep Alfira alive, she must be [knocked out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) in the Emerald Grove before taking the long rest that triggers her visit. If Alfira is already dead, knocked out, or otherwise unavailable immediately prior to the party's committing to a rest, she is replaced by the [dragonborn](../races/dragonborn.md) [bard](../classes/bard.md) [Quil](quil-grootslang.md).
 
@@ -381,7 +381,7 @@ If Lakrissa survives as well, she waits tables at the Elfsong, and may occasiona
 
 Alfira's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
-Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](../characters/the-dark-urge-origin.md).
+Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](the-dark-urge-origin.md).
 
 [3]
 
@@ -468,7 +468,7 @@ Alfira can be met on the roof of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfs
 
 ## Notes and references
 
-1. ↑ Alfira can be recruited as a temporary companion. However, she is only recruitable if the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md) and there is room for her in the active party – see [Notes for Patch 7](https://baldursgate3.game/news/patch-7-now-live_121/). Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character. Known limitations include: • Not having the [Dip](../features/actions/dip.md), [Help](../features/actions/help.md), or [Hide](../features/actions/hide.md) [actions](../core-rules/actions.md) (cannot use [Stealth](../core-rules/skills/stealth.md) or [Pickpocket](../core-rules/stealing.md))<br>• Reduced hit point increases<br>• Lacking Bard spells<br>• Having a much higher Intelligence than Charisma<br>• When Alfira joins the party, she has the Tiefling race applied to her a second time, granting her an 18 m (60 ft) [movement speed](../core-rules/resources.md).<br>• Alfira has also some dialogue lines related to being added or dismissed from the active party.<br>• Alfira's *CharacterVisualResource* is named `S_DEN_Bard_4a405fba-3000-4c63-97e5-a8001ebb883c` with a UUID of `1ab11041-a5b8-7f62-ced5-a6bc1179c0e3`
+1. ↑ Alfira can be recruited as a temporary companion. However, she is only recruitable if the [Dark Urge](the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md) and there is room for her in the active party – see [Notes for Patch 7](https://baldursgate3.game/news/patch-7-now-live_121/). Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character. Known limitations include: • Not having the [Dip](../features/actions/dip.md), [Help](../features/actions/help.md), or [Hide](../features/actions/hide.md) [actions](../core-rules/actions.md) (cannot use [Stealth](../core-rules/skills/stealth.md) or [Pickpocket](../core-rules/stealing.md))<br>• Reduced hit point increases<br>• Lacking Bard spells<br>• Having a much higher Intelligence than Charisma<br>• When Alfira joins the party, she has the Tiefling race applied to her a second time, granting her an 18 m (60 ft) [movement speed](../core-rules/resources.md).<br>• Alfira has also some dialogue lines related to being added or dismissed from the active party.<br>• Alfira's *CharacterVisualResource* is named `S_DEN_Bard_4a405fba-3000-4c63-97e5-a8001ebb883c` with a UUID of `1ab11041-a5b8-7f62-ced5-a6bc1179c0e3`
 2. ↑ 2.0 2.1 Dialogue file: [Act1/DEN/DEN_TieflingBard_Bard](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_TieflingBard_Bard.html)
 3. ↑ Dialogue file: [Act1/DEN/DEN_SpeakWithDead/DEN_TieflingBard_Dead](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_SpeakWithDead/DEN_TieflingBard_Dead.html)
 4. ↑ 4.0 4.1 4.2 Dialogue file: [Act3/LowerCity/LOW_Elfsong_AD_Lakrissa_Alfira](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Elfsong_AD_Lakrissa_Alfira.html)

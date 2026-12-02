@@ -34,12 +34,15 @@ def norm_title(t: str) -> str:
 
 
 def load_maps():
-    by_title, by_path = {}, {}
+    by_title, by_path, slugs = {}, {}, {}
     with PAGES_TSV.open(encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             rel = f"{row['section']}/{row['slug']}.md"
             by_title[row["title"]] = rel
             by_path[rel] = row["title"]
+            slugs.setdefault(row["slug"], []).append(row["title"])
+    # pages that moved between sections: old paths still resolve by unique slug
+    by_path["__slug__"] = {k: v[0] for k, v in slugs.items() if len(v) == 1}
     redirects = {}
     if REDIRECTS_TSV.exists():
         with REDIRECTS_TSV.open(encoding="utf-8") as f:
@@ -62,6 +65,9 @@ def target_title(url: str, file_rel_dir: str, by_path: dict, redirects: dict):
         rel = os.path.normpath(os.path.join(file_rel_dir, path)).replace(os.sep, "/")
         if rel in by_path:
             return by_path[rel], frag
+        slug = rel.rsplit("/", 1)[-1][:-3]
+        if slug in by_path.get("__slug__", {}):
+            return by_path["__slug__"][slug], frag
     return None
 
 

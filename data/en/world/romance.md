@@ -38,7 +38,7 @@ A player character can initiate romance with up to two origin[*verify*] companio
 
 ## Dark Urge specific scenes
 
-The following scenes are only available if the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as origin character.
+The following scenes are only available if the [Dark Urge](../creatures/the-dark-urge-origin.md) is chosen as origin character.
 
 - It is possible to snap Minthara's neck after having sex with her in Act One.
 - If [Isobel](../creatures/isobel.md) is not killed, [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) eventually tries to force the player character to kill the companion closest to them, usually their love interest.[10] If that companion is not woken up, they will be dead in the morning, presumably killed in a manner not unlike that of [Alfira](../creatures/alfira.md) or [Quil Grootslang](../creatures/quil-grootslang.md).

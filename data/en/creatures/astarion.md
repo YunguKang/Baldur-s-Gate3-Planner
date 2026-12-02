@@ -27,7 +27,7 @@ wiki_categories:
 
 # Astarion
 
-| Overview | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | [Banter](../unsorted/astarion-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
+| Overview | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | [Banter](../characters/banter/astarion-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
 |---|---|---|---|---|---|---|
 
 ## Astarion
@@ -173,7 +173,7 @@ Male
 
 `EQ_Astarion`
 
-**Astarion Ancunín** is an [Origin character](https://bg3.wiki/wiki/Origin_character) and recruitable [companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. He is a [high elven](https://bg3.wiki/wiki/High_elf) [rogue](../classes/rogue.md) with the [Charlatan](../backgrounds/charlatan.md) background.[1] Astarion can be first found west of the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) during [Act One](../unsorted/act-one.md).
+**Astarion Ancunín** is an [Origin character](https://bg3.wiki/wiki/Origin_character) and recruitable [companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. He is a [high elven](https://bg3.wiki/wiki/High_elf) [rogue](../classes/rogue.md) with the [Charlatan](../backgrounds/charlatan.md) background.[1] Astarion can be first found west of the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) during [Act One](../quests/acts/act-one.md).
 
 A vampire spawn previously under the control of [Cazador Szarr](cazador-szarr.md) until being abducted by the [Nautiloid](../locations/nautiloid.md), Astarion is set on exacting revenge upon Cazador and becoming free, no matter the consequences.
 
@@ -202,7 +202,7 @@ Astarion's personal quest as a companion is [The Pale Elf](https://bg3.wiki/wiki
 
 ### Recruitment
 
-> Recruitable in [Act One](../unsorted/act-one.md).
+> Recruitable in [Act One](../quests/acts/act-one.md).
 
 Astarion is standing on the southern loop of the circular road west of the crashed [Nautiloid](../locations/nautiloid.md) and northwest of the broken pier in the [Wilderness](https://bg3.wiki/wiki/Wilderness). When approached, a scene plays where he feigns asking for help in defeating an [Intellect Devourer](intellect-devourer.md). Afterwards, he can be asked to join the party.
 

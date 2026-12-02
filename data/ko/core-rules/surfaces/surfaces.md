@@ -36,13 +36,13 @@ wiki_categories:
 | [검은 촉수](https://bg3.wiki/wiki/Black_Tentacles) | • [검은 촉수](https://bg3.wiki/wiki/Black_Tentacles_(condition)) - 턴마다 3d6 [타격](../damage-types/bludgeoning.md) 피해를 받는다.<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
 | [부식성 소금물](https://bg3.wiki/wiki/Caustic_Brine) | • [부식성 소금물](https://bg3.wiki/wiki/Caustic_Brine_(condition)) - 턴마다 1d4 [산성](../damage-types/acid.md) 피해를 받는다. |
 | [깊은 물](https://bg3.wiki/wiki/Deep_Water) | • [젖음](https://bg3.wiki/wiki/Wet)<br>• [험지: 깊은 물](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) |
-| [전기가 흐르는 물](electrified-water.md) | • [감전](https://bg3.wiki/wiki/Electrocuted) - 턴마다 1d4 [번개](../../unsorted/lightning.md) 피해를 받는다. |
-| [화염](fire-surface.md) | • [연소](https://bg3.wiki/wiki/Burning) - 턴마다 1d4 [화염](../../unsorted/fire.md) 피해를 받는다.<br>• [담글 수 있음](https://bg3.wiki/wiki/Dip): 1d4 화염 |
+| [전기가 흐르는 물](electrified-water.md) | • [감전](https://bg3.wiki/wiki/Electrocuted) - 턴마다 1d4 [번개](../damage-types/lightning.md) 피해를 받는다. |
+| [화염](fire-surface.md) | • [연소](https://bg3.wiki/wiki/Burning) - 턴마다 1d4 [화염](../damage-types/fire.md) 피해를 받는다.<br>• [담글 수 있음](https://bg3.wiki/wiki/Dip): 1d4 화염 |
 | [기름칠](grease-surface.md) | • [넘어짐](https://bg3.wiki/wiki/Prone)<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
-| [지옥불](hellfire.md) | • [들끓는 지옥불](https://bg3.wiki/wiki/Roiling_Hellfire) - 턴마다 6d6 [화염](../../unsorted/fire.md) 피해를 받는다.<br>• [담글 수 있음](https://bg3.wiki/wiki/Dip): 1d4 화염 |
+| [지옥불](hellfire.md) | • [들끓는 지옥불](https://bg3.wiki/wiki/Roiling_Hellfire) - 턴마다 6d6 [화염](../damage-types/fire.md) 피해를 받는다.<br>• [담글 수 있음](https://bg3.wiki/wiki/Dip): 1d4 화염 |
 | [성스러운 불](https://bg3.wiki/wiki/Holy_Fire) | • [성스러운 불](https://bg3.wiki/wiki/Holy_Fire_(condition)) - 턴마다 1d4 [광휘](../damage-types/radiant.md) 피해를 받는다. |
 | [얼음](ice.md) | • 화염 피해에 노출되면 물 지면 효과로 변한다<br>• [넘어짐](https://bg3.wiki/wiki/Prone)<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
-| [용암](https://bg3.wiki/wiki/Lava) | • [녹아내림](https://bg3.wiki/wiki/Melting) - 턴마다 10d6 [화염](../../unsorted/fire.md) 피해를 받는다.<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
+| [용암](https://bg3.wiki/wiki/Lava) | • [녹아내림](https://bg3.wiki/wiki/Melting) - 턴마다 10d6 [화염](../damage-types/fire.md) 피해를 받는다.<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
 | [마인드 플레이어의 피](https://bg3.wiki/wiki/Mind_Flayer_Blood) | • 냉기 피해에 노출되면 얼음 지면 효과로 변한다 |
 | [진흙](https://bg3.wiki/wiki/Mud) | • [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
 | [수상한 액체](https://bg3.wiki/wiki/Mysterious_Liquid) | • 화염 피해로 불이 붙으면 폭발해 화염 지면 효과를 만든다 |
@@ -53,7 +53,7 @@ wiki_categories:
 | [하수](https://bg3.wiki/wiki/Sewage) | • [넘어짐](https://bg3.wiki/wiki/Prone)<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
 | [그림자 저주에 걸린 덩굴](https://bg3.wiki/wiki/Shadow-Cursed_Vines) | • [그림자 저주에 걸린 덩굴](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) - 이동할 수 없고 턴마다 1d4 [사령](../damage-types/necrotic.md) 피해를 받는다.<br>• [험지: 덩굴](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) |
 | [단순한 독소](https://bg3.wiki/wiki/Simple_Toxin_(surface)) | • 라운드마다 1d4 [독](../damage-types/poison.md) 피해를 준다.<br>• [담글 수 있음](https://bg3.wiki/wiki/Dip): 1d4 독 |
-| [연막가루](https://bg3.wiki/wiki/Smokepowder_(surface)) | • 화염 피해로 불이 붙으면 폭발해 화염 지면 효과를 만들고 2d6 [화염](../../unsorted/fire.md) + 2d6 [역장](../damage-types/force.md) 피해를 준다 |
+| [연막가루](https://bg3.wiki/wiki/Smokepowder_(surface)) | • 화염 피해로 불이 붙으면 폭발해 화염 지면 효과를 만들고 2d6 [화염](../damage-types/fire.md) + 2d6 [역장](../damage-types/force.md) 피해를 준다 |
 | [가시](https://bg3.wiki/wiki/Spikes) | • 1.5 m (5 ft) 이동할 때마다 2d4 [관통](../damage-types/piercing.md) 피해를 받는다.<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
 | [휘감는 덩굴](https://bg3.wiki/wiki/Twisting_Vines) | • [얽힘](https://bg3.wiki/wiki/Entangled)<br>• [험지](https://bg3.wiki/wiki/Difficult_Terrain) |
 | [불안정한 피](https://bg3.wiki/wiki/Unstable_Blood_(surface)) | • 화염 피해로 불이 붙으면 폭발해 화염 지면 효과를 만든다 |

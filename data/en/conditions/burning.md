@@ -27,7 +27,7 @@ uids:
 
 **Burning**
 
-- Takes 1d4 [Fire](../unsorted/fire.md) damage per turn.
+- Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn.
 
 ## Technical details
 
@@ -47,7 +47,7 @@ UID
 
 - This condition can be removed with the [Help](../features/actions/help.md) action, using a [Healing Potion](../items/consumables/potion-of-healing.md), or by becoming [Wet](wet.md). Wet also grants immunity to Burning.
 - The [Dip](../features/actions/dip.md) action can be used on Burning characters or objects to give weapons [Dipped in Fire](https://bg3.wiki/wiki/Dipped_in_Fire) for 3 turns.
-- Both Burning and [Melting](https://bg3.wiki/wiki/Melting) share the same Stack ID, so one prevents the application of the other until the original condition has timed out. As a result, a character that is affected by Burning can not be affected by Melting and may walk around freely in lava while only receiving 1d4 [Fire](../unsorted/fire.md) damage instead of 10d6 [Fire](../unsorted/fire.md) damage.
+- Both Burning and [Melting](https://bg3.wiki/wiki/Melting) share the same Stack ID, so one prevents the application of the other until the original condition has timed out. As a result, a character that is affected by Burning can not be affected by Melting and may walk around freely in lava while only receiving 1d4 [Fire](../core-rules/damage-types/fire.md) damage instead of 10d6 [Fire](../core-rules/damage-types/fire.md) damage.
 - Burning creatures take double damage from a [Fire Elemental's](../creatures/fire-elemental.md) [Multiattack](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental)), and are made [Brittle](https://bg3.wiki/wiki/Brittle) by a [Water Elemental's](../creatures/water-elemental.md) [Winter's Breath](https://bg3.wiki/wiki/Winter's_Breath).
 - Burning creatures take an additional 1d4 [Weapon](../equipment/weapons/weapons.md) damage when attacked by the [Dragon's Grasp](../equipment/weapons/dragons-grasp.md) or [Firestoker](../equipment/weapons/firestoker.md).
 
@@ -95,14 +95,14 @@ BURNING
 
 | Condition | Effects |
 |---|---|
-| Burning | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
-| [Burning](burning-orthonic.md) | • Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. |
-| [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../unsorted/fire.md) damage per turn. |
+| Burning | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning](burning-orthonic.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
 | [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. |
-| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../unsorted/fire.md) damage per turn. |
-| [Roiling Hellfire](roiling-hellfire.md) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../unsorted/fire.md) damage per turn. |
-| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../unsorted/fire.md) damage unless it is made [Wet](wet.md). |
+| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Roiling Hellfire](roiling-hellfire.md) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../core-rules/damage-types/fire.md) damage unless it is made [Wet](wet.md). |
 
 ## Brief preview
 
-Takes 1d4 [Fire](../unsorted/fire.md) damage per turn. Can be removed via [Help](../features/actions/help.md), a [Healing Potion](../items/consumables/potion-of-healing.md), or by becoming [Wet](wet.md).
+Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. Can be removed via [Help](../features/actions/help.md), a [Healing Potion](../items/consumables/potion-of-healing.md), or by becoming [Wet](wet.md).

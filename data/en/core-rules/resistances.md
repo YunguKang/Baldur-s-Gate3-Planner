@@ -57,7 +57,7 @@ All modifiers of the hit and vulnerabilities/resistances of the object are calcu
 
 There are several ways to beat the **Toughness** threshold of an object. Here are some common methods:
 
-- Exploiting any specific damage **Vulnerability** of the material (typically [Fire](../unsorted/fire.md) for wood, [Force](damage-types/force.md) for stone, and [Acid](damage-types/acid.md) for metal)
+- Exploiting any specific damage **Vulnerability** of the material (typically [Fire](damage-types/fire.md) for wood, [Force](damage-types/force.md) for stone, and [Acid](damage-types/acid.md) for metal)
 - Attacking with a [Maul](../equipment/weapons/maul.md) using [Great Weapon Master: All In](../features/passive/great-weapon-master-all-in.md) to deal high [Bludgeoning](damage-types/bludgeoning.md) damage.
 - Using the [Shatter](../spells/level-2/shatter.md) spell or another source of high [Thunder](damage-types/thunder.md) damage.
 - Igniting [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) or other explosives.

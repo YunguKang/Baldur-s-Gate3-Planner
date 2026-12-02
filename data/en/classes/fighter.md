@@ -58,7 +58,7 @@ The Fighter subclasses are:
   - On level up: 6 + [Constitution](../core-rules/abilities/constitution.md) Modifier
 - **Key Ability Scores**
   - [Strength](../core-rules/abilities/strength.md) for physical attacks.
-  - [Dexterity](../core-rules/abilities/dexterity.md) for physical attacks with [Finesse](../unsorted/finesse.md) and [Ranged](../features/actions/ranged-attack.md) weapons, [Armour Class](../core-rules/armour-class.md) (non- [Heavy Armour](../equipment/armour/armour.md)), and [Initiative](../core-rules/initiative.md).
+  - [Dexterity](../core-rules/abilities/dexterity.md) for physical attacks with [Finesse](../equipment/weapon-properties/finesse.md) and [Ranged](../features/actions/ranged-attack.md) weapons, [Armour Class](../core-rules/armour-class.md) (non- [Heavy Armour](../equipment/armour/armour.md)), and [Initiative](../core-rules/initiative.md).
   - [Constitution](../core-rules/abilities/constitution.md) for Hit Points (and [Concentration](../core-rules/concentration.md) Checks for [Eldritch Knights](subclasses/eldritch-knight.md)).
   - [Intelligence](../core-rules/abilities/intelligence.md) for Spells (Eldritch Knight and Arcane Archer).
 - **Spellcasting Ability**: [Intelligence](../core-rules/abilities/intelligence.md) for the effective use of items, scrolls, and equipment.

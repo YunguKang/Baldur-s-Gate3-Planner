@@ -367,7 +367,7 @@ wiki_categories:
 - [재슬린](https://bg3.wiki/wiki/Jacelyn)
 - [클라우스](https://bg3.wiki/wiki/Klaus)
 - [미조라](https://bg3.wiki/wiki/Mizora)
-- [어둠의 충동](../characters/the-dark-urge-origin.md) (기본 클래스)
+- [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) (기본 클래스)
 
 ## 같이 보기
 

@@ -16,7 +16,7 @@ wiki_categories:
 
 **Backgrounds** are a trait which describes a character's life outside of their career as an adventurer. Each background grants characters two [skill proficiencies](../core-rules/abilities.md) and determines what [inspires](../core-rules/inspiration.md) them. Backgrounds also have narrative effects, including options in dialogue and the opinions or attitude of others towards the character.
 
-Each [origin character](../character-creation/origins.md), including the [Dark Urge](../characters/the-dark-urge-origin.md), has a pre-selected background that cannot be changed. Custom characters select a background on [character creation](../character-creation/character-creation.md). A character may only have one background, and it cannot be changed once the game is started.
+Each [origin character](../character-creation/origins.md), including the [Dark Urge](../creatures/the-dark-urge-origin.md), has a pre-selected background that cannot be changed. Custom characters select a background on [character creation](../character-creation/character-creation.md). A character may only have one background, and it cannot be changed once the game is started.
 
 ## Acolyte
 
@@ -127,7 +127,7 @@ Each [origin character](../character-creation/origins.md), including the [Dark U
 
 ## Removed and unused
 
-> See [Backgrounds (Legacy)](../unsorted/backgrounds-cut-content.md)
+> See [Backgrounds (Legacy)](../meta/backgrounds-cut-content.md)
 
 Some backgrounds present in the pre-release versions of the game still exist in the game files, but are otherwise unusable without modifications.
 

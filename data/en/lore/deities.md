@@ -61,7 +61,7 @@ The god of murder, neutral evil. Associated domain(s): [Death](../classes/subcla
 
 ## Corellon Larethian
 
-> Main article: [Corellon Larethian](../unsorted/corellon-larethian.md)
+> Main article: [Corellon Larethian](../creatures/corellon-larethian.md)
 
 The elf god of art and magic, chaotic good. Associated domain(s): Arcana, [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), [War](../classes/subclasses/war-domain.md).
 
@@ -79,7 +79,7 @@ Known as the Prince of Lies, [Cyric](https://forgottenrealms.fandom.com/wiki/Cyr
 
 [Lolth-sworn drow](../races/drow.md) Clerics **cannot** select her.
 
-> Main article: [Eilistraee](../unsorted/eilistraee.md)
+> Main article: [Eilistraee](../creatures/eilistraee.md)
 
 The drow goddess of beauty and freedom, chaotic good. Associated domain(s): [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), [Nature](../classes/subclasses/nature-domain.md).
 
@@ -95,7 +95,7 @@ The [Watchful Protector](https://forgottenrealms.fandom.com/wiki/Garl_Glittergol
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Gond](../unsorted/gond.md)
+> Main article: [Gond](../creatures/gond.md)
 
 The god of craft, smithing, and inventiveness. Neutral (as Gond), chaotic good (as Nebelun). Associated domain(s): Forge (as Gond), [Knowledge](../classes/subclasses/knowledge-domain.md), [Trickery](../classes/subclasses/trickery-domain.md) (as Nebelun)
 
@@ -109,7 +109,7 @@ The [One-Eye](https://forgottenrealms.fandom.com/wiki/Gruumsh) is the orcs' patr
 
 ## Helm
 
-> Main article: [Helm (deity)](../unsorted/helm-deity.md)
+> Main article: [Helm (deity)](../creatures/helm-deity.md)
 
 The god of protection and guardians, lawful neutral. Associated domain(s): [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), Twilight.
 
@@ -117,7 +117,7 @@ The [Watcher](https://forgottenrealms.fandom.com/wiki/Helm) is an eternal sentry
 
 ## Ilmater
 
-> Main article: [Ilmater](../unsorted/ilmater.md)
+> Main article: [Ilmater](../creatures/ilmater.md)
 
 The god of endurance and suffering, lawful good. Associated domain(s): [Life](../classes/subclasses/life-domain.md), Twilight.
 
@@ -131,7 +131,7 @@ Cannot be selected by player character [Clerics](../classes/cleric.md).
 
 The [Final Scribe](https://forgottenrealms.fandom.com/wiki/Jergal), formerly Lord of Bones, Judge of the Damned. Lawful neutral. Associated domain(s): [Death](../classes/subclasses/death-domain.md), [Knowledge](../classes/subclasses/knowledge-domain.md).
 
-The original god of death before he willingly ceded his position to [Bhaal](../creatures/bhaal.md), [Bane](https://bg3.wiki/wiki/Bane_(deity)), and [Myrkul](https://bg3.wiki/wiki/Myrkul) who usurped some of his portfolios. After stepping down he became the seneschal of first Myrkul, then Cyric (after Myrkul perished during the Times of Troubles), and eventually [Kelemvor](deities.md) (after Cyric was overthrown by [Mystra](../characters/mystra.md) and Kelemvor).
+The original god of death before he willingly ceded his position to [Bhaal](../creatures/bhaal.md), [Bane](https://bg3.wiki/wiki/Bane_(deity)), and [Myrkul](https://bg3.wiki/wiki/Myrkul) who usurped some of his portfolios. After stepping down he became the seneschal of first Myrkul, then Cyric (after Myrkul perished during the Times of Troubles), and eventually [Kelemvor](deities.md) (after Cyric was overthrown by [Mystra](../creatures/mystra.md) and Kelemvor).
 
 Caring for little besides an orderly accounting of the fate of the world, Jergal became known as the Final Scribe who kept the records of the ultimate fate of all the dead.
 
@@ -161,7 +161,7 @@ His clerics are the unquestioned rulers of duergar society, enforcing cold and c
 
 ## Lathander
 
-> Main article: [Lathander](../unsorted/lathander.md)
+> Main article: [Lathander](../creatures/lathander.md)
 
 The god of birth, dawn and renewal, neutral good. Associated domain(s): [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md).
 
@@ -171,9 +171,9 @@ The [Morninglord](https://forgottenrealms.fandom.com/wiki/Lathander) is the god 
 
 [Lolth-sworn drow](../races/drow.md) [Clerics](../classes/cleric.md) by definition **must** select Lolth as their deity, while [Seldarine Drow](../races/drow.md) [Clerics](../classes/cleric.md) **cannot** select her.
 
-> Main article: [Lolth](../unsorted/lolth.md)
+> Main article: [Lolth](../creatures/lolth.md)
 
-The drow [goddess of spiders](../unsorted/lolth.md), chaotic evil. Associated domain(s): [Trickery](../classes/subclasses/trickery-domain.md), [War](../classes/subclasses/war-domain.md).
+The drow [goddess of spiders](../creatures/lolth.md), chaotic evil. Associated domain(s): [Trickery](../classes/subclasses/trickery-domain.md), [War](../classes/subclasses/war-domain.md).
 
 The much-reviled matriarch of the drow pantheon, [Lolth](https://forgottenrealms.fandom.com/wiki/Lolth) holds sway over spiders, the Underdark, and the wicked creatures of the Demonweb Pits. Her primary goal is to corrupt all drow, transforming them into heartless cultists.
 
@@ -191,7 +191,7 @@ Cannot be selected by player character [Clerics](../classes/cleric.md).
 
 [Maglubiyet](https://forgottenrealms.fandom.com/wiki/Maglubiyet) is the god of the goblins, lawful evil. Associated domain(s): Order, [War](../classes/subclasses/war-domain.md).
 
-Sidelined by [the Cult of the Absolute](../unsorted/absolute.md) in the Sword Coast, Maglubiyet is mentioned by exactly two characters in the [first act of the game](../unsorted/act-one.md); these are [Volo](../creatures/volo.md), who notes the Goblins' abandonment of their "primitive god", and [Brakkal](https://bg3.wiki/wiki/Brakkal), a single faithful goblin held in a cage in the [Shattered Sanctum](../locations/shattered-sanctum.md). Little of him is described, except that he is "a real god".
+Sidelined by [the Cult of the Absolute](../unsorted/absolute.md) in the Sword Coast, Maglubiyet is mentioned by exactly two characters in the [first act of the game](../quests/acts/act-one.md); these are [Volo](../creatures/volo.md), who notes the Goblins' abandonment of their "primitive god", and [Brakkal](https://bg3.wiki/wiki/Brakkal), a single faithful goblin held in a cage in the [Shattered Sanctum](../locations/shattered-sanctum.md). Little of him is described, except that he is "a real god".
 
 ## Mielikki
 
@@ -227,7 +227,7 @@ A member of the Dead Three with Bhaal and Bane, [Myrkul](https://forgottenrealms
 
 ## Mystra
 
-> Main article: [Mystra](../characters/mystra.md)
+> Main article: [Mystra](../creatures/mystra.md)
 
 The goddess of magic, lawful neutral. Associated domain(s): Arcana, [Knowledge](../classes/subclasses/knowledge-domain.md).
 
@@ -241,7 +241,7 @@ The god of knowledge, neutral. Associated domain(s): [Knowledge](../classes/subc
 
 ## Selûne
 
-> Main article: [Selûne](../unsorted/selune.md)
+> Main article: [Selûne](../creatures/selune.md)
 
 The goddess of the moon, chaotic good. Associated domain(s): [Knowledge](../classes/subclasses/knowledge-domain.md), [Life](../classes/subclasses/life-domain.md), Twilight.
 
@@ -251,7 +251,7 @@ The [Lady of Silver](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne) presid
 
 Cannot be selected by custom player character [Clerics](../classes/cleric.md). Available only to [Shadowheart](../creatures/shadowheart.md).
 
-> Main article: [Shar](../unsorted/shar.md)
+> Main article: [Shar](../creatures/shar.md)
 
 The goddess of darkness and loss, neutral evil. Associated domain(s): [Death](../classes/subclasses/death-domain.md), [Trickery](../classes/subclasses/trickery-domain.md).
 
@@ -293,7 +293,7 @@ The goddess of good fortune, chaotic good or neutral.[2] Associated domain(s): [
 
 ## Tyr
 
-> Main article: [Tyr](../unsorted/tyr.md)
+> Main article: [Tyr](../creatures/tyr.md)
 
 The god of law and justice, lawful good. Associated domain(s): Order, [War](../classes/subclasses/war-domain.md).
 

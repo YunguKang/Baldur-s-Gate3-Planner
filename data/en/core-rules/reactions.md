@@ -119,7 +119,7 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Bulwark Rebuke](https://bg3.wiki/wiki/Rebuke_of_the_Mighty) | Reaction | When a creature damages you, deal it 2d4 [Force](damage-types/force.md) and possibly knock it [Prone](../conditions/prone.md). |
 | [Call Consort](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort_(condition)) |  | [Summon your mate](https://bg3.wiki/wiki/Call_Consort) to protect you in battle. |
 | [Charm](../features/passive/charm.md) | Reaction | [Charm](../conditions/charmed.md) an enemy that attacks you, preventing them from attacking you until their next turn. |
-| [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack) |  | Use your swarm to attack the same target and deal 1d6 [Lightning](../unsorted/lightning.md) damage. |
+| [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack) |  | Use your swarm to attack the same target and deal 1d6 [Lightning](damage-types/lightning.md) damage. |
 | [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting) |  | Use your swarm to [Shock](../conditions/shocked.md) and [Disarm](../conditions/disarmed.md) your target. |
 | [Cloud of Jellyfish: Mighty Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport) |  | Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](armour-class.md). |
 | [Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting) |  | Use your swarm [Shock](../conditions/shocked.md) your target. |
@@ -144,18 +144,18 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Divine Retaliation](https://bg3.wiki/wiki/Divine_Retaliation) |  | Strike back at the enemy that attacked you or your ally. |
 | [Divine Smite](../features/actions/divine-smite-reaction.md) | Level 1 Spell Slot | Your weapon deals an additional 2d8 [Radiant](damage-types/radiant.md) damage, increased by 1d8 [Radiant](damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md). |
 | [Divine Smite on Critical Hit](https://bg3.wiki/wiki/Divine_Smite_on_Critical_Hit) | Level 1 Spell Slot | Your weapon deals an additional 4d8 [Radiant](damage-types/radiant.md) damage, increased by 2d8 [Radiant](damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md). |
-| [Divine Strike on Critical: Cold](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold) |  | Deal an additional 2d8 [Cold](../unsorted/cold.md). |
-| [Divine Strike on Critical: Fire](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire) |  | Deal an additional 2d8 [Fire](../unsorted/fire.md). |
-| [Divine Strike on Critical: Lightning](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning) |  | Deal an additional 2d8 [Lightning](../unsorted/lightning.md). |
+| [Divine Strike on Critical: Cold](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Cold) |  | Deal an additional 2d8 [Cold](damage-types/cold.md). |
+| [Divine Strike on Critical: Fire](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Fire) |  | Deal an additional 2d8 [Fire](damage-types/fire.md). |
+| [Divine Strike on Critical: Lightning](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Lightning) |  | Deal an additional 2d8 [Lightning](damage-types/lightning.md). |
 | [Divine Strike on Critical: Necrotic](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Necrotic) |  | Deal an additional 2d8 [Necrotic](damage-types/necrotic.md). |
 | [Divine Strike on Critical: Poison](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Poison) |  | Deal an additional 2d8 [Poison](damage-types/poison.md). |
 | [Divine Strike on Critical: Radiant](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Radiant) |  | Deal an additional 2d8 [Radiant](damage-types/radiant.md). |
 | [Divine Strike on Critical: Thunder](https://bg3.wiki/wiki/Divine_Strike_on_Critical:_Thunder) |  | Deal an additional 2d8 [Thunder](damage-types/thunder.md). |
 | [Divine Strike on Critical: Weapon (Melee)](../features/actions/divine-strike-weapon-melee.md) |  | Deal an additional 2d8 [Weapon](../equipment/weapons/weapons.md). |
 | [Divine Strike on Critical: Weapon (Ranged)](../features/actions/divine-strike-weapon-ranged.md) |  | Deal an additional 2d8 [Weapon](../equipment/weapons/weapons.md). |
-| [Divine Strike: Cold](https://bg3.wiki/wiki/Divine_Strike:_Cold) |  | Deal an additional 1d8 [Cold](../unsorted/cold.md). |
-| [Divine Strike: Fire](https://bg3.wiki/wiki/Divine_Strike:_Fire) |  | Deal an additional 1d8 [Fire](../unsorted/fire.md). |
-| [Divine Strike: Lightning](https://bg3.wiki/wiki/Divine_Strike:_Lightning) |  | Deal an additional 1d8 [Lightning](../unsorted/lightning.md). |
+| [Divine Strike: Cold](https://bg3.wiki/wiki/Divine_Strike:_Cold) |  | Deal an additional 1d8 [Cold](damage-types/cold.md). |
+| [Divine Strike: Fire](https://bg3.wiki/wiki/Divine_Strike:_Fire) |  | Deal an additional 1d8 [Fire](damage-types/fire.md). |
+| [Divine Strike: Lightning](https://bg3.wiki/wiki/Divine_Strike:_Lightning) |  | Deal an additional 1d8 [Lightning](damage-types/lightning.md). |
 | [Divine Strike: Necrotic](../features/actions/divine-strike-necrotic.md) |  | Deal an additional 1d8 [Necrotic](damage-types/necrotic.md). |
 | [Divine Strike: Poison](../features/actions/divine-strike-poison.md) |  | Deal an additional 1d8 [Poison](damage-types/poison.md). |
 | [Divine Strike: Radiant](../features/actions/divine-strike-radiant.md) |  | Deal an additional 1d8 [Radiant](damage-types/radiant.md). |
@@ -181,10 +181,10 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Gossamer Tomb](https://bg3.wiki/wiki/Legendary_Action:_Gossamer_Tomb_(condition)) |  | [Entomb](https://bg3.wiki/wiki/Gossamer_Tomb) a creature that attacks your offspring with an [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)) glob of web. |
 | [Greater Kushigo Counter](../features/passive/greater-kushigo-counter.md) | Reaction | The wearer can use their reaction to make an unarmed strike against any attacker that misses. |
 | [Guided Strike](../features/actions/guided-strike.md) | Channel Divinity Charge | Gain a +10 bonus to your [Attack Roll](attacks.md). |
-| [Heart of the Storm: Lightning](../features/passive/heart-of-the-storm.md) |  | When you cast a spell of Level 1 or higher that deals [Lightning](../unsorted/lightning.md) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Lightning](../unsorted/lightning.md). |
+| [Heart of the Storm: Lightning](../features/passive/heart-of-the-storm.md) |  | When you cast a spell of Level 1 or higher that deals [Lightning](damage-types/lightning.md) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Lightning](damage-types/lightning.md). |
 | [Heart of the Storm: Thunder](../features/passive/heart-of-the-storm.md) |  | When you cast a spell of Level 1 or higher that deals [Thunder](damage-types/thunder.md) damage, you cause a small, local storm. All enemies within 6 m (20 ft) take (Sorcerer level / 2) [Thunder](damage-types/thunder.md). |
 | [Heartwrench](https://bg3.wiki/wiki/Legendary_Action:_Heartwrench_(condition)) |  | [Rend](https://bg3.wiki/wiki/Heartwrench) a target with a psychic barrage after you or an ally is struck by a [Heartform Mapped](https://bg3.wiki/wiki/Heartform_Mapped) creature. |
-| [Hellish Rebuke](../spells/level-1/hellish-rebuke.md) | Reaction + Level 1 Spell Slot | React to your next attacker with flames that deal 2d10 [Fire](../unsorted/fire.md). |
+| [Hellish Rebuke](../spells/level-1/hellish-rebuke.md) | Reaction + Level 1 Spell Slot | React to your next attacker with flames that deal 2d10 [Fire](damage-types/fire.md). |
 | [Hordestrike](https://bg3.wiki/wiki/Legendary_Action:_Hordestrike_(condition)) |  | Launch a spectral hammer that inflicts [Bane](../conditions/bane-condition.md) and deals 4d8 [Force](damage-types/force.md) when your minions attack on your command. |
 | [Illusory Self](../features/passive/illusory-self.md) | Reaction | Interpose an illusory duplicate of yourself between you and an attacker's strike, making them miss their attack. |
 | [Improved Warding Flare](../features/passive/improved-warding-flare.md) | Reaction | Impose [Disadvantage](advantage.md) on an ally's attacker, possibly causing their attack to miss. |
@@ -193,7 +193,7 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [Instinctive Charm](../features/passive/instinctive-charm.md) | Reaction | [Charm](../conditions/charmed.md) an enemy attacking you. They will attack a new target if possible. |
 | [Interposing Protector](https://bg3.wiki/wiki/Interposing_Protector) | Reaction | Strike back with [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(spell)) at an attacker with holy righteousness. |
 | [Kushigo Counter](../features/passive/kushigo-counter.md) | Reaction | While [Patient Defence](../conditions/patient-defence-condition.md) is active: the wearer can use their reaction to make an unarmed strike against any attacker that misses. |
-| [Leaping Static](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static_(condition)) |  | Strike an attacker with lightning, dealing 3d8 [Lightning](../unsorted/lightning.md). Three more bolts will leap from the target, electrifying as many as three other characters within 18 m (60 ft). |
+| [Leaping Static](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static_(condition)) |  | Strike an attacker with lightning, dealing 3d8 [Lightning](damage-types/lightning.md). Three more bolts will leap from the target, electrifying as many as three other characters within 18 m (60 ft). |
 | [Legendary Resistance](../conditions/legendary-resistance.md) |  | Increase your [Saving Throw](saving-throws.md) result by 10. |
 | [Legendary Resistance](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation) |  | Increase your crowd control [Saving Throw](saving-throws.md) result by 10. |
 | [Legion of Bees: Attack](https://bg3.wiki/wiki/Legion_of_Bees:_Attack) |  | Use your swarm to attack the same target and deal 1d6 [Piercing](damage-types/piercing.md) damage. |
@@ -276,7 +276,7 @@ This latter set of conditions does not prevent affected creatures from taking re
 | [War God's Blessing](https://bg3.wiki/wiki/War_God's_Blessing) | Reaction + Channel Divinity Charge | Grant a nearby ally a +10 bonus to their [Attack Roll](attacks.md). |
 | [Warding Flare](../features/passive/warding-flare.md) | Reaction | Impose [Disadvantage](advantage.md) on an attacker, possibly causing their attack to miss. |
 | [Withering Cut](../features/passive/withering-cut.md) | Reaction | When you hit a creature with melee weapon, you can spend a reaction to deal additional Necrotic damage equal to your [Proficiency Bonus](proficiency.md). |
-| [Wrath of the Storm: Lightning](../features/passive/wrath-of-the-storm.md) | Reaction | If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) that deals 2d8 [Lightning](../unsorted/lightning.md). |
+| [Wrath of the Storm: Lightning](../features/passive/wrath-of-the-storm.md) | Reaction | If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Lightning](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Lightning) that deals 2d8 [Lightning](damage-types/lightning.md). |
 | [Wrath of the Storm: Thunder](../features/passive/wrath-of-the-storm.md) | Reaction | If a nearby enemy attacks you, you can retaliate with [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder) that deals 2d8 [Thunder](damage-types/thunder.md). |
 
 ## Bugs

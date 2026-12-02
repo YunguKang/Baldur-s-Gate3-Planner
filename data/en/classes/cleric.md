@@ -101,32 +101,32 @@ Through experience, you acquire new power. You gain the following traits.
 - **Select [Deity](../lore/deities.md)**
 
 - [Bahamut](../lore/deities.md)
-- [Corellon Larethian](../unsorted/corellon-larethian.md)
-- [Eilistraee](../unsorted/eilistraee.md)
+- [Corellon Larethian](../creatures/corellon-larethian.md)
+- [Eilistraee](../creatures/eilistraee.md)
 - [Garl Glittergold](../lore/deities.md)
 - [Gruumsh](../lore/deities.md)
-- [Helm](../unsorted/helm-deity.md)
-- [Ilmater](../unsorted/ilmater.md)
+- [Helm](../creatures/helm-deity.md)
+- [Ilmater](../creatures/ilmater.md)
 - [Kelemvor](../lore/deities.md)
 - [Laduguer](../lore/deities.md)
-- [Lathander](../unsorted/lathander.md)
-- [Lolth](../unsorted/lolth.md)
+- [Lathander](../creatures/lathander.md)
+- [Lolth](../creatures/lolth.md)
 - [Mielikki](../lore/deities.md)
 - [Moradin](../lore/deities.md)
-- [Mystra](../characters/mystra.md)
+- [Mystra](../creatures/mystra.md)
 - [Oghma](../lore/deities.md)
-- [Selûne](../unsorted/selune.md)
+- [Selûne](../creatures/selune.md)
 - [Talos](../lore/deities.md)
 - [Tempus](../lore/deities.md)
 - [Tiamat](../lore/deities.md)
 - [Tymora](../lore/deities.md)
-- [Tyr](../unsorted/tyr.md)
+- [Tyr](../creatures/tyr.md)
 - [Vlaakith](../creatures/vlaakith.md)
 - [Yondalla](../lore/deities.md)
 
 A Cleric's choice of deity provides access to some unique conversation options throughout the game, but have few gameplay implications otherwise. The deities that trigger the most unique options are Selûne and Mystra, mostly due to interactions with [Shadowheart](../creatures/shadowheart.md) and [Gale](https://bg3.wiki/wiki/Gale) respectively. Some Cleric spells have visual effects that incorporate the chosen deity's symbol.
 
-Note that choice of deity is restricted by the race and subrace of the cleric. Only [Githyanki](../races/githyanki.md) have the option to choose Vlaakith as a deity, only [Duergar](../races/dwarf.md) have the option to choose Laduguer as a deity, [Lolth-Sworn](../races/drow.md) [Drow](../races/drow.md) may only choose Lolth as a deity, and [Seldarine](../races/drow.md) Drow cannot choose Lolth as a deity. The deity choice for [Shadowheart](../creatures/shadowheart.md) is fixed, and the deity choice screen will not show when selecting the Cleric class. She will have [Shar](../unsorted/shar.md) as picked deity.
+Note that choice of deity is restricted by the race and subrace of the cleric. Only [Githyanki](../races/githyanki.md) have the option to choose Vlaakith as a deity, only [Duergar](../races/dwarf.md) have the option to choose Laduguer as a deity, [Lolth-Sworn](../races/drow.md) [Drow](../races/drow.md) may only choose Lolth as a deity, and [Seldarine](../races/drow.md) Drow cannot choose Lolth as a deity. The deity choice for [Shadowheart](../creatures/shadowheart.md) is fixed, and the deity choice screen will not show when selecting the Cleric class. She will have [Shar](../creatures/shar.md) as picked deity.
 
 - **Spellcasting**: Level 1 spell slots unlocked: 2 You gain two level 1 spell slots. Cantrips known: 3 Choose 3 cantrips from the [Cleric Spell List](../spells/lists/list-of-cleric-spells.md).
 

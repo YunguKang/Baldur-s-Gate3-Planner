@@ -73,7 +73,7 @@ Traps are environmental objects that trigger harmful effects when detected chara
 
 Environmental systems frequently overlap to alter the battlefield. A single location can simultaneously feature a hazardous surface, an obscuring cloud, and difficult terrain. Furthermore, surfaces and clouds interact dynamically with elemental damage types:
 
-- *Chain Reactions:* Applying [Fire](../unsorted/fire.md) damage to a [Grease](surfaces/grease-surface.md) or [Oil](https://bg3.wiki/wiki/Oil) surface ignites it into [Fire](surfaces/fire-surface.md), while [Cold](../unsorted/cold.md) damage applied to [Water](surfaces/water-surface.md) freezes it into [Ice](surfaces/ice.md).
+- *Chain Reactions:* Applying [Fire](damage-types/fire.md) damage to a [Grease](surfaces/grease-surface.md) or [Oil](https://bg3.wiki/wiki/Oil) surface ignites it into [Fire](surfaces/fire-surface.md), while [Cold](damage-types/cold.md) damage applied to [Water](surfaces/water-surface.md) freezes it into [Ice](surfaces/ice.md).
 - *Tactical Control:* Restricting sightlines with clouds forces ranged combatants into melee range, while layering difficult terrain with hazardous surfaces prevents enemies from closing distance effectively.
 
 Using the environment effectively is crucial both before and during combat. Controlling creature movement, restricting sightlines, and managing hazards can offer tactical advantages just as valuable as dealing direct damage – if not more so.
