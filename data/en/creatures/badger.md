@@ -31,7 +31,7 @@ Medium
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -88,7 +88,7 @@ Badger
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -138,7 +138,7 @@ Badger
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -154,7 +154,7 @@ Badger
 
 `Badger_Giant_Wildshape`
 
-**Badgers** are a type of [Beast](https://bg3.wiki/wiki/Beast) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Badgers** are a type of [Beast](beast.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Striped ponderous wanderers of the woods. „
 
@@ -164,9 +164,9 @@ Badger
 
 Badgers are burrowing beasts found throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), recognisable by their black-and-white striped fur and powerful digging claws.
 
-Only one named badger appears in-game: [Postmaster Badger](https://bg3.wiki/wiki/Postmaster_Badger), who serves the [Harpers](https://bg3.wiki/wiki/Harpers) by training messenger rats to gather and relay information throughout [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Four dead badgers are near a mysterious hole in a ruined building at the [Rivington Campsite](https://bg3.wiki/wiki/Campsite).
+Only one named badger appears in-game: [Postmaster Badger](https://bg3.wiki/wiki/Postmaster_Badger), who serves the [Harpers](https://bg3.wiki/wiki/Harpers) by training messenger rats to gather and relay information throughout [Baldur's Gate](../locations/baldurs-gate.md). Four dead badgers are near a mysterious hole in a ruined building at the [Rivington Campsite](../locations/campsite.md).
 
-Druids can assume the form of a badger through [Wild Shape: Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger).
+Druids can assume the form of a badger through [Wild Shape: Badger](../features/actions/wild-shape-badger.md).
 
 ## Combat
 
@@ -182,15 +182,15 @@ Bite a target.
 
 Lash out with deadly claws.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Burrow](https://bg3.wiki/wiki/Burrow_(Badger)) (Action + Movement Speed)
+[Burrow](../features/actions/burrow-badger.md) (Action + Movement Speed)
 
-Burrow into the ground and emerge at the target position, possibly knocking nearby creatures [Prone](https://bg3.wiki/wiki/Prone).
+Burrow into the ground and emerge at the target position, possibly knocking nearby creatures [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 12 m (40 ft)
 - AoE: 3 m (10 ft) Radius
 

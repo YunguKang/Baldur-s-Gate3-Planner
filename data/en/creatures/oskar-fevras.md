@@ -44,19 +44,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -114,8 +114,8 @@ Male
 
 ## Features
 
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,8 +173,8 @@ Male
 
 ## Features
 
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,8 +228,8 @@ Male
 
 ## Features
 
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -253,7 +253,7 @@ Male
 
 `Humanoid_Melee`
 
-**Oskar Fevras**[1] is a [human](https://bg3.wiki/wiki/Human) and well known painter in the city of *[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)*, who is being trafficked by the [Zhentarim](https://bg3.wiki/wiki/Zhentarim).
+**Oskar Fevras**[1] is a [human](../races/human.md) and well known painter in the city of *[Baldur's Gate](../locations/baldurs-gate.md)*, who is being trafficked by the [Zhentarim](https://bg3.wiki/wiki/Zhentarim).
 
 > “ Look - there's no need for this. Free me now and I'll see that my patron rewards you! „
 
@@ -265,16 +265,16 @@ Male
 
 #### The Zhentarim Hideout
 
-Oskar can be first encountered in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement), where he is being held captive for ransom or sale by [Brem](https://bg3.wiki/wiki/Brem) due to his skill and renown as a painter.[2] The party can attempt to purchase him as a slave, persuade Brem to release him, or kill all the Zhentarim in order to free him. This starts the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist).
+Oskar can be first encountered in the [Zhentarim Basement](../locations/zhentarim-basement.md), where he is being held captive for ransom or sale by [Brem](https://bg3.wiki/wiki/Brem) due to his skill and renown as a painter.[2] The party can attempt to purchase him as a slave, persuade Brem to release him, or kill all the Zhentarim in order to free him. This starts the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist).
 
-If the interacting party member purchases Oskar and speaks with him as if he was bought to be a slave, he runs away. If they purchase Oskar and then free him, he asks for money to use along his way home. It is *not necessary* to pay the additional 200 gold "for the road" when freeing Oskar for him to show up in [Act Three](https://bg3.wiki/wiki/Act_Three) and continue the questline.
+If the interacting party member purchases Oskar and speaks with him as if he was bought to be a slave, he runs away. If they purchase Oskar and then free him, he asks for money to use along his way home. It is *not necessary* to pay the additional 200 gold "for the road" when freeing Oskar for him to show up in [Act Three](../quests/acts/act-three.md) and continue the questline.
 
 Convincing Brem to set Oskar loose may grant one or both of the following inspirations:
 
-- [An Artist in Need](https://bg3.wiki/wiki/Guild_Artisan#An_Artist_in_Need) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background)
-- [The Price of Ink](https://bg3.wiki/wiki/Entertainer#The_Price_of_Ink) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
+- [An Artist in Need](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
+- [The Price of Ink](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 
-If the party successfully dealt with Brem about Oskar (regardless of actually paying any money), they can call Oskar their slave when giving him the news. If they do this twice, the artist runs away, and the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) is marked complete prematurely. However, if Oskar successfully leaves the basement, in [Act Three](https://bg3.wiki/wiki/Act_Three) he can be found in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate), and his questline can be continued without updating the quest as if he was not insulted after freeing (with all due rewards and XP for the party).
+If the party successfully dealt with Brem about Oskar (regardless of actually paying any money), they can call Oskar their slave when giving him the news. If they do this twice, the artist runs away, and the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) is marked complete prematurely. However, if Oskar successfully leaves the basement, in [Act Three](../quests/acts/act-three.md) he can be found in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate), and his questline can be continued without updating the quest as if he was not insulted after freeing (with all due rewards and XP for the party).
 
 ### Act Two
 
@@ -284,15 +284,15 @@ A bug can occur when the quest is ended, saying *"We left Oskar with the Zhentar
 
 #### Lady Jannath's Estate
 
-If Oskar is freed by the party in [Act One](https://bg3.wiki/wiki/Act_One), he returns home to [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in the Lower City, Baldur's Gate.
+If Oskar is freed by the party in [Act One](../quests/acts/act-one.md), he returns home to [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) in the Lower City, Baldur's Gate.
 
-Upon entering Lady Jannath's Estate, the party can discover that Oskar is possessed by a ghost and the whole estate is haunted. After a brief fight with some [Poltergeists](https://bg3.wiki/wiki/Poltergeist), Oskar falls unconscious and [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) explains that he became possessed after their recent marriage. She then directs them upstairs to Oskar's atelier, where he had spent most of his time before the possession.
+Upon entering Lady Jannath's Estate, the party can discover that Oskar is possessed by a ghost and the whole estate is haunted. After a brief fight with some [Poltergeists](poltergeist.md), Oskar falls unconscious and [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) explains that he became possessed after their recent marriage. She then directs them upstairs to Oskar's atelier, where he had spent most of his time before the possession.
 
-In the atelier, the party can discover a possessed painting and the [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras) which directs them to [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion). Once they acquire the [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation) from him, they can return to burn the possessed painting and release the [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love) imprisoned within. The ghost rushes downstairs, knocking Lady Jannath unconscious and threatening to drag Oskar back to the afterlife with her. She reveals her name is Kerri Evenfield, a former girlfriend of Oskar's, and that he made a deal with Mystic Carrion to bring her back from the afterlife to figure out whether it was his fault she committed suicide.
+In the atelier, the party can discover a possessed painting and the [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras) which directs them to [Mystic Carrion](mystic-carrion.md) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion). Once they acquire the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) from him, they can return to burn the possessed painting and release the [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love) imprisoned within. The ghost rushes downstairs, knocking Lady Jannath unconscious and threatening to drag Oskar back to the afterlife with her. She reveals her name is Kerri Evenfield, a former girlfriend of Oskar's, and that he made a deal with Mystic Carrion to bring her back from the afterlife to figure out whether it was his fault she committed suicide.
 
-The interacting party member can choose to either allow Kerri to drag Oskar into the afterlife, pass a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 15 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) to get her to stand down, or defeat her in combat. If one of the dialogue checks is successful, they can either choose to let her return to the afterlife without answering Oskar's question or pass a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion), [Intimidation](https://bg3.wiki/wiki/Intimidation), or [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) to reveal the truth: she was only a fling and nothing more. If the party convinced Kerri to leave, or defeated her and Oskar survived the fight, characters with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background are awarded with the [The Throes of Love](https://bg3.wiki/wiki/Entertainer#The_Throes_of_Love) inspiration.
+The interacting party member can choose to either allow Kerri to drag Oskar into the afterlife, pass a DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 15 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) to get her to stand down, or defeat her in combat. If one of the dialogue checks is successful, they can either choose to let her return to the afterlife without answering Oskar's question or pass a DC 15 [Persuasion](../core-rules/skills/persuasion.md), [Intimidation](../core-rules/skills/intimidation.md), or [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to reveal the truth: she was only a fling and nothing more. If the party convinced Kerri to leave, or defeated her and Oskar survived the fight, characters with the [Entertainer](../backgrounds/entertainer.md) background are awarded with the [The Throes of Love](../backgrounds/entertainer.md) inspiration.
 
-If the party save Oskar's life and Lady Jannath does not break up with him as a result, he offers to paint a [Personal Portrait](https://bg3.wiki/wiki/Personal_Portrait) of a party member in his atelier. The subject of the painting is determined by the party member starting the conversation. It is possible to obtain multiple paintings by talking to Oskar with different party members. Obtaining the portrait grants the [Painted Hero](https://bg3.wiki/wiki/Folk_Hero#Painted_Hero) inspiration to the characters with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+If the party save Oskar's life and Lady Jannath does not break up with him as a result, he offers to paint a [Personal Portrait](https://bg3.wiki/wiki/Personal_Portrait) of a party member in his atelier. The subject of the painting is determined by the party member starting the conversation. It is possible to obtain multiple paintings by talking to Oskar with different party members. Obtaining the portrait grants the [Painted Hero](../backgrounds/folk-hero.md) inspiration to the characters with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 #### The Guildhall
 
@@ -302,53 +302,53 @@ If he is not freed in Act One, Oskar moves to the [Guildhall](https://bg3.wiki/w
 
 ### Attacks and actions
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb) (Action + Level 1 Spell Slot)
+[Chromatic Orb](../spells/level-1/chromatic-orb.md) (Action + Level 1 Spell Slot)
 
 Hurl a sphere of energy.
 
-It deals 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage, or **2d8** [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning) or [Poison](https://bg3.wiki/wiki/Poison) damage and creates a [surface](https://bg3.wiki/wiki/Surfaces).
+It deals 3d8 [Thunder](../core-rules/damage-types/thunder.md) damage, or **2d8** [Acid](../core-rules/damage-types/acid.md), [Cold](../core-rules/damage-types/cold.md), [Fire](../core-rules/damage-types/fire.md), [Lightning](../core-rules/damage-types/lightning.md) or [Poison](../core-rules/damage-types/poison.md) damage and creates a [surface](../core-rules/surfaces/surfaces.md).
 
 - Range: 18 m (60 ft)
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) (Action + Level 3 Spell Slot)
+[Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) (Action + Level 3 Spell Slot)
 
 [Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
-[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) (Action)
+[Vicious Mockery](../spells/level-0/vicious-mockery.md) (Action)
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next [Attack Roll](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [After Death Do Us Part](https://bg3.wiki/wiki/After_Death_Do_Us_Part) – Act III only
+- [After Death Do Us Part](../equipment/rings/after-death-do-us-part.md) – Act III only
 
 ## Speak with Dead
 
-Oskar has [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue if he is killed inside the Zhentarim Hideout:
+Oskar has [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue if he is killed inside the Zhentarim Hideout:
 
 [3]
 
@@ -386,7 +386,7 @@ Oskar has [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue if h
 
 - [For The Discerning Eyes of Oskar Fevras ONLY](https://bg3.wiki/wiki/For_The_Discerning_Eyes_of_Oskar_Fevras_ONLY)
 - [For the Eyes Of Lady Jannath ONLY](https://bg3.wiki/wiki/For_the_Eyes_Of_Lady_Jannath_ONLY)
-- [Lady Jannath's Journal](https://bg3.wiki/wiki/Lady_Jannath%27s_Journal)
+- [Lady Jannath's Journal](https://bg3.wiki/wiki/Lady_Jannath's_Journal)
 - [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras)
 - [Masters of the Painterly Arts](https://bg3.wiki/wiki/Masters_of_the_Painterly_Arts)
 - [Simple Letter](https://bg3.wiki/wiki/Simple_Letter)

@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Explorer
@@ -97,10 +97,10 @@ wiki_categories:
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ wiki_categories:
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -218,10 +218,10 @@ wiki_categories:
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -245,23 +245,23 @@ wiki_categories:
 
 `GOB_Goblin_Generic`
 
-**Bugbear Assassin** is a humanoid bugbear enemy in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Bugbear Assassin** is a humanoid bugbear enemy in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ You have good timing. Never been much of a fighter, so wrestling a bugbear would have gone poorly. „
 
-— [Nadira](https://bg3.wiki/wiki/Nadira), on surviving the ambush
+— [Nadira](nadira.md), on surviving the ambush
 
 ## Overview
 
 ### Act One
 
-The Bugbear Assassin has infiltrated the Emerald Grove, and is stalking [Nadira](https://bg3.wiki/wiki/Nadira) as easy prey on the high hill east of the gate. If left unchecked, he kills Nadira.
+The Bugbear Assassin has infiltrated the Emerald Grove, and is stalking [Nadira](nadira.md) as easy prey on the high hill east of the gate. If left unchecked, he kills Nadira.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Morningstar](https://bg3.wiki/wiki/Morningstar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Morningstar](../equipment/weapons/morningstar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -275,11 +275,11 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) (if unused)
-- [Morningstar](https://bg3.wiki/wiki/Morningstar)
+- [Basic Poison](../items/consumables/basic-poison.md) (if unused)
+- [Morningstar](../equipment/weapons/morningstar.md)
 
 ## Tactics
 
-Although the Bugbear Assassin is a lone enemy, his [Brute](https://bg3.wiki/wiki/Brute) passive can stack up significant damage on a strike, making up for his average [Strength](https://bg3.wiki/wiki/Strength). His [Morningstar](https://bg3.wiki/wiki/Morningstar) is coated with [Basic Poison](https://bg3.wiki/wiki/Basic_Poison). Through his [Tenacity](https://bg3.wiki/wiki/Tenacity_(Weapon_Action)) passive, the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition will always be applied.
+Although the Bugbear Assassin is a lone enemy, his [Brute](https://bg3.wiki/wiki/Brute) passive can stack up significant damage on a strike, making up for his average [Strength](../core-rules/abilities/strength.md). His [Morningstar](../equipment/weapons/morningstar.md) is coated with [Basic Poison](../items/consumables/basic-poison.md). Through his [Tenacity](https://bg3.wiki/wiki/Tenacity_(Weapon_Action)) passive, the [Poisoned](../conditions/poisoned.md) condition will always be applied.
 
-Interrupting the bugbear in the midst of his ambush results in his being [Surprised](https://bg3.wiki/wiki/Surprised), allowing the party a free round of actions.
+Interrupting the bugbear in the midst of his ambush results in his being [Surprised](../conditions/surprised.md), allowing the party a free round of actions.

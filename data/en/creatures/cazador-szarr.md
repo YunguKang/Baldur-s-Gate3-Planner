@@ -54,21 +54,21 @@ Male
 
 ### Hometown
 
-[Szarr Palace](../locations/szarr-palace.md), [Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate)
+[Szarr Palace](../locations/szarr-palace.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Vampire](https://bg3.wiki/wiki/Vampire)
+[Vampire](../races/vampire.md)
 
 ## Technical
 
@@ -92,7 +92,7 @@ Male
 
 `Gold_Pocket_Opulent`
 
-**Cazador Szarr**[2] is a [vampire](https://bg3.wiki/wiki/Vampire) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)* and [Astarion's](astarion.md) former master. He is the primary antagonist of Astarion's personal quest, [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf).
+**Cazador Szarr**[2] is a [vampire](../races/vampire.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* and [Astarion's](astarion.md) former master. He is the primary antagonist of Astarion's personal quest, [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf).
 
 > “ First, thou shalt not drink of the blood of thinking creatures. Second, thou shalt obey me in all things. Third, thou shalt not leave my side unless directed. Four, thou shalt know that thou art **mine**. „
 
@@ -108,11 +108,11 @@ Cazador became a Vampire Lord in the year 1276, claiming the position of Master 
 
 ### Act One
 
-While not making an appearance until Act Three, Cazador's influence is felt earlier. If [Astarion](astarion.md) is chosen as [Origin](https://bg3.wiki/wiki/Origin), he experiences a dream sequence involving Cazador, where he recites four rules he enforces amongst his spawn. Astarion as a companion can also show the party the scars on his back, which are ultimately revealed to be part of an Infernal Pact. What this pact entails is unknown, but he assumes it is extremely important to Cazador.
+While not making an appearance until Act Three, Cazador's influence is felt earlier. If [Astarion](astarion.md) is chosen as [Origin](../character-creation/origins.md), he experiences a dream sequence involving Cazador, where he recites four rules he enforces amongst his spawn. Astarion as a companion can also show the party the scars on his back, which are ultimately revealed to be part of an Infernal Pact. What this pact entails is unknown, but he assumes it is extremely important to Cazador.
 
 ### Act Two
 
-While still not appearing in Act Two, Astarion can decipher the meaning of the pact with the help of [Raphael](https://bg3.wiki/wiki/Raphael). Cazador intends Astarion's scars be used as part of a ritual imparted to him by [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles). When performed, the recipient of the ritual becomes [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant), a creature that retains all the power of a Vampire, but none of their weaknesses (e.g., sunlight) or thirst for blood.
+While still not appearing in Act Two, Astarion can decipher the meaning of the pact with the help of [Raphael](https://bg3.wiki/wiki/Raphael). Cazador intends Astarion's scars be used as part of a ritual imparted to him by [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles). When performed, the recipient of the ritual becomes [Vampire Ascendant](../features/passive/vampire-ascendant.md), a creature that retains all the power of a Vampire, but none of their weaknesses (e.g., sunlight) or thirst for blood.
 
 ### Act Three
 
@@ -134,7 +134,7 @@ If the player character succeeds a [Persuasion](../core-rules/skills/persuasion.
 
 ### Refusing to help Astarion
 
-If the player character refuses to help Astarion without convincing him – or fails the skill checks and still refuses to help him – Astarion kills Cazador in the same sequence as above, but then destroys Cazador's [Woe](https://bg3.wiki/wiki/Woe), leaving the Vampire Spawn to rot. After this, he permanently leaves the party, stating with venom that he hopes they "die screaming".
+If the player character refuses to help Astarion without convincing him – or fails the skill checks and still refuses to help him – Astarion kills Cazador in the same sequence as above, but then destroys Cazador's [Woe](../equipment/weapons/woe.md), leaving the Vampire Spawn to rot. After this, he permanently leaves the party, stating with venom that he hopes they "die screaming".
 
 ### Killing Cazador without Astarion in the party
 
@@ -142,7 +142,7 @@ If Astarion is not brought to the fight it is possible to stab Cazador while he 
 
 ### Interrupting the ritual
 
-The party can choose to interrupt Astarion partway through the ritual. If they do, the player character throws Cazador's [Rhapsody](https://bg3.wiki/wiki/Rhapsody) at Cazador, killing him and making the ritual impossible to complete. Astarion then destroys Cazador's staff and attacks the party, forcing them to kill him.
+The party can choose to interrupt Astarion partway through the ritual. If they do, the player character throws Cazador's [Rhapsody](../equipment/weapons/rhapsody.md) at Cazador, killing him and making the ritual impossible to complete. Astarion then destroys Cazador's staff and attacks the party, forcing them to kill him.
 
 ### Breaking the ritual
 
@@ -156,9 +156,9 @@ No matter which choice the party decides on, Cazador ultimately dies. If Cazador
 
 ## Loot
 
-- [Rhapsody](https://bg3.wiki/wiki/Rhapsody)
-- [Szarr Family Ring](https://bg3.wiki/wiki/Szarr_Family_Ring)
-- [Woe](https://bg3.wiki/wiki/Woe)
+- [Rhapsody](../equipment/weapons/rhapsody.md)
+- [Szarr Family Ring](../equipment/rings/szarr-family-ring.md)
+- [Woe](../equipment/weapons/woe.md)
 
 ## Related literature
 
@@ -186,4 +186,4 @@ No matter which choice the party decides on, Cazador ultimately dies. If Cazador
 2. ↑ "Cazador" means "hunter" in Spanish.
 3. ↑ [Vampires before Vellioth](https://bg3.wiki/wiki/Vampires_before_Vellioth) by [Amanita Szarr](https://bg3.wiki/wiki/Amanita_Szarr)
 4. ↑ According to the Dungeons & Dragons digital supplement Astarion's Book of Hungers, he worshipped and sold his soul to the Archdevil [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) in exchange for magical infernal powers and thus became a Vampire Infernalist.
-5. ↑ Successfully using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) during this scene yields an extra bit of dialogue where the player character reads Cazador's mind as he sleeps, and learns that he mourns what he has become.
+5. ↑ Successfully using [Detect Thoughts](../spells/level-2/detect-thoughts.md) during this scene yields an extra bit of dialogue where the player character reads Cazador's mind as he sleeps, and learns that he mourns what he has become.

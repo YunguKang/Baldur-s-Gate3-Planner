@@ -62,15 +62,15 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -78,7 +78,7 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -132,10 +132,10 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
@@ -186,10 +186,10 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
@@ -240,10 +240,10 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
@@ -260,7 +260,7 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 `MOO_GnomePrisoner_Leader`
 
-**Wulbren Bongle** is a deep gnome who leads the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand). Wulbren despises the [Gondians](https://bg3.wiki/wiki/Gondian) and the Steel Watch, and works to destroy the Steel Watch Foundry in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and rid the city of Gondians.
+**Wulbren Bongle** is a deep gnome who leads the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand). Wulbren despises the [Gondians](https://bg3.wiki/wiki/Gondian) and the Steel Watch, and works to destroy the Steel Watch Foundry in [Baldur's Gate](../locations/baldurs-gate.md) and rid the city of Gondians.
 
 > “ Fine. You want to try flapping your gums in the belly of the beast, be my guest. „
 
@@ -270,15 +270,15 @@ Leader of the [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
 
 ### Background
 
-Wulbren is the leader of the Ironhand Gnomes and a close friend of [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot), though their relationship becomes strained as events in the game unfold. He and the Ironhands were stationed in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](https://bg3.wiki/wiki/Underdark), which was raided by [Duergar](https://bg3.wiki/wiki/Duergar) slavers sometime before the events of *Baldur's Gate 3*. Wulbren has since gone missing, and Barcus has been searching tirelessly to try and find him.
+Wulbren is the leader of the Ironhand Gnomes and a close friend of [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot), though their relationship becomes strained as events in the game unfold. He and the Ironhands were stationed in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](../locations/underdark.md), which was raided by [Duergar](../races/dwarf.md) slavers sometime before the events of *Baldur's Gate 3*. Wulbren has since gone missing, and Barcus has been searching tirelessly to try and find him.
 
 ### History
 
 Wulbren Bongle is a descendent of Wolverforce Bongle, a member of clan Ironhand who, it is claimed, was spoken to directly by [Gaerdal Ironhand](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand). Gaerdal implored Wolverforce to speak out against the [Gondians](https://bg3.wiki/wiki/Gondian) who had falsely taken credit for the Ironhand's creations.[1] Wulbren himself has become obsessed with destroying the Gondians and restoring the name of clan Ironhand, possibly fuelled by his relation to Wolverforce.
 
-Wulbren and the Ironhands were stationed at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the Underdark, surveying the area in search of Gaerdal Ironhand's formula for runepowder. While they were there, the village was ambushed by duergar slavers in collaboration with the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute), who caught most of the gnomes and moved them to [Grymforge](https://bg3.wiki/wiki/Grymforge).
+Wulbren and the Ironhands were stationed at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the Underdark, surveying the area in search of Gaerdal Ironhand's formula for runepowder. While they were there, the village was ambushed by duergar slavers in collaboration with the [Cult of the Absolute](../unsorted/absolute.md), who caught most of the gnomes and moved them to [Grymforge](../locations/grymforge.md).
 
-Wulbren managed to find the formula in a small cache, but was captured as well. Recognised as their leader, and now possibly the only surviving person with the knowledge of how to make runepowder, he was taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+Wulbren managed to find the formula in a small cache, but was captured as well. Recognised as their leader, and now possibly the only surviving person with the knowledge of how to make runepowder, he was taken to [Moonrise Towers](../locations/moonrise-towers.md).
 
 ## Involvement
 
@@ -286,19 +286,19 @@ Wulbren managed to find the formula in a small cache, but was captured as well. 
 
 > Main article: [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
 
-Wulbren, [Nickels](https://bg3.wiki/wiki/Nickels) and [Nimble](https://bg3.wiki/wiki/Nimble) are in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). If they are rescued, they can be directed or escorted to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Upon arriving at the Inn, Wulbren becomes absorbed in planning. Barcus can be informed of his arrival, but their reunion is icy.[2] If the party asks for a reward, Wulbren directs them to Barcus for a reward, if he is present; he otherwise gives some gold.
+Wulbren, [Nickels](https://bg3.wiki/wiki/Nickels) and [Nimble](https://bg3.wiki/wiki/Nimble) are in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). If they are rescued, they can be directed or escorted to [Last Light Inn](../locations/last-light-inn.md). Upon arriving at the Inn, Wulbren becomes absorbed in planning. Barcus can be informed of his arrival, but their reunion is icy.[2] If the party asks for a reward, Wulbren directs them to Barcus for a reward, if he is present; he otherwise gives some gold.
 
 Rescuing Wulbren gains the following inspiration:
 
-- [Always a Way Out](https://bg3.wiki/wiki/Criminal#Always_a_Way_Out) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Breakout!](https://bg3.wiki/wiki/Folk_Hero#Breakout!) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Bugging Out](https://bg3.wiki/wiki/Urchin#Bugging_Out) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Escape Artisan](https://bg3.wiki/wiki/Criminal#Escape_Artisan) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for giving Wulbren tools to break the wall
-- [Simple Tools, Great Works](https://bg3.wiki/wiki/Guild_Artisan#Simple_Tools,_Great_Works) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background) - for giving Wulbren tools to break the wall
+- [Always a Way Out](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Breakout!](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Bugging Out](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Escape Artisan](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for giving Wulbren tools to break the wall
+- [Simple Tools, Great Works](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background) - for giving Wulbren tools to break the wall
 
-He later moves to the first room of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) after [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated, where he attempts to butter up the party to have them assist him in Baldur's Gate.
+He later moves to the first room of [Moonrise Towers](../locations/moonrise-towers.md) after [Ketheric Thorm](ketheric-thorm.md) is defeated, where he attempts to butter up the party to have them assist him in Baldur's Gate.
 
-If Wulbren is not freed from Moonrise Towers before the party deals with the [Nightsong](https://bg3.wiki/wiki/Aylin), his corpse is dropped in the [Oubliette](https://bg3.wiki/wiki/Oubliette), along with those of all the other prisoners. Similarly, if [Isobel](https://bg3.wiki/wiki/Isobel) is abducted by [Marcus](https://bg3.wiki/wiki/Marcus_(dead_fisher)) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) or otherwise killed while Wulbren is present at Last Light Inn, he dies when the location subsequently falls to the [shadow curse](https://bg3.wiki/wiki/Shadow_curse). However, this can be prevented by rescuing him *after* the Inn has already fallen.
+If Wulbren is not freed from Moonrise Towers before the party deals with the [Nightsong](aylin.md), his corpse is dropped in the [Oubliette](../locations/oubliette.md), along with those of all the other prisoners. Similarly, if [Isobel](isobel.md) is abducted by [Marcus](https://bg3.wiki/wiki/Marcus_(dead_fisher)) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) or otherwise killed while Wulbren is present at Last Light Inn, he dies when the location subsequently falls to the [shadow curse](../lore/shadow-curse.md). However, this can be prevented by rescuing him *after* the Inn has already fallen.
 
 ## Wulbren Bongle (Act Three)
 
@@ -448,15 +448,15 @@ Avenge the Ironhands
 
 . Once the Foundry is destroyed, he meets the party outside to kill any remaining Gondians. The party can side with Wulbren or against him. These choices can be accomplished peacefully, by defending the Gondians through intimidating him – or forcefully – by starting a fight. Alternatively, if Barcus survives up to this point, he can be pursuaded to stand up against Wulbren and talk down the other Ironhands, resulting in him taking up leadership and casting Wulbren out.
 
-If the party sides with Wulbren (in which case he leads them) or Barcus (who leads if convinced to oust Wulbren), the Ironhands assist in the final battle (see [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)).
+If the party sides with Wulbren (in which case he leads them) or Barcus (who leads if convinced to oust Wulbren), the Ironhands assist in the final battle (see [Gather Your Allies](../quests/gather-your-allies-quest.md)).
 
-If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed without disabling the Steel Watch first, the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) takes control of the remaining Steel Watch, which destroy the Foundry and kill all the Gondians before the party can meet them. If the party travels to the ruins of the Foundry after these events, Wulbren is there outside. He acts as if the party just sided with him against the Gondians and promises to assist in the final battle.
+If [Enver Gortash](enver-gortash.md) is killed without disabling the Steel Watch first, the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) takes control of the remaining Steel Watch, which destroy the Foundry and kill all the Gondians before the party can meet them. If the party travels to the ruins of the Foundry after these events, Wulbren is there outside. He acts as if the party just sided with him against the Gondians and promises to assist in the final battle.
 
-The tombstone of Wulbren's father Antunio Bongle is at the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) of the [Lower City](https://bg3.wiki/wiki/Lower_City).
+The tombstone of Wulbren's father Antunio Bongle is at the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) of the [Lower City](../locations/lower-city.md).
 
 ## Combat
 
-When met in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Wulbren has no equpiment, and can only use [Throw Stone](https://bg3.wiki/wiki/Throw_Stone). When in [Rivington](https://bg3.wiki/wiki/Rivington) he has equipment and corresponding weapon actions.
+When met in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Wulbren has no equpiment, and can only use [Throw Stone](https://bg3.wiki/wiki/Throw_Stone). When in [Rivington](../locations/rivington.md) he has equipment and corresponding weapon actions.
 
 ### Attacks and actions
 
@@ -468,8 +468,8 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
+- [Longsword](../equipment/weapons/longsword.md)
 - [Shield](https://bg3.wiki/wiki/Shield_(item))
 
 ## Idle banter
@@ -503,7 +503,7 @@ While in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Tower
 -
   - **Wulbren Bongle**: It's only a matter of time 'til we're served up to the necromancer on a platter.
 -
-  - **Nimble**: We'll get you to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), sir - I swear it.
+  - **Nimble**: We'll get you to [Baldur's Gate](../locations/baldurs-gate.md), sir - I swear it.
 -
   - **Wulbren Bongle**: Damn straight - without me everything will be for naught. The [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) *must* succeed.
 
@@ -511,17 +511,17 @@ While in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Tower
 
 - [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
 - [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
 - [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
 
 ## Related items
 
-- [Wulbren's Hammer](https://bg3.wiki/wiki/Wulbren%27s_Hammer) - found upstairs in the Warden's room in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 575 Y: -647, and can be returned to Wulbren during his prison rescue quest.
+- [Wulbren's Hammer](../equipment/weapons/wulbrens-hammer.md) - found upstairs in the Warden's room in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 575 Y: -647, and can be returned to Wulbren during his prison rescue quest.
 
 ## Related literature
 
-- [Barcus' Log](https://bg3.wiki/wiki/Barcus%27_Log)
+- [Barcus' Log](https://bg3.wiki/wiki/Barcus'_Log)
 - [Deed of Ownership](https://bg3.wiki/wiki/Deed_of_Ownership)
 - [Moonrise Towers Prisoner Log](https://bg3.wiki/wiki/Moonrise_Towers_Prisoner_Log)
 - [Spattered Diary](https://bg3.wiki/wiki/Spattered_Diary)

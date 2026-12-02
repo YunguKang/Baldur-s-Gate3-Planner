@@ -46,15 +46,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -62,7 +62,7 @@ Female
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Tactician
@@ -123,8 +123,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -182,8 +182,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -199,7 +199,7 @@ Female
 
 `FlamingFist_Human_Cleric`
 
-**Fist Healer Darbonna** is a [human](https://bg3.wiki/wiki/Human) [cleric](https://bg3.wiki/wiki/Cleric) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Healer Darbonna** is a [human](../races/human.md) [cleric](../classes/cleric.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Wait your turn! Complaining won't get you in any faster. „
 
@@ -207,74 +207,74 @@ Female
 
 ## Involvement
 
-Darbonna is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). She watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City) together with ['Deadeye' Mibbs](https://bg3.wiki/wiki/Mibbs) and [Fist Granitdatter](https://bg3.wiki/wiki/Granitdatter). However, she actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around her but Mibbs, she is infected with a [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole).
+Darbonna is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). She watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City) together with ['Deadeye' Mibbs](mibbs.md) and [Fist Granitdatter](https://bg3.wiki/wiki/Granitdatter). However, she actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around her but Mibbs, she is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md).
 
 Should the party make it to the end of the bridge and enact dialogue with Darbonna[1], she tells the party that she does not know why they are permitted to go through, but nonetheless tells them to go on.
 
-However, if the player character approaches her fellow [Mibbs](https://bg3.wiki/wiki/Mibbs) nearby, both Fists engage the party in dialogue, welcoming them into the Upper City[2], while [The Emperor](https://bg3.wiki/wiki/The_Emperor) chimes in (at it repeatedly does while crossing the bridge), warning that the party are being fooled, and urging them to turn back at once.
+However, if the player character approaches her fellow [Mibbs](mibbs.md) nearby, both Fists engage the party in dialogue, welcoming them into the Upper City[2], while [The Emperor](the-emperor.md) chimes in (at it repeatedly does while crossing the bridge), warning that the party are being fooled, and urging them to turn back at once.
 
-If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Darbonna is [Surprised](https://bg3.wiki/wiki/Surprised), but fights alongside the party. Once the Mind Flayers are dead, she and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
+If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Darbonna is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, she and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
 
 ## Combat
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action + Level 4 Spell Slot)
+[Aid](../spells/level-2/aid.md) (Action + Level 4 Spell Slot)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) (Action + Level 2 Spell Slot)
+[Calm Emotions](../spells/level-2/calm-emotions.md) (Action + Level 2 Spell Slot)
 
-[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened), or become enraged.*[[See: Bugs](https://bg3.wiki/wiki/Calm_Emotions#Bugs)]*
+[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](../conditions/charmed.md), [Frightened](../conditions/frightened.md), or become enraged.*[[See: Bugs](../spells/level-2/calm-emotions.md)]*
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
 [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) (Action + Level 4 Spell Slot)
+[Crusader's Mantle](../spells/level-3/crusaders-mantle.md) (Action + Level 4 Spell Slot)
 
-Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) (Action + Level 5 Spell Slot)
+[Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) (Action + Level 5 Spell Slot)
 
 Unleash a soothing hum of energy that heals you and nearby allies.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
 - [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 - [Upper City Access Orders](https://bg3.wiki/wiki/Upper_City_Access_Orders)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Notes and references
 
-1. ↑ Going on the bridge results in the [Netherbrain](https://bg3.wiki/wiki/Netherbrain) attempting to take over the party's mind, causing them to receive [Mindbroken](https://bg3.wiki/wiki/Mindbroken) or [Stunned](https://bg3.wiki/wiki/Stunned) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
+1. ↑ Going on the bridge results in the [Netherbrain](the-netherbrain.md) attempting to take over the party's mind, causing them to receive [Mindbroken](https://bg3.wiki/wiki/Mindbroken) or [Stunned](../conditions/stunned.md) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
 2. ↑ The implications behind Mibbs' and Darbonna's actions is that they are being possibly mind-controlled by the Netherbrain. The latter is trying to lure the party into the Upper City, so it can overwhelm the Emperor's defences and force the party's transformation

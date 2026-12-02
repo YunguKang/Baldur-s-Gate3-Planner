@@ -20,7 +20,7 @@ wiki_categories:
 
 # Ogre (creature)
 
-> This page is for the Ogre creature. For the race, see [Ogre](https://bg3.wiki/wiki/Ogre).
+> This page is for the Ogre creature. For the race, see [Ogre](../races/ogre.md).
 
 ## Ogre
 
@@ -36,11 +36,11 @@ Large
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -86,9 +86,9 @@ Large
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -130,9 +130,9 @@ Large
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -174,8 +174,8 @@ Large
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Ogres** are a type of [Giant](https://bg3.wiki/wiki/List_of_Creature_Types#Giants) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. Ogres are known for their strength and short tempers.
+**Ogres** are a type of [Giant](../lists/list-of-creature-types.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. Ogres are known for their strength and short tempers.

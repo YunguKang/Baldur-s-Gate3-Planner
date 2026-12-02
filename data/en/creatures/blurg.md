@@ -41,7 +41,7 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
@@ -51,19 +51,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Hobgoblin](https://bg3.wiki/wiki/Hobgoblin)
+[Hobgoblin](../races/hobgoblin.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -121,10 +121,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,10 +178,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -235,10 +235,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Male
 
 `UND_SocietyOfBrilliance_Hobgoblin`
 
-**Blurg** is a friendly [hobgoblin](https://bg3.wiki/wiki/Hobgoblin) [trader](https://bg3.wiki/wiki/Trader). Alongside [Omeluum](https://bg3.wiki/wiki/Omeluum), he is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) studying the flora and fauna of the [Underdark](https://bg3.wiki/wiki/Underdark).[1]
+**Blurg** is a friendly [hobgoblin](../races/hobgoblin.md) [trader](../core-rules/traders.md). Alongside [Omeluum](omeluum.md), he is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) studying the flora and fauna of the [Underdark](../locations/underdark.md).[1]
 
 > “ The duergar are back! Run, little mushrooms! „
 
@@ -272,11 +272,11 @@ Male
 
 ### Act One
 
-Blurg is first located in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 111 Y: -89. If the party tells him about their tadpole, he contacts Omeluum and the pair attempt to learn more information about it. He also shares details about the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) along with his scholarly insights on the [Myconid colony](https://bg3.wiki/wiki/Ebonlake_Grotto) and the [Underdark](https://bg3.wiki/wiki/Underdark).
+Blurg is first located in the [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) at X: 111 Y: -89. If the party tells him about their tadpole, he contacts Omeluum and the pair attempt to learn more information about it. He also shares details about the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) along with his scholarly insights on the [Myconid colony](../unsorted/ebonlake-grotto.md) and the [Underdark](../locations/underdark.md).
 
 ### Act Three
 
-Blurg moves to the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). If the party did not meet [Omeluum](https://bg3.wiki/wiki/Omeluum) during Act One, Blurg mentions his associate chose to remain in the Underdark.
+Blurg moves to the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). If the party did not meet [Omeluum](omeluum.md) during Act One, Blurg mentions his associate chose to remain in the Underdark.
 
 Otherwise, the two have traveled together to tell the Society of Brilliance about their findings. If Blurg is spoken to after both travelled together, Blurg expresses his worry that Omeluum has been gone for too long, and asks the party to find it; this starts the quest [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum).
 
@@ -286,77 +286,77 @@ Otherwise, the two have traveled together to tell the Society of Brilliance abou
 
 ### Notable items sold
 
-- [Boots of Genial Striding](https://bg3.wiki/wiki/Boots_of_Genial_Striding)
-- [Cinder Shoes](https://bg3.wiki/wiki/Cinder_Shoes)
-- [Circlet of Blasting](https://bg3.wiki/wiki/Circlet_of_Blasting)
-- [Melf's First Staff](https://bg3.wiki/wiki/Melf%27s_First_Staff)
-- [Psychic Spark](https://bg3.wiki/wiki/Psychic_Spark)
-- [Sunwalker's Gift](https://bg3.wiki/wiki/Sunwalker%27s_Gift)
-- [The Baneful](https://bg3.wiki/wiki/The_Baneful)
-- [The Lifebringer](https://bg3.wiki/wiki/The_Lifebringer)
+- [Boots of Genial Striding](../equipment/footwear/boots-of-genial-striding.md)
+- [Cinder Shoes](../equipment/footwear/cinder-shoes.md)
+- [Circlet of Blasting](../equipment/headwear/circlet-of-blasting.md)
+- [Melf's First Staff](../equipment/weapons/melfs-first-staff.md)
+- [Psychic Spark](../equipment/amulets/psychic-spark.md)
+- [Sunwalker's Gift](../equipment/rings/sunwalkers-gift.md)
+- [The Baneful](../equipment/weapons/the-baneful.md)
+- [The Lifebringer](../equipment/headwear/the-lifebringer.md)
 
 ## Combat
 
-Blurg does not fight back and, along with [Omeluum](https://bg3.wiki/wiki/Omeluum), teleports away on his turn if attacked in the [Underdark](https://bg3.wiki/wiki/Underdark). However, if a party member is caught stealing from him, Blurg might attack.[*verify*] If the party member then manages to run back to the campsite, Blurg and Omeluum disappear.
+Blurg does not fight back and, along with [Omeluum](omeluum.md), teleports away on his turn if attacked in the [Underdark](../locations/underdark.md). However, if a party member is caught stealing from him, Blurg might attack.[*verify*] If the party member then manages to run back to the campsite, Blurg and Omeluum disappear.
 
 ### Attacks and actions
 
-[Blur](https://bg3.wiki/wiki/Blur) (Action + Level 2 Spell Slot)
+[Blur](../spells/level-2/blur.md) (Action + Level 2 Spell Slot)
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 - Range: Self
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action + Level 2 Spell Slot)
+[Scorching Ray](../spells/level-2/scorching-ray.md) (Action + Level 2 Spell Slot)
 
-Hurl **3** rays of fire. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl **3** rays of fire. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Shatter](https://bg3.wiki/wiki/Shatter) (Action + Level 2 Spell Slot)
+[Shatter](../spells/level-2/shatter.md) (Action + Level 2 Spell Slot)
 
 Damages all nearby creatures and objects.
 
-Creatures made of inorganic material such as stone have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Creatures made of inorganic material such as stone have [Disadvantage](../core-rules/advantage.md) on their [Saving Throw](../core-rules/saving-throws.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
-[Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) (Action + Level 1 Spell Slot)
+[Witch Bolt](../spells/level-1/witch-bolt.md) (Action + Level 1 Spell Slot)
 
-Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) damage each turn by activating it.
+Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](../core-rules/damage-types/lightning.md) damage each turn by activating it.
 
 - Range: 18 m (60 ft)
 
 ## Idle banter
 
-Blurg and Omeluum occasionally chat while at [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) in [Act One](https://bg3.wiki/wiki/Act_One).
+Blurg and Omeluum occasionally chat while at [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) in [Act One](../quests/acts/act-one.md).
 
 [3]
 
@@ -394,7 +394,7 @@ Blurg and Omeluum occasionally chat while at [Ebonlake Grotto](https://bg3.wiki/
 -
   - **Omeluum**: *Hm. It simply shouldn't be possible.*
 
-Blurg and Omeluum catch up with each other at the [Lodge](https://bg3.wiki/wiki/Lodge) in [Act Three](https://bg3.wiki/wiki/Act_Three) if Omeluum is saved.
+Blurg and Omeluum catch up with each other at the [Lodge](https://bg3.wiki/wiki/Lodge) in [Act Three](../quests/acts/act-three.md) if Omeluum is saved.
 
 [5]
 
@@ -412,7 +412,7 @@ Blurg and Omeluum catch up with each other at the [Lodge](https://bg3.wiki/wiki/
 
 ## Related quests
 
-- [Help Omeluum investigate the parasite](https://bg3.wiki/wiki/Help_Omeluum_investigate_the_parasite)
+- [Help Omeluum investigate the parasite](../quests/help-omeluum-investigate-the-parasite.md)
 - [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)
 
 ## Related literature
@@ -422,7 +422,7 @@ Blurg and Omeluum catch up with each other at the [Lodge](https://bg3.wiki/wiki/
 
 ## Notes and references
 
-1. ↑ Blurg appears briefly in the Fifth Edition Dungeons & Dragons Module "Out of the Abyss." While still a member of the Society of Brilliance, he was originally an Orog, an uncommon subrace of Orc, rather than a [Hobgoblin](https://bg3.wiki/wiki/Hobgoblin). Some of the dialogue related to him even reflects his original race - implying the hobgoblin model was originally a placeholder, but was eventually used for the full release. It is unknown as to why the Hobgoblin race was kept for Blurg.
+1. ↑ Blurg appears briefly in the Fifth Edition Dungeons & Dragons Module "Out of the Abyss." While still a member of the Society of Brilliance, he was originally an Orog, an uncommon subrace of Orc, rather than a [Hobgoblin](../races/hobgoblin.md). Some of the dialogue related to him even reflects his original race - implying the hobgoblin model was originally a placeholder, but was eventually used for the full release. It is unknown as to why the Hobgoblin race was kept for Blurg.
 2. ↑ Blurg teleports away after repeated pickpocket attempts.
 3. ↑ 3.0 3.1 3.2 3.3 Dialogue file: [Act1/Underdark/ADs/UND_SocietyOfBrilliance_Scholar_AD](https://dialog.moxifer.com/dialog/Act1/Underdark/ADs/UND_SocietyOfBrilliance_Scholar_AD.html)
 4. ↑ For more details, see [Skriss](https://forgottenrealms.fandom.com/wiki/Skriss) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page).

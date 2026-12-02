@@ -41,29 +41,29 @@ Female
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Monk](https://bg3.wiki/wiki/Monk)
+[Monk](../classes/monk.md)
 
 ### Background
 
-[Outlander](https://bg3.wiki/wiki/Outlander)
+[Outlander](../backgrounds/outlander.md)
 
 - Balanced
 
@@ -107,12 +107,12 @@ Female
 
 ## Features
 
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Martial Prodigy**](https://bg3.wiki/wiki/Martial_Prodigy)Gain proficiency in [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longswords](https://bg3.wiki/wiki/Longswords), and [Greatswords](https://bg3.wiki/wiki/Greatswords).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Martial Prodigy**](https://bg3.wiki/wiki/Martial_Prodigy)Gain proficiency in [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md), [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -142,7 +142,7 @@ Female
 
 `HeroGithFemale`
 
-**Sina'zith** is a [Githyanki](https://bg3.wiki/wiki/Githyanki) [Monk](https://bg3.wiki/wiki/Monk). As a [hireling](https://bg3.wiki/wiki/Hirelings), she can be recruited at camp and respecced at any time.
+**Sina'zith** is a [Githyanki](../races/githyanki.md) [Monk](../classes/monk.md). As a [hireling](../core-rules/hirelings.md), she can be recruited at camp and respecced at any time.
 
 ## Backstory
 

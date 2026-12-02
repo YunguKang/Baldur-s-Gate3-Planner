@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -89,7 +89,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,7 +139,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -155,7 +155,7 @@ wiki_categories:
 
 `Earth_Elemental`
 
-**Earth Elementals** are a type of [Elemental](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental) creature that can be summoned via the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Earth Elementals** are a type of [Elemental](../lists/list-of-creature-types.md) creature that can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## Combat
 
@@ -172,7 +172,7 @@ Punch a foe with a landslide's worth of force, leaving behind a residue of mud.
 
 Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Pushes: 3 m (10 ft)
@@ -181,7 +181,7 @@ Bring down your arms like stone slabs, smashing nearby creatures, pushing them b
 
 Descend on a creature to smash it with your tectonic might.
 
-[Prone](https://bg3.wiki/wiki/Prone) targets take double damage.
+[Prone](../conditions/prone.md) targets take double damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn

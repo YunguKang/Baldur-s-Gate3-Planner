@@ -31,11 +31,11 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
@@ -89,15 +89,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,15 +143,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,16 +197,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 
 ## Technical
 
@@ -230,21 +230,21 @@ wiki_categories:
 
 `None`
 
-**Vengeful Imps** are [fiends](https://bg3.wiki/wiki/Fiend) encountered in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+**Vengeful Imps** are [fiends](../races/fiend.md) encountered in the [House of Hope](../locations/house-of-hope.md).
 
 ## Involvement
 
-Five Vengeful Imps can be found guarding the House of Hope prison where [Hope](https://bg3.wiki/wiki/Hope) is imprisoned. Additionally, Raphael's [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) can turn into Vengeful Imps upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Merregons](https://bg3.wiki/wiki/Vengeful_Merregon) or [Vengeful Boars](https://bg3.wiki/wiki/Vengeful_Boar_(creature)) instead.
+Five Vengeful Imps can be found guarding the House of Hope prison where [Hope](hope.md) is imprisoned. Additionally, Raphael's [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) can turn into Vengeful Imps upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Merregons](vengeful-merregon.md) or [Vengeful Boars](vengeful-boar-creature.md) instead.
 
 ## Combat
 
-In Tactician difficulty and above, Vengeful Imps have [Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast) making them extremely dangerous when fought on the floating platforms of the House of Hope prison. They can easily instantly kill your party members unless you are very careful with your positioning and stand as far away from the ledges as possible.
+In Tactician difficulty and above, Vengeful Imps have [Repelling Blast](../features/passive/repelling-blast.md) making them extremely dangerous when fought on the floating platforms of the House of Hope prison. They can easily instantly kill your party members unless you are very careful with your positioning and stand as far away from the ledges as possible.
 
 ### Attacks and actions
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (Action)
+[Eldritch Blast](../spells/level-0/eldritch-blast.md) (Action)
 
-Conjure a beam of crackling energy. Deals 1d10 [Force](https://bg3.wiki/wiki/Force) damage to a target.
+Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-types/force.md) damage to a target.
 
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)

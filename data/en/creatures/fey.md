@@ -41,7 +41,7 @@ Blink dogs are intelligent and yet mysterious canines that possess the ability t
 
 ### Hag
 
-> Main articles: [Hag](https://bg3.wiki/wiki/Hag) and [Hag](https://forgottenrealms.fandom.com/wiki/Hag) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Hag](../races/hag.md) and [Hag](https://forgottenrealms.fandom.com/wiki/Hag) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Soothsayers, invaders of dreams, dark ritualists, saviours, murderers: hags are all of these and more. „
 
@@ -51,11 +51,11 @@ Hags are devious, witch creatures that resemble an old disfigured woman. Often d
 
 **Hags in Baldur's Gate 3**
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](auntie-ethel.md)
 
 ### Meenlock
 
-> Main articles: [Meenlock](https://bg3.wiki/wiki/Meenlock) and [Meenlock](https://forgottenrealms.fandom.com/wiki/Meenlock) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Meenlock](../races/meenlock.md) and [Meenlock](https://forgottenrealms.fandom.com/wiki/Meenlock) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ These crustacean-like Fey are spawned by fear and seek to destroy all that is good, innocent, and beautiful. „
 
@@ -65,7 +65,7 @@ Meenlocks are disfigured, crustacean-like creatures that telepathically project 
 
 ### Redcap
 
-> Main articles: [Redcap](https://bg3.wiki/wiki/Redcap) and [Redcap](https://forgottenrealms.fandom.com/wiki/Redcap) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Redcap](../races/redcap.md) and [Redcap](https://forgottenrealms.fandom.com/wiki/Redcap) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Small, homicidal creatures. Born of bloodlust, they have to keep their caps steeped in blood to survive. „
 
@@ -75,19 +75,19 @@ Redcaps are evil, vicious creatures resembling elder gnomes. They are known for 
 
 **Redcaps in Baldur's Gate 3**
 
-- [BOOOAL](https://bg3.wiki/wiki/BOOOAL)
+- [BOOOAL](boooal.md)
 - [Redcap Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage)
 - [Redcap Boatswain](https://bg3.wiki/wiki/Redcap_Boatswain)
 - [Redcap Mystic Cannoneer](https://bg3.wiki/wiki/Redcap_Mystic_Cannoneer)
 
 ### Other fey
 
-- [Dryad](https://bg3.wiki/wiki/Dryad)
-- [Pixie](https://bg3.wiki/wiki/Pixie)
+- [Dryad](dryad.md)
+- [Pixie](pixie.md)
 
 ## Related spells and abilities
 
-- [Turn the Faithless](https://bg3.wiki/wiki/Turn_the_Faithless) - [Turns](https://bg3.wiki/wiki/Turned) nearby fey and fiends.
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good), [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good) - Aberrations, celestials, elementals, fey, fiends, and undead have disadvantage against attacks on the target of the spell.
-- [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) - If successful, the target celestial, elemental, fey, or fiend creature becomes an ally to the caster
-- [Nature's Ward](https://bg3.wiki/wiki/Nature%27s_Ward) - Can't be charmed or frightened by elementals and fey.
+- [Turn the Faithless](../features/actions/turn-the-faithless.md) - [Turns](../conditions/turned.md) nearby fey and fiends.
+- [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md), [Dispel Evil And Good](../spells/level-5/dispel-evil-and-good.md) - Aberrations, celestials, elementals, fey, fiends, and undead have disadvantage against attacks on the target of the spell.
+- [Planar Binding](../spells/level-5/planar-binding.md) - If successful, the target celestial, elemental, fey, or fiend creature becomes an ally to the caster
+- [Nature's Ward](../features/passive/natures-ward.md) - Can't be charmed or frightened by elementals and fey.

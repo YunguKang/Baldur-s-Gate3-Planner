@@ -33,11 +33,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,7 +142,7 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -158,7 +158,7 @@ wiki_categories:
 
 `Fire_Elemental`
 
-**Fire Elementals** are a type of [Elemental](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental) creature that can be summoned via the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Fire Elementals** are a type of [Elemental](../lists/list-of-creature-types.md) creature that can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## Combat
 
@@ -166,7 +166,7 @@ wiki_categories:
 
 [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch) (Action)
 
-Touch a foe with a heat like the bright core of a furnace, searing and [Burning](https://bg3.wiki/wiki/Burning) them.
+Touch a foe with a heat like the bright core of a furnace, searing and [Burning](../conditions/burning.md) them.
 
 - Melee: 1.5 m (5 ft)
 - AoE: 1 m (3 ft) Radius
@@ -175,7 +175,7 @@ Touch a foe with a heat like the bright core of a furnace, searing and [Burning]
 
 Stoke a giant cinderball and lob it, bursting in wide explosion and creating a fiery surface.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
@@ -183,7 +183,7 @@ Stoke a giant cinderball and lob it, bursting in wide explosion and creating a f
 
 Descend on a creature to scorch it with a multitude of primordial flames.
 
-[Burning](https://bg3.wiki/wiki/Burning) targets take double damage.
+[Burning](../conditions/burning.md) targets take double damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn

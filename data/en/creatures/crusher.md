@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -111,13 +111,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -171,13 +171,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,14 +231,14 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -292,14 +292,14 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -323,7 +323,7 @@ Male
 
 `GOB_Goblin_Raider`
 
-**Crusher** is a [goblin](https://bg3.wiki/wiki/Goblin) stationed at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) near the [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Crusher** is a [goblin](../races/goblin.md) stationed at the [Goblin Camp](../locations/goblin-camp.md) near the [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle) in [Act One](../quests/acts/act-one.md).
 
 > “ And who're you? 'Nother pest? Everyone just barges in here, thinkin' they rule the world. Hah! „
 
@@ -333,7 +333,7 @@ Male
 
 ### Act One
 
-Crusher is in the eastern courtyard of the Goblin Camp, boasting to a small crowd about goblin superiority and the power of the [Absolute](https://bg3.wiki/wiki/Absolute). If a non-drow player character interacts with him, he attempts to humiliate them and demands their submission by kissing his foot. If the interacting party member is a [drow](https://bg3.wiki/wiki/Drow) or [drow half-elf](https://bg3.wiki/wiki/Drow_half-elf), Crusher does not attempt to bully them.
+Crusher is in the eastern courtyard of the Goblin Camp, boasting to a small crowd about goblin superiority and the power of the [Absolute](../unsorted/absolute.md). If a non-drow player character interacts with him, he attempts to humiliate them and demands their submission by kissing his foot. If the interacting party member is a [drow](../races/drow.md) or [drow half-elf](../races/half-elf.md), Crusher does not attempt to bully them.
 
 There are several ways to respond to Crusher:
 
@@ -358,10 +358,10 @@ Give in and kiss his foot:
   - [ROGUE] [SLEIGHT OF HAND] *Kiss his foot - and try to slide the ring off his toe.* (DC 10)
   - [SLEIGHT OF HAND] *Kiss his foot - and try to slide the ring off his toe.* (DC 10)
 
-Steal [Crusher's Ring](https://bg3.wiki/wiki/Crusher%27s_Ring) (dialogue only). This grants the following inspiration:
+Steal [Crusher's Ring](../equipment/rings/crushers-ring.md) (dialogue only). This grants the following inspiration:
 
-- [Anything for a Profit](https://bg3.wiki/wiki/Charlatan#Anything_for_a_Profit) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
-- [What Price Dignity?](https://bg3.wiki/wiki/Urchin#What_Price_Dignity?) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [Anything for a Profit](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background)
+- [What Price Dignity?](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
 Demand Crusher kiss the player character's foot instead:
 
@@ -379,7 +379,7 @@ Demand Crusher kiss the player character's foot instead:
 - [DETECT THOUGHTS] [WISDOM] *Scan his mind.*
   - I know you're planning to take over. I wonder what your boss will think of that.
 
-If Crusher initiates the fight, he surrenders when reduced to one-fourth of his [Hit Points](https://bg3.wiki/wiki/Hit_Points), granting the party 15 XP and the [Give Them a Show](https://bg3.wiki/wiki/Entertainer#Give_Them_a_Show) inspiration to characters with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background.
+If Crusher initiates the fight, he surrenders when reduced to one-fourth of his [Hit Points](../core-rules/hit-points.md), granting the party 15 XP and the [Give Them a Show](../backgrounds/entertainer.md) inspiration to characters with the [Entertainer](../backgrounds/entertainer.md) background.
 
 [2]
 
@@ -389,11 +389,11 @@ If Crusher initiates the fight, he surrenders when reduced to one-fourth of his 
   - *Laugh at his eagerness and finish him off.* (makes the whole camp hostile)
 - *Ignore his pleading and prepare for the finishing blow.* (makes the whole camp hostile)
 
-If the interacting party member completes the exchange without the entire camp becoming hostile, Crusher walks away from the stage toward the bridge to relieve himself. It is possible to [Shove](https://bg3.wiki/wiki/Shove) him into the river or to discreetly kill him.
+If the interacting party member completes the exchange without the entire camp becoming hostile, Crusher walks away from the stage toward the bridge to relieve himself. It is possible to [Shove](../features/actions/shove.md) him into the river or to discreetly kill him.
 
 #### Dark Urge
 
-The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) has a special dialogue option:
+The [Dark Urge](the-dark-urge-origin.md) has a special dialogue option:
 
 [1]
 
@@ -426,7 +426,7 @@ This causes the player character to bite off his toe, initiating combat but spar
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -434,21 +434,21 @@ Make a melee attack with your equipped weapon.
 
 [Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 3, at the cost of decreasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1.
+Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
 - Range: Self
 - AoE: 15 m (50 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Crusher's Ring](https://bg3.wiki/wiki/Crusher%27s_Ring)
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Crusher's Ring](../equipment/rings/crushers-ring.md)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 - [Spiked Shield](https://bg3.wiki/wiki/Spiked_Shield)
 
 ## Speak with Dead
 
-Crusher's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Crusher's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -457,7 +457,7 @@ Crusher's corpse can be communed with using [Speak with Dead](https://bg3.wiki/w
     - **Crusher**: Crusher. Strongest... of our tribe.
     - Are you really the strongest? Does that mean you are the boss?
       -
-        - **Crusher**: Should be... boss. But [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)... hobgoblin.
+        - **Crusher**: Should be... boss. But [Dror Ragzlin](dror-ragzlin.md)... hobgoblin.
 
 - Do you have anything of value?
   -
@@ -465,7 +465,7 @@ Crusher's corpse can be communed with using [Speak with Dead](https://bg3.wiki/w
 
 - Who killed you?
   -
-    - **Crusher**: They'll pay... [Absolute](https://bg3.wiki/wiki/Absolute)... will make them pay...
+    - **Crusher**: They'll pay... [Absolute](../unsorted/absolute.md)... will make them pay...
     - The Absolute? Who is that?
       -
         - **Crusher**: Absolute... blesses. Gives power. Makes... The True Souls...

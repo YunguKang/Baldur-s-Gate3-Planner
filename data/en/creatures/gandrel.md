@@ -54,23 +54,23 @@ Vampire Hunter
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Beast Master](https://bg3.wiki/wiki/Beast_Master)
+[Beast Master](../classes/subclasses/beast-master.md)
 
 - Balanced
 - Explorer
@@ -128,10 +128,10 @@ Vampire Hunter
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Feller of Monsters**](https://bg3.wiki/wiki/Feller_of_Monsters)You have [Advantage](https://bg3.wiki/wiki/Advantage) against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type enemies.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Feller of Monsters**](../features/passive/feller-of-monsters.md)You have [Advantage](../core-rules/advantage.md) against [Monstrosity](monstrosity.md) type enemies.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
 
 ## Explorer Difficulty Stats
 
@@ -185,10 +185,10 @@ Vampire Hunter
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Feller of Monsters**](https://bg3.wiki/wiki/Feller_of_Monsters)You have [Advantage](https://bg3.wiki/wiki/Advantage) against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type enemies.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Feller of Monsters**](../features/passive/feller-of-monsters.md)You have [Advantage](../core-rules/advantage.md) against [Monstrosity](monstrosity.md) type enemies.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
 
 ## Tactician Difficulty Stats
 
@@ -242,11 +242,11 @@ Vampire Hunter
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Feller of Monsters**](https://bg3.wiki/wiki/Feller_of_Monsters)You have [Advantage](https://bg3.wiki/wiki/Advantage) against [Monstrosity](https://bg3.wiki/wiki/Monstrosity) type enemies.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Feller of Monsters**](../features/passive/feller-of-monsters.md)You have [Advantage](../core-rules/advantage.md) against [Monstrosity](monstrosity.md) type enemies.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
+- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
 
 ## Technical
 
@@ -270,7 +270,7 @@ Vampire Hunter
 
 `Hag_GurHunter`
 
-**Gandrel** is a human Gur monster-hunter who is southwest of the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) waypoint in [Act One](https://bg3.wiki/wiki/Act_One). He arrived in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) to ask [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) for help with his current hunt.
+**Gandrel** is a human Gur monster-hunter who is southwest of the [Riverside Teahouse](../locations/sunlit-wetlands.md) waypoint in [Act One](../quests/acts/act-one.md). He arrived in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) to ask [Auntie Ethel](auntie-ethel.md) for help with his current hunt.
 
 > “ I wish I had half the power settled folk think my people possess. Alas, I am a simple wanderer. „
 
@@ -280,7 +280,7 @@ Vampire Hunter
 
 ### Act One
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) is present, Gandrel reveals he is hunting for Astarion, whom he believes is a vampire spawn that attacked their village and abducted their children. Otherwise, the party can learn this information by choosing one of the following options:
+If [Astarion](astarion.md) is present, Gandrel reveals he is hunting for Astarion, whom he believes is a vampire spawn that attacked their village and abducted their children. Otherwise, the party can learn this information by choosing one of the following options:
 
 [1]
 
@@ -292,11 +292,11 @@ If [Astarion](https://bg3.wiki/wiki/Astarion) is present, Gandrel reveals he is 
 
 The party can choose to give up Astarion or protect him. Giving up Astarion results in his permanent removal from the party.
 
-Preventing Astarion from killing Gandrel earns Astarion's disapproval. If spared, Gandrel happily trades with the party, though he offers little besides some [Arrows](https://bg3.wiki/wiki/Arrows), [Torches](https://bg3.wiki/wiki/Torch), [Potions of Healing](https://bg3.wiki/wiki/Potion_of_Healing) and a [Supply Pack](https://bg3.wiki/wiki/Supply_Pack).
+Preventing Astarion from killing Gandrel earns Astarion's disapproval. If spared, Gandrel happily trades with the party, though he offers little besides some [Arrows](../items/consumables/arrows.md), [Torches](../equipment/weapons/torch.md), [Potions of Healing](../items/consumables/potion-of-healing.md) and a [Supply Pack](https://bg3.wiki/wiki/Supply_Pack).
 
 If a party member speaks with Gandrel and chooses not to betray Astarion or kill Gandrel, it can be arranged so that Astarion dies; if the party then speaks with Gandrel again, there is no option to disclose who Astarion is. If Astarion is revived, and he is nearby, the option to betray Astarion remains available.
 
-If the player character talks to Gandrel as an [Origin](https://bg3.wiki/wiki/Origin) Astarion, they can reveal themselves to him; this initiates combat.
+If the player character talks to Gandrel as an [Origin](../character-creation/origins.md) Astarion, they can reveal themselves to him; this initiates combat.
 
 If Astarion is present when the party meets Gandrel, but has not yet revealed he is a vampire spawn, it is possible to follow a dialogue tree to have Astarion kill Gandrel within a cutscene.
 
@@ -304,83 +304,83 @@ If the interacting party member admits to knowing Astarion, but refuses to revea
 
 ### Act Three
 
-If Gandrel survives Act One, he appears with the Gur caravan in [Act Three](https://bg3.wiki/wiki/Act_Three). If the party turned Astarion over to him in Act One, he is hostile and the rest of the Gur are dead, having been slaughtered by [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) when the vampire lord reclaimed Astarion for his diabolic ritual. If the party did not turn over Astarion, then he is at the elevator up from [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon) alongside the other Gur once the fight with Cazador has concluded.
+If Gandrel survives Act One, he appears with the Gur caravan in [Act Three](../quests/acts/act-three.md). If the party turned Astarion over to him in Act One, he is hostile and the rest of the Gur are dead, having been slaughtered by [Cazador Szarr](cazador-szarr.md) when the vampire lord reclaimed Astarion for his diabolic ritual. If the party did not turn over Astarion, then he is at the elevator up from [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) alongside the other Gur once the fight with Cazador has concluded.
 
-If the vampire spawn in Cazador's captivity are freed after this, Gandrel moves to the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) with his children, [Chessa](https://bg3.wiki/wiki/Chessa) and [Kass](https://bg3.wiki/wiki/Kass). The party can speak to him regarding his children's hunger. Approaching while having any effect that produces sunlight, such as [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander) or [Daylight](https://bg3.wiki/wiki/Daylight) triggers his children's sunlight hypersensitivity and causes him to become hostile.
+If the vampire spawn in Cazador's captivity are freed after this, Gandrel moves to the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) with his children, [Chessa](https://bg3.wiki/wiki/Chessa) and [Kass](https://bg3.wiki/wiki/Kass). The party can speak to him regarding his children's hunger. Approaching while having any effect that produces sunlight, such as [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) or [Daylight](../spells/level-3/daylight.md) triggers his children's sunlight hypersensitivity and causes him to become hostile.
 
 ## Combat
 
 ### Attacks and actions
 
-[Boar Companion](https://bg3.wiki/wiki/Boar_Companion) (Action)
+[Boar Companion](../features/actions/boar-companion.md) (Action)
 
 Summon a boar that can sweep through the battlefield and knock enemies off their feet with its [Charge](https://bg3.wiki/wiki/Boar_Charge).
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter's_Mark) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sacred Munitions](https://bg3.wiki/wiki/Sacred_Munitions) (Bonus Action) – [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration)
+[Sacred Munitions](../features/actions/sacred-munitions.md) (Bonus Action) – [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md)
 
-Infuse your crossbow bolts with holy energy. For the rest of your turn, your ranged weapon attacks inflict [Turned](https://bg3.wiki/wiki/Turned) against [undead](https://bg3.wiki/wiki/Undead).
+Infuse your crossbow bolts with holy energy. For the rest of your turn, your ranged weapon attacks inflict [Turned](../conditions/turned.md) against [undead](../races/undead.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Tactics
 
-Despite fighting alone, Gandrel is a capable combatant due to his high [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Hit Points](https://bg3.wiki/wiki/Hit_Points), and ability to use [Extra Attack](https://bg3.wiki/wiki/Extra_Attack). He can fire the arrows in his inventory to strike multiple party members in a small area, which become more effective at low health due to his [Scar of Fury](https://bg3.wiki/wiki/Scar_of_Fury) passive which causes constant [critical hits](https://bg3.wiki/wiki/Critical_Hit). Additionally, several of his ranger spells can apply negative conditions or deal AoE damage.
+Despite fighting alone, Gandrel is a capable combatant due to his high [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Hit Points](../core-rules/hit-points.md), and ability to use [Extra Attack](../features/passive/extra-attack.md). He can fire the arrows in his inventory to strike multiple party members in a small area, which become more effective at low health due to his [Scar of Fury](https://bg3.wiki/wiki/Scar_of_Fury) passive which causes constant [critical hits](../core-rules/critical-hit.md). Additionally, several of his ranger spells can apply negative conditions or deal AoE damage.
 
-If a grouped party member attacks him, this results in a "temporarily hostile" cutscene, and Gandrel is given an attack sequence. If an un-grouped summon attacks him, such as Shovel, the cutscene is skipped, allowing the player to take Gandrel by surprise. Due to his reliance on ranged attacks, it is possible to position a party member next to him to apply the [Threatened](https://bg3.wiki/wiki/Threatened) condition to lower his ranged accuracy. If Astarion is present, Gandrel focuses his attacks on him. Although Gandrel is a formidable foe, [ensnaring](https://bg3.wiki/wiki/Ensnared) him or knocking him [prone](https://bg3.wiki/wiki/Prone) are effective ways to limit his mobility and hold him in melee range. It is also possible to prevent him from using arrows and potions during combat by purchasing them in advance or pickpocketing him.
+If a grouped party member attacks him, this results in a "temporarily hostile" cutscene, and Gandrel is given an attack sequence. If an un-grouped summon attacks him, such as Shovel, the cutscene is skipped, allowing the player to take Gandrel by surprise. Due to his reliance on ranged attacks, it is possible to position a party member next to him to apply the [Threatened](../conditions/threatened.md) condition to lower his ranged accuracy. If Astarion is present, Gandrel focuses his attacks on him. Although Gandrel is a formidable foe, [ensnaring](https://bg3.wiki/wiki/Ensnared) him or knocking him [prone](../conditions/prone.md) are effective ways to limit his mobility and hold him in melee range. It is also possible to prevent him from using arrows and potions during combat by purchasing them in advance or pickpocketing him.
 
 ### Loot
 
-- [Arrow of Acid](https://bg3.wiki/wiki/Arrow_of_Acid) - 2x (if unused)
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire) - 2x (if unused)
-- [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) - 2x (if unused)
+- [Arrow of Acid](../items/consumables/arrow-of-acid.md) - 2x (if unused)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md) - 2x (if unused)
+- [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) - 2x (if unused)
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
+- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador's_Palace)
 - [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
 
 ## Speak with Dead
 
-Gandrel's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Gandrel's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 

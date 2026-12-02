@@ -46,7 +46,7 @@ Construct
 
 ### Race
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Construct
 
 - [**Culling Strikes**](https://bg3.wiki/wiki/Culling_Strikes)The Mental Image creates a new Mental Image each time it hits a character with an attack.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
 - [**Psionic Skin**](https://bg3.wiki/wiki/Psionic_Skin)Removes all conditions at the start of its turns.
 
 ## Explorer Difficulty Stats
@@ -147,7 +147,7 @@ Construct
 
 - [**Culling Strikes**](https://bg3.wiki/wiki/Culling_Strikes)The Mental Image creates a new Mental Image each time it hits a character with an attack.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
 - [**Psionic Skin**](https://bg3.wiki/wiki/Psionic_Skin)Removes all conditions at the start of its turns.
 
 ## Tactician Difficulty Stats
@@ -196,7 +196,7 @@ Construct
 
 - [**Culling Strikes**](https://bg3.wiki/wiki/Culling_Strikes)The Mental Image creates a new Mental Image each time it hits a character with an attack.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
 - [**Psionic Skin**](https://bg3.wiki/wiki/Psionic_Skin)Removes all conditions at the start of its turns.
 
 ## Technical
@@ -213,7 +213,7 @@ Construct
 
 `LOW_Githyanki_Prodigy_MentalImage`
 
-**Ptaris' Mental Images** are [Constructs](https://bg3.wiki/wiki/Construct) created by [Ptaris](https://bg3.wiki/wiki/Ptaris) in the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the Lower City during [Act Three](https://bg3.wiki/wiki/Act_Three). If you enter combat with him, he starts with 2 mental images.
+**Ptaris' Mental Images** are [Constructs](construct.md) created by [Ptaris](https://bg3.wiki/wiki/Ptaris) in the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the Lower City during [Act Three](../quests/acts/act-three.md). If you enter combat with him, he starts with 2 mental images.
 
 ## Combat
 
@@ -227,7 +227,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 [Sapping Strike](https://bg3.wiki/wiki/Sapping_Strike) (Action)
 
-Strike a foe and create a magical effigy that steal 2 points of [Charisma](https://bg3.wiki/wiki/Charisma), [Intelligence](https://bg3.wiki/wiki/Intelligence), and [Wisdom](https://bg3.wiki/wiki/Wisdom) from the target.
+Strike a foe and create a magical effigy that steal 2 points of [Charisma](../core-rules/abilities/charisma.md), [Intelligence](../core-rules/abilities/intelligence.md), and [Wisdom](../core-rules/abilities/wisdom.md) from the target.
 
 Destroying a mental effigy restores the ability points.
 

@@ -19,7 +19,7 @@ wiki_categories:
 
 # Oliver Tefoco
 
-> For the mysterious child in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) See [Oliver](https://bg3.wiki/wiki/Oliver).
+> For the mysterious child in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) See [Oliver](https://bg3.wiki/wiki/Oliver).
 
 ## Oliver Tefoco
 
@@ -37,11 +37,11 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -51,15 +51,15 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -109,7 +109,7 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,22 +233,22 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 Notes and letters scattered around the Beehive General Goods reveal that Oliver stayed behind in Baldur's Gate while his family moved to [Beregost](https://baldursgate.fandom.com/wiki/Beregost).
 
-Oliver Tefoco's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Oliver Tefoco's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
 
 ## Store
 
 *Corresponds to `LOW_SteepsTrader_Consumables`*
 
-- [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength)
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength)
+- [Elixir of Cloud Giant Strength](../items/consumables/elixir-of-cloud-giant-strength.md)
+- [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md)
 
 ## Related literature
 
 - [Anything Spare?](https://bg3.wiki/wiki/Anything_Spare%3F)
 - [Congratulations (And a Surprise!)](https://bg3.wiki/wiki/Congratulations_(And_a_Surprise!))
 - [Flaming Fist Company Applications Approved](https://bg3.wiki/wiki/Flaming_Fist_Company_Applications_Approved)
-- [Hi from Boareskyr Bridge! (We're alright)](https://bg3.wiki/wiki/Hi_from_Boareskyr_Bridge!_(We%27re_alright))
+- [Hi from Boareskyr Bridge! (We're alright)](https://bg3.wiki/wiki/Hi_from_Boareskyr_Bridge!_(We're_alright))
 - [House Rules of the Bee Hive](https://bg3.wiki/wiki/House_Rules_of_the_Bee_Hive)
-- [Maggie's Recipe for Perfect Cookies](https://bg3.wiki/wiki/Maggie%27s_Recipe_for_Perfect_Cookies)
+- [Maggie's Recipe for Perfect Cookies](https://bg3.wiki/wiki/Maggie's_Recipe_for_Perfect_Cookies)
 - [Memory Book](https://bg3.wiki/wiki/Memory_Book)
-- [To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate](https://bg3.wiki/wiki/To_Oliver_Tefoco,_The_Bee_Hive,_Stormshore_Street,_Baldur%27s_Gate)
+- [To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate](https://bg3.wiki/wiki/To_Oliver_Tefoco,_The_Bee_Hive,_Stormshore_Street,_Baldur's_Gate)

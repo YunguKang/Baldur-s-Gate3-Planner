@@ -40,11 +40,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,13 +149,13 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Air Elementals** are a type of [Elemental](https://bg3.wiki/wiki/Elemental) creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Air Elementals** are a type of [Elemental](../races/elemental.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Air Elementals can be summoned via the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental). They are also in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
+Air Elementals can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md). They are also in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
 
 ## Combat
 
@@ -165,14 +165,14 @@ Air Elementals can be summoned via the spell [Conjure Elemental](https://bg3.wik
 
 Launch 2 jets of thunderous, billowing air.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 [Primordial Gales](https://bg3.wiki/wiki/Primordial_Gales) (Action)
 
-Gales of cackling stormy wind swirl around you, battering at nearby creatures and [Shocking](https://bg3.wiki/wiki/Shocked) them.
+Gales of cackling stormy wind swirl around you, battering at nearby creatures and [Shocking](../conditions/shocked.md) them.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 
@@ -180,7 +180,7 @@ Gales of cackling stormy wind swirl around you, battering at nearby creatures an
 
 Descend on a creature to buffet it with charged swipes.
 
-[Shocked](https://bg3.wiki/wiki/Shocked) targets take double damage.
+[Shocked](../conditions/shocked.md) targets take double damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
@@ -191,7 +191,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 

@@ -44,29 +44,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
-[Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+[Shattered Sanctum](../locations/shattered-sanctum.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Hobgoblin](https://bg3.wiki/wiki/Hobgoblin)
+[Hobgoblin](../races/hobgoblin.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Explorer
@@ -133,13 +133,13 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -201,13 +201,13 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -269,13 +269,13 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Honour Difficulty Stats
 
@@ -341,14 +341,14 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
 - [**Legendary Action: Devoted Galvanism**](https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism)Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](https://bg3.wiki/wiki/Galvanise) Absolutists within 5 m (17 ft), granting them [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)).
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -372,7 +372,7 @@ Male
 
 `GOB_King`
 
-**Dror Ragzlin** is one of three bosses at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) who work for the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute). The goblins threaten the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and [tiefling refugees](https://bg3.wiki/wiki/Tiefling_Refugees).
+**Dror Ragzlin** is one of three bosses at the [Goblin Camp](../locations/goblin-camp.md) who work for the [Cult of the Absolute](../unsorted/absolute.md). The goblins threaten the [Emerald Grove](../locations/emerald-grove.md) and [tiefling refugees](../lore/tiefling-refugees.md).
 
 > “ You ever talk to a dead squid? Now's your chance. „
 
@@ -382,11 +382,11 @@ Male
 
 ### Background
 
-Blessed by the [Absolute](https://bg3.wiki/wiki/Absolute) and imparted the status of [True Soul](https://bg3.wiki/wiki/True_Soul), Dror is a leader of the goblin forces in the [Wilderness](https://bg3.wiki/wiki/Wilderness) near the Emerald Grove. The Absolute instructed him to scour the wrecked remains of the Nautiloid to find a [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact). He is in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) attempting to speak with a [mind flayer corpse](https://bg3.wiki/wiki/Dead_Mind_Flayer_(Goblin_Camp)). Depending on party choices, Ragzlin can become an ally or foe throughout Act One.
+Blessed by the [Absolute](../unsorted/absolute.md) and imparted the status of [True Soul](../unsorted/absolute.md), Dror is a leader of the goblin forces in the [Wilderness](https://bg3.wiki/wiki/Wilderness) near the Emerald Grove. The Absolute instructed him to scour the wrecked remains of the Nautiloid to find a [Mysterious Artefact](../items/other/mysterious-artefact.md). He is in the [Shattered Sanctum](../locations/shattered-sanctum.md) attempting to speak with a [mind flayer corpse](https://bg3.wiki/wiki/Dead_Mind_Flayer_(Goblin_Camp)). Depending on party choices, Ragzlin can become an ally or foe throughout Act One.
 
-Ragzlin, [Minthara](https://bg3.wiki/wiki/Minthara) and [Gut](https://bg3.wiki/wiki/Gut) are True Souls and leaders of the goblins who threaten the Emerald Grove. Thus, Ragzlin must be defeated to save the Emerald Grove and the tieflings. Killing Ragzlin is one of the necessary conditions to obtain the [A Headless Horde](https://bg3.wiki/wiki/Soldier#A_Headless_Horde) for characters with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+Ragzlin, [Minthara](minthara.md) and [Gut](gut.md) are True Souls and leaders of the goblins who threaten the Emerald Grove. Thus, Ragzlin must be defeated to save the Emerald Grove and the tieflings. Killing Ragzlin is one of the necessary conditions to obtain the [A Headless Horde](../backgrounds/soldier.md) for characters with the [Soldier](../backgrounds/soldier.md) background.
 
-Alternatively, the party can initiate the raid and double-cross Minthara without killing Ragzlin. If the raid is initiated but the goblins are instead defeated and Minthara is killed or [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), then [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) is completed without killing Dror Ragzlin and Gut.
+Alternatively, the party can initiate the raid and double-cross Minthara without killing Ragzlin. If the raid is initiated but the goblins are instead defeated and Minthara is killed or [Knocked Out](../conditions/knocked-out.md), then [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) is completed without killing Dror Ragzlin and Gut.
 
 ## Involvement
 
@@ -394,21 +394,21 @@ Alternatively, the party can initiate the raid and double-cross Minthara without
 
 > Main article: [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
-Ragzlin and Minthara are first seen during the introductory cutscene to [Act One](https://bg3.wiki/wiki/Act_One), observing the [Nautiloid's](https://bg3.wiki/wiki/Nautiloid) crash.
+Ragzlin and Minthara are first seen during the introductory cutscene to [Act One](../quests/acts/act-one.md), observing the [Nautiloid's](../locations/nautiloid.md) crash.
 
 #### Shattered Sanctum
 
-The first encounter with Ragzlin is during Act One in the innermost chamber of the Shattered Sanctum of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), where he casts [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on a dead mind flayer. The party can assist or hinder his attempt. Assisting Ragzlin without raising his suspicions towards the party grants the [Devil's Advocate](https://bg3.wiki/wiki/Charlatan#Devil's_Advocate) to characters with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background.
+The first encounter with Ragzlin is during Act One in the innermost chamber of the Shattered Sanctum of the [Goblin Camp](../locations/goblin-camp.md), where he casts [Speak with Dead](../spells/level-3/speak-with-dead.md) on a dead mind flayer. The party can assist or hinder his attempt. Assisting Ragzlin without raising his suspicions towards the party grants the [Devil's Advocate](../backgrounds/charlatan.md) to characters with the [Charlatan](../backgrounds/charlatan.md) background.
 
-After a brief dialogue, he delegates the party to Minthara while he deliberates his next move. Otherwise, the party can fight him, causing all characters in the Shattered Sanctum and Goblin Camp to become hostile, except [Abdirak](https://bg3.wiki/wiki/Abdirak), [Brakkal](https://bg3.wiki/wiki/Brakkal), [Liam](https://bg3.wiki/wiki/Liam), [Halsin](https://bg3.wiki/wiki/Halsin), and [Volo](https://bg3.wiki/wiki/Volo).
+After a brief dialogue, he delegates the party to Minthara while he deliberates his next move. Otherwise, the party can fight him, causing all characters in the Shattered Sanctum and Goblin Camp to become hostile, except [Abdirak](abdirak.md), [Brakkal](https://bg3.wiki/wiki/Brakkal), [Liam](https://bg3.wiki/wiki/Liam), [Halsin](halsin.md), and [Volo](volo.md).
 
-If the party complete [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove), regardless of whether they side with the tieflings or the goblins, Ragzlin and the rest of the camp will be gone from the Shattered Sanctum following the next long rest.
+If the party complete [Raid the Grove](../quests/raid-the-emerald-grove.md), regardless of whether they side with the tieflings or the goblins, Ragzlin and the rest of the camp will be gone from the Shattered Sanctum following the next long rest.
 
 ### Act Two
 
 #### Mind Flayer Colony
 
-If the party allow [Balthazar](https://bg3.wiki/wiki/Balthazar) to take the [Nightsong](https://bg3.wiki/wiki/Aylin), the party is tasked with abducting [Isobel](https://bg3.wiki/wiki/Isobel). Killing or knocking her out grants an audience with [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), who allows them to pray at the altar of the [Absolute](https://bg3.wiki/wiki/Absolute). Doing so results in the party to being imprisoned in pods within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) where Balthazar tries to recycle the party into zombies.
+If the party allow [Balthazar](balthazar.md) to take the [Nightsong](aylin.md), the party is tasked with abducting [Isobel](isobel.md). Killing or knocking her out grants an audience with [Ketheric Thorm](ketheric-thorm.md), who allows them to pray at the altar of the [Absolute](../unsorted/absolute.md). Doing so results in the party to being imprisoned in pods within the [Mind Flayer Colony](../locations/mind-flayer-colony.md) where Balthazar tries to recycle the party into zombies.
 
 In the ensuing combat, the party must fight against [Zombie Dror Ragzlin](https://bg3.wiki/wiki/Zombie_Dror_Ragzlin) (if he died in Act One) and [Zombie Minthara](https://bg3.wiki/wiki/Zombie_Minthara) (if she died in Act One or was not rescued from [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)).
 
@@ -416,47 +416,47 @@ In the ensuing combat, the party must fight against [Zombie Dror Ragzlin](https:
 
 ### Attacks and actions
 
-[Absolute Power](https://bg3.wiki/wiki/Absolute_Power) (Action)
+[Absolute Power](../features/actions/absolute-power.md) (Action)
 
-A surge of Divine energy accompanies your swing. It deals an additional 1d6 [Force](https://bg3.wiki/wiki/Force) damage and possibly pushes your target back 5 m (17 ft).
+A surge of Divine energy accompanies your swing. It deals an additional 1d6 [Force](../core-rules/damage-types/force.md) damage and possibly pushes your target back 5 m (17 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Pushes: 5 m (17 ft)
 - Recharge: Per turn
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 [Leadership](https://bg3.wiki/wiki/Leadership) (Bonus Action)
 
-Bolster nearby allies with a supernatural resolve. Their attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force).
+Bolster nearby allies with a supernatural resolve. Their attacks deal an additional 1d4 [Force](../core-rules/damage-types/force.md).
 
 - Range: Self
 - AoE: 6 m (20 ft) Radius
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Faithbreaker](https://bg3.wiki/wiki/Faithbreaker)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Faithbreaker](../equipment/weapons/faithbreaker.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage](https://bg3.wiki/wiki/Rage) (Bonus Action + Rage Charge)
+[Rage](../features/actions/rage.md) (Bonus Action + Rage Charge)
 
 Deal **2** extra damage with melee and improvised weapons, and throwing.
 
-Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
@@ -464,7 +464,7 @@ Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [
 
 Unleash the Absolute's power to harm and push anything and anyone back 6 m (20 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 6 m (20 ft) Radius
 - Pushes: 6 m (20 ft)
@@ -474,7 +474,7 @@ Unleash the Absolute's power to harm and push anything and anyone back 6 m (20 f
 
 [Leadership](https://bg3.wiki/wiki/Leadership_(tactician)) (Bonus Action)
 
-Bolster nearby allies with [Leadership](https://bg3.wiki/wiki/Leadership_(condition)) and mark nearby non-believers as the [Absolute's Enemy](https://bg3.wiki/wiki/Absolute%27s_Enemy).
+Bolster nearby allies with [Leadership](https://bg3.wiki/wiki/Leadership_(condition)) and mark nearby non-believers as the [Absolute's Enemy](https://bg3.wiki/wiki/Absolute's_Enemy).
 
 - Range: Self
 - AoE: 6 m (20 ft) Radius
@@ -516,20 +516,20 @@ It may be advisable to remove all of Ragzlin's allies first as they all have low
 
 Ragzlin's throne room provides ample opportunities for the party to gain an advantage. One section of the room contains a wooden walkway with a "wooden support" that only has 1 hit point. Luring enemies onto the walkway and then destroying the support can be an easy way to trivialize the fight.
 
-The rafters near the ceiling provide high ground for spell-casters and archers to gain increased accuracy, as well as access to burning braziers with hinges that can be broken to drop onto enemies. Disabling or vision-reducing spells such as [Darkness](https://bg3.wiki/wiki/Darkness), [Grease](https://bg3.wiki/wiki/Grease), or [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) allows the party to engage the enemy group safely from the rafters while the [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) slows them down.
+The rafters near the ceiling provide high ground for spell-casters and archers to gain increased accuracy, as well as access to burning braziers with hinges that can be broken to drop onto enemies. Disabling or vision-reducing spells such as [Darkness](../spells/level-2/darkness.md), [Grease](../spells/level-1/grease.md), or [Hunger of Hadar](../spells/level-3/hunger-of-hadar.md) allows the party to engage the enemy group safely from the rafters while the [Difficult Terrain](../conditions/difficult-terrain.md) slows them down.
 
 If the party convince the [Larger Giant Spider](https://bg3.wiki/wiki/Larger_Giant_Spider) and [Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider) to eat the goblins in the main hall and they survive, the spiders proceed to the area outside Ragzlin's throne room. Ragzlin can be lured out of this room to engage the spiders and give the party more allies, though this is not advised when playing Honour Mode due to the above described Arachnid Compulsion Legendary Action.
 
-There are also several [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel) and [Firewine Barrels](https://bg3.wiki/wiki/Firewine_Barrel) in the locked room near [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow). It is possible to preemptively stack them around Dror Ragzlin and ignite them, killing him easily.
+There are also several [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel) and [Firewine Barrels](https://bg3.wiki/wiki/Firewine_Barrel) in the locked room near [Roah Moonglow](roah-moonglow.md). It is possible to preemptively stack them around Dror Ragzlin and ignite them, killing him easily.
 
-Dror Ragzlin is also highly susceptible to [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion). He always returns to his throne after investigating, unless the throne is occupied by someone else, such as a party member. A series of Minor Illusions can be used to lure him to the nearby spider pit, where a [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) can push him in before being dismissed.
+Dror Ragzlin is also highly susceptible to [Minor Illusion](../spells/level-0/minor-illusion.md). He always returns to his throne after investigating, unless the throne is occupied by someone else, such as a party member. A series of Minor Illusions can be used to lure him to the nearby spider pit, where a [Mage Hand](../spells/level-0/mage-hand.md) can push him in before being dismissed.
 
 ### Loot
 
-- [Dror Ragzlin's Key](https://bg3.wiki/wiki/Dror_Ragzlin%27s_Key)
-- [Faithbreaker](https://bg3.wiki/wiki/Faithbreaker)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 3x
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Dror Ragzlin's Key](https://bg3.wiki/wiki/Dror_Ragzlin's_Key)
+- [Faithbreaker](../equipment/weapons/faithbreaker.md)
+- [Javelin](../equipment/weapons/javelin.md) - 3x
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 - [Scroll of Speak with Dead](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)
 
 ## Related literature
@@ -538,7 +538,7 @@ Dror Ragzlin is also highly susceptible to [Minor Illusion](https://bg3.wiki/wik
 
 ## Speak with Dead
 
-Dror Ragzlin's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Dror Ragzlin's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -572,7 +572,7 @@ Dror Ragzlin's corpse can be communed with using [Speak with Dead](https://bg3.w
 
 > “ With fragulous crown, and with sceptre abrade, Dror Ragzlin short work of the innkeeper made! „
 
-— [Volo](https://bg3.wiki/wiki/Volo), knows his Lewis Carroll
+— [Volo](volo.md), knows his Lewis Carroll
 
 ## Notes and references
 

@@ -24,7 +24,7 @@ wiki_categories:
 
 # Water Myrmidon
 
-> For the [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form, see [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon).
+> For the [Combat Wild Shape](../features/actions/combat-wild-shape.md) form, see [Wild Shape: Water Myrmidon](../features/actions/wild-shape-water-myrmidon.md).
 
 ## Water Myrmidon
 
@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -90,7 +90,7 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
@@ -134,10 +134,10 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
-**Water Myrmidons** are a type of [Elemental](https://bg3.wiki/wiki/Elemental) creature that can be transformed into via [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape), or summoned with the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Water Myrmidons** are a type of [Elemental](../races/elemental.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## About Water Myrmidons
 
@@ -147,15 +147,15 @@ Water Myrmidons are created by conjuring and bonding elemental water into ritual
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Trident of the Depths](https://bg3.wiki/wiki/Trident_of_the_Depths)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Trident of the Depths](../equipment/weapons/trident-of-the-depths.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Hiemal Strike](https://bg3.wiki/wiki/Hiemal_Strike) (Action) – [Trident of the Depths](https://bg3.wiki/wiki/Trident_of_the_Depths)
+[Hiemal Strike](../features/actions/hiemal-strike.md) (Action) – [Trident of the Depths](../equipment/weapons/trident-of-the-depths.md)
 
-Pierce a creature with your frost-rimed trident and [Chill](https://bg3.wiki/wiki/Chilled) it.
+Pierce a creature with your frost-rimed trident and [Chill](../conditions/chilled.md) it.
 
 - Melee: 1.5 m (5 ft)
 
@@ -168,9 +168,9 @@ Hurl three tridents forged of glistening ice that pierce targets and create ice 
 
 [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours) (Action)
 
-Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](../core-rules/hit-points.md).
 
-If you are [Poisoned](https://bg3.wiki/wiki/Poisoned), the water is tainted, and instead of healing it deals 2d8 [Poison](https://bg3.wiki/wiki/Poison) damage to nearby creatures.
+If you are [Poisoned](../conditions/poisoned.md), the water is tainted, and instead of healing it deals 2d8 [Poison](../core-rules/damage-types/poison.md) damage to nearby creatures.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
@@ -181,7 +181,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -190,4 +190,4 @@ Fly to a target position
 ## Notes
 
 - If thrown into a water chasm, Water Myrmidons float back into safety.
-- Water Myrmidon creatures have a base [initiative](https://bg3.wiki/wiki/Initiative) of 2 instead of the usual 0. With a Dexterity modifier of 2, this gives +4 initiative total. This extra initiative does not apply to wild shape form.
+- Water Myrmidon creatures have a base [initiative](../core-rules/initiative.md) of 2 instead of the usual 0. With a Dexterity modifier of 2, this gives +4 initiative total. This extra initiative does not apply to wild shape form.

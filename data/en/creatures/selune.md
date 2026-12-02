@@ -33,15 +33,15 @@ The Moonmaiden<br>Our Lady of Silver
 
 ### Family
 
-[Shar](https://bg3.wiki/wiki/Shar) (sister)<br>[Aylin](https://bg3.wiki/wiki/Aylin) (daughter)
+[Shar](shar.md) (sister)<br>[Aylin](aylin.md) (daughter)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Selûne**, also known as *The Lady of Silver* and the *Moonmaiden*, is the [Goddess](https://bg3.wiki/wiki/Deities) of the moon. She is associated with the domains of [Knowledge](https://bg3.wiki/wiki/Knowledge_Domain) and [Life](https://bg3.wiki/wiki/Life_Domain).
+**Selûne**, also known as *The Lady of Silver* and the *Moonmaiden*, is the [Goddess](../lore/deities.md) of the moon. She is associated with the domains of [Knowledge](../classes/subclasses/knowledge-domain.md) and [Life](../classes/subclasses/life-domain.md).
 
 > “ Selûne guides us through the night. She is the moon, the stars her tears. Her sister tries to douse her light, But she protects us from our fears. „
 
@@ -49,7 +49,7 @@ The Moonmaiden<br>Our Lady of Silver
 
 ## Overview
 
-The Lady of Silver presides over the moon, stars, and navigation. Her power over the heavens is constantly challenged by her sister [Shar](https://bg3.wiki/wiki/Shar), who seeks to plunge the world into eternal shadow. This deity can be selected by a player [Cleric](https://bg3.wiki/wiki/Cleric).
+The Lady of Silver presides over the moon, stars, and navigation. Her power over the heavens is constantly challenged by her sister [Shar](shar.md), who seeks to plunge the world into eternal shadow. This deity can be selected by a player [Cleric](../classes/cleric.md).
 
 ## Blessings
 
@@ -57,42 +57,42 @@ The Lady of Silver presides over the moon, stars, and navigation. Her power over
 
 ## Related locations
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
+- [Blighted Village](../meta/blighted-village.md)
 - [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple)
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-- [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar)
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-- [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest)
+- [Last Light Inn](../locations/last-light-inn.md)
+- [Last Light Inn - Cellar](../locations/last-light-inn.md)
+- [Moonrise Towers](../locations/moonrise-towers.md)
+- [Owlbear Nest](../locations/owlbear-nest.md)
 - [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
-- [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
+- [Selûnite Outpost](../locations/selunite-outpost.md)
+- [Shattered Sanctum](../locations/shattered-sanctum.md)
+- [Stormshore Tabernacle](../locations/stormshore-tabernacle.md)
 
 ## Related characters
 
 - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
-- [Dame Aylin](https://bg3.wiki/wiki/Aylin)
+- [Dame Aylin](aylin.md)
 - [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
-- [Isobel](https://bg3.wiki/wiki/Isobel_Thorm)
+- [Isobel](isobel.md)
 - [Morfred](https://bg3.wiki/wiki/Infernal_Mason)
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+- [Shadowheart](shadowheart.md)
 
 ## Related items
 
-- [Amulet of Selûne's Chosen](https://bg3.wiki/wiki/Amulet_of_Sel%C3%BBne%27s_Chosen)
+- [Amulet of Selûne's Chosen](../equipment/amulets/amulet-of-selunes-chosen.md)
 - [Crescent Moon Earring](https://bg3.wiki/wiki/Crescent_Moon_Earring)
 - [Diamond](https://bg3.wiki/wiki/Diamond)
 - [Idol of Selûne](https://bg3.wiki/wiki/Idol_of_Sel%C3%BBne)
-- [Moon Devotion Robe](https://bg3.wiki/wiki/Moon_Devotion_Robe)
-- [Moondrop Pendant](https://bg3.wiki/wiki/Moondrop_Pendant)
-- [Moonlight Glaive](https://bg3.wiki/wiki/Moonlight_Glaive)
-- [Selûnite Amulet](https://bg3.wiki/wiki/Sel%C3%BBnite_Amulet)
+- [Moon Devotion Robe](../equipment/armour/moon-devotion-robe.md)
+- [Moondrop Pendant](../equipment/amulets/moondrop-pendant.md)
+- [Moonlight Glaive](../equipment/weapons/moonlight-glaive.md)
+- [Selûnite Amulet](../equipment/amulets/selunite-amulet.md)
 - [Selûnite Key](https://bg3.wiki/wiki/Sel%C3%BBnite_Key)
 - [Selûnite Necklace](https://bg3.wiki/wiki/Sel%C3%BBnite_Necklace)
-- [Selûnite Robe](https://bg3.wiki/wiki/Sel%C3%BBnite_Robe)
-- [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night)
+- [Selûnite Robe](../equipment/armour/selunite-robe.md)
+- [Selûne's Spear of Night](../equipment/weapons/selunes-spear-of-night.md)
 - [Silver Glass](https://bg3.wiki/wiki/Silver_Glass)
-- [Staff of the Moonmaiden](https://bg3.wiki/wiki/Staff_of_the_Moonmaiden)
+- [Staff of the Moonmaiden](../equipment/weapons/staff-of-the-moonmaiden.md)
 
 ## Related objects
 
@@ -104,21 +104,21 @@ The Lady of Silver presides over the moon, stars, and navigation. Her power over
 - [An Open Heresy](https://bg3.wiki/wiki/An_Open_Heresy)
 - [Ancient Selûnite Journal](https://bg3.wiki/wiki/Ancient_Sel%C3%BBnite_Journal)
 - [Damaged Journal](https://bg3.wiki/wiki/Damaged_Journal)
-- [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf%27s_Poem)
+- [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf's_Poem)
 - [Crimes of the Moonmaiden](https://bg3.wiki/wiki/Crimes_of_the_Moonmaiden)
 - [Faded Logbook (Selûnite, 124)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_124))
 - [Faded Logbook (Selûnite, 182)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_182))
 - [Household Prayer](https://bg3.wiki/wiki/Household_Prayer)
 - [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong)
-- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper%27s_Journal)
+- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper's_Journal)
 - [Investigation Notes](https://bg3.wiki/wiki/Investigation_Notes)
-- [Isobel's Diary](https://bg3.wiki/wiki/Isobel%27s_Diary)
+- [Isobel's Diary](https://bg3.wiki/wiki/Isobel's_Diary)
 - [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric)
 - [Logbook of Sendings](https://bg3.wiki/wiki/Logbook_of_Sendings)
 - [Lunar Dark Lies](https://bg3.wiki/wiki/Lunar_Dark_Lies)
 - [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
 - [Note (Infernal Mason)](https://bg3.wiki/wiki/Note_(Infernal_Mason))
-- [Selûne's Devotee](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Devotee)
+- [Selûne's Devotee](https://bg3.wiki/wiki/Sel%C3%BBne's_Devotee)
 - [Selûnite Journal](https://bg3.wiki/wiki/Sel%C3%BBnite_Journal)
 - [Selûnite Prayer Book](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Book)
 - [Selûnite Prayer Sheet](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Sheet)
@@ -127,7 +127,7 @@ The Lady of Silver presides over the moon, stars, and navigation. Her power over
 - [The Approachable East, Vol. 3](https://bg3.wiki/wiki/The_Approachable_East,_Vol._3)
 - [The Genesis of Selûne and Shar](https://bg3.wiki/wiki/The_Genesis_of_Sel%C3%BBne_and_Shar)
 - [The War between Selûne and Shar](https://bg3.wiki/wiki/The_War_between_Sel%C3%BBne_and_Shar)
-- [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol._IV:_The_Risen_Road)
+- [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](https://bg3.wiki/wiki/Traveller's_Guide_to_the_Sword_Coast_Vol._IV:_The_Risen_Road)
 - [Yearning for the Moon](https://bg3.wiki/wiki/Yearning_for_the_Moon)
 
 ## Related quests

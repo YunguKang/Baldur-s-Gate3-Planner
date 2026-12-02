@@ -34,25 +34,25 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,7 +194,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ Male
 
 `WYR_AlchemyTrader`
 
-**Stylin' Horst** is a [Trader](https://bg3.wiki/wiki/Trader) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Stylin' Horst** is a [Trader](../core-rules/traders.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Stop! Inhale through the nose. Hold! Exhale slowly through the mouth. „
 
@@ -228,23 +228,23 @@ Male
 
 ### Act Three
 
-Horst runs the [Velveteen Elixir](https://bg3.wiki/wiki/Velveteen_Elixir) above [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) where he sells potions, elixirs, and coatings.
+Horst runs the [Velveteen Elixir](https://bg3.wiki/wiki/Velveteen_Elixir) above [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) where he sells potions, elixirs, and coatings.
 
 ## Loot
 
-- [Storage Key (Stylin' Horst)](https://bg3.wiki/wiki/Storage_Key_(Stylin%27_Horst))
+- [Storage Key (Stylin' Horst)](https://bg3.wiki/wiki/Storage_Key_(Stylin'_Horst))
 
 ## Store
 
 *Corresponds to `WYR_AlchemyTrader`*
 
-- [Behir Scales](https://bg3.wiki/wiki/Behir_Scales)
-- [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength)
-- [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance)
-- [Elixir of See Invisibility](https://bg3.wiki/wiki/Elixir_of_See_Invisibility)
-- [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility)
-- [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation)
+- [Behir Scales](../items/other/behir-scales.md)
+- [Elixir of Cloud Giant Strength](../items/consumables/elixir-of-cloud-giant-strength.md)
+- [Elixir of Necrotic Resistance](../items/consumables/elixir-of-necrotic-resistance.md)
+- [Elixir of See Invisibility](../items/consumables/elixir-of-see-invisibility.md)
+- [Oil of Combustion](../items/consumables/oil-of-combustion.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
+- [Supreme Elixir of Arcane Cultivation](../items/consumables/supreme-elixir-of-arcane-cultivation.md)
 
 ## Related literature
 

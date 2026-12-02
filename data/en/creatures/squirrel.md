@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -158,7 +158,7 @@ Beast
 |---|---|---|
 | -4 | 0 | 0 |
 
-**Squirrels** are a type of beast creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Squirrels** are a type of beast creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Known squirrel characters
 

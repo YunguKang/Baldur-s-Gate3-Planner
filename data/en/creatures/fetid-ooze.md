@@ -35,7 +35,7 @@ Ooze
 
 ### Race
 
-[Ooze](https://bg3.wiki/wiki/Ooze)
+[Ooze](ooze.md)
 
 - Balanced
 - Explorer
@@ -85,13 +85,13 @@ Ooze
 
 ## Conditions
 
-- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](https://bg3.wiki/wiki/Acid) per turn.
+- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,13 +137,13 @@ Ooze
 
 ## Conditions
 
-- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](https://bg3.wiki/wiki/Acid) per turn.
+- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,14 +189,14 @@ Ooze
 
 ## Conditions
 
-- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](https://bg3.wiki/wiki/Acid) per turn.
+- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,17 +220,17 @@ Ooze
 
 `None`
 
-**Fetid Ooze** is a type of [ooze](https://bg3.wiki/wiki/Ooze) creature found in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Fetid Ooze** is a type of [ooze](ooze.md) creature found in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-A deposit of three oozes lurks at the bottom of a charnel pit in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue). They hide alongside a [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour), ready to [Ambush](https://bg3.wiki/wiki/Ambushing) the party, unless revealed by [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)). The creatures turn hostile and reveal themselves when a party member touches the bottom floor of the pit.
+A deposit of three oozes lurks at the bottom of a charnel pit in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue). They hide alongside a [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour), ready to [Ambush](../conditions/ambushing.md) the party, unless revealed by [See Invisibility](../conditions/see-invisibility-condition.md). The creatures turn hostile and reveal themselves when a party member touches the bottom floor of the pit.
 
 ## Combat
 
-The ooze's [Fetid Aura](https://bg3.wiki/wiki/Fetid_Aura_(condition)) inflicts [Fetid Fumes](https://bg3.wiki/wiki/Fetid_Fumes_(condition)) to any character within 2 m (7 ft), dealing 1d6 [Acid](https://bg3.wiki/wiki/Acid) at the start of each round.
+The ooze's [Fetid Aura](https://bg3.wiki/wiki/Fetid_Aura_(condition)) inflicts [Fetid Fumes](https://bg3.wiki/wiki/Fetid_Fumes_(condition)) to any character within 2 m (7 ft), dealing 1d6 [Acid](../core-rules/damage-types/acid.md) at the start of each round.
 
 ### Attacks and actions
 
@@ -242,10 +242,10 @@ Lash out with a slimy grey tentacle.
 
 [Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(acid)) (Action)
 
-Spit out an acidic substance and create an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface on impact.
+Spit out an acidic substance and create an [Acid](../core-rules/surfaces/acid-surface.md) surface on impact.
 
 - Range: 12 m (40 ft)
 
 ## Notes
 
-- Fetid Ooze lacks the ability [Jump](https://bg3.wiki/wiki/Jump).
+- Fetid Ooze lacks the ability [Jump](../features/actions/jump.md).

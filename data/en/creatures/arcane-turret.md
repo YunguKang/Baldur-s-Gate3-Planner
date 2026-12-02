@@ -38,15 +38,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 - Balanced
 - Explorer
@@ -202,20 +202,20 @@ wiki_categories:
 
 - [**Sturdy**](https://bg3.wiki/wiki/Sturdy)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
-**Arcane Turrets** are stationary [Constructs](https://bg3.wiki/wiki/Construct) found in the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Arcane Turrets** are stationary [Constructs](construct.md) found in the [Underdark](../locations/underdark.md).
 
 ## Involvement
 
-Arcane Turrets are [Constructs](https://bg3.wiki/wiki/Construct), used by [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) to defend her [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower). They are immobile turrets which fire at any creature that gets near. They fire four times per turn, dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage with each shot to the closest target within a radius of 20 m (67 ft), and they always hit. These turrets have the [Sturdy](https://bg3.wiki/wiki/Sturdy) condition and are vulnerable to antimagic and [Lightning](https://bg3.wiki/wiki/Lightning) damage. Strong non-resisted attacks such as [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) with [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) or Two-Handed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) weapons can also be used to damage them.
+Arcane Turrets are [Constructs](construct.md), used by [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) to defend her [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower). They are immobile turrets which fire at any creature that gets near. They fire four times per turn, dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage with each shot to the closest target within a radius of 20 m (67 ft), and they always hit. These turrets have the [Sturdy](https://bg3.wiki/wiki/Sturdy) condition and are vulnerable to antimagic and [Lightning](../core-rules/damage-types/lightning.md) damage. Strong non-resisted attacks such as [Eldritch Blast](../spells/level-0/eldritch-blast.md) with [Agonising Blast](../features/passive/agonising-blast.md) or Two-Handed [Bludgeoning](../core-rules/damage-types/bludgeoning.md) weapons can also be used to damage them.
 
 The turrets can be dealt with in several ways:
 
 - Arcane Turrets can be deactivated through restoring the power of the Arcane Tower with a [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom).
 - Arcane Turrets can be destroyed by reducing them to 0 HP.
 - Arcane Turrets can be temporarily disabled by a [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom), whether it is placed near them or held by a nearby character.
-- If the line-of-sight of an Arcane Turret is broken, such as by using a [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) spell or taking cover, it is unable to fire.
+- If the line-of-sight of an Arcane Turret is broken, such as by using a [Fog Cloud](../spells/level-1/fog-cloud.md) spell or taking cover, it is unable to fire.
 - Arcane Turrets do not shoot at invisible targets.
-- Arcane Turrets shoot at [Minor Illusions](https://bg3.wiki/wiki/Minor_Illusion).
+- Arcane Turrets shoot at [Minor Illusions](../spells/level-0/minor-illusion.md).
 
 ## Arcane Turret enemy variants
 

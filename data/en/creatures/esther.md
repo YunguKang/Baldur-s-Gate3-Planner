@@ -39,7 +39,7 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
@@ -49,23 +49,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -123,9 +123,9 @@ Female
 
 ## Features
 
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -179,9 +179,9 @@ Female
 
 ## Features
 
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -235,9 +235,9 @@ Female
 
 ## Features
 
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -261,17 +261,17 @@ Female
 
 `CRE_Expeditioner_Magic_Trade`
 
-**Lady Esther** is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance). She is on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Lady Esther** is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance). She is on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) during [Act One](../quests/acts/act-one.md).
 
 > “ I left your stupid crèche, why are you still chasing me? I don't even want your bloody eggs! <...> Well, not your eggs specifically... „
 
-— Esther, when approached by a [Githyanki](https://bg3.wiki/wiki/Githyanki) character (including Lae'zel)
+— Esther, when approached by a [Githyanki](../races/githyanki.md) character (including Lae'zel)
 
 ## Involvement
 
 ### Act One
 
-Esther is an adventurer employed by the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) to acquire a [githyanki](https://bg3.wiki/wiki/Githyanki) egg for a long-term nurturing experiment. Upon meeting Esther, she asks the party to steal an egg from the crèche inside [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery). The interacting party member can convince her to offer an advance payment by passing a DC 21 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), earning at least 200 gold with no effect on companion approval.
+Esther is an adventurer employed by the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) to acquire a [githyanki](../races/githyanki.md) egg for a long-term nurturing experiment. Upon meeting Esther, she asks the party to steal an egg from the crèche inside [Rosymorn Monastery](../locations/rosymorn-monastery.md). The interacting party member can convince her to offer an advance payment by passing a DC 21 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), earning at least 200 gold with no effect on companion approval.
 
 The party can give Esther an [Owlbear Egg](https://bg3.wiki/wiki/Owlbear_Egg) instead of a githyanki egg. She will suspect its different and question the party, but she can be convinced to accept it.
 
@@ -282,11 +282,11 @@ The party can give Esther an [Owlbear Egg](https://bg3.wiki/wiki/Owlbear_Egg) in
 - [DECEPTION] No, but this owlbear egg is worth much more. And it can *all* be yours. (DC 21)
 - [PERSUASION] Of course not. It's from an owlbear. But I bet your employers won't know the difference. (DC 21)
 
-If the entire Monastery is destroyed during [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander), Esther witnesses the building's collapse from her camp. If she is spoken to afterward, she complains about this disaster ruining her plans, going so far as to brand the party as 'uncouth' if they claim responsibility for it.
+If the entire Monastery is destroyed during [Find the Blood of Lathander](../quests/find-the-blood-of-lathander.md), Esther witnesses the building's collapse from her camp. If she is spoken to afterward, she complains about this disaster ruining her plans, going so far as to brand the party as 'uncouth' if they claim responsibility for it.
 
 ### Act Three
 
-If Esther is given a genuine [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) in Act One, Esther is dead at the [docks](https://bg3.wiki/wiki/The_Lodge_-_Basement_Docks) of [The Lodge](https://bg3.wiki/wiki/The_Lodge), killed by [Ptaris](https://bg3.wiki/wiki/Ptaris) who hatched from the egg. Several notes are then along the docks which relate how she and her employers subjected Ptaris to an abusive upbringing until he finally killed them in retaliation.
+If Esther is given a genuine [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) in Act One, Esther is dead at the [docks](https://bg3.wiki/wiki/The_Lodge_-_Basement_Docks) of [The Lodge](../locations/the-lodge.md), killed by [Ptaris](https://bg3.wiki/wiki/Ptaris) who hatched from the egg. Several notes are then along the docks which relate how she and her employers subjected Ptaris to an abusive upbringing until he finally killed them in retaliation.
 
 ## Store
 
@@ -295,65 +295,65 @@ If Esther is given a genuine [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg
 ### Notable items sold
 
 - [Arrow of Undead Slaying](https://bg3.wiki/wiki/Arrow_of_Undead_Slaying)
-- [Boots of Elemental Momentum](https://bg3.wiki/wiki/Boots_of_Elemental_Momentum)
-- [Cacophony](https://bg3.wiki/wiki/Cacophony)
+- [Boots of Elemental Momentum](../equipment/footwear/boots-of-elemental-momentum.md)
+- [Cacophony](../equipment/weapons/cacophony.md)
 - [Gloves of Baneful Striking](https://bg3.wiki/wiki/Gloves_of_Baneful_Striking)
 - [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle)
-- [Hoppy](https://bg3.wiki/wiki/Hoppy)
-- [Periapt of Wound Closure](https://bg3.wiki/wiki/Periapt_of_Wound_Closure)
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth)
-- [Winter's Clutches](https://bg3.wiki/wiki/Winter%27s_Clutches)
+- [Hoppy](../equipment/weapons/hoppy.md)
+- [Periapt of Wound Closure](../equipment/amulets/periapt-of-wound-closure.md)
+- [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md)
+- [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches)
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier](../equipment/weapons/rapier.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Pushes: 5 m (17 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Tactics
 
-Esther can be a surprisingly dangerous opponent because of her relatively high dexterity, combined with [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), [Duelling](https://bg3.wiki/wiki/Duelling), and [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)). She can easily burst down one of the party members if she is not killed quickly, especially if she uses [Action Surge](https://bg3.wiki/wiki/Action_Surge). Despite this, a full party should be able to easily finish her after her first turn.
+Esther can be a surprisingly dangerous opponent because of her relatively high dexterity, combined with [Extra Attack](../features/passive/extra-attack.md), [Duelling](../features/passive/duelling.md), and [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)). She can easily burst down one of the party members if she is not killed quickly, especially if she uses [Action Surge](../features/actions/action-surge.md). Despite this, a full party should be able to easily finish her after her first turn.
 
 ### Loot
 
 - [An Opportunity from the Society of Brilliance](https://bg3.wiki/wiki/An_Opportunity_from_the_Society_of_Brilliance)
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Breastplate](https://bg3.wiki/wiki/Breastplate)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Breastplate](../equipment/armour/breastplate.md)
 - [Open Call for Adventurers on Behalf of the Society](https://bg3.wiki/wiki/Open_Call_for_Adventurers_on_Behalf_of_the_Society)
-- [Rapier](https://bg3.wiki/wiki/Rapier)
+- [Rapier](../equipment/weapons/rapier.md)
 
 ## Related literature
 
@@ -361,6 +361,6 @@ Esther can be a surprisingly dangerous opponent because of her relatively high d
 
 ## Related quests
 
-- [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg)
+- [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md)
 
 1. ↑ Dialogue file: [Act1b/Monastery/CRE_Expeditioner](https://dialog.moxifer.com/dialog/Act1b/Monastery/CRE_Expeditioner.html)

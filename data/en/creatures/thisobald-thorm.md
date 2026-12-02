@@ -40,7 +40,7 @@ Male
 
 ### Family
 
-[Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) (possible father)[1]<br>[Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)<br>[Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)<br>[Isobel Thorm](https://bg3.wiki/wiki/Isobel_Thorm) (possible sister)
+[Ketheric Thorm](ketheric-thorm.md) (possible father)[1]<br>[Malus Thorm](malus-thorm.md)<br>[Gerringothe Thorm](gerringothe-thorm.md)<br>[Isobel Thorm](isobel.md) (possible sister)
 
 ### Hometown
 
@@ -54,11 +54,11 @@ Male
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ## Technical
 
@@ -82,7 +82,7 @@ Male
 
 `TWN_Brewer`
 
-**Thisobald Thorm** is a unique, intelligent Undead, and the master brewer of [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon). He is possibly the son of [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+**Thisobald Thorm** is a unique, intelligent Undead, and the master brewer of [The Waning Moon](../locations/the-waning-moon.md). He is possibly the son of [Ketheric Thorm](ketheric-thorm.md).
 
 > “ Go on. Drink, make it drank, be drunk. You and I both, to our good health. „
 
@@ -92,17 +92,17 @@ Male
 
 ### Act Two
 
-**Thisobald Thorm** stands near the bar in the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon). When approached, the avatar character always sits down at the bar.[2] Thisobald tends the bar and insists that the player character drink with him. He is not hostile unless refused, whereupon he immediately attacks. After accepting, a series of [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) and [Ability Check](https://bg3.wiki/wiki/Ability_Check) options are presented. The ultimate goal is to "outdrink" him so he bursts through over-indulgence.[3]
+**Thisobald Thorm** stands near the bar in the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon). When approached, the avatar character always sits down at the bar.[2] Thisobald tends the bar and insists that the player character drink with him. He is not hostile unless refused, whereupon he immediately attacks. After accepting, a series of [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) and [Ability Check](../core-rules/abilities.md) options are presented. The ultimate goal is to "outdrink" him so he bursts through over-indulgence.[3]
 
 ### Drinking with Thisobald
 
-There are three phases to each round of drinking: the drinking phase, the story phase, and the questions phase. During each drinking phase, the player character can choose to either drink the brew and make a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) (with certain classes gaining [Advantage](https://bg3.wiki/wiki/Advantage)) or pretend to drink and make a [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) (with [Rogues](https://bg3.wiki/wiki/Rogue) having a lowered DC).
+There are three phases to each round of drinking: the drinking phase, the story phase, and the questions phase. During each drinking phase, the player character can choose to either drink the brew and make a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) (with certain classes gaining [Advantage](../core-rules/advantage.md)) or pretend to drink and make a [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) (with [Rogues](../classes/rogue.md) having a lowered DC).
 
-If the player character fails one constitution saving throw, they become [Drunk](https://bg3.wiki/wiki/Drunk) until long rest and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) checks, making any Sleight of Hand ability checks and each ensuing story phase much harder. After failing two constitution saving throws, the player character becomes [Poisoned](https://bg3.wiki/wiki/Poisoned) until long rest (can also be removed with an [Antidote](https://bg3.wiki/wiki/Antidote)). After failing all three constitution saving throws, the player character falls [Unconscious](https://bg3.wiki/wiki/Unconscious_(condition)) for 10 turns, and Thisobald immediately begins combat.
+If the player character fails one constitution saving throw, they become [Drunk](../conditions/drunk.md) until long rest and have [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks, making any Sleight of Hand ability checks and each ensuing story phase much harder. After failing two constitution saving throws, the player character becomes [Poisoned](../conditions/poisoned.md) until long rest (can also be removed with an [Antidote](../items/consumables/antidote.md)). After failing all three constitution saving throws, the player character falls [Unconscious](https://bg3.wiki/wiki/Unconscious_(condition)) for 10 turns, and Thisobald immediately begins combat.
 
-If the player character fails a [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), Thisobald notices the fraud and becomes hostile.
+If the player character fails a [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), Thisobald notices the fraud and becomes hostile.
 
-After drinking or successfully faking a drink, Thisobald asks the player character to tell a story. This is done using a [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check), with choices based on the events of the party's journey up to this point ([Bards](https://bg3.wiki/wiki/Bard) have advantage on each performance ability check).
+After drinking or successfully faking a drink, Thisobald asks the player character to tell a story. This is done using a [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md), with choices based on the events of the party's journey up to this point ([Bards](../classes/bard.md) have advantage on each performance ability check).
 
 #### First drink
 
@@ -117,7 +117,7 @@ After picking up the tankard, the player character is presented with several opt
 - [SLEIGHT OF HAND] *Mime drinking.* (DC 18)
 - [ROGUE] [SLEIGHT OF HAND] *Pretend to swig deeply, avoiding the liquid at the last moment.* (DC 16)
 
-If refusing to drink or failing a [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), Thisobald begins combat. Otherwise, he asks that the player character tell him a story. [Warlocks](https://bg3.wiki/wiki/Warlock) get the special option to make a DC 16 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) based on their patron instead.
+If refusing to drink or failing a [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), Thisobald begins combat. Otherwise, he asks that the player character tell him a story. [Warlocks](../classes/warlock.md) get the special option to make a DC 16 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) based on their patron instead.
 
 [4]
 
@@ -133,7 +133,7 @@ If refusing to drink or failing a [Sleight of Hand](https://bg3.wiki/wiki/Sleigh
 - [GREAT OLD ONE] [PERSUASION] I am the favoured vessel of an unknowably ancient creature. (DC 16)
 - [THE HEXBLADE] [PERSUASION] I became the weapon-made-flesh for a lurking creature of purest shadow. (DC 16)
 
-If the player character fails a check here, they have one final chance to weave a better story for Thisobald, this time using [Deception](https://bg3.wiki/wiki/Deception):
+If the player character fails a check here, they have one final chance to weave a better story for Thisobald, this time using [Deception](../core-rules/skills/deception.md):
 
 [4]
 
@@ -141,9 +141,9 @@ If the player character fails a check here, they have one final chance to weave 
 - [DECEPTION] I gazed upon all Faerûn from the four peaks of the Spine of the World. (DC 18)
 - [GITHYANKI] [DECEPTION] I walked the corpse of a dead god in the timeless Astral Plane. (DC 18)
 
-Failing this [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) or refusing to tell a story results in Thisobald becoming hostile.
+Failing this [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) or refusing to tell a story results in Thisobald becoming hostile.
 
-After successfully telling a story, it is possible to ask Thisobald several questions pertaining to himself and [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm):
+After successfully telling a story, it is possible to ask Thisobald several questions pertaining to himself and [Ketheric Thorm](ketheric-thorm.md):
 
 [4]
 
@@ -178,14 +178,14 @@ Thisobald then requests another story, this time involving killing. The more bos
 - [PERFORMANCE] I bested an inquisitor - a dreaded champion of the Lich Queen, Vlaakith. (DC 16)
 - [GITHYANKI] [PERFORMANCE] I bested an inquisitor - the vaunted champion of my own Queen, Vlaakith. (DC 16)
 
-Failing this [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check), Thisobald demands a better story, allowing the player character one last chance to entertain him with a [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check):
+Failing this [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md), Thisobald demands a better story, allowing the player character one last chance to entertain him with a [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md):
 
 [4]
 
 - [DECEPTION] I disembowelled a balor with its own pointed horn. (DC 18)
 - [DECEPTION] I ripped one head from an ettin and force-fed it to the other. (DC 18)
 
-Failing this [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) or refusing to tell a story results in Thisobald becoming hostile.
+Failing this [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) or refusing to tell a story results in Thisobald becoming hostile.
 
 Otherwise, he allows the player character to ask more questions:
 
@@ -197,7 +197,7 @@ Otherwise, he allows the player character to ask more questions:
 
 #### Third drink
 
-After the final round of drinking, Thisobald dies, and so there is no need to tell more stories, and no further questions can be asked. So long as the player character has not failed two [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) before this point, there is no risk of Thisobald attacking if the player character drinks, even if they fail the save.
+After the final round of drinking, Thisobald dies, and so there is no need to tell more stories, and no further questions can be asked. So long as the player character has not failed two [Constitution](../core-rules/abilities/constitution.md) [Saving Throws](../core-rules/saving-throws.md) before this point, there is no risk of Thisobald attacking if the player character drinks, even if they fail the save.
 
 [4]
 
@@ -217,35 +217,35 @@ If defeated through dialogue, the party earns the same experience as if defeatin
 When speaking with Thisobald Thorm, there are several options to earn various companions' approval or disapproval:
 
 - "No. I will not drink." or *Attack*. +1 +1
-- Pass the first [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 14 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to drink or the first DC 18 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to mime drinking. +1 +1 +1 +1 +1 +1 +1 +1
-- Pass the first [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check) to tell a story, or fail but then pass the DC 18 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check). +1 +1 +1 +1 +1 +1 +1 +1
+- Pass the first [DC](../core-rules/dice-rolls.md) 14 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to drink or the first DC 18 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to mime drinking. +1 +1 +1 +1 +1 +1 +1 +1
+- Pass the first [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md) to tell a story, or fail but then pass the DC 18 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md). +1 +1 +1 +1 +1 +1 +1 +1
 - "No. I will not share my stories." +1 +1
-- Pass the second [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 16 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to drink. +1 +1 +1 +1 +1 +1 +1 +1
-- Pass the second [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check) to tell a story, or fail but then pass the DC 18 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check). +1 +1 +1 +1 +1 +1 +1 +1
+- Pass the second [DC](../core-rules/dice-rolls.md) 16 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to drink. +1 +1 +1 +1 +1 +1 +1 +1
+- Pass the second [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md) to tell a story, or fail but then pass the DC 18 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md). +1 +1 +1 +1 +1 +1 +1 +1
 - *Refuse to tell more stories. +1 +1*
-- Pass the third [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 18 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to drink or the third DC 21 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to mime drinking. +1 +1 +1 +1 +1 +1 +1 +1
+- Pass the third [DC](../core-rules/dice-rolls.md) 18 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to drink or the third DC 21 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to mime drinking. +1 +1 +1 +1 +1 +1 +1 +1
 
 #### Inspiration
 
-There are a number of opportunities to earn [inspiration](https://bg3.wiki/wiki/Inspiration) here. The following inspirations are tied directly to the encounter with Thisobald:
+There are a number of opportunities to earn [inspiration](../core-rules/inspiration.md) here. The following inspirations are tied directly to the encounter with Thisobald:
 
-- [A Story You Won't Believe](https://bg3.wiki/wiki/Entertainer#A_Story_You_Won't_Believe) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) – for successfully passing all [Performance](https://bg3.wiki/wiki/Performance) checks
-- [I've Had Worse](https://bg3.wiki/wiki/Outlander#I've_Had_Worse) ([Outlander](https://bg3.wiki/wiki/Outlander) background) – for actually drinking and succeeding on at least one saving throw
-- [Lack of Moderation is Key](https://bg3.wiki/wiki/Haunted_One#Lack_of_Moderation_is_Key) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) – for successfully killing Thisobald with his own brew, regardless of whether the player character drank anything
-- [Safety-Averse Quaffing](https://bg3.wiki/wiki/Guild_Artisan#Safety-Averse_Quaffing) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background) – for drinking Thisobald's brew at least once, regardless of the result
-- [Tricks of the Trade](https://bg3.wiki/wiki/Charlatan#Tricks_of_the_Trade) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) – for succeeding a [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) check to pretend to drink[6]
+- [A Story You Won't Believe](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) – for successfully passing all [Performance](../core-rules/skills/performance.md) checks
+- [I've Had Worse](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background) – for actually drinking and succeeding on at least one saving throw
+- [Lack of Moderation is Key](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) – for successfully killing Thisobald with his own brew, regardless of whether the player character drank anything
+- [Safety-Averse Quaffing](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background) – for drinking Thisobald's brew at least once, regardless of the result
+- [Tricks of the Trade](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) – for succeeding a [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) check to pretend to drink[6]
 
 Also, the following inspirations can be earned, if they were not obtained earlier in the game:
 
-- [Power Corrupts](https://bg3.wiki/wiki/Folk_Hero#Power_Corrupts) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background) - for killing Thisobald Thorm regardless of the dialogue outcome
-- [The Best Offence is Virtually Nonsense](https://bg3.wiki/wiki/Soldier#The_Best_Offence_is_Virtually_Nonsense) ([Soldier](https://bg3.wiki/wiki/Soldier) background) – for killing Thisobald without entering combat
+- [Power Corrupts](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - for killing Thisobald Thorm regardless of the dialogue outcome
+- [The Best Offence is Virtually Nonsense](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) – for killing Thisobald without entering combat
 
 Finally, revealing Thisobald's story and defeating him is a necessary component for further obtaining the following inspirations:
 
-- [Familicide](https://bg3.wiki/wiki/Soldier#Familicide) ([Soldier](https://bg3.wiki/wiki/Soldier) background) - for killing all prominent members of the Thorm family, except Ketheric
-- [Power Corrupts... Absolutely](https://bg3.wiki/wiki/Folk_Hero#Power_Corrupts..._Absolutely) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background) - *same as above*
-- [Thorm Family Secrets](https://bg3.wiki/wiki/Sage#Thorm_Family_Secrets) ([Sage](https://bg3.wiki/wiki/Sage) background) - for discovering the fate of each of said members
-- [Town of Shadows](https://bg3.wiki/wiki/Entertainer#Town_of_Shadows) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) - for discovering the fate of each of said members plus [Morfred](https://bg3.wiki/wiki/Infernal_Mason), the head of Mason's Guild
+- [Familicide](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - for killing all prominent members of the Thorm family, except Ketheric
+- [Power Corrupts... Absolutely](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - *same as above*
+- [Thorm Family Secrets](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background) - for discovering the fate of each of said members
+- [Town of Shadows](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for discovering the fate of each of said members plus [Morfred](https://bg3.wiki/wiki/Infernal_Mason), the head of Mason's Guild
 
 ## Combat
 
@@ -267,10 +267,10 @@ Thisobald drops several bottles of alcohol and some alchemical ingredients.
 
 [7]
 
-1. ↑ Thisobald's kinship with [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is unclear. Although Thisobald refers to Ketheric as *"Father"* and introduces himself as *"Son of Thorm,"* neither Ketheric nor Isobel ever acknowledges him in dialogue or otherwise. In [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments), Thisobald calls him *"Father Ketheric,"* which may be meant as a principal figure of Shar rather than a literal parent, similar to how [Shadowheart](https://bg3.wiki/wiki/Shadowheart) refers to [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) as *"Mother."*
+1. ↑ Thisobald's kinship with [Ketheric Thorm](ketheric-thorm.md) is unclear. Although Thisobald refers to Ketheric as *"Father"* and introduces himself as *"Son of Thorm,"* neither Ketheric nor Isobel ever acknowledges him in dialogue or otherwise. In [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments), Thisobald calls him *"Father Ketheric,"* which may be meant as a principal figure of Shar rather than a literal parent, similar to how [Shadowheart](shadowheart.md) refers to [Viconia DeVir](viconia-devir.md) as *"Mother."*
 2. ↑ Prior to patch 6, it was the closest party member who sat down at the bar.
 3. ↑ While he mostly has the general shape of a humanoid – albeit extremely bloated – Thisobald Thorm has four legs and a tail, akin to a centaur. It is unknown whether this was a change caused by his transformation into an undead.
 4. ↑ 4.0 4.1 4.2 4.3 4.4 4.5 4.6 4.7 4.8 Dialogue file: [Act2/Town/TWN_Distillery_Brewer](https://dialog.moxifer.com/dialog/Act2/Town/TWN_Distillery_Brewer.html)
-5. ↑ It is sometimes possible to tell Thisobald that the party killed the [Mother Owlbear](https://bg3.wiki/wiki/Owlbear) even if they did not. This line seems to also be available if the party talked the owlbear down using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), and it later died to [goblins](https://bg3.wiki/wiki/Goblin).
+5. ↑ It is sometimes possible to tell Thisobald that the party killed the [Mother Owlbear](owlbear.md) even if they did not. This line seems to also be available if the party talked the owlbear down using [Speak with Animals](../spells/level-1/speak-with-animals.md), and it later died to [goblins](../races/goblin.md).
 6. ↑ If any check is failed, Thisobald becomes hostile. On the other hand, if some of the stains are passed with a saving throw, it is enough to succeed a single Sleight of Hand check to obtain this inspiration. Thus, passing all three checks is not necessary.
-7. ↑ If a friendly summon like [Scratch](https://bg3.wiki/wiki/Scratch) approaches Thisobald alone, he instantly becomes hostile.
+7. ↑ If a friendly summon like [Scratch](scratch.md) approaches Thisobald alone, he instantly becomes hostile.

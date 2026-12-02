@@ -42,7 +42,7 @@ Heart of the Gate<br>The Waiting Storm<br>The One Who Roars
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -212,7 +212,7 @@ Undead dragon
 
 `None`
 
-**Ansur** is an [undead dragon](https://bg3.wiki/wiki/Undead_dragon) found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). Formerly a [bronze dragon](https://bg3.wiki/wiki/List_of_creature_types#Dragon) nicknamed "The Waiting Storm" and the "Heart of the Gate", Ansur was generally thought to be mere legend. Depending on the party's actions, either [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), [Counsellor Florrick](https://bg3.wiki/wiki/Florrick), or [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) reveals that Ansur is very real, offering the party a book which starts their journey to seek Ansur and its help against the [Absolute](https://bg3.wiki/wiki/Absolute).
+**Ansur** is an [undead dragon](https://bg3.wiki/wiki/Undead_dragon) found in [Baldur's Gate 3](../meta/baldurs-gate-3.md). Formerly a [bronze dragon](../lists/list-of-creature-types.md) nicknamed "The Waiting Storm" and the "Heart of the Gate", Ansur was generally thought to be mere legend. Depending on the party's actions, either [Ulder Ravengard](ulder-ravengard.md), [Counsellor Florrick](florrick.md), or [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) reveals that Ansur is very real, offering the party a book which starts their journey to seek Ansur and its help against the [Absolute](../unsorted/absolute.md).
 
 > “ I am the Heart of the Gate. I am The One Who Roars. „
 
@@ -222,23 +222,23 @@ Undead dragon
 
 ### Act Three
 
-On entering the [Dragon's Sanctum](https://bg3.wiki/wiki/The_Dragon%27s_Sanctum) after successfully passing the [Wyrmway's](https://bg3.wiki/wiki/The_Wyrmway) trials, the party can stumble upon the rotten carcass of a dragon. If interacted with, the corpse reanimates and initiates dialogue.
+On entering the [Dragon's Sanctum](https://bg3.wiki/wiki/The_Dragon's_Sanctum) after successfully passing the [Wyrmway's](https://bg3.wiki/wiki/The_Wyrmway) trials, the party can stumble upon the rotten carcass of a dragon. If interacted with, the corpse reanimates and initiates dialogue.
 
 #### Meeting Ansur
 
 As Ansur's spirit awakens, it inhabits the player character interacting with the carcass of the dragon, speaking through them. Ansur introduces himself as the 'Heart of the Gate - butchered in flesh, risen in spirit.'
 
-As his introduction concludes, the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact) stirs, and Ansur detects the presence of the [Emperor](https://bg3.wiki/wiki/The_Emperor) within it. Although he appears to question the party about their purpose, his words are subtly aimed at the Emperor.
+As his introduction concludes, the [Astral Prism](../items/other/mysterious-artefact.md) stirs, and Ansur detects the presence of the [Emperor](the-emperor.md) within it. Although he appears to question the party about their purpose, his words are subtly aimed at the Emperor.
 
 Emerging from the Prism, the illithid greets Ansur warmly, remarking on the passage of time since their last encounter. Ansur addresses the Emperor as [Balduran](https://bg3.wiki/wiki/Balduran), prompting a response that the name's resurgence was unexpected, especially from a familiar voice.
 
 Ansur hints at a deeper connection with Balduran, alluding to their relationship before Balduran's transformation and slaying of Ansur. The deceased dragon taunts the Emperor, suggesting that he has returned with a thrall and ponders the extent of Balduran's downfall. Regardless of the party's response, Ansur flares in anger at the Emperor, accusing him of betrayal despite having given him everything. This crescendos into a confrontation against the reanimated remains of the dead dragon.
 
-Meeting Ansur grants the inspiration [Crossing's Namesake](https://bg3.wiki/wiki/Sage#Crossing's_Namesake) to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+Meeting Ansur grants the inspiration [Crossing's Namesake](../backgrounds/sage.md) to party members with the [Sage](../backgrounds/sage.md) background.
 
 #### After the battle
 
-After Ansur is defeated, party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background gain the inspiration [Wyrmslayers](https://bg3.wiki/wiki/Folk_Hero#Wyrmslayers).
+After Ansur is defeated, party members with the [Folk Hero](../backgrounds/folk-hero.md) background gain the inspiration [Wyrmslayers](../backgrounds/folk-hero.md).
 
 Following the battle and Ansur's second demise, the Emperor starts a conversation with the player character. When questioned about his history, he unveils his identity as Balduran prior to becoming an illithid, offering a glimpse into his past.
 
@@ -254,7 +254,7 @@ The Emperor explains that, at some point, he tried to convince Ansur that this w
 
 ## Loot
 
-- [Balduran's Giantslayer](https://bg3.wiki/wiki/Balduran%27s_Giantslayer)
+- [Balduran's Giantslayer](../equipment/weapons/baldurans-giantslayer.md)
 - [Dear Ansur](https://bg3.wiki/wiki/Dear_Ansur)
 
 ## Related literature

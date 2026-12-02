@@ -45,41 +45,41 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Owner of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
+Owner of the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Dwarf#Gold_Dwarves)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 ### Subclass
 
-[The Fiend](https://bg3.wiki/wiki/The_Fiend) (Mammon)
+[The Fiend](../classes/subclasses/the-fiend.md) (Mammon)
 
 - Balanced
 - Explorer
@@ -137,19 +137,19 @@ Owner of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
 
 ## Conditions
 
-- [**Fiendish Resilience: Radiant**](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition))• You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Fiendish Resilience: Radiant**](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition))• You have [Resistance](../core-rules/resistances.md) to [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Dark One's Own Luck**](https://bg3.wiki/wiki/Dark_One%27s_Own_Luck)Call on your patron to change your fate and add a 1d10 to an [Ability Check](https://bg3.wiki/wiki/Ability_Check).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) increases by half.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Dark One's Own Luck**](../features/passive/dark-ones-own-luck.md)Call on your patron to change your fate and add a 1d10 to an [Ability Check](../core-rules/abilities.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
 - [**Infectious Greed**](https://bg3.wiki/wiki/Infectious_Greed)Tempted by the riches that Mammon offers to those most faithful to him, all allies in the presence of this creature are affected by [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 
 ## Explorer Difficulty Stats
 
@@ -203,19 +203,19 @@ Owner of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
 
 ## Conditions
 
-- [**Fiendish Resilience: Radiant**](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition))• You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Fiendish Resilience: Radiant**](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition))• You have [Resistance](../core-rules/resistances.md) to [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Dark One's Own Luck**](https://bg3.wiki/wiki/Dark_One%27s_Own_Luck)Call on your patron to change your fate and add a 1d10 to an [Ability Check](https://bg3.wiki/wiki/Ability_Check).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) increases by half.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Dark One's Own Luck**](../features/passive/dark-ones-own-luck.md)Call on your patron to change your fate and add a 1d10 to an [Ability Check](../core-rules/abilities.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
 - [**Infectious Greed**](https://bg3.wiki/wiki/Infectious_Greed)Tempted by the riches that Mammon offers to those most faithful to him, all allies in the presence of this creature are affected by [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 
 ## Tactician Difficulty Stats
 
@@ -269,19 +269,19 @@ Owner of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
 
 ## Conditions
 
-- [**Fiendish Resilience: Radiant**](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition))• You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Fiendish Resilience: Radiant**](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition))• You have [Resistance](../core-rules/resistances.md) to [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Dark One's Own Luck**](https://bg3.wiki/wiki/Dark_One%27s_Own_Luck)Call on your patron to change your fate and add a 1d10 to an [Ability Check](https://bg3.wiki/wiki/Ability_Check).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) increases by half.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Dark One's Own Luck**](../features/passive/dark-ones-own-luck.md)Call on your patron to change your fate and add a 1d10 to an [Ability Check](../core-rules/abilities.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
 - [**Infectious Greed**](https://bg3.wiki/wiki/Infectious_Greed)Tempted by the riches that Mammon offers to those most faithful to him, all allies in the presence of this creature are affected by [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 
 ## Technical
 
@@ -297,7 +297,7 @@ Owner of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
 
 `LOW_DevilsFee_Helsik`
 
-**Helsik** is a diabolist who owns the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three). She trades in magical equipment, alchemy ingredients, dyes, potions, and scrolls. As a diabolist, Helsik can also open a portal to the [Hells](https://bg3.wiki/wiki/Nine_Hells).
+**Helsik** is a diabolist who owns the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md). She trades in magical equipment, alchemy ingredients, dyes, potions, and scrolls. As a diabolist, Helsik can also open a portal to the [Hells](../locations/nine-hells.md).
 
 > “ I welcome thee to the Devil's Fee, where every hellish curio's a rarity! So merry be - and shop with glee. „
 
@@ -311,23 +311,23 @@ Helsik is a warlock in service to the archdevil [Mammon](https://forgottenrealms
 
 ### Act Three
 
-Helsik initially only offers [Alchemy](https://bg3.wiki/wiki/Alchemy) ingredients, [Grenades](https://bg3.wiki/wiki/Grenades), and [Dyes](https://bg3.wiki/wiki/Dyes) but the party can unlock trading access to her "*Curated Selection*" by passing multiple DC 5 [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Ability_check) to notice the diabolic curios in her collection and at least one DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) to identify the items as genuine. The interacting party member can say *"Must be a diabolist running this shop with so many devilish artifacts"* to unlock curated selection dialogue. These Arcana checks have a DC of 0 for [Karlach](https://bg3.wiki/wiki/Karlach) due to her time in the Hells.
+Helsik initially only offers [Alchemy](../core-rules/alchemy.md) ingredients, [Grenades](../items/consumables/grenades.md), and [Dyes](../core-rules/dyes.md) but the party can unlock trading access to her "*Curated Selection*" by passing multiple DC 5 [Perception](../core-rules/skills/perception.md) [Checks](../core-rules/abilities.md) to notice the diabolic curios in her collection and at least one DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) to identify the items as genuine. The interacting party member can say *"Must be a diabolist running this shop with so many devilish artifacts"* to unlock curated selection dialogue. These Arcana checks have a DC of 0 for [Karlach](karlach.md) due to her time in the Hells.
 
-At first, Helsik only has dialogue options to trade with the party, but if [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil), [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith%27rak_Voss), or [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior) are sufficiently progressed, and at least one Arcana check is passed, she is revealed as a diabolist, which unlocks special dialogue options to talk about the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+At first, Helsik only has dialogue options to trade with the party, but if [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil), [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith'rak_Voss), or [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior) are sufficiently progressed, and at least one Arcana check is passed, she is revealed as a diabolist, which unlocks special dialogue options to talk about the [House of Hope](../locations/house-of-hope.md).
 
-Should a character have high [Attitude](https://bg3.wiki/wiki/Attitude) with Helsik, such as by gifting her enough gold through trade, they are bestowed the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) buff in her presence.
+Should a character have high [Attitude](../core-rules/attitude.md) with Helsik, such as by gifting her enough gold through trade, they are bestowed the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) buff in her presence.
 
 ### Breaking into the House of Hope
 
-Helsik can help the party break into the Hells in exchange for 20,000 gold. A party member can pay the full price or convince her to reduce the cost to 10,000 gold by passing a DC 25 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) or if the player is a warlock a DC 25 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check). Instead of paying her gold, it is also possible to agree to steal the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) from the House of Hope for her, after passing a DC 20 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) to unlock the option, which initiates [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik).
+Helsik can help the party break into the Hells in exchange for 20,000 gold. A party member can pay the full price or convince her to reduce the cost to 10,000 gold by passing a DC 25 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) or if the player is a warlock a DC 25 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md). Instead of paying her gold, it is also possible to agree to steal the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) from the House of Hope for her, after passing a DC 20 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to unlock the option, which initiates [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik).
 
-Upon convincing her to aid them, Helsik gives the party a [Grimoire Bound in Imp Skin](https://bg3.wiki/wiki/Grimoire_Bound_in_Imp_Skin), [Opening a Hell Gate](https://bg3.wiki/wiki/Opening_a_Hell_Gate), and [Ritual Pouch](https://bg3.wiki/wiki/Ritual_Pouch) containing the items needed to open the portal. She directs the party upstairs to a pentagram that opens a portal to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+Upon convincing her to aid them, Helsik gives the party a [Grimoire Bound in Imp Skin](https://bg3.wiki/wiki/Grimoire_Bound_in_Imp_Skin), [Opening a Hell Gate](https://bg3.wiki/wiki/Opening_a_Hell_Gate), and [Ritual Pouch](https://bg3.wiki/wiki/Ritual_Pouch) containing the items needed to open the portal. She directs the party upstairs to a pentagram that opens a portal to the [House of Hope](../locations/house-of-hope.md).
 
 If a party member previously stole from Helsik before she offers the ritual items, she angrily kicks the party out of the store and seals the door. Attempting to re-enter causes her to become hostile.
 
 ### After returning from the House of Hope
 
-Upon returning from the House of Hope, if the party agreed to obtain the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) through [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik), Helsik demands the gauntlets or the original proposed fee of 20,000 gold. The player character can pass a DC 10 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) to keep the Gauntlets without Helsik turning hostile. Helsik only asks for the gauntlets after the party finishes all related quests in the House of Hope. Otherwise, if the party did not agree to obtain the gauntlets for her, they can keep or sell them to Helsik.
+Upon returning from the House of Hope, if the party agreed to obtain the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) through [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik), Helsik demands the gauntlets or the original proposed fee of 20,000 gold. The player character can pass a DC 10 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) to keep the Gauntlets without Helsik turning hostile. Helsik only asks for the gauntlets after the party finishes all related quests in the House of Hope. Otherwise, if the party did not agree to obtain the gauntlets for her, they can keep or sell them to Helsik.
 
 If the party defeats [Raphael](https://bg3.wiki/wiki/Raphael) in the House of Hope, she thereafter greets party members as 'devil-slayer'.
 
@@ -337,51 +337,51 @@ If the party defeats [Raphael](https://bg3.wiki/wiki/Raphael) in the House of Ho
 
 ### Regular items
 
-- Various [Alchemy](https://bg3.wiki/wiki/Alchemy) ingredients, [Grenades](https://bg3.wiki/wiki/Grenades), and [Dyes](https://bg3.wiki/wiki/Dyes)
+- Various [Alchemy](../core-rules/alchemy.md) ingredients, [Grenades](../items/consumables/grenades.md), and [Dyes](../core-rules/dyes.md)
 
 ### Curated selection
 
-- [Caitiff Staff](https://bg3.wiki/wiki/Caitiff_Staff)
-- [Cloak of the Weave](https://bg3.wiki/wiki/Cloak_of_the_Weave)
-- [Gemini Gloves](https://bg3.wiki/wiki/Gemini_Gloves)
-- [Hellbeard Halberd](https://bg3.wiki/wiki/Hellbeard_Halberd)
-- [Shapeshifter Hat](https://bg3.wiki/wiki/Shapeshifter_Hat)
-- [Spellseeking Gloves](https://bg3.wiki/wiki/Spellseeking_Gloves)
-- [Gibus of the Worshipful Servant](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant) is sometimes available or given [2]
+- [Caitiff Staff](../equipment/weapons/caitiff-staff.md)
+- [Cloak of the Weave](../equipment/cloaks/cloak-of-the-weave.md)
+- [Gemini Gloves](../equipment/handwear/gemini-gloves.md)
+- [Hellbeard Halberd](../equipment/weapons/hellbeard-halberd.md)
+- [Shapeshifter Hat](../equipment/headwear/shapeshifter-hat.md)
+- [Spellseeking Gloves](../equipment/handwear/spellseeking-gloves.md)
+- [Gibus of the Worshipful Servant](../equipment/headwear/gibus-of-the-worshipful-servant.md) is sometimes available or given [2]
 
 ### On the desk in front of her
 
-- [Gibus of the Worshipful Servant](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant) is sometimes found [2]
+- [Gibus of the Worshipful Servant](../equipment/headwear/gibus-of-the-worshipful-servant.md) is sometimes found [2]
 
 ## Combat
 
-If Helsik is attacked, six [gilded imps](https://bg3.wiki/wiki/Gilded_Imp) and two [gilded minotaurs](https://bg3.wiki/wiki/Gilded_Minotaur) join her in combat.
+If Helsik is attacked, six [gilded imps](gilded-imp.md) and two [gilded minotaurs](gilded-minotaur.md) join her in combat.
 
 ### Attacks and actions
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (Action)
+[Eldritch Blast](../spells/level-0/eldritch-blast.md) (Action)
 
-Conjure a beam of crackling energy. Deals 1d10 [Force](https://bg3.wiki/wiki/Force) damage to a target.
+Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-types/force.md) damage to a target.
 
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)
 
-[Mammon's Tax](https://bg3.wiki/wiki/Mammon%27s_Tax) (Action + Level 5 Spell Slot)
+[Mammon's Tax](https://bg3.wiki/wiki/Mammon's_Tax) (Action + Level 5 Spell Slot)
 
-Rend the flesh of a greedy creature, dealing 6d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage for every 500 gold it has.
+Rend the flesh of a greedy creature, dealing 6d6 [Slashing](../core-rules/damage-types/slashing.md) damage for every 500 gold it has.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth) (Bonus Action)
+[Promise of Wealth](../spells/level-6/promise-of-wealth.md) (Bonus Action)
 
-Mark a target with [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)). Your Allies with [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it, convinced it carries great wealth.
+Mark a target with [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)). Your Allies with [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against it, convinced it carries great wealth.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Summon Gilded Hellsboar](https://bg3.wiki/wiki/Summon_Gilded_Hellsboar) (Action + Level 5 Spell Slot)
+[Summon Gilded Hellsboar](../spells/level-1/summon-gilded-hellsboar.md) (Action + Level 5 Spell Slot)
 
 Summon a boar, its tusks and tapered body agleam with gold, to fight alongside you.
 
@@ -390,21 +390,21 @@ Summon a boar, its tusks and tapered body agleam with gold, to fight alongside y
 
 #### Tactician only
 
-[Keeper's Fee](https://bg3.wiki/wiki/Keeper%27s_Fee) (Bonus Action)
+[Keeper's Fee](../spells/level-5/keepers-fee.md) (Bonus Action)
 
 Magically snatch a weapon from the target's hand.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 #### Loot
 
-- [Quarterstaff +2](https://bg3.wiki/wiki/Quarterstaff_%2B2)
-- [Sorcerer Robe](https://bg3.wiki/wiki/Sorcerer_Robe)
+- [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
+- [Sorcerer Robe](../equipment/armour/sorcerer-robe.md)
 
 ## Speak with Dead
 
-Helsik's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Helsik's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -416,7 +416,7 @@ Helsik's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
   -
     - **Helsik**: Many... wanted... dead...
 
-- What did [Gortash](https://bg3.wiki/wiki/Enver_Gortash) pay you to do?
+- What did [Gortash](enver-gortash.md) pay you to do?
   -
     - **Helsik**: Doorway... to the House...
 
@@ -434,10 +434,10 @@ Helsik's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 
 ## Related literature
 
-- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil%27s_Fee_Observer%27s_Report)
+- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil's_Fee_Observer's_Report)
 - [File Under Diabolist](https://bg3.wiki/wiki/File_Under_Diabolist)
 - [Grimoire Bound in Imp Skin](https://bg3.wiki/wiki/Grimoire_Bound_in_Imp_Skin)
-- [Helsik's Diary](https://bg3.wiki/wiki/Helsik%27s_Diary)
+- [Helsik's Diary](https://bg3.wiki/wiki/Helsik's_Diary)
 - [Note from Director Gortash](https://bg3.wiki/wiki/Note_from_Director_Gortash)
 - [Note from Helsik](https://bg3.wiki/wiki/Note_from_Helsik)
 - [Opening a Hell Gate](https://bg3.wiki/wiki/Opening_a_Hell_Gate)
@@ -456,6 +456,6 @@ Helsik's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 
 ## Notes and references
 
-1. ↑ [Helsik's Diary](https://bg3.wiki/wiki/Helsik%27s_Diary)
-2. ↑ 2.0 2.1 If [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is played as [Origin](https://bg3.wiki/wiki/Origin) this item is not on her desk, and is instead available for sale. If not purchased first, Helsik gives the [Gibus](https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant) to the Urge once they speak with her while undisguised.[*verify*]
+1. ↑ [Helsik's Diary](https://bg3.wiki/wiki/Helsik's_Diary)
+2. ↑ 2.0 2.1 If [The Dark Urge](the-dark-urge-origin.md) is played as [Origin](../character-creation/origins.md) this item is not on her desk, and is instead available for sale. If not purchased first, Helsik gives the [Gibus](../equipment/headwear/gibus-of-the-worshipful-servant.md) to the Urge once they speak with her while undisguised.[*verify*]
 3. ↑ Dialogue file: [Act3/LowerCity/LOW_DevilsFee_SwD_Helsik](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_DevilsFee_SwD_Helsik.html)

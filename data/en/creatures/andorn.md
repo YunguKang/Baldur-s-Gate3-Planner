@@ -41,19 +41,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -111,7 +111,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,7 +165,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,7 +219,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,7 +243,7 @@ Male
 
 `CHA_FL1_Bandit_Guard`
 
-**Andorn** guards the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) while his friends raid the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Andorn** guards the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) while his friends raid the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Be ready for anything. I told you this wouldn't be easy... „
 
@@ -253,7 +253,7 @@ Male
 
 ### Act One
 
-A party member can speak with Andorn through the door from outside the Chapel Entrance at X: 284 Y: 372. If he feels threatened while speaking through the door, he tries to bluff, claiming he has much stronger allies inside. If he is told [Gimblebock's](https://bg3.wiki/wiki/Gimblebock) group has fled, he is unsurprised, even describing them as "a bit soft".
+A party member can speak with Andorn through the door from outside the Chapel Entrance at X: 284 Y: 372. If he feels threatened while speaking through the door, he tries to bluff, claiming he has much stronger allies inside. If he is told [Gimblebock's](gimblebock.md) group has fled, he is unsurprised, even describing them as "a bit soft".
 
 A party member can convince Andorn to open the door by impersonating Gimblebock or claiming that he is injured:
 
@@ -263,7 +263,7 @@ A party member can convince Andorn to open the door by impersonating Gimblebock 
 - [PERFORMANCE] Yes, it's me. Let me in! (DC 10) *(if not Bard or Gnome)*
 - [DECEPTION] Gimblebock triggered some trap. He needs help - now! (DC 10)
 
-If Andorn opens the door for the party, entering the room causes him to become hostile and [Surprised](https://bg3.wiki/wiki/Surprised). If the interacting party member fails to convince Andorn to open the door and enter via lockpicking (requires a DC 7 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)), he leaves a blast mine trap at the entrance and informs the other looters of the party's presence. All bandits in the [Refectory](https://bg3.wiki/wiki/Refectory) are then prepared for combat.
+If Andorn opens the door for the party, entering the room causes him to become hostile and [Surprised](../conditions/surprised.md). If the interacting party member fails to convince Andorn to open the door and enter via lockpicking (requires a DC 7 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)), he leaves a blast mine trap at the entrance and informs the other looters of the party's presence. All bandits in the [Refectory](https://bg3.wiki/wiki/Refectory) are then prepared for combat.
 
 Alternatively, if Andorn is approached from within the Refectory ruins, he assumes the party members are after the same loot as his crew, is instantly hostile, and calls his allies for help.
 
@@ -271,33 +271,33 @@ Alternatively, if Andorn is approached from within the Refectory ruins, he assum
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Difficulty changes
 
-- Andorn cannot make attacks of opportunity in [Explorer](https://bg3.wiki/wiki/Explorer) difficulty.
+- Andorn cannot make attacks of opportunity in [Explorer](../core-rules/difficulty.md) difficulty.
 - On [Balanced](https://bg3.wiki/wiki/Balanced) difficulty and below, Andorn's attacks cannot critically hit.
 
 ### Loot
 
-- [Bandit's Key](https://bg3.wiki/wiki/Bandit%27s_Key)
+- [Bandit's Key](https://bg3.wiki/wiki/Bandit's_Key)
 - [Bottle](https://bg3.wiki/wiki/Bottle)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 

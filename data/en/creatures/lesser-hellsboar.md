@@ -25,15 +25,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Hellsboar](https://bg3.wiki/wiki/Hellsboar)
+[Hellsboar](../races/hellsboar.md)
 
 - Balanced
 - Explorer
@@ -79,8 +79,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -122,8 +122,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -165,8 +165,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -182,11 +182,11 @@ wiki_categories:
 
 `Boar_Hell_Weak`
 
-**Lesser Hellsboars** are a type of [Fiend](https://bg3.wiki/wiki/List_of_Creature_Types#Fiend) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the [Prologue](https://bg3.wiki/wiki/Prologue).
+**Lesser Hellsboars** are a type of [Fiend](../lists/list-of-creature-types.md) on the [Nautiloid](../locations/nautiloid.md) during the [Prologue](../quests/escape-the-nautiloid.md).
 
 ## About Lesser Hellsboars
 
-Lesser Hellsboars are considerably weaker than a typical [hellsboar](https://bg3.wiki/wiki/Hellsboar), functioning more as a minor hindrance than a threat.
+Lesser Hellsboars are considerably weaker than a typical [hellsboar](../races/hellsboar.md), functioning more as a minor hindrance than a threat.
 
 ## Combat
 

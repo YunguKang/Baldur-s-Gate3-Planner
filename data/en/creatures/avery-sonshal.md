@@ -40,21 +40,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -112,7 +112,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,7 +166,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,7 +220,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,7 +244,7 @@ Male
 
 `LOW_FireworksHouse_Trader`
 
-**Avery Sonshal** is a shopkeeper of the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) workshop in the [Lower City](https://bg3.wiki/wiki/Lower_City) [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), during [Act Three](https://bg3.wiki/wiki/Act_Three). He can be located and spoken with while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).[1]
+**Avery Sonshal** is a shopkeeper of the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks) workshop in the [Lower City](../locations/lower-city.md) [Baldur's Gate](../locations/baldurs-gate.md), during [Act Three](../quests/acts/act-three.md). He can be located and spoken with while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).[1]
 
 > “ Remember, Felogyr's Fireworks accepts no liability for singed nails, toasted eyelashes, loss of limbs, scalded torsos or blown-off heads „
 
@@ -254,9 +254,9 @@ Male
 
 ### Act Three
 
-Avery Sonshal is in charge of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks), a workshop that sells various crackers and pyrotechnics to Baldurian citizens, including children. When approaching him, a cutscene triggers, during which he checks one of his underage clients', [Willow](https://bg3.wiki/wiki/Willow), knowledge of the rules concerning safe usage of fireworks.
+Avery Sonshal is in charge of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks), a workshop that sells various crackers and pyrotechnics to Baldurian citizens, including children. When approaching him, a cutscene triggers, during which he checks one of his underage clients', [Willow](https://bg3.wiki/wiki/Willow), knowledge of the rules concerning safe usage of fireworks.
 
-As the cutscene continues, Avery addresses the next question to the party. He is tadpoled and aware of the cult, so he immediately recognizes fellow [True Souls](https://bg3.wiki/wiki/True_Soul), calling them telepathically friends of [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash). Half of the conversation henceforth is kept up in the same manner.
+As the cutscene continues, Avery addresses the next question to the party. He is tadpoled and aware of the cult, so he immediately recognizes fellow [True Souls](../unsorted/absolute.md), calling them telepathically friends of [Enver Gortash](enver-gortash.md). Half of the conversation henceforth is kept up in the same manner.
 
 The party may ask Avery to give them a free sample of the workshop's production. He then gives them 1-3 [Smokepowder Arrows](https://bg3.wiki/wiki/Smokepowder_Arrow).
 
@@ -277,7 +277,7 @@ Avery tries to offer excuses, saying that his establishment keeps the schedule, 
 - [ROGUE] [INTIMIDATION] *Question me again and your body will never be found.* (DC 18)
 - [BARBARIAN] [INTIMIDATION] *ROAR!* (DC 18)
 
-There is also an option to tell Avery the password obtained from [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) (either blackmailing him, intimidating him, or using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on his corpse):
+There is also an option to tell Avery the password obtained from [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) in [Wyrm's Crossing](../locations/wyrms-crossing.md) (either blackmailing him, intimidating him, or using [Speak with Dead](../spells/level-3/speak-with-dead.md) on his corpse):
 
 [2]
 
@@ -287,12 +287,12 @@ Hearing the password, Avery lets the party proceed to the first floor of the wor
 
 Using the password grants one or both of the following inspirations:
 
-- [Cunning Code Crackers](https://bg3.wiki/wiki/Urchin#Cunning_Code_Crackers) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Silver-Tongue's Better Than Any Key](https://bg3.wiki/wiki/Charlatan#Silver-Tongue's_Better_Than_Any_Key) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
+- [Cunning Code Crackers](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Silver-Tongue's Better Than Any Key](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background)
 
 The party can also ask Avery to trade. However, speaking with him again after trading has the 'password' dialogue line still available.
 
-Avery Sonshal can be pickpocketed. Apart from trading goods, the party may also loot from him [Felogyr's Fireworks Cellar Key](https://bg3.wiki/wiki/Felogyr%27s_Fireworks_Cellar_Key), [Fireworks Workshop Key](https://bg3.wiki/wiki/Fireworks_Workshop_Key), [Counting House Vault nº5 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA5_Key), and a [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter).
+Avery Sonshal can be pickpocketed. Apart from trading goods, the party may also loot from him [Felogyr's Fireworks Cellar Key](https://bg3.wiki/wiki/Felogyr's_Fireworks_Cellar_Key), [Fireworks Workshop Key](https://bg3.wiki/wiki/Fireworks_Workshop_Key), [Counting House Vault nº5 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA5_Key), and a [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter).
 
 As the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) cannot be ultimately resolved in a peaceful way, Avery Sonshal joins the fight as soon as he notices any ill commotion, siding with the followers of [Bane](https://bg3.wiki/wiki/Bane_(deity)), who reside on the second floor of the building. He runs upstairs and attacks the party along with the other Felogyr's employees.
 
@@ -300,35 +300,35 @@ As the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate
 
 ### Attacks and actions
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Fireball](https://bg3.wiki/wiki/Fireball) (Action + Level 3 Spell Slot)
+[Fireball](../spells/level-3/fireball.md) (Action + Level 3 Spell Slot)
 
-Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -337,10 +337,10 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 ### Loot
 
 - [Counting House Vault nº5 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA5_Key)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Felogyr's Fireworks Cellar Key](https://bg3.wiki/wiki/Felogyr%27s_Fireworks_Cellar_Key)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Felogyr's Fireworks Cellar Key](https://bg3.wiki/wiki/Felogyr's_Fireworks_Cellar_Key)
 - [Fireworks Workshop Key](https://bg3.wiki/wiki/Fireworks_Workshop_Key)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 - [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) - 2x (if not used before)
 - [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter)
 
@@ -360,7 +360,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 #### Fireworks & grenades
 
-- [Hearthlight Bomb](https://bg3.wiki/wiki/Hearthlight_Bomb) x3
+- [Hearthlight Bomb](../items/consumables/hearthlight-bomb.md) x3
 - [Popdrakes](https://bg3.wiki/wiki/Popdrakes) x8
 - [Squidjins](https://bg3.wiki/wiki/Squidjins) x7
 - [Wogglims](https://bg3.wiki/wiki/Wogglims) x7
@@ -374,7 +374,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 - [Boom, Bang, Blast: The joy of fireworks](https://bg3.wiki/wiki/Boom,_Bang,_Blast:_The_joy_of_fireworks)
 - [Ledger of Production: Explosives](https://bg3.wiki/wiki/Ledger_of_Production:_Explosives)
 - [Legal Notes](https://bg3.wiki/wiki/Legal_Notes)
-- [Letter to 'Mister Sonsal'](https://bg3.wiki/wiki/Letter_to_%27Mister_Sonsal%27)
+- [Letter to 'Mister Sonsal'](https://bg3.wiki/wiki/Letter_to_'Mister_Sonsal')
 - [Scribbled Note (Lower City)](https://bg3.wiki/wiki/Scribbled_Note_(Lower_City))
 - [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter)
 - [Teddybears Ready for Collection](https://bg3.wiki/wiki/Teddybears_Ready_for_Collection)

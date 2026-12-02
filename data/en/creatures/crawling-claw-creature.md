@@ -31,7 +31,7 @@ Tiny
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -77,8 +77,8 @@ Tiny
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -116,8 +116,8 @@ Tiny
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -155,9 +155,9 @@ Tiny
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Necrotic Claws**](https://bg3.wiki/wiki/Necrotic_Claws)Your attacks deal an extra 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Necrotic Claws**](https://bg3.wiki/wiki/Necrotic_Claws)Your attacks deal an extra 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -173,7 +173,7 @@ Tiny
 
 `CrawlingClaw`
 
-**Crawling Claws** are a type of unnamed [undead](https://bg3.wiki/wiki/Undead) creature in Acts [Two](https://bg3.wiki/wiki/Act_Two) and [Three](https://bg3.wiki/wiki/Act_Three).
+**Crawling Claws** are a type of unnamed [undead](../races/undead.md) creature in Acts [Two](../quests/acts/act-two.md) and [Three](../quests/acts/act-three.md).
 
 > “ Severed from their owners and skittering along on digits still stiff with rigor mortis, these hands can squeeze the breath from a throat in an instant. „
 
@@ -183,7 +183,7 @@ Tiny
 
 ### Act Two
 
-[Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor) summons a horde of crawling claws to cover his escape from the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) if the party urges [Jaheira](https://bg3.wiki/wiki/Jaheira) to test him with her mind flayer parasite in a jar. This scenario is only possible if [Mol](https://bg3.wiki/wiki/Mol) dies in Act One and is thus unable to vouch for the party.
+[Marcus Falgor](marcus-falgor.md) summons a horde of crawling claws to cover his escape from the [Last Light Inn](../locations/last-light-inn.md) if the party urges [Jaheira](jaheira.md) to test him with her mind flayer parasite in a jar. This scenario is only possible if [Mol](https://bg3.wiki/wiki/Mol) dies in Act One and is thus unable to vouch for the party.
 
 ### Act Three
 

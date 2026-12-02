@@ -30,15 +30,15 @@ The Spider Queen<br>Mother of Lusts
 
 ### Family
 
-[Corellon Larethian](https://bg3.wiki/wiki/Corellon_Larethian) (former husband)<br>[Eilistraee](https://bg3.wiki/wiki/Eilistraee) (daughter)<br>[Vhaeraun](https://forgottenrealms.fandom.com/wiki/Vhaeraun) (son)<br>[Vandria Gilmadrith](https://forgottenrealms.fandom.com/wiki/Vandria_Gilmadrith) (daughter)
+[Corellon Larethian](corellon-larethian.md) (former husband)<br>[Eilistraee](eilistraee.md) (daughter)<br>[Vhaeraun](https://forgottenrealms.fandom.com/wiki/Vhaeraun) (son)<br>[Vandria Gilmadrith](https://forgottenrealms.fandom.com/wiki/Vandria_Gilmadrith) (daughter)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Lolth**, also known as *the Queen of Spiders*, is the most influential [goddess](https://bg3.wiki/wiki/Deities) of the [Drow](https://bg3.wiki/wiki/Drow), being the leader of the [Dark Seldarine](https://forgottenrealms.fandom.com/wiki/Dark_Seldarine) pantheon.
+**Lolth**, also known as *the Queen of Spiders*, is the most influential [goddess](../lore/deities.md) of the [Drow](../races/drow.md), being the leader of the [Dark Seldarine](https://forgottenrealms.fandom.com/wiki/Dark_Seldarine) pantheon.
 
 > “ Praise be to Lolth, Mother of All Drow. Her web binds us, body and soul, and strangles the unworthy before they can draw breath. „
 
@@ -46,9 +46,9 @@ The Spider Queen<br>Mother of Lusts
 
 ## Overview
 
-Bloodshed, cruelty, betrayal and absolute veneration are aspects Lolth revels in, largely explaining drow society. She is associated with the domains of [Trickery](https://bg3.wiki/wiki/Trickery_Domain) and [War](https://bg3.wiki/wiki/War_Domain).
+Bloodshed, cruelty, betrayal and absolute veneration are aspects Lolth revels in, largely explaining drow society. She is associated with the domains of [Trickery](../classes/subclasses/trickery-domain.md) and [War](../classes/subclasses/war-domain.md).
 
-This deity can be selected by all player character [Clerics](https://bg3.wiki/wiki/Cleric) except for [Seldarine Drow](https://bg3.wiki/wiki/Seldarine_Drow), and is mandatory for [Lolth-Sworn Drow](https://bg3.wiki/wiki/Lolth-Sworn_Drow).
+This deity can be selected by all player character [Clerics](../classes/cleric.md) except for [Seldarine Drow](../races/drow.md), and is mandatory for [Lolth-Sworn Drow](../races/drow.md).
 
 ## Related locations
 
@@ -56,21 +56,21 @@ This deity can be selected by all player character [Clerics](https://bg3.wiki/wi
 
 ## Related characters
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
 - [Lur Fu](https://bg3.wiki/wiki/Lur_Fu)
 - [Lur Jox](https://bg3.wiki/wiki/Lur_Jox)
 - [Lur Otan](https://bg3.wiki/wiki/Lur_Otan)
 - [Lur Xanta](https://bg3.wiki/wiki/Lur_Xanta)
-- [Minthara](https://bg3.wiki/wiki/Minthara)
-- [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+- [Minthara](minthara.md)
+- [Phase Spider Matriarch](phase-spider-matriarch.md)
 
 ## Related items
 
-- [Drow Poison](https://bg3.wiki/wiki/Drow_Poison)
-- [Handmaiden's Mace](https://bg3.wiki/wiki/Handmaiden%27s_Mace)
-- [Lolth's Candle](https://bg3.wiki/wiki/Lolth%27s_Candle)
+- [Drow Poison](../items/consumables/drow-poison.md)
+- [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md)
+- [Lolth's Candle](../items/other/lolths-candle.md)
 - [Pale Widow Gloves](https://bg3.wiki/wiki/Pale_Widow_Gloves)
-- [Vitriol of Lolth's Candle](https://bg3.wiki/wiki/Vitriol_of_Lolth%27s_Candle)
+- [Vitriol of Lolth's Candle](../items/other/vitriol-of-lolths-candle.md)
 
 ## Related literature
 

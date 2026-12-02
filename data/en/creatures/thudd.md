@@ -43,23 +43,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Tactician
@@ -116,16 +116,16 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Last Stand**](https://bg3.wiki/wiki/Last_Stand)During combat, when the wearer starts their turn with 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 2 turns.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Last Stand**](../features/passive/last-stand.md)During combat, when the wearer starts their turn with 50% [Hit Points](../core-rules/hit-points.md) or less, they gain [Wrath](../conditions/wrath.md) for 2 turns.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -179,16 +179,16 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Last Stand**](https://bg3.wiki/wiki/Last_Stand)During combat, when the wearer starts their turn with 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 2 turns.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Last Stand**](../features/passive/last-stand.md)During combat, when the wearer starts their turn with 50% [Hit Points](../core-rules/hit-points.md) or less, they gain [Wrath](../conditions/wrath.md) for 2 turns.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -212,7 +212,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Thudd** is a [Flameshade](https://bg3.wiki/wiki/Clan_Flameshade) duergar barbarian who can be found in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Thudd** is a [Flameshade](https://bg3.wiki/wiki/Clan_Flameshade) duergar barbarian who can be found in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Drugnin' True Soul getting himself trapped. Let him suffocate, if the Absolute can't save him. „
 
@@ -222,60 +222,60 @@ Male
 
 ### Act One
 
-Thudd is loyal to Clan Flameshade. If the party side with [Brithvar](https://bg3.wiki/wiki/Brithvar), he fights with them against [Nere](https://bg3.wiki/wiki/Nere).
+Thudd is loyal to Clan Flameshade. If the party side with [Brithvar](brithvar.md), he fights with them against [Nere](nere.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Enlarge](https://bg3.wiki/wiki/Enlarge) (Action + Level 2 Spell Slot)
+[Enlarge](../spells/level-2/enlarge.md) (Action + Level 2 Spell Slot)
 
 Make a creature larger.
 
-Its weapons deal an extra **1d4** damage. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Its weapons deal an extra **1d4** damage. It has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage](https://bg3.wiki/wiki/Rage) (Bonus Action + Rage Charge)
+[Rage](../features/actions/rage.md) (Bonus Action + Rage Charge)
 
 Deal **2** extra damage with melee and improvised weapons, and throwing.
 
-Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Cap of Wrath](https://bg3.wiki/wiki/Cap_of_Wrath)
-- [Greatclub](https://bg3.wiki/wiki/Greatclub)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
+- [Cap of Wrath](../equipment/headwear/cap-of-wrath.md)
+- [Greatclub](../equipment/weapons/greatclub.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
 
 ## Related quests
 
 - [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
+- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
 - [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)

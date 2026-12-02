@@ -42,21 +42,21 @@ Male
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
@@ -64,11 +64,11 @@ Male
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Background
 
-[Criminal](https://bg3.wiki/wiki/Criminal)
+[Criminal](../backgrounds/criminal.md)
 
 - Balanced
 
@@ -104,12 +104,12 @@ Male
 
 ## Features
 
-- [**Beast Tamer**](https://bg3.wiki/wiki/Beast_Tamer)You have cultivated a strong bond with animals. You can cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) without expending a [spell slot](https://bg3.wiki/wiki/Spell_slot).
-- [**Drow Weapon Training**](https://bg3.wiki/wiki/Drow_Weapon_Training)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [rapiers](https://bg3.wiki/wiki/Rapiers), [shortswords](https://bg3.wiki/wiki/Shortswords), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Mage Breaker**](https://bg3.wiki/wiki/Mage_Breaker)You have a history of battling spellcasters. You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Arcana](https://bg3.wiki/wiki/Arcana) and can cast [True Strike](https://bg3.wiki/wiki/True_Strike).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Beast Tamer**](../features/passive/beast-tamer.md)You have cultivated a strong bond with animals. You can cast [Find Familiar](../spells/level-1/find-familiar.md) without expending a [spell slot](../spells/spells.md).
+- [**Drow Weapon Training**](https://bg3.wiki/wiki/Drow_Weapon_Training)Has [proficiency](../core-rules/proficiency.md) with [rapiers](../equipment/other/rapiers.md), [shortswords](../equipment/other/shortswords.md), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Mage Breaker**](../features/passive/mage-breaker.md)You have a history of battling spellcasters. You gain [Proficiency](../core-rules/proficiency.md) in [Arcana](../core-rules/skills/arcana.md) and can cast [True Strike](../spells/level-0/true-strike.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -139,7 +139,7 @@ Male
 
 `HeroElfMale`
 
-**Ver'yll Wenkiir** is a [Seldarine Drow](https://bg3.wiki/wiki/Seldarine_Drow)[1] [Ranger](https://bg3.wiki/wiki/Ranger), specialising in [mage breaking](https://bg3.wiki/wiki/Mage_Breaker) and [beast taming](https://bg3.wiki/wiki/Beast_Tamer). As a [hireling](https://bg3.wiki/wiki/Hirelings), he can be recruited at camp and respecced at any time.
+**Ver'yll Wenkiir** is a [Seldarine Drow](../races/drow.md)[1] [Ranger](../classes/ranger.md), specialising in [mage breaking](../features/passive/mage-breaker.md) and [beast taming](../features/passive/beast-tamer.md). As a [hireling](../core-rules/hirelings.md), he can be recruited at camp and respecced at any time.
 
 ## Backstory
 
@@ -151,4 +151,4 @@ Ver'yll spent his twilights scribbling odes to leafy canopies, bushels, and the 
 
 ## Notes
 
-1. ↑ Ver'yll's sub-race is ambiguous: He is labelled as a Seldarine Drow on his character sheet, but as a Lolth-Sworn Drow in the level up menu and Withers' recruitment screen, which forces his deity to be [Lolth](https://bg3.wiki/wiki/Lolth) if his class is changed to [Cleric](https://bg3.wiki/wiki/Cleric). His backstory seems more in line with being a Seldarine Drow.
+1. ↑ Ver'yll's sub-race is ambiguous: He is labelled as a Seldarine Drow on his character sheet, but as a Lolth-Sworn Drow in the level up menu and Withers' recruitment screen, which forces his deity to be [Lolth](lolth.md) if his class is changed to [Cleric](../classes/cleric.md). His backstory seems more in line with being a Seldarine Drow.

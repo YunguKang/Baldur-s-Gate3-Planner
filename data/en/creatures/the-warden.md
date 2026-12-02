@@ -39,7 +39,7 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -49,23 +49,23 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -119,14 +119,14 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mobile**](https://bg3.wiki/wiki/Mobile)Your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft).
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Mobile: Evade Opportunity Attack**](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mobile**](../features/passive/mobile.md)Your [movement speed](../core-rules/resources.md) increases by 3 m (10 ft).
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Mobile: Evade Opportunity Attack**](../features/passive/mobile-evade-opportunity-attack.md)If you move after making a melee attack, you don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md) from your target.
 
 ## Explorer Difficulty Stats
 
@@ -176,14 +176,14 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mobile**](https://bg3.wiki/wiki/Mobile)Your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft).
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Mobile: Evade Opportunity Attack**](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mobile**](../features/passive/mobile.md)Your [movement speed](../core-rules/resources.md) increases by 3 m (10 ft).
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Mobile: Evade Opportunity Attack**](../features/passive/mobile-evade-opportunity-attack.md)If you move after making a melee attack, you don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md) from your target.
 
 ## Tactician Difficulty Stats
 
@@ -233,16 +233,16 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Colossus Slayer**](https://bg3.wiki/wiki/Colossus_Slayer)Once per turn, your weapon attack deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage if the target is below its hit point maximum.
-- [**Escape the Horde**](https://bg3.wiki/wiki/Escape_the_Horde)[Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mobile**](https://bg3.wiki/wiki/Mobile)Your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft).
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Mobile: Evade Opportunity Attack**](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Colossus Slayer**](../features/passive/colossus-slayer.md)Once per turn, your weapon attack deals an extra 1d8 [Physical](../core-rules/damage.md)[DRS](../core-rules/damage-mechanics.md) damage if the target is below its hit point maximum.
+- [**Escape the Horde**](../features/passive/escape-the-horde.md)[Opportunity Attacks](../features/passive/opportunity-attack.md) against you have [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mobile**](../features/passive/mobile.md)Your [movement speed](../core-rules/resources.md) increases by 3 m (10 ft).
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Mobile: Evade Opportunity Attack**](../features/passive/mobile-evade-opportunity-attack.md)If you move after making a melee attack, you don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md) from your target.
 
 ## Technical
 
@@ -266,7 +266,7 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 `MOO_PrisonWarden`
 
-**The Warden** is at [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during [Act Two](https://bg3.wiki/wiki/Act_Two), where she presides as warden.
+**The Warden** is at [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during [Act Two](../quests/acts/act-two.md), where she presides as warden.
 
 > “ Ha... hahaha. The Absolute shines upon me. She tests me - then She gifts me you. I will now rip you apart - in her name. „
 
@@ -278,66 +278,66 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 #### Moonrise Towers Prison
 
-The Warden can be spoken with at her post in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). She alternates between remaining inside her room, patrolling to the ominous fleshy hole in the ground, or speaking to [Wulbren](https://bg3.wiki/wiki/Wulbren).
+The Warden can be spoken with at her post in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). She alternates between remaining inside her room, patrolling to the ominous fleshy hole in the ground, or speaking to [Wulbren](wulbren-bongle.md).
 
-A party member can attempt to obtain her permission to speak to the prisoners with a variety of class and skill-specific [Ability checks](https://bg3.wiki/wiki/Ability_check). No matter the choice, she suggests some light bribery may convince her to turn a blind eye, only to ultimately rebuff the interacting player character regardless of whether they bribe her. If paid, [rogues](https://bg3.wiki/wiki/Rogue) have the option of complimenting her extortion skills and party members with the [Noble](https://bg3.wiki/wiki/Noble) background receive the [Can't Bribe 'Em All](https://bg3.wiki/wiki/Noble#Can't_Bribe_'Em_All) inspiration.
+A party member can attempt to obtain her permission to speak to the prisoners with a variety of class and skill-specific [Ability checks](../core-rules/abilities.md). No matter the choice, she suggests some light bribery may convince her to turn a blind eye, only to ultimately rebuff the interacting player character regardless of whether they bribe her. If paid, [rogues](../classes/rogue.md) have the option of complimenting her extortion skills and party members with the [Noble](../backgrounds/noble.md) background receive the [Can't Bribe 'Em All](../backgrounds/noble.md) inspiration.
 
-If the player character is the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge), the Warden is embittered seeing them again, annoyed at the deference members of the Cult were expected to show them when they first stayed at Moonrise Towers. The Warden pointedly remarks that she knows the things the Urge did in the past, and mentions her belief that they remain a threat to [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+If the player character is the [Dark Urge](the-dark-urge-origin.md), the Warden is embittered seeing them again, annoyed at the deference members of the Cult were expected to show them when they first stayed at Moonrise Towers. The Warden pointedly remarks that she knows the things the Urge did in the past, and mentions her belief that they remain a threat to [Ketheric Thorm](ketheric-thorm.md).
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) assault Moonrise Towers, the Warden becomes hostile and moves to the throne room on the ground floor.
+If the [Nightsong](aylin.md) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) assault Moonrise Towers, the Warden becomes hostile and moves to the throne room on the ground floor.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)) (Action + Bonus Action + Level 1 Spell Slot) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Ensnaring Strike (Melee)](../spells/level-1/ensnaring-strike-melee.md) (Action + Bonus Action + Level 1 Spell Slot) – [Longsword](../equipment/weapons/longsword.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
 [Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke) (Reaction)
 
-React to your next attacker with flames that deal 3d10 [Fire](https://bg3.wiki/wiki/Fire) damage.
+React to your next attacker with flames that deal 3d10 [Fire](../core-rules/damage-types/fire.md) damage.
 
 On a successful save, the target still takes half damage.
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow) (Action + Level 3 Spell Slot)
+[Lightning Arrow](../spells/level-3/lightning-arrow.md) (Action + Level 3 Spell Slot)
 
 After the arrow hits, smaller bolts snake out from the target towards nearby creatures.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
 ### Loot
 
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
-- [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
+- [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard's_Key)
 - [Prison Key (Moonrise)](https://bg3.wiki/wiki/Prison_Key_(Moonrise))
-- [Spellcrux Amulet](https://bg3.wiki/wiki/Spellcrux_Amulet)
+- [Spellcrux Amulet](../equipment/amulets/spellcrux-amulet.md)
 
 ## Related literature
 

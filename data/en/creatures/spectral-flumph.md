@@ -44,11 +44,11 @@ wiki_categories:
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 
@@ -92,7 +92,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Exploding Flumph**](https://bg3.wiki/wiki/Exploding_Flumph)Explodes at end of turn, dealing 1d6 [force](https://bg3.wiki/wiki/Force) to all within 2 m (7 ft) who fail a DEX [saving throw](https://bg3.wiki/wiki/Saving_throw).
+- [**Exploding Flumph**](https://bg3.wiki/wiki/Exploding_Flumph)Explodes at end of turn, dealing 1d6 [force](../core-rules/damage-types/force.md) to all within 2 m (7 ft) who fail a DEX [saving throw](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -112,9 +112,9 @@ wiki_categories:
 
 `Flumph_Wildmagic`
 
-**Spectral Flumphs** are a type of [aberration](https://bg3.wiki/wiki/Aberration) that can be summoned by [barbarians](https://bg3.wiki/wiki/Barbarian) of the [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) subclass via their special action [Wild Magic: Intangible Spirit (Activate)](https://bg3.wiki/wiki/Wild_Magic:_Intangible_Spirit_(Activate)).
+**Spectral Flumphs** are a type of [aberration](../races/aberration.md) that can be summoned by [barbarians](../classes/barbarian.md) of the [Wild Magic](../classes/subclasses/wild-magic-barbarian-subclass.md) subclass via their special action [Wild Magic: Intangible Spirit (Activate)](https://bg3.wiki/wiki/Wild_Magic:_Intangible_Spirit_(Activate)).
 
-The flumph explodes at the end of the barbarian's turn, dealing 1d6 [Force](https://bg3.wiki/wiki/Force) damage to each creature within 2 m (7 ft).
+The flumph explodes at the end of the barbarian's turn, dealing 1d6 [Force](../core-rules/damage-types/force.md) damage to each creature within 2 m (7 ft).
 
 ## Related literature
 

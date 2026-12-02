@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Mind flayer](https://bg3.wiki/wiki/Mind_flayer)
+[Mind flayer](../races/mind-flayer.md)
 
 - Balanced
 - Explorer
@@ -83,13 +83,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Brain-Starved**](https://bg3.wiki/wiki/Brain-Starved)[Ability Scores](https://bg3.wiki/wiki/Ability_Scores) are reduced by 10 while wracked with a ravening hunger for brain matter.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Brain-Starved**](https://bg3.wiki/wiki/Brain-Starved)[Ability Scores](../core-rules/abilities.md) are reduced by 10 while wracked with a ravening hunger for brain matter.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -127,13 +127,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Brain-Starved**](https://bg3.wiki/wiki/Brain-Starved)[Ability Scores](https://bg3.wiki/wiki/Ability_Scores) are reduced by 10 while wracked with a ravening hunger for brain matter.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Brain-Starved**](https://bg3.wiki/wiki/Brain-Starved)[Ability Scores](../core-rules/abilities.md) are reduced by 10 while wracked with a ravening hunger for brain matter.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -171,14 +171,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Brain-Starved**](https://bg3.wiki/wiki/Brain-Starved)[Ability Scores](https://bg3.wiki/wiki/Ability_Scores) are reduced by 10 while wracked with a ravening hunger for brain matter.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Brain-Starved**](https://bg3.wiki/wiki/Brain-Starved)[Ability Scores](../core-rules/abilities.md) are reduced by 10 while wracked with a ravening hunger for brain matter.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
 
 ## Technical
 
@@ -202,27 +202,27 @@ wiki_categories:
 
 `Monster_Mindflayer`
 
-The windmill **Mind Flayer** is a notable [mind flayer](https://bg3.wiki/wiki/Mind_flayer) that is sleeping underneath the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three). It is starved, as a result of its recent [ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis).
+The windmill **Mind Flayer** is a notable [mind flayer](../races/mind-flayer.md) that is sleeping underneath the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md). It is starved, as a result of its recent [ceremorphosis](../features/actions/ceremorphosis.md).
 
 ## Involvement
 
 ### Act Three
 
-If a party member interacts with the mind flayer, [The Emperor](https://bg3.wiki/wiki/The_Emperor) informs them that it is a recently transformed mind flayer, and ushers them to kill it to consume its power. The party can sneak away by passing a [Stealth](https://bg3.wiki/wiki/Stealth) check or awaken the mind flayer.
+If a party member interacts with the mind flayer, [The Emperor](the-emperor.md) informs them that it is a recently transformed mind flayer, and ushers them to kill it to consume its power. The party can sneak away by passing a [Stealth](../core-rules/skills/stealth.md) check or awaken the mind flayer.
 
-Upon waking up, the mind flayer notices the party's tadpoles and asks for a fresh brain to consume, which initiates [Feed the Mind Flayer](https://bg3.wiki/wiki/Feed_the_Mind_Flayer). The party can bring it a fresh corpse, tell it to find its own food, or kill it. The first and third options grant a free Illithid power.
+Upon waking up, the mind flayer notices the party's tadpoles and asks for a fresh brain to consume, which initiates [Feed the Mind Flayer](../quests/feed-the-mind-flayer.md). The party can bring it a fresh corpse, tell it to find its own food, or kill it. The first and third options grant a free Illithid power.
 
-If the mind flayer is fed and not killed, it ventures to the [Lower City](https://bg3.wiki/wiki/Lower_City) and murders the [Armbrust](https://bg3.wiki/wiki/Armbrust%27s_Home) family. After this it remains in their home until it is discovered by the guards.
+If the mind flayer is fed and not killed, it ventures to the [Lower City](../locations/lower-city.md) and murders the [Armbrust](https://bg3.wiki/wiki/Armbrust's_Home) family. After this it remains in their home until it is discovered by the guards.
 
 According to [Absolute Orders: Newborn](https://bg3.wiki/wiki/Absolute_Orders:_Newborn), which is carried by the mind flayer, its former name could have been Alyan, a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
 
 The following inspiration can be earned based on the choice to feed it or kill it:
 
-- [Kill 'Em While They're Young](https://bg3.wiki/wiki/Haunted_One#Kill_'Em_While_They're_Young) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for killing the mind flayer
-- [Newfound Subject](https://bg3.wiki/wiki/Noble#Newfound_Subject) ([Noble](https://bg3.wiki/wiki/Noble) background) - for feeding it
-- [Unexpected Parenting](https://bg3.wiki/wiki/Haunted_One#Unexpected_Parenting) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for feeding it
+- [Kill 'Em While They're Young](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for killing the mind flayer
+- [Newfound Subject](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for feeding it
+- [Unexpected Parenting](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for feeding it
 
-Providing the mind flayer with a dead body to feed on is considered an [oathbreaking action](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking) for [Vengeance Paladins](https://bg3.wiki/wiki/Oath_of_Vengeance), [Ancients' Paladins](https://bg3.wiki/wiki/Oath_of_the_Ancients), [Paladins of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion), and [Paladins of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown).[*verify*]
+Providing the mind flayer with a dead body to feed on is considered an [oathbreaking action](../classes/paladin.md) for [Vengeance Paladins](../classes/subclasses/oath-of-vengeance.md), [Ancients' Paladins](../classes/subclasses/oath-of-the-ancients.md), [Paladins of Devotion](../classes/subclasses/oath-of-devotion.md), and [Paladins of the Crown](../classes/subclasses/oath-of-the-crown.md).[*verify*]
 
 ## Combat
 
@@ -230,22 +230,22 @@ Providing the mind flayer with a dead body to feed on is considered an [oathbrea
 
 [Extract Brain](https://bg3.wiki/wiki/Extract_Brain) (Action)
 
-Try to extract the brain of a [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) or [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature.
+Try to extract the brain of a [Stunned](../conditions/technical/stunned-status-group.md) or [Unconscious](../conditions/technical/unconscious-status-group.md) creature.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Levitate](https://bg3.wiki/wiki/Levitate_(Illithid_Power)) (Movement Speed)
+[Levitate](../features/actions/levitate-illithid-power.md) (Movement Speed)
 
 Float effortlessly to a destination.
 
 - Range: 18 m (60 ft)
 
-[Mind Blast](https://bg3.wiki/wiki/Mind_Blast) (Action)
+[Mind Blast](../features/illithid-powers/mind-blast.md) (Action)
 
-Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki/wiki/Stunned) targets within.
+Spew forth a conical wave of psychic energy and possibly [Stun](../conditions/stunned.md) targets within.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - AoE: 14 m (47 ft) Cone
 - Recharge: Per turn
 
@@ -253,20 +253,20 @@ Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki
 
 Lash out with your tentacles and possibly Stun your target.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
 - [Absolute Orders: Newborn](https://bg3.wiki/wiki/Absolute_Orders:_Newborn)
-- [Mind Flayer Brain](https://bg3.wiki/wiki/Mind_Flayer_Brain)
-- [Ring of Truthfulness](https://bg3.wiki/wiki/Ring_of_Truthfulness)
-- [Timmask Spores (ingredient)](https://bg3.wiki/wiki/Timmask_Spores_(ingredient))
+- [Mind Flayer Brain](../items/consumables/mind-flayer-brain.md)
+- [Ring of Truthfulness](../equipment/rings/ring-of-truthfulness.md)
+- [Timmask Spores (ingredient)](../items/other/timmask-spores-ingredient.md)
 - [Windmill Key](https://bg3.wiki/wiki/Windmill_Key)
 
 ## Related quests
 
-- [Feed the Mind Flayer](https://bg3.wiki/wiki/Feed_the_Mind_Flayer)
+- [Feed the Mind Flayer](../quests/feed-the-mind-flayer.md)
 
 ## Notes
 

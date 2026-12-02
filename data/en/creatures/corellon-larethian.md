@@ -29,15 +29,15 @@ Creator of the Elves<br>First of the Seldarine
 
 ### Family
 
-[Lolth](https://bg3.wiki/wiki/Lolth) (former wife)<br>[Eilistraee](https://bg3.wiki/wiki/Eilistraee) (daughter)<br>[Vhaeraun](https://forgottenrealms.fandom.com/wiki/Vhaeraun) (son)<br>[Vandria Gilmadrith](https://forgottenrealms.fandom.com/wiki/Vandria_Gilmadrith) (daughter)
+[Lolth](lolth.md) (former wife)<br>[Eilistraee](eilistraee.md) (daughter)<br>[Vhaeraun](https://forgottenrealms.fandom.com/wiki/Vhaeraun) (son)<br>[Vandria Gilmadrith](https://forgottenrealms.fandom.com/wiki/Vandria_Gilmadrith) (daughter)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Corellon Larethian** is the elven [God](https://bg3.wiki/wiki/God) of art and magic, chaotic good. He is associated with the domains Arcana, [Life](https://bg3.wiki/wiki/Life_Domain), [Light](https://bg3.wiki/wiki/Light_Domain), [War](https://bg3.wiki/wiki/War_Domain).
+**Corellon Larethian** is the elven [God](../lore/deities.md) of art and magic, chaotic good. He is associated with the domains Arcana, [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), [War](../classes/subclasses/war-domain.md).
 
 > “ The Seldarine faithful will be welcome in Corellon's halls again. „
 
@@ -45,24 +45,24 @@ Creator of the Elves<br>First of the Seldarine
 
 ## Overview
 
-As the creator of the [Elves](https://bg3.wiki/wiki/Elf), Corellon Larethian oversees the elven pantheon as a whole, providing blessings to those who study art, magic, and nature.
+As the creator of the [Elves](../races/elf.md), Corellon Larethian oversees the elven pantheon as a whole, providing blessings to those who study art, magic, and nature.
 
-This deity can be selected by player [Clerics](https://bg3.wiki/wiki/Cleric) except [Lolth-sworn Drow](https://bg3.wiki/wiki/Lolth-sworn_Drow).
+This deity can be selected by player [Clerics](../classes/cleric.md) except [Lolth-sworn Drow](../races/drow.md).
 
 ## Blessings
 
-- [Corellon's Guiding Hand](https://bg3.wiki/wiki/Corellon%27s_Guiding_Hand)
-- [Unhampered Resistance](https://bg3.wiki/wiki/Unhampered_Resistance)
+- [Corellon's Guiding Hand](https://bg3.wiki/wiki/Corellon's_Guiding_Hand)
+- [Unhampered Resistance](../features/passive/unhampered-resistance.md)
 
 ## Related locations
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
+- [Stormshore Tabernacle](../locations/stormshore-tabernacle.md)
 
 ## Related items
 
 - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
-- [Corellon's Grace](https://bg3.wiki/wiki/Corellon%27s_Grace)
-- [Larethian's Wrath](https://bg3.wiki/wiki/Larethian%27s_Wrath)
+- [Corellon's Grace](../equipment/weapons/corellons-grace.md)
+- [Larethian's Wrath](../equipment/weapons/larethians-wrath.md)
 - [Sinister Painting](https://bg3.wiki/wiki/Sinister_Painting)
 - [The Lay of Larethian](https://bg3.wiki/wiki/The_Lay_of_Larethian)
 

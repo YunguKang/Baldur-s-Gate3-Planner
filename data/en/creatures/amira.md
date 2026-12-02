@@ -36,33 +36,33 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
+Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 ### Subclass
 
-[College of Lore](https://bg3.wiki/wiki/College_of_Lore)
+[College of Lore](../classes/subclasses/college-of-lore.md)
 
 - Balanced
 - Explorer
@@ -124,10 +124,10 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -185,10 +185,10 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -246,10 +246,10 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -273,7 +273,7 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 `WYR_SharessCaress_Mamzell`
 
-**Mamzell Amira** is the human proprietor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Mamzell Amira** is the human proprietor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Welcome to Sharess' Caress, where the only thing that goes down easier than our drinks is our courtesans. „
 
@@ -285,7 +285,7 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 Amira is the proprietor of Sharess' Caress in on the bottom floor, near the front entrance. If spoken with, she tells the interacting party member that they look like the type who needs *“a sturdy dwarf, a leather whip. She gives - you receive.”* Regardless of the response, she says that it is a shame, as her 'Stern Librarian' [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind) is out for the day.
 
-Selecting *“Will this 'Stern Librarian’ of yours be back tomorrow?”* results in Amira admitting she does not know and that Ffion has gone missing. Selecting *“You need help. Let me find Ffion for you.”* has Amira graciously accepting the help. She provides [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess%27_Caress_Rooms_Key), the key to Elminster's Library - Ffion's pleasure room.
+Selecting *“Will this 'Stern Librarian’ of yours be back tomorrow?”* results in Amira admitting she does not know and that Ffion has gone missing. Selecting *“You need help. Let me find Ffion for you.”* has Amira graciously accepting the help. She provides [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess'_Caress_Rooms_Key), the key to Elminster's Library - Ffion's pleasure room.
 
 After finding out what happened with Ffion, the party can tell Amira *“I found Ffion's corpse. She's been murdered.”* Amira is grateful for the information, but saddened at the loss of coin. Choosing *“I’m* *sure you can spare a little something for me, at least”* results in her offering a free experience with one of the drow twins, [Nym](https://bg3.wiki/wiki/Nym_Orlith) or [Sorn Orlith](https://bg3.wiki/wiki/Sorn_Orlith) as payment (or a discount with both together).
 
@@ -293,55 +293,55 @@ After finding out what happened with Ffion, the party can tell Amira *“I found
 
 ### Attacks and actions
 
-[Bane](https://bg3.wiki/wiki/Bane_(spell)) (Action + Level 1 Spell Slot)
+[Bane](../spells/level-1/bane-spell.md) (Action + Level 1 Spell Slot)
 
-Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Colour Spray](https://bg3.wiki/wiki/Colour_Spray) (Action + Level 1 Spell Slot)
+[Colour Spray](../spells/level-1/colour-spray.md) (Action + Level 1 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blinded) creatures up to a combined **33 Hit Points**.
+[Blind](../conditions/blinded.md) creatures up to a combined **33 Hit Points**.
 
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Cutting Words](https://bg3.wiki/wiki/Cutting_Words) (Reaction + Bardic Inspiration)
+[Cutting Words](../features/passive/cutting-words.md) (Reaction + Bardic Inspiration)
 
-The target receives a -1d6 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check) or damage dealt.
+The target receives a -1d6 penalty to [Attack Rolls](../core-rules/attacks.md), [Ability Checks](../core-rules/abilities.md) or damage dealt.
 
 - Ask
 - UID `Interrupt_CuttingWords`
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
-[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) (Action)
+[Vicious Mockery](../spells/level-0/vicious-mockery.md) (Action)
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next [Attack Roll](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess%27_Caress_Rooms_Key)
+- [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess'_Caress_Rooms_Key)
 
 ## Related literature
 
 - [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Sharess' Caress Finances](https://bg3.wiki/wiki/Sharess%27_Caress_Finances)
+- [Sharess' Caress Finances](https://bg3.wiki/wiki/Sharess'_Caress_Finances)
 
 ## Related quests
 
-- [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_%27Stern_Librarian%27_Ffion)
+- [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_'Stern_Librarian'_Ffion)

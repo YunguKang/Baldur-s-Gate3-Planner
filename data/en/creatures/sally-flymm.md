@@ -38,29 +38,29 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Traders)
+[Trader](../core-rules/traders.md)
 
 ### Family
 
-[Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) (son)<br>[Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm) (husband)
+[Enver Gortash](enver-gortash.md) (son)<br>[Dravo Flymm](dravo-flymm.md) (husband)
 
 ### Hometown
 
-[Lower City](https://bg3.wiki/wiki/Lower_City), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lower City](../locations/lower-city.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,7 +106,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -206,11 +206,11 @@ Female
 
 `Human_Commoner`
 
-**Sally Flymm** is a [human](https://bg3.wiki/wiki/Human) who runs [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers) along with her husband, [Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm). She is also the mother of [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash). Sally and Dravo are available to trade with, selling a small selection of [camp shoes](https://bg3.wiki/wiki/Camp_Shoes).
+**Sally Flymm** is a [human](../races/human.md) who runs [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers) along with her husband, [Dravo Flymm](dravo-flymm.md). She is also the mother of [Enver Gortash](enver-gortash.md). Sally and Dravo are available to trade with, selling a small selection of [camp shoes](https://bg3.wiki/wiki/Camp_Shoes).
 
 > “ Gods - Gortash has a mother?! I assumed he sprang fully-formed from a lich's arsecrack or something. „
 
-— [Karlach](https://bg3.wiki/wiki/Karlach) upon discovering Sally
+— [Karlach](karlach.md) upon discovering Sally
 
 ## History
 
@@ -220,7 +220,7 @@ While Enver was still a child, Sally and Dravo Flymm went into debt trying to ke
 
 A warlock visited the Flymms, and offered them coin in exchange for Enver's service, which they accepted.[6][7]
 
-This warlock, either in the service of [Raphael](https://bg3.wiki/wiki/Raphael) or Raphael himself, took Enver to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), where he became a pageboy under Raphael and [Nubaldin](https://bg3.wiki/wiki/Nubaldin).[8] He eventually escaped the House.[9] After he was successful in establishing the cult of the Absolute, Enver returned to his family to take revenge. Enver forced two illithid tadpoles into Sally and Dravo, using them to control their bodies and make them "powerless".[10][11]
+This warlock, either in the service of [Raphael](https://bg3.wiki/wiki/Raphael) or Raphael himself, took Enver to the [House of Hope](../locations/house-of-hope.md), where he became a pageboy under Raphael and [Nubaldin](https://bg3.wiki/wiki/Nubaldin).[8] He eventually escaped the House.[9] After he was successful in establishing the cult of the Absolute, Enver returned to his family to take revenge. Enver forced two illithid tadpoles into Sally and Dravo, using them to control their bodies and make them "powerless".[10][11]
 
 Under the tadpole's compulsion, Sally and Dravo outwardly appeared as their son's greatest fans, and were used by Enver to assist in his efforts to control the city. While Sally retained her mind beneath the compulsion, Dravo lost his completely, now no more than a puppet.
 
@@ -234,12 +234,12 @@ The party can offer to put Sally out of her misery, but she begs that she deserv
 
 ## Notable loot
 
-- [Gortash's Chest Key](https://bg3.wiki/wiki/Gortash%27s_Chest_Key), opens the locked chest upstairs
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Gortash's Chest Key](https://bg3.wiki/wiki/Gortash's_Chest_Key), opens the locked chest upstairs
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 
 ## Speak with Dead
 
-Sally can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Sally can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [13]
 
@@ -270,14 +270,14 @@ Sally can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_D
 
 1. ↑ Dialogue with Sally Flymm: *"That's generations of tradition for you!"*
 2. ↑ Mind meld dialogue with Sally Flymm: *"I should have ended him... in the womb... Dreadful child"*
-3. ↑ Speak with Dead dialogue with [Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm): *"Foolish... needy... wicked"*
+3. ↑ Speak with Dead dialogue with [Dravo Flymm](dravo-flymm.md): *"Foolish... needy... wicked"*
 4. ↑ Mind meld dialogue with Sally Flymm: *"Owed... money... to dangerous... people"*
-5. ↑ Speak with Dead dialogue with [Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm): *"Heavy debts... no way to repay... Trouble... with Guild"*
+5. ↑ Speak with Dead dialogue with [Dravo Flymm](dravo-flymm.md): *"Heavy debts... no way to repay... Trouble... with Guild"*
 6. ↑ Mind meld dialogue with Sally Flymm: *"sold him to a warlock"*
-7. ↑ Speak with Dead dialogue with [Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm):*"sold him off"* and *"warlock offered... good coin"*
+7. ↑ Speak with Dead dialogue with [Dravo Flymm](dravo-flymm.md):*"sold him off"* and *"warlock offered... good coin"*
 8. ↑ [Nubaldin's](https://bg3.wiki/wiki/Nubaldin) dialogue synopsis: *"[he] ordered Gortash around during his time of being enslaved"*
 9. ↑ [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel) by [Raphael](https://bg3.wiki/wiki/Raphael)
 10. ↑ Mind meld dialogue with Sally Flymm:*"Enver... got his... revenge... Wanted us... to feel... what he felt. Powerless"*
-11. ↑ Speak with Dead dialogue with [Dravo Flymm](https://bg3.wiki/wiki/Dravo_Flymm): *""Enver... came to us... forced worm... into our heads... Revenge... for... selling him... had no... choice""*
+11. ↑ Speak with Dead dialogue with [Dravo Flymm](dravo-flymm.md): *""Enver... came to us... forced worm... into our heads... Revenge... for... selling him... had no... choice""*
 12. ↑ Normally, if using the tadpole's powers for the first time, the narrator gives a sobering in-game observation that in choosing to use the tadpole's powers, the player character has lost something they can never get back. However, if the tadpole's illithid powers are used for the first time in communing with Sally, no such message is given.
 13. ↑ Dialogue file: [Act3/LowerCity/LOW_GortashFamilyHome_GortashMother_Dead](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_GortashFamilyHome_GortashMother_Dead.html)

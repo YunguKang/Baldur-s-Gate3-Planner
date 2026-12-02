@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -146,13 +146,13 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Water Elementals** are a type of [Elemental](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental) creature in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Water Elementals** are a type of [Elemental](../lists/list-of-creature-types.md) creature in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
-Water Elementals can be summoned via the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental). They are also found in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) and [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
+Water Elementals can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md). They are also found in the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
 
 ## Combat
 
@@ -165,11 +165,11 @@ Slam into a foe and create a puddle of water around the impact site.
 - Melee: 1.5 m (5 ft)
 - AoE: 1 m (3 ft) Radius
 
-[Winter's Breath](https://bg3.wiki/wiki/Winter%27s_Breath) (Action)
+[Winter's Breath](https://bg3.wiki/wiki/Winter's_Breath) (Action)
 
-Exhale a freezing torrent of ice. [Burning](https://bg3.wiki/wiki/Burning) creatures undergo rapid cooling and become [Brittle](https://bg3.wiki/wiki/Brittle). Has no effect on inanimate objects.
+Exhale a freezing torrent of ice. [Burning](../conditions/burning.md) creatures undergo rapid cooling and become [Brittle](https://bg3.wiki/wiki/Brittle). Has no effect on inanimate objects.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 6 m (20 ft) Cone
 
@@ -177,7 +177,7 @@ Exhale a freezing torrent of ice. [Burning](https://bg3.wiki/wiki/Burning) creat
 
 Descend on a creature to buffet it with your hardy aqueous fists.
 
-[Chilled](https://bg3.wiki/wiki/Chilled) targets take double damage.
+[Chilled](../conditions/chilled.md) targets take double damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
@@ -191,4 +191,4 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 ## Notes
 
 - If thrown into a water chasm, Water Elementals float back to safety.
-- The [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) for this creature is [Strength](https://bg3.wiki/wiki/Strength), which means a consistent way to increase DC for the Water Elemental variant of Conjure Elemental is to give it strength-altering potions such as the [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) or the [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength).
+- The [Spell Save DC](../core-rules/dice-rolls.md) for this creature is [Strength](../core-rules/abilities/strength.md), which means a consistent way to increase DC for the Water Elemental variant of Conjure Elemental is to give it strength-altering potions such as the [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md) or the [Elixir of Cloud Giant Strength](../items/consumables/elixir-of-cloud-giant-strength.md).

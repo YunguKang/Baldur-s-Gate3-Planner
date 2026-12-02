@@ -44,15 +44,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -114,9 +114,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,9 +166,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -218,9 +218,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ Female
 
 `DEN_Refugees_Tiefling_Bard`
 
-**Quil Grootslang** is a [silver dragonborn](https://bg3.wiki/wiki/Silver_dragonborn) singer and composer in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. She is a temporary [Camp Follower](https://bg3.wiki/wiki/Camp_followers), who appears at the party's campsite if the [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is played as [Origin](https://bg3.wiki/wiki/Origin).
+**Quil Grootslang** is a [silver dragonborn](https://bg3.wiki/wiki/Silver_dragonborn) singer and composer in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. She is a temporary [Camp Follower](../characters/camp-followers.md), who appears at the party's campsite if the [The Dark Urge](the-dark-urge-origin.md) is played as [Origin](../character-creation/origins.md).
 
 > “ Well met. Goblins roughed me up and stole my hose when they heard me singing Hatchling Love. „
 
@@ -250,9 +250,9 @@ Quil is a singer-songwriter, travelling to Baldur's Gate to publish her manuscri
 
 ### Act One
 
-Quil only appears in place of [Alfira](https://bg3.wiki/wiki/Alfira) to progress the Dark Urge Origin's personal quest line, if Alfira is somehow rendered unavailable (e.g., by her being [killed](https://bg3.wiki/wiki/Dead_(condition)) or [knocked out](https://bg3.wiki/wiki/Unconscious_(condition))) for the scene before the party long rests after crossing the bridge towards the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) or the stream next to it leading to the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest).
+Quil only appears in place of [Alfira](alfira.md) to progress the Dark Urge Origin's personal quest line, if Alfira is somehow rendered unavailable (e.g., by her being [killed](../conditions/dead.md) or [knocked out](https://bg3.wiki/wiki/Unconscious_(condition))) for the scene before the party long rests after crossing the bridge towards the [Blighted Village](../meta/blighted-village.md) or the stream next to it leading to the [Owlbear Nest](../locations/owlbear-nest.md).
 
-Quil is travelling to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) to publish a new song she has written. She has recently escaped an encounter with the nearby band of goblins who robbed her of her belongings and pants, and requests to stay at the party's camp for one night. Before the party long rests, they can learn a little about dragonborn culture, her talent for throat-singing, and her desire to roam free, away from the restrictive clan-centric culture of her people. She also discusses love with the player character, and asks if they feel anything for anyone within the camp.
+Quil is travelling to [Baldur's Gate](../locations/baldurs-gate.md) to publish a new song she has written. She has recently escaped an encounter with the nearby band of goblins who robbed her of her belongings and pants, and requests to stay at the party's camp for one night. Before the party long rests, they can learn a little about dragonborn culture, her talent for throat-singing, and her desire to roam free, away from the restrictive clan-centric culture of her people. She also discusses love with the player character, and asks if they feel anything for anyone within the camp.
 
 Upon commencing a long rest on the night Quil appears at the camp, a cutscene occurs, showing the Dark Urge has murdered her in much the same way Alfira would have been, had she appeared instead; the rest of the cutscene plays out the same.
 
@@ -260,7 +260,7 @@ Like Alfira, rejecting Quil's request to spend the night does not change the out
 
 ### Act Three
 
-The bard [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat), found in the Lower City [Guildhall](https://bg3.wiki/wiki/Guildhall), can be asked if she knows any of Quil's songs. Lyrux replies *"Of course I do"*, implying that Quil is a renowned musician, at least among dragonborn. Additionally, a letter addressed to Quil carried by Fist Orvil in the [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt), asking Quil to meet the Fist outside the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid). It is unfinished.
+The bard [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat), found in the Lower City [Guildhall](https://bg3.wiki/wiki/Guildhall), can be asked if she knows any of Quil's songs. Lyrux replies *"Of course I do"*, implying that Quil is a renowned musician, at least among dragonborn. Additionally, a letter addressed to Quil carried by Fist Orvil in the [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt), asking Quil to meet the Fist outside the [Blushing Mermaid](../locations/the-blushing-mermaid.md). It is unfinished.
 
 ## Related literature
 
@@ -268,7 +268,7 @@ The bard [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat), found in th
 
 ## Related quests
 
-- [The Urge](https://bg3.wiki/wiki/The_Urge)
+- [The Urge](../quests/the-urge.md)
 
 ## Notes
 

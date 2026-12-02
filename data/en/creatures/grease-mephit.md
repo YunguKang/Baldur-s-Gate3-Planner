@@ -45,11 +45,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Mephit](https://bg3.wiki/wiki/Mephit)
+[Mephit](../races/mephit.md)
 
 - Balanced
 - Explorer
@@ -99,9 +99,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,9 +147,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,15 +195,15 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Grease Mephits** are [elementals](https://bg3.wiki/wiki/Elemental) of the [mephit](https://bg3.wiki/wiki/Mephit) type, encountered in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) in Act Three.
+**Grease Mephits** are [elementals](../races/elemental.md) of the [mephit](../races/mephit.md) type, encountered in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) in Act Three.
 
 ## Involvement
 
-Grease Mephits are found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), where they guard [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius).
+Grease Mephits are found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), where they guard [Aelis Siryasius](aelis-siryasius.md).
 
 ## Combat
 
@@ -217,13 +217,13 @@ Fling a hunk of nose-wrenching grease.
 
 [Greasy Discharge](https://bg3.wiki/wiki/Greasy_Discharge) (Action)
 
-Belch flammable grease at a target to knock it [Prone](https://bg3.wiki/wiki/Prone).
+Belch flammable grease at a target to knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -231,21 +231,21 @@ Fly to a target position
 
 [Summon Mephit](https://bg3.wiki/wiki/Summon_Mephit_(Fire)) (Action + Level 1 Spell Slot)
 
-Form a new Mephit from a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface.
+Form a new Mephit from a [Fire](../core-rules/surfaces/fire-surface.md) surface.
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
 [Summon Mephit](https://bg3.wiki/wiki/Summon_Mephit_(Grease)) (Action + Level 1 Spell Slot)
 
-Form a new Mephit from a [Grease](https://bg3.wiki/wiki/Grease_(surface)) surface.
+Form a new Mephit from a [Grease](../core-rules/surfaces/grease-surface.md) surface.
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
 ## Loot
 
-- Random alchemical ingredients, rotten [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies), or [bottles](https://bg3.wiki/wiki/Bottle)
+- Random alchemical ingredients, rotten [Camp Supplies](../items/consumables/camp-supplies.md), or [bottles](https://bg3.wiki/wiki/Bottle)
 
 ## Idle banter
 

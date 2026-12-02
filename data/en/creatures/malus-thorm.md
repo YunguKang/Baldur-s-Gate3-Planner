@@ -43,7 +43,7 @@ Male
 
 ### Family
 
-[Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) (nephew)[1]<br>[Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)<br>[Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)<br>[Isobel Thorm](https://bg3.wiki/wiki/Isobel_Thorm) (grandniece)
+[Ketheric Thorm](ketheric-thorm.md) (nephew)[1]<br>[Thisobald Thorm](thisobald-thorm.md)<br>[Gerringothe Thorm](gerringothe-thorm.md)<br>[Isobel Thorm](isobel.md) (grandniece)
 
 ### Hometown
 
@@ -53,15 +53,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead) [High Elf](https://bg3.wiki/wiki/High_Elf)[2]
+[Undead](../races/undead.md) [High Elf](../races/elf.md)[2]
 
 ## Technical
 
@@ -85,7 +85,7 @@ Male
 
 `TWN_Surgeon_Treasure`
 
-**Malus** is the undead master surgeon of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), twisted follower of [Shar](https://bg3.wiki/wiki/Shar), and member of the Thorm family.
+**Malus** is the undead master surgeon of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), twisted follower of [Shar](shar.md), and member of the Thorm family.
 
 > “ The objective of the scalpel, sisters, is to soothe, for a scalpel, indeed, is an extension of Shar. „
 
@@ -93,17 +93,17 @@ Male
 
 ## Overview
 
-In life, Malus directed a shift in the House's purpose from tending to the sick and injured among the populace of Reithwin to exclusively serving the [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) of [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) army, as he believed keeping the latter healthy would help them serve Shar while the rest were better off left to her oblivion.[3][4]
+In life, Malus directed a shift in the House's purpose from tending to the sick and injured among the populace of Reithwin to exclusively serving the [Dark Justiciars](../races/dark-justiciar.md) of [Ketheric Thorm's](ketheric-thorm.md) army, as he believed keeping the latter healthy would help them serve Shar while the rest were better off left to her oblivion.[3][4]
 
-Having somehow kept his personality despite being in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), he believes graceful pain and calculated mutilation are the key to truly embracing the ideals of his dark faith. At his depraved hospital, he tirelessly works to train his [Undead](https://bg3.wiki/wiki/Undead) Nurses to hone such skill, yet their hollowed state leaves them lacking in ability beyond being dutiful assistants.
+Having somehow kept his personality despite being in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), he believes graceful pain and calculated mutilation are the key to truly embracing the ideals of his dark faith. At his depraved hospital, he tirelessly works to train his [Undead](../races/undead.md) Nurses to hone such skill, yet their hollowed state leaves them lacking in ability beyond being dutiful assistants.
 
-Interacting with Malus Thorm as well as Ketheric Thorm's other family members, grants the inspiration [Thorm Family Secrets](https://bg3.wiki/wiki/Sage#Thorm_Family_Secrets) to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+Interacting with Malus Thorm as well as Ketheric Thorm's other family members, grants the inspiration [Thorm Family Secrets](../backgrounds/sage.md) to party members with the [Sage](../backgrounds/sage.md) background.
 
 ## Involvement
 
 ### Act Two
 
-Arriving at the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and gaining entry to the surgery theatre, Malus can be found educating his undead nurses on a poor 'patient'. He possesses the [Battered Lute](https://bg3.wiki/wiki/Battered_Lute), which is required to complete the quest [Wake up Art Cullagh](https://bg3.wiki/wiki/Wake_up_Art_Cullagh). He is cordial at first, seeing the talking party member as a new student and preaching his view of absence being the way to understanding Shar. After mutilating the 'patient', he urges his nurses to do the same to the party. Rather than attacking, the encounter can be completed with a series of [ability checks](https://bg3.wiki/wiki/Ability_checks) instead:
+Arriving at the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and gaining entry to the surgery theatre, Malus can be found educating his undead nurses on a poor 'patient'. He possesses the [Battered Lute](https://bg3.wiki/wiki/Battered_Lute), which is required to complete the quest [Wake up Art Cullagh](../quests/wake-art-cullagh.md). He is cordial at first, seeing the talking party member as a new student and preaching his view of absence being the way to understanding Shar. After mutilating the 'patient', he urges his nurses to do the same to the party. Rather than attacking, the encounter can be completed with a series of [ability checks](../core-rules/abilities.md) instead:
 
 [5]
 
@@ -112,7 +112,7 @@ Arriving at the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and g
 - [ROGUE] [INVESTIGATION] *Cast your gaze over the blades of the sisters.* (DC 14)
   - Your blades are in an atrocious condition - no way you'd make a clean cut with those.
 - [RELIGION] *Recall what you know of Shar's teachings.* (DC 14) (non-Cleric)
-- [CLERIC] [RELIGION] *Recall what you know of Shar's blasphemous teachings.* (DC 14) *(non-Shar Cleric only)* (grants [Did My Homework](https://bg3.wiki/wiki/Acolyte#Did_My_Homework) to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background)
+- [CLERIC] [RELIGION] *Recall what you know of Shar's blasphemous teachings.* (DC 14) *(non-Shar Cleric only)* (grants [Did My Homework](../backgrounds/acolyte.md) to party members with the [Acolyte](../backgrounds/acolyte.md) background)
 - [SHADOWHEART] [RELIGION] The goddess has greater plans for me than to submit to your scalpels. (DC 16)
 - [PERSUASION] The sisters aren't ready. They'll make me sick instead of curing me. (DC 16)
 
@@ -140,14 +140,14 @@ If one of the above (non-Shadowheart) Religion checks was successful and the ass
 - [MONK] [PERSUASION] There is no greater joy than watching a master at work. You are their teacher - who better to volunteer? (DC 21)
 - [PERSUASION] The sisters require a willing volunteer, a master of the art. (DC 21)
 
-If the party read the book *[Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran%27s_Primer)* in the room behind Malus, two new options which result in the nurses killing Malus appear and replace all other options leading to that result:
+If the party read the book *[Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer)* in the room behind Malus, two new options which result in the nurses killing Malus appear and replace all other options leading to that result:
 
 [5]
 
 - [INTIMIDATION] I have read your treatise. Initiate the final lesson, or die by my hand. (DC 18)
 - [PERSUASION] 'Only with sacrifice is mastery gained.' For the sisters to learn, you must submit. (DC 18)
 
-If the nurses are convinced to fight each other, the inspiration [Inhumane Trials](https://bg3.wiki/wiki/Guild_Artisan#Inhumane_Trials) is granted to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background, and the mad surgeon indicates that he will tend to the party next. He can be attacked, proving much easier to defeat without the support of his nurses. Alternatively, he can be convinced to kill himself:
+If the nurses are convinced to fight each other, the inspiration [Inhumane Trials](../backgrounds/guild-artisan.md) is granted to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background, and the mad surgeon indicates that he will tend to the party next. He can be attacked, proving much easier to defeat without the support of his nurses. Alternatively, he can be convinced to kill himself:
 
 [5]
 
@@ -162,12 +162,12 @@ Awed by the party's diligence, Malus happily makes an example of himself, stabbi
 
 Successfully making him kill himself grants the following inspiration:
 
-- [An Apple a Day Keeps the Scalpel Away](https://bg3.wiki/wiki/Soldier#An_Apple_a_Day_Keeps_the_Scalpel_Away) ([Soldier](https://bg3.wiki/wiki/Soldier) background)
-- [Inhumane Trials](https://bg3.wiki/wiki/Guild_Artisan#Inhumane_Trials) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background)
-- [The Best Offence is Virtually Nonsense](https://bg3.wiki/wiki/Soldier#The_Best_Offence_is_Virtually_Nonsense) ([Soldier](https://bg3.wiki/wiki/Soldier) background)
-- [Under the Knife](https://bg3.wiki/wiki/Haunted_One#Under_the_Knife) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
+- [An Apple a Day Keeps the Scalpel Away](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background)
+- [Inhumane Trials](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
+- [The Best Offence is Virtually Nonsense](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background)
+- [Under the Knife](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
 
-If a party member is carrying the [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet), after dealing with Malus – whether he was killed in a fight or he killed himself after successful ability checks – the Monk's Manifestation comments on it: *"Hehehehe - a horrific display. There is no red deeper than a Sharran's blood."*
+If a party member is carrying the [Sentient Amulet](../disambiguation/sentient-amulet.md), after dealing with Malus – whether he was killed in a fight or he killed himself after successful ability checks – the Monk's Manifestation comments on it: *"Hehehehe - a horrific display. There is no red deeper than a Sharran's blood."*
 
 ## Combat
 
@@ -176,26 +176,26 @@ If a party member is carrying the [Sentient Amulet](https://bg3.wiki/wiki/Sentie
 ### Loot
 
 - [Battered Lute](https://bg3.wiki/wiki/Battered_Lute)
-- [Surgeon's Subjugation Amulet](https://bg3.wiki/wiki/Surgeon%27s_Subjugation_Amulet)
+- [Surgeon's Subjugation Amulet](../equipment/amulets/surgeons-subjugation-amulet.md)
 
 ## Related literature
 
-- [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies), [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) advises a Baldur's Gate surgeon of Malus's descent into madness under Shar
+- [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies), [Sister Lidwin](anna-lidwin.md) advises a Baldur's Gate surgeon of Malus's descent into madness under Shar
 
 ### Written by Malus Thorm
 
 - [Blood Bank Log](https://bg3.wiki/wiki/Blood_Bank_Log)
 - [Notice (Malus Thorm)](https://bg3.wiki/wiki/Notice_(Malus_Thorm))
 - [Reithwin Necrology](https://bg3.wiki/wiki/Reithwin_Necrology)
-- [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon%27s_Memorandum)
-- [Surgeon's Research Notes](https://bg3.wiki/wiki/Surgeon%27s_Research_Notes)
-- [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran%27s_Primer)
+- [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon's_Memorandum)
+- [Surgeon's Research Notes](https://bg3.wiki/wiki/Surgeon's_Research_Notes)
+- [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer)
 - [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register)
 
 ## Notes and references
 
 1. ↑ A [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register) written by Malus Thorm found in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) refers to Ketheric as nephew, thus it can be safely inferred that Malus is indeed his uncle.
-2. ↑ Aside from his appearance, [Reithwin Necrology](https://bg3.wiki/wiki/Reithwin_Necrology) indicates that Malus Thorm used to be an elf before the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), since it was signed by him about 500 years ago. Isobel is of high elven ancestry, so high elf might be the correct subrace.
-3. ↑ [Patients' Registry](https://bg3.wiki/wiki/Patients%27_Registry)
-4. ↑ [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies) by Sister [Anna Lidwin](https://bg3.wiki/wiki/Anna_Lidwin)
+2. ↑ Aside from his appearance, [Reithwin Necrology](https://bg3.wiki/wiki/Reithwin_Necrology) indicates that Malus Thorm used to be an elf before the [Shadow Curse](../lore/shadow-curse.md), since it was signed by him about 500 years ago. Isobel is of high elven ancestry, so high elf might be the correct subrace.
+3. ↑ [Patients' Registry](https://bg3.wiki/wiki/Patients'_Registry)
+4. ↑ [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies) by Sister [Anna Lidwin](anna-lidwin.md)
 5. ↑ 5.0 5.1 5.2 5.3 5.4 5.5 Dialogue file: [Act2/Town/TWN_Hospital_Surgeon](https://dialog.moxifer.com/dialog/Act2/Town/TWN_Hospital_Surgeon.html)

@@ -37,33 +37,33 @@ Male
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 ### Subclass
 
-[Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion)
+[Oath of Devotion](../classes/subclasses/oath-of-devotion.md)
 
 ### Background
 
-[Noble](https://bg3.wiki/wiki/Noble)
+[Noble](../backgrounds/noble.md)
 
 - Balanced
 
@@ -103,10 +103,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)Upon reaching 0 [HP](https://bg3.wiki/wiki/HP), regains 1 HP, once per [long rest](https://bg3.wiki/wiki/Long_rest).
-- [**Savage Attacks**](https://bg3.wiki/wiki/Savage_Attacks)Upon landing a melee [critical](https://bg3.wiki/wiki/Critical), rolls an extra damage die.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Endurance**](../features/passive/relentless-endurance.md)Upon reaching 0 [HP](https://bg3.wiki/wiki/HP), regains 1 HP, once per [long rest](../core-rules/resting.md).
+- [**Savage Attacks**](../features/passive/savage-attacks.md)Upon landing a melee [critical](https://bg3.wiki/wiki/Critical), rolls an extra damage die.
 
 ## Technical
 
@@ -136,7 +136,7 @@ Male
 
 `HeroHalfOrcMale`
 
-**Kerz** is a [Half-Orc](https://bg3.wiki/wiki/Half-Orc) [Paladin](https://bg3.wiki/wiki/Paladin) who swore an [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion). As a [hireling](https://bg3.wiki/wiki/Hirelings), they[1] can be recruited at camp and respecced at any time.
+**Kerz** is a [Half-Orc](../races/half-orc.md) [Paladin](../classes/paladin.md) who swore an [Oath of Devotion](../classes/subclasses/oath-of-devotion.md). As a [hireling](../core-rules/hirelings.md), they[1] can be recruited at camp and respecced at any time.
 
 ## Backstory
 

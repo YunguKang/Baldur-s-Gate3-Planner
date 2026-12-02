@@ -43,27 +43,27 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Berserker](https://bg3.wiki/wiki/Berserker)
+[Berserker](../classes/subclasses/berserker.md)
 
 - Balanced
 - Explorer
@@ -125,14 +125,14 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -190,14 +190,14 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -255,14 +255,14 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -286,7 +286,7 @@ Female
 
 `UND_Duergar_Generic`
 
-**Morgya** is a duergar barbarian at the [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Morgya** is a duergar barbarian at the [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Keep at it! Clear every bit of rock! „
 
@@ -296,41 +296,41 @@ Female
 
 ### Act One
 
-Morgya, [Grundril](https://bg3.wiki/wiki/Grundril), and [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall) are clearing the rubble wreckage at the far end of the Grymforge stronghold in the Underdark at X: -668 Y: 442. If the party convince the rothé via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to attack their captors, all three duergar turn hostile and attack. If they hit the rothé, Morgya joins the fight as a neutral participant against the animals.
+Morgya, [Grundril](https://bg3.wiki/wiki/Grundril), and [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall) are clearing the rubble wreckage at the far end of the Grymforge stronghold in the Underdark at X: -668 Y: 442. If the party convince the rothé via [Speak with Animals](../spells/level-1/speak-with-animals.md) to attack their captors, all three duergar turn hostile and attack. If they hit the rothé, Morgya joins the fight as a neutral participant against the animals.
 
-Despite being labeled a "Novice of the Absolute", Morgya is a member of [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Should the party conspire with [Brithvar](https://bg3.wiki/wiki/Brithvar) against [Nere](https://bg3.wiki/wiki/Nere), she allies with them despite being too far from the battle to participate.
+Despite being labeled a "Novice of the Absolute", Morgya is a member of [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Should the party conspire with [Brithvar](brithvar.md) against [Nere](nere.md), she allies with them despite being too far from the battle to participate.
 
 ## Combat
 
 ### Attacks and actions
 
-[Frenzy](https://bg3.wiki/wiki/Frenzy) (Bonus Action + Rage Charge)
+[Frenzy](../features/actions/frenzy.md) (Bonus Action + Rage Charge)
 
-Your [Rage](https://bg3.wiki/wiki/Rage_(condition)) turns into a frenzy! You gain [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) and [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
 
-Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
@@ -341,8 +341,8 @@ The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property i
 
 ### Loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin) (if unused)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Javelin](../equipment/weapons/javelin.md) (if unused)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Related quests
 

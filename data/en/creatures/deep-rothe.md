@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Hometown
 
-[Underdark](https://bg3.wiki/wiki/Underdark)
+[Underdark](../locations/underdark.md)
 
 ### Occupation
 
@@ -47,7 +47,7 @@ Working animal
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Working animal
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Working animal
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,7 +189,7 @@ Working animal
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -219,7 +219,7 @@ Working animal
 
 `Deep_Rothe_WildShape`
 
-**Deep Rothé** are animals in the [Underdark](https://bg3.wiki/wiki/Underdark) in [Act One](https://bg3.wiki/wiki/Act_One) of the game. Druids can also wild shape into them using [Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9).
+**Deep Rothé** are animals in the [Underdark](../locations/underdark.md) in [Act One](../quests/acts/act-one.md) of the game. Druids can also wild shape into them using [Wild Shape: Deep Rothé](../features/actions/wild-shape-deep-rothe.md).
 
 ## About
 
@@ -227,19 +227,19 @@ Deep Rothé[1] are common beasts in Faerûn, mostly used as a beef breed and bea
 
 ## Involvement
 
-The [Underdark](https://bg3.wiki/wiki/Underdark) is the only place in the game where the party meets these huge and stately animals. They are sentient and can be spoken to via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), which may offer a way to resolve quests the party is currently involved in or provide certain details about present and future plot affairs.
+The [Underdark](../locations/underdark.md) is the only place in the game where the party meets these huge and stately animals. They are sentient and can be spoken to via [Speak with Animals](../spells/level-1/speak-with-animals.md), which may offer a way to resolve quests the party is currently involved in or provide certain details about present and future plot affairs.
 
 There are six Deep Rothé, which the party can meet and speak with throughout the game:
 
-- In the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) - [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony)) at X: 54 Y: -89
-- In [Grymforge](https://bg3.wiki/wiki/Grymforge) - Deep Rothé, [Deep Rothé Calf](https://bg3.wiki/wiki/Deep_Roth%C3%A9_Calf) and [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9) at X: -657 Y: 402
+- In the [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) - [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony)) at X: 54 Y: -89
+- In [Grymforge](../locations/grymforge.md) - Deep Rothé, [Deep Rothé Calf](https://bg3.wiki/wiki/Deep_Roth%C3%A9_Calf) and [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9) at X: -657 Y: 402
 - In Grymforge - another pair of Deep Rothé clearing the debris at X: -670 Y: 441
 
 ## Combat
 
 ### Attacks and actions
 
-[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9)) (Bonus Action)
+[Dancing Lights](../features/actions/dancing-lights-deep-rothe.md) (Bonus Action)
 
 Illuminate a 9 m (30 ft) radius.
 
@@ -257,7 +257,7 @@ Charge forward, attacking all enemies in the way and pushing them back 3 m (10 f
 
 Impale a target
 
-Deals an additional 11 [Force](https://bg3.wiki/wiki/Force) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+Deals an additional 11 [Force](../core-rules/damage-types/force.md) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
@@ -270,7 +270,7 @@ Deals an additional 11 [Force](https://bg3.wiki/wiki/Force) damage to targets wi
 
 ## Related quests
 
-- [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+- [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 - [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)
 
 ## Notes and references

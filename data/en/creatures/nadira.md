@@ -38,7 +38,7 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Hometown
 
@@ -48,19 +48,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -118,13 +118,13 @@ Female
 
 ## Conditions
 
-- [**Fearful**](https://bg3.wiki/wiki/Fearful)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect at the end of their turn.
+- [**Fearful**](../conditions/fearful.md)[Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect at the end of their turn.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,13 +178,13 @@ Female
 
 ## Conditions
 
-- [**Fearful**](https://bg3.wiki/wiki/Fearful)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect at the end of their turn.
+- [**Fearful**](../conditions/fearful.md)[Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect at the end of their turn.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -238,13 +238,13 @@ Female
 
 ## Conditions
 
-- [**Fearful**](https://bg3.wiki/wiki/Fearful)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect at the end of their turn.
+- [**Fearful**](../conditions/fearful.md)[Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and must run from the source of its fear and cannot take additional actions. Makes a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect at the end of their turn.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -268,25 +268,25 @@ Female
 
 `DEN_Stargazer`
 
-**Nadira** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Nadira** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I talked an erinyes out of her favourite soul coin without blinking. And you're not half as scary as she was. „
 
-— Nadira on acquiring her [Soul Coin](https://bg3.wiki/wiki/Soul_Coin)
+— Nadira on acquiring her [Soul Coin](../items/other/soul-coin.md)
 
 ## Overview
 
-Nadira escaped Elturel in possession of a [Soul Coin](https://bg3.wiki/wiki/Soul_Coin). She first appears during a cutscene at the end of the [Prologue](https://bg3.wiki/wiki/Prologue), peering through a telescope as the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) crashes onto the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach).
+Nadira escaped Elturel in possession of a [Soul Coin](../items/other/soul-coin.md). She first appears during a cutscene at the end of the [Prologue](../quests/escape-the-nautiloid.md), peering through a telescope as the [Nautiloid](../locations/nautiloid.md) crashes onto the [Ravaged Beach](../locations/ravaged-beach.md).
 
-Nadira credits her mother for her ability to see through [Fiends](https://bg3.wiki/wiki/Fiend) and their servants.[1]. When Nadira was sixteen, she ran away from home, presumably because of her difficult relationship with her mother.[2]. It is unknown whether their strained relationship was due to her mother being a [warlock](https://bg3.wiki/wiki/Warlock).
+Nadira credits her mother for her ability to see through [Fiends](../races/fiend.md) and their servants.[1]. When Nadira was sixteen, she ran away from home, presumably because of her difficult relationship with her mother.[2]. It is unknown whether their strained relationship was due to her mother being a [warlock](../classes/warlock.md).
 
 ## Involvement
 
 ### Act One
 
-Nadira is on top of a hill east of the entrance to the Emerald Grove, where a [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin) is stalking her. Nadira's survival is [time sensitive](https://bg3.wiki/wiki/Time-sensitive_activities). If the party approaches her without intervening or resolves [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) without approaching her first, the Bugbear Assassin kills her, and her corpse can be looted for the Soul Coin.
+Nadira is on top of a hill east of the entrance to the Emerald Grove, where a [Bugbear Assassin](bugbear-assassin.md) is stalking her. Nadira's survival is [time sensitive](../unsorted/time-sensitive-activities.md). If the party approaches her without intervening or resolves [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) without approaching her first, the Bugbear Assassin kills her, and her corpse can be looted for the Soul Coin.
 
-If the party intervene and kill the Bugbear Assassin quickly enough, they can speak with Nadira. Although the party saved her life, she accuses them of being hires from [Avernus](https://bg3.wiki/wiki/Avernus), sent to retrieve her [Soul Coin](https://bg3.wiki/wiki/Soul_Coin). The interacting party member can then try to convince her to hand it over.
+If the party intervene and kill the Bugbear Assassin quickly enough, they can speak with Nadira. Although the party saved her life, she accuses them of being hires from [Avernus](https://bg3.wiki/wiki/Avernus), sent to retrieve her [Soul Coin](../items/other/soul-coin.md). The interacting party member can then try to convince her to hand it over.
 
 [3]
 
@@ -298,7 +298,7 @@ If the party intervene and kill the Bugbear Assassin quickly enough, they can sp
 - [DECEPTION] You got me. Hand the coin over and I'll be on my way. (DC 5)
 - [PALADIN] The path I follow is far more noble - if you possess a devil's artefact, you should leave it in my charge.
 
-If the interacting party member fails the [Deception](https://bg3.wiki/wiki/Deception) check, she realises that they are lying. This results in one last ability check to obtain the coin peacefully:
+If the interacting party member fails the [Deception](../core-rules/skills/deception.md) check, she realises that they are lying. This results in one last ability check to obtain the coin peacefully:
 
 [3]
 
@@ -306,14 +306,14 @@ If the interacting party member fails the [Deception](https://bg3.wiki/wiki/Dece
 - [BERSERKER] [INTIMIDATION] **COIN. OR. DEATH.** (DC 5)
 - [BARBARIAN] [INTIMIDATION] Bad liar, but good killer. The coin - **now.** (DC 5)
 
-If [Karlach](https://bg3.wiki/wiki/Karlach) speaks with Nadira, these two dialogue options cause Nadira to immediately part with the Soul Coin out of pity:
+If [Karlach](karlach.md) speaks with Nadira, these two dialogue options cause Nadira to immediately part with the Soul Coin out of pity:
 
 [3]
 
 - I'm Karlach. If you've spent any time in Avernus, you might've heard of me.
 - I ran away from Zariel's service the first chance I got. I'm making a new life now.
 
-Peering through Nadira's telescope shows a glimpse of a [red dragon](https://bg3.wiki/wiki/Red_Dragon), possibly [Qudenos](https://bg3.wiki/wiki/Qudenos), circling near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). The telescope can be rotated left or right, bringing into focus the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) or [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), respectively.
+Peering through Nadira's telescope shows a glimpse of a [red dragon](red-dragon.md), possibly [Qudenos](https://bg3.wiki/wiki/Qudenos), circling near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). The telescope can be rotated left or right, bringing into focus the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) or [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), respectively.
 
 ## Companion approval
 
@@ -329,7 +329,7 @@ Throws a sharp stone at a foe.
 
 - Range: 9 m (30 ft)
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -337,15 +337,15 @@ Hit a target with your bare fists.
 
 ### Loot
 
-- [Soul Coin](https://bg3.wiki/wiki/Soul_Coin)
+- [Soul Coin](../items/other/soul-coin.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
 - [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
 
 ## Notes and references
 
-1. ↑ Dialogue with [Wyll](https://bg3.wiki/wiki/Wyll): *"My mother's a warlock. Taught me when a fiend's tongue is twisting."*
+1. ↑ Dialogue with [Wyll](wyll.md): *"My mother's a warlock. Taught me when a fiend's tongue is twisting."*
 2. ↑ Dialogue with Wyll: *"Your mother and I have a lot in common."* Nadira: *"Gods, I hope not. I left home at sixteen for a reason."*
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act1/DEN/DEN_Stargazing](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Stargazing.html)

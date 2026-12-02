@@ -46,7 +46,7 @@ Female
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ### Occupation
 
@@ -56,27 +56,27 @@ Healer
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Dwarf#Gold_Dwarves)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 ### Subclass
 
-[Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+[Circle of the Moon](../classes/subclasses/circle-of-the-moon.md)
 
 - Balanced
 - Explorer
@@ -138,9 +138,9 @@ Healer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -198,9 +198,9 @@ Healer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -258,9 +258,9 @@ Healer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -284,7 +284,7 @@ Healer
 
 `DEN_Apprentice`
 
-**Nettie** is a [dwarven](https://bg3.wiki/wiki/Dwarven) druid in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). Nettie is a student under [First Druid Halsin](https://bg3.wiki/wiki/Halsin). In his absence, she is the primary healer in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Nettie** is a [dwarven](https://bg3.wiki/wiki/Dwarven) druid in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](../quests/acts/act-one.md). Nettie is a student under [First Druid Halsin](halsin.md). In his absence, she is the primary healer in the [Emerald Grove](../locations/emerald-grove.md).
 
 > “ You seem healthy enough. A bit tired 'round the eyes, maybe. „
 
@@ -294,19 +294,19 @@ Healer
 
 ### Act One
 
-During [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) Nettie is in the [Druids' Chambers](https://bg3.wiki/wiki/Druids%27_Chambers) tending to a [Wounded Bird](https://bg3.wiki/wiki/Wounded_Bird), who became injured in her search for [Halsin](https://bg3.wiki/wiki/Halsin).
+During [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) Nettie is in the [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) tending to a [Wounded Bird](https://bg3.wiki/wiki/Wounded_Bird), who became injured in her search for [Halsin](halsin.md).
 
-If a party member heals the bird through using a spell like [Healing Word](https://bg3.wiki/wiki/Healing_Word), Nettie comments on this, being impressed by the party member's healing skills.
+If a party member heals the bird through using a spell like [Healing Word](../spells/level-1/healing-word.md), Nettie comments on this, being impressed by the party member's healing skills.
 
-If the interacting party member asks her to heal them of their tadpoles, Nettie guides them into the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library). If they are honest with Nettie, she admits she does not know how to remove their tadpoles but that she and Halsin were investigating [illithids](https://bg3.wiki/wiki/Illithid). She asks the party to rescue Halsin because he may be the only person who knows of a cure. She offers the party member [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin), to be consumed if they begin to transform into [mind flayers](https://bg3.wiki/wiki/Mind_flayers); if this the toxin is pickpocketed from her, she instead makes the interacting party member swear to end things themselves if they transform. If the party member does not promise to end themselves, Nettie becomes hostile and attacks.
+If the interacting party member asks her to heal them of their tadpoles, Nettie guides them into the [Enclave Library](../locations/inner-sanctum.md). If they are honest with Nettie, she admits she does not know how to remove their tadpoles but that she and Halsin were investigating [illithids](../races/mind-flayer.md). She asks the party to rescue Halsin because he may be the only person who knows of a cure. She offers the party member [Wyvern Toxin](../items/consumables/wyvern-toxin.md), to be consumed if they begin to transform into [mind flayers](https://bg3.wiki/wiki/Mind_flayers); if this the toxin is pickpocketed from her, she instead makes the interacting party member swear to end things themselves if they transform. If the party member does not promise to end themselves, Nettie becomes hostile and attacks.
 
 If the player character avoids Nettie's questions, she attempts to poison them using a thorn branch. They can attempt to talk her down, diverting the conversation back to the request to rescue Halsin and Nettie giving the party Wyvern Toxin.
 
-After completing [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) and returning Halsin safely, the party can talk to her and ask for an additional reward. She gives a [Pouch](https://bg3.wiki/wiki/Pouch) containing a [Mugwort](https://bg3.wiki/wiki/Mugwort) and [Red Apple](https://bg3.wiki/wiki/Red_Apple).
+After completing [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) and returning Halsin safely, the party can talk to her and ask for an additional reward. She gives a [Pouch](https://bg3.wiki/wiki/Pouch) containing a [Mugwort](../items/other/mugwort.md) and [Red Apple](https://bg3.wiki/wiki/Red_Apple).
 
 ## Companion approval
 
-- Swear to take the wyvern toxin after asking her for a cure. [clerics](https://bg3.wiki/wiki/Cleric) of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) have a unique dialogue option for this decision; notably, Shadowheart still approves.
+- Swear to take the wyvern toxin after asking her for a cure. [clerics](../classes/cleric.md) of [Selûne](selune.md) have a unique dialogue option for this decision; notably, Shadowheart still approves.
 
 [1]
 
@@ -319,72 +319,72 @@ After completing [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Dru
 
 ### Attacks and actions
 
-[Barkskin](https://bg3.wiki/wiki/Barkskin) (Action + Level 2 Spell Slot)
+[Barkskin](../spells/level-2/barkskin.md) (Action + Level 2 Spell Slot)
 
-Touch a willing creature to toughen its skin and increase its [Armour Class](https://bg3.wiki/wiki/Armour_Class) up to 16.
+Touch a willing creature to toughen its skin and increase its [Armour Class](../core-rules/armour-class.md) up to 16.
 
 - Melee: 1.5 m (5 ft)
 
-[Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere) (Action + Level 2 Spell Slot)
+[Flaming Sphere](../spells/level-2/flaming-sphere.md) (Action + Level 2 Spell Slot)
 
-Summon a [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere_(creature)) that deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage to nearby enemies and objects. It also sheds bright light in a 6 m (20 ft) radius, and dim light for an additional 6 m (20 ft). You can move the sphere.
+Summon a [Flaming Sphere](flaming-sphere-creature.md) that deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage to nearby enemies and objects. It also sheds bright light in a 6 m (20 ft) radius, and dim light for an additional 6 m (20 ft). You can move the sphere.
 
 You can remain hidden while casting this spell.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action + Level 1 Spell Slot)
+[Healing Word](../spells/level-1/healing-word.md) (Bonus Action + Level 1 Spell Slot)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Heat Metal](https://bg3.wiki/wiki/Heat_Metal) (Action + Level 2 Spell Slot)
+[Heat Metal](../spells/level-2/heat-metal.md) (Action + Level 2 Spell Slot)
 
-Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](https://bg3.wiki/wiki/Fire) and force the creature to let go or receive Disadvantage.
+If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](../core-rules/damage-types/fire.md) and force the creature to let go or receive Disadvantage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 [Wild Shape: Boar](https://bg3.wiki/wiki/Wild_Shape:_Boar) (Bonus Action + Wild Shape Charge)
 
-Take the shape of a **Boar**. It has 11 [hit points](https://bg3.wiki/wiki/Hit_points).
+Take the shape of a **Boar**. It has 11 [hit points](../core-rules/hit-points.md).
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.
 
 ### Loot
 
 - [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus)
-- [Key of the Ancients](https://bg3.wiki/wiki/Key_of_the_Ancients)
-- [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin)
+- [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md)
+- [Wyvern Toxin](../items/consumables/wyvern-toxin.md)
 
 ## Related literature
 
@@ -397,11 +397,11 @@ When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), 
 
 ## Speak with Dead
 
-Nettie's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Nettie's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
-- How do I get out of this room? *(If Nettie locked the party in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) at the time.)*
+- How do I get out of this room? *(If Nettie locked the party in the [Enclave Library](../locations/inner-sanctum.md) at the time.)*
   -
     - **Nettie**: My circlet...
 - Who are you? *(If you skipped Nettie's introduction scene)*
@@ -417,7 +417,7 @@ Nettie's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
     - **Nettie**: Beneath... locked by runes...
     - And how do I get past these locks?
       -
-        - **Nettie**: [Wolf Rune](https://bg3.wiki/wiki/Rune_of_the_Wolf)... [Rath](https://bg3.wiki/wiki/Rath)...
+        - **Nettie**: [Wolf Rune](https://bg3.wiki/wiki/Rune_of_the_Wolf)... [Rath](rath.md)...
 
 ### If Halsin is alive
 
@@ -441,7 +441,7 @@ Nettie's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
   -
     - **Nettie**: Master Halsin... studied parasites... hunted the source...
     -
-      - **Nettie**: Absolute... [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)...
+      - **Nettie**: Absolute... [Moonrise Towers](../locations/moonrise-towers.md)...
 
 - How can I get rid of the mind flayer parasite?
   -

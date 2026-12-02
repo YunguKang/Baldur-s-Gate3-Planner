@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Ooze](https://bg3.wiki/wiki/Ooze)
+[Ooze](ooze.md)
 
 ### Race
 
-[Ooze](https://bg3.wiki/wiki/Ooze)
+[Ooze](ooze.md)
 
 - Balanced
 - Explorer
@@ -86,9 +86,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -134,9 +134,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -182,10 +182,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -205,11 +205,11 @@ wiki_categories:
 
 `Monster_OchreJelly`
 
-**Ochre Jelly** is a type of [Ooze](https://bg3.wiki/wiki/Ooze) creature and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *Baldur's Gate 3*.
+**Ochre Jelly** is a type of [Ooze](ooze.md) creature and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in *Baldur's Gate 3*.
 
 ## Involvement
 
-Ochre Jellies can be found at the [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+Ochre Jellies can be found at the [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 ## Combat
 
@@ -217,7 +217,7 @@ Ochre Jellies can be found at the [Grymforge](https://bg3.wiki/wiki/Grymforge) d
 
 [Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(acid)) (Action)
 
-Spit out an acidic substance and create an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface on impact.
+Spit out an acidic substance and create an [Acid](../core-rules/surfaces/acid-surface.md) surface on impact.
 
 - Range: 12 m (40 ft)
 
@@ -229,10 +229,10 @@ Lash out with a slimy grey tentacle.
 
 ### Unique traits
 
-- Leaves a patch of [Acid](https://bg3.wiki/wiki/Acid_(surface)) wherever they move.
-- Remains act like a [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface if stood on.
+- Leaves a patch of [Acid](../core-rules/surfaces/acid-surface.md) wherever they move.
+- Remains act like a [Acid](../core-rules/surfaces/acid-surface.md) surface if stood on.
 
 ### Loot
 
 - Random mix of common weapons, tools, armour and treasure items.
-- [Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime)
+- [Ochre Jelly Slime](../items/other/ochre-jelly-slime.md)

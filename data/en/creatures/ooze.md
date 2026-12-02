@@ -13,7 +13,7 @@ wiki_categories:
 
 # Ooze
 
-**Oozes** are a type of amorphous [creature](https://bg3.wiki/wiki/List_of_creature_types) found within Baldur's Gate 3. They are blobs of an unknown liquid or jelly, often with minimal intelligence but can occasionally trap and devour hapless adventurers.
+**Oozes** are a type of amorphous [creature](../lists/list-of-creature-types.md) found within Baldur's Gate 3. They are blobs of an unknown liquid or jelly, often with minimal intelligence but can occasionally trap and devour hapless adventurers.
 
 > “ These gelatinous creatures usually dwell in caves and dungeons, feeding on refuse, carrion, and ill-fated adventurers. „
 
@@ -27,19 +27,19 @@ Oozes are typically amorphous blobs, or cubes, with very minimal intelligence. T
 
 #### Oozes in Baldur's Gate 3
 
-- [Fetid Ooze](https://bg3.wiki/wiki/Fetid_Ooze)
-- [Greaseball](https://bg3.wiki/wiki/Greaseball)
-- [Ochre Jelly](https://bg3.wiki/wiki/Ochre_Jelly)
+- [Fetid Ooze](fetid-ooze.md)
+- [Greaseball](greaseball.md)
+- [Ochre Jelly](ochre-jelly.md)
 - [Zlorb](https://bg3.wiki/wiki/Strange_Ox)[1]
 
 ## Related spells and abilities
 
-- [Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(passive_feature)) – Cannot be used on constructs, elementals, oozes, or plants
+- [Accursed Spectre](../features/passive/accursed-spectre-passive-feature.md) – Cannot be used on constructs, elementals, oozes, or plants
 - [Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) – Does not grant advantage against constructs, elementals, oozes, or plants
-- [Bursting Sinew](https://bg3.wiki/wiki/Bursting_Sinew) – Cannot be used on constructs, elementals, oozes, or plants
+- [Bursting Sinew](../spells/level-0/bursting-sinew.md) – Cannot be used on constructs, elementals, oozes, or plants
 - [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) – Constructs, elementals, oozes, plants, and undead aren't affected.
 - [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) – Cannot be used on constructs, elementals, oozes, plants, and undead
 
 ## Notes
 
-1. ↑ Although Zlorb's phasm race – which is a type of [aberration](https://bg3.wiki/wiki/Aberration) – exists in the game files, it instead has the ooze race and type in-game.
+1. ↑ Although Zlorb's phasm race – which is a type of [aberration](../races/aberration.md) – exists in the game files, it instead has the ooze race and type in-game.

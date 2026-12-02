@@ -51,7 +51,7 @@ Female
 
 ### Family
 
-[Hope](https://bg3.wiki/wiki/Hope) (sister)
+[Hope](hope.md) (sister)
 
 ### Occupation
 
@@ -61,23 +61,23 @@ Raphael's Familiar
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 - Balanced
 - Tactician
@@ -134,9 +134,9 @@ Raphael's Familiar
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,9 +190,9 @@ Raphael's Familiar
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -216,7 +216,7 @@ Raphael's Familiar
 
 `GLO_Warlock_Korilla`
 
-**Korrilla Hearthflame** is a [gold dwarven](https://bg3.wiki/wiki/Gold_Dwarf) agent of [Raphael's](https://bg3.wiki/wiki/Raphael). She can be encountered briefly in [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two). She later moves to [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) and potentially in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Korrilla Hearthflame** is a [gold dwarven](../races/dwarf.md) agent of [Raphael's](https://bg3.wiki/wiki/Raphael). She can be encountered briefly in [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). She later moves to [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), the [House of Hope](../locations/house-of-hope.md) and potentially in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) during [Act Three](../quests/acts/act-three.md).
 
 > “ Tr-tread carefully. You are still necessary. „
 
@@ -224,27 +224,27 @@ Raphael's Familiar
 
 ## Involvement
 
-Korrilla's behavior during [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two) is not typical of most characters in Baldur's Gate 3, due to her nature as an agent of [Raphael](https://bg3.wiki/wiki/Raphael). If she spots a party member getting too close to her, she disappears, with the player character making a remark about a 'bizarre' smell of sulphur. If a party member gets close enough without being detected, they can [pickpocket](https://bg3.wiki/wiki/Stealing#Picking_Pockets) her for some common items and a small amount of gold, or trigger two lines of dialogue before she disappears. *"You and I will have time aplenty to speak - but not tonight. This night is one of celebration - enjoy it while you can."*
+Korrilla's behavior during [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md) is not typical of most characters in Baldur's Gate 3, due to her nature as an agent of [Raphael](https://bg3.wiki/wiki/Raphael). If she spots a party member getting too close to her, she disappears, with the player character making a remark about a 'bizarre' smell of sulphur. If a party member gets close enough without being detected, they can [pickpocket](../core-rules/stealing.md) her for some common items and a small amount of gold, or trigger two lines of dialogue before she disappears. *"You and I will have time aplenty to speak - but not tonight. This night is one of celebration - enjoy it while you can."*
 
 ### Act One
 
-If [Gut](https://bg3.wiki/wiki/Gut) captures the party, Korrilla appears and kills the Goblin Priestess and her ogre guard [Polma](https://bg3.wiki/wiki/Polma). She then frees the party and reveals that Raphael sent her. Korrilla then tells the party to watch their back, as Raphael will not always be around to save them.
+If [Gut](gut.md) captures the party, Korrilla appears and kills the Goblin Priestess and her ogre guard [Polma](https://bg3.wiki/wiki/Polma). She then frees the party and reveals that Raphael sent her. Korrilla then tells the party to watch their back, as Raphael will not always be around to save them.
 
-Regardless of potential interactions with Korrilla before, she can briefly be found at the [Campsite](https://bg3.wiki/wiki/Campsite), during the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at camp after completing [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). Shortly after the celebration starts, Korrilla teleports to the shoreline of the camp, to a spot between where Wyll and any hirelings hang out during the party. If the player character stands too close to her teleport location, she immediately disappears and sneaks towards the spot where [Gale](https://bg3.wiki/wiki/Gale) is camped; a party member can briefly interact with her, before she disappears again.
+Regardless of potential interactions with Korrilla before, she can briefly be found at the [Campsite](../locations/campsite.md), during the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at camp after completing [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). Shortly after the celebration starts, Korrilla teleports to the shoreline of the camp, to a spot between where Wyll and any hirelings hang out during the party. If the player character stands too close to her teleport location, she immediately disappears and sneaks towards the spot where [Gale](https://bg3.wiki/wiki/Gale) is camped; a party member can briefly interact with her, before she disappears again.
 
 ### Act Two
 
-Korrilla can briefly be seen spying on the party at the gates of the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild). She teleports away quickly when the party gets too near. It is possible to trigger a brief dialogue if at least one party member is fast enough. She teleports away if the party attempts to attack, preventing all damage.
+Korrilla can briefly be seen spying on the party at the gates of the [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild). She teleports away quickly when the party gets too near. It is possible to trigger a brief dialogue if at least one party member is fast enough. She teleports away if the party attempts to attack, preventing all damage.
 
 ### Act Three
 
-She can be spotted and briefly spoken with in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days), between the tents near [Lucretious](https://bg3.wiki/wiki/Lucretious) and [Popper](https://bg3.wiki/wiki/Popper). Later on, the party can finally encounter her on the ground floor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), her only relatively permanent location. After explaining her role under Raphael, she informs the party that Raphael is expecting them upstairs.
+She can be spotted and briefly spoken with in the [Circus of the Last Days](../locations/circus-of-the-last-days.md), between the tents near [Lucretious](https://bg3.wiki/wiki/Lucretious) and [Popper](https://bg3.wiki/wiki/Popper). Later on, the party can finally encounter her on the ground floor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), her only relatively permanent location. After explaining her role under Raphael, she informs the party that Raphael is expecting them upstairs.
 
 If the contract is signed and she is not spoken with again in Sharess' Caress, Korilla shows up in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) and inquires about the meeting with Raphael.
 
-If the party enters the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), she can be found next to the [Archivist](https://bg3.wiki/wiki/Archivist) in the Archive. Korrilla provides some background information on her sister, [Hope](https://bg3.wiki/wiki/Hope), explaining that Raphael once offered both of them to serve him, but Korilla only continues to do so because Hope remains imprisoned and tortured for refusing. After the conversation, Korrilla teleports away.
+If the party enters the [House of Hope](../locations/house-of-hope.md), she can be found next to the [Archivist](https://bg3.wiki/wiki/Archivist) in the Archive. Korrilla provides some background information on her sister, [Hope](hope.md), explaining that Raphael once offered both of them to serve him, but Korilla only continues to do so because Hope remains imprisoned and tortured for refusing. After the conversation, Korrilla teleports away.
 
-If the party steals the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) and attempts to leave the House of Hope, then Korrilla appears alongside Raphael and [Yurgir](https://bg3.wiki/wiki/Yurgir) to stop them. She can be asked to betray Raphael but refuses and has no dialogue check to be convinced otherwise.
+If the party steals the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) and attempts to leave the House of Hope, then Korrilla appears alongside Raphael and [Yurgir](https://bg3.wiki/wiki/Yurgir) to stop them. She can be asked to betray Raphael but refuses and has no dialogue check to be convinced otherwise.
 
 Her low level and hit points make it easy to kill her, prompting Hope to mourn her sister when the fight is over. Recruiting Yurgir makes this more likely, as he cannot be controlled and is likely to involve and / or target her with sweeping area attacks. It is possible to minimize her risk of death by knocking her out with [Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) or other means of crowd control. In this case, Hope will be happy if Korrilla survives.
 
@@ -252,48 +252,48 @@ Her low level and hit points make it easy to kill her, prompting Hope to mourn h
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action + Level 2 Spell Slot)
+[Scorching Ray](../spells/level-2/scorching-ray.md) (Action + Level 2 Spell Slot)
 
-Hurl **3** rays of fire. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl **3** rays of fire. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) (Action + Level 1 Spell Slot)
+[Witch Bolt](../spells/level-1/witch-bolt.md) (Action + Level 1 Spell Slot)
 
-Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) damage each turn by activating it.
+Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](../core-rules/damage-types/lightning.md) damage each turn by activating it.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
 - [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Idle banter
 
-At the [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) while standing at the bar near [Hoots Hooligan](https://bg3.wiki/wiki/Hoots_Hooligan).
+At the [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) while standing at the bar near [Hoots Hooligan](https://bg3.wiki/wiki/Hoots_Hooligan).
 
 [1]
 
@@ -309,7 +309,7 @@ At the [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) while standing
 -
   - **Korrilla**: Hoots, please, just make the drinks. I'm not telling you about [Raphael's](https://bg3.wiki/wiki/Raphael) sex life.
 -
-  - **Hoots Hooligan**: Someone with all the power of the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells)... He must have brought so many to their knees...
+  - **Hoots Hooligan**: Someone with all the power of the [Nine Hells](../locations/nine-hells.md)... He must have brought so many to their knees...
 -
   - **Korrilla**: I promise, you do *not* want to know.
 
@@ -330,7 +330,7 @@ At the [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) while standing
 
 ## Related Literature
 
-- [Helsik's Diary](https://bg3.wiki/wiki/Helsik%27s_Diary)
+- [Helsik's Diary](https://bg3.wiki/wiki/Helsik's_Diary)
 - [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
 - [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
 - [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)

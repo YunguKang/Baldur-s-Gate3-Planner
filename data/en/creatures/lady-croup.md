@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -122,14 +122,14 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -187,14 +187,14 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -252,14 +252,14 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -283,7 +283,7 @@ Female
 
 `None`
 
-**Lady Croup** is a member of the Ladies Court, one of [Nine-Fingers'](https://bg3.wiki/wiki/Nine-Fingers_Keene) elite bodyguards and part of the [Guild](https://bg3.wiki/wiki/The_Guild).[1]
+**Lady Croup** is a member of the Ladies Court, one of [Nine-Fingers'](nine-fingers-keene.md) elite bodyguards and part of the [Guild](../lore/the-guild.md).[1]
 
 > “ A charm, of course. And then you'll do it yourself. „
 
@@ -293,63 +293,63 @@ Female
 
 ### Act Three
 
-Croup is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Croup is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](../quests/acts/act-three.md).
 
-Lady Croup can be summoned as an ally through [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Guildmaster Keene's Fixers](https://bg3.wiki/wiki/Guildmaster_Keene%27s_Fixers), if the party completes [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and sides with the Guild.
+Lady Croup can be summoned as an ally through [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Guildmaster Keene's Fixers](https://bg3.wiki/wiki/Guildmaster_Keene's_Fixers), if the party completes [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and sides with the Guild.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) (Action + Level 1 Spell Slot)
+[Faerie Fire](../spells/level-1/faerie-fire.md) (Action + Level 1 Spell Slot)
 
-All targets within the light turn visible, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them have [Advantage](https://bg3.wiki/wiki/Advantage).
+All targets within the light turn visible, and [Attack Rolls](../core-rules/attacks.md) against them have [Advantage](../core-rules/advantage.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 ## Notes and references
 
-1. ↑ Nine-Fingers' bodyguards all have the [Thief](https://bg3.wiki/wiki/Thief) Rogue passive feature [Fast Hands](https://bg3.wiki/wiki/Fast_Hands), even if they are not rogues.
+1. ↑ Nine-Fingers' bodyguards all have the [Thief](../classes/subclasses/thief.md) Rogue passive feature [Fast Hands](../features/passive/fast-hands.md), even if they are not rogues.
 2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)

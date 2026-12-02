@@ -43,15 +43,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -59,11 +59,11 @@ Male
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -125,11 +125,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -187,11 +187,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -249,11 +249,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -277,7 +277,7 @@ Male
 
 `BG_Guard`
 
-**Manip Falcäo** is a [human](https://bg3.wiki/wiki/Human)[1] [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Manip Falcäo** is a [human](../races/human.md)[1] [fighter](../classes/fighter.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Hey you. I've got a pest problem - and you look like the solution. „
 
@@ -289,7 +289,7 @@ Male
 
 Manip **Falcäo** is stationed at the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) at X: 23 Y: 64. If a party member gains access to Wyrm’s Crossing (regardless of whether the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) helped them or not), Falcäo calls them to come closer, promising a generous payment for some work.
 
-If spoken to, Falcäo offers the party a deal to kill the Ironhand gnomes and bring him [Wulbren's Head](https://bg3.wiki/wiki/Wulbren%27s_Head)[2], whose crusade against the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) has made them a thorn in the side of the Fist. The party can agree or refuse to hunt down [Wulbren](https://bg3.wiki/wiki/Wulbren_Bongle), the gnomes' leader; their decision does not have any impact on how Falcäo and other Fists treat them.
+If spoken to, Falcäo offers the party a deal to kill the Ironhand gnomes and bring him [Wulbren's Head](https://bg3.wiki/wiki/Wulbren's_Head)[2], whose crusade against the [Steel Watch](../races/steel-watcher.md) has made them a thorn in the side of the Fist. The party can agree or refuse to hunt down [Wulbren](wulbren-bongle.md), the gnomes' leader; their decision does not have any impact on how Falcäo and other Fists treat them.
 
 Upon completing the quest, Falcäo rewards the party with 800 gold and advises them to keep their noses clean, lest they suffer the same fate as the gnomes.
 
@@ -299,22 +299,22 @@ Upon completing the quest, Falcäo rewards the party with 800 gold and advises t
   - Providing Falcäo with Wulbren's head gives +1 +1 +1 -1 -1 -1 -1 -1 -3 -3
 - Refusing to hunt down Wulbren grants +1 +1 +1 +1 +1 +1 +1 +1
 
-Delivering Wulbren's head to Falcäo invokes one or both of the following [Inspirational Events](https://bg3.wiki/wiki/Inspiration):
+Delivering Wulbren's head to Falcäo invokes one or both of the following [Inspirational Events](../core-rules/inspiration.md):
 
-- [Buyable Loyalty](https://bg3.wiki/wiki/Criminal#Buyable_Loyalty) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Removing Chaotic Actors](https://bg3.wiki/wiki/Soldier#Removing_Chaotic_Actors) ([Soldier](https://bg3.wiki/wiki/Soldier) background)
+- [Buyable Loyalty](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Removing Chaotic Actors](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background)
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
@@ -323,9 +323,9 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Helmet](https://bg3.wiki/wiki/Helmet)[3]
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Helmet](../equipment/headwear/helmet.md)[3]
 - [Key (Falcäo)](https://bg3.wiki/wiki/Key_(Falc%C3%A4o))
 
 ## Related quests

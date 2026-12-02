@@ -43,7 +43,7 @@ Vlaakith CLVII
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead), formerly [githyanki](../races/githyanki.md)
+[Undead](../races/undead.md), formerly [githyanki](../races/githyanki.md)
 
 ## Technical
 
@@ -63,7 +63,7 @@ Vlaakith CLVII
 
 `CRE_Gith_Generic`
 
-**Vlaakith CLVII** is the current and [undying](https://bg3.wiki/wiki/Lich) ruler of the [Githyanki](../races/githyanki.md). She oversees their operations in all the planes, and at the time of the events of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*, is actively seeking the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) that was stolen from her. She can also be chosen as a patron [deity](../lore/deities.md) by githyanki [clerics](../classes/cleric.md).
+**Vlaakith CLVII** is the current and [undying](https://bg3.wiki/wiki/Lich) ruler of the [Githyanki](../races/githyanki.md). She oversees their operations in all the planes, and at the time of the events of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*, is actively seeking the [Mysterious Artefact](../items/other/mysterious-artefact.md) that was stolen from her. She can also be chosen as a patron [deity](../lore/deities.md) by githyanki [clerics](../classes/cleric.md).
 
 > “ We are githyanki. We move mountains, we snuff out stars, **we shake the planes.** „
 
@@ -75,7 +75,7 @@ Vlaakith is the imperious queen of the Githyanki. A deathless lich of nearly-div
 
 Being chosen by Vlaakith to 'ascend' is the ultimate reward for the conquest exacted by githyanki warriors. In reality, however, this 'ascension' is the utter consumption of the warrior's soul into Vlaakith's own life essence, providing the fuel that allows her to maintain undying life and furthering her relentless pursuit of divine power.
 
-Through commonly accepted lore, Vlaakith CLVII is the blood descendent of Vlaakith I, herself the successor of the original gith leader [Gith](https://bg3.wiki/wiki/Gith). Vlaakith I built her inheritance on the claiming to possess the prodigious psionic powers that allowed Gith to liberate her people from [Illithid](https://bg3.wiki/wiki/Illithid) slavery. However, this is a fable, carefully crafted and jealously guarded; Gith's son [Orpheus](https://bg3.wiki/wiki/Orpheus) was the only inheritor of her unique powers of Illithid suppression. To cement her power, Vlaakith I had Orpheus imprisoned in the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact) and erased nearly all mentions of him from githyanki histories.
+Through commonly accepted lore, Vlaakith CLVII is the blood descendent of Vlaakith I, herself the successor of the original gith leader [Gith](../disambiguation/gith.md). Vlaakith I built her inheritance on the claiming to possess the prodigious psionic powers that allowed Gith to liberate her people from [Illithid](../races/mind-flayer.md) slavery. However, this is a fable, carefully crafted and jealously guarded; Gith's son [Orpheus](orpheus.md) was the only inheritor of her unique powers of Illithid suppression. To cement her power, Vlaakith I had Orpheus imprisoned in the [Astral Prism](../items/other/mysterious-artefact.md) and erased nearly all mentions of him from githyanki histories.
 
 The Lich Queen Vlaakith CLVII continues on her ancestors' legacy by doing all in her power to prevent the truth about Orpheus from becoming known, thrusting into motion the opening events of *Baldur's Gate 3*.
 
@@ -95,33 +95,33 @@ Crèche Y'llek
 
 She orders the party to venture inside the Artefact, which she calls the Astral Prism, to kill its inhabitant, claiming they have corrupted the Prism.
 
-Defying Vlaakith by asking her to kill the being inside the prism herself, treating her with enough continuous disrespect, failing the [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) check to read Vlaakith's mind, or revealing [Shadowheart](https://bg3.wiki/wiki/Shadowheart) as the thief who stole the prism, results in her casting a Wish spell on the party, wishing for the party to End, resulting in an instant [Game Over](https://bg3.wiki/wiki/Game_Over_screens).
+Defying Vlaakith by asking her to kill the being inside the prism herself, treating her with enough continuous disrespect, failing the [Detect Thoughts](../spells/level-2/detect-thoughts.md) check to read Vlaakith's mind, or revealing [Shadowheart](shadowheart.md) as the thief who stole the prism, results in her casting a Wish spell on the party, wishing for the party to End, resulting in an instant [Game Over](https://bg3.wiki/wiki/Game_Over_screens).
 
-If the party enter the Astral Prism with W'wargaz still alive, upon their return, it is revealed that Vlaakith has ordered him to execute the party, naming [Lae'zel](https://bg3.wiki/wiki/Lae'zel) a traitor if she is present. This betrayal has a significant effect on Lae'zel's companion quest [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior).
+If the party enter the Astral Prism with W'wargaz still alive, upon their return, it is revealed that Vlaakith has ordered him to execute the party, naming [Lae'zel](laezel.md) a traitor if she is present. This betrayal has a significant effect on Lae'zel's companion quest [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior).
 
 ### Act 3
 
-If Lae'zel is chosen as [origin](https://bg3.wiki/wiki/Origin) or kept as a [companion](../characters/companions.md), Vlaakith will project herself to the party once more during a [Long Rest](https://bg3.wiki/wiki/Long_Rest) after they discover the truth about Orpheus. She reiterates her demand that Lae'zel kill Orpheus, this time promising to anoint Lae'zel as *Baht t'Vlaakith*, Vlaakith's Chosen. The decision Lae'zel makes at this point will, with finality, result in her embracing or rebuking Vlaakith.
+If Lae'zel is chosen as [origin](../character-creation/origins.md) or kept as a [companion](../characters/companions.md), Vlaakith will project herself to the party once more during a [Long Rest](../core-rules/resting.md) after they discover the truth about Orpheus. She reiterates her demand that Lae'zel kill Orpheus, this time promising to anoint Lae'zel as *Baht t'Vlaakith*, Vlaakith's Chosen. The decision Lae'zel makes at this point will, with finality, result in her embracing or rebuking Vlaakith.
 
 ### Endings
 
-If Lae'zel is selected as [origin](https://bg3.wiki/wiki/Origin) and she chooses to [Control the Elder Brain](https://bg3.wiki/wiki/Control_the_Elder_Brain), she can rally the [Githyanki](../races/githyanki.md) to launch a direct assault on Vlaakith's domain with the power of the Absolute behind her, which results in Githyanki rebels invading Vlaakith's throne room and her composure starting to break.
+If Lae'zel is selected as [origin](../character-creation/origins.md) and she chooses to [Control the Elder Brain](https://bg3.wiki/wiki/Control_the_Elder_Brain), she can rally the [Githyanki](../races/githyanki.md) to launch a direct assault on Vlaakith's domain with the power of the Absolute behind her, which results in Githyanki rebels invading Vlaakith's throne room and her composure starting to break.
 
 If Lae'zel remains loyal to Vlaakith and leaves to ascend, she meets Vlaakith in her throne room (potentially alongside her romanced partner), where Vlaakith consumes her soul for herself.
 
 ## Related characters
 
-- [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har'rak), Paladin of Vlaakith
-- [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska'an), Avatar of Vlaakith
+- [Ch'r'ai Har'rak](harrak.md), Paladin of Vlaakith
+- [Ch'r'ai Tska'an](tskaan.md), Avatar of Vlaakith
 - [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/W'wargaz), Inquisitor of Vlaakith
-- [Lae'zel](https://bg3.wiki/wiki/Lae'zel)
-- [Orpheus](https://bg3.wiki/wiki/Orpheus), Prince of the Comet
-- [Voss](https://bg3.wiki/wiki/Voss)
+- [Lae'zel](laezel.md)
+- [Orpheus](orpheus.md), Prince of the Comet
+- [Voss](voss.md)
 
 ## Related locations
 
 - [Crèche K'liir](https://bg3.wiki/wiki/Cr%C3%A8che_K'liir)
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y'llek)
+- [Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Quotes
 

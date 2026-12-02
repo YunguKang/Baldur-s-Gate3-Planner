@@ -15,17 +15,17 @@ wiki_categories:
 
 # Quasit
 
-**Quasits** are [fiends](https://bg3.wiki/wiki/Fiend) similar to [imps](https://bg3.wiki/wiki/Imp).
+**Quasits** are [fiends](../races/fiend.md) similar to [imps](../races/imp.md).
 
 ## About Quasits
 
 Quasits are chaotic fiends[1] with similarities to imps.
 
-They can be summoned on the [Material Plane](https://forgottenrealms.fandom.com/wiki/Prime_Material_plane) using [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) or a [Scroll of Summon Quasit](https://bg3.wiki/wiki/Scroll_of_Summon_Quasit). Using the scroll summons [Shovel](https://bg3.wiki/wiki/Shovel_(familiar)), a uniquely named quasit.
+They can be summoned on the [Material Plane](https://forgottenrealms.fandom.com/wiki/Prime_Material_plane) using [Find Familiar: Quasit](../spells/level-1/find-familiar-quasit.md) or a [Scroll of Summon Quasit](../items/consumables/scroll-of-summon-quasit.md). Using the scroll summons [Shovel](shovel-familiar.md), a uniquely named quasit.
 
 ## Quasit characters
 
-- [Shovel](https://bg3.wiki/wiki/Shovel_(familiar))
+- [Shovel](shovel-familiar.md)
 
 ## Quasit summons
 

@@ -31,11 +31,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
@@ -100,15 +100,15 @@ Plant
 
 `ShadowVine`
 
-**Shadow Creepers** are a unique enemy which can be found in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Shadow Creepers** are a unique enemy which can be found in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Shadow Creepers appear at the Harper's base at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) after Isobel dies or is kidnapped. They are immediately hostile to the party and are accompanied by the [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) forms of all allies who were present at the time, as well as by [Giant Shadow Creepers](https://bg3.wiki/wiki/Giant_Shadow_Creeper) which have more dangerous abilities.
+Shadow Creepers appear at the Harper's base at the [Last Light Inn](../locations/last-light-inn.md) after Isobel dies or is kidnapped. They are immediately hostile to the party and are accompanied by the [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) forms of all allies who were present at the time, as well as by [Giant Shadow Creepers](https://bg3.wiki/wiki/Giant_Shadow_Creeper) which have more dangerous abilities.
 
-Shadow Creepers also appear once [Halsin](https://bg3.wiki/wiki/Halsin) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow Creepers, attempt to destroy it.
+Shadow Creepers also appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow Creepers, attempt to destroy it.
 
 ## Combat
 
@@ -141,7 +141,7 @@ Whip a target with one of your vines and pull it 3 m (10 ft) towards you.
 
 ### Loot
 
-- [Shadowroot Sac](https://bg3.wiki/wiki/Shadowroot_Sac)
+- [Shadowroot Sac](../items/other/shadowroot-sac.md)
 
 ## Shadow Creeper enemy variants
 

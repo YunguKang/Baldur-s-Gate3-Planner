@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Merregon](https://bg3.wiki/wiki/Merregon)
+[Merregon](../races/merregon.md)
 
 - Balanced
 - Explorer
@@ -89,15 +89,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Flames of Avernus**](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))Makes targets [Flame-Feeble](https://bg3.wiki/wiki/Flame-Feeble).
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage to attacks.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](../core-rules/damage-types/fire.md) damage to attacks.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,15 +143,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Flames of Avernus**](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))Makes targets [Flame-Feeble](https://bg3.wiki/wiki/Flame-Feeble).
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage to attacks.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](../core-rules/damage-types/fire.md) damage to attacks.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,19 +197,19 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Flames of Avernus**](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))Makes targets [Flame-Feeble](https://bg3.wiki/wiki/Flame-Feeble).
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Technical
 
@@ -233,24 +233,24 @@ wiki_categories:
 
 `None`
 
-**Vengeful Merregon** are a type of [merregon](https://bg3.wiki/wiki/Merregon) that can be encountered in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) in Act Three.
+**Vengeful Merregon** are a type of [merregon](../races/merregon.md) that can be encountered in the [House of Hope](../locations/house-of-hope.md) in Act Three.
 
 ## Involvement
 
-Vengeful Merregons can be encountered after raising the alarm in the House of Hope. Raphael's [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) can turn into Vengeful Merregons upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Boars](https://bg3.wiki/wiki/Vengeful_Boar_(creature)) or [Vengeful Imps](https://bg3.wiki/wiki/Vengeful_Imp_(creature)) instead.
+Vengeful Merregons can be encountered after raising the alarm in the House of Hope. Raphael's [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) can turn into Vengeful Merregons upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Boars](vengeful-boar-creature.md) or [Vengeful Imps](vengeful-imp-creature.md) instead.
 
 ## Combat
 
-One of the Vengeful Merregon's most dangerous abilities is their [Flames of Avernus](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature)) which applies [Fire](https://bg3.wiki/wiki/Fire) vulnerability with their attacks. Most of the other enemies fought alongside Vengeful Merregons can deal substantial fire damage which is doubled by this effect.
+One of the Vengeful Merregon's most dangerous abilities is their [Flames of Avernus](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature)) which applies [Fire](../core-rules/damage-types/fire.md) vulnerability with their attacks. Most of the other enemies fought alongside Vengeful Merregons can deal substantial fire damage which is doubled by this effect.
 
 ### Attacks and actions
 
-[Cleave](https://bg3.wiki/wiki/Cleave) (Action) – [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+[Cleave](../features/actions/cleave.md) (Action) – [Merregon Halberd](../equipment/weapons/merregon-halberd.md)
 
 Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals.
 
 - AoE: 2 m (7 ft) Cone
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 [Crossbow Shot](https://bg3.wiki/wiki/Crossbow_Shot) (Action)
 
@@ -259,30 +259,30 @@ Shoot your foe.
 - Range: 14 m (47 ft)
 - Recharge: Per turn
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Merregon Halberd](../equipment/weapons/merregon-halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action) – [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+[Lacerate](../features/actions/lacerate.md) (Action) – [Merregon Halberd](../equipment/weapons/merregon-halberd.md)
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action) – [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+[Rush Attack](../features/actions/rush-attack.md) (Action) – [Merregon Halberd](../equipment/weapons/merregon-halberd.md)
 
-Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](../conditions/off-balance.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+- [Merregon Halberd](../equipment/weapons/merregon-halberd.md)

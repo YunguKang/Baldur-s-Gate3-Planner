@@ -37,25 +37,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -113,10 +113,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,10 +170,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -227,10 +227,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -254,7 +254,7 @@ Female
 
 `MOO_Cultist`
 
-**Linsella** is a [True Soul](https://bg3.wiki/wiki/True_Soul) who works in the kitchen in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Linsella** is a [True Soul](../unsorted/absolute.md) who works in the kitchen in [Moonrise Towers](../locations/moonrise-towers.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ You use a **spoon** to stir the soup, Barnabus. Forget the axe, my darling. „
 
@@ -268,7 +268,7 @@ Linsella was gifted by the Absolute the ability to "rewrite the lives of her fai
 
 ### Act Two
 
-Linsella is in the Moonrise Towers kitchen at X: -116 Y: -178, training ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27), with the other gnolls ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27) and ['Tomelia'](https://bg3.wiki/wiki/%27Tomelia%27) nearby.
+Linsella is in the Moonrise Towers kitchen at X: -116 Y: -178, training ['Barnabus'](barnabus.md), with the other gnolls ['Timothy'](https://bg3.wiki/wiki/'Timothy') and ['Tomelia'](https://bg3.wiki/wiki/'Tomelia') nearby.
 
 She offers to demonstrate her domination over the gnolls by forcing 'Barnabus' to dance or pray, during which his primal rage attempts to rebel against her hold.
 
@@ -284,10 +284,10 @@ The player character can sever her control, allowing the 'Barnabus' to murder hi
 
 Successfully doing so rewards the following inspiration:
 
-- [Gone Feral](https://bg3.wiki/wiki/Urchin#Gone_Feral) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [No Strings to Hold Them Back](https://bg3.wiki/wiki/Folk_Hero#No_Strings_to_Hold_Them_Back) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Pied Piper](https://bg3.wiki/wiki/Charlatan#Pied_Piper) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
-- [Who Let the Gnolls Out](https://bg3.wiki/wiki/Haunted_One#Who_Let_the_Gnolls_Out) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
+- [Gone Feral](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [No Strings to Hold Them Back](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Pied Piper](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background)
+- [Who Let the Gnolls Out](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
 
 If freed from domination, the gnolls attack the party unless another ability check is passed:
 
@@ -299,7 +299,7 @@ If freed from domination, the gnolls attack the party unless another ability che
 - [ILLITHID] [TRUE SOUL] [WISDOM] Now, now, Barnabus - *behave*. (DC 2)
 - [RANGER] [ANIMAL HANDLING] *The creature thinks you prey - adjust your body language to display as a threat.' (DC 16)*
 
-The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) does not need to pass a check to pacify the gnolls because they are recognized by 'Barnabus': "...he grovels with a howl of pining awe..." and offers a few more lines of dialogue.
+The [Dark Urge](the-dark-urge-origin.md) does not need to pass a check to pacify the gnolls because they are recognized by 'Barnabus': "...he grovels with a howl of pining awe..." and offers a few more lines of dialogue.
 
 #### Reinforce her control
 
@@ -313,8 +313,8 @@ Alternatively, the player character can reinforce her domination:
 
 Linsella compliments the player character and rewards them with a [Severed Arm](https://bg3.wiki/wiki/Severed_Arm), and the following inspiration is gained:
 
-- [Danse Macabre](https://bg3.wiki/wiki/Entertainer#Danse_Macabre) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
-- [Pied Piper](https://bg3.wiki/wiki/Charlatan#Pied_Piper) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
+- [Danse Macabre](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
+- [Pied Piper](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background)
 
 #### Do nothing
 
@@ -334,13 +334,13 @@ Reinforcing her control of the gnolls: -1 -1 +1
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Cleaver](https://bg3.wiki/wiki/Cleaver)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Cleaver](../equipment/weapons/cleaver.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -348,11 +348,11 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) (if unused)
-- [Cleaver](https://bg3.wiki/wiki/Cleaver)
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) (if unused)
+- [Cleaver](../equipment/weapons/cleaver.md)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 
 ## Notes and references
 

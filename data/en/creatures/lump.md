@@ -40,11 +40,11 @@ Male
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -106,10 +106,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -228,10 +228,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -255,9 +255,9 @@ Male
 
 `FOR_SchoolOgre_Smart`
 
-**Lump the Enlightened** lurks in the ruined remains of [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) with two ogre companions during [Act One](https://bg3.wiki/wiki/Act_One). Despite being an ogre, Lump has unusually high intelligence.[1]
+**Lump the Enlightened** lurks in the ruined remains of [Blighted Village](../meta/blighted-village.md) with two ogre companions during [Act One](../quests/acts/act-one.md). Despite being an ogre, Lump has unusually high intelligence.[1]
 
-> “ I've no use for the [Absolute](https://bg3.wiki/wiki/Absolute) - or any god. I follow two masters only: gluttony and greed. „
+> “ I've no use for the [Absolute](../unsorted/absolute.md) - or any god. I follow two masters only: gluttony and greed. „
 
 — Lump, speaking the party
 
@@ -265,7 +265,7 @@ Male
 
 ### Act One
 
-Lump is in the Blighted Village with [Chock](https://bg3.wiki/wiki/Chock) and [Fank](https://bg3.wiki/wiki/Fank). If a party member approaches Lump, he asks to see their [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute). If the brand has not been received, Lump attacks unless he is convinced otherwise:
+Lump is in the Blighted Village with [Chock](https://bg3.wiki/wiki/Chock) and [Fank](https://bg3.wiki/wiki/Fank). If a party member approaches Lump, he asks to see their [Brand of the Absolute](../features/passive/brand-of-the-absolute.md). If the brand has not been received, Lump attacks unless he is convinced otherwise:
 
 [2]
 
@@ -292,15 +292,15 @@ Lump can be convinced to work for the party instead of the Absolute:
 - [PERSUASION] I'll pay you in the flesh of the fallen - you'll have your fill. (DC 20)[3]
 - [PALADIN] [INTIMIDATION] Fight for me and my oath or I'll cut the last meal from your belly. (DC 20)
 
-If Lump agrees to work for the party, he offers [Lump's War Horn](https://bg3.wiki/wiki/Lump%27s_War_Horn), which can be used three times to summon Lump and his two ogre companions. He and his ogre companions leave Blighted Village and can be called upon if the party do not stray too far. For example, the horn cannot be used in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). If a party member [pickpockets](https://bg3.wiki/wiki/Sleight_of_Hand) the horn from him, blowing it leads to combat with the ogres, as Lump correctly deduces the horn was stolen from him.
+If Lump agrees to work for the party, he offers [Lump's War Horn](https://bg3.wiki/wiki/Lump's_War_Horn), which can be used three times to summon Lump and his two ogre companions. He and his ogre companions leave Blighted Village and can be called upon if the party do not stray too far. For example, the horn cannot be used in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). If a party member [pickpockets](../core-rules/skills/sleight-of-hand.md) the horn from him, blowing it leads to combat with the ogres, as Lump correctly deduces the horn was stolen from him.
 
 Successful recruiting the ogres may grant one or more of the following inspirations:
 
-- [Bodyguards for Hire](https://bg3.wiki/wiki/Noble#Bodyguards_for_Hire) ([Noble](https://bg3.wiki/wiki/Noble) background) - for recruiting the ogres through any option
-- [Creatures of Bloodlust](https://bg3.wiki/wiki/Haunted_One#Creatures_of_Bloodlust) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for promising to pay with the corpses of slain enemies
-- [Pyramid Scheme](https://bg3.wiki/wiki/Urchin#Pyramid_Scheme) ([Urchin](https://bg3.wiki/wiki/Urchin) background) - for convincing them to work without offering gold
+- [Bodyguards for Hire](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for recruiting the ogres through any option
+- [Creatures of Bloodlust](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for promising to pay with the corpses of slain enemies
+- [Pyramid Scheme](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) - for convincing them to work without offering gold
 
-If promised gold, Lump collects it after the first fight, at which point he can be paid, attacked, or convinced to wait for a 2500 gold payment after the next fight with a DC 15 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check).
+If promised gold, Lump collects it after the first fight, at which point he can be paid, attacked, or convinced to wait for a 2500 gold payment after the next fight with a DC 15 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md).
 
 If Lump was promised gold but never called, he eventually appears in camp to collect, and a party member can pay him or intimidate him into leaving:
 
@@ -313,7 +313,7 @@ If Lump was promised gold but never called, he eventually appears in camp to col
 
 Any other option causes the ogres to attack.
 
-Lump accidentally ate a [Warped Headband of Intellect](https://bg3.wiki/wiki/Warped_Headband_of_Intellect), which, even though not worn, is the source of his unusually high [Intelligence](https://bg3.wiki/wiki/Intelligence) for an [Ogre](https://bg3.wiki/wiki/Ogre).[6]
+Lump accidentally ate a [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md), which, even though not worn, is the source of his unusually high [Intelligence](../core-rules/abilities/intelligence.md) for an [Ogre](../races/ogre.md).[6]
 
 ## Companion approval
 
@@ -323,30 +323,30 @@ Lump accidentally ate a [Warped Headband of Intellect](https://bg3.wiki/wiki/War
 
 ### Attacks and actions
 
-[Blur](https://bg3.wiki/wiki/Blur) (Action + Level 2 Spell Slot)
+[Blur](../spells/level-2/blur.md) (Action + Level 2 Spell Slot)
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 - Range: Self
 - Recharge: End of combat
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Heavy Spiked Club](https://bg3.wiki/wiki/Heavy_Spiked_Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Heavy Spiked Club](../equipment/weapons/heavy-spiked-club.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
@@ -354,20 +354,20 @@ If the spell misses, the target still takes half the initial damage, but no dama
 
 ### Loot
 
-- [Lump's War Horn](https://bg3.wiki/wiki/Lump%27s_War_Horn)
+- [Lump's War Horn](https://bg3.wiki/wiki/Lump's_War_Horn)
 - [Scroll of Blur](https://bg3.wiki/wiki/Scroll_of_Blur) (if unused)
 - [The Diary of Lump the Enlightened](https://bg3.wiki/wiki/The_Diary_of_Lump_the_Enlightened)
-- [Warped Headband of Intellect](https://bg3.wiki/wiki/Warped_Headband_of_Intellect)
+- [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md)
 
 ### Tactics
 
-Lump is vulnerable to many spells due to his low [Wisdom](https://bg3.wiki/wiki/Wisdom). His AC is also quite low, despite being higher than most ogres. Bursting him with powerful spells and strong melee attacks like [Divine Smite](https://bg3.wiki/wiki/Divine_Smite) prevents him from unleashing too much damage. [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) is also effective against him.
+Lump is vulnerable to many spells due to his low [Wisdom](../core-rules/abilities/wisdom.md). His AC is also quite low, despite being higher than most ogres. Bursting him with powerful spells and strong melee attacks like [Divine Smite](../features/actions/divine-smite.md) prevents him from unleashing too much damage. [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) is also effective against him.
 
-If the party members are a sufficient distance away, Lump casts [Blur](https://bg3.wiki/wiki/Blur) which makes him more difficult to hit. Breaking his [Concentration](https://bg3.wiki/wiki/Concentration) can be difficult due to his high [Constitution](https://bg3.wiki/wiki/Constitution). He also shoots Acid Arrows to create [Acid](https://bg3.wiki/wiki/Acid_(surface)) surfaces. Similar to other ogres, Lump excels at melee combat and is capable of dealing significant damage. He also exploits a party member's use of [Grease](https://bg3.wiki/wiki/Grease) with [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt), lighting the area on fire.
+If the party members are a sufficient distance away, Lump casts [Blur](../spells/level-2/blur.md) which makes him more difficult to hit. Breaking his [Concentration](../core-rules/concentration.md) can be difficult due to his high [Constitution](../core-rules/abilities/constitution.md). He also shoots Acid Arrows to create [Acid](../core-rules/surfaces/acid-surface.md) surfaces. Similar to other ogres, Lump excels at melee combat and is capable of dealing significant damage. He also exploits a party member's use of [Grease](../spells/level-1/grease.md) with [Fire Bolt](../spells/level-0/fire-bolt.md), lighting the area on fire.
 
 ## Notes and references
 
-1. ↑ In addition to his increased [Intelligence](https://bg3.wiki/wiki/Intelligence), Lump the Enlightened has slightly more HP than is typical for an [Ogre](https://bg3.wiki/wiki/Ogre). His slightly better armour also causes him to have an [Armour Class](https://bg3.wiki/wiki/Armour_Class) 1 higher than normal for an [Ogre](https://bg3.wiki/wiki/Ogre).
+1. ↑ In addition to his increased [Intelligence](../core-rules/abilities/intelligence.md), Lump the Enlightened has slightly more HP than is typical for an [Ogre](../races/ogre.md). His slightly better armour also causes him to have an [Armour Class](../core-rules/armour-class.md) 1 higher than normal for an [Ogre](../races/ogre.md).
 2. ↑ 2.0 2.1 Dialogue file: [Act1/Forest/FOR_SchoolOgres_Spotted](https://dialog.moxifer.com/dialog/Act1/Forest/FOR_SchoolOgres_Spotted.html)
 3. ↑ 3.0 3.1 3.2 If Lump was not teased
 4. ↑ 4.0 4.1 If a githyanki speaker teases him about their sweet flesh.

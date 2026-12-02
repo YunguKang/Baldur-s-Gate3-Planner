@@ -47,21 +47,21 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -129,20 +129,20 @@ Male
 ## Conditions
 
 - [**Unbeating Heart**](https://bg3.wiki/wiki/Unbeating_Heart)Carrion cannot be killed while his heart is intact.
-- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](https://bg3.wiki/wiki/Fire) while his liver is intact.
-- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](https://bg3.wiki/wiki/Surprised_(condition)) while his brain is intact.
-- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) while his lungs are intact.
+- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](../core-rules/damage-types/fire.md) while his liver is intact.
+- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](../conditions/surprised.md) while his brain is intact.
+- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](../conditions/silenced.md) while his lungs are intact.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Heightened Necromancy**](https://bg3.wiki/wiki/Heightened_Necromancy)Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving throws](https://bg3.wiki/wiki/Saving_throws) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
-- [**Life Essence Harvest**](https://bg3.wiki/wiki/Life_Essence_Harvest)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](https://bg3.wiki/wiki/Life_Essence) until their next Long Rest.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Heightened Necromancy**](../features/passive/heightened-necromancy.md)Creatures have [Disadvantage](../core-rules/advantage.md) on [Saving throws](../core-rules/saving-throws.md) against your [necromancy spells](../lists/necromancy.md).
+- [**Life Essence Harvest**](../features/passive/life-essence-harvest.md)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](../conditions/life-essence.md) until their next Long Rest.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -201,20 +201,20 @@ Male
 ## Conditions
 
 - [**Unbeating Heart**](https://bg3.wiki/wiki/Unbeating_Heart)Carrion cannot be killed while his heart is intact.
-- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](https://bg3.wiki/wiki/Fire) while his liver is intact.
-- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](https://bg3.wiki/wiki/Surprised_(condition)) while his brain is intact.
-- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) while his lungs are intact.
+- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](../core-rules/damage-types/fire.md) while his liver is intact.
+- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](../conditions/surprised.md) while his brain is intact.
+- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](../conditions/silenced.md) while his lungs are intact.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Heightened Necromancy**](https://bg3.wiki/wiki/Heightened_Necromancy)Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving throws](https://bg3.wiki/wiki/Saving_throws) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
-- [**Life Essence Harvest**](https://bg3.wiki/wiki/Life_Essence_Harvest)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](https://bg3.wiki/wiki/Life_Essence) until their next Long Rest.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Heightened Necromancy**](../features/passive/heightened-necromancy.md)Creatures have [Disadvantage](../core-rules/advantage.md) on [Saving throws](../core-rules/saving-throws.md) against your [necromancy spells](../lists/necromancy.md).
+- [**Life Essence Harvest**](../features/passive/life-essence-harvest.md)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](../conditions/life-essence.md) until their next Long Rest.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -272,22 +272,22 @@ Male
 
 ## Conditions
 
-- [**Legendary Resistance**](https://bg3.wiki/wiki/Legendary_Resistance)+10 to next 3 [saving throws](https://bg3.wiki/wiki/Saving_throw)
+- [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 - [**Unbeating Heart**](https://bg3.wiki/wiki/Unbeating_Heart)Carrion cannot be killed while his heart is intact.
-- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](https://bg3.wiki/wiki/Fire) while his liver is intact.
-- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](https://bg3.wiki/wiki/Surprised_(condition)) while his brain is intact.
-- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) while his lungs are intact.
+- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](../core-rules/damage-types/fire.md) while his liver is intact.
+- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](../conditions/surprised.md) while his brain is intact.
+- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](../conditions/silenced.md) while his lungs are intact.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Heightened Necromancy**](https://bg3.wiki/wiki/Heightened_Necromancy)Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving throws](https://bg3.wiki/wiki/Saving_throws) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
-- [**Life Essence Harvest**](https://bg3.wiki/wiki/Life_Essence_Harvest)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](https://bg3.wiki/wiki/Life_Essence) until their next Long Rest.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Heightened Necromancy**](../features/passive/heightened-necromancy.md)Creatures have [Disadvantage](../core-rules/advantage.md) on [Saving throws](../core-rules/saving-throws.md) against your [necromancy spells](../lists/necromancy.md).
+- [**Life Essence Harvest**](../features/passive/life-essence-harvest.md)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](../conditions/life-essence.md) until their next Long Rest.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Honour Difficulty Stats
 
@@ -345,23 +345,23 @@ Male
 
 ## Conditions
 
-- [**Legendary Resistance**](https://bg3.wiki/wiki/Legendary_Resistance)+10 to next 3 [saving throws](https://bg3.wiki/wiki/Saving_throw)
+- [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 - [**Legendary Action: Torrential Undeath**](https://bg3.wiki/wiki/Legendary_Action:_Torrential_Undeath_(condition))When an allied undead is slain, Mystic Carrion can use [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath).
 - [**Unbeating Heart**](https://bg3.wiki/wiki/Unbeating_Heart)Carrion cannot be killed while his heart is intact.
-- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](https://bg3.wiki/wiki/Fire) while his liver is intact.
-- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](https://bg3.wiki/wiki/Surprised_(condition)) while his brain is intact.
-- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) while his lungs are intact.
+- [**Curdled Liver**](https://bg3.wiki/wiki/Curdled_Liver)Not vulnerable to [fire](../core-rules/damage-types/fire.md) while his liver is intact.
+- [**Thoughtless Brain**](https://bg3.wiki/wiki/Thoughtless_Brain)+3 to spell save DC and cannot be [Surprised](../conditions/surprised.md) while his brain is intact.
+- [**Breathless Lungs**](https://bg3.wiki/wiki/Breathless_Lungs)Cannot be [Silenced](../conditions/silenced.md) while his lungs are intact.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Heightened Necromancy**](https://bg3.wiki/wiki/Heightened_Necromancy)Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving throws](https://bg3.wiki/wiki/Saving_throws) against your [necromancy spells](https://bg3.wiki/wiki/Necromancy).
-- [**Life Essence Harvest**](https://bg3.wiki/wiki/Life_Essence_Harvest)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](https://bg3.wiki/wiki/Life_Essence) until their next Long Rest.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Heightened Necromancy**](../features/passive/heightened-necromancy.md)Creatures have [Disadvantage](../core-rules/advantage.md) on [Saving throws](../core-rules/saving-throws.md) against your [necromancy spells](../lists/necromancy.md).
+- [**Life Essence Harvest**](../features/passive/life-essence-harvest.md)When the wielder kills a hostile creature with a spell, they greedily absorb its energy and gain [Life Essence](../conditions/life-essence.md) until their next Long Rest.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 - [**Legendary Action: Torrential Undeath**](https://bg3.wiki/wiki/Legendary_Action:_Torrential_Undeath)Once per turn, Mystic Carrion can use his Legendary Action to release [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath) at his foes when hit.
 
 ## Technical
@@ -392,100 +392,100 @@ Male
 
 `LOW_FatherCarrion`
 
-**Mystic Carrion** is an [undead](https://bg3.wiki/wiki/Undead) [mummy lord](https://bg3.wiki/wiki/Mummy_Lord) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Mystic Carrion** is an [undead](../races/undead.md) [mummy lord](https://bg3.wiki/wiki/Mummy_Lord) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ You are familiar with 'The Necromancy of Thay'.<...> Such a book is for those who make only the shallowest ripples in death's dark pools. I inhabit the **depths**. „
 
-— Mystic Carrion, to a party member who read the [ancient tome](https://bg3.wiki/wiki/Necromancy_of_Thay)
+— Mystic Carrion, to a party member who read the [ancient tome](../items/books/necromancy-of-thay.md)
 
 ## Involvement
 
-Mystic Carrion resides on the lower floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) and acts as a [Trader](https://bg3.wiki/wiki/Trader). Several [Ghouls](https://bg3.wiki/wiki/Ghoul_(creature)) roam the mansion as Mystic Carrion uses them for his dark work. He can be reached either by detecting and lockpicking the stone wall at X: -8 Y: -158, destroying the stone wall, using the hole in the wall at X: 29 Y: -166 to sneak in, or by lockpicking the balcony entrance.
+Mystic Carrion resides on the lower floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) and acts as a [Trader](../core-rules/traders.md). Several [Ghouls](https://bg3.wiki/wiki/Ghoul_(creature)) roam the mansion as Mystic Carrion uses them for his dark work. He can be reached either by detecting and lockpicking the stone wall at X: -8 Y: -158, destroying the stone wall, using the hole in the wall at X: 29 Y: -166 to sneak in, or by lockpicking the balcony entrance.
 
-Mystic Carrion asks the party what they are doing, as they do not have an appointment. He explains he is a spirit medium who works with wealthy clients in the [Upper City](https://bg3.wiki/wiki/Upper_City). Carrion believes the party is too poor to seek his services, but asking *"Is there anything I can do for you?"* gets his attention. He does indeed have a job – seeking out his lost servant, [Thrumbo](https://bg3.wiki/wiki/Thrumbo). This starts the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant).
+Mystic Carrion asks the party what they are doing, as they do not have an appointment. He explains he is a spirit medium who works with wealthy clients in the [Upper City](https://bg3.wiki/wiki/Upper_City). Carrion believes the party is too poor to seek his services, but asking *"Is there anything I can do for you?"* gets his attention. He does indeed have a job – seeking out his lost servant, [Thrumbo](https://bg3.wiki/wiki/Thrumbo). This starts the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant).
 
 If the party chooses to ally with Thrumbo or destroy any of Mystic Carrion's organ jars, he becomes hostile and attacks as soon as they return to Philgrave's Mansion. Likewise, if the party destroys any of Mystic Carrion's jars before ever meeting him, he is immediately hostile.
 
-If Mystic Carrion is defeated without first destroying the [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Heart), and then a long rest is taken, Carrion resurrects himself, destroys Thrumbo and his friends, and hides his heart in the basement of Philgrave's Mansion. In this case, if the party possesses any of his other jars but do not destroy them, all jars in the party's possession will be replaced with a [Threat from Mystic Carrion](https://bg3.wiki/wiki/Threat_from_Mystic_Carrion) after every long rest while Carrion remains alive. He will provide new commentary for the next three battles, should the party choose to engage him again.
+If Mystic Carrion is defeated without first destroying the [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion's_Heart), and then a long rest is taken, Carrion resurrects himself, destroys Thrumbo and his friends, and hides his heart in the basement of Philgrave's Mansion. In this case, if the party possesses any of his other jars but do not destroy them, all jars in the party's possession will be replaced with a [Threat from Mystic Carrion](https://bg3.wiki/wiki/Threat_from_Mystic_Carrion) after every long rest while Carrion remains alive. He will provide new commentary for the next three battles, should the party choose to engage him again.
 
-If the party starts the quest [Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar) and obtains or reads [The Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay), Mystic Carrion offers his services of spirit channelling for 1500 gold.[1] If accepted, the spirits tell of another book called [The Tharchiate Codex](https://bg3.wiki/wiki/The_Tharchiate_Codex) located in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), which they claim is key to unlocking the power of The Necromancy of Thay.
+If the party starts the quest [Search the Cellar](../quests/search-the-cellar.md) and obtains or reads [The Necromancy of Thay](../items/books/necromancy-of-thay.md), Mystic Carrion offers his services of spirit channelling for 1500 gold.[1] If accepted, the spirits tell of another book called [The Tharchiate Codex](../items/books/the-tharchiate-codex.md) located in [Sorcerous Sundries](../locations/sorcerous-sundries.md), which they claim is key to unlocking the power of The Necromancy of Thay.
 
-Finally, if Mystic Carrion is fought, he summons several [Ancient Servants](https://bg3.wiki/wiki/Ancient_Servant) to aid him. However, it is not necessary to defeat them or his other minions; if the entire party flees combat and returns later, the survivors are no longer hostile and, if spoken with, may express gratitude or joy for being freed from his control. One can also get different dialogue from them by using [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) to open their coffins while Mystic Carrion is not hostile. He does not become hostile even after invisibility is dismissed.
+Finally, if Mystic Carrion is fought, he summons several [Ancient Servants](https://bg3.wiki/wiki/Ancient_Servant) to aid him. However, it is not necessary to defeat them or his other minions; if the entire party flees combat and returns later, the survivors are no longer hostile and, if spoken with, may express gratitude or joy for being freed from his control. One can also get different dialogue from them by using [Greater Invisibility](../spells/level-4/greater-invisibility.md) to open their coffins while Mystic Carrion is not hostile. He does not become hostile even after invisibility is dismissed.
 
-The permanent death of Mystic Carrion grants the inspiration [An Overdue Slaughter](https://bg3.wiki/wiki/Haunted_One#An_Overdue_Slaughter) to party members with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+The permanent death of Mystic Carrion grants the inspiration [An Overdue Slaughter](../backgrounds/haunted-one.md) to party members with the [Haunted One](../backgrounds/haunted-one.md) background.
 
 ## Store
 
 *Corresponds to `LOW_MysticCarrion_Trade_Magic`*
 
-- [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper)
-- [Hood of the Weave](https://bg3.wiki/wiki/Hood_of_the_Weave)
-- [Veil of the Morning](https://bg3.wiki/wiki/Veil_of_the_Morning)
+- [Armour of the Sporekeeper](../equipment/armour/armour-of-the-sporekeeper.md)
+- [Hood of the Weave](../equipment/headwear/hood-of-the-weave.md)
+- [Veil of the Morning](../equipment/armour/veil-of-the-morning.md)
 
 ## Organs
 
-Mystic Carrion has hidden his organs in four canopic jars located around the [Lower City](https://bg3.wiki/wiki/Lower_City). He possesses powerful buffs as long as these jars remain intact.
+Mystic Carrion has hidden his organs in four canopic jars located around the [Lower City](../locations/lower-city.md). He possesses powerful buffs as long as these jars remain intact.
 
-- [Jar of Mystic Carrion's Brain](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Brain): Hidden inside the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
-- [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Heart): Hidden inside [Thrumbo's](https://bg3.wiki/wiki/Thrumbo) body
-- [Jar of Mystic Carrion's Liver](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Liver): Hidden inside the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
-- [Jar of Mystic Carrion's Lungs](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Lungs): Hidden inside the [Mortuary](https://bg3.wiki/wiki/Mortuary) basement of the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City))
+- [Jar of Mystic Carrion's Brain](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion's_Brain): Hidden inside the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
+- [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion's_Heart): Hidden inside [Thrumbo's](https://bg3.wiki/wiki/Thrumbo) body
+- [Jar of Mystic Carrion's Liver](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion's_Liver): Hidden inside the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
+- [Jar of Mystic Carrion's Lungs](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion's_Lungs): Hidden inside the [Mortuary](https://bg3.wiki/wiki/Mortuary) basement of the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City))
 
 ## Combat
 
 ### Attacks and actions
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Carrion's Explosive Cloudkill](https://bg3.wiki/wiki/Carrion%27s_Explosive_Cloudkill) (Action)
+[Carrion's Explosive Cloudkill](https://bg3.wiki/wiki/Carrion's_Explosive_Cloudkill) (Action)
 
-Force an undead corpse to explode, wounding nearby creatures and creating a large cloud that deals heavy [Poison](https://bg3.wiki/wiki/Poison) damage to those lingering within it.
+Force an undead corpse to explode, wounding nearby creatures and creating a large cloud that deals heavy [Poison](../core-rules/damage-types/poison.md) damage to those lingering within it.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
 [Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)
 
-Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Affix a target with your baleful gaze to [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)
 
-Aim multiple attacks at a target that is [Frightened](https://bg3.wiki/wiki/Frightened). Each one deals 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Aim multiple attacks at a target that is [Frightened](../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Mystic Carrion's Vile Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Vile_Curse) (Action)
+[Mystic Carrion's Vile Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Vile_Curse) (Action)
 
-Bestow [Mystic Carrion's Poisoned Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Poisoned_Curse) on a foe.
+Bestow [Mystic Carrion's Poisoned Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Poisoned_Curse) on a foe.
 
-The curse will worsen over time unless the target can succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+The curse will worsen over time unless the target can succeed a [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 [Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist) (Action)
 
 Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 #### Tactician and Honour mode
 
 [Mortal Uncoiling](https://bg3.wiki/wiki/Mortal_Uncoiling) (Reaction)
 
-Turn an [Undead](https://bg3.wiki/wiki/Undead) entity against its master until combat ends. When the effect ends, the entity is destroyed.
+Turn an [Undead](../races/undead.md) entity against its master until combat ends. When the effect ends, the entity is destroyed.
 
 #### Honour mode
 
@@ -502,48 +502,48 @@ This grants Undead [Guardian Wraiths](https://bg3.wiki/wiki/Guardian_Wraiths_(co
 
 ### Immunities
 
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
-- [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) conditions, such as [Charmed](https://bg3.wiki/wiki/Charmed) and [Dominated](https://bg3.wiki/wiki/Dominated)
-- [Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma)
-- [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) conditions, such as [Frightened](https://bg3.wiki/wiki/Frightened) and [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition))
-- [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-- [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) conditions, such as [Paralysed](https://bg3.wiki/wiki/Paralysed) and [Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition))
-- [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) conditions, such as [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Nauseous](https://bg3.wiki/wiki/Nauseous)
+- [Bleeding](../conditions/bleeding.md)
+- [Charmed](../conditions/technical/charmed-status-group.md) conditions, such as [Charmed](../conditions/charmed.md) and [Dominated](https://bg3.wiki/wiki/Dominated)
+- [Chest Trauma](../conditions/chest-trauma.md)
+- [Frightened](../conditions/technical/frightened-status-group.md) conditions, such as [Frightened](../conditions/frightened.md) and [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition))
+- [Gaping Wounds](../conditions/gaping-wounds.md)
+- [Paralyzed](../conditions/technical/paralyzed-status-group.md) conditions, such as [Paralysed](../conditions/paralysed.md) and [Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition))
+- [Poisoned](../conditions/technical/poisoned-status-group.md) conditions, such as [Poisoned](../conditions/poisoned.md) and [Nauseous](https://bg3.wiki/wiki/Nauseous)
 
 ### Loot
 
 - [Acquisitions Record](https://bg3.wiki/wiki/Acquisitions_Record) – in the Gilded Chest
-- [Key (Philgrave's Mansion)](https://bg3.wiki/wiki/Key_(Philgrave%27s_Mansion)) (opens the locked double doors upstairs; ultimately leads to a hatch which gives access to the [mansion's](https://bg3.wiki/wiki/Philgrave%27s_Mansion) basement)
+- [Key (Philgrave's Mansion)](https://bg3.wiki/wiki/Key_(Philgrave's_Mansion)) (opens the locked double doors upstairs; ultimately leads to a hatch which gives access to the [mansion's](https://bg3.wiki/wiki/Philgrave's_Mansion) basement)
 - [Rusty Key (Mystic Carrion)](https://bg3.wiki/wiki/Rusty_Key_(Mystic_Carrion))
-- [Staff of Cherished Necromancy](https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy)
-- [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation) – in the Gilded Chest
+- [Staff of Cherished Necromancy](../equipment/weapons/staff-of-cherished-necromancy.md)
+- [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) – in the Gilded Chest
 
 ## Related quests
 
-- [End Mystic Carrion's Immortality](https://bg3.wiki/wiki/End_Mystic_Carrion%27s_Immortality)
-- [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant)
+- [End Mystic Carrion's Immortality](https://bg3.wiki/wiki/End_Mystic_Carrion's_Immortality)
+- [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant)
 - [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
-- [Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome)
+- [Unlock the Ancient Tome](../quests/unlock-the-ancient-tome.md)
 
 ## Related literature
 
-- [A Mummy's Memories](https://bg3.wiki/wiki/A_Mummy%27s_Memories)
+- [A Mummy's Memories](https://bg3.wiki/wiki/A_Mummy's_Memories)
 - [Acquisitions Record](https://bg3.wiki/wiki/Acquisitions_Record)
 - [Blood-Stained Warning](https://bg3.wiki/wiki/Blood-Stained_Warning)
 - [Evil evil evil](https://bg3.wiki/wiki/Evil_evil_evil)
 - [Funerary Jar Form and Function](https://bg3.wiki/wiki/Funerary_Jar_Form_and_Function)
 - [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras)
-- [Parchment (Jannath's Estate)](https://bg3.wiki/wiki/Parchment_(Jannath%27s_Estate))
+- [Parchment (Jannath's Estate)](https://bg3.wiki/wiki/Parchment_(Jannath's_Estate))
 - [Parchment (Lower City)](https://bg3.wiki/wiki/Parchment_(Lower_City))
 - [Please, understand](https://bg3.wiki/wiki/Please,_understand)
 - [Post House Delivery Complaints](https://bg3.wiki/wiki/Post_House_Delivery_Complaints)
 - [Request for further Consultation](https://bg3.wiki/wiki/Request_for_further_Consultation)
 - [Threat from Mystic Carrion](https://bg3.wiki/wiki/Threat_from_Mystic_Carrion)
-- [Thrumbo's Note](https://bg3.wiki/wiki/Thrumbo%27s_Note)
+- [Thrumbo's Note](https://bg3.wiki/wiki/Thrumbo's_Note)
 
 ## Notes
 
-1. ↑ It is not necessary to pay Mystic Carrion to advance the quest [Unlock the Ancient Tome](https://bg3.wiki/wiki/Unlock_the_Ancient_Tome), although doing so provides some hints and leads to an interesting cut scene.
+1. ↑ It is not necessary to pay Mystic Carrion to advance the quest [Unlock the Ancient Tome](../quests/unlock-the-ancient-tome.md), although doing so provides some hints and leads to an interesting cut scene.
 
 ## Bugs
 

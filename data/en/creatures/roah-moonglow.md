@@ -52,7 +52,7 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
@@ -62,15 +62,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -78,7 +78,7 @@ Female
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -136,11 +136,11 @@ Female
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -194,11 +194,11 @@ Female
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -252,11 +252,11 @@ Female
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -280,7 +280,7 @@ Female
 
 `GOB_Quartermaster`
 
-**Roah Moonglow** is a halfling [Trader](https://bg3.wiki/wiki/Trader) and member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) who first appears in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) within the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp).
+**Roah Moonglow** is a halfling [Trader](../core-rules/traders.md) and member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) who first appears in the [Shattered Sanctum](../locations/shattered-sanctum.md) within the [Goblin Camp](../locations/goblin-camp.md).
 
 > “ Hm. Are you, by any chance, the bad smell that followed me up from the sewer? „
 
@@ -290,15 +290,15 @@ Female
 
 ### Act One
 
-Roah is an unscrupulous trader who has come to the goblin camp with the intention of buying goblin prisoners as slaves and selling Smokepowder. She is disappointed that the goblins are no longer willing to sell their prisoners, since they are now sending them to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). She is more than willing to trade with the party, if they have coin.
+Roah is an unscrupulous trader who has come to the goblin camp with the intention of buying goblin prisoners as slaves and selling Smokepowder. She is disappointed that the goblins are no longer willing to sell their prisoners, since they are now sending them to [Moonrise Towers](../locations/moonrise-towers.md). She is more than willing to trade with the party, if they have coin.
 
-Roah is west of the central chamber of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 275 Y: -29, and is accompanied by her bodyguards, [Erna](https://bg3.wiki/wiki/Erna) and [Yerle](https://bg3.wiki/wiki/Yerle).
+Roah is west of the central chamber of the [Shattered Sanctum](../locations/shattered-sanctum.md) at X: 275 Y: -29, and is accompanied by her bodyguards, [Erna](https://bg3.wiki/wiki/Erna) and [Yerle](https://bg3.wiki/wiki/Yerle).
 
 If the party recognizes Roah as a member of the Zhentarim, and [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) has already been completed, it is possible to bring this up with her and receive the same "friend of the family" discount [Brem](https://bg3.wiki/wiki/Brem) provides after that quest.
 
-However, if the party attacked and killed everyone in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement), regardless of whether they have completed [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) they instead have the option of bringing up the killings in conversation with Roah. If they do, Roah reacts (understandably) negatively and allows the character one last opportunity to trade with her. Subsequent attempts to trade are rebuffed with a threat of reprisals by the Zhentarim, although other party members may still trade with her normally.
+However, if the party attacked and killed everyone in the [Zhentarim Basement](../locations/zhentarim-basement.md), regardless of whether they have completed [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) they instead have the option of bringing up the killings in conversation with Roah. If they do, Roah reacts (understandably) negatively and allows the character one last opportunity to trade with her. Subsequent attempts to trade are rebuffed with a threat of reprisals by the Zhentarim, although other party members may still trade with her normally.
 
-If Roah is killed in [Act One](https://bg3.wiki/wiki/Act_One), the party misses out on purchasing items from her shop in [Act Two](https://bg3.wiki/wiki/Act_Two).
+If Roah is killed in [Act One](../quests/acts/act-one.md), the party misses out on purchasing items from her shop in [Act Two](../quests/acts/act-two.md).
 
 ## Roah Moonglow (Act Two)
 
@@ -342,8 +342,8 @@ If Roah is killed in [Act One](https://bg3.wiki/wiki/Act_One), the party misses 
 
 ## Features
 
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 
 ## Explorer Difficulty Stats
 
@@ -381,8 +381,8 @@ If Roah is killed in [Act One](https://bg3.wiki/wiki/Act_One), the party misses 
 
 ## Features
 
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 
 ## Tactician Difficulty Stats
 
@@ -420,8 +420,8 @@ If Roah is killed in [Act One](https://bg3.wiki/wiki/Act_One), the party misses 
 
 ## Features
 
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 
 ## Technical
 
@@ -429,7 +429,7 @@ If Roah is killed in [Act One](https://bg3.wiki/wiki/Act_One), the party misses 
 
 `MOO_ZhentQuartermaster`
 
-The Zhentarim trader travels to the entry hall of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -174 Y: -176. Roah mentions the lucrative smuggling she does for the cult of the Absolute. [Rogues](https://bg3.wiki/wiki/Rogue) receive a special dialogue option to use Thieves' Cant to ask for a discount and party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background receive the inspiration [War Profiteer](https://bg3.wiki/wiki/Criminal#War_Profiteer) if a party member trades with Roah.
+The Zhentarim trader travels to the entry hall of [Moonrise Towers](../locations/moonrise-towers.md) at X: -174 Y: -176. Roah mentions the lucrative smuggling she does for the cult of the Absolute. [Rogues](../classes/rogue.md) receive a special dialogue option to use Thieves' Cant to ask for a discount and party members with the [Criminal](../backgrounds/criminal.md) background receive the inspiration [War Profiteer](../backgrounds/criminal.md) if a party member trades with Roah.
 
 ## Roah Moonglow (Act Three)
 
@@ -475,8 +475,8 @@ Lucretia of the Zhentarim
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 
 ## Explorer Difficulty Stats
 
@@ -514,8 +514,8 @@ Lucretia of the Zhentarim
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 
 ## Tactician Difficulty Stats
 
@@ -553,16 +553,16 @@ Lucretia of the Zhentarim
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 
-If Roah survives to [Act Three](https://bg3.wiki/wiki/Act_Three) she moves to the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) of the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) and is making a deal with ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger)), after the party has first encountered [Minsc](https://bg3.wiki/wiki/Minsc) in [The Counting House](https://bg3.wiki/wiki/The_Counting_House). Although she is part of the ensuing battle, she flees from the sewers if not immediately killed.
+If Roah survives to [Act Three](../quests/acts/act-three.md) she moves to the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) of the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) and is making a deal with ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger)), after the party has first encountered [Minsc](minsc.md) in [The Counting House](../locations/the-counting-house.md). Although she is part of the ensuing battle, she flees from the sewers if not immediately killed.
 
 It is possible to trade with Roah during the Minsc dialogue preceeding the fight. Depending on the party's future choices, it might be the last opportunity to acquire her items. If she is killed, the 10,000 gold pilfered from the Bank Vault is in her inventory.
 
-At the [Guildhall](https://bg3.wiki/wiki/Guildhall), Roah and her Zhentarim attempt to stage a coup to replace [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) as leader of the Guild. After the battle, if Roah survives this conflict, she moves into the former Guild Master's office and resumes being a trader with her existing inventory. After she has assumed her new office, the first time Roah is spoken to, the party can cross her by taking over the Guild, which results in her and the surviving Zhentarim becoming hostile.
+At the [Guildhall](https://bg3.wiki/wiki/Guildhall), Roah and her Zhentarim attempt to stage a coup to replace [Nine-Fingers Keene](nine-fingers-keene.md) as leader of the Guild. After the battle, if Roah survives this conflict, she moves into the former Guild Master's office and resumes being a trader with her existing inventory. After she has assumed her new office, the first time Roah is spoken to, the party can cross her by taking over the Guild, which results in her and the surviving Zhentarim becoming hostile.
 
-If Roah is dead, or dies prior to Act Three, she is replaced by [Friol](https://bg3.wiki/wiki/Friol).
+If Roah is dead, or dies prior to Act Three, she is replaced by [Friol](friol.md).
 
 ## Store
 
@@ -570,85 +570,85 @@ If Roah is dead, or dies prior to Act Three, she is replaced by [Friol](https://
 
 #### Act One
 
-In the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), Roah sells:
+In the [Shattered Sanctum](../locations/shattered-sanctum.md), Roah sells:
 
 *Corresponds to `GOB_Quartermaster`*
 
-- [Blooded Greataxe](https://bg3.wiki/wiki/Blooded_Greataxe)
-- [Bow of Awareness](https://bg3.wiki/wiki/Bow_of_Awareness)
-- [Gold Wyrmling Staff](https://bg3.wiki/wiki/Gold_Wyrmling_Staff)
-- [Hunter's Dagger](https://bg3.wiki/wiki/Hunter%27s_Dagger)
-- [Monster Slayer Glaive](https://bg3.wiki/wiki/Monster_Slayer_Glaive)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility)
+- [Blooded Greataxe](../equipment/weapons/blooded-greataxe.md)
+- [Bow of Awareness](../equipment/weapons/bow-of-awareness.md)
+- [Gold Wyrmling Staff](../equipment/weapons/gold-wyrmling-staff.md)
+- [Hunter's Dagger](../equipment/weapons/hunters-dagger.md)
+- [Monster Slayer Glaive](../equipment/weapons/monster-slayer-glaive.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
 
 #### Act Two
 
-In [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Roah sells these new items in addition to her previous stock:
+In [Moonrise Towers](../locations/moonrise-towers.md), Roah sells these new items in addition to her previous stock:
 
 *Corresponds to `MOO_ZhentQuartermaster`*
 
-- [Armour of Devotion](https://bg3.wiki/wiki/Armour_of_Devotion)
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive)
+- [Armour of Devotion](../equipment/armour/armour-of-devotion.md)
+- [Drakethroat Glaive](../equipment/weapons/drakethroat-glaive.md)
 - [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing)
-- [Marksmanship Hat](https://bg3.wiki/wiki/Marksmanship_Hat)
-- [Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser)
-- [Poisoner's Ring](https://bg3.wiki/wiki/Poisoner%27s_Ring)
-- [Ring of Spiteful Thunder](https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder)
-- [Sharpened Snare Cuirass](https://bg3.wiki/wiki/Sharpened_Snare_Cuirass)
+- [Marksmanship Hat](../equipment/headwear/marksmanship-hat.md)
+- [Ne'er Misser](../equipment/weapons/neer-misser.md)
+- [Poisoner's Ring](../equipment/rings/poisoners-ring.md)
+- [Ring of Spiteful Thunder](../equipment/rings/ring-of-spiteful-thunder.md)
+- [Sharpened Snare Cuirass](../equipment/armour/sharpened-snare-cuirass.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Bane](https://bg3.wiki/wiki/Bane_(spell)) (Action + Level 1 Spell Slot)
+[Bane](../spells/level-1/bane-spell.md) (Action + Level 1 Spell Slot)
 
-Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) (Action + Level 1 Spell Slot)
+[Faerie Fire](../spells/level-1/faerie-fire.md) (Action + Level 1 Spell Slot)
 
-All targets within the light turn visible, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them have [Advantage](https://bg3.wiki/wiki/Advantage).
+All targets within the light turn visible, and [Attack Rolls](../core-rules/attacks.md) against them have [Advantage](../core-rules/advantage.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) (Action + Level 2 Spell Slot)
+[Invisibility](../spells/level-2/invisibility-spell.md) (Action + Level 2 Spell Slot)
 
-Touch a creature to turn it [Invisible](https://bg3.wiki/wiki/Invisible). Attacks against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). It attacks with [Advantage](https://bg3.wiki/wiki/Advantage).
+Touch a creature to turn it [Invisible](../conditions/invisible.md). Attacks against it have [Disadvantage](../core-rules/advantage.md). It attacks with [Advantage](../core-rules/advantage.md).
 
-[Invisibility](https://bg3.wiki/wiki/Invisible_(condition)) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](https://bg3.wiki/wiki/Invisibility_(spell)#Notes)]*
+[Invisibility](../conditions/invisible.md) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](../spells/level-2/invisibility-spell.md)]*
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) (Action)
+[Vicious Mockery](../spells/level-0/vicious-mockery.md) (Action)
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next [Attack Roll](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
@@ -656,11 +656,11 @@ Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on 
 - [Intricate Key](https://bg3.wiki/wiki/Intricate_Key)
 - [Scroll of Fire Bolt](https://bg3.wiki/wiki/Scroll_of_Fire_Bolt)
 - [Scroll of Ray of Frost](https://bg3.wiki/wiki/Scroll_of_Ray_of_Frost)
-- [Temple Trader's Key](https://bg3.wiki/wiki/Temple_Trader%27s_Key)
+- [Temple Trader's Key](https://bg3.wiki/wiki/Temple_Trader's_Key)
 
 ## Idle banter
 
-Roah is occassionally approached by [Klagga](https://bg3.wiki/wiki/Klagga) in [Act One](https://bg3.wiki/wiki/Act_One)
+Roah is occassionally approached by [Klagga](https://bg3.wiki/wiki/Klagga) in [Act One](../quests/acts/act-one.md)
 
 [1]
 
@@ -684,7 +684,7 @@ Inside Moonrise Towers, Roah has idle exchanges with her guards.
 -
   - **Yerle**: Too damn friendly, you ask me. Gods-fearing folk ought to be more... *fearful.*
 -
-  - **Roah Moonglow**: Why not join this [Absolute](https://bg3.wiki/wiki/Absolute), see what all the fuss is about?
+  - **Roah Moonglow**: Why not join this [Absolute](../unsorted/absolute.md), see what all the fuss is about?
 -
   - **Yerle**: ...I'll stick with the monster I know, thanks.
 
@@ -713,8 +713,8 @@ Inside Moonrise Towers, Roah has idle exchanges with her guards.
 ## Related Quests
 
 - [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath%27s_Gold)
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Notes and references
 

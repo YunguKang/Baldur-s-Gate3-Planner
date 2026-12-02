@@ -29,7 +29,7 @@ wiki_categories:
 
 # Shadowheart
 
-| Overview | [Approval](https://bg3.wiki/wiki/Shadowheart/Approval) | [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval) | [Banter](https://bg3.wiki/wiki/Shadowheart/Banter) | [Location Remarks](https://bg3.wiki/wiki/Shadowheart/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) | [Cinematics](https://bg3.wiki/wiki/Shadowheart/Cinematics) |
+| Overview | [Approval](https://bg3.wiki/wiki/Shadowheart/Approval) | [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval) | [Banter](../characters/banter/shadowheart-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Shadowheart/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) | [Cinematics](https://bg3.wiki/wiki/Shadowheart/Cinematics) |
 |---|---|---|---|---|---|---|
 
 ## Shadowheart
@@ -58,7 +58,7 @@ Female
 
 ### Role
 
-[Origin character](https://bg3.wiki/wiki/Origin_character)<br>[Companion](https://bg3.wiki/wiki/Companion)
+[Origin character](https://bg3.wiki/wiki/Origin_character)<br>[Companion](../characters/companions.md)
 
 ### Family
 
@@ -66,21 +66,21 @@ Female
 
 ### Hometown
 
-[Moonhaven](https://bg3.wiki/wiki/Blighted_Village)
+[Moonhaven](../meta/blighted-village.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -88,19 +88,19 @@ Female
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain)
+[Trickery Domain](../classes/subclasses/trickery-domain.md)
 
 ### Deity
 
-[Shar](https://bg3.wiki/wiki/Shar) / [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne)
+[Shar](shar.md) / [Selûne](selune.md)
 
 ### Background
 
-[Acolyte](https://bg3.wiki/wiki/Acolyte)[1]
+[Acolyte](../backgrounds/acolyte.md)[1]
 
 - Balanced
 
@@ -148,10 +148,10 @@ Female
 
 ## Features
 
-- [**Civil Militia**](https://bg3.wiki/wiki/Civil_Militia)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [spears](https://bg3.wiki/wiki/Spears), [pikes](https://bg3.wiki/wiki/Pikes), [halberds](https://bg3.wiki/wiki/Halberds), [glaives](https://bg3.wiki/wiki/Glaives), [light armour](https://bg3.wiki/wiki/Light_armour), and [shields](https://bg3.wiki/wiki/Shields).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Fear of Wolves**](https://bg3.wiki/wiki/Fear_of_Wolves)When within 9 m (30 ft) of a wolf, must roll a [DC](https://bg3.wiki/wiki/DC) 15 [WIS](https://bg3.wiki/wiki/WIS) [save](https://bg3.wiki/wiki/Saving_throw) or become [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
+- [**Civil Militia**](../features/passive/civil-militia.md)Has [proficiency](../core-rules/proficiency.md) with [spears](../equipment/other/spears.md), [pikes](../equipment/other/pikes.md), [halberds](../equipment/other/halberds.md), [glaives](../equipment/other/glaives.md), [light armour](../equipment/armour/armour.md), and [shields](../equipment/other/shields-equipment.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Fear of Wolves**](https://bg3.wiki/wiki/Fear_of_Wolves)When within 9 m (30 ft) of a wolf, must roll a [DC](../core-rules/dice-rolls.md) 15 [WIS](../core-rules/abilities/wisdom.md) [save](../core-rules/saving-throws.md) or become [Frightened](../conditions/frightened.md).
 
 ## Technical
 
@@ -189,9 +189,9 @@ Female
 
 `EQ_Shadowheart`
 
-**Shadowheart** (born Jenevelle Hallowleaf)[2] is an [Origin character](https://bg3.wiki/wiki/Origin_character) and a recruitable [companion](https://bg3.wiki/wiki/Companion) who can be [romanced](https://bg3.wiki/wiki/Romance) by characters of any gender. She is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) and a [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) [Cleric](https://bg3.wiki/wiki/Cleric) with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background. Shadowheart can be first found on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the prologue where she serves as a temporary companion, and can be properly recruited at various points in [Act One](https://bg3.wiki/wiki/Act_One).
+**Shadowheart** (born Jenevelle Hallowleaf)[2] is an [Origin character](https://bg3.wiki/wiki/Origin_character) and a recruitable [companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. She is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) and a [Trickery Domain](../classes/subclasses/trickery-domain.md) [Cleric](../classes/cleric.md) with the [Acolyte](../backgrounds/acolyte.md) background. Shadowheart can be first found on the [Nautiloid](../locations/nautiloid.md) during the prologue where she serves as a temporary companion, and can be properly recruited at various points in [Act One](../quests/acts/act-one.md).
 
-As a loyal servant of the goddess [Shar](https://bg3.wiki/wiki/Shar), Shadowheart can be cold and calculating, willing to do whatever is necessary to serve the Dark Lady with utter devotion.
+As a loyal servant of the goddess [Shar](shar.md), Shadowheart can be cold and calculating, willing to do whatever is necessary to serve the Dark Lady with utter devotion.
 
 > “ We're in this together, but I'll happily go it alone. My faith will keep me company. „
 
@@ -199,21 +199,21 @@ As a loyal servant of the goddess [Shar](https://bg3.wiki/wiki/Shar), Shadowhear
 
 ## Overview
 
-> For a full overview of Shadowheart's starting features, see the articles [Cleric](https://bg3.wiki/wiki/Cleric), [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain) and [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf).
+> For a full overview of Shadowheart's starting features, see the articles [Cleric](../classes/cleric.md), [Trickery Domain](../classes/subclasses/trickery-domain.md) and [High Half-Elf](../races/half-elf.md).
 
 ### Background
 
-A devout follower of the Lady of Loss, Shadowheart is the sole survivor of a holy mission undertaken on the Mistress of the Night's behest. She alone is left to deliver a relic of immense power to her coven in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) while threatened by a strange new magic that is burgeoning from within. Her faith plays an important part in her story throughout the game, and she can be steered towards or away from it.
+A devout follower of the Lady of Loss, Shadowheart is the sole survivor of a holy mission undertaken on the Mistress of the Night's behest. She alone is left to deliver a relic of immense power to her coven in [Baldur's Gate](../locations/baldurs-gate.md) while threatened by a strange new magic that is burgeoning from within. Her faith plays an important part in her story throughout the game, and she can be steered towards or away from it.
 
 ### Starting class
 
-Before she is recruited, Shadowheart is a level 1 Cleric with the following [Ability Scores](https://bg3.wiki/wiki/Ability_Scores): 12 STR, 13 DEX, 14 CON, 10 INT, 15 WIS, 8 CHA. If Shadowheart is recruited, she reverts to a level 1 [Cleric](https://bg3.wiki/wiki/Cleric) of the [Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain), with the standard ability scores for that [subclass](https://bg3.wiki/wiki/Class). This gives her access to [Spellcasting](https://bg3.wiki/wiki/Spells) – with a particular focus on [Illusion](https://bg3.wiki/wiki/Illusion) magic – and [Blessing of the Trickster](https://bg3.wiki/wiki/Blessing_of_the_Trickster), a class action that grants another creature [advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks. This makes her an ideal support character, albeit with few offensive options.
+Before she is recruited, Shadowheart is a level 1 Cleric with the following [Ability Scores](../core-rules/abilities.md): 12 STR, 13 DEX, 14 CON, 10 INT, 15 WIS, 8 CHA. If Shadowheart is recruited, she reverts to a level 1 [Cleric](../classes/cleric.md) of the [Trickery Domain](../classes/subclasses/trickery-domain.md), with the standard ability scores for that [subclass](../classes/classes.md). This gives her access to [Spellcasting](../spells/spells.md) – with a particular focus on [Illusion](../lists/illusion.md) magic – and [Blessing of the Trickster](../features/actions/blessing-of-the-trickster.md), a class action that grants another creature [advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks. This makes her an ideal support character, albeit with few offensive options.
 
 ### Special features
 
-- Shadowheart has the passive [Fear of Wolves](https://bg3.wiki/wiki/Fear_of_Wolves): whenever a wolf approaches her, she must make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [saving throw](https://bg3.wiki/wiki/Saving_throw) or become [Frightened](https://bg3.wiki/wiki/Frightened).
-- [Shar](https://bg3.wiki/wiki/Shar), Shadowheart's goddess, plays an integral part in her story, and is far more involved in her life than the standard Cleric class experience.
-- Shar's patronage grants Shadowheart resistance to all but the most potent exposure to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands); she only needs protection in areas where the curse is strongest.
+- Shadowheart has the passive [Fear of Wolves](https://bg3.wiki/wiki/Fear_of_Wolves): whenever a wolf approaches her, she must make a [Wisdom](../core-rules/abilities/wisdom.md) [saving throw](../core-rules/saving-throws.md) or become [Frightened](../conditions/frightened.md).
+- [Shar](shar.md), Shadowheart's goddess, plays an integral part in her story, and is far more involved in her life than the standard Cleric class experience.
+- Shar's patronage grants Shadowheart resistance to all but the most potent exposure to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md); she only needs protection in areas where the curse is strongest.
 
 ### Personal quest
 
@@ -223,7 +223,7 @@ Three further subquests are available which tie into her personal quest: [The Ch
 
 ### Recruitment
 
-Shadowheart can be recruited as a temporary companion during the [Prologue](https://bg3.wiki/wiki/Prologue) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) by freeing her from the [mind flayer](https://bg3.wiki/wiki/Mind_flayer) pod; she can become a permanent companion during [Act One](https://bg3.wiki/wiki/Act_One).
+Shadowheart can be recruited as a temporary companion during the [Prologue](../quests/escape-the-nautiloid.md) on the [Nautiloid](../locations/nautiloid.md) by freeing her from the [mind flayer](../races/mind-flayer.md) pod; she can become a permanent companion during [Act One](../quests/acts/act-one.md).
 
 #### Prologue
 
@@ -239,15 +239,15 @@ If she is freed, Shadowheart joins the party as a temporary companion but leaves
 
 #### Act One
 
-- If freed from her pod during the prologue, Shadowheart is on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) in the [Wilderness](https://bg3.wiki/wiki/Wilderness), lying unconscious on the ground. She wakes up if interacted with. If she was not freed from her pod, Shadowheart instead is attempting to gain entry to the nearby [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt). Either way, she can be invited to form a party (or join an existing one) after speaking with her.
-- If Shadowheart is not spoken with immediately on the Ravaged Beach, she moves to the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) on her own searching for a healer; she can be spoken with there and invited to join the party.
-- If the party enters the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) without recruiting Shadowheart, she shows up and saves the party from the Voice of the Absolute using the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact). If she is not recruited then, she can be convinced to wait there, or fought to the death.
+- If freed from her pod during the prologue, Shadowheart is on the [Ravaged Beach](../locations/ravaged-beach.md) in the [Wilderness](https://bg3.wiki/wiki/Wilderness), lying unconscious on the ground. She wakes up if interacted with. If she was not freed from her pod, Shadowheart instead is attempting to gain entry to the nearby [Dank Crypt](../locations/overgrown-ruins.md). Either way, she can be invited to form a party (or join an existing one) after speaking with her.
+- If Shadowheart is not spoken with immediately on the Ravaged Beach, she moves to the [Druid Grove](../locations/emerald-grove.md) on her own searching for a healer; she can be spoken with there and invited to join the party.
+- If the party enters the [Goblin Camp](../locations/goblin-camp.md) without recruiting Shadowheart, she shows up and saves the party from the Voice of the Absolute using the [Mysterious Artefact](../items/other/mysterious-artefact.md). If she is not recruited then, she can be convinced to wait there, or fought to the death.
 - If the party ignores the Goblin Camp and walks toward the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), Shadowheart shows up there and saves the party from the Voice as they attempt to cross the bridge into the main area.
-- If the party ignores both the Goblin Camp and the Mountain Pass, and enters the [Underdark](https://bg3.wiki/wiki/Underdark) without her, Shadowheart ultimately appears there and saves the party from the Voice of the Absolute as they enter the elevator to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- If the party ignores both the Goblin Camp and the Mountain Pass, and enters the [Underdark](../locations/underdark.md) without her, Shadowheart ultimately appears there and saves the party from the Voice of the Absolute as they enter the elevator to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 #### Leaving the party
 
-If the player character sides with Lae'Zel in their confrontation, tries to enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) without the [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night) or enters it without her, allows [Balthazar](https://bg3.wiki/wiki/Balthazar) to retrieve [The Nightsong](https://bg3.wiki/wiki/Aylin), attempts to plead against her crusade on killing Aylin, offers her to [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) in exchange for Sharran aid in fighting the Absolute, or kills her parents after rescuing them in [Act Three](https://bg3.wiki/wiki/Act_Three), Shadowheart permanently leaves the party.
+If the player character sides with Lae'Zel in their confrontation, tries to enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) without the [Spear of Night](../equipment/weapons/spear-of-night.md) or enters it without her, allows [Balthazar](balthazar.md) to retrieve [The Nightsong](aylin.md), attempts to plead against her crusade on killing Aylin, offers her to [Viconia DeVir](viconia-devir.md) in exchange for Sharran aid in fighting the Absolute, or kills her parents after rescuing them in [Act Three](../quests/acts/act-three.md), Shadowheart permanently leaves the party.
 
 ### Approval
 
@@ -259,13 +259,13 @@ Selûne
 
 and Selûnites in general.
 
-Shadowheart greatly values her privacy. She dislikes those who pry for details on her personal life, her faith or (should they learn of it) disapprove of her worship of Shar, as well as those who press for responses to questions she has already declined to answer. Shadowheart also has has a dry, witty,[4] cynical, and often biting sense of humor, which softens somewhat towards the player character if she is [romanced](https://bg3.wiki/wiki/Shadowheart/Romance). She does not like needless cruelty or violence and can respond unfavourably to others being too open with untrustworthy or unknown individuals. Straying from Shar's mandates results in Shadowheart being punished through the wound in her right hand, a reminder to follow [Shar's](https://bg3.wiki/wiki/Shar) wishes.
+Shadowheart greatly values her privacy. She dislikes those who pry for details on her personal life, her faith or (should they learn of it) disapprove of her worship of Shar, as well as those who press for responses to questions she has already declined to answer. Shadowheart also has has a dry, witty,[4] cynical, and often biting sense of humor, which softens somewhat towards the player character if she is [romanced](https://bg3.wiki/wiki/Shadowheart/Romance). She does not like needless cruelty or violence and can respond unfavourably to others being too open with untrustworthy or unknown individuals. Straying from Shar's mandates results in Shadowheart being punished through the wound in her right hand, a reminder to follow [Shar's](shar.md) wishes.
 
 ### Romance
 
 > Main article: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
 
-Shadowheart can be romanced by characters of any gender, and is one of the few characters willing to share an intimate relationship. Throughout it, she deals with the topic of her identity and how the idea of love fits the Sharran concept of self-sacrifice for their goddess. Shadowheart has unique dialogue options available if she is romanced by a [Selûnite](https://bg3.wiki/wiki/Selune) cleric. [5]
+Shadowheart can be romanced by characters of any gender, and is one of the few characters willing to share an intimate relationship. Throughout it, she deals with the topic of her identity and how the idea of love fits the Sharran concept of self-sacrifice for their goddess. Shadowheart has unique dialogue options available if she is romanced by a [Selûnite](selune.md) cleric. [5]
 
 > “ I'm not half as mysterious as you might think. Respect my privacy, my beliefs, keep us focused on finding a cure... If you do that, well... I see no reason why we shouldn't get closer. „
 
@@ -275,7 +275,7 @@ Shadowheart can be romanced by characters of any gender, and is one of the few c
 
 > Main article: [Nightsong points](https://bg3.wiki/wiki/Nightsong_points)
 
-Shadowheart has a unique secondary approval system, influencing the choices in [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) and [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic)
+Shadowheart has a unique secondary approval system, influencing the choices in [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) and [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md)
 
 ## Description
 
@@ -291,29 +291,29 @@ After the events of [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Sha
 
 Zealously devoted, independent and headstrong, Shadowheart prefers pragmatic solutions to problems, decisive action in the face of uncertainty and remaining uninvolved in the affairs of others. While she initially seems guarded and reserved – hesitant to reveal information about herself – she is in fact amnesiac, with little memory of her own past. Fiercely devoted to Shar, she does not tolerate slights against her goddess, often reacting defensively. Trained in Sharran ways, she is also not above forceful, ruthless actions, duplicity, or even killing in order to achieve her goals.
 
-Still, given her youngest years of upbringing, Shadowheart displays traits that are often at odds with her Sharran training. She has a fondness for flowers and animals, disapproves of indiscriminate violence, prefers relatively peaceful resolutions to conflicts when possible and often sympathizes with the plights of party members. She can be as sarcastic as [Astarion](https://bg3.wiki/wiki/Astarion) and does not shy away from dark humour. She is introspective and often harbours doubts as can be seen by romancing her and, when guided away from Shar, is much more open and honest with her feelings.
+Still, given her youngest years of upbringing, Shadowheart displays traits that are often at odds with her Sharran training. She has a fondness for flowers and animals, disapproves of indiscriminate violence, prefers relatively peaceful resolutions to conflicts when possible and often sympathizes with the plights of party members. She can be as sarcastic as [Astarion](astarion.md) and does not shy away from dark humour. She is introspective and often harbours doubts as can be seen by romancing her and, when guided away from Shar, is much more open and honest with her feelings.
 
 ## History
 
 ### Early life
 
-Born to parents [Arnell](https://bg3.wiki/wiki/Arnell_Hallowleaf) and [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf), Jenevelle, as she was named, was raised in a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) household in the forests outside [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[10] Devout followers of the Moonmaiden, they worshipped her in quiet seclusion away from the city, raising young Jenevelle in the ways of Selûne. In time, she would take part of an ancient Selûnite initiation rite: left to her own devices in the wilds, she would have to rely on her skills and faith to fend for herself, proving herself as a devout believer once she returned.[11]
+Born to parents [Arnell](https://bg3.wiki/wiki/Arnell_Hallowleaf) and [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf), Jenevelle, as she was named, was raised in a [Selûnite](selune.md) household in the forests outside [Baldur's Gate](../locations/baldurs-gate.md).[10] Devout followers of the Moonmaiden, they worshipped her in quiet seclusion away from the city, raising young Jenevelle in the ways of Selûne. In time, she would take part of an ancient Selûnite initiation rite: left to her own devices in the wilds, she would have to rely on her skills and faith to fend for herself, proving herself as a devout believer once she returned.[11]
 
-Yet [Shar](https://bg3.wiki/wiki/Shar), [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) dark sister, had other plans for the child and commanded [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) (along with her cadre of Sharrans) to kidnap her, turn her to Shar, and groom her to replace Viconia as [Mother Superior](https://bg3.wiki/wiki/Shar#Ranks_of_the_Church_of_Shar_from_highest_to_lowest:) of Baldur's Gate.[12] Arnell had learned of the first part of this plan - the kidnapping ploy - after capturing a Sharran spy. Taking his wolf form, he then raced towards Jenevelle. But young Jenevelle never learned of her father's curse of lycanthropy, and instead of being rescued by her father, all she saw was a great wolf hunting her.[13] The Sharrans caught up to the pair and kidnapped both, taking them to a secret cloister of the Dark Lady in Baldur's Gate.
+Yet [Shar](shar.md), [Selûne's](selune.md) dark sister, had other plans for the child and commanded [Viconia DeVir](viconia-devir.md) (along with her cadre of Sharrans) to kidnap her, turn her to Shar, and groom her to replace Viconia as [Mother Superior](shar.md) of Baldur's Gate.[12] Arnell had learned of the first part of this plan - the kidnapping ploy - after capturing a Sharran spy. Taking his wolf form, he then raced towards Jenevelle. But young Jenevelle never learned of her father's curse of lycanthropy, and instead of being rescued by her father, all she saw was a great wolf hunting her.[13] The Sharrans caught up to the pair and kidnapped both, taking them to a secret cloister of the Dark Lady in Baldur's Gate.
 
 ### Life as a Sharran
 
-Jenevelle was brought to the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), a Sharran temple in Baldur's Gate set up and run by Mother Superior Viconia DeVir after her previous endeavours in [Waterdeep](https://bg3.wiki/wiki/Waterdeep) were ended.[14] Viconia then undertook Shar's command to mould young Jenevelle into a champion of the Dark Lady and her eventual successor as [Mother Superior](https://bg3.wiki/wiki/Shar#Ranks_of_the_Church_of_Shar_from_highest_to_lowest:). At first Jenevelle resisted her indoctrination, but the brutal training she was put through, being lied to that her parents perished defending her from wolves, as well as repeated forced use of the temple's [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss), slowly erased her past and in time forged her new identity as Shadowheart, a name she chose for herself to honour The Dark Lady.[15] Her conversion to Shar ultimately took almost half a century.[16]
+Jenevelle was brought to the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), a Sharran temple in Baldur's Gate set up and run by Mother Superior Viconia DeVir after her previous endeavours in [Waterdeep](https://bg3.wiki/wiki/Waterdeep) were ended.[14] Viconia then undertook Shar's command to mould young Jenevelle into a champion of the Dark Lady and her eventual successor as [Mother Superior](shar.md). At first Jenevelle resisted her indoctrination, but the brutal training she was put through, being lied to that her parents perished defending her from wolves, as well as repeated forced use of the temple's [Mirror of Loss](../meta/mirror-of-loss.md), slowly erased her past and in time forged her new identity as Shadowheart, a name she chose for herself to honour The Dark Lady.[15] Her conversion to Shar ultimately took almost half a century.[16]
 
-The Mother Superior was especially cruel with Shadowheart, forcing her to use the Mirror of Loss more than any other acolyte. Under Viconia's watchful eye and no longer recognizing her parents, Shadowheart was forced to repeatedly torture and practice her newfound skills on them.[17] Still, Shadowheart was able to retain a few memories from her past thanks to Rennald, a young [tiefling](https://bg3.wiki/wiki/Tiefling) acolyte undergoing similar training. Any time she was subjected to mirror training, he did his best to remind Shadowheart who she was afterwards.[18] Thanks to him, and whatever scattered notes Shadowheart was able to jot down between mirror trainings,[19] Shadowheart was able to retain some parts of her own identity, such as her fondness for flowers and animals. The two became good friends, and one of the few blessings during Shadowheart's time in the cloister.
+The Mother Superior was especially cruel with Shadowheart, forcing her to use the Mirror of Loss more than any other acolyte. Under Viconia's watchful eye and no longer recognizing her parents, Shadowheart was forced to repeatedly torture and practice her newfound skills on them.[17] Still, Shadowheart was able to retain a few memories from her past thanks to Rennald, a young [tiefling](../races/tiefling.md) acolyte undergoing similar training. Any time she was subjected to mirror training, he did his best to remind Shadowheart who she was afterwards.[18] Thanks to him, and whatever scattered notes Shadowheart was able to jot down between mirror trainings,[19] Shadowheart was able to retain some parts of her own identity, such as her fondness for flowers and animals. The two became good friends, and one of the few blessings during Shadowheart's time in the cloister.
 
 ### Hunting after the mysterious artefact
 
-At some point during Shadowheart's last stages of training, whispers of the rise of a mysterious cult reached the Mother Superior's ears. This [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) as it was being called, was quickly gaining traction among the populace and threatened Sharran influence over the city.[20] As luck would have it, the Sharrans captured a [Githyanki](https://bg3.wiki/wiki/Githyanki) scout who,[21] after being subjected to merciless torture, revealed the existence of a githyanki artefact of immense power such that the cult became desperate to find, lest it be used against them.[22] Such an artefact could prove an asset for the Sharrans in thwarting the absolutist presence in the city, so the Mother Superior quickly formed a party of elite devouts, tasking them with its retrieval.[23] Though deemed a suicide mission, Shadowheart and four other companions set out to fulfil what they believed were Shar's commands.
+At some point during Shadowheart's last stages of training, whispers of the rise of a mysterious cult reached the Mother Superior's ears. This [Cult of the Absolute](../unsorted/absolute.md) as it was being called, was quickly gaining traction among the populace and threatened Sharran influence over the city.[20] As luck would have it, the Sharrans captured a [Githyanki](../races/githyanki.md) scout who,[21] after being subjected to merciless torture, revealed the existence of a githyanki artefact of immense power such that the cult became desperate to find, lest it be used against them.[22] Such an artefact could prove an asset for the Sharrans in thwarting the absolutist presence in the city, so the Mother Superior quickly formed a party of elite devouts, tasking them with its retrieval.[23] Though deemed a suicide mission, Shadowheart and four other companions set out to fulfil what they believed were Shar's commands.
 
-The group was able to locate the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) though at great cost: Shadowheart was the only survivor.[24]
+The group was able to locate the [Mysterious Artefact](../items/other/mysterious-artefact.md) though at great cost: Shadowheart was the only survivor.[24]
 
-Disaster would not stop there, however, as she soon found herself captive at the hands of [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)). How and where she was captured is never explored, however, and at some point during her capture she was [tadpoled](https://bg3.wiki/wiki/Mind_Flayer_Tadpole) and imprisoned in a pod, awaiting [Ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis).
+Disaster would not stop there, however, as she soon found herself captive at the hands of [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)). How and where she was captured is never explored, however, and at some point during her capture she was [tadpoled](mind-flayer-tadpole.md) and imprisoned in a pod, awaiting [Ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis).
 
 ## Involvement
 
@@ -321,7 +321,7 @@ Shadowheart's personal quest is [Daughter of Darkness](https://bg3.wiki/wiki/Dau
 
 ### Prologue
 
-Shadowheart is typically first encountered during the battle aboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid). Trapped in a mind flayer pod, the party can decide whether to free her or not. If she is released, she joins the party as a temporary companion until they escape the ship.
+Shadowheart is typically first encountered during the battle aboard the [Nautiloid](../locations/nautiloid.md). Trapped in a mind flayer pod, the party can decide whether to free her or not. If she is released, she joins the party as a temporary companion until they escape the ship.
 
 #### As an origin character
 
@@ -333,25 +333,25 @@ On the Ravaged Beach, Shadowheart is the only one present. As a result, there ar
 
 During the first act of the game, the mystery of the artefact Shadowheart carries is slowly uncovered, as well as the mission that led her to find it. Shadowheart eventually reveals she is a devout of Shar and her mission to deliver the artefact to her cloister in Baldur's Gate. She also reveals that, as part of the operation, she had her memories suppressed so she would not betray Shar, who exerts her influence over her through the wound in Shadowheart's hand.
 
-As the party approaches the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) the first time [Kith'rak Voss](https://bg3.wiki/wiki/Voss) may, with careful choices, be spoken with. He then informs the interacting party member that the githyanki are searching for an object very similar to Shadowheart's artefact. Whatever the outcome of this encounter, [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) confronts Shadowheart about the artefact later in camp. As a result, Shadowheart judges Lae'zel a critical threat to her mission and attempts to kill her in her sleep the next [long rest](https://bg3.wiki/wiki/Long_rest), though she can be convinced to desist and put grudges aside.
+As the party approaches the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) the first time [Kith'rak Voss](voss.md) may, with careful choices, be spoken with. He then informs the interacting party member that the githyanki are searching for an object very similar to Shadowheart's artefact. Whatever the outcome of this encounter, [Lae'zel](laezel.md) confronts Shadowheart about the artefact later in camp. As a result, Shadowheart judges Lae'zel a critical threat to her mission and attempts to kill her in her sleep the next [long rest](../core-rules/resting.md), though she can be convinced to desist and put grudges aside.
 
-Shadowheart may also slowly reveal parts of her past. Upon an encounter with wolves, if she is asked about her apparent fear of them, she may, depending on [approval](https://bg3.wiki/wiki/Approval) with the player character, show a memory of her younger self being saved from a wolf attack by Sharrans. Similarly, if she is given the [Noblestalk](https://bg3.wiki/wiki/Noblestalk) from the [Underdark](https://bg3.wiki/wiki/Underdark), Shadowheart remembers a young tiefling boy named Rennald, who she was friends with during her initiate years and who she thinks may still be in Baldur's Gate.[25] This adds the quest [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face) to the journal.
+Shadowheart may also slowly reveal parts of her past. Upon an encounter with wolves, if she is asked about her apparent fear of them, she may, depending on [approval](../core-rules/approval.md) with the player character, show a memory of her younger self being saved from a wolf attack by Sharrans. Similarly, if she is given the [Noblestalk](../items/other/noblestalk.md) from the [Underdark](../locations/underdark.md), Shadowheart remembers a young tiefling boy named Rennald, who she was friends with during her initiate years and who she thinks may still be in Baldur's Gate.[25] This adds the quest [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face) to the journal.
 
-Should the party learn about [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar), Shadowheart, if asked more about them, states that they are elite warriors of Shar and that she dreams of becoming one some day. This adds the quest [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar) to the journal.
+Should the party learn about [Dark Justiciars](../races/dark-justiciar.md), Shadowheart, if asked more about them, states that they are elite warriors of Shar and that she dreams of becoming one some day. This adds the quest [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar) to the journal.
 
 ### Act Two
 
-Upon first arriving in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) the next conversation with Shadowheart has her comment on how the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not seem to affect her as much as others and that she must be blessed by Shar. She can be challenged or supported about this and, regardless of how she is approached, comments on how this protection must have been granted for a reason and that she needs to be on the lookout for any place dedicated to Shar.
+Upon first arriving in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) the next conversation with Shadowheart has her comment on how the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not seem to affect her as much as others and that she must be blessed by Shar. She can be challenged or supported about this and, regardless of how she is approached, comments on how this protection must have been granted for a reason and that she needs to be on the lookout for any place dedicated to Shar.
 
-Having high approval with Shadowheart lets her at some point reveal that one of her favourite flowers is the [Night Orchid](https://bg3.wiki/wiki/Night_Orchid). One such flower can be found in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) in the Shadow-Cursed Lands and given to her. If one is given, Shadowheart expresses her gratitude and laments not having anything to give in return.
+Having high approval with Shadowheart lets her at some point reveal that one of her favourite flowers is the [Night Orchid](../items/other/night-orchid.md). One such flower can be found in the [Ruined Battlefield](../locations/ruined-battlefield.md) in the Shadow-Cursed Lands and given to her. If one is given, Shadowheart expresses her gratitude and laments not having anything to give in return.
 
-Within the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) the party finds the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), ancient proving grounds for Dark Justiciar aspirants. Shadowheart expresses excitement about the possibility of proving herself to her goddess, and urges the party to complete the trials and allow her to become a Dark Justiciar. Completing the trials leads the party to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) and the confrontation with the [Nightsong](https://bg3.wiki/wiki/Aylin). Shadowheart's fate greatly diverges depending on the choices made here.
+Within the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) the party finds the [Gauntlet of Shar](../locations/gauntlet-of-shar.md), ancient proving grounds for Dark Justiciar aspirants. Shadowheart expresses excitement about the possibility of proving herself to her goddess, and urges the party to complete the trials and allow her to become a Dark Justiciar. Completing the trials leads the party to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) and the confrontation with the [Nightsong](aylin.md). Shadowheart's fate greatly diverges depending on the choices made here.
 
 If Shadowheart is allowed to slay the Nightsong, Shar is greatly pleased with her, and finally names her Dark Justiciar, granting her powerful rewards. Shadowheart is elated she has finally achieved her dream, and vows to serve Shar faithfully until death.
 
 Alternatively, Shadowheart can be convinced to spare the Nightsong, thereby abandoning Shar to forge her own future. In doing so, the Nightsong is freed and Shadowheart is abandoned by her goddess.
 
-Finally, if the party chooses to not bring Shadowheart to the Shadowfell or surrenders the Nightsong to [Balthazar](https://bg3.wiki/wiki/Balthazar), Shadowheart becomes furious and either attacks or permanently leaves the party. Either of these outcomes completes [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar).
+Finally, if the party chooses to not bring Shadowheart to the Shadowfell or surrenders the Nightsong to [Balthazar](balthazar.md), Shadowheart becomes furious and either attacks or permanently leaves the party. Either of these outcomes completes [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar).
 
 ### Act Three
 
@@ -359,11 +359,11 @@ Finally, if the party chooses to not bring Shadowheart to the Shadowfell or surr
 
 — [Mother Superior](https://bg3.wiki/wiki/Mother_Superior) to Shadowheart
 
-If Shadowheart remains in the party, whether commanded by Shar as a Dark Justiciar, or guided by [Aylin](https://bg3.wiki/wiki/Aylin), her next destination is the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of Baldur's Gate. A Dark Justiciar Shadowheart is commanded by Shar to cleanse the cloister from corruption, while a Shadowheart who frees Aylin and turns against Shar is spurred by the hope she may find her parents alive there.
+If Shadowheart remains in the party, whether commanded by Shar as a Dark Justiciar, or guided by [Aylin](aylin.md), her next destination is the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) in the [Lower City](../locations/lower-city.md) of Baldur's Gate. A Dark Justiciar Shadowheart is commanded by Shar to cleanse the cloister from corruption, while a Shadowheart who frees Aylin and turns against Shar is spurred by the hope she may find her parents alive there.
 
-Upon arriving, Shadowheart encounters [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir), the cloister's Mother Superior who saw to her training as an initiate. Viconia demands the mysterious artefact and the surrender of Shadowheart. Once more, Shadowheart's fate can go different ways depending on choices made. The party can agree to surrender Shadowheart to Viconia, losing her as a companion but gaining the Sharrans as allies for the final battle. Hearing Viconia's offer out begins the subquest [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia). Alternatively, the party can confront Viconia and the Sharrans, resulting in their demise. If Shadowheart is surrendered to Viconia, the main quest (and corresponding subquest) is completed. She then reappears in the cloister after a long rest, with no memory of the adventuring party.
+Upon arriving, Shadowheart encounters [Viconia DeVir](viconia-devir.md), the cloister's Mother Superior who saw to her training as an initiate. Viconia demands the mysterious artefact and the surrender of Shadowheart. Once more, Shadowheart's fate can go different ways depending on choices made. The party can agree to surrender Shadowheart to Viconia, losing her as a companion but gaining the Sharrans as allies for the final battle. Hearing Viconia's offer out begins the subquest [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia). Alternatively, the party can confront Viconia and the Sharrans, resulting in their demise. If Shadowheart is surrendered to Viconia, the main quest (and corresponding subquest) is completed. She then reappears in the cloister after a long rest, with no memory of the adventuring party.
 
-If Viconia is refused and defeated, the party can enter the Threshold of Loss, Shar's hidden sanctum. There, Shadowheart comes face to face with her parents, long thought dead. Shar's ultimate test for a Dark Justiciar requires her to slay them. In doing so, Shar blesses Shadowheart, wiping her memory and tasking her with rebuilding the cloister. Shar's faithful become available as [allies for the final battle](https://bg3.wiki/wiki/Gather_Your_Allies).
+If Viconia is refused and defeated, the party can enter the Threshold of Loss, Shar's hidden sanctum. There, Shadowheart comes face to face with her parents, long thought dead. Shar's ultimate test for a Dark Justiciar requires her to slay them. In doing so, Shar blesses Shadowheart, wiping her memory and tasking her with rebuilding the cloister. Shar's faithful become available as [allies for the final battle](../quests/gather-your-allies-quest.md).
 
 If she abandoned Shar, Shadowheart has a difficult choice to make: save her parents but be forever bound to Shar's curse, or sacrifice her parents and sever the curse at last. Either choice completes [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).[26]
 
@@ -379,7 +379,7 @@ Otherwise, if Shadowheart remains a Dark Justiciar, overthrew Viconia, *and* kil
 
 #### Adventures throughout the Sword Coast
 
-If Shadowheart turned from Shar and lost her parents in the process, she embarks on adventures throughout the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast), visiting the [House of the Moon](https://forgottenrealms.fandom.com/wiki/House_of_the_Moon) in [Waterdeep](https://bg3.wiki/wiki/Waterdeep), battling Sharran assassins and even befriending an [Imp](https://bg3.wiki/wiki/Imp) named [Bing Bong](https://bg3.wiki/wiki/Bing_Bong). Though she travels alone (unless romanced), Shadowheart appears to be happy with her new life; she also says that she still feels the presence of her parents in their moonmotes and looks forward to reuniting with them when she dies.
+If Shadowheart turned from Shar and lost her parents in the process, she embarks on adventures throughout the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast), visiting the [House of the Moon](https://forgottenrealms.fandom.com/wiki/House_of_the_Moon) in [Waterdeep](https://bg3.wiki/wiki/Waterdeep), battling Sharran assassins and even befriending an [Imp](../races/imp.md) named [Bing Bong](https://bg3.wiki/wiki/Bing_Bong). Though she travels alone (unless romanced), Shadowheart appears to be happy with her new life; she also says that she still feels the presence of her parents in their moonmotes and looks forward to reuniting with them when she dies.
 
 #### Life at a country farmstead
 
@@ -395,17 +395,17 @@ If Shadowheart chooses to remain in Shar's embrace, she becomes the new Mother S
 
 As part of the quests [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) and [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
 
-- [Dark Justiciar Boots](https://bg3.wiki/wiki/Dark_Justiciar_Boots)
+- [Dark Justiciar Boots](../equipment/footwear/dark-justiciar-boots.md)
 - [Dark Justiciar Gauntlets](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
-- [Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare))
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+- [Dark Justiciar Half-Plate](../equipment/armour/dark-justiciar-half-plate-very-rare.md)
+- [Shar's Spear of Evening](../equipment/weapons/shars-spear-of-evening.md)
 
 ### Rewards for sparing the Nightsong and defeating Ketheric Thorm
 
 As part of the quests [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar), and [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
 
-- [Moonlight Glaive](https://bg3.wiki/wiki/Moonlight_Glaive)
-- [Selûne's Spear of Night](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night)
+- [Moonlight Glaive](../equipment/weapons/moonlight-glaive.md)
+- [Selûne's Spear of Night](../equipment/weapons/selunes-spear-of-night.md)
 
 ## Interactions
 
@@ -420,21 +420,21 @@ Shadowheart has unique dialogue interactions as a companion available after cert
 
 ### Unique interactions
 
-Either as an [origin](https://bg3.wiki/wiki/Origins), or in the party as a [companion](https://bg3.wiki/wiki/Companions), Shadowheart has unique interactions and special dialogue with the following characters, listed by the act they are first encountered in.
+Either as an [origin](../character-creation/origins.md), or in the party as a [companion](../characters/companions.md), Shadowheart has unique interactions and special dialogue with the following characters, listed by the act they are first encountered in.
 
 #### Act One
 
-- [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+- [Lae'zel](laezel.md)
 
 #### Act Two
 
-- [Isobel](https://bg3.wiki/wiki/Isobel)
+- [Isobel](isobel.md)
 
 #### Act Three
 
 - [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher)
 - [Mirie](https://bg3.wiki/wiki/Mirie)
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Viconia DeVir](viconia-devir.md)
 
 ### Speak with Dead
 
@@ -501,7 +501,7 @@ Either as an [origin](https://bg3.wiki/wiki/Origins), or in the party as a [comp
 - [Letter from Nocturne](https://bg3.wiki/wiki/Letter_from_Nocturne)
 - [Letter from Viconia](https://bg3.wiki/wiki/Letter_from_Viconia)
 - [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High)
-- [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne%27s_Journal)
+- [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne's_Journal)
 - [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night)
 - [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite)
 - [Stained Book (Night Orchid Cave)](https://bg3.wiki/wiki/Stained_Book_(Night_Orchid_Cave))
@@ -511,7 +511,7 @@ Either as an [origin](https://bg3.wiki/wiki/Origins), or in the party as a [comp
 - [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face)
 - [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
 - [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
 - [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia)
 - [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
@@ -522,20 +522,20 @@ If Shadowheart is killed, then she has the same loot as her starting equipment e
 
 ### Starting equipment
 
-- [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch)
+- [Alchemy Pouch](../items/other/alchemy-pouch.md)
 - [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
-- [Circlet](https://bg3.wiki/wiki/Circlet)
+- [Circlet](../equipment/headwear/circlet.md)
 - [Keychain](https://bg3.wiki/wiki/Keychain)
-- [Leather Boots](https://bg3.wiki/wiki/Leather_Boots)
-- [Mace](https://bg3.wiki/wiki/Mace)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) x2
-- [Shadowheart's Chain Shirt](https://bg3.wiki/wiki/Chain_Shirt)
-- [Shadowheart's Clothes](https://bg3.wiki/wiki/Shadowheart%27s_Clothes)
+- [Leather Boots](../equipment/footwear/leather-boots.md)
+- [Mace](../equipment/weapons/mace.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) x2
+- [Shadowheart's Chain Shirt](../equipment/armour/chain-shirt.md)
+- [Shadowheart's Clothes](https://bg3.wiki/wiki/Shadowheart's_Clothes)
 - [Shadowheart's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Shadowheart's Underwear](https://bg3.wiki/wiki/Shadowheart%27s_Underwear)
+- [Shadowheart's Underwear](https://bg3.wiki/wiki/Shadowheart's_Underwear)
 - [Scroll of Detect Thoughts](https://bg3.wiki/wiki/Scroll_of_Detect_Thoughts)
-- [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
+- [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
 
 ## Achievements
 
@@ -545,7 +545,7 @@ If Shadowheart is killed, then she has the same loot as her starting equipment e
 
 > Main article: [Shadowheart/Cut content](https://bg3.wiki/wiki/Shadowheart/Cut_content)
 
-Shadowheart had at some point in development a vastly different backstory and storyline that was completely revamped prior to the game's release. This previous version of Shadowheart had a [high elven](https://bg3.wiki/wiki/Elf#High_elf) mother named **Eliriana** and a [human](https://bg3.wiki/wiki/Human) father named **Sebastian** and had been acquainted with a **Mother Superior** (different from [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)), a **Sister Superior**, and a [Sharran](https://bg3.wiki/wiki/Shar) **torturer**.
+Shadowheart had at some point in development a vastly different backstory and storyline that was completely revamped prior to the game's release. This previous version of Shadowheart had a [high elven](../races/elf.md) mother named **Eliriana** and a [human](../races/human.md) father named **Sebastian** and had been acquainted with a **Mother Superior** (different from [Viconia DeVir](viconia-devir.md)), a **Sister Superior**, and a [Sharran](shar.md) **torturer**.
 
 ## Bugs
 
@@ -556,24 +556,24 @@ Shadowheart had at some point in development a vastly different backstory and st
 
 [30]
 
-1. ↑ In the Early Access version her background was [Urchin](https://bg3.wiki/wiki/Urchin).
+1. ↑ In the Early Access version her background was [Urchin](../backgrounds/urchin.md).
 2. ↑ According to performance director Aliona Baronova, the name "Jenevelle" was selected by Shadowheart's writer [John Corcoran](https://www.mobygames.com/person/1261628) as a deliberate reference to actress Jennifer English: [Shadowheart's Actor and Director Take a Shadowheart Quiz](https://www.youtube.com/watch?v=h_cp8eppEng&t=51) – FallDamage
 3. ↑ Dialogue file: [Tutorial/TUT_TransformChamber_PodGirl](https://dialog.moxifer.com/dialog/Tutorial/TUT_TransformChamber_PodGirl.html)
-4. ↑ In [Act Two](https://bg3.wiki/wiki/Act_Two), in the foyer of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), just east of the stairs leading from the main door, is a ladder which can be used to access the rafters. In the rafters, just to the east of the ladder is a cracked wall. Interacting with the wall allows a player character to reach in, causing a tentacle to grab their arm and pull them in unless they pass a check. If passed, Shadowheart remarks in double entendre, *"Careful, in future - you can't just stick your hand in every strange hole you come across."*
+4. ↑ In [Act Two](../quests/acts/act-two.md), in the foyer of [Moonrise Towers](../locations/moonrise-towers.md), just east of the stairs leading from the main door, is a ladder which can be used to access the rafters. In the rafters, just to the east of the ladder is a cracked wall. Interacting with the wall allows a player character to reach in, causing a tentacle to grab their arm and pull them in unless they pass a check. If passed, Shadowheart remarks in double entendre, *"Careful, in future - you can't just stick your hand in every strange hole you come across."*
 5. ↑ After being given the [Idol of Shar](https://bg3.wiki/wiki/Idol_of_Shar) by a player character romancing as a Selûnite cleric, Shadowheart can be uniquely challenged to *"Kiss me like you hate me"*, resulting in a kissing animation normally unavailable unless their romance has progressed to a committed stage later in Act Two.
-6. ↑ In [Act One](https://bg3.wiki/wiki/Act_One), in the evening before long resting at camp, when [Astarion](https://bg3.wiki/wiki/Astarion) laments over not being able to see his reflection, the player character can compliment aspects of his appearance. When Astarion responds, *"You can do better. What else?"* if the player character gives another circumspect compliment, he answers *"This is meant to be flattery, not poetry. Just tell me I'm beautiful and we can call it a day."* The player character can then reply, *"You're fine. Now Shadowheart – there's a beauty!"*
-7. ↑ If Shadowheart is romanced during Act Two, [Withers](https://bg3.wiki/wiki/Withers) may, if spoken to by the player character, start the exchange by observing, *"Thou hast now a bosom-companion. Take care that thou art not distracted on thy quest, seeking the comforts of the flesh."*, to which they may respond: *"You mean Shadowheart...? Gods, I*wish*she were my 'bosom-companion'."*
+6. ↑ In [Act One](../quests/acts/act-one.md), in the evening before long resting at camp, when [Astarion](astarion.md) laments over not being able to see his reflection, the player character can compliment aspects of his appearance. When Astarion responds, *"You can do better. What else?"* if the player character gives another circumspect compliment, he answers *"This is meant to be flattery, not poetry. Just tell me I'm beautiful and we can call it a day."* The player character can then reply, *"You're fine. Now Shadowheart – there's a beauty!"*
+7. ↑ If Shadowheart is romanced during Act Two, [Withers](withers.md) may, if spoken to by the player character, start the exchange by observing, *"Thou hast now a bosom-companion. Take care that thou art not distracted on thy quest, seeking the comforts of the flesh."*, to which they may respond: *"You mean Shadowheart...? Gods, I*wish*she were my 'bosom-companion'."*
 8. ↑ Near the conclusion of the player character's first night of romance with Shadowheart, while they are laying down, the player character can select the option, *Look into her eyes*, prompting her to ask somewhat annoyedly, "*What*?" If the player character answers with, *"You're beautiful."* Shadowheart replies non-nonchalantly, *"I know. But you're sweet to notice."*
-9. ↑ [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), ambient line spoken by Shadowheart upon reading [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High) in the dormitory.<br>*"These are all about*me*... forty years of my life, documented like I was some sort of specimen."*
-10. ↑ Multiple things point to Shadowheart having grown up in Moonhaven, the former name for the now ruined [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), such as her reaction when picking up the [Old Schoolbook](https://bg3.wiki/wiki/Old_Schoolbook) or her scene at the Selûnite statue behind the mill. However, this is difficult to confirm as different sources in-game indicate that the village was destroyed over a hundred years ago by Ketheric Thorm's dark justiciar army, and Shadowheart is estimated to be roughly fifty years old. Conflicting timelines regarding the village and its destruction do not line up. Thus, it is possible the intent during development was that she and her family had indeed lived in Moonhaven, but the inconsistencies were never properly fixed for release. Her main writer, John Corcoran, [has stated](https://x.com/mrjohncorcoran/status/1732495757935050919) she grew up in Moonhaven.
-11. ↑ [Campsite](https://bg3.wiki/wiki/Campsite), line spoken by [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf) if she is saved from Shar and asked about what happened the night of the abduction.<br>*"You were to come of age that night - left alone in the woods, and only using Selûne's guidance to find your way back to us."*<br>This is also referenced in [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite).
-12. ↑ In the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), if the player character speaks to Viconia and asks her to elaborate on why she wants the Mysterious Artefact, she finishes by saying *"I will not be replaced by Shadow..."* If the player character then passes a Wisdom check, they grasp why Vicionia's answer trails off before completion and the [Narrator](https://bg3.wiki/wiki/Narrator) explains their realization. This revelation can provide [Advantage](https://bg3.wiki/wiki/Advantage) with a choice as the conversation progresses. Later, after Viconia is defeated and Shadowheart is in the party, Shadowheart can then ask her why she, as a daughter of Selûne, was chosen and groomed to be Mother Superior, to which Viconia replies *"To take a child of Selûne's, and turn her over to Lady Shar. To show that all light fades, and darkness will prevail in the end."* Viconia also has written down part of her accomplishments for Shar concerning Shadowheart in [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night) and [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High).
+9. ↑ [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), ambient line spoken by Shadowheart upon reading [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High) in the dormitory.<br>*"These are all about*me*... forty years of my life, documented like I was some sort of specimen."*
+10. ↑ Multiple things point to Shadowheart having grown up in Moonhaven, the former name for the now ruined [Blighted Village](../meta/blighted-village.md), such as her reaction when picking up the [Old Schoolbook](https://bg3.wiki/wiki/Old_Schoolbook) or her scene at the Selûnite statue behind the mill. However, this is difficult to confirm as different sources in-game indicate that the village was destroyed over a hundred years ago by Ketheric Thorm's dark justiciar army, and Shadowheart is estimated to be roughly fifty years old. Conflicting timelines regarding the village and its destruction do not line up. Thus, it is possible the intent during development was that she and her family had indeed lived in Moonhaven, but the inconsistencies were never properly fixed for release. Her main writer, John Corcoran, [has stated](https://x.com/mrjohncorcoran/status/1732495757935050919) she grew up in Moonhaven.
+11. ↑ [Campsite](../locations/campsite.md), line spoken by [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf) if she is saved from Shar and asked about what happened the night of the abduction.<br>*"You were to come of age that night - left alone in the woods, and only using Selûne's guidance to find your way back to us."*<br>This is also referenced in [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite).
+12. ↑ In the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), if the player character speaks to Viconia and asks her to elaborate on why she wants the Mysterious Artefact, she finishes by saying *"I will not be replaced by Shadow..."* If the player character then passes a Wisdom check, they grasp why Vicionia's answer trails off before completion and the [Narrator](../characters/credits-cast.md) explains their realization. This revelation can provide [Advantage](../core-rules/advantage.md) with a choice as the conversation progresses. Later, after Viconia is defeated and Shadowheart is in the party, Shadowheart can then ask her why she, as a daughter of Selûne, was chosen and groomed to be Mother Superior, to which Viconia replies *"To take a child of Selûne's, and turn her over to Lady Shar. To show that all light fades, and darkness will prevail in the end."* Viconia also has written down part of her accomplishments for Shar concerning Shadowheart in [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night) and [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High).
 13. ↑ Campsite, lines spoken by Arnell Hallowleaf if she is saved from Shar and asked about what happened the night of the abduction.<br>*"We caught a Sharran spy near our village, and learned that his accomplices sought to abduct you. (...) I took on my wolf-form to cover the ground more quickly. (...) But when I found you, you did not see your father rushing to save you - you only saw a wolf, hunting you in the darkness."*
-14. ↑ In the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), if Viconia DeVir is defeated and Shadowheart is present, ceratin conversation options can have Viconia reveal why she was ordered to massacre her followers there, despite their unwavering loyalty to Shar, in purpose to a greater plan held by her goddess. Viconia also describes this in [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High) and [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night).
-15. ↑ If Shadowheart speaks with [Nocturne](https://bg3.wiki/wiki/Nocturne) after defeating [Viconia](https://bg3.wiki/wiki/Viconia) in the Cloister of Sombre Embrace, Nocturne may reveal Shadowheart chose her own new name at some point during her indoctrination and was teased by the other initiates for the audacity of this choice.
-16. ↑ [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), ambient line spoken by Shadowheart upon reading [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High) in the dormitory.<br>*"These are all about*me*... forty years of my life, documented like I was some sort of specimen."*
+14. ↑ In the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), if Viconia DeVir is defeated and Shadowheart is present, ceratin conversation options can have Viconia reveal why she was ordered to massacre her followers there, despite their unwavering loyalty to Shar, in purpose to a greater plan held by her goddess. Viconia also describes this in [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High) and [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night).
+15. ↑ If Shadowheart speaks with [Nocturne](https://bg3.wiki/wiki/Nocturne) after defeating [Viconia](viconia-devir.md) in the Cloister of Sombre Embrace, Nocturne may reveal Shadowheart chose her own new name at some point during her indoctrination and was teased by the other initiates for the audacity of this choice.
+16. ↑ [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), ambient line spoken by Shadowheart upon reading [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High) in the dormitory.<br>*"These are all about*me*... forty years of my life, documented like I was some sort of specimen."*
 17. ↑ Campsite, line spoken by Arnell Hallowleaf if she is saved from Shar and asked about what happened the night of the abduction.<br>*"They had you use us for... practice. All the techniques that the Sharrans hold pride in. Trickery, interrogation... torture. They even had you, our own daughter, try to*convert*us."*
-18. ↑ [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne%27s_Journal) by Nocturne
+18. ↑ [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne's_Journal) by Nocturne
 19. ↑ [Hastily Written Note (Night Orchid Cave)](https://bg3.wiki/wiki/Hastily_Written_Note_(Night_Orchid_Cave)) by Shadowheart
 20. ↑ Cloister of Sombre Embrace, lines spoken by Viconia DeVir when parlaying with her.<br>*"Whispers reached my ears from all corners - potential rivals of Lady Shar, all vying for the same prize. A new god, amassing the disaffected, the outcasts - those who should turn to us. (...) I had to act. I had to strangle that foul conspiracy while it was still in the cradle."*
 21. ↑ [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar)

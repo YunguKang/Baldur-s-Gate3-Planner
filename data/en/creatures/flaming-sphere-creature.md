@@ -39,15 +39,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -92,7 +92,7 @@ wiki_categories:
 
 ## Features
 
-- [**Ablaze**](https://bg3.wiki/wiki/Ablaze)Leaves behind a [fire surface](https://bg3.wiki/wiki/Fire_(surface)) and deals 2d6 [fire](https://bg3.wiki/wiki/Fire) to nearby creatures. Can be toggled.
+- [**Ablaze**](https://bg3.wiki/wiki/Ablaze)Leaves behind a [fire surface](../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.
 
 ## Explorer Difficulty Stats
 
@@ -134,9 +134,9 @@ wiki_categories:
 
 ## Features
 
-- [**Ablaze**](https://bg3.wiki/wiki/Ablaze)Leaves behind a [fire surface](https://bg3.wiki/wiki/Fire_(surface)) and deals 2d6 [fire](https://bg3.wiki/wiki/Fire) to nearby creatures. Can be toggled.
+- [**Ablaze**](https://bg3.wiki/wiki/Ablaze)Leaves behind a [fire surface](../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.
 
-**Flaming Spheres** are Elementals that can be conjured by spellcasters using the spell [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere).
+**Flaming Spheres** are Elementals that can be conjured by spellcasters using the spell [Flaming Sphere](../spells/level-2/flaming-sphere.md).
 
 ## Combat
 
@@ -146,10 +146,10 @@ wiki_categories:
 
 Slam into an enemy creature or object. On a successful save, the target still takes half damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Jump](https://bg3.wiki/wiki/Jump) (Movement Speed)
+[Jump](../features/actions/jump.md) (Movement Speed)
 
 Jump up to 3 m (10 ft).
 

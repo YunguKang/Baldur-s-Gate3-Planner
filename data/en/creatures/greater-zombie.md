@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -86,8 +86,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -133,8 +133,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -180,8 +180,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -205,11 +205,11 @@ wiki_categories:
 
 `GEN_Skeleton_Generic`
 
-**Greater Zombies** are a type of [zombie](https://bg3.wiki/wiki/Zombie).
+**Greater Zombies** are a type of [zombie](../races/zombie.md).
 
 ## Involvement
 
-Greater Zombies are in Act Two and Act Three of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue), the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair), the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory), and the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar).
+Greater Zombies are in Act Two and Act Three of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue), the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair), the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory), and the [Open Hand Temple Cellar](../locations/open-hand-temple-underground-area.md).
 
 ## Combat
 

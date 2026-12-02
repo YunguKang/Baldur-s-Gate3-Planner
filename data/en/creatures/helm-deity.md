@@ -34,9 +34,9 @@ The Watcher<br>God of Guardians
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Helm** is the [god](https://bg3.wiki/wiki/God) of protection and guardians, lawful neutral. He is associated with the domains [Life](https://bg3.wiki/wiki/Life_Domain), [Light](https://bg3.wiki/wiki/Light_Domain), Twilight.
+**Helm** is the [god](../lore/deities.md) of protection and guardians, lawful neutral. He is associated with the domains [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), Twilight.
 
 > “ Honour. Duty. She brought me back to Helm - she saved my life. „
 
@@ -46,28 +46,28 @@ The Watcher<br>God of Guardians
 
 Helm, the Watcher is an eternal sentry among the gods, representing guardians across the planes. After more than a century of fading worship, Helm's power was restored with the [Second Sundering](https://forgottenrealms.fandom.com/wiki/Second_Sundering).
 
-This deity can be selected by all player character [Clerics](https://bg3.wiki/wiki/Cleric) except [Lolth-sworn Drow](https://bg3.wiki/wiki/Lolth-sworn_Drow).
+This deity can be selected by all player character [Clerics](../classes/cleric.md) except [Lolth-sworn Drow](../races/drow.md).
 
 ## Blessings
 
-- [Helm's Protection](https://bg3.wiki/wiki/Helm%27s_Protection)
+- [Helm's Protection](https://bg3.wiki/wiki/Helm's_Protection)
 
 ## Related characters
 
-- [Adrielle](https://bg3.wiki/wiki/Adrielle)
+- [Adrielle](adrielle.md)
 - [Valeria](https://bg3.wiki/wiki/Valeria)
 
 ## Related locations
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
+- [Stormshore Tabernacle](../locations/stormshore-tabernacle.md)
 
 ## Related items
 
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride)
+- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride)
 
 ## Related literature
 
 - [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
 - [Lessons of Helm](https://bg3.wiki/wiki/Lessons_of_Helm)
 - [Tear-stained letter](https://bg3.wiki/wiki/Tear-stained_letter)
-- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag%27s_Bane)
+- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag's_Bane)

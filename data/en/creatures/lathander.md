@@ -35,9 +35,9 @@ Morninglord<br>Bringer of the Dawn
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Lathander**, also known as the *Morninglord*, is the [God](https://bg3.wiki/wiki/God) of birth, dawn and renewal, neutral good. He is associated with the domains of [Life](https://bg3.wiki/wiki/Life_Domain) and [Light](https://bg3.wiki/wiki/Light_Domain).
+**Lathander**, also known as the *Morninglord*, is the [God](../lore/deities.md) of birth, dawn and renewal, neutral good. He is associated with the domains of [Life](../classes/subclasses/life-domain.md) and [Light](../classes/subclasses/light-domain.md).
 
 > “ 'Twas only a moment, but my shining adherents, what a moment it was. The entire riverbank aflame with a soothing radiance - the same rosy light of a summer dawn. I could practically hear his morning song bouncing between the valley walls. „
 
@@ -45,23 +45,23 @@ Morninglord<br>Bringer of the Dawn
 
 ## Overview
 
-The Morninglord is the god of the dawn and spring, of birth and beginnings. He is invoked to christen both new ventures and new life. His followers embrace growth and renewal, and despise the [undead](https://bg3.wiki/wiki/Undead). This deity can be selected by player character [Clerics](https://bg3.wiki/wiki/Cleric).
+The Morninglord is the god of the dawn and spring, of birth and beginnings. He is invoked to christen both new ventures and new life. His followers embrace growth and renewal, and despise the [undead](../races/undead.md). This deity can be selected by player character [Clerics](../classes/cleric.md).
 
 ## Related quests
 
-- [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)
+- [Find the Blood of Lathander](../quests/find-the-blood-of-lathander.md)
 
 ## Related items
 
-- [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus)
-- [Ceremonial Battleaxe](https://bg3.wiki/wiki/Ceremonial_Battleaxe)
-- [Ceremonial Longsword](https://bg3.wiki/wiki/Ceremonial_Longsword)
-- [Ceremonial Mace](https://bg3.wiki/wiki/Ceremonial_Mace)
-- [Ceremonial Warhammer](https://bg3.wiki/wiki/Ceremonial_Warhammer)
-- [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster%27s_Crest)
-- [Holy Lance Helm](https://bg3.wiki/wiki/Holy_Lance_Helm)
-- [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet)
-- [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander)
+- [Autumncrocus](../items/other/autumncrocus.md)
+- [Ceremonial Battleaxe](../equipment/weapons/ceremonial-battleaxe.md)
+- [Ceremonial Longsword](../equipment/weapons/ceremonial-longsword.md)
+- [Ceremonial Mace](../equipment/weapons/ceremonial-mace.md)
+- [Ceremonial Warhammer](../equipment/weapons/ceremonial-warhammer.md)
+- [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest)
+- [Holy Lance Helm](../equipment/headwear/holy-lance-helm.md)
+- [Sentient Amulet](../disambiguation/sentient-amulet.md)
+- [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md)
 
 ## Related literature
 
@@ -79,8 +79,8 @@ The Morninglord is the god of the dawn and spring, of birth and beginnings. He i
 - [Mantras and Meditations of the Sun Soul](https://bg3.wiki/wiki/Mantras_and_Meditations_of_the_Sun_Soul)
 - [Memoirs, Vol 1, Sister Clarwen](https://bg3.wiki/wiki/Memoirs,_Vol_1,_Sister_Clarwen)
 - [Observations on the Shadow Curse](https://bg3.wiki/wiki/Observations_on_the_Shadow_Curse)
-- [Pilgrim's Prayer (Harrison)](https://bg3.wiki/wiki/Pilgrim%27s_Prayer_(Harrison))
-- [Pilgrim's Prayer (Woman)](https://bg3.wiki/wiki/Pilgrim%27s_Prayer_(Woman))
+- [Pilgrim's Prayer (Harrison)](https://bg3.wiki/wiki/Pilgrim's_Prayer_(Harrison))
+- [Pilgrim's Prayer (Woman)](https://bg3.wiki/wiki/Pilgrim's_Prayer_(Woman))
 - [Prayer to Lathander](https://bg3.wiki/wiki/Prayer_to_Lathander)
 - [Record of Complaints](https://bg3.wiki/wiki/Record_of_Complaints)
 - [The Parables of Dawnmaster Vaseid](https://bg3.wiki/wiki/The_Parables_of_Dawnmaster_Vaseid)
@@ -88,8 +88,8 @@ The Morninglord is the god of the dawn and spring, of birth and beginnings. He i
 
 ## Related locations
 
-- [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery)
+- [Rosymorn Monastery](../locations/rosymorn-monastery.md)
 
 ## Notes
 
-- Lathander is allied with [Gond](https://bg3.wiki/wiki/Gond), [Tymora](https://bg3.wiki/wiki/Tymora), [Tyr](https://bg3.wiki/wiki/Tyr), [Torm](https://forgottenrealms.fandom.com/wiki/Torm), [Ilmater](https://bg3.wiki/wiki/Ilmater), [Sune](https://forgottenrealms.fandom.com/wiki/Sune), [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), [Oghma](https://bg3.wiki/wiki/Oghma), [Kelemvor](https://bg3.wiki/wiki/Kelemvor), and [Mielikki](https://bg3.wiki/wiki/Mielikki), and an enemy of [Talos](https://bg3.wiki/wiki/Talos), [Shar](https://bg3.wiki/wiki/Shar), and [Helm](https://bg3.wiki/wiki/Helm_(deity)).
+- Lathander is allied with [Gond](gond.md), [Tymora](../lore/deities.md), [Tyr](tyr.md), [Torm](https://forgottenrealms.fandom.com/wiki/Torm), [Ilmater](ilmater.md), [Sune](https://forgottenrealms.fandom.com/wiki/Sune), [Selûne](selune.md), [Oghma](../lore/deities.md), [Kelemvor](../lore/deities.md), and [Mielikki](../lore/deities.md), and an enemy of [Talos](../lore/deities.md), [Shar](shar.md), and [Helm](helm-deity.md).

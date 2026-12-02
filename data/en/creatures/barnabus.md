@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnoll](https://bg3.wiki/wiki/Gnoll)
+[Gnoll](../races/gnoll.md)
 
 - Balanced
 - Explorer
@@ -109,7 +109,7 @@ Male
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
 
 ## Explorer Difficulty Stats
 
@@ -169,7 +169,7 @@ Male
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
 
 ## Tactician Difficulty Stats
 
@@ -229,7 +229,7 @@ Male
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
 
 ## Technical
 
@@ -249,7 +249,7 @@ Male
 
 `MOO_KitchenGnoll`
 
-'**Barnabus'** is a gnoll who works in the kitchen in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+'**Barnabus'** is a gnoll who works in the kitchen in [Moonrise Towers](../locations/moonrise-towers.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ Lord... baaaack. Many-many die. „
 
@@ -259,7 +259,7 @@ Male
 
 ### Act Two
 
-'Barnabus' and his fellow gnolls, ['Timothy'](https://bg3.wiki/wiki/'Timothy') and ['Tomelia'](https://bg3.wiki/wiki/'Tomelia'), work in Moonrise Towers' kitchens, being trained against their vicious nature by [Linsella](https://bg3.wiki/wiki/Linsella) to speak and behave courteously.
+'Barnabus' and his fellow gnolls, ['Timothy'](https://bg3.wiki/wiki/'Timothy') and ['Tomelia'](https://bg3.wiki/wiki/'Tomelia'), work in Moonrise Towers' kitchens, being trained against their vicious nature by [Linsella](linsella.md) to speak and behave courteously.
 
 After seeing a demonstration of Linsella's abilities, her controlling connection over 'Barnabus' can be broken by passing a DC 16 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md). The gnolls attack and kill Linsella, then attack the party unless another skill check is passed:
 
@@ -283,9 +283,9 @@ Resolving the situation in different ways may grant one or more of the following
 - [Pied Piper](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) – unlike the others, this one is earned merely for *influencing* the connection, regardless of the result
 - [Who Let the Gnolls Out](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - freeing gnolls
 
-Reinforcing Linsella's mental efforts to influence Barnabus is considered an [Oathbreaking action](../classes/paladin.md) for [Paladin](../classes/paladin.md) characters following the [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance).
+Reinforcing Linsella's mental efforts to influence Barnabus is considered an [Oathbreaking action](../classes/paladin.md) for [Paladin](../classes/paladin.md) characters following the [Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md).
 
-The gnolls aid the party's assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) if they were befriended and freed from Linsella's hold (if the Harpers are involved in the assault; otherwise, they do not appear).
+The gnolls aid the party's assault on [Moonrise Towers](../locations/moonrise-towers.md) if they were befriended and freed from Linsella's hold (if the Harpers are involved in the assault; otherwise, they do not appear).
 
 ## Combat
 
@@ -297,7 +297,7 @@ Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -312,7 +312,7 @@ Let the rage build within you. Once it overflows, you'll be able to attack multi
 
 ### Loot
 
-- [Barnabus' Collar](https://bg3.wiki/wiki/Barnabus'_Collar)
+- [Barnabus' Collar](../equipment/amulets/barnabus-collar.md)
 
 ## Notes and References
 

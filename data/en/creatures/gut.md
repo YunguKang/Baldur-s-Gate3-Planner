@@ -43,21 +43,21 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -119,10 +119,10 @@ Female
 
 ## Features
 
-- [**Absolute's Ward**](https://bg3.wiki/wiki/Absolute%27s_Ward)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they gain a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Absolute's Mercy**](https://bg3.wiki/wiki/Absolute%27s_Mercy)If the wearer bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they have [Advantage](https://bg3.wiki/wiki/Advantage) on [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Absolute's Ward**](https://bg3.wiki/wiki/Absolute's_Ward)If the wielder bears the [Absolute's Brand](../features/passive/brand-of-the-absolute.md), they gain a +1 bonus to [Saving Throws](../core-rules/saving-throws.md).
+- [**Absolute's Mercy**](../features/passive/absolutes-mercy.md)If the wearer bears the [Absolute's Brand](../features/passive/brand-of-the-absolute.md), they have [Advantage](../core-rules/advantage.md) on [Death Saving Throws](../core-rules/death-saving-throw.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -180,10 +180,10 @@ Female
 
 ## Features
 
-- [**Absolute's Ward**](https://bg3.wiki/wiki/Absolute%27s_Ward)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they gain a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Absolute's Mercy**](https://bg3.wiki/wiki/Absolute%27s_Mercy)If the wearer bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they have [Advantage](https://bg3.wiki/wiki/Advantage) on [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Absolute's Ward**](https://bg3.wiki/wiki/Absolute's_Ward)If the wielder bears the [Absolute's Brand](../features/passive/brand-of-the-absolute.md), they gain a +1 bonus to [Saving Throws](../core-rules/saving-throws.md).
+- [**Absolute's Mercy**](../features/passive/absolutes-mercy.md)If the wearer bears the [Absolute's Brand](../features/passive/brand-of-the-absolute.md), they have [Advantage](../core-rules/advantage.md) on [Death Saving Throws](../core-rules/death-saving-throw.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -241,11 +241,11 @@ Female
 
 ## Features
 
-- [**Absolute's Ward**](https://bg3.wiki/wiki/Absolute%27s_Ward)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they gain a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Absolute's Mercy**](https://bg3.wiki/wiki/Absolute%27s_Mercy)If the wearer bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they have [Advantage](https://bg3.wiki/wiki/Advantage) on [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Absolute's Ward**](https://bg3.wiki/wiki/Absolute's_Ward)If the wielder bears the [Absolute's Brand](../features/passive/brand-of-the-absolute.md), they gain a +1 bonus to [Saving Throws](../core-rules/saving-throws.md).
+- [**Absolute's Mercy**](../features/passive/absolutes-mercy.md)If the wearer bears the [Absolute's Brand](../features/passive/brand-of-the-absolute.md), they have [Advantage](../core-rules/advantage.md) on [Death Saving Throws](../core-rules/death-saving-throw.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -269,7 +269,7 @@ Female
 
 `GOB_GoblinPriest`
 
-**Priestess Gut**, also known as **True Soul Gut**, is a [goblin](https://bg3.wiki/wiki/Goblin) [True Soul](https://bg3.wiki/wiki/True_Soul) and follower of [The Absolute](https://bg3.wiki/wiki/Absolute) stationed at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Priestess Gut**, also known as **True Soul Gut**, is a [goblin](../races/goblin.md) [True Soul](../unsorted/absolute.md) and follower of [The Absolute](../unsorted/absolute.md) stationed at the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Hells. We need to fish that thing out before it eats any important parts of your brain. „
 
@@ -279,33 +279,33 @@ Female
 
 ### Background
 
-Priestess Gut is one of the spiritual leaders of the cult. She is one of three leaders at the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), alongside [Minthara](https://bg3.wiki/wiki/Minthara) and [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin).
+Priestess Gut is one of the spiritual leaders of the cult. She is one of three leaders at the [Shattered Sanctum](../locations/shattered-sanctum.md), alongside [Minthara](minthara.md) and [Dror Ragzlin](dror-ragzlin.md).
 
 ## Involvement
 
 ### Act One
 
-Gut is in the main hall of the Shattered Sanctum. Interacting with her starts or progresses [Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help). She offers all party members the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute), which can grant [permanent bonuses](https://bg3.wiki/wiki/Permanent_Bonuses).
+Gut is in the main hall of the Shattered Sanctum. Interacting with her starts or progresses [Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help). She offers all party members the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md), which can grant [permanent bonuses](https://bg3.wiki/wiki/Permanent_Bonuses).
 
-The player character can follow her to the chapel and attack her or comply with her wishes. If they comply, she gives them a potion to make them fall asleep, and they wake up imprisoned. If the player character drinks the potion as an [elf](https://bg3.wiki/wiki/Elf), [drow](https://bg3.wiki/wiki/Drow) or [half-elf](https://bg3.wiki/wiki/Half-elf), their [Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry) prevents the potion's effects, which causes Gut to attack immediately. Additionally, a [paladin's](https://bg3.wiki/wiki/Paladin) resolve enables a [Constitution](https://bg3.wiki/wiki/Constitution) [Ability check](https://bg3.wiki/wiki/Ability_check) to resist the effects of the potion.
+The player character can follow her to the chapel and attack her or comply with her wishes. If they comply, she gives them a potion to make them fall asleep, and they wake up imprisoned. If the player character drinks the potion as an [elf](../races/elf.md), [drow](../races/drow.md) or [half-elf](../races/half-elf.md), their [Fey Ancestry](../features/passive/fey-ancestry.md) prevents the potion's effects, which causes Gut to attack immediately. Additionally, a [paladin's](../classes/paladin.md) resolve enables a [Constitution](../core-rules/abilities/constitution.md) [Ability check](../core-rules/abilities.md) to resist the effects of the potion.
 
-If the player character is imprisoned, they find themselves chained up in the prison inside the chapel. If they fail the checks or choose to preserve their strength, they are rescued by a dwarven warlock named [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame) in the service of [Raphael](https://bg3.wiki/wiki/Raphael), who kills Gut and [Polma](https://bg3.wiki/wiki/Polma) instantly.
+If the player character is imprisoned, they find themselves chained up in the prison inside the chapel. If they fail the checks or choose to preserve their strength, they are rescued by a dwarven warlock named [Korrilla](korrilla-hearthflame.md) in the service of [Raphael](https://bg3.wiki/wiki/Raphael), who kills Gut and [Polma](https://bg3.wiki/wiki/Polma) instantly.
 
-Gut can be killed to complete the quest [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins). Killing her is one of the necessary conditions to obtain the [A Headless Horde](https://bg3.wiki/wiki/Soldier#A_Headless_Horde) for characters with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+Gut can be killed to complete the quest [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins). Killing her is one of the necessary conditions to obtain the [A Headless Horde](../backgrounds/soldier.md) for characters with the [Soldier](../backgrounds/soldier.md) background.
 
-The quest can also be completed while ignoring Gut. To do so, [Halsin](https://bg3.wiki/wiki/Halsin) must be first freed in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) but left there. Then, after the party agree with [Minthara](https://bg3.wiki/wiki/Minthara) to seize the grove, they must speak with Halsin in the Worg Pens and immediately travel to the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). All this must be done without a long rest. At the Emerald Grove the party must then side with the Tiefling defenders. If the goblin forces are defeated and Minthara is killed or knocked out, then [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin), [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) and [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) are completed without killing Dror Ragzlin and Gut.
+The quest can also be completed while ignoring Gut. To do so, [Halsin](halsin.md) must be first freed in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) but left there. Then, after the party agree with [Minthara](minthara.md) to seize the grove, they must speak with Halsin in the Worg Pens and immediately travel to the [Emerald Grove](../locations/emerald-grove.md). All this must be done without a long rest. At the Emerald Grove the party must then side with the Tiefling defenders. If the goblin forces are defeated and Minthara is killed or knocked out, then [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin), [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) and [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) are completed without killing Dror Ragzlin and Gut.
 
 ## Combat
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action) – [Absolute's Talisman](https://bg3.wiki/wiki/Absolute%27s_Talisman)
+[Aid](../spells/level-2/aid.md) (Action) – [Absolute's Talisman](../equipment/amulets/absolutes-talisman.md)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
 [Call for Help](https://bg3.wiki/wiki/Call_for_Help)
 
@@ -313,40 +313,40 @@ Gut calls for help!
 
 - Recharge: Per combat
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Action)
+[Healing Word](../spells/level-1/healing-word.md) (Action)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Heroism](https://bg3.wiki/wiki/Heroism) (Action) – [Absolute's Warboard](https://bg3.wiki/wiki/Absolute%27s_Warboard)
+[Heroism](../spells/level-1/heroism.md) (Action) – [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard)
 
-Make yourself or a target immune to [Frightened](https://bg3.wiki/wiki/Frightened) and gain 5 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) each turn.
+Make yourself or a target immune to [Frightened](../conditions/frightened.md) and gain 5 [Temporary Hit Points](../core-rules/hit-points.md) each turn.
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) (Action)
+[Shield of Faith](../spells/level-1/shield-of-faith.md) (Action)
 
-Surround a creature with a shimmering field of magic that increases its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Surround a creature with a shimmering field of magic that increases its [Armour Class](../core-rules/armour-class.md) by 2.
 
 - Range: 18 m (60 ft)
 
-- Priestess Gut uses a unique version of [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) which does not cost a [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) or require [Concentration](https://bg3.wiki/wiki/Concentration). This action can be utilised by the party by reanimating Gut's corpse with [Sovereign Glut's](https://bg3.wiki/wiki/Glut) [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) action.
+- Priestess Gut uses a unique version of [Shield of Faith](../spells/level-1/shield-of-faith.md) which does not cost a [Level 1 Spell Slot](../spells/spells.md) or require [Concentration](../core-rules/concentration.md). This action can be utilised by the party by reanimating Gut's corpse with [Sovereign Glut's](https://bg3.wiki/wiki/Glut) [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) action.
 
-[The Absolute's Will](https://bg3.wiki/wiki/The_Absolute%27s_Will) (Bonus Action)
+[The Absolute's Will](https://bg3.wiki/wiki/The_Absolute's_Will) (Bonus Action)
 
 Use telekinesis to pull targets closer.
 
@@ -363,7 +363,7 @@ Use telekinesis to pull targets closer.
 - [Devout Muzul](https://bg3.wiki/wiki/Muzul)
 - [Gribbo](https://bg3.wiki/wiki/Gribbo)
 - [Tracker Azak](https://bg3.wiki/wiki/Azak)
-- [Warlock Greez](https://bg3.wiki/wiki/Greez)
+- [Warlock Greez](greez.md)
 
 (If Gut uses [Call for Help](https://bg3.wiki/wiki/Call_for_Help) in her chapel)
 
@@ -372,13 +372,13 @@ Use telekinesis to pull targets closer.
 - [Devout Muzul](https://bg3.wiki/wiki/Muzul)
 - [Tracker Azak](https://bg3.wiki/wiki/Azak)
 - [Tracker Tozad](https://bg3.wiki/wiki/Tozad)
-- [Warlock Greez](https://bg3.wiki/wiki/Greez)
+- [Warlock Greez](greez.md)
 
 (If the fight gets too close to them)
 
 - [Erna](https://bg3.wiki/wiki/Erna)
 - [Lookout Grush](https://bg3.wiki/wiki/Grush)
-- [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow)
+- [Roah Moonglow](roah-moonglow.md)
 - [Torturer Spike](https://bg3.wiki/wiki/Spike)
 - [Yerle](https://bg3.wiki/wiki/Yerle)
 
@@ -388,28 +388,28 @@ Priestess Gut can be fought in one of two locations: in the main hall where the 
 
 ### Tactics
 
-Gut can be defeated easily in several ways. If the party has high damage and initiative, they can kill Gut before she uses [Call for Help](https://bg3.wiki/wiki/Call_for_Help). She may attempt to use [Shield](https://bg3.wiki/wiki/Shield_(spell)) to survive, but the party can force her to use her reaction on an opportunity attack before they attack her themselves.
+Gut can be defeated easily in several ways. If the party has high damage and initiative, they can kill Gut before she uses [Call for Help](https://bg3.wiki/wiki/Call_for_Help). She may attempt to use [Shield](../spells/level-1/shield-spell.md) to survive, but the party can force her to use her reaction on an opportunity attack before they attack her themselves.
 
-Alternatively, the party can cast [Silence](https://bg3.wiki/wiki/Silence) around Gut to prevent her from calling reinforcements. Although she may still flee from the spell's area, the party can group up around her, forcing multiple opportunity attacks if she attempts to leave.
+Alternatively, the party can cast [Silence](../spells/level-2/silence.md) around Gut to prevent her from calling reinforcements. Although she may still flee from the spell's area, the party can group up around her, forcing multiple opportunity attacks if she attempts to leave.
 
 ### Loot
 
-- [Absolute's Talisman](https://bg3.wiki/wiki/Absolute%27s_Talisman)
-- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute%27s_Warboard)
-- [Crude Mace](https://bg3.wiki/wiki/Crude_Mace)
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Absolute's Talisman](../equipment/amulets/absolutes-talisman.md)
+- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard)
+- [Crude Mace](../equipment/weapons/crude-mace.md)
+- [Gold](../items/other/gold.md)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 - [Onyx](https://bg3.wiki/wiki/Onyx)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md)
 - [Potion of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep)
-- [Priestess' Key](https://bg3.wiki/wiki/Priestess%27_Key)
+- [Priestess' Key](https://bg3.wiki/wiki/Priestess'_Key)
 - [Rancid Note](https://bg3.wiki/wiki/Rancid_Note)
 - [Scroll of Burning Hands](https://bg3.wiki/wiki/Scroll_of_Burning_Hands)
 
 ## Speak with Dead
 
-Gut's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Gut's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

@@ -43,7 +43,7 @@ Female
 
 ### Hometown
 
-[Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -53,23 +53,23 @@ High Priestess of Umberlee
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[Tempest Domain](https://bg3.wiki/wiki/Tempest_Domain)
+[Tempest Domain](../classes/subclasses/tempest-domain.md)
 
 ### Deity
 
@@ -131,15 +131,15 @@ High Priestess of Umberlee
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Dual Wielder: Bonus Armour Class**](https://bg3.wiki/wiki/Dual_Wielder:_Bonus_Armour_Class)+1 to [AC](https://bg3.wiki/wiki/AC) while dual-wielding.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Watery Guidance**](https://bg3.wiki/wiki/Watery_Guidance)This weapon has [Advantage](https://bg3.wiki/wiki/Advantage) against [Wet](https://bg3.wiki/wiki/Wet_(condition)) creatures.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Watery Guidance**](../features/passive/watery-guidance.md)This weapon has [Advantage](../core-rules/advantage.md) against [Wet](../conditions/wet.md) creatures.
 
 ## Explorer Difficulty Stats
 
@@ -193,15 +193,15 @@ High Priestess of Umberlee
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Dual Wielder: Bonus Armour Class**](https://bg3.wiki/wiki/Dual_Wielder:_Bonus_Armour_Class)+1 to [AC](https://bg3.wiki/wiki/AC) while dual-wielding.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Watery Guidance**](https://bg3.wiki/wiki/Watery_Guidance)This weapon has [Advantage](https://bg3.wiki/wiki/Advantage) against [Wet](https://bg3.wiki/wiki/Wet_(condition)) creatures.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Watery Guidance**](../features/passive/watery-guidance.md)This weapon has [Advantage](../core-rules/advantage.md) against [Wet](../conditions/wet.md) creatures.
 
 ## Tactician Difficulty Stats
 
@@ -255,15 +255,15 @@ High Priestess of Umberlee
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Dual Wielder: Bonus Armour Class**](https://bg3.wiki/wiki/Dual_Wielder:_Bonus_Armour_Class)+1 to [AC](https://bg3.wiki/wiki/AC) while dual-wielding.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Watery Guidance**](https://bg3.wiki/wiki/Watery_Guidance)This weapon has [Advantage](https://bg3.wiki/wiki/Advantage) against [Wet](https://bg3.wiki/wiki/Wet_(condition)) creatures.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Watery Guidance**](../features/passive/watery-guidance.md)This weapon has [Advantage](../core-rules/advantage.md) against [Wet](../conditions/wet.md) creatures.
 
 ## Technical
 
@@ -287,7 +287,7 @@ High Priestess of Umberlee
 
 `LOW_Umberlee_Cleric`
 
-**Flood Tide Allandra Grey** is the Flood Tide of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) temple in the [Lower City](https://bg3.wiki/wiki/Lower_City) of Baldur's Gate.
+**Flood Tide Allandra Grey** is the Flood Tide of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) temple in the [Lower City](../locations/lower-city.md) of Baldur's Gate.
 
 > “ You have done the Bitch Queen's house a great deed - I pray that when you die, your lungs are blessed with her salted kisses. „
 
@@ -336,7 +336,7 @@ After Allandra acknowledges the party's presence, she asks for an offering for t
 - [MONK] I wish her soul the stillness of a calmed ocean.
 - [BARBARIAN] *ROAR.*
 
-Offering a tribute grants the [Sea Memorial](https://bg3.wiki/wiki/Entertainer#Sea_Memorial) to party members with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background. The party may then ask for more information on Holli's death, and can offer to help find the beast who killed her or, if resolved earlier, say that the matter has already been taken care of.
+Offering a tribute grants the [Sea Memorial](../backgrounds/entertainer.md) to party members with the [Entertainer](../backgrounds/entertainer.md) background. The party may then ask for more information on Holli's death, and can offer to help find the beast who killed her or, if resolved earlier, say that the matter has already been taken care of.
 
 #### Avenging Holli
 
@@ -344,46 +344,46 @@ Offering a tribute grants the [Sea Memorial](https://bg3.wiki/wiki/Entertainer#S
 
 If the party speaks to Allandra and learns that Holli Dylford was killed by an unknown "black blood" substance, Allandra asks the party to investigate the cause of her death. This starts the quest [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned).
 
-If the party ventures to [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) and takes [Redhammer's](https://bg3.wiki/wiki/Redhammer) submersible to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) as part of the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), Allandra and her companions will confront the party immediately upon their return, realizing the submersible is what caused Holli's death. The party then sides with either Redhammer or Allandra.
+If the party ventures to [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) and takes [Redhammer's](https://bg3.wiki/wiki/Redhammer) submersible to the [Iron Throne](../locations/iron-throne.md) as part of the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), Allandra and her companions will confront the party immediately upon their return, realizing the submersible is what caused Holli's death. The party then sides with either Redhammer or Allandra.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (Action + Level 4 Spell Slot)
+[Ice Storm](../spells/level-4/ice-storm.md) (Action + Level 4 Spell Slot)
 
-Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Cold](https://bg3.wiki/wiki/Cold) damage. It also creates an [Ice](https://bg3.wiki/wiki/Ice) surface that lasts 2 turns.
+Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Cold](../core-rules/damage-types/cold.md) damage. It also creates an [Ice](../core-rules/surfaces/ice.md) surface that lasts 2 turns.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Wavemother's Sickle](../equipment/weapons/wavemothers-sickle.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Water Whip](https://bg3.wiki/wiki/Water_Whip) (Action)
+[Water Whip](../features/actions/water-whip.md) (Action)
 
-Possibly pulls a target 9 m (30 ft) toward you or knocks it [Prone](https://bg3.wiki/wiki/Prone).
+Possibly pulls a target 9 m (30 ft) toward you or knocks it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
 ### Loot
 
 - [Pearl](https://bg3.wiki/wiki/Pearl)
-- [Pearl Necklace](https://bg3.wiki/wiki/Pearl_Necklace)
+- [Pearl Necklace](../equipment/amulets/pearl-necklace.md)
 - [Starfish](https://bg3.wiki/wiki/Starfish)
 - [Water](https://bg3.wiki/wiki/Water)
-- [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle)
+- [Wavemother's Sickle](../equipment/weapons/wavemothers-sickle.md)
 
 ## Related quests
 

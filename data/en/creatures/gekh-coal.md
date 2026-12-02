@@ -40,33 +40,33 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium) / [Large](https://bg3.wiki/wiki/Large) (tactician)
+[Medium](../core-rules/creature-size.md) / [Large](https://bg3.wiki/wiki/Large) (tactician)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Necromancy School](https://bg3.wiki/wiki/Necromancy_School)
+[Necromancy School](../classes/subclasses/necromancy-school.md)
 
 - Balanced
 - Explorer
@@ -124,17 +124,17 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Grim Harvest**](https://bg3.wiki/wiki/Grim_Harvest)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scourge of Pests**](https://bg3.wiki/wiki/Scourge_of_Pests)Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to [Plants](https://bg3.wiki/wiki/Plant), [Myconids](https://bg3.wiki/wiki/Myconid)*[[See: Bugs](https://bg3.wiki/wiki/Scourge_of_Pests#Bugs)]*, and [Small](https://bg3.wiki/wiki/Small) creatures.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scourge of Pests**](../features/passive/scourge-of-pests.md)Deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage to [Plants](../races/plant.md), [Myconids](../races/myconid.md)*[[See: Bugs](../features/passive/scourge-of-pests.md)]*, and [Small](../core-rules/creature-size.md) creatures.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -188,17 +188,17 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Grim Harvest**](https://bg3.wiki/wiki/Grim_Harvest)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scourge of Pests**](https://bg3.wiki/wiki/Scourge_of_Pests)Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to [Plants](https://bg3.wiki/wiki/Plant), [Myconids](https://bg3.wiki/wiki/Myconid)*[[See: Bugs](https://bg3.wiki/wiki/Scourge_of_Pests#Bugs)]*, and [Small](https://bg3.wiki/wiki/Small) creatures.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scourge of Pests**](../features/passive/scourge-of-pests.md)Deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage to [Plants](../races/plant.md), [Myconids](../races/myconid.md)*[[See: Bugs](../features/passive/scourge-of-pests.md)]*, and [Small](../core-rules/creature-size.md) creatures.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -252,18 +252,18 @@ Male
 
 ## Conditions
 
-- [**Enlarged**](https://bg3.wiki/wiki/Enlarged)• [Size](https://bg3.wiki/wiki/Size) is increased.<br>• Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Enlarged**](https://bg3.wiki/wiki/Enlarged)• [Size](../core-rules/creature-size.md) is increased.<br>• Weapon attacks deal **1d4** more damage. Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Grim Harvest**](https://bg3.wiki/wiki/Grim_Harvest)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scourge of Pests**](https://bg3.wiki/wiki/Scourge_of_Pests)Deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to [Plants](https://bg3.wiki/wiki/Plant), [Myconids](https://bg3.wiki/wiki/Myconid)*[[See: Bugs](https://bg3.wiki/wiki/Scourge_of_Pests#Bugs)]*, and [Small](https://bg3.wiki/wiki/Small) creatures.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scourge of Pests**](../features/passive/scourge-of-pests.md)Deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage to [Plants](../races/plant.md), [Myconids](../races/myconid.md)*[[See: Bugs](../features/passive/scourge-of-pests.md)]*, and [Small](../core-rules/creature-size.md) creatures.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -287,7 +287,7 @@ Male
 
 `UND_Duergar_Officer`
 
-**Gekh Coal** leads a group of duergar slavers in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Gekh Coal** leads a group of duergar slavers in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Too loud, sun-scum. Heard you stumbling. Can hear you blinking. „
 
@@ -297,7 +297,7 @@ Male
 
 ### Act One
 
-Gekh is hiding via invisibility inside the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) along with [Garmor](https://bg3.wiki/wiki/Garmor), [Holvik](https://bg3.wiki/wiki/Holvik), and [Lurgan](https://bg3.wiki/wiki/Lurgan). If the party approach from the high ground, then one of his hidden companions reveals themselves and tells Gekh that "someone is sneaking up on them". If the party approaching from the beach, Gekh immediately addresses the party himself.
+Gekh is hiding via invisibility inside the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) along with [Garmor](garmor.md), [Holvik](https://bg3.wiki/wiki/Holvik), and [Lurgan](https://bg3.wiki/wiki/Lurgan). If the party approach from the high ground, then one of his hidden companions reveals themselves and tells Gekh that "someone is sneaking up on them". If the party approaching from the beach, Gekh immediately addresses the party himself.
 
 Gekh then threatens to kill the party, but combat can be avoided by passing one of the following:
 
@@ -317,7 +317,7 @@ Gekh then threatens to kill the party, but combat can be avoided by passing one 
 - [NON-UNDERDARK] [NON-BARBARIAN] [NON-HALF ORC] [INTIMIDATION] Take your hand off that axe before you lose it. (DC 15)
 - [HALF-ORC] [INTIMIDATION] I'm hungry for a fight, but you're barely a morsel. Choose your next move carefully. (DC 10)
 
-Gekh explains that his group is searching for the [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed) belonging to [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn). The boots were stolen by [Thulla](https://bg3.wiki/wiki/Thulla), who was last seen near [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto). The party can either offer to help him recover the boots or refuse. If they refuse then Gekh and the other Duergar become hostile and attack. If they agree to help and successfully take the boots from Thulla (whether through stealing them or as a reward for healing her), Gekh congratulates the party and allows them to use his raft to travel to the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)).
+Gekh explains that his group is searching for the [Boots of Speed](../equipment/footwear/boots-of-speed.md) belonging to [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn). The boots were stolen by [Thulla](https://bg3.wiki/wiki/Thulla), who was last seen near [Ebonlake Grotto](../unsorted/ebonlake-grotto.md). The party can either offer to help him recover the boots or refuse. If they refuse then Gekh and the other Duergar become hostile and attack. If they agree to help and successfully take the boots from Thulla (whether through stealing them or as a reward for healing her), Gekh congratulates the party and allows them to use his raft to travel to the [Adamantine Forge](../locations/adamantine-forge-location.md).
 
 If the player character is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) or the party is accompanied by [Glut](https://bg3.wiki/wiki/Glut), then the duergar are immediately hostile.
 
@@ -334,53 +334,53 @@ Animate a pile of bones or a corpse to serve you.
 - Range: 22 m (73 ft)
 - AoE: 8 m (27 ft) Radius
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Action)
+[Enlarge](../spells/level-0/enlarge-duergar.md) (Action)
 
 Grow in size to become stronger.
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and weapon attacks deal an additional 1d4 damage.
+You gain [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Strength](../core-rules/abilities/strength.md), and weapon attacks deal an additional 1d4 damage.
 
 - Range: Self
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Action)
+[Invisibility](../spells/level-0/invisibility-duergar.md) (Action)
 
 Become Invisible.
 
 - Range: Self
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator%27s_Axe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Exterminator's Axe](../equipment/weapons/exterminators-axe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Garmor](https://bg3.wiki/wiki/Garmor)
+- [Garmor](garmor.md)
 - [Holvik](https://bg3.wiki/wiki/Holvik)
 - [Lurgan](https://bg3.wiki/wiki/Lurgan)
 - [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse) - 7x, if reanimated by Gekh
@@ -388,11 +388,11 @@ Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
 ### Loot
 
 - [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote)
-- [Exterminator's Axe](https://bg3.wiki/wiki/Exterminator%27s_Axe)
+- [Exterminator's Axe](../equipment/weapons/exterminators-axe.md)
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
+- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut's_Circle)
 - [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
 - [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
 - [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)

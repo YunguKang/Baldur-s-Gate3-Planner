@@ -20,7 +20,7 @@ wiki_categories:
 
 # Dream Guardian
 
-| [Overview<br>The Emperor](https://bg3.wiki/wiki/The_Emperor) | [Combat<br>The Emperor](https://bg3.wiki/wiki/The_Emperor/Combat) | Overview<br>Dream Guardian | [Combat<br>Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian/Combat) |
+| [Overview<br>The Emperor](the-emperor.md) | [Combat<br>The Emperor](https://bg3.wiki/wiki/The_Emperor/Combat) | Overview<br>Dream Guardian | [Combat<br>Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian/Combat) |
 |---|---|---|---|
 
 ## Dream Guardian
@@ -42,15 +42,15 @@ Guardian of the party members
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-Any (except [Dragonborn](https://bg3.wiki/wiki/Dragonborn))<br>Default [Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+Any (except [Dragonborn](../races/dragonborn.md))<br>Default [Lolth-sworn drow](../races/drow.md)
 
 - Balanced
 - Explorer
@@ -112,9 +112,9 @@ Any (except [Dragonborn](https://bg3.wiki/wiki/Dragonborn))<br>Default [Lolth-sw
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,9 +172,9 @@ Any (except [Dragonborn](https://bg3.wiki/wiki/Dragonborn))<br>Default [Lolth-sw
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,9 +232,9 @@ Any (except [Dragonborn](https://bg3.wiki/wiki/Dragonborn))<br>Default [Lolth-sw
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -344,7 +344,7 @@ Any (except [Dragonborn](https://bg3.wiki/wiki/Dragonborn))<br>Default [Lolth-sw
 
 The **Dream Guardian** is a mysterious armoured figure that interacts with the player character and their party throughout the game.
 
-Their appearance is specific to each member of the party, with Karlach describing them as a "golden paladin" and Gale referring to them as female, while the player character sees a version created by the player which can be any gender and playable race except dragonborn. Their default appearance in character creation is a female [Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow).
+Their appearance is specific to each member of the party, with Karlach describing them as a "golden paladin" and Gale referring to them as female, while the player character sees a version created by the player which can be any gender and playable race except dragonborn. Their default appearance in character creation is a female [Lolth-sworn drow](../races/drow.md).
 
 > “ The parasites are merely a symptom of a greater sickness in Faerûn. „
 
@@ -354,19 +354,19 @@ Their appearance is specific to each member of the party, with Karlach describin
 
 ### Act One
 
-The Dream Guardian first appears to the party shortly after their adventure begins while they sleep. They attempt to ease the player character into a sense of comfort, claiming to be the one protecting them from the influence of the [Absolute](https://bg3.wiki/wiki/Absolute), in addition to preventing their transformation into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)).
+The Dream Guardian first appears to the party shortly after their adventure begins while they sleep. They attempt to ease the player character into a sense of comfort, claiming to be the one protecting them from the influence of the [Absolute](../unsorted/absolute.md), in addition to preventing their transformation into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)).
 
-Throughout Act One, they encourage the player character to fully utilise the [Illithid Powers](https://bg3.wiki/wiki/Illithid_Powers), as well as encouraging them to use the Tadpoles of other infected hosts to further bolster their powers.
+Throughout Act One, they encourage the player character to fully utilise the [Illithid Powers](../features/illithid-powers/illithid-powers.md), as well as encouraging them to use the Tadpoles of other infected hosts to further bolster their powers.
 
 ### Act Two
 
-If a Long Rest is performed after arriving in the Shadow-Cursed Lands, the Dream Guardian appears to the player character once again in a dream, wearing their camp clothing (a [Mellow Fruit](https://bg3.wiki/wiki/Mellow_Fruit_Dye)-dyed [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe)) rather than their usual armour. The Dream Guardian shares that being in such close proximity to the [Absolute](https://bg3.wiki/wiki/Absolute) is taking a toll on them, and the player character is given a number of different responses for how to react to this. More choices can be unlocked by noticing the Dream Guardian's distressed condition, accomplished by succeeding hidden [Perception](https://bg3.wiki/wiki/Perception) and [Insight](https://bg3.wiki/wiki/Insight) checks which the player character cannot modify. These additional conversation options will not be available if the party first progress to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) before long resting. After defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), and the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), the Dream Guardian appears to manifest outside of the player character's dreams, congratulating them, but urging them to travel to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) to finally destroy the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain) that is behind the Cult of the Absolute, as well as the rest of the Chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three), [Orin the Red](https://bg3.wiki/wiki/Orin) and [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+If a Long Rest is performed after arriving in the Shadow-Cursed Lands, the Dream Guardian appears to the player character once again in a dream, wearing their camp clothing (a [Mellow Fruit](https://bg3.wiki/wiki/Mellow_Fruit_Dye)-dyed [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe)) rather than their usual armour. The Dream Guardian shares that being in such close proximity to the [Absolute](../unsorted/absolute.md) is taking a toll on them, and the player character is given a number of different responses for how to react to this. More choices can be unlocked by noticing the Dream Guardian's distressed condition, accomplished by succeeding hidden [Perception](../core-rules/skills/perception.md) and [Insight](../core-rules/skills/insight.md) checks which the player character cannot modify. These additional conversation options will not be available if the party first progress to [Moonrise Towers](../locations/moonrise-towers.md) before long resting. After defeating [Ketheric Thorm](ketheric-thorm.md), and the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul), the Dream Guardian appears to manifest outside of the player character's dreams, congratulating them, but urging them to travel to [Baldur's Gate](../locations/baldurs-gate.md) to finally destroy the [Elder Brain](the-netherbrain.md) that is behind the Cult of the Absolute, as well as the rest of the Chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three), [Orin the Red](orin.md) and [Enver Gortash](enver-gortash.md).
 
 ### Act Three
 
-At the beginning of Act Three, while in camp, the party is disturbed by the sudden and nearly overpowering demands of the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain), and the Dream Guardian pleads for the party to help them. Upon the party's arrival into the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact), they meet not their hand-crafted Dream Guardian, but rather a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) named [the Emperor](https://bg3.wiki/wiki/The_Emperor), who admits to having deceived the party in the form of the Dream Guardian.
+At the beginning of Act Three, while in camp, the party is disturbed by the sudden and nearly overpowering demands of the [Elder Brain](the-netherbrain.md), and the Dream Guardian pleads for the party to help them. Upon the party's arrival into the [Astral Prism](../items/other/mysterious-artefact.md), they meet not their hand-crafted Dream Guardian, but rather a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) named [the Emperor](the-emperor.md), who admits to having deceived the party in the form of the Dream Guardian.
 
-Should the party choose to free [Orpheus](https://bg3.wiki/wiki/Orpheus) and fight the Emperor, four versions of the Dream Guardian appear as enemies.
+Should the party choose to free [Orpheus](orpheus.md) and fight the Emperor, four versions of the Dream Guardian appear as enemies.
 
 ## Combat
 
@@ -374,7 +374,7 @@ Should the party choose to free [Orpheus](https://bg3.wiki/wiki/Orpheus) and fig
 
 ## Early Access
 
-> See also: [Cut and unimplemented content#Dream Visitor](https://bg3.wiki/wiki/Cut_and_unimplemented_content#Dream_Visitor)
+> See also: [Cut and unimplemented content#Dream Visitor](../meta/cut-and-unimplemented-content.md)
 
 The Dream Guardian was named "
 
@@ -394,7 +394,7 @@ In the Full Release the Guardian is supportive of the player character regardles
 
 The visions granted by the Dream Visitor were of domination and power, and if the player character resisted these visions the Dream Visitor would become hostile.[1][2]
 
-The Dream Visitor would eventually attempt to seduce the player character, and this storyline was bolstered suggestions during the Guardian's character creation guiding the player to create someone the player character would be attracted to. The song ***Down by the River*** from the game's [Original Soundtrack](https://bg3.wiki/wiki/Baldur%27s_Gate_3_-_Original_Soundtrack) was likely related to these interactions as the dreams took place by a river and the song's lyrics ask the player character to stay there in the dream with them forever (*Don't wake me up, Just leave me there dreaming*).
+The Dream Visitor would eventually attempt to seduce the player character, and this storyline was bolstered suggestions during the Guardian's character creation guiding the player to create someone the player character would be attracted to. The song ***Down by the River*** from the game's [Original Soundtrack](https://bg3.wiki/wiki/Baldur's_Gate_3_-_Original_Soundtrack) was likely related to these interactions as the dreams took place by a river and the song's lyrics ask the player character to stay there in the dream with them forever (*Don't wake me up, Just leave me there dreaming*).
 
 ## Notes and references
 

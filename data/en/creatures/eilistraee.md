@@ -29,15 +29,15 @@ The Dark Maiden<br>Lady Silverhair
 
 ### Family
 
-[Lolth](https://bg3.wiki/wiki/Lolth) (mother)<br>[Corellon Larethian](https://bg3.wiki/wiki/Corellon_Larethian) (father)
+[Lolth](lolth.md) (mother)<br>[Corellon Larethian](corellon-larethian.md) (father)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Eilistraee** is the drow [goddess](https://bg3.wiki/wiki/Deities) of beauty and freedom, chaotic good. She is associated with the domains [Life](https://bg3.wiki/wiki/Life_Domain), [Light](https://bg3.wiki/wiki/Light_Domain), and [Nature](https://bg3.wiki/wiki/Nature_Domain).
+**Eilistraee** is the drow [goddess](../lore/deities.md) of beauty and freedom, chaotic good. She is associated with the domains [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), and [Nature](../classes/subclasses/nature-domain.md).
 
 > “ No wonder Eillistraee smiled and wept with equal fierceness when she defeated her mother. „
 
@@ -45,26 +45,26 @@ The Dark Maiden<br>Lady Silverhair
 
 ## Overview
 
-Eilistraee[1] is the goddess of beauty, song, and freedom. She is primarily worshipped by [Drow](https://bg3.wiki/wiki/Seldarine_Drow) who abandoned her mother [Lolth](https://bg3.wiki/wiki/Lolth) in favor of the Dark Maiden, who desires balance between all races, and struggles against her mother Lolth's corrupt aims.
+Eilistraee[1] is the goddess of beauty, song, and freedom. She is primarily worshipped by [Drow](../races/drow.md) who abandoned her mother [Lolth](lolth.md) in favor of the Dark Maiden, who desires balance between all races, and struggles against her mother Lolth's corrupt aims.
 
-This deity can be selected by player [Clerics](https://bg3.wiki/wiki/Cleric) except [Lolth-sworn Drow](https://bg3.wiki/wiki/Lolth-sworn_Drow).
+This deity can be selected by player [Clerics](../classes/cleric.md) except [Lolth-sworn Drow](../races/drow.md).
 
 ## Blessings
 
-- [Phalar Aluve: Melody](https://bg3.wiki/wiki/Phalar_Aluve:_Melody)
-  - [Phalar Aluve: Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing)
-  - [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek)
-- [Saviour's Allure](https://bg3.wiki/wiki/Saviour%27s_Allure)
+- [Phalar Aluve: Melody](../features/actions/phalar-aluve-melody.md)
+  - [Phalar Aluve: Sing](../features/actions/phalar-aluve-sing.md)
+  - [Phalar Aluve: Shriek](../features/actions/phalar-aluve-shriek.md)
+- [Saviour's Allure](../features/passive/saviours-allure.md)
 
 ## Related locations
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
+- [Stormshore Tabernacle](../locations/stormshore-tabernacle.md)
 
 ## Related items
 
-- [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve)
+- [Phalar Aluve](../equipment/weapons/phalar-aluve.md)
 - [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity) (only available in Early Access)
-- [Ring of Salving](https://bg3.wiki/wiki/Ring_of_Salving)
+- [Ring of Salving](../equipment/rings/ring-of-salving.md)
 
 ## Related literature
 

@@ -30,7 +30,7 @@ wiki_categories:
 
 # Halsin
 
-| Overview | [Approval](https://bg3.wiki/wiki/Halsin/Approval) | [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval) | [Banter](https://bg3.wiki/wiki/Halsin/Banter) | [Location Remarks](https://bg3.wiki/wiki/Halsin/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Halsin/Romance) | [Cinematics](https://bg3.wiki/wiki/Halsin/Cinematics) |
+| Overview | [Approval](../unsorted/halsin-approval.md) | [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval) | [Banter](../characters/banter/halsin-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Halsin/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Halsin/Romance) | [Cinematics](https://bg3.wiki/wiki/Halsin/Cinematics) |
 |---|---|---|---|---|---|---|
 
 ## Halsin
@@ -59,7 +59,7 @@ Male
 
 ### Role
 
-[Attached Follower](https://bg3.wiki/wiki/Attached_Follower)<br>[Camp Follower](https://bg3.wiki/wiki/Camp_Follower)<br>[Companion](https://bg3.wiki/wiki/Companions)
+[Attached Follower](https://bg3.wiki/wiki/Attached_Follower)<br>[Camp Follower](../characters/camp-followers.md)<br>[Companion](../characters/companions.md)
 
 ### Faction
 
@@ -67,37 +67,37 @@ Male
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 ### Subclass
 
-[Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+[Circle of the Moon](../classes/subclasses/circle-of-the-moon.md)
 
 ### Background
 
-[Outlander](https://bg3.wiki/wiki/Outlander)
+[Outlander](../backgrounds/outlander.md)
 
 - Balanced
 
@@ -141,10 +141,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Elven Weapon Training**](https://bg3.wiki/wiki/Elven_Weapon_Training)You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longbows](https://bg3.wiki/wiki/Longbows), and [Shortbows](https://bg3.wiki/wiki/Shortbows).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Elven Weapon Training**](https://bg3.wiki/wiki/Elven_Weapon_Training)You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -178,9 +178,9 @@ Male
 
 `DEN_Archdruid_Boss`
 
-**Halsin** is a recruitable [Companion](https://bg3.wiki/wiki/Companion) who can be [romanced](https://bg3.wiki/wiki/Romance) by characters of any gender. He is a [wood elf](https://bg3.wiki/wiki/Wood_elf) and a [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon) [Druid](https://bg3.wiki/wiki/Druid) with the [Outlander](https://bg3.wiki/wiki/Outlander) background. Halsin can first be found in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) during [Act One](https://bg3.wiki/wiki/Act_One) as an [attached follower](https://bg3.wiki/wiki/Attached_follower) or as a [camp follower](https://bg3.wiki/wiki/Camp_follower).[1]
+**Halsin** is a recruitable [Companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. He is a [wood elf](../races/elf.md) and a [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md) [Druid](../classes/druid.md) with the [Outlander](../backgrounds/outlander.md) background. Halsin can first be found in the [Shattered Sanctum](../locations/shattered-sanctum.md) during [Act One](../quests/acts/act-one.md) as an [attached follower](https://bg3.wiki/wiki/Attached_follower) or as a [camp follower](../characters/camp-followers.md).[1]
 
-Halsin seeks to create a harmonious balance between nature and civilisation as well as find a cure for the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) that has haunted his home for the past century.
+Halsin seeks to create a harmonious balance between nature and civilisation as well as find a cure for the [Shadow Curse](../lore/shadow-curse.md) that has haunted his home for the past century.
 
 > “ I'm 350 years old. Of course there have been lovers. Just because I love nature doesn't mean I'm betrothed to it... „
 
@@ -190,11 +190,11 @@ Halsin seeks to create a harmonious balance between nature and civilisation as w
 
 ### Background
 
-Halsin is the Archdruid of the Emerald Grove and an accomplished healer.[2] Before he went missing, Halsin and his apprentice [Nettie](https://bg3.wiki/wiki/Nettie) were researching the recent cases of illithid tadpole infections.
+Halsin is the Archdruid of the Emerald Grove and an accomplished healer.[2] Before he went missing, Halsin and his apprentice [Nettie](nettie.md) were researching the recent cases of illithid tadpole infections.
 
 ### Starting class
 
-Before he is recruited, Halsin can first be met in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) as a level 5 [druid](https://bg3.wiki/wiki/Druid), wildshaped into a bear with the following [ability scores](https://bg3.wiki/wiki/Ability_scores): 20 STR, 10 DEX, 16 CON, 10 INT, 17 WIS, 13 CHA. If he is freed and met later in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), his ability scores are: 16 STR, 11 DEX, 14 CON, 10 INT, 17 WIS, 13 CHA. If he is recruited in [Act Two](https://bg3.wiki/wiki/Act_Two), Halsin reverts to a level 1 druid with the standard ability scores for that [class](https://bg3.wiki/wiki/Class). His [subclass](https://bg3.wiki/wiki/Druid#Subclasses) is [Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon), specialised in [wildshaping](https://bg3.wiki/wiki/Wild_Shape) into various creatures to attack enemies or support allies in combat.
+Before he is recruited, Halsin can first be met in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) of the [Shattered Sanctum](../locations/shattered-sanctum.md) as a level 5 [druid](../classes/druid.md), wildshaped into a bear with the following [ability scores](../core-rules/abilities.md): 20 STR, 10 DEX, 16 CON, 10 INT, 17 WIS, 13 CHA. If he is freed and met later in the [Emerald Grove](../locations/emerald-grove.md), his ability scores are: 16 STR, 11 DEX, 14 CON, 10 INT, 17 WIS, 13 CHA. If he is recruited in [Act Two](../quests/acts/act-two.md), Halsin reverts to a level 1 druid with the standard ability scores for that [class](../classes/classes.md). His [subclass](../classes/druid.md) is [Circle of the Moon](../classes/subclasses/circle-of-the-moon.md), specialised in [wildshaping](../features/actions/wild-shape.md) into various creatures to attack enemies or support allies in combat.
 
 ### Personal quest
 
@@ -202,11 +202,11 @@ Halsin does not have a Companion Quest. He is, however, deeply tied to [Lift the
 
 ### Recruitment
 
-To recruit Halsin, the quests [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin), and [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) must be completed with him alive, and he must agree to join the party as they travel to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). Halsin can be recruited in [Act Two](https://bg3.wiki/wiki/Act_Two) after the party progress in the quest to lift the Shadow Curse to a certain point. However, if they proceed to [Act Three](https://bg3.wiki/wiki/Act_Three) without fully completing the quest, Halsin stays behind in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). Recruiting Halsin grants the [Patrician of the Grove](https://bg3.wiki/wiki/Noble#Patrician_of_the_Grove) inspiration to party members with the [Noble](https://bg3.wiki/wiki/Noble) background.
+To recruit Halsin, the quests [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin), and [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) must be completed with him alive, and he must agree to join the party as they travel to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). Halsin can be recruited in [Act Two](../quests/acts/act-two.md) after the party progress in the quest to lift the Shadow Curse to a certain point. However, if they proceed to [Act Three](../quests/acts/act-three.md) without fully completing the quest, Halsin stays behind in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). Recruiting Halsin grants the [Patrician of the Grove](../backgrounds/noble.md) inspiration to party members with the [Noble](../backgrounds/noble.md) background.
 
 ### Approval
 
-> Main article: [Halsin/Approval](https://bg3.wiki/wiki/Halsin/Approval)
+> Main article: [Halsin/Approval](../unsorted/halsin-approval.md)
 
 Halsin only gains or loses approval once he joins the party as a full companion. He likes those who are kind, especially to animals or children, and dislikes any decisions that involve harming the natural world or supporting corruption and cruelty.
 
@@ -214,7 +214,7 @@ Halsin only gains or loses approval once he joins the party as a full companion.
 
 > Main article: [Halsin/Romance](https://bg3.wiki/wiki/Halsin/Romance)
 
-Halsin can be [romanced](https://bg3.wiki/wiki/Romance). Though the majority of his romance occurs in [Act Three](https://bg3.wiki/wiki/Act_Three), he can be flirted with in prior Acts. He is polyamorous and is the only companion who may be romanced in later stages alongside [Astarion](https://bg3.wiki/wiki/Astarion), [Shadowheart](https://bg3.wiki/wiki/Shadowheart), or [Karlach](https://bg3.wiki/wiki/Karlach) – with their consent.
+Halsin can be [romanced](../world/romance.md). Though the majority of his romance occurs in [Act Three](../quests/acts/act-three.md), he can be flirted with in prior Acts. He is polyamorous and is the only companion who may be romanced in later stages alongside [Astarion](astarion.md), [Shadowheart](shadowheart.md), or [Karlach](karlach.md) – with their consent.
 
 ## Description
 
@@ -230,103 +230,103 @@ Despite his tenacity in combat, Halsin is a gentle, honest elf who treasures the
 
 ## History
 
-Many years ago, when Halsin was younger and far more foolhardy than he is now, he ventured to the [Underdark](https://bg3.wiki/wiki/Underdark) to experience the beauty of its unworldly flora. Instead, he found himself captured by a noble [Drow](https://bg3.wiki/wiki/Drow) house – in his words, "something between guest, prisoner, and consort". The house's matron and patron took an interest in him, seeing a bristling, well-formed wood elf from the surface as quite the novelty, and he spent nearly three years chained in their bedchamber.
+Many years ago, when Halsin was younger and far more foolhardy than he is now, he ventured to the [Underdark](../locations/underdark.md) to experience the beauty of its unworldly flora. Instead, he found himself captured by a noble [Drow](../races/drow.md) house – in his words, "something between guest, prisoner, and consort". The house's matron and patron took an interest in him, seeing a bristling, well-formed wood elf from the surface as quite the novelty, and he spent nearly three years chained in their bedchamber.
 
-Halsin did what was necessary to survive the experience, though he does not look negatively upon it, because while he feared for his life, he is proud he was able and willing to wait for the chance to regain his freedom. That chance came when his captors' rivals attacked, as [Lolth's](https://bg3.wiki/wiki/Lolth) noble houses are constantly at each other's throats. While the drow were distracted by the battle, he escaped, though he never learned what became of his 'hosts'.
+Halsin did what was necessary to survive the experience, though he does not look negatively upon it, because while he feared for his life, he is proud he was able and willing to wait for the chance to regain his freedom. That chance came when his captors' rivals attacked, as [Lolth's](lolth.md) noble houses are constantly at each other's throats. While the drow were distracted by the battle, he escaped, though he never learned what became of his 'hosts'.
 
-One hundred years before the events of the game, Halsin was part of the [Emerald Grove's](https://bg3.wiki/wiki/Emerald_Grove) forces in the attack against [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, shortly after Ketheric's body was interred within the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum), the shadow curse took hold. In the chaos that followed, Halsin lost contact with [Thaniel](https://bg3.wiki/wiki/Thaniel), his childhood friend and the living spirit of the land. Worse still, the Archdruid of the Emerald Grove was lost to the curse, leaving Halsin to take command and lead the survivors to safety.
+One hundred years before the events of the game, Halsin was part of the [Emerald Grove's](../locations/emerald-grove.md) forces in the attack against [Ketheric Thorm](ketheric-thorm.md) at [Moonrise Towers](../locations/moonrise-towers.md). However, shortly after Ketheric's body was interred within the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum), the shadow curse took hold. In the chaos that followed, Halsin lost contact with [Thaniel](https://bg3.wiki/wiki/Thaniel), his childhood friend and the living spirit of the land. Worse still, the Archdruid of the Emerald Grove was lost to the curse, leaving Halsin to take command and lead the survivors to safety.
 
 ## Gameplay
 
-> For full information on Halsin's starting features, see [Druid](https://bg3.wiki/wiki/Druid) and [Elf](https://bg3.wiki/wiki/Elf).
+> For full information on Halsin's starting features, see [Druid](../classes/druid.md) and [Elf](../races/elf.md).
 
-As a druid, Halsin is capable of filling a variety of roles in the party. He can debilitate enemies with control spells, support the party with spells that enhance himself and his allies, and deal damage with elemental damage-dealing spells. His [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) feature allows him to wade into battle as a melee combatant or sneak and scout as a small animal.
+As a druid, Halsin is capable of filling a variety of roles in the party. He can debilitate enemies with control spells, support the party with spells that enhance himself and his allies, and deal damage with elemental damage-dealing spells. His [Wild Shape](../features/actions/wild-shape.md) feature allows him to wade into battle as a melee combatant or sneak and scout as a small animal.
 
 #### Skills with Proficiency
 
-- [Animal Handling](https://bg3.wiki/wiki/Animal_Handling)
-- [Nature](https://bg3.wiki/wiki/Nature)
-- [Perception](https://bg3.wiki/wiki/Perception)
-- [Stealth](https://bg3.wiki/wiki/Stealth)
-- [Survival](https://bg3.wiki/wiki/Survival)
+- [Animal Handling](../core-rules/skills/animal-handling.md)
+- [Nature](../core-rules/skills/nature.md)
+- [Perception](../core-rules/skills/perception.md)
+- [Stealth](../core-rules/skills/stealth.md)
+- [Survival](../core-rules/skills/survival.md)
 
 ### Temporary companion features
 
 As a temporary companion, he knows the following spells:
 
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Healing Word](https://bg3.wiki/wiki/Healing_Word)
-- [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-- [Thunderwave](https://bg3.wiki/wiki/Thunderwave)
+- [Call Lightning](../spells/level-3/call-lightning.md)
+- [Healing Word](../spells/level-1/healing-word.md)
+- [Misty Step](../spells/level-2/misty-step.md)
+- [Thunderwave](../spells/level-1/thunderwave.md)
 - [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear)
 
 ### Permanent companion features
 
-Halsin always has [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear), which can be used by a non-druid Halsin by equipping the [Shapeshifter Hat](https://bg3.wiki/wiki/Shapeshifter_Hat) for the [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge). If Halsin has no 2nd-level spell slots, [Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) can be cast at 1st level without expending a spell slot.
+Halsin always has [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear), which can be used by a non-druid Halsin by equipping the [Shapeshifter Hat](../equipment/headwear/shapeshifter-hat.md) for the [Wild Shape Charge](../features/other/wild-shape-charge.md). If Halsin has no 2nd-level spell slots, [Lunar Mend](../features/actions/lunar-mend.md) can be cast at 1st level without expending a spell slot.
 
-Halsin also always has the [Healing Word](https://bg3.wiki/wiki/Healing_Word) and [Thunderwave](https://bg3.wiki/wiki/Thunderwave) spells prepared, even if he is not a spellcaster. As long as he has no 2nd-level spell slots (including warlock spell slots and spell slots from an [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixirs#List_of_Arcane_Cultivation_Elixirs)), these spells are free to cast. For example, if Halsin is a level 12 monk, a barbarian 10/druid 2, or an Arcane Trickster 6/Battle Master 4/warlock 2, he can cast these two spells for free. As soon as Halsin gets a 2nd-level spell slot, the spells consume spell slots normally.
+Halsin also always has the [Healing Word](../spells/level-1/healing-word.md) and [Thunderwave](../spells/level-1/thunderwave.md) spells prepared, even if he is not a spellcaster. As long as he has no 2nd-level spell slots (including warlock spell slots and spell slots from an [Elixir of Arcane Cultivation](../items/consumables/elixirs.md)), these spells are free to cast. For example, if Halsin is a level 12 monk, a barbarian 10/druid 2, or an Arcane Trickster 6/Battle Master 4/warlock 2, he can cast these two spells for free. As soon as Halsin gets a 2nd-level spell slot, the spells consume spell slots normally.
 
-At druid level 3, Halsin gets [Misty Step](https://bg3.wiki/wiki/Misty_Step) always prepared; this spell is free of cost as long as he has no 3rd-level spell slots. This means that Halsin as a druid 3/paladin 2 can use Misty Step for free, but he does not have it for free as a druid 3/wizard 2.
+At druid level 3, Halsin gets [Misty Step](../spells/level-2/misty-step.md) always prepared; this spell is free of cost as long as he has no 3rd-level spell slots. This means that Halsin as a druid 3/paladin 2 can use Misty Step for free, but he does not have it for free as a druid 3/wizard 2.
 
-Finally, Halsin has [Call Lightning](https://bg3.wiki/wiki/Call_Lightning) always prepared at druid level 5. Similarly, the spell has no cost as long as he does not have 4th-level spell slots.
+Finally, Halsin has [Call Lightning](../spells/level-3/call-lightning.md) always prepared at druid level 5. Similarly, the spell has no cost as long as he does not have 4th-level spell slots.
 
 When respeccing and levelling up Halsin, his innate spells may need to be added to his hotbar from his spellbook. When casting these spells with without spell slots, they are always cast at their base level. When cast with spell slots, they can be upcast as normal.
 
-These four spells are considered 'granted' spells, so they use Halsin's current spellcasting ability at the time he receives them. Halsin loses access to these spells when he changes form, including using [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) and [Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition)), though not [Starry Form](https://bg3.wiki/wiki/Starry_Form). *When Halsin returns to his normal form, all these spells are re-granted, which causes* all *of Halsin's granted spells to change to the spellcasting ability of the most recently acquired class* (See [Item spellcasting ability](https://bg3.wiki/wiki/Spells#Item_spellcasting_ability) for a detailed explanation).
+These four spells are considered 'granted' spells, so they use Halsin's current spellcasting ability at the time he receives them. Halsin loses access to these spells when he changes form, including using [Wild Shape](../features/actions/wild-shape.md) and [Disguise Self](../conditions/disguise-self-condition.md), though not [Starry Form](../features/passive/starry-form.md). *When Halsin returns to his normal form, all these spells are re-granted, which causes* all *of Halsin's granted spells to change to the spellcasting ability of the most recently acquired class* (See [Item spellcasting ability](../spells/spells.md) for a detailed explanation).
 
 ## Involvement
 
 ### Act One
 
-Halsin joined [Aradin's](https://bg3.wiki/wiki/Aradin_Beno) ill-fated expedition to find the [Nightsong](https://bg3.wiki/wiki/Aylin), hoping to find a way to reach [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). However, he was captured and can be [saved](https://bg3.wiki/wiki/Save_the_First_Druid) by the party; he is imprisoned in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) within the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), and is being harassed by nearby goblins, who throw stones at him while he remains in [wildshape](https://bg3.wiki/wiki/Wild_Shape:_Bear).
+Halsin joined [Aradin's](aradin-beno.md) ill-fated expedition to find the [Nightsong](aylin.md), hoping to find a way to reach [Moonrise Towers](../locations/moonrise-towers.md) and the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). However, he was captured and can be [saved](https://bg3.wiki/wiki/Save_the_First_Druid) by the party; he is imprisoned in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) within the [Shattered Sanctum](../locations/shattered-sanctum.md), and is being harassed by nearby goblins, who throw stones at him while he remains in [wildshape](../features/actions/wild-shape-bear.md).
 
-When his cage is approached, a dialogue cutscene is triggered. The goblins [Three](https://bg3.wiki/wiki/Three), [One](https://bg3.wiki/wiki/One) and [Brawler Birka](https://bg3.wiki/wiki/Birka) harass the wildshaped Halsin, thinking he is just a bear, and plan to kill him to feed the [worgs](https://bg3.wiki/wiki/Worg). If a party member has [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) active, they can speak to the 'bear', who will ask for help. Various outcomes are possible:
+When his cage is approached, a dialogue cutscene is triggered. The goblins [Three](https://bg3.wiki/wiki/Three), [One](https://bg3.wiki/wiki/One) and [Brawler Birka](https://bg3.wiki/wiki/Birka) harass the wildshaped Halsin, thinking he is just a bear, and plan to kill him to feed the [worgs](worg.md). If a party member has [Speak with Animals](../spells/level-1/speak-with-animals.md) active, they can speak to the 'bear', who will ask for help. Various outcomes are possible:
 
 - The party can join the harassment and throw a stone at him, in which case he breaks free of the pen, instantly kills Birka, and attacks the goblins and the party. The goblins then are allied with the party in this fight.
 - The goblins can be urged to stop their harassment, but they refuse, and as in the previous case, Halsin breaks free and instantly kills Birka. In the fight that breaks out, Halsin is allied with the party against the goblins.
-- A party member can use the [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) to order the goblins to stop and release the bear. The pen is unlocked, and Halsin immediately moves to kill the goblins. The party can chose to join him and attack the goblins, attack him and join the goblins, or leave him at the mercy of the goblins, which counts as allying with the goblins.
+- A party member can use the [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) to order the goblins to stop and release the bear. The pen is unlocked, and Halsin immediately moves to kill the goblins. The party can chose to join him and attack the goblins, attack him and join the goblins, or leave him at the mercy of the goblins, which counts as allying with the goblins.
 
 If the party ally with him, Halsin offers to help in seeking a cure for their tadpole problem, but first asks them to [defeat the goblin leaders](https://bg3.wiki/wiki/Defeat_the_Goblins) to protect the Grove. *While he can join the party as a temporary companion at this point, he attacks the rest of the goblins on sight, so if discretion is preferred, he can be asked to wait in the Worg Pens.* If the party kill the goblin leaders before they enter the Worg Pens for the first time, Halsin may break out by himself and return to the Emerald Grove.
 
-If Halsin is killed, [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin) can be progressed by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on his corpse.
+If Halsin is killed, [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin) can be progressed by using [Speak with Dead](../spells/level-3/speak-with-dead.md) on his corpse.
 
-After the goblin leaders are defeated, Halsin returns to the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), where he confronts [Kagha](https://bg3.wiki/wiki/Kagha) based on the party's choices when they [investigate her actions](https://bg3.wiki/wiki/Investigate_Kagha).
+After the goblin leaders are defeated, Halsin returns to the [Emerald Grove](../locations/emerald-grove.md), where he confronts [Kagha](kagha.md) based on the party's choices when they [investigate her actions](https://bg3.wiki/wiki/Investigate_Kagha).
 
-The morning following the [tiefling's celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), Halsin tells the party about the two leads he has on how to reach the Shadow-Cursed Lands: travelling through the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), which would be less dangerous at first but would mean a longer journey through the shadow curse, or exploring the [Underdark](https://bg3.wiki/wiki/Underdark) in search of an alternative route, which would bypass some of the shadow curse but comes with all the dangers inherent there.
+The morning following the [tiefling's celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), Halsin tells the party about the two leads he has on how to reach the Shadow-Cursed Lands: travelling through the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), which would be less dangerous at first but would mean a longer journey through the shadow curse, or exploring the [Underdark](../locations/underdark.md) in search of an alternative route, which would bypass some of the shadow curse but comes with all the dangers inherent there.
 
-Regardless of which option the player character suggests exploring, Halsin accompanies the party as a [Camp Follower](https://bg3.wiki/wiki/Camp_Follower) in the hopes of travelling to the Shadow-Cursed Lands and lifting the Shadow Curse afflicting the region.
+Regardless of which option the player character suggests exploring, Halsin accompanies the party as a [Camp Follower](../characters/camp-followers.md) in the hopes of travelling to the Shadow-Cursed Lands and lifting the Shadow Curse afflicting the region.
 
-If the party proceed to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before rescuing Halsin from the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), his [dead](https://bg3.wiki/wiki/Dead) body remains in his cell.
+If the party proceed to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before rescuing Halsin from the [Goblin Camp](../locations/goblin-camp.md), his [dead](../conditions/dead.md) body remains in his cell.
 
 ### Act Two
 
 Halsin provides vital assistance in the process of [lifting the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse), and it cannot be completed if he dies. He asks that the party keep an eye out for any information regarding a boy called [Thaniel](https://bg3.wiki/wiki/Thaniel), who is in fact the land's spirit.
 
-Once Halsin is given a lead to Thaniel's location by [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) (whether through [waking him](https://bg3.wiki/wiki/Wake_Art_Cullagh) or using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on his corpse), he performs a ritual to open a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) and leaves to retrieve the boy. If the party fail to protect the portal from the waves of shadow-cursed creatures, it closes, and Halsin is lost to the Shadowfell forever.
+Once Halsin is given a lead to Thaniel's location by [Art Cullagh](art-cullagh.md) (whether through [waking him](../quests/wake-art-cullagh.md) or using [Speak with Dead](../spells/level-3/speak-with-dead.md) on his corpse), he performs a ritual to open a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) and leaves to retrieve the boy. If the party fail to protect the portal from the waves of shadow-cursed creatures, it closes, and Halsin is lost to the Shadowfell forever.
 
-If Thaniel is successfully rescued from the Shadowfell and Thaniel's other half, [Oliver](https://bg3.wiki/wiki/Oliver), is also convinced to reunite with him, Halsin offers to join the party for the remainder of Act Two. He becomes a permanent [companion](https://bg3.wiki/wiki/Companion) if [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated and the Shadow Curse is lifted upon leaving the Shadow-Cursed Lands.
+If Thaniel is successfully rescued from the Shadowfell and Thaniel's other half, [Oliver](https://bg3.wiki/wiki/Oliver), is also convinced to reunite with him, Halsin offers to join the party for the remainder of Act Two. He becomes a permanent [companion](../characters/companions.md) if [Ketheric Thorm](ketheric-thorm.md) is defeated and the Shadow Curse is lifted upon leaving the Shadow-Cursed Lands.
 
 ### Act Three
 
-Halsin has no direct involvement in any Act Three storyline, though taking him out of the [Lower City](https://bg3.wiki/wiki/Lower_City) campsite and speaking with him has him express fear that balancing nature and civilisation may not even be possible. He is also one of two companions (alongside [Astarion](https://bg3.wiki/wiki/Astarion)) who can have a foursome at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) without having been romanced, and he tells the player character about his experience with the noble drow after participating. Lastly, he is added to [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies), harnessing Thaniel's strength to provide the [Spirit of the Land](https://bg3.wiki/wiki/Spirit_of_the_Land) condition once the party reaches the [Upper City](https://bg3.wiki/wiki/Upper_City).
+Halsin has no direct involvement in any Act Three storyline, though taking him out of the [Lower City](../locations/lower-city.md) campsite and speaking with him has him express fear that balancing nature and civilisation may not even be possible. He is also one of two companions (alongside [Astarion](astarion.md)) who can have a foursome at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) without having been romanced, and he tells the player character about his experience with the noble drow after participating. Lastly, he is added to [Gather Your Allies](../quests/gather-your-allies-quest.md), harnessing Thaniel's strength to provide the [Spirit of the Land](../conditions/spirit-of-the-land.md) condition once the party reaches the [Upper City](https://bg3.wiki/wiki/Upper_City).
 
-Halsin is also one of [Orin's](https://bg3.wiki/wiki/Orin) [potential abduction targets](https://bg3.wiki/wiki/Rescue_Orin%27s_Victim). If [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) is dead, romanced, or in the active party upon first long resting in the [Lower City](https://bg3.wiki/wiki/Lower_City), Orin instead captures Halsin and infiltrates the camp disguised as him, pretending to have gone mad and almost killed [Scratch](https://bg3.wiki/wiki/Scratch). Depending on how this scenario is resolved, he either gets killed by Orin before the player character's battle with her or returns to the party afterwards.
+Halsin is also one of [Orin's](orin.md) [potential abduction targets](https://bg3.wiki/wiki/Rescue_Orin's_Victim). If [Lae'zel](laezel.md) is dead, romanced, or in the active party upon first long resting in the [Lower City](../locations/lower-city.md), Orin instead captures Halsin and infiltrates the camp disguised as him, pretending to have gone mad and almost killed [Scratch](scratch.md). Depending on how this scenario is resolved, he either gets killed by Orin before the player character's battle with her or returns to the party afterwards.
 
 ### Endings
 
 #### Alone with the Shadow Curse
 
-If the party fail or neglect to complete [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse), Halsin stays in the Shadow-Cursed Lands and continues studying the curse on his own. He sees the player character off at the Road to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), but he is never seen again in [Act Three](https://bg3.wiki/wiki/Act_Three). If the player character recruits Halsin by freeing Thaniel but does not reunite Thaniel with Oliver, Halsin still permanently leaves the party, taking whatever equipment he is currently wearing with him.
+If the party fail or neglect to complete [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse), Halsin stays in the Shadow-Cursed Lands and continues studying the curse on his own. He sees the player character off at the Road to [Baldur's Gate](../locations/baldurs-gate.md), but he is never seen again in [Act Three](../quests/acts/act-three.md). If the player character recruits Halsin by freeing Thaniel but does not reunite Thaniel with Oliver, Halsin still permanently leaves the party, taking whatever equipment he is currently wearing with him.
 
 #### Life as a new father
 
-Otherwise, if the party lift the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) and Halsin is not killed by Orin, he returns to [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) after defeating the [Netherbrain](https://bg3.wiki/wiki/Netherbrain) to help the former Shadow-Cursed Lands continue healing. He keeps in touch with Thaniel and Oliver, resumes his hobby of whittling, and converts [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) into an orphanage, where he adopts and raises nine wagons of children who were orphaned by the Shadow Curse and the Absolute. When spoken to at the [Epilogue](https://bg3.wiki/wiki/Epilogue) reunion celebration, he asks the player character for bedtime story ideas and gifts them a [Whittled Duck](https://bg3.wiki/wiki/Whittled_Duck); the player character can ask him to take the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) in return as a pet for the children.
+Otherwise, if the party lift the [Shadow Curse](../lore/shadow-curse.md) and Halsin is not killed by Orin, he returns to [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) after defeating the [Netherbrain](the-netherbrain.md) to help the former Shadow-Cursed Lands continue healing. He keeps in touch with Thaniel and Oliver, resumes his hobby of whittling, and converts [Moonrise Towers](../locations/moonrise-towers.md) into an orphanage, where he adopts and raises nine wagons of children who were orphaned by the Shadow Curse and the Absolute. When spoken to at the [Epilogue](https://bg3.wiki/wiki/Epilogue) reunion celebration, he asks the player character for bedtime story ideas and gifts them a [Whittled Duck](https://bg3.wiki/wiki/Whittled_Duck); the player character can ask him to take the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) in return as a pet for the children.
 
-If the player character romanced Halsin, they can offer to move in with him and help with the children, and at the reunion party, he asks if they are comfortable having settled down after adventuring for so long. If the player character also partnered with Astarion or [Shadowheart](https://bg3.wiki/wiki/Shadowheart), they maintain a long-distance relationship with whichever partner they did not stay with. If the player character also partnered with [Karlach](https://bg3.wiki/wiki/Karlach), however, they cannot stay with Halsin unless she dies. If the player character instead went to [Avernus](https://bg3.wiki/wiki/Avernus) with Karlach (as a friend or as a second partner), they can apologise to Halsin at the reunion party for leaving so abruptly, but he forgives them and says he will always be there when they get back. The player character can respond by embracing and kissing him or by amicably thanking him; either way, Halsin then shares about his new life as he would if not romanced.
+If the player character romanced Halsin, they can offer to move in with him and help with the children, and at the reunion party, he asks if they are comfortable having settled down after adventuring for so long. If the player character also partnered with Astarion or [Shadowheart](shadowheart.md), they maintain a long-distance relationship with whichever partner they did not stay with. If the player character also partnered with [Karlach](karlach.md), however, they cannot stay with Halsin unless she dies. If the player character instead went to [Avernus](https://bg3.wiki/wiki/Avernus) with Karlach (as a friend or as a second partner), they can apologise to Halsin at the reunion party for leaving so abruptly, but he forgives them and says he will always be there when they get back. The player character can respond by embracing and kissing him or by amicably thanking him; either way, Halsin then shares about his new life as he would if not romanced.
 
 ## Speak with Dead
 
-Halsin's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead). The dialogue varies depending on whether he was abducted and killed by Orin or not, as well as on how far the story has advanced when he is killed:
+Halsin's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md). The dialogue varies depending on whether he was abducted and killed by Orin or not, as well as on how far the story has advanced when he is killed:
 
 [5]
 
@@ -391,8 +391,8 @@ Halsin's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 ## Related literature
 
 - [Druid Note](https://bg3.wiki/wiki/Druid_Note)
-- [Halsin's Journal, Vol I](https://bg3.wiki/wiki/Halsin%27s_Journal,_Vol_I)
-- [Halsin's Journal, Vol II](https://bg3.wiki/wiki/Halsin%27s_Journal,_Vol_II)
+- [Halsin's Journal, Vol I](https://bg3.wiki/wiki/Halsin's_Journal,_Vol_I)
+- [Halsin's Journal, Vol II](https://bg3.wiki/wiki/Halsin's_Journal,_Vol_II)
 - [Hastily Written Note (Druids Grove)](https://bg3.wiki/wiki/Hastily_Written_Note_(Druids_Grove))
 - [Letter from Halsin](https://bg3.wiki/wiki/Letter_from_Halsin)
 - [Logbook XII: 1371](https://bg3.wiki/wiki/Logbook_XII:_1371)
@@ -403,12 +403,12 @@ Halsin's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 ## Related Quests
 
 - [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
-- [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin%27s_Victim)
+- [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim)
 - [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin)
 - [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid)
-- [Wake Art Cullagh](https://bg3.wiki/wiki/Wake_Art_Cullagh)
+- [Wake Art Cullagh](../quests/wake-art-cullagh.md)
 
 ## Loot
 
@@ -416,21 +416,21 @@ If Halsin is killed, then he has the same loot as his starting equipment except 
 
 ### Starting equipment
 
-- [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch)
+- [Alchemy Pouch](../items/other/alchemy-pouch.md)
 - [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
 - [Druidic Bracers](https://bg3.wiki/wiki/Druidic_Bracers)
-- [Druid Quarterstaff](https://bg3.wiki/wiki/Druid_Quarterstaff)
-- [Halsin's Druid Leather Armour](https://bg3.wiki/wiki/Druid_Leather_Armour)
-- [Halsin's Grove Garments](https://bg3.wiki/wiki/Halsin%27s_Grove_Garments)
+- [Druid Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Halsin's Druid Leather Armour](../equipment/armour/druid-leather-armour.md)
+- [Halsin's Grove Garments](https://bg3.wiki/wiki/Halsin's_Grove_Garments)
 - [Halsin's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Halsin's Underwear](https://bg3.wiki/wiki/Halsin%27s_Underwear)
-- [Grovetender Boots](https://bg3.wiki/wiki/Grovetender_Boots)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) – 2x
-- [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)
+- [Halsin's Underwear](https://bg3.wiki/wiki/Halsin's_Underwear)
+- [Grovetender Boots](../equipment/footwear/grovetender-boots.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) – 2x
+- [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
 
 ## Datamined content
 
-- There is a [cut out](https://bg3.wiki/wiki/Cut_and_unimplemented_content) camp scene in which Halsin demands [Minthara](https://bg3.wiki/wiki/Minthara) to be kicked out of the party, despite knowing this would result in her being enthralled by [The Absolute](https://bg3.wiki/wiki/The_Absolute), as she would no longer be protected by the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact). The scene is scripted, animated, and voiced, but left out of the game. If the player character chose to let Minthara stay, Halsin would say he will remain until the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) is dealt with.
+- There is a [cut out](../meta/cut-and-unimplemented-content.md) camp scene in which Halsin demands [Minthara](minthara.md) to be kicked out of the party, despite knowing this would result in her being enthralled by [The Absolute](../unsorted/absolute.md), as she would no longer be protected by the [Mysterious Artefact](../items/other/mysterious-artefact.md). The scene is scripted, animated, and voiced, but left out of the game. If the player character chose to let Minthara stay, Halsin would say he will remain until the [Shadow Curse](../lore/shadow-curse.md) is dealt with.
 
 ## Trivia
 
@@ -438,7 +438,7 @@ If Halsin is killed, then he has the same loot as his starting equipment except 
 
 ## Notes and references
 
-1. ↑ Halsin was not originally slated to be a companion, but due to his popularity among fans, [Larian Studios](https://bg3.wiki/wiki/Larian_Studios) decided to add him as one.
+1. ↑ Halsin was not originally slated to be a companion, but due to his popularity among fans, [Larian Studios](../meta/larian-studios.md) decided to add him as one.
 2. ↑ Halsin's surname is Silverbough according to his main writer [John Corcoran](https://www.mobygames.com/person/1261628): "While there’s nothing in the game itself, an earlier character outline stated it was Silverbough. This is probably semi-canon at best as there’s nothing supporting or contradicting it in the game." He goes on to note: "I do still like it as it alludes to an aspect of Celtic mythology that has nice thematic resonance for Halsin and Thaniel (the silver bough or branch granting access to the land of eternal youth)." ([Twitter/X post from November 30, 2023](https://x.com/mrjohncorcoran/status/1730242819103568136) and the [subsequent post](https://x.com/mrjohncorcoran/status/1730243692605177968))
 3. ↑ Halsin is noted to be much larger than normal for a wood elf, and speculates he may have some orc in his family tree.
 4. ↑ Halsin did not obtain his large facial scar in battle, but rather was marked by a she-bear encountered while in wildshape during mating season, who attacked after being rejected. This can be brought up as his greatest failure during the Test Your Love game with [Zethino](https://bg3.wiki/wiki/Zethino), though he will be disappointed and scold that *"Rejecting unwanted advances is no failure, even if it earned me some scars."*

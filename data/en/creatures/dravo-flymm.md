@@ -34,29 +34,29 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Traders)
+[Trader](../core-rules/traders.md)
 
 ### Family
 
-[Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) (son)<br>[Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm) (wife)
+[Enver Gortash](enver-gortash.md) (son)<br>[Sally Flymm](sally-flymm.md) (wife)
 
 ### Hometown
 
-[Lower City](https://bg3.wiki/wiki/Lower_City), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lower City](../locations/lower-city.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -190,7 +190,7 @@ wiki_categories:
 
 `Human_Commoner`
 
-**Dravo Flymm** is a [human](https://bg3.wiki/wiki/Human) who runs [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers) along with his wife, [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm). He is also the father of [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash). Dravo and Sally are available to trade with, selling a small selection of [camp shoes](https://bg3.wiki/wiki/Camp_Shoes).
+**Dravo Flymm** is a [human](../races/human.md) who runs [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers) along with his wife, [Sally Flymm](sally-flymm.md). He is also the father of [Enver Gortash](enver-gortash.md). Dravo and Sally are available to trade with, selling a small selection of [camp shoes](https://bg3.wiki/wiki/Camp_Shoes).
 
 > “ Be very welcome to Flymm's Cobblers! Humble family home of our Archduke Enver Gortash! „
 
@@ -204,7 +204,7 @@ While Enver was still a child, Sally and Dravo Flymm went into debt trying to ke
 
 A warlock visited the Flymms, and offered them coin in exchange for Enver's service, which they accepted.[6][7]
 
-This warlock, either in the service of [Raphael](https://bg3.wiki/wiki/Raphael) or Raphael himself, took Enver to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), where he became a pageboy under Raphael and [Nubaldin](https://bg3.wiki/wiki/Nubaldin).[8] He eventually escaped the House.[9] After he was successful in establishing the cult of the Absolute, Enver returned to his family to take revenge. Enver forced two illithid tadpoles into Sally and Dravo, using them to control their bodies and make them "powerless".[10][11]
+This warlock, either in the service of [Raphael](https://bg3.wiki/wiki/Raphael) or Raphael himself, took Enver to the [House of Hope](../locations/house-of-hope.md), where he became a pageboy under Raphael and [Nubaldin](https://bg3.wiki/wiki/Nubaldin).[8] He eventually escaped the House.[9] After he was successful in establishing the cult of the Absolute, Enver returned to his family to take revenge. Enver forced two illithid tadpoles into Sally and Dravo, using them to control their bodies and make them "powerless".[10][11]
 
 Under the tadpole's compulsion, Sally and Dravo outwardly appeared as their son's greatest fans, and were used by Enver to assist in his efforts to control the city. While Sally retained her mind beneath the compulsion, Dravo lost his completely, now no more than a puppet.
 
@@ -212,11 +212,11 @@ Under the tadpole's compulsion, Sally and Dravo outwardly appeared as their son'
 
 Dravo can be found with Sally at their store, proudly proclaiming it to be the family home of Enver Gortash, replete with a large painting of a young Gortash hung behind the counter. The player character can use their tadpole to try to connect to his, however they will find that "it's as though the inner workings of his mind have been wiped clean".
 
-If Dravo is killed, [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) can be used on him to discover that he was tadpoled by Gortash in revenge for selling him off to pay a debt to the Guild. He can also provide a hint for killing Gortash; to use his Steel Watchers against him.
+If Dravo is killed, [Speak with Dead](../spells/level-3/speak-with-dead.md) can be used on him to discover that he was tadpoled by Gortash in revenge for selling him off to pay a debt to the Guild. He can also provide a hint for killing Gortash; to use his Steel Watchers against him.
 
 ## Speak with Dead
 
-Dravo can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Dravo can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [12]
 
@@ -245,19 +245,19 @@ Dravo can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_D
 
 ## Loot
 
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 
 ## References
 
-1. ↑ Dialogue with [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm): *"That's generations of tradition for you!"*
-2. ↑ Mind meld dialogue with [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm): *"I should have ended him... in the womb... Dreadful child"*
+1. ↑ Dialogue with [Sally Flymm](sally-flymm.md): *"That's generations of tradition for you!"*
+2. ↑ Mind meld dialogue with [Sally Flymm](sally-flymm.md): *"I should have ended him... in the womb... Dreadful child"*
 3. ↑ Speak with Dead dialogue with Dravo Flymm: *"Foolish... needy... wicked"*
-4. ↑ Mind meld dialogue with [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm): *"Owed... money... to dangerous... people"*
+4. ↑ Mind meld dialogue with [Sally Flymm](sally-flymm.md): *"Owed... money... to dangerous... people"*
 5. ↑ Speak with Dead dialogue with Dravo Flymm: *"Heavy debts... no way to repay... Trouble... with Guild"*
-6. ↑ Mind meld dialogue with [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm): *"sold him to a warlock"*
+6. ↑ Mind meld dialogue with [Sally Flymm](sally-flymm.md): *"sold him to a warlock"*
 7. ↑ Speak with Dead dialogue with Dravo Flymm:*"sold him off"* and *"warlock offered... good coin"*
 8. ↑ [Nubaldin's](https://bg3.wiki/wiki/Nubaldin) dialogue synopsis: *"[he] ordered Gortash around during his time of being enslaved"*
 9. ↑ [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel) by [Raphael](https://bg3.wiki/wiki/Raphael)
-10. ↑ Mind meld dialogue with [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm):*"Enver... got his... revenge... Wanted us... to feel... what he felt. Powerless"*
+10. ↑ Mind meld dialogue with [Sally Flymm](sally-flymm.md):*"Enver... got his... revenge... Wanted us... to feel... what he felt. Powerless"*
 11. ↑ Speak with Dead dialogue with Dravo Flymm: *""Enver... came to us... forced worm... into our heads... Revenge... for... selling him... had no... choice""*
 12. ↑ Dialogue file: [Act3/LowerCity/LOW_GortashFamilyHome_GortashFather_Dead](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_GortashFamilyHome_GortashFather_Dead.html)

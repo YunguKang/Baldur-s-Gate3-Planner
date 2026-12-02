@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 - Balanced
 - Explorer
@@ -88,9 +88,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,9 +140,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -192,11 +192,11 @@ wiki_categories:
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Technical
 
@@ -260,30 +260,30 @@ wiki_categories:
 
 `EQP_Unarmed`
 
-**Minotaurs** are [monstrosity](https://bg3.wiki/wiki/List_of_Creature_Types#Monstrosity) creatures found in the Underdark during [Act One](https://bg3.wiki/wiki/Act_One). They have powerful leap attacks and can gain advantage on attacks at the expense of giving enemies advantage.
+**Minotaurs** are [monstrosity](../lists/list-of-creature-types.md) creatures found in the Underdark during [Act One](../quests/acts/act-one.md). They have powerful leap attacks and can gain advantage on attacks at the expense of giving enemies advantage.
 
 ## About Minotaurs
 
-Minotaurs are large humanoid creatures with bull heads and savage roars. They are known for being able to recall any path they have previously traveled. Minotaurs are native to the [Underdark](https://bg3.wiki/wiki/Underdark). One of them attempts to rush through the entrance of the Selûnite fort and another two patrol the Underdark.
+Minotaurs are large humanoid creatures with bull heads and savage roars. They are known for being able to recall any path they have previously traveled. Minotaurs are native to the [Underdark](../locations/underdark.md). One of them attempts to rush through the entrance of the Selûnite fort and another two patrol the Underdark.
 
 ## Combat
 
 ### Attacks and actions
 
-[Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) (Bonus Action + Movement Speed)
+[Brutal Leap](../features/actions/brutal-leap.md) (Bonus Action + Movement Speed)
 
-Leap at a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
 [Charge](https://bg3.wiki/wiki/Charge_(Minotaur)) (Action + Movement Speed)
 
-Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - AoE: 12 m (40 ft) Line
 - Pushes: 2 m (7 ft)
 - Recharge: Per turn
@@ -292,11 +292,11 @@ Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) a
 
 Impale a target and push it back 2 m (7 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub (Minotaur)](https://bg3.wiki/wiki/Greatclub_(Minotaur))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub (Minotaur)](https://bg3.wiki/wiki/Greatclub_(Minotaur))
 
 Make a melee attack with your equipped weapon.
 
@@ -304,21 +304,21 @@ Make a melee attack with your equipped weapon.
 
 [Reckless Roar](https://bg3.wiki/wiki/Reckless_Roar) (Bonus Action)
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls). Attackers also gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you.
+Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Attackers also gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 - Recharge: Per turn
 
 ### Loot
 
-- [Amulet of the Unworthy](https://bg3.wiki/wiki/Amulet_of_the_Unworthy)[1]
+- [Amulet of the Unworthy](../equipment/amulets/amulet-of-the-unworthy.md)[1]
 
 ### Tactics
 
-A safer way to handle the two patrolling Minotaurs north of the [Selunite Outpost](https://bg3.wiki/wiki/Selunite_Outpost) is to keep most of the party hidden and use a party member with high movement speed and good jumping distance to lure them toward X: 120 Y: -175. A [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) is scripted to emerge there for a few turns. Since it is [Territorial](https://bg3.wiki/wiki/Territorial), it attacks the Minotaurs and engages them in combat before [burrowing](https://bg3.wiki/wiki/Burrow_(Bulette)) away. After the Bulette has weakened them, the hidden party members can enter combat from stealth for an advantage and finish off the remaining Minotaurs.
+A safer way to handle the two patrolling Minotaurs north of the [Selunite Outpost](../locations/selunite-outpost.md) is to keep most of the party hidden and use a party member with high movement speed and good jumping distance to lure them toward X: 120 Y: -175. A [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) is scripted to emerge there for a few turns. Since it is [Territorial](https://bg3.wiki/wiki/Territorial), it attacks the Minotaurs and engages them in combat before [burrowing](https://bg3.wiki/wiki/Burrow_(Bulette)) away. After the Bulette has weakened them, the hidden party members can enter combat from stealth for an advantage and finish off the remaining Minotaurs.
 
 ## Minotaur enemy variants
 
-- [Gilded Minotaur](https://bg3.wiki/wiki/Gilded_Minotaur), a powerful variant which serves the archdevil Mammon
+- [Gilded Minotaur](gilded-minotaur.md), a powerful variant which serves the archdevil Mammon
 
 ## Notes and references
 

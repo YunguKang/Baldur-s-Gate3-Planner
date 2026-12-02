@@ -39,7 +39,7 @@ Adept
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -49,15 +49,15 @@ Guard
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -65,11 +65,11 @@ Guard
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[War Domain](https://bg3.wiki/wiki/War_Domain)
+[War Domain](../classes/subclasses/war-domain.md)
 
 - Balanced
 - Explorer
@@ -135,8 +135,8 @@ Guard
 
 ## Features
 
-- [**Channel Divinity: War God's Blessing**](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -198,8 +198,8 @@ Guard
 
 ## Features
 
-- [**Channel Divinity: War God's Blessing**](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -261,8 +261,8 @@ Guard
 
 ## Features
 
-- [**Channel Divinity: War God's Blessing**](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -286,7 +286,7 @@ Guard
 
 `MOO_Cultist`
 
-**Adept Merim** is a [True Soul](https://bg3.wiki/wiki/True_Soul) adept of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) in [Act Two](https://bg3.wiki/wiki/Act_Two). She is stationed at the stairs leading into [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), guarding the entrance from intruders and assisting True Soul [Malik](https://bg3.wiki/wiki/Malik_(zealot)) in vetting new arrivals.
+**Adept Merim** is a [True Soul](../unsorted/absolute.md) adept of the [Cult of the Absolute](../unsorted/absolute.md) in [Act Two](../quests/acts/act-two.md). She is stationed at the stairs leading into [Moonrise Towers](../locations/moonrise-towers.md), guarding the entrance from intruders and assisting True Soul [Malik](malik-zealot.md) in vetting new arrivals.
 
 > “ Plenty of supplies if you're running low, True Soul. „
 
@@ -298,17 +298,17 @@ Guard
 
 #### Moonrise Towers
 
-If party members are observed approaching the main entrance to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) for the first time, Merim stops them and lets [Malik](https://bg3.wiki/wiki/Malik_(zealot)) probe at their tadpoles through the use of his [own](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen). Upon recognizing them as [True Souls](https://bg3.wiki/wiki/True_Soul), Malik asks for news from the field; no matter the response, Merim notes that [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell) is in the audience chamber, and would want to hear from them.
+If party members are observed approaching the main entrance to [Moonrise Towers](../locations/moonrise-towers.md) for the first time, Merim stops them and lets [Malik](malik-zealot.md) probe at their tadpoles through the use of his [own](../items/consumables/mind-flayer-parasite-specimen.md). Upon recognizing them as [True Souls](../unsorted/absolute.md), Malik asks for news from the field; no matter the response, Merim notes that [Disciple Z'rell](zrell.md) is in the audience chamber, and would want to hear from them.
 
 ##### Minthara's escape
 
-> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara%27s_Fate)
+> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) is freed from the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the party can lead her out of Moonrise Towers through the main entrance. Passing by Merim and Malik results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If Merim is convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party can leave peacefully;[1] otherwise Merim and Malik become hostile.
+If [Minthara](minthara.md) is freed from the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the party can lead her out of Moonrise Towers through the main entrance. Passing by Merim and Malik results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If Merim is convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party can leave peacefully;[1] otherwise Merim and Malik become hostile.
 
 ##### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Merim is killed during the subsequent battle. Her corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -153 Y: -130.
+If the [Nightsong](aylin.md) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Merim is killed during the subsequent battle. Her corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -153 Y: -130.
 
 ## Combat
 
@@ -318,56 +318,56 @@ If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https
 
 Command a creature to flee from you on its turn and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith) (Action + Level 4 Spell Slot)
+[Guardian of Faith](../spells/level-4/guardian-of-faith.md) (Action + Level 4 Spell Slot)
 
-Call forth a [divine guardian](https://bg3.wiki/wiki/Guardian_of_Faith_(creature)) that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Call forth a [divine guardian](guardian-of-faith-creature.md) that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of [Hit Points](../core-rules/hit-points.md).
 
 - Range: 9 m (30 ft)
 - Recharge: Per combat
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar) (Action + Level 3 Spell Slot)
+[Hunger of Hadar](../spells/level-3/hunger-of-hadar.md) (Action + Level 3 Spell Slot)
 
-Creatures within this black sphere are [Blinded](https://bg3.wiki/wiki/Blinded) and take damage at the end of their turn and the start of their turn.
+Creatures within this black sphere are [Blinded](../conditions/blinded.md) and take damage at the end of their turn and the start of their turn.
 
-Creatures starting their turn in the area take 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
+Creatures starting their turn in the area take 2d6 [Cold](../core-rules/damage-types/cold.md) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](../core-rules/damage-types/acid.md) damage.
 
-The area is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+The area is [Difficult Terrain](../conditions/difficult-terrain.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
+- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard's_Key)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Notes and references
 
-1. ↑ If Minthara is recruited as a companion and returns to Moonrise Towers while [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is still alive, and she is not near the player character or another tadpole-infected companion, she (whether [disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)) or not) is attacked if seen by the tower guards or other principal followers of the [Absolute](https://bg3.wiki/wiki/Absolute). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding a fight is desired, it is recommended that Minthara remain within sight of a tadpoled party member while in Moonrise Towers.
+1. ↑ If Minthara is recruited as a companion and returns to Moonrise Towers while [Ketheric Thorm](ketheric-thorm.md) is still alive, and she is not near the player character or another tadpole-infected companion, she (whether [disguised](../conditions/disguise-self-condition.md) or not) is attacked if seen by the tower guards or other principal followers of the [Absolute](../unsorted/absolute.md). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding a fight is desired, it is recommended that Minthara remain within sight of a tadpoled party member while in Moonrise Towers.

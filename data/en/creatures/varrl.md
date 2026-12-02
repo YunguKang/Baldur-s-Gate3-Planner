@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,7 +199,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -223,7 +223,7 @@ Male
 
 `CRE_Gith_Generic`
 
-**Youth Varrl** is a student in the [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom) of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Youth Varrl** is a student in the [Classroom](../locations/creche-yllek.md) of [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Killing each other like this, it's stupid! „
 
@@ -237,7 +237,7 @@ Male
 
 Varrl is in the midst of being reprimanded by his combat instructor, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk). Kethk is disgusted by the youth's countenance, soft for a githyanki warrior, and seeks a challenger to fight the boy to teach him a lesson. If they are uninterrupted, a party member steps up to fight, or if an ensuing ability check fails, Varrl is killed.
 
-Alternatively, if the interacting party member persuades Kethk to spare him, or he is knocked out and then healed, Varrl can be spoken to afterwards. Varrl confesses his doubts on the teachings of [Vlaakith](https://bg3.wiki/wiki/Vlaakith) but stops short of naming who the player character reminds him of. They can coax the name 'Orpheus' from him which causes him to reveal the story of [Orpheus](https://bg3.wiki/wiki/Orpheus), and offers the party [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice) if he is persuaded to or he is shown the [first part](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal). The player character can betray Varrl's confidence by revealing his heretical education to Kethk, resulting in Varrl's death.
+Alternatively, if the interacting party member persuades Kethk to spare him, or he is knocked out and then healed, Varrl can be spoken to afterwards. Varrl confesses his doubts on the teachings of [Vlaakith](vlaakith.md) but stops short of naming who the player character reminds him of. They can coax the name 'Orpheus' from him which causes him to reveal the story of [Orpheus](orpheus.md), and offers the party [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice) if he is persuaded to or he is shown the [first part](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal). The player character can betray Varrl's confidence by revealing his heretical education to Kethk, resulting in Varrl's death.
 
 Varrl may also reveal that he placed Orpheus' mark somewhere in the crèche, hoping to find another interested in Orpheus' story. The mark is on Vlaakith's portrait, a black line drawing of a streaking comet.
 
@@ -254,7 +254,7 @@ When the crèche becomes hostile, Varrl disappears with the gith children, which
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -262,10 +262,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
+- [Longsword](../equipment/weapons/longsword.md)
 - [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ## Related literature
 
@@ -277,7 +277,7 @@ Make a melee attack with your equipped weapon.
 
 ## Speak with Dead
 
-Varrl's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Varrl's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -311,7 +311,7 @@ Varrl's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wik
         - **Youth Varrl**: Lost prince... son of Gith... forbidden...
         - Why is he forbidden?
           -
-            - **Youth Varrl**: [Vlaakith](https://bg3.wiki/wiki/Vlaakith)... threatens... punishes...
+            - **Youth Varrl**: [Vlaakith](vlaakith.md)... threatens... punishes...
 
 - What do you think of Vlaakith?
   -
@@ -319,7 +319,7 @@ Varrl's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wik
 
 - How did you find out about Orpheus?
   -
-    - **Youth Varrl**: Armour... [Voss](https://bg3.wiki/wiki/Voss)' warriors... hidden outside...
+    - **Youth Varrl**: Armour... [Voss](voss.md)' warriors... hidden outside...
 
 - Do others here read the Orpheus stories?
   -

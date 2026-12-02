@@ -46,15 +46,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -62,7 +62,7 @@ Male
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -120,9 +120,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,9 +176,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,9 +232,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -250,7 +250,7 @@ Male
 
 `DEN_Findal`
 
-**Findal** is a lightfoot halfling who can be found in the [Underground Passage](https://bg3.wiki/wiki/Underground_Passage) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Findal** is a lightfoot halfling who can be found in the [Underground Passage](../locations/underground-passage.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Oh, thank you, thank you. I thought I was going to die down here. „
 
@@ -260,11 +260,11 @@ Male
 
 ### Act One
 
-Findal is unconscious in the Underground Passage surrounded by [Gresh](https://bg3.wiki/wiki/Gresh), [Gurza](https://bg3.wiki/wiki/Gurza), [Torrack](https://bg3.wiki/wiki/Torrack), and [Worm](https://bg3.wiki/wiki/Worm). The party can ignore him or enter the fray to defeat the [goblins](https://bg3.wiki/wiki/Goblin). If Findal's health is restored during combat, he joins the fight as an ally. He explains that he had been gathering herbs nearby when the goblins captured him to interrogate him about a weapon, of which he knows nothing about. If Findal survives the goblin encounter and all the goblins are killed, speaking to him grants 10 [XP](https://bg3.wiki/wiki/Experience). He then warns the party that the Underground Passage is trapped before departing for the Grove. Saving him grants [A Timely Rescue](https://bg3.wiki/wiki/Folk_Hero#A_Timely_Rescue) for party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.[1]
+Findal is unconscious in the Underground Passage surrounded by [Gresh](https://bg3.wiki/wiki/Gresh), [Gurza](https://bg3.wiki/wiki/Gurza), [Torrack](https://bg3.wiki/wiki/Torrack), and [Worm](https://bg3.wiki/wiki/Worm). The party can ignore him or enter the fray to defeat the [goblins](../races/goblin.md). If Findal's health is restored during combat, he joins the fight as an ally. He explains that he had been gathering herbs nearby when the goblins captured him to interrogate him about a weapon, of which he knows nothing about. If Findal survives the goblin encounter and all the goblins are killed, speaking to him grants 10 [XP](../core-rules/experience.md). He then warns the party that the Underground Passage is trapped before departing for the Grove. Saving him grants [A Timely Rescue](../backgrounds/folk-hero.md) for party members with the [Folk Hero](../backgrounds/folk-hero.md) background.[1]
 
-If Findal is rescued before confronting [Kagha](https://bg3.wiki/wiki/Kagha) in [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), he will join the party in defeating the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids).
+If Findal is rescued before confronting [Kagha](kagha.md) in [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), he will join the party in defeating the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids).
 
-If the Goblin Camp is dismantled before the party explore the Underground Passage, Findal's corpse is found along the path, and the [Key of the Ancients](https://bg3.wiki/wiki/Key_of_the_Ancients) can be looted from him. If Findal was not healed before fighting the goblins, and did not die as a collateral damage, this item can be pickpocketed from him while he is still unconscious.
+If the Goblin Camp is dismantled before the party explore the Underground Passage, Findal's corpse is found along the path, and the [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md) can be looted from him. If Findal was not healed before fighting the goblins, and did not die as a collateral damage, this item can be pickpocketed from him while he is still unconscious.
 
 ## Companion approval
 
@@ -276,41 +276,41 @@ After the party rescue Findal, he expresses his gratitude, to which the party ca
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Entangle](https://bg3.wiki/wiki/Entangle) (Action + Level 1 Spell Slot)
+[Entangle](../spells/level-1/entangle.md) (Action + Level 1 Spell Slot)
 
-Vines sprout from the ground, turning it into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and possibly [Entangling](https://bg3.wiki/wiki/Entangled) creatures within.
+Vines sprout from the ground, turning it into [Difficult Terrain](../conditions/difficult-terrain.md) and possibly [Entangling](../conditions/entangled.md) creatures within.
 
 Entangled creatures cannot move. An ally can use its help action to try and tear away the vines.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Key of the Ancients](https://bg3.wiki/wiki/Key_of_the_Ancients)
+- [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md)
 
 ## Speak with Dead
 

@@ -31,11 +31,11 @@ Small
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Raven](https://bg3.wiki/wiki/Raven)
+[Raven](../races/raven.md)
 
 - Balanced
 - Explorer
@@ -88,8 +88,8 @@ Small
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey's Scent**](https://bg3.wiki/wiki/Prey%27s_Scent)You deal an additional 1d6 damage to targets [marked](https://bg3.wiki/wiki/Hunter%27s_Mark) by your ranger.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey's Scent**](../features/passive/preys-scent.md)You deal an additional 1d6 damage to targets [marked](../spells/level-1/hunters-mark.md) by your ranger.
 
 ## Explorer Difficulty Stats
 
@@ -139,8 +139,8 @@ Small
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey's Scent**](https://bg3.wiki/wiki/Prey%27s_Scent)You deal an additional 1d6 damage to targets [marked](https://bg3.wiki/wiki/Hunter%27s_Mark) by your ranger.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey's Scent**](../features/passive/preys-scent.md)You deal an additional 1d6 damage to targets [marked](../spells/level-1/hunters-mark.md) by your ranger.
 
 ## Technical
 
@@ -156,7 +156,7 @@ Small
 
 `Companion_Raven`
 
-**Dire Raven** is a [raven](https://bg3.wiki/wiki/Raven) wild shape available to druids via [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven).
+**Dire Raven** is a [raven](../races/raven.md) wild shape available to druids via [Wild Shape: Dire Raven](../features/actions/wild-shape-dire-raven.md).
 
 ## Combat
 
@@ -170,11 +170,11 @@ Peck at a target.
 
 [Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)
 
-Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded) it.
+Attack a creature's eyes and [Blind](../conditions/blinded.md) it.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 

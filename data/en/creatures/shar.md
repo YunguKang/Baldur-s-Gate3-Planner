@@ -35,21 +35,21 @@ Nightsinger<br>Dark Lady<br>Lady of Sorrows<br>Lady of Loss[1]<br>Mistress of th
 
 ### Family
 
-[Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) (sister)<br>[Dame Aylin](https://bg3.wiki/wiki/Dame_Aylin) (niece)
+[Selûne](selune.md) (sister)<br>[Dame Aylin](aylin.md) (niece)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-> “ I am nothing. I am the empty room. The dreamless sleep. The shadow's shadow. There was no pain before [my sister](https://bg3.wiki/wiki/Sel%C3%BBne) set the sun aflame. Now you exist to suffer until you find your way back to my embrace. „
+> “ I am nothing. I am the empty room. The dreamless sleep. The shadow's shadow. There was no pain before [my sister](selune.md) set the sun aflame. Now you exist to suffer until you find your way back to my embrace. „
 
 — Shar
 
 ## Overview
 
-Shar is the twin sister and enemy of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) and the patron deity of [Shadowheart](https://bg3.wiki/wiki/Shadowheart). She is associated with the domains of [Death](https://bg3.wiki/wiki/Death_Domain) and [Trickery](https://bg3.wiki/wiki/Trickery_Domain). Shar cannot be the deity of a custom player [cleric](https://bg3.wiki/wiki/Cleric).[2]
+Shar is the twin sister and enemy of [Selûne](selune.md) and the patron deity of [Shadowheart](shadowheart.md). She is associated with the domains of [Death](../classes/subclasses/death-domain.md) and [Trickery](../classes/subclasses/trickery-domain.md). Shar cannot be the deity of a custom player [cleric](../classes/cleric.md).[2]
 
 Shar’s presence is described as a feeling of emptiness, a feeling like one with the darkness, shadows that cloud thoughts and memories, and a feeling of oblivion-like loss.[3]
 
@@ -61,12 +61,12 @@ Sharrans take pride in secrecy, trickery, interrogation, torture, and stealth. T
 
 Shar is known to be unforgiving[4] and ruthless[5] even toward her own devotees[6], claiming if any of her warriors are caught, tricked, or blunder[7], they are unworthy[8] and weak. As is her mercurial nature, years (and even a lifetime) of service and devotion may, in some cases, be met with no reward - or response - at all.[9]
 
-Devotees of Shar are also enemies of [Lathander](https://bg3.wiki/wiki/Lathander) and his followers.
+Devotees of Shar are also enemies of [Lathander](lathander.md) and his followers.
 
 ### Ranks of the Church of Shar from highest to lowest:
 
-- [Mother Superior of Shar](https://bg3.wiki/wiki/Viconia_DeVir)
-- [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)
+- [Mother Superior of Shar](viconia-devir.md)
+- [Dark Justiciar](../races/dark-justiciar.md)
 - [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader_(archetype))
 - [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian)
 - [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry)
@@ -74,13 +74,13 @@ Devotees of Shar are also enemies of [Lathander](https://bg3.wiki/wiki/Lathander
 
 ### Dark Justiciars
 
-**Dark Justiciars** are an honorary order within the priesthood of Shar, who are granted supernatural abilities and carry out her will throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). They are considered Shar's most elite warriors, known to be formidable in battle - though [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) mentions that they are *better deployed as daggers in the shadows, not massed upon a battlefield*.
+**Dark Justiciars** are an honorary order within the priesthood of Shar, who are granted supernatural abilities and carry out her will throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). They are considered Shar's most elite warriors, known to be formidable in battle - though [Viconia DeVir](viconia-devir.md) mentions that they are *better deployed as daggers in the shadows, not massed upon a battlefield*.
 
-In order to ascend to the rank of a Dark Justiciar, initiates must pass the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar); a series of trials that prove a variety of skills valued by the Dark Lady. If the trials are survived, the initiate must kill a cleric of Selûne (for a hundred years, this was the ever-regenerating [Dame Aylin](https://bg3.wiki/wiki/Aylin).)
+In order to ascend to the rank of a Dark Justiciar, initiates must pass the [Gauntlet of Shar](../locations/gauntlet-of-shar.md); a series of trials that prove a variety of skills valued by the Dark Lady. If the trials are survived, the initiate must kill a cleric of Selûne (for a hundred years, this was the ever-regenerating [Dame Aylin](aylin.md).)
 
-Dark Justiciar equipment is quality gear. A Sharran crossbow is described as powerful, nicer than [duergar](https://bg3.wiki/wiki/Duergar) craft, graceful but hardy, and “exquisitely designed”. Their uniforms are clad with the symbol of Shar. They incorporate various fabrics, including velvet tunics and dark cloaks. Sharran armours are described as fine, “unusually robust”, and handsome.[10]
+Dark Justiciar equipment is quality gear. A Sharran crossbow is described as powerful, nicer than [duergar](../races/dwarf.md) craft, graceful but hardy, and “exquisitely designed”. Their uniforms are clad with the symbol of Shar. They incorporate various fabrics, including velvet tunics and dark cloaks. Sharran armours are described as fine, “unusually robust”, and handsome.[10]
 
-All Dark Justiciars encountered in *Baldur's Gate 3* are dead or [undead](https://bg3.wiki/wiki/Undead), with the exception of [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor) in [Grymforge](https://bg3.wiki/wiki/Grymforge) and possibly [Shadowheart](https://bg3.wiki/wiki/Shadowheart) herself, who is anointed as one if she makes a certain choice in her personal quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
+All Dark Justiciars encountered in *Baldur's Gate 3* are dead or [undead](../races/undead.md), with the exception of [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor) in [Grymforge](../locations/grymforge.md) and possibly [Shadowheart](shadowheart.md) herself, who is anointed as one if she makes a certain choice in her personal quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
 
 #### Variants
 
@@ -100,23 +100,23 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 
 ## Related locations
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
-- [Grymforge](https://bg3.wiki/wiki/Grymforge)
-- [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss)
+- [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md)
+- [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
+- [Grymforge](../locations/grymforge.md)
+- [Mirror of Loss](../meta/mirror-of-loss.md)
 - [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary)
 
 ## Related characters
 
 - [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher)
 - [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
-- [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Malus Thorm](malus-thorm.md)
 - [Morann](https://bg3.wiki/wiki/Morann)
 - [Nightmist](https://bg3.wiki/wiki/Nightmist)
 - [Nocturne](https://bg3.wiki/wiki/Nocturne)
 - [Owltalon](https://bg3.wiki/wiki/Owltalon)
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Shadowheart](shadowheart.md)
+- [Viconia DeVir](viconia-devir.md)
 
 ### Sharran Fidelians
 
@@ -149,15 +149,15 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 
 ## Related items
 
-- [Dagger of Shar](https://bg3.wiki/wiki/Dagger_of_Shar)
-- [Dark Justiciar Set](https://bg3.wiki/wiki/Dark_Justiciar_Set)
-- [Disintegrating Night Walkers](https://bg3.wiki/wiki/Disintegrating_Night_Walkers)
+- [Dagger of Shar](../equipment/weapons/dagger-of-shar.md)
+- [Dark Justiciar Set](../equipment/sets/dark-justiciar-set.md)
+- [Disintegrating Night Walkers](../equipment/footwear/disintegrating-night-walkers.md)
 - [Idol of Shar](https://bg3.wiki/wiki/Idol_of_Shar)
-- [Ritual Dagger of Shar](https://bg3.wiki/wiki/Ritual_Dagger_of_Shar)
-- [Sharran Crossbow](https://bg3.wiki/wiki/Sharran_Crossbow)
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
-- [Shar's Temptation](https://bg3.wiki/wiki/Shar%27s_Temptation)
-- [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night)
+- [Ritual Dagger of Shar](../equipment/weapons/ritual-dagger-of-shar.md)
+- [Sharran Crossbow](../equipment/weapons/sharran-crossbow.md)
+- [Shar's Spear of Evening](../equipment/weapons/shars-spear-of-evening.md)
+- [Shar's Temptation](../equipment/amulets/shars-temptation.md)
+- [Spear of Night](../equipment/weapons/spear-of-night.md)
 
 ## Related literature
 
@@ -168,8 +168,8 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 - [Artefact Mission: Agent Roster](https://bg3.wiki/wiki/Artefact_Mission:_Agent_Roster)
 - [Artefact Mission: Challenges](https://bg3.wiki/wiki/Artefact_Mission:_Challenges)
 - [Become Our Friend](https://bg3.wiki/wiki/Become_Our_Friend)
-- [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband%27s_Diary)
-- [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife%27s_Diary)
+- [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary)
+- [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife's_Diary)
 - [Canticles of the Dark Mistress](https://bg3.wiki/wiki/Canticles_of_the_Dark_Mistress)
 - [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar)
 - [Client List](https://bg3.wiki/wiki/Client_List)
@@ -178,15 +178,15 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 - [Confronting the False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
 - [Consolation of the Dark](https://bg3.wiki/wiki/Consolation_of_the_Dark)
 - [Damaged Journal](https://bg3.wiki/wiki/Damaged_Journal)
-- [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar%27s_Journal)
-- [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar%27s_Plea)
+- [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal)
+- [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar's_Plea)
 - [Denying the Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
 - [Dusty Book](https://bg3.wiki/wiki/Dusty_Book)
 - [Emboldening the Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
 - [Forging Success](https://bg3.wiki/wiki/Forging_Success)
 - [Grymforge: A History](https://bg3.wiki/wiki/Grymforge:_A_History)
 - [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong)
-- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper%27s_Journal)
+- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper's_Journal)
 - [Interrogation in Three Levels](https://bg3.wiki/wiki/Interrogation_in_Three_Levels)
 - [Investigation Notes](https://bg3.wiki/wiki/Investigation_Notes)
 - [Lunar Dark Lies](https://bg3.wiki/wiki/Lunar_Dark_Lies)
@@ -201,17 +201,17 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 - [Scuffed Manifest](https://bg3.wiki/wiki/Scuffed_Manifest)
 - [Security Guidelines](https://bg3.wiki/wiki/Security_Guidelines)
 - [Scribbled Note (Grymforge)](https://bg3.wiki/wiki/Scribbled_Note_(Grymforge))
-- [Sharran Initiate's Notes](https://bg3.wiki/wiki/Sharran_Initiate%27s_Notes)
+- [Sharran Initiate's Notes](https://bg3.wiki/wiki/Sharran_Initiate's_Notes)
 - [Sharran Registry](https://bg3.wiki/wiki/Sharran_Registry)
-- [Sharran's Journal](https://bg3.wiki/wiki/Sharran%27s_Journal)
-- [Sharran's Psalm](https://bg3.wiki/wiki/Sharran%27s_Psalm)
+- [Sharran's Journal](https://bg3.wiki/wiki/Sharran's_Journal)
+- [Sharran's Psalm](https://bg3.wiki/wiki/Sharran's_Psalm)
 - [Soothing the Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
 - [Subject Mapping Results: Githyanki No. 7](https://bg3.wiki/wiki/Subject_Mapping_Results:_Githyanki_No._7)
-- [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran%27s_Primer)
+- [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer)
 - [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
 - [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
 - [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light%27s_Love)
+- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light's_Love)
 - [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
 - [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
 - [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
@@ -246,18 +246,18 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 
 > “ Lady Shar's will shall be done. As sure as night will fall. „
 
-— [Shadowheart](https://bg3.wiki/wiki/Shadowheart), as she traverses the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+— [Shadowheart](shadowheart.md), as she traverses the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
 
 ## Notes and references
 
-1. ↑ [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger): *"Our Lady of Loss would be proud of you, Madeline."* Dark Justiciar Netasha to [Madeline](https://bg3.wiki/wiki/Madeline).
-2. ↑ Only [Shadowheart](https://bg3.wiki/wiki/Shadowheart) can have Shar as a deity. Shar was available as a deity for non-Shadowheart player character [clerics](https://bg3.wiki/wiki/Cleric) in [Early Access](https://bg3.wiki/wiki/Early_Access), but the option was [cut](https://bg3.wiki/wiki/Cut_and_unimplemented_content#Cleric_deities) in the full release of the game.
+1. ↑ [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger): *"Our Lady of Loss would be proud of you, Madeline."* Dark Justiciar Netasha to [Madeline](https://bg3.wiki/wiki/Madeline).
+2. ↑ Only [Shadowheart](shadowheart.md) can have Shar as a deity. Shar was available as a deity for non-Shadowheart player character [clerics](../classes/cleric.md) in [Early Access](../meta/early-access.md), but the option was [cut](../meta/cut-and-unimplemented-content.md) in the full release of the game.
 3. ↑ Companion and player character dialogue when interacting with the Sharran artifact that grants temporary Darkvision.
 4. ↑ Faiths & Pantheons (3e, 2002) – 'Shar', p. 94, *"Shar is cold and unforgiving, rewarding success with silence and punishing failure with oblivion. Clergy who are captured or deceived are considered weak and expendable."*
 5. ↑ Forgotten Realms Wiki – 'Shar' (draws from the books in points 4, 7 and 8)
-6. ↑ If Shadowheart rejects Shar and is present when [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) is defeated, Viconia may reveal in cutscene conversation:<br> *"I had an enclave in Waterdeep, you know. Much grander than this. Shar ordered me to raze it, kill all who followed me - claim they betrayed me, when in fact I slew those who showed me nothing but loyalty.<br>Shar had me do that, and I did. To cover my tracks. To usher in you."*
+6. ↑ If Shadowheart rejects Shar and is present when [Viconia DeVir](viconia-devir.md) is defeated, Viconia may reveal in cutscene conversation:<br> *"I had an enclave in Waterdeep, you know. Much grander than this. Shar ordered me to raze it, kill all who followed me - claim they betrayed me, when in fact I slew those who showed me nothing but loyalty.<br>Shar had me do that, and I did. To cover my tracks. To usher in you."*
 7. ↑ Champions of Ruin (3.5e, 2005) – 'Church of Shar,' p. 154, *"The creed of Loss demands ruthless efficiency; a single misstep brands a Sharran as unfit, to be ‘returned to the night’ by her own comrades."*
 8. ↑ Faiths & Avatars (2e, 1996) – 'Shar,' p. 138, *"Those who blunder, are taken by foes, or reveal secrets are deemed unworthy of Shar’s grace and are cast out or slain by their peers."*
-9. ↑ As evidenced in the text [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar%27s_Plea).
+9. ↑ As evidenced in the text [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar's_Plea).
 10. ↑ Companion and player character dialogue while interacting with items in Grymforge.
-11. ↑ Companion dialogue after finding the banquet table in Grymforge, and dialogue from [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) 3rd romance scene, on the Shar path.
+11. ↑ Companion dialogue after finding the banquet table in Grymforge, and dialogue from [Shadowheart's](shadowheart.md) 3rd romance scene, on the Shar path.

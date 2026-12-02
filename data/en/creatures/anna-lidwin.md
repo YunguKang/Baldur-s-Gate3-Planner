@@ -37,7 +37,7 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
@@ -47,15 +47,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Archetype
 
@@ -117,7 +117,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -171,7 +171,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,7 +225,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Technical
@@ -250,7 +250,7 @@ Female
 
 `TWN_Hospital_CorpseTender`
 
-**Anna Lidwin**, also known as **Sister Lidwin,** is a [Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant) who also functions as a trader in [Act Two](https://bg3.wiki/wiki/Act_Two) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing).
+**Anna Lidwin**, also known as **Sister Lidwin,** is a [Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant) who also functions as a trader in [Act Two](../quests/acts/act-two.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing).
 
 > “ Don't call the doctor yet! I've got potions, sutures - I know I can do this... „
 
@@ -272,14 +272,14 @@ The party can assure her the 'patients' are alright by passing an ability check:
 - [CLERIC] [DECEPTION] I sense the patient's soul - he is merely resting while his body heals. (DC 14)
 - [DRUID] [DECEPTION] Ah, you've induced such a peaceful sleep. Your knowledge of herbs is impressive - the doctor would be proud. (DC 14)
 
-Afterwards she is available as a Trader. She sells a mix of potions, poisons, [Alchemy](https://bg3.wiki/wiki/Alchemy) ingredients and [Camping Supplies](https://bg3.wiki/wiki/Camping_Supplies) (many of which are rotten and useless).
+Afterwards she is available as a Trader. She sells a mix of potions, poisons, [Alchemy](../core-rules/alchemy.md) ingredients and [Camping Supplies](https://bg3.wiki/wiki/Camping_Supplies) (many of which are rotten and useless).
 
 ## Notable items sold
 
 *Corresponds to `TWN_Hospital_CorpseTender`*
 
-- [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan%27s_Poison)
-- [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin)
+- [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan's_Poison)
+- [Purple Worm Toxin](../items/consumables/purple-worm-toxin.md)
 
 ## Combat
 
@@ -289,7 +289,7 @@ Afterwards she is available as a Trader. She sells a mix of potions, poisons, [A
 
 Wrench at a foe's soul and inflict [Confusion](https://bg3.wiki/wiki/Confused).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
@@ -304,7 +304,7 @@ Heal The Surgeon.
 ## Related literature
 
 - [Staff Betting Pool](https://bg3.wiki/wiki/Staff_Betting_Pool)
-- [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon%27s_Memorandum)
+- [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon's_Memorandum)
 - [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies)
 
 ## Notes and references

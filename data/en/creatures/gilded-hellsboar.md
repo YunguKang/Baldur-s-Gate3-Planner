@@ -24,15 +24,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Hellsboar](https://bg3.wiki/wiki/Hellsboar)
+[Hellsboar](../races/hellsboar.md)
 
 - Balanced
 - Explorer
@@ -82,10 +82,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -131,10 +131,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -180,10 +180,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -207,13 +207,13 @@ wiki_categories:
 
 `None`
 
-**Gilded Hellsboar** is a unique [Fiend](https://bg3.wiki/wiki/List_of_Creature_Types#Fiend).
+**Gilded Hellsboar** is a unique [Fiend](../lists/list-of-creature-types.md).
 
 ## Involvement
 
 ### Act Three
 
-Gilded Hellsboars are summoned by [Helsik](https://bg3.wiki/wiki/Helsik) in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
+Gilded Hellsboars are summoned by [Helsik](helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
 
 ## Combat
 

@@ -42,21 +42,21 @@ Male
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -64,19 +64,19 @@ Male
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[Light Domain](https://bg3.wiki/wiki/Light_Domain)
+[Light Domain](../classes/subclasses/light-domain.md)
 
 ### Deity
 
-[Selûne](https://bg3.wiki/wiki/Sel%C3%BBne)
+[Selûne](selune.md)
 
 ### Background
 
-[Acolyte](https://bg3.wiki/wiki/Acolyte)
+[Acolyte](../backgrounds/acolyte.md)
 
 - Balanced
 
@@ -120,12 +120,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Domain Spells**](https://bg3.wiki/wiki/Domain_Spells)You gain spells from your domain. They are Always Prepared.
-- [**Elven Weapon Training**](https://bg3.wiki/wiki/Elven_Weapon_Training)You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longswords](https://bg3.wiki/wiki/Longswords), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longbows](https://bg3.wiki/wiki/Longbows), and [Shortbows](https://bg3.wiki/wiki/Shortbows).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Warding Flare**](https://bg3.wiki/wiki/Warding_Flare)Shield yourself with divine light. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+- [**Elven Weapon Training**](https://bg3.wiki/wiki/Elven_Weapon_Training)You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Warding Flare**](../features/passive/warding-flare.md)Shield yourself with divine light. Use your [Reaction](../core-rules/resources.md) to impose [Disadvantage](../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
 ## Technical
 
@@ -155,7 +155,7 @@ Male
 
 `HeroElfMale`
 
-**Zenith Feur'sel** is a [High Elf](https://bg3.wiki/wiki/High_Elf) [Cleric](https://bg3.wiki/wiki/Cleric) of the [Light Domain](https://bg3.wiki/wiki/Light_Domain) who worships [Selûne](https://bg3.wiki/wiki/Deities#Selûne). As a [hireling](https://bg3.wiki/wiki/Hirelings), he can be recruited at camp and respecced at any time.
+**Zenith Feur'sel** is a [High Elf](../races/elf.md) [Cleric](../classes/cleric.md) of the [Light Domain](../classes/subclasses/light-domain.md) who worships [Selûne](../lore/deities.md). As a [hireling](../core-rules/hirelings.md), he can be recruited at camp and respecced at any time.
 
 ## Backstory
 

@@ -47,15 +47,15 @@ Fumm
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -105,15 +105,15 @@ Fumm
 
 ## Conditions
 
-- [**Clown Face-Paint**](https://bg3.wiki/wiki/Clown_Face-Paint)• You are unaffected by [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter).
+- [**Clown Face-Paint**](https://bg3.wiki/wiki/Clown_Face-Paint)• You are unaffected by [Hideous Laughter](../conditions/hideous-laughter.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Grim Irony**](https://bg3.wiki/wiki/Grim_Irony)Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Grim Irony**](../features/passive/grim-irony.md)Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](../conditions/hideous-laughter.md).
 - [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,15 +159,15 @@ Fumm
 
 ## Conditions
 
-- [**Clown Face-Paint**](https://bg3.wiki/wiki/Clown_Face-Paint)• You are unaffected by [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter).
+- [**Clown Face-Paint**](https://bg3.wiki/wiki/Clown_Face-Paint)• You are unaffected by [Hideous Laughter](../conditions/hideous-laughter.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Grim Irony**](https://bg3.wiki/wiki/Grim_Irony)Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Grim Irony**](../features/passive/grim-irony.md)Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](../conditions/hideous-laughter.md).
 - [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -213,16 +213,16 @@ Fumm
 
 ## Conditions
 
-- [**Clown Face-Paint**](https://bg3.wiki/wiki/Clown_Face-Paint)• You are unaffected by [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter).
+- [**Clown Face-Paint**](https://bg3.wiki/wiki/Clown_Face-Paint)• You are unaffected by [Hideous Laughter](../conditions/hideous-laughter.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Grim Irony**](https://bg3.wiki/wiki/Grim_Irony)Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](https://bg3.wiki/wiki/Hideous_Laughter_(condition)).
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Grim Irony**](../features/passive/grim-irony.md)Whenever this weapon lands a critical hit, both target and attacker must succeed a Wisdom Saving Throw, or be affected by [fits of laughter](../conditions/hideous-laughter.md).
+- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
 - [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,18 +242,18 @@ Fumm
 
 `EQP_WYR_Circus_Hammer`
 
-**Fumm**, disguised as **Dribbles the Clown**, works at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) as a clown. He can be found at the Circus in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3), as well as various locations around [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Fumm**, disguised as **Dribbles the Clown**, works at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) as a clown. He can be found at the Circus in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3), as well as various locations around [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Buddy the dog is my very best friend. Do you know why? 
 >  Because with him, anything is paw-sible. Wa-hey! „
 
-— Dribbles telling a joke at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+— Dribbles telling a joke at the [Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Overview
 
 ### Background
 
-Dribbles the Clown, born **Norris Greenie**,[text 1] is the "star" and one of the most popular shows at the Circus of the Last Days. Unfortunately, he is killed by cultists of [Bhaal](https://bg3.wiki/wiki/Bhaal) sometime before the party reaches Baldur's Gate and replaced by Fumm.
+Dribbles the Clown, born **Norris Greenie**,[text 1] is the "star" and one of the most popular shows at the Circus of the Last Days. Unfortunately, he is killed by cultists of [Bhaal](bhaal.md) sometime before the party reaches Baldur's Gate and replaced by Fumm.
 
 ### History
 
@@ -263,15 +263,15 @@ For a decade, Dumpty Dumpling was the headline act at the Circus of the Last Day
 
 ### Act Three
 
-'Dribbles the Clown' can first be encountered at the Circus of the Last Days doing a comedy routine. One member of his audience is [Quinton](https://bg3.wiki/wiki/Quinton). On approaching the stage 'Dribbles' calls upon a member of the party to join him on stage, where it is eventually revealed that this Dribbles is actually a [Doppelganger](https://bg3.wiki/wiki/Doppelganger) named Fumm.
+'Dribbles the Clown' can first be encountered at the Circus of the Last Days doing a comedy routine. One member of his audience is [Quinton](https://bg3.wiki/wiki/Quinton). On approaching the stage 'Dribbles' calls upon a member of the party to join him on stage, where it is eventually revealed that this Dribbles is actually a [Doppelganger](../races/doppelganger.md) named Fumm.
 
-[Warlocks](https://bg3.wiki/wiki/Warlock) and [Rogues](https://bg3.wiki/wiki/Rogue) can attempt to see through the clown disguise - passing the check allows the character to cautiously go on stage, allowing the party to preemptively strike the evil clown. Doing so also grants the [Taking the Spotlight](https://bg3.wiki/wiki/Entertainer#Taking_the_Spotlight) inspiration to party members with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background.
+[Warlocks](../classes/warlock.md) and [Rogues](../classes/rogue.md) can attempt to see through the clown disguise - passing the check allows the character to cautiously go on stage, allowing the party to preemptively strike the evil clown. Doing so also grants the [Taking the Spotlight](../backgrounds/entertainer.md) inspiration to party members with the [Entertainer](../backgrounds/entertainer.md) background.
 
 After the fight, [Lucretious](https://bg3.wiki/wiki/Lucretious) asks the party to find Dribbles. The parts of his body can be found strewn across Baldur's Gate. After his parts are returned, Lucretious says she is able to resurrect him so that he can continue performing.
 
 ## Party interactions
 
-The player character can suggest one of their party members go up on the stage when their group is called on. Some companions [approve](https://bg3.wiki/wiki/Approval) of being called up on stage, while others disapprove. The interactions are as follows:
+The player character can suggest one of their party members go up on the stage when their group is called on. Some companions [approve](../core-rules/approval.md) of being called up on stage, while others disapprove. The interactions are as follows:
 
 ### Astarion
 
@@ -407,7 +407,7 @@ The player character can suggest one of their party members go up on the stage w
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Clown Hammer](https://bg3.wiki/wiki/Clown_Hammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Clown Hammer](../equipment/weapons/clown-hammer.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -436,13 +436,13 @@ Hit a target with your bare fists.
 
 ### Loot
 
-- [Clown Hammer](https://bg3.wiki/wiki/Clown_Hammer)
+- [Clown Hammer](../equipment/weapons/clown-hammer.md)
 - [Face-Painting Kit](https://bg3.wiki/wiki/Face-Painting_Kit)
 - [Word from the Tribunal](https://bg3.wiki/wiki/Word_from_the_Tribunal)
 
 ## Speak with Dead
 
-Fumm can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) (the various components of the real Dribbles cannot).
+Fumm can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md) (the various components of the real Dribbles cannot).
 
 [2]
 
@@ -476,17 +476,17 @@ Fumm can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_De
   -
     - **Fumm**: Mistress needed his body parts... for her art...
 
-If Fumm's corpse was not questioned in the circus after killing, it can later be found on the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) graveyard in an open grave. There it is still available to interrogate with the spell.
+If Fumm's corpse was not questioned in the circus after killing, it can later be found on the [Open Hand Temple](../locations/open-hand-temple.md) graveyard in an open grave. There it is still available to interrogate with the spell.
 
 ## Related items
 
-- [Clown's Severed Arm](https://bg3.wiki/wiki/Clown%27s_Severed_Arm)
-- [Clown's Severed Hand](https://bg3.wiki/wiki/Clown%27s_Severed_Hand)
-- [Clown's Severed Head](https://bg3.wiki/wiki/Clown%27s_Severed_Head)
-- [Clown's Severed Foot](https://bg3.wiki/wiki/Clown%27s_Severed_Foot)
-- [Clown's Severed Leg](https://bg3.wiki/wiki/Clown%27s_Severed_Leg)
-- [Clown's Severed Pelvis](https://bg3.wiki/wiki/Clown%27s_Severed_Pelvis)
-- [Clown's Severed Torso](https://bg3.wiki/wiki/Clown%27s_Severed_Torso)
+- [Clown's Severed Arm](https://bg3.wiki/wiki/Clown's_Severed_Arm)
+- [Clown's Severed Hand](https://bg3.wiki/wiki/Clown's_Severed_Hand)
+- [Clown's Severed Head](https://bg3.wiki/wiki/Clown's_Severed_Head)
+- [Clown's Severed Foot](https://bg3.wiki/wiki/Clown's_Severed_Foot)
+- [Clown's Severed Leg](https://bg3.wiki/wiki/Clown's_Severed_Leg)
+- [Clown's Severed Pelvis](https://bg3.wiki/wiki/Clown's_Severed_Pelvis)
+- [Clown's Severed Torso](https://bg3.wiki/wiki/Clown's_Severed_Torso)
 
 ## Related literature
 
@@ -502,11 +502,11 @@ If Fumm's corpse was not questioned in the circus after killing, it can later be
 
 > “ Gods, I hate clowns. I'm not even sure clowns like clowns. „
 
-— [Shadowheart](https://bg3.wiki/wiki/Shadowheart), on the prospect of being called onstage with Dribbles
+— [Shadowheart](shadowheart.md), on the prospect of being called onstage with Dribbles
 
 > “ Another shifter. Shame, I thought we were killing a real clown. „
 
-— [Astarion](https://bg3.wiki/wiki/Astarion), after the conflict with 'Dribbles' ends
+— [Astarion](astarion.md), after the conflict with 'Dribbles' ends
 
 ## Notes and references
 

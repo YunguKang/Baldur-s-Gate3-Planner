@@ -41,15 +41,15 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)[1]
+[Trader](../core-rules/traders.md)[1]
 
 ### Family
 
-[Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) (wife)
+[Derryth Bonecloak](derryth-bonecloak.md) (wife)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -59,11 +59,11 @@ Mushroom hunter
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -125,7 +125,7 @@ Mushroom hunter
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](../core-rules/advantage.md) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -180,7 +180,7 @@ Mushroom hunter
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](../core-rules/advantage.md) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Mushroom hunter
 
 `LOW_Apothecary_Bonecloak_HasNobleStalk`
 
-**Baelen Bonecloak** is a dwarf in the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow). He is trapped in the [Bibberbang Grotto](https://bg3.wiki/wiki/Underdark#Bibberbang_Grotto) to the northwest of the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) as related during the [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker) quest given by his wife, [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak). If he survives this encounter, he eventually relocates to [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak's_Apothecary) in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Baelen Bonecloak** is a dwarf in the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow). He is trapped in the [Bibberbang Grotto](../locations/underdark.md) to the northwest of the [Myconid Colony](../unsorted/ebonlake-grotto.md) as related during the [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md) quest given by his wife, [Derryth Bonecloak](derryth-bonecloak.md). If he survives this encounter, he eventually relocates to [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Can't be too careful in these parts. Bibberbang's the least of it. „
 
@@ -228,27 +228,27 @@ Mushroom hunter
 
 ## Overview
 
-Baelen and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) run [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak's_Apothecary) in Baldur's Gate. Needing to restock one of the more popular and expensive items at their store, [Noblestalk](https://bg3.wiki/wiki/Noblestalk), they travelled to the [Underdark](https://bg3.wiki/wiki/Underdark). The two set up a temporary camp in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) with a myconid colony, and Derryth sent Baelen off to collect the mushroom.
+Baelen and [Derryth Bonecloak](derryth-bonecloak.md) run [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in Baldur's Gate. Needing to restock one of the more popular and expensive items at their store, [Noblestalk](../items/other/noblestalk.md), they travelled to the [Underdark](../locations/underdark.md). The two set up a temporary camp in [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) with a myconid colony, and Derryth sent Baelen off to collect the mushroom.
 
 ## Involvement
 
 ### Act One
 
-> Main article: [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+> Main article: [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 
-Baelen is trapped in the middle of the [Bibberbang Grotto](https://bg3.wiki/wiki/Bibberbang_Grotto) to the northwest of the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony). He has been separated from his [Baelen's Pack](https://bg3.wiki/wiki/Baelen's_Pack) and needs the party's help retrieving the [Scroll of Misty Step](https://bg3.wiki/wiki/Scroll_of_Misty_Step) to safely escape the explosive [Bibberbang](https://bg3.wiki/wiki/Bibberbang) field. While Baelen's natural resistance to poison would normally help him with the noxious fumes of the [Bibberbang](https://bg3.wiki/wiki/Bibberbang), his dropped torch will set their spores alight if triggered, and cause a chain of explosions across the entire field that would no doubt kill him along with any unprepared adventurers.
+Baelen is trapped in the middle of the [Bibberbang Grotto](https://bg3.wiki/wiki/Bibberbang_Grotto) to the northwest of the [Myconid Colony](../unsorted/ebonlake-grotto.md). He has been separated from his [Baelen's Pack](https://bg3.wiki/wiki/Baelen's_Pack) and needs the party's help retrieving the [Scroll of Misty Step](https://bg3.wiki/wiki/Scroll_of_Misty_Step) to safely escape the explosive [Bibberbang](https://bg3.wiki/wiki/Bibberbang) field. While Baelen's natural resistance to poison would normally help him with the noxious fumes of the [Bibberbang](https://bg3.wiki/wiki/Bibberbang), his dropped torch will set their spores alight if triggered, and cause a chain of explosions across the entire field that would no doubt kill him along with any unprepared adventurers.
 
-The party can try to carefully retrieve his scroll to throw or hand to him or throw his pack to him (or have him use their own scroll if they happen to have one) so he can teleport out of the field. Alternatively, picking up the torch (or extinguishing it) and providing Baelen with healing is likely enough to have him survive should the mushrooms be agitated. Once he is safely out of the field, Baelen displays some confusion and acts as if he and the party were in the middle of a conversation he forgot about. Alternatively [Glut](https://bg3.wiki/wiki/Glut) or a [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) can traverse the Bibberbang without triggering any fumes, and can either to throw Baelen's Pack to the party or to Baelen.[2] After a brief exchange of words, he gives the party a [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility) as thanks and runs back to his wife.
+The party can try to carefully retrieve his scroll to throw or hand to him or throw his pack to him (or have him use their own scroll if they happen to have one) so he can teleport out of the field. Alternatively, picking up the torch (or extinguishing it) and providing Baelen with healing is likely enough to have him survive should the mushrooms be agitated. Once he is safely out of the field, Baelen displays some confusion and acts as if he and the party were in the middle of a conversation he forgot about. Alternatively [Glut](https://bg3.wiki/wiki/Glut) or a [Mage Hand](../spells/level-0/mage-hand.md) can traverse the Bibberbang without triggering any fumes, and can either to throw Baelen's Pack to the party or to Baelen.[2] After a brief exchange of words, he gives the party a [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility) as thanks and runs back to his wife.
 
-Once they are reunited, Baelen rests near their tent. When asked how he got into his predicament, he recalls (with some difficulty) he was attempting to pick Noblestalk when the ledge he was on gave way and deposited him in the middle of the field. He cannot explain very well why his mind is how it is now and directs any inquirers to Derryth. Derryth herself is cold when she speaks of Baelen, and expresses more concern about how he has not retrieved [Noblestalk](https://bg3.wiki/wiki/Noblestalk) than how he almost died. They have been married over eighty years and their first seventy were not pleasant, as Baelen was a heavy drinker and abusive towards her, drawing attention to her scars. According to their [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony)), Baelen used to kick him before but treats him better now. The Rothé even expresses he misses Baelen and his scratches. Derryth concludes by saying she will likely be sending Baelen out again to pick Noblestalk, if not doing it herself.[3][4]
+Once they are reunited, Baelen rests near their tent. When asked how he got into his predicament, he recalls (with some difficulty) he was attempting to pick Noblestalk when the ledge he was on gave way and deposited him in the middle of the field. He cannot explain very well why his mind is how it is now and directs any inquirers to Derryth. Derryth herself is cold when she speaks of Baelen, and expresses more concern about how he has not retrieved [Noblestalk](../items/other/noblestalk.md) than how he almost died. They have been married over eighty years and their first seventy were not pleasant, as Baelen was a heavy drinker and abusive towards her, drawing attention to her scars. According to their [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony)), Baelen used to kick him before but treats him better now. The Rothé even expresses he misses Baelen and his scratches. Derryth concludes by saying she will likely be sending Baelen out again to pick Noblestalk, if not doing it herself.[3][4]
 
-If the party have the Noblestalk, Baelen is happy for Derryth as it helps them keep their shop, [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak's_Apothecary) in Baldur's Gate afloat. He can be given the Noblestalk directly once the party learns that it could restore his mind, and he gladly consumes it so that he can help his wife with the shop. Once he is restored, however, his attitude shifts back to his old self, and he wastes no time in berating his wife for using him as a workhorse when he was not of right mind. Furthermore, the couple's Deep Rothé comments how he sounds different now, like his old self, his *Angry* self" and that he hopes Baelen does not start kicking him again. Baelen thanks the party and invites them to visit him at his shop when they get there, while Derryth expresses her disgust at the party and refuses to trade, telling them to leave her alone.
+If the party have the Noblestalk, Baelen is happy for Derryth as it helps them keep their shop, [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in Baldur's Gate afloat. He can be given the Noblestalk directly once the party learns that it could restore his mind, and he gladly consumes it so that he can help his wife with the shop. Once he is restored, however, his attitude shifts back to his old self, and he wastes no time in berating his wife for using him as a workhorse when he was not of right mind. Furthermore, the couple's Deep Rothé comments how he sounds different now, like his old self, his *Angry* self" and that he hopes Baelen does not start kicking him again. Baelen thanks the party and invites them to visit him at his shop when they get there, while Derryth expresses her disgust at the party and refuses to trade, telling them to leave her alone.
 
 Should Baelen die in the Bibberbang field, Derryth shows more grief about him failing to do his job than about his death. In contrast, if Derryth is killed before Baelen is reunited with her, he mourns over her body, saying he is nothing without her. If the party admits to killing her, he turns hostile. Otherwise he laments that he should not have left her alone, and he cannot be given the Noblestalk.
 
 ### Act Three
 
-At [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak's_Apothecary), if he was not given the Noblestalk, Baelen cheerfully tends to the shop, greeting any customers who approach. Going through [Derryth's journal](https://bg3.wiki/wiki/Derryth's_Journal) upstairs in this iteration reveals that Derryth is sick of Baelen's abuse after their return from the Underdark expedition and vowed in writing *if he hits me again, he's going to find some [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin) in his porridge the next morning*, an outburst she herself is surprised at later on, amending that she should hide her journal lest people get the wrong idea.
+At [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md), if he was not given the Noblestalk, Baelen cheerfully tends to the shop, greeting any customers who approach. Going through [Derryth's journal](https://bg3.wiki/wiki/Derryth's_Journal) upstairs in this iteration reveals that Derryth is sick of Baelen's abuse after their return from the Underdark expedition and vowed in writing *if he hits me again, he's going to find some [Wyvern Toxin](../items/consumables/wyvern-toxin.md) in his porridge the next morning*, an outburst she herself is surprised at later on, amending that she should hide her journal lest people get the wrong idea.
 
 If Baelen was given the Noblestalk previously, he is instead alone at his shop, having taken over the inventory that Derryth was previously selling. It appears Derryth ran off one night, fearing his wrath for using him. However, seeing as how there are Absolutists in the city and [a murderer](https://bg3.wiki/wiki/Investigate_the_Murders) is terrorizing the citizenry, there is not much for him to complain about as he has not had any unfortunate run-ins with them so far. He even goes as far to joke that, with any luck, the trouble will end up finding Derryth instead. Should the party condemn him, he states that it is what he does to make ends meet, assuming that the party has likewise not been able to get to Baldur's Gate without getting their hands dirty. In this iteration, Derryth's journal instead talks about how she regrets how the years she has spent suffering under her husband had hardened her heart and made her as cold as Baelen is. And while she had been able to put up with him in the past, the simple return of Baelen's old self has killed her spirit more than any of his past abuse ever did, so she has resolved to leave him.
 
@@ -269,11 +269,11 @@ Finally, if Derryth was killed in the Underdark and Baelen left alone, or if bot
 
 ## Related quests
 
-- [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+- [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 
 ## Speak with Dead
 
-Baelen can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Baelen can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [6]
 

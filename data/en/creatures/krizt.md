@@ -35,7 +35,7 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -45,15 +45,15 @@ Guard
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -61,7 +61,7 @@ Guard
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -124,14 +124,14 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -190,14 +190,14 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -256,14 +256,14 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -287,7 +287,7 @@ Guard
 
 `HAV_Survivor`
 
-**Zealot Krizt** is a [Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute) stationed outside [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two). She guards the side entrance near the [Moonrise Towers Docks](https://bg3.wiki/wiki/Moonrise_Towers#Docks), vetting new arrivals before they can enter.
+**Zealot Krizt** is a [Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute) stationed outside [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md). She guards the side entrance near the [Moonrise Towers Docks](../locations/moonrise-towers.md), vetting new arrivals before they can enter.
 
 > “ True Soul. A pleasure. What news from the field? „
 
@@ -297,17 +297,17 @@ Guard
 
 ### Act Two
 
-Krizt can only be interacted with if the party approaches [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) for the first time. She probes party members through the use of her own [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen). Upon recognizing the player character as a [True Soul](https://bg3.wiki/wiki/True_Soul), Krizt asks for news from the field; they can respond with a variety of dialogue options, but upon asking Krizt why she is on guard duty, she reveals that it is to recognise fellow True Souls.[1]
+Krizt can only be interacted with if the party approaches [Moonrise Towers](../locations/moonrise-towers.md) for the first time. She probes party members through the use of her own [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md). Upon recognizing the player character as a [True Soul](../unsorted/absolute.md), Krizt asks for news from the field; they can respond with a variety of dialogue options, but upon asking Krizt why she is on guard duty, she reveals that it is to recognise fellow True Souls.[1]
 
-Once the party enters Moonrise Towers, she returns to the towers and disappears. The party can later find her corpse in the [Oubliette](https://bg3.wiki/wiki/Oubliette) at X: 625 Y: -89, where it can be looted.[2]
+Once the party enters Moonrise Towers, she returns to the towers and disappears. The party can later find her corpse in the [Oubliette](../locations/oubliette.md) at X: 625 Y: -89, where it can be looted.[2]
 
 ## Combat
 
 ### Attacks and actions
 
-[Branding Smite](https://bg3.wiki/wiki/Branding_Smite) (Action + Bonus Action + Level 2 Spell Slot)
+[Branding Smite](../spells/level-2/branding-smite.md) (Action + Bonus Action + Level 2 Spell Slot)
 
-Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../conditions/invisible.md).
 
 - Range: Normal weapon range
 
@@ -323,44 +323,44 @@ Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 #### Tactician only
 
-[Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy) (Action + Channel Oath Charge)
+[Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Notes and references
 
-1. ↑ The dialogue options with Krizt are nearly identical to the ones of [Zealot Malik](https://bg3.wiki/wiki/Malik_(zealot)), except for a few shallow differences in wording.
-2. ↑ It is implied by [Zira](https://bg3.wiki/wiki/Zira) and [Soreni](https://bg3.wiki/wiki/Soreni)'s dialogue together that Krizt most likely had an audience with the [Absolute](https://bg3.wiki/wiki/Absolute), and was then disposed of.
+1. ↑ The dialogue options with Krizt are nearly identical to the ones of [Zealot Malik](malik-zealot.md), except for a few shallow differences in wording.
+2. ↑ It is implied by [Zira](https://bg3.wiki/wiki/Zira) and [Soreni](https://bg3.wiki/wiki/Soreni)'s dialogue together that Krizt most likely had an audience with the [Absolute](../unsorted/absolute.md), and was then disposed of.

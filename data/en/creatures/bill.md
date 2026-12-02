@@ -40,7 +40,7 @@ Male
 
 ### Hometown
 
-[Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple), [Rivington](https://bg3.wiki/wiki/Rivington)
+[Open Hand Temple](../locations/open-hand-temple.md), [Rivington](../locations/rivington.md)
 
 ### Occupation
 
@@ -50,11 +50,11 @@ Priest
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -125,7 +125,7 @@ Priest
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](../conditions/charmed.md); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -185,7 +185,7 @@ Priest
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](../conditions/charmed.md); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -245,7 +245,7 @@ Priest
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](../conditions/charmed.md); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -270,7 +270,7 @@ Priest
 
 `WYR_OpenHand_Priest`
 
-**Brother Bill** is a member of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**Brother Bill** is a member of the [Open Hand Temple](../locations/open-hand-temple.md).
 
 > “ We tried helping the refugees. Look how it turned out. „
 
@@ -287,7 +287,7 @@ For party members with the [Acolyte](../backgrounds/acolyte.md) background, sidi
 ### Loot
 
 - [Bill's Chest Key](https://bg3.wiki/wiki/Bill's_Chest_Key)
-- [Club](https://bg3.wiki/wiki/Club)
+- [Club](../equipment/weapons/club.md)
 
 ## Companion approval
 

@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Type
 
-[Conjured spectre](https://bg3.wiki/wiki/Conjured_spectre)
+[Conjured spectre](../races/conjured-spectre.md)
 
 ### Race
 
@@ -78,7 +78,7 @@ Conjured spectre
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -116,7 +116,7 @@ Conjured spectre
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -132,43 +132,43 @@ Conjured spectre
 
 `MageHand`
 
-The **Mage Hand** is a spectre that is conjured via the conjuration spell [Mage Hand](https://bg3.wiki/wiki/Mage_Hand).
+The **Mage Hand** is a spectre that is conjured via the conjuration spell [Mage Hand](../spells/level-0/mage-hand.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Shove](https://bg3.wiki/wiki/Shove) (Bonus Action)
+[Shove](../features/actions/shove.md) (Bonus Action)
 
-Try to push your target away. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+Try to push your target away. Your chances depend on your [Athletics](../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../core-rules/abilities/strength.md) and the target's weight.
 
 - Range: 1.5 m (5 ft)
-- Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance)
+- Pushes: [Shove distance](../features/actions/shove.md)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action)
+[Throw](../features/actions/throw.md) (Action)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ## Notes
 
-- The mage hand can be buffed through various spells and items, such as the [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength).
+- The mage hand can be buffed through various spells and items, such as the [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md).

@@ -53,11 +53,11 @@ Female
 
 ### Role
 
-[Temporary Companion](https://bg3.wiki/wiki/Temporary_Companion)
+[Temporary Companion](../characters/companions.md)
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
@@ -71,11 +71,11 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -91,7 +91,7 @@ Female
 
 ### Subclass
 
-[College of Lore](https://bg3.wiki/wiki/College_of_Lore)
+[College of Lore](../classes/subclasses/college-of-lore.md)
 
 ### Background
 
@@ -154,7 +154,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](../unsorted/fire.md).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../unsorted/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -210,7 +210,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](../unsorted/fire.md).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../unsorted/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -266,7 +266,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](../unsorted/fire.md).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../unsorted/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -291,7 +291,7 @@ Female
 
 `DEN_Refugee`
 
-**Alfira** is a tiefling [bard](../classes/bard.md) and a [Temporary Companion](https://bg3.wiki/wiki/Temporary_Companion) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur's_Gate_3)*.[1] She is at the [Emerald Grove](../locations/emerald-grove.md) on a cliff overlooking the ritual, trying to compose a song.
+**Alfira** is a tiefling [bard](../classes/bard.md) and a [Temporary Companion](../characters/companions.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.[1] She is at the [Emerald Grove](../locations/emerald-grove.md) on a cliff overlooking the ritual, trying to compose a song.
 
 > “ Dance upon the stars tonight... Smile and pain will fade away... Words of mine will turn to ash... When you call the last light down... „
 
@@ -301,7 +301,7 @@ Female
 
 ### Background
 
-Alfira is part of the group of [tiefling refugees](https://bg3.wiki/wiki/Tiefling_Refugees) who were exiled from Elturel, and Bardic apprentice to a woman named Lihala. On the journey to the Emerald Grove, they were attacked by gnolls and Lihala was killed. Alfira has since been trying to compose a eulogy for her.
+Alfira is part of the group of [tiefling refugees](../lore/tiefling-refugees.md) who were exiled from Elturel, and Bardic apprentice to a woman named Lihala. On the journey to the Emerald Grove, they were attacked by gnolls and Lihala was killed. Alfira has since been trying to compose a eulogy for her.
 
 ## Involvement
 
@@ -330,7 +330,7 @@ If a party member offers aid by encouraging Alfira with words, she becomes inspi
 
 #### The Weeping Dawn
 
-After helping her in either way, she titles her song *[The Weeping Dawn](https://bg3.wiki/wiki/The_Weeping_Dawn)* and confesses in tears she was with her teacher Lihala when they were ambushed by [gnolls](https://bg3.wiki/wiki/Gnoll), and has been struggling to create a worthy eulogy for her. The party can also gain the [A Bard's Muse](../backgrounds/entertainer.md) inspiration ([Entertainer](../backgrounds/entertainer.md) background). Alfira remains in this location, giving her song the finishing touches and singing it periodically.
+After helping her in either way, she titles her song *[The Weeping Dawn](https://bg3.wiki/wiki/The_Weeping_Dawn)* and confesses in tears she was with her teacher Lihala when they were ambushed by [gnolls](../races/gnoll.md), and has been struggling to create a worthy eulogy for her. The party can also gain the [A Bard's Muse](../backgrounds/entertainer.md) inspiration ([Entertainer](../backgrounds/entertainer.md) background). Alfira remains in this location, giving her song the finishing touches and singing it periodically.
 
 #### Not helping Alfira
 
@@ -346,31 +346,31 @@ If the player character or their companions choose not to help, they may leave, 
 
 #### Celebration in the camp
 
-If Alfira is still alive after the party returns from the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), she moves to the other tieflings who are preparing to leave for the [Campsite](../locations/campsite.md). At the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), she talks to [Lakrissa](https://bg3.wiki/wiki/Lakrissa) and, if spoken with, offers to compose a song about the player character and their deeds.
+If Alfira is still alive after the party returns from the [Goblin Camp](../locations/goblin-camp.md), she moves to the other tieflings who are preparing to leave for the [Campsite](../locations/campsite.md). At the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), she talks to [Lakrissa](https://bg3.wiki/wiki/Lakrissa) and, if spoken with, offers to compose a song about the player character and their deeds.
 
-After the party, Alfira leaves with the other tieflings and moves to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+After the party, Alfira leaves with the other tieflings and moves to the [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md).
 
-During [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove), Alfira's corpse is with those of the tiefling children in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout).
+During [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md), Alfira's corpse is with those of the tiefling children in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout).
 
 #### The Dark Urge
 
-If the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [Origin](https://bg3.wiki/wiki/Origin), after crossing the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), whether she has been spoken with or not, Alfira visits the camp once the party prepares to long rest. Regardless of the player character's choice to allow her to spend the night at camp or not, they wake up to find her disemboweled by their own hands, earning the [Snipping the Chords](../backgrounds/haunted-one.md) inspiration. They can decide whether or not to hide the evidence, embrace their handiwork (which causes [Paladins](../classes/paladin.md) to break their Oath) or be horrified by it.
+If the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), after crossing the bridge to the [Blighted Village](../meta/blighted-village.md), whether she has been spoken with or not, Alfira visits the camp once the party prepares to long rest. Regardless of the player character's choice to allow her to spend the night at camp or not, they wake up to find her disemboweled by their own hands, earning the [Snipping the Chords](../backgrounds/haunted-one.md) inspiration. They can decide whether or not to hide the evidence, embrace their handiwork (which causes [Paladins](../classes/paladin.md) to break their Oath) or be horrified by it.
 
-To keep Alfira alive, she must be [knocked out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) in the Emerald Grove before taking the long rest that triggers her visit. If Alfira is already dead, knocked out, or otherwise unavailable immediately prior to the party's committing to a rest, she is replaced by the [dragonborn](../races/dragonborn.md) [bard](../classes/bard.md) [Quil](https://bg3.wiki/wiki/Quil).
+To keep Alfira alive, she must be [knocked out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) in the Emerald Grove before taking the long rest that triggers her visit. If Alfira is already dead, knocked out, or otherwise unavailable immediately prior to the party's committing to a rest, she is replaced by the [dragonborn](../races/dragonborn.md) [bard](../classes/bard.md) [Quil](quil-grootslang.md).
 
 This event may be delayed by others. For example, if Karlach is recruited before Wyll, his arrival takes precedence as the camp event that night; Quil then arrives the following night instead. To ensure her survival (especially in honour mode) it may be necessary to either knock out Alfira more than once, or resolve any cutscenes prior to crossing the bridge to the Blighted Village, which appears to be the trigger for this event.[*verify*] Going to Wakeen's Rest does not trigger the scene on long rest.
 
-In this case, when the long rest is completed and Alfira survives the night, she can later be met at the camp celebration and again in [Act Two](https://bg3.wiki/wiki/Act_Two).
+In this case, when the long rest is completed and Alfira survives the night, she can later be met at the camp celebration and again in [Act Two](../quests/acts/act-two.md).
 
 ### Act Two
 
-In [Act Two](https://bg3.wiki/wiki/Act_Two), Alfira is inside the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) sitting by the fire at X: -66 Y: 142. If spoken to, she recounts being ambushed by cultists of the [Absolute](../unsorted/absolute.md) and that some of the tieflings were taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). This starts the [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings) quest. Giving a hopeful response awards the [A Smile Better Suits...](../backgrounds/folk-hero.md) inspiration ([Folk Hero](../backgrounds/folk-hero.md) background). If Lakrissa is saved along with the other tieflings, Alfira rewards the [Potent Robe](https://bg3.wiki/wiki/Potent_Robe) and other loot to the party.
+In [Act Two](../quests/acts/act-two.md), Alfira is inside the [Last Light Inn](../locations/last-light-inn.md) sitting by the fire at X: -66 Y: 142. If spoken to, she recounts being ambushed by cultists of the [Absolute](../unsorted/absolute.md) and that some of the tieflings were taken to [Moonrise Towers](../locations/moonrise-towers.md). This starts the [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings) quest. Giving a hopeful response awards the [A Smile Better Suits...](../backgrounds/folk-hero.md) inspiration ([Folk Hero](../backgrounds/folk-hero.md) background). If Lakrissa is saved along with the other tieflings, Alfira rewards the [Potent Robe](../equipment/armour/potent-robe.md) and other loot to the party.
 
-If she survives to the end of Act Two, Alfira moves to Moonrise Towers. A conversation reveals that she wants to use her music to help calm the tiefling children in the room with her. If the active character is a Bard, they can speak with her again to gain the [Improved Bardic Inspiration (class action)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action)) class action; it is not necessary to perform the song.
+If she survives to the end of Act Two, Alfira moves to Moonrise Towers. A conversation reveals that she wants to use her music to help calm the tiefling children in the room with her. If the active character is a Bard, they can speak with her again to gain the [Improved Bardic Inspiration (class action)](../features/actions/improved-bardic-inspiration-class-action.md) class action; it is not necessary to perform the song.
 
 ### Act Three
 
-If she survives to [Act Three](https://bg3.wiki/wiki/Act_Three), Alfira journeys to the rooftop of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). Reuniting with her awards the following inspiration:
+If she survives to [Act Three](../quests/acts/act-three.md), Alfira journeys to the rooftop of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). Reuniting with her awards the following inspiration:
 
 - [Finding her Stage](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 - [Safeguarding the Songbird](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
@@ -379,7 +379,7 @@ If Lakrissa survives as well, she waits tables at the Elfsong, and may occasiona
 
 ## Speak with Dead
 
-Alfira's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Alfira's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](../characters/the-dark-urge-origin.md).
 
@@ -414,7 +414,7 @@ Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](.
 
 - [Alfira's Lute](https://bg3.wiki/wiki/Alfira's_Lute) looted from Alfira or gifted by [Ripper](https://bg3.wiki/wiki/Ripper) during the [goblin celebration](https://bg3.wiki/wiki/Goblin_Celebration)
 - [Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute) looted / given while playing music with Alfira in the [Druid Grove](../locations/emerald-grove.md)
-- [Potent Robe](https://bg3.wiki/wiki/Potent_Robe) reward for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
+- [Potent Robe](../equipment/armour/potent-robe.md) reward for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
 
 ## Related literature
 
@@ -423,7 +423,7 @@ Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](.
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
 - [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
 - [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
 
@@ -468,7 +468,7 @@ Alfira can be met on the roof of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfs
 
 ## Notes and references
 
-1. ↑ Alfira can be recruited as a temporary companion. However, she is only recruitable if the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [origin](https://bg3.wiki/wiki/Origin) and there is room for her in the active party – see [Notes for Patch 7](https://baldursgate3.game/news/patch-7-now-live_121/). Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character. Known limitations include: • Not having the [Dip](../features/actions/dip.md), [Help](../features/actions/help.md), or [Hide](../features/actions/hide.md) [actions](../core-rules/actions.md) (cannot use [Stealth](../core-rules/skills/stealth.md) or [Pickpocket](https://bg3.wiki/wiki/Pickpocket))<br>• Reduced hit point increases<br>• Lacking Bard spells<br>• Having a much higher Intelligence than Charisma<br>• When Alfira joins the party, she has the Tiefling race applied to her a second time, granting her an 18 m (60 ft) [movement speed](https://bg3.wiki/wiki/Movement_speed).<br>• Alfira has also some dialogue lines related to being added or dismissed from the active party.<br>• Alfira's *CharacterVisualResource* is named `S_DEN_Bard_4a405fba-3000-4c63-97e5-a8001ebb883c` with a UUID of `1ab11041-a5b8-7f62-ced5-a6bc1179c0e3`
+1. ↑ Alfira can be recruited as a temporary companion. However, she is only recruitable if the [Dark Urge](../characters/the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md) and there is room for her in the active party – see [Notes for Patch 7](https://baldursgate3.game/news/patch-7-now-live_121/). Alfira has the level progression of a generic `NPC_Wizard` and has less-than-complete functionality as a playable character. Known limitations include: • Not having the [Dip](../features/actions/dip.md), [Help](../features/actions/help.md), or [Hide](../features/actions/hide.md) [actions](../core-rules/actions.md) (cannot use [Stealth](../core-rules/skills/stealth.md) or [Pickpocket](../core-rules/stealing.md))<br>• Reduced hit point increases<br>• Lacking Bard spells<br>• Having a much higher Intelligence than Charisma<br>• When Alfira joins the party, she has the Tiefling race applied to her a second time, granting her an 18 m (60 ft) [movement speed](../core-rules/resources.md).<br>• Alfira has also some dialogue lines related to being added or dismissed from the active party.<br>• Alfira's *CharacterVisualResource* is named `S_DEN_Bard_4a405fba-3000-4c63-97e5-a8001ebb883c` with a UUID of `1ab11041-a5b8-7f62-ced5-a6bc1179c0e3`
 2. ↑ 2.0 2.1 Dialogue file: [Act1/DEN/DEN_TieflingBard_Bard](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_TieflingBard_Bard.html)
 3. ↑ Dialogue file: [Act1/DEN/DEN_SpeakWithDead/DEN_TieflingBard_Dead](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_SpeakWithDead/DEN_TieflingBard_Dead.html)
 4. ↑ 4.0 4.1 4.2 Dialogue file: [Act3/LowerCity/LOW_Elfsong_AD_Lakrissa_Alfira](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Elfsong_AD_Lakrissa_Alfira.html)

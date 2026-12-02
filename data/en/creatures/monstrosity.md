@@ -13,7 +13,7 @@ wiki_categories:
 
 # Monstrosity
 
-**Monstrosities** are a type of [creature](https://bg3.wiki/wiki/List_of_creature_types) found within Baldur's Gate 3. They are unnatural creatures, more often than not considered to be the classical definition of a monster.
+**Monstrosities** are a type of [creature](../lists/list-of-creature-types.md) found within Baldur's Gate 3. They are unnatural creatures, more often than not considered to be the classical definition of a monster.
 
 > “ Frightening creatures that are not ordinary, not truly natural, and almost never benign. „
 
@@ -27,7 +27,7 @@ Monstrosities are typically grotesque or deformed creatures that have no natural
 
 ### Bulette
 
-> Main articles: [Bulette](https://bg3.wiki/wiki/Bulette) and [Bulette](https://forgottenrealms.fandom.com/wiki/Bulette) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Bulette](../races/bulette.md) and [Bulette](https://forgottenrealms.fandom.com/wiki/Bulette) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ The bulette's deep burrowing and powerful leap makes it an apex predator in nearly every terrain it finds itself in. „
 
@@ -37,7 +37,7 @@ Bulettes are large, subterranean creatures that burrow through the ground lookin
 
 ### Doppelganger
 
-> Main articles: [Doppelganger](https://bg3.wiki/wiki/Doppelganger) and [Doppelganger](https://forgottenrealms.fandom.com/wiki/Doppelganger) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Doppelganger](../races/doppelganger.md) and [Doppelganger](https://forgottenrealms.fandom.com/wiki/Doppelganger) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Capable of morphing their physiology to impersonate other humanoids, doppelgangers have served as cunning spies, political envoys, and assassins. „
 
@@ -47,21 +47,21 @@ Doppelgangers are monstrous humanoid-shaped creatures that have a special abilit
 
 ### Drider
 
-> Main articles: [Drider](https://bg3.wiki/wiki/Drider) and [Drider](https://forgottenrealms.fandom.com/wiki/Drider) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Drider](../races/drider.md) and [Drider](https://forgottenrealms.fandom.com/wiki/Drider) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Favoured drow that fail the tests of the Webmother Lolth have their forms warped and made wicked - grafted with spiders to serve as symbols of her power. „
 
 — In-game racial description
 
-Drider are former [drow](https://bg3.wiki/wiki/Drow) that have been warped and disfigured from the waist down into that of a giant spider. They are typically made after failing a test of [Lolth](https://bg3.wiki/wiki/Lolth).
+Drider are former [drow](../races/drow.md) that have been warped and disfigured from the waist down into that of a giant spider. They are typically made after failing a test of [Lolth](lolth.md).
 
 **Drider in Baldur's Gate 3**
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
 
 ### Ettercap
 
-> Main articles: [Ettercap](https://bg3.wiki/wiki/Ettercap) and [Ettercap](https://forgottenrealms.fandom.com/wiki/Ettercap) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Ettercap](../races/ettercap.md) and [Ettercap](https://forgottenrealms.fandom.com/wiki/Ettercap) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Though they only have two arms and two legs, these foul predators have more in common with the spiders they herd than with humanoids. „
 
@@ -71,7 +71,7 @@ Ettercap are beast-like monstrosities that have a purple-ish skin tone and a blo
 
 ### Gremishka
 
-> Main articles: [Gremishka](https://bg3.wiki/wiki/Gremishka) and [Gremishka](https://forgottenrealms.fandom.com/wiki/Gremishka) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Gremishka](../races/gremishka.md) and [Gremishka](https://forgottenrealms.fandom.com/wiki/Gremishka) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ The vicious product of spells gone wrong, these cat-like creatures delight in tormenting magic-users, relishing in the unstable effect magic has on them. „
 
@@ -81,7 +81,7 @@ Gremishka are cat-like creatures with the skin of a rat and ears like a bat. The
 
 ### Harpy
 
-> Main articles: [Harpy](https://bg3.wiki/wiki/Harpy) and [Harpy](https://forgottenrealms.fandom.com/wiki/Harpy) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Harpy](../races/harpy.md) and [Harpy](https://forgottenrealms.fandom.com/wiki/Harpy) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Sadistic creatures with the legs and wings of a vulture and the body of an elf. Their sweet song enchants their prey, luring them to their deaths. „
 
@@ -91,7 +91,7 @@ Harpies are humanoid creatures that resemble a female human but with large feath
 
 ### Hook Horror
 
-> Main articles: [Hook horror](https://bg3.wiki/wiki/Hook_horror) and [Hook horror](https://forgottenrealms.fandom.com/wiki/Hook_horror) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Hook horror](../races/hook-horror.md) and [Hook horror](https://forgottenrealms.fandom.com/wiki/Hook_horror) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Vulture-like, with a chitinous exoskeleton, the Hook Horror is a bipedal subterranean creature with razor-sharp hooks instead of hands. „
 
@@ -101,7 +101,7 @@ Hook Horrors are large, bipedal creatures with two giant hooks for hands and a v
 
 ### Phase Spider
 
-> Main articles: [Phase spider](https://bg3.wiki/wiki/Phase_spider) and [Phase spider](https://forgottenrealms.fandom.com/wiki/Phase_spider) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Phase spider](../races/phase-spider.md) and [Phase spider](https://forgottenrealms.fandom.com/wiki/Phase_spider) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Giant spiders that can phase in and out of the Ethereal Plane, making it seem like they can teleport. „
 
@@ -111,7 +111,7 @@ Phase spiders are related to normal giant spiders, however they have a different
 
 **Phase Spiders in Baldur's Gate 3**
 
-- [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+- [Phase Spider Matriarch](phase-spider-matriarch.md)
 - [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling)
 
 ### Shadow Mastiff
@@ -145,18 +145,18 @@ Tressym are small cat-like creatures with wings. They are often intelligent, and
 
 ### Other monstrosities
 
-- [Minotaur](https://bg3.wiki/wiki/Minotaur)
-- [Mimic](https://bg3.wiki/wiki/Mimic)
-- [Slayer](https://bg3.wiki/wiki/Slayer)
-- [Worg](https://bg3.wiki/wiki/Worg)
+- [Minotaur](minotaur.md)
+- [Mimic](mimic.md)
+- [Slayer](slayer.md)
+- [Worg](worg.md)
 
 ## Related items
 
 - [Arrow of Monstrosity Slaying](https://bg3.wiki/wiki/Arrow_of_Monstrosity_Slaying) - consumable arrow that deals double damage against monstrosity targets
-- [Gandrel's Aspiration](https://bg3.wiki/wiki/Gandrel%27s_Aspiration) - Advantage on attack rolls against monstrosities
-- [Hunting Shortbow](https://bg3.wiki/wiki/Hunting_Shortbow) - Advantage on attack rolls against monstrosities
-- [Monster Slayer Glaive](https://bg3.wiki/wiki/Monster_Slayer_Glaive) - grants an extra 1d4 to attack rolls and damage rolls against monstrosities
+- [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md) - Advantage on attack rolls against monstrosities
+- [Hunting Shortbow](../equipment/weapons/hunting-shortbow.md) - Advantage on attack rolls against monstrosities
+- [Monster Slayer Glaive](../equipment/weapons/monster-slayer-glaive.md) - grants an extra 1d4 to attack rolls and damage rolls against monstrosities
 
 ## Related spells and abilities
 
-- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - can only be used on monstrosities, [humanoids](https://bg3.wiki/wiki/Humanoid), or beasts
+- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - can only be used on monstrosities, [humanoids](../races/humanoid.md), or beasts

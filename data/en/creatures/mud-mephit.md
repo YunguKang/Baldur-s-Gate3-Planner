@@ -34,11 +34,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Mephit](https://bg3.wiki/wiki/Mephit)
+[Mephit](../races/mephit.md)
 
 - Balanced
 
@@ -90,9 +90,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -100,11 +100,11 @@ wiki_categories:
 
 `Mephit_Mud`
 
-**Mud Mephits** are an [Elemental](https://bg3.wiki/wiki/Elemental) creature and type of [mephit](https://bg3.wiki/wiki/Mephit).
+**Mud Mephits** are an [Elemental](../races/elemental.md) creature and type of [mephit](../races/mephit.md).
 
 ## Involvement
 
-Curious and impish creatures from the Elemental Planes, they are quite mischievously territorial and often work with other elemental or natural beings. Mud Mephits can be created with the spell [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental).
+Curious and impish creatures from the Elemental Planes, they are quite mischievously territorial and often work with other elemental or natural beings. Mud Mephits can be created with the spell [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md).
 
 ## Combat
 
@@ -114,11 +114,11 @@ Curious and impish creatures from the Elemental Planes, they are quite mischievo
 
 Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy) and hurting them.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -128,7 +128,7 @@ Fly to a target position
 
 Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 

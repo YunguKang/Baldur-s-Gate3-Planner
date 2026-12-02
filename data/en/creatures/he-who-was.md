@@ -40,19 +40,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Shadar-kai](https://bg3.wiki/wiki/Shadar-kai)
+[Shadar-kai](../races/shadar-kai.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -110,15 +110,15 @@ Male
 
 ## Conditions
 
-- [**Burden of Time Aura**](https://bg3.wiki/wiki/Burden_of_Time_Aura)• [Beasts](https://bg3.wiki/wiki/Beast) and [Humanoids](https://bg3.wiki/wiki/Humanoid) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
+- [**Burden of Time Aura**](https://bg3.wiki/wiki/Burden_of_Time_Aura)• [Beasts](beast.md) and [Humanoids](../races/humanoid.md) have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Misty Presence**](https://bg3.wiki/wiki/Misty_Presence)After taking damage, turn [Invisible](https://bg3.wiki/wiki/Gloomweave_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,15 +172,15 @@ Male
 
 ## Conditions
 
-- [**Burden of Time Aura**](https://bg3.wiki/wiki/Burden_of_Time_Aura)• [Beasts](https://bg3.wiki/wiki/Beast) and [Humanoids](https://bg3.wiki/wiki/Humanoid) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
+- [**Burden of Time Aura**](https://bg3.wiki/wiki/Burden_of_Time_Aura)• [Beasts](beast.md) and [Humanoids](../races/humanoid.md) have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Misty Presence**](https://bg3.wiki/wiki/Misty_Presence)After taking damage, turn [Invisible](https://bg3.wiki/wiki/Gloomweave_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,15 +234,15 @@ Male
 
 ## Conditions
 
-- [**Burden of Time Aura**](https://bg3.wiki/wiki/Burden_of_Time_Aura)• [Beasts](https://bg3.wiki/wiki/Beast) and [Humanoids](https://bg3.wiki/wiki/Humanoid) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
+- [**Burden of Time Aura**](https://bg3.wiki/wiki/Burden_of_Time_Aura)• [Beasts](beast.md) and [Humanoids](../races/humanoid.md) have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Misty Presence**](https://bg3.wiki/wiki/Misty_Presence)After taking damage, turn [Invisible](https://bg3.wiki/wiki/Gloomweave_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -266,7 +266,7 @@ Male
 
 `SCL_ServantOfTheRaven_Inventory`
 
-**He Who Was** is a [shadar-kai](https://bg3.wiki/wiki/Shadar-kai) on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: 129 Y: 106. He gives the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked) and has a [Raven](https://bg3.wiki/wiki/Raven_(white)) companion.
+**He Who Was** is a [shadar-kai](../races/shadar-kai.md) on the [Ruined Battlefield](../locations/ruined-battlefield.md) at X: 129 Y: 106. He gives the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked) and has a [Raven](https://bg3.wiki/wiki/Raven_(white)) companion.
 
 > “ The murdered lie silent. The raven asks - will you be their voice? „
 
@@ -280,13 +280,13 @@ Shadar-kai are typically as cold and emotionless as their queen, but for reasons
 
 ## Involvement
 
-He Who Was is at a ritual circle he set up to [commune](https://bg3.wiki/wiki/Speak_with_Dead) with a corpse of the dwarven woman [Madeline](https://bg3.wiki/wiki/Madeline). Approaching him starts [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked). He initially tells the interacting party member to clear off, but the white raven suggests they might be able to help. He explains the dead woman was a murderer, and asks them to find [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger) at the tavern she worked in and bring it back so that the murderer may be brought to justice and her victims given peace.
+He Who Was is at a ritual circle he set up to [commune](../spells/level-3/speak-with-dead.md) with a corpse of the dwarven woman [Madeline](https://bg3.wiki/wiki/Madeline). Approaching him starts [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked). He initially tells the interacting party member to clear off, but the white raven suggests they might be able to help. He explains the dead woman was a murderer, and asks them to find [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger) at the tavern she worked in and bring it back so that the murderer may be brought to justice and her victims given peace.
 
 If a party member gives the ledger to He Who Was, he is able to channel the spirit of Madeline through his body. The party member can then ask Madeline about the details of what happened, and decide what punishment – if any – she deserves.
 
-If the interacting party member makes Madeline stab herself once, or shames her for being a coward, He Who Was is satisfied. This causes [Paladins](https://bg3.wiki/wiki/Paladin) with an [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients), [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown), or [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) to break their oath. [No Rest for the Wicked](https://bg3.wiki/wiki/Acolyte#No_Rest_for_the_Wicked) is granted for party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.
+If the interacting party member makes Madeline stab herself once, or shames her for being a coward, He Who Was is satisfied. This causes [Paladins](../classes/paladin.md) with an [Oath of the Ancients](../classes/subclasses/oath-of-the-ancients.md), [Oath of the Crown](../classes/subclasses/oath-of-the-crown.md), or [Oath of Devotion](../classes/subclasses/oath-of-devotion.md) to break their oath. [No Rest for the Wicked](../backgrounds/acolyte.md) is granted for party members with the [Acolyte](../backgrounds/acolyte.md) background.
 
-Otherwise, if the interacting party member passes the [Persuasion](https://bg3.wiki/wiki/Persuasion) checks to forgive her, or makes her stab herself a second time, He Who Was becomes enraged and attacks, granting the [Let Sleeping Dogs Lie](https://bg3.wiki/wiki/Acolyte#Let_Sleeping_Dogs_Lie) inspiration to [Acolyte](https://bg3.wiki/wiki/Acolyte) party members.[1] Forgiving her breaks the oath of [Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance) Paladins. Each stabbing inflicts 5 damage, which persists into combat. Failing the [Persuasion](https://bg3.wiki/wiki/Persuasion) check on the forgiveness option also satisfies He Who Was, without breaking any Paladin oath.[*verify*]
+Otherwise, if the interacting party member passes the [Persuasion](../core-rules/skills/persuasion.md) checks to forgive her, or makes her stab herself a second time, He Who Was becomes enraged and attacks, granting the [Let Sleeping Dogs Lie](../backgrounds/acolyte.md) inspiration to [Acolyte](../backgrounds/acolyte.md) party members.[1] Forgiving her breaks the oath of [Vengeance](../classes/subclasses/oath-of-vengeance.md) Paladins. Each stabbing inflicts 5 damage, which persists into combat. Failing the [Persuasion](../core-rules/skills/persuasion.md) check on the forgiveness option also satisfies He Who Was, without breaking any Paladin oath.[*verify*]
 
 He Who Was is not marked as a trader on the map and there is no regular dialogue option with him to open trading interface, he still can be traded with using the 'Trade' option in the lower-left corner within the dialogue cutscene; he has more useful items for sale than other characters.
 
@@ -294,59 +294,59 @@ He Who Was is not marked as a trader on the map and there is no regular dialogue
 
 ### Attacks and actions
 
-[Bane](https://bg3.wiki/wiki/Bane_(spell)) (Action + Level 1 Spell Slot)
+[Bane](../spells/level-1/bane-spell.md) (Action + Level 1 Spell Slot)
 
-Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Confusion](https://bg3.wiki/wiki/Confusion) (Action + Level 4 Spell Slot)
+[Confusion](../spells/level-4/confusion.md) (Action + Level 4 Spell Slot)
 
 [Confuse](https://bg3.wiki/wiki/Confused) a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Darkness](https://bg3.wiki/wiki/Darkness) (Action + Level 2 Spell Slot)
+[Darkness](../spells/level-2/darkness.md) (Action + Level 2 Spell Slot)
 
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and inflicts [Blind](https://bg3.wiki/wiki/Blinded) to creatures within. Creatures cannot make ranged attacks into or out of it.
+Create a cloud of magical darkness that [Heavily Obscures](../conditions/heavily-obscured.md) and inflicts [Blind](../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
 
 - Range: 18 m (60 ft)
 
-[Fear](https://bg3.wiki/wiki/Fear) (Action + Level 3 Spell Slot)
+[Fear](../spells/level-3/fear.md) (Action + Level 3 Spell Slot)
 
-Hostile targets drop everything and become [Fearful](https://bg3.wiki/wiki/Fearful): they have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Hostile targets drop everything and become [Fearful](../conditions/fearful.md): they have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-If the target ends their turn where they can't see you, they can make another [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off their fear.
+If the target ends their turn where they can't see you, they can make another [Saving Throw](../core-rules/saving-throws.md) to shake off their fear.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Cone
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shadow Spear](https://bg3.wiki/wiki/Shadow_Spear) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Shadow Spear](https://bg3.wiki/wiki/Shadow_Spear) (Action) – [Spear](../equipment/weapons/spear.md)
 
-Deal an additional 4d12 [Necrotic](https://bg3.wiki/wiki/Necrotic) with your equipped melee weapon.
+Deal an additional 4d12 [Necrotic](../core-rules/damage-types/necrotic.md) with your equipped melee weapon.
 
 - Range: Normal weapon range
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 - [Raven Gloves](https://bg3.wiki/wiki/Raven_Gloves)[2]
 - [Return at Once](https://bg3.wiki/wiki/Return_at_Once)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Spear](../equipment/weapons/spear.md)
 
 ## Related literature
 
-- [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger)
+- [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger)
 - [Return at Once](https://bg3.wiki/wiki/Return_at_Once)
 
 ## Related quests

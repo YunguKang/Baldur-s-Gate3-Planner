@@ -51,25 +51,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse), [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands)
+[Riverside Teahouse](../locations/sunlit-wetlands.md), [Sunlit Wetlands](../locations/sunlit-wetlands.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Hag](https://bg3.wiki/wiki/Hag)
+[Hag](../races/hag.md)
 
 ## Technical
 
@@ -115,7 +115,7 @@ Female
 
 `DEN_Ethel`
 
-**Auntie Ethel**[1] is a fussy trader of potions, lotions, quirks, and sundries who is first located in [The Hollow](https://bg3.wiki/wiki/The_Hollow) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). Later, she returns to her home at the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands).
+**Auntie Ethel**[1] is a fussy trader of potions, lotions, quirks, and sundries who is first located in [The Hollow](../locations/the-hollow.md) of the [Emerald Grove](../locations/emerald-grove.md). Later, she returns to her home at the [Riverside Teahouse](../locations/sunlit-wetlands.md) in the [Sunlit Wetlands](../locations/sunlit-wetlands.md).
 
 > “ *Bollocks.* You were supposed to rush to my defence, love. Fat lot of good you are. Some advice? You ever darken my door, you'd best have that head bowed and an apology at the ready. Bye-bye, now! „
 
@@ -127,19 +127,19 @@ Female
 
 #### In the Druid Grove
 
-Auntie Ethel is first located in the [Hollow](https://bg3.wiki/wiki/Hollow) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), peddling "Potions and Lotions" to the [Tiefling](https://bg3.wiki/wiki/Tiefling) refugees. Upon first speaking, she quickly notices something is awry with the interacting party member and invites them to visit her at her home, the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse).
+Auntie Ethel is first located in the [Hollow](../locations/the-hollow.md) in the [Emerald Grove](../locations/emerald-grove.md), peddling "Potions and Lotions" to the [Tiefling](../races/tiefling.md) refugees. Upon first speaking, she quickly notices something is awry with the interacting party member and invites them to visit her at her home, the [Riverside Teahouse](../locations/sunlit-wetlands.md).
 
-While in the Emerald Grove she also acts as a trader. Once the party reaches the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands), Auntie Ethel moves from the Emerald Grove and appears in the Wetlands, and then eventually at the Teahouse.
+While in the Emerald Grove she also acts as a trader. Once the party reaches the [Sunlit Wetlands](../locations/sunlit-wetlands.md), Auntie Ethel moves from the Emerald Grove and appears in the Wetlands, and then eventually at the Teahouse.
 
 If a party member first[2] speaks with [Pandirna](https://bg3.wiki/wiki/Pandirna) before Ethel, she tells them Auntie Ethel gave her a potion to make her "strong and brave as a bugbear," but left her paralyzed instead. Immediately following this interaction, Auntie Ethel leaves her shop in the Emerald Grove.[3]
 
-If Ethel is attacked or successfully pickpocketed while in the Emerald Grove, she exclaims, *"Blast it all! I'm going home."* and leaves for the Riverside Teahouse.[3] The same result occurs if a [hiding](https://bg3.wiki/wiki/Hiding) character is spotted by her.
+If Ethel is attacked or successfully pickpocketed while in the Emerald Grove, she exclaims, *"Blast it all! I'm going home."* and leaves for the Riverside Teahouse.[3] The same result occurs if a [hiding](../conditions/hiding.md) character is spotted by her.
 
 Auntie Ethel leaves the grove permanently once the conversation between her and [Mayrina's](https://bg3.wiki/wiki/Mayrina) brothers happens in the Sunlit Wetlands (see below).
 
 #### In the Sunlit Wetlands
 
-When the party first enters the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) from the east, [Johl](https://bg3.wiki/wiki/Johl) and his brother [Demir](https://bg3.wiki/wiki/Demir) are arguing with Auntie Ethel, demanding she tell them where their sister Mayrina is, and accuse Ethel of having taken her. This starts [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina).
+When the party first enters the [Sunlit Wetlands](../locations/sunlit-wetlands.md) from the east, [Johl](https://bg3.wiki/wiki/Johl) and his brother [Demir](https://bg3.wiki/wiki/Demir) are arguing with Auntie Ethel, demanding she tell them where their sister Mayrina is, and accuse Ethel of having taken her. This starts [Save Mayrina](../quests/save-mayrina.md).
 
 A party member can talk with the group to learn more: Mayrina has disappeared and the last person to see her was Ethel. Throughout the encounter, Demir pleads with her while she insists she is blameless, but *"willing to help"* them look for her.
 
@@ -149,29 +149,29 @@ Eventually, the party can choose to take either side, or none at all. They can e
 
 If the party enters the Teahouse, Auntie Ethel is seen forcing [Mayrina](https://bg3.wiki/wiki/Mayrina) to eat. If the player character [seeks Ethel's help to remove the tadpole](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel), she states her price: they must give up an eye in exchange for her removing [it](https://bg3.wiki/wiki/Tadpole).
 
-If the player character accepts her bargain, she reverts to her hag form[3], asks them to choose which eye to surrender and begins the procedure to remove the tadpole, only to soon stop and (truthfully) declare it has been modified by ancient Netherese magic. Having already [Paid the Price](https://bg3.wiki/wiki/Paid_the_Price), she refuses to reverse it despite failing to cure the player character. Allowing Auntie Ethel to take an eye of the player character irrevocably changes the appearance of the chosen eye. It cannot be removed and its appearance does not change with the [Magic Mirror](https://bg3.wiki/wiki/Magic_Mirror). It is not possible to take this deal if [Volo](https://bg3.wiki/wiki/Volo) has already replaced one of the player character's [eyes](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye) or [Wyll](https://bg3.wiki/wiki/Wyll) is chosen as [origin](https://bg3.wiki/wiki/Origin).
+If the player character accepts her bargain, she reverts to her hag form[3], asks them to choose which eye to surrender and begins the procedure to remove the tadpole, only to soon stop and (truthfully) declare it has been modified by ancient Netherese magic. Having already [Paid the Price](../conditions/paid-the-price.md), she refuses to reverse it despite failing to cure the player character. Allowing Auntie Ethel to take an eye of the player character irrevocably changes the appearance of the chosen eye. It cannot be removed and its appearance does not change with the [Magic Mirror](../world/magic-mirror.md). It is not possible to take this deal if [Volo](volo.md) has already replaced one of the player character's [eyes](../items/other/volos-ersatz-eye.md) or [Wyll](wyll.md) is chosen as [origin](../character-creation/origins.md).
 
-If the player character does not accept her bargain, and instead insists on saving Mayrina, then Ethel eventually reveals her true form and starts a fight, calling the [redcaps](https://bg3.wiki/wiki/Redcap_(creature)) from outside the teahouse to her side. During the fight Ethel first consumes a [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility), and then disappears through her fireplace in the teahouse.
+If the player character does not accept her bargain, and instead insists on saving Mayrina, then Ethel eventually reveals her true form and starts a fight, calling the [redcaps](https://bg3.wiki/wiki/Redcap_(creature)) from outside the teahouse to her side. During the fight Ethel first consumes a [Potion of Invisibility](../items/consumables/potion-of-invisibility.md), and then disappears through her fireplace in the teahouse.
 
-To save Mayrina the party must follow Ethel and infiltrate her lair in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel).[4] In her lair, victims and thralls of the hag are found. Some of them can be freed, while others must usually be fought and are lost forever.
+To save Mayrina the party must follow Ethel and infiltrate her lair in the [Overgrown Tunnel](../locations/overgrown-tunnel.md).[4] In her lair, victims and thralls of the hag are found. Some of them can be freed, while others must usually be fought and are lost forever.
 
-Eventually Mayrina is seen in a cage in the [Ancient Abode](https://bg3.wiki/wiki/Overgrown_Tunnel#Ancient_Abode) and can by saved by defeating Ethel. Alternatively it is possible to [make a deal with Ethel](https://bg3.wiki/wiki/Auntie_Ethel/Combat#Bargaining_for_Auntie_Ethel's_Hair), to acquire [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair) after which she disappears.
+Eventually Mayrina is seen in a cage in the [Ancient Abode](../locations/overgrown-tunnel.md) and can by saved by defeating Ethel. Alternatively it is possible to [make a deal with Ethel](https://bg3.wiki/wiki/Auntie_Ethel/Combat#Bargaining_for_Auntie_Ethel's_Hair), to acquire [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md) after which she disappears.
 
 ### Act Three
 
 #### In the Blushing Mermaid
 
-Auntie Ethel is part of the [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors), [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors), and [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) questlines whether the party accepts her offer or kills her. She then poses as [Captain Grisly](https://bg3.wiki/wiki/Grisly) in [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) in [Lower City](https://bg3.wiki/wiki/Lower_City). Her lair is located under this tavern and can be infiltrated through the basement. Auntie Ethel *does not* appear in Act Three if she remains in her lair in the Sunlit Wetlands and does not abandon it.
+Auntie Ethel is part of the [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors), [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors), and [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) questlines whether the party accepts her offer or kills her. She then poses as [Captain Grisly](https://bg3.wiki/wiki/Grisly) in [The Blushing Mermaid](../locations/the-blushing-mermaid.md) in [Lower City](../locations/lower-city.md). Her lair is located under this tavern and can be infiltrated through the basement. Auntie Ethel *does not* appear in Act Three if she remains in her lair in the Sunlit Wetlands and does not abandon it.
 
-It is ultimately revealed that Ethel is functionally unkillable while her life force is invested in her magic mushrooms, which is how she survives if she is killed in Act One. If killed there, she is more hostile to the party, preventing them from demanding a counter-offer to leave her alone. However, this does not prevent her from being acquired as an Ally for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) if Lora is killed *and* Auntie Ethel is left to her schemes.
+It is ultimately revealed that Ethel is functionally unkillable while her life force is invested in her magic mushrooms, which is how she survives if she is killed in Act One. If killed there, she is more hostile to the party, preventing them from demanding a counter-offer to leave her alone. However, this does not prevent her from being acquired as an Ally for [Gather Your Allies](../quests/gather-your-allies-quest.md) if Lora is killed *and* Auntie Ethel is left to her schemes.
 
 It is recommended to begin the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) by speaking with [Lora](https://bg3.wiki/wiki/Lora_Bergauz) prior to completing the Hag Survivors questlines and defeating the Hag. Failure to get this quest from Lora directly, even if [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz) is saved, locks the party out of its quest rewards.
 
 Killing Auntie Ethel in Act Three grants the following inspiration:
 
-- [Estrangement of Ethel](https://bg3.wiki/wiki/Urchin#Estrangement_of_Ethel) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Double-Tap](https://bg3.wiki/wiki/Soldier#Double-Tap) ([Soldier](https://bg3.wiki/wiki/Soldier) background) - for killing her a second time
-- [Re-tasting the Kill](https://bg3.wiki/wiki/Haunted_One#Re-tasting_the_Kill) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
+- [Estrangement of Ethel](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Double-Tap](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - for killing her a second time
+- [Re-tasting the Kill](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
 
 ## Combat
 
@@ -179,14 +179,14 @@ Killing Auntie Ethel in Act Three grants the following inspiration:
 
 ## Related literature
 
-- [Hag Spy's Note](https://bg3.wiki/wiki/Hag_Spy%27s_Note)
+- [Hag Spy's Note](https://bg3.wiki/wiki/Hag_Spy's_Note)
 - [I Can Save Your Child](https://bg3.wiki/wiki/I_Can_Save_Your_Child)
 - [Letter from Auntie Ethel](https://bg3.wiki/wiki/Letter_from_Auntie_Ethel)
-- [Letter from 'M'](https://bg3.wiki/wiki/Letter_from_%27M%27)
+- [Letter from 'M'](https://bg3.wiki/wiki/Letter_from_'M')
 - [Letter from Ethel](https://bg3.wiki/wiki/Letter_from_Ethel)
 - [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel)
 - [Loving Note](https://bg3.wiki/wiki/Loving_Note)
-- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow%27s)
+- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow's)
 - [You Deserve To Feel Beautiful](https://bg3.wiki/wiki/You_Deserve_To_Feel_Beautiful)
 
 ## Related quests
@@ -195,33 +195,33 @@ Killing Auntie Ethel in Act Three grants the following inspiration:
 - [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure)
   - [Get Help from Auntie Ethel](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel)
 - [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Save Mayrina](../quests/save-mayrina.md)
 - [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
 
 ## Store
 
 *Corresponds to `DEN_Ethel`*
 
-- [Corellon's Grace](https://bg3.wiki/wiki/Corellon%27s_Grace)
+- [Corellon's Grace](../equipment/weapons/corellons-grace.md)
 
 The following items are restocked after a long rest:
 
-- [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance)
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength)
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility)
+- [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md)
+- [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md)
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
 - [Water](https://bg3.wiki/wiki/Water)
 
 She also possibly sells the following alchemical ingredients:
 
-- [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus)
-- [Balsam](https://bg3.wiki/wiki/Balsam)
-- [Belladonna](https://bg3.wiki/wiki/Belladonna)
-- [Daggerroot](https://bg3.wiki/wiki/Daggerroot)
-- [Mergrass](https://bg3.wiki/wiki/Mergrass)
-- [Mugwort](https://bg3.wiki/wiki/Mugwort)
-- [Weavemoss](https://bg3.wiki/wiki/Weavemoss)
+- [Autumncrocus](../items/other/autumncrocus.md)
+- [Balsam](../items/other/balsam.md)
+- [Belladonna](../items/other/belladonna.md)
+- [Daggerroot](../items/other/daggerroot.md)
+- [Mergrass](../items/other/mergrass.md)
+- [Mugwort](../items/other/mugwort.md)
+- [Weavemoss](../items/other/weavemoss.md)
 
 Items of following trader tables are possibly sold by Auntie Ethel:
 
@@ -232,19 +232,19 @@ Items of following trader tables are possibly sold by Auntie Ethel:
 
 ### Act One
 
-- [Auntie Ethel's Charm](https://bg3.wiki/wiki/Auntie_Ethel%27s_Charm)
-- [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair) (obtained through mid-combat dialogue)
-- [Tarnished Charm](https://bg3.wiki/wiki/Tarnished_Charm)
-- [Hag's Potions](https://bg3.wiki/wiki/Potions#Hag's_potions)
+- [Auntie Ethel's Charm](https://bg3.wiki/wiki/Auntie_Ethel's_Charm)
+- [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md) (obtained through mid-combat dialogue)
+- [Tarnished Charm](../equipment/amulets/tarnished-charm.md)
+- [Hag's Potions](../items/consumables/potions.md)
 
 ### Act Three
 
-- [Ring of Feywild Sparks](https://bg3.wiki/wiki/Ring_of_Feywild_Sparks)
-- [Soul Coin](https://bg3.wiki/wiki/Soul_Coin)
+- [Ring of Feywild Sparks](../equipment/rings/ring-of-feywild-sparks.md)
+- [Soul Coin](../items/other/soul-coin.md)
 
 ## Speak with Dead
 
-If killed, Ethel's body can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead). Ethel is unique in that her Speak with Dead dialogue changes depending on whether she still has the [Tarnished Charm](https://bg3.wiki/wiki/Tarnished_Charm) on her corpse when talking to her. Unlike most corpses, she is willing (but angry) to speak to her killer.
+If killed, Ethel's body can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md). Ethel is unique in that her Speak with Dead dialogue changes depending on whether she still has the [Tarnished Charm](../equipment/amulets/tarnished-charm.md) on her corpse when talking to her. Unlike most corpses, she is willing (but angry) to speak to her killer.
 
 ### With Tarnished Charm
 
@@ -331,7 +331,7 @@ If killed, Ethel's body can be communed with using [Speak with Dead](https://bg3
 ## Notes and references
 
 1. ↑ "Auntie Ethel" is a possible result of randomly generating a hag's name, as per *[Volo's Guide to Monsters](https://en.wikipedia.org/wiki/Volo%27s_Guide_to_Monsters)*, page 55 (Reddit: Sapowski_Casts_Quen, [Looks like Larian relied on Volo to name a certain Act1 NPC!](https://www.reddit.com/r/BaldursGate3/comments/16cqy4b/looks_like_larian_relied_on_volo_to_name_a/), 2023-09-07).
-2. ↑ Pandirna is initially located in the storage house next to the Emerald Grove jail. Her location later changes if she survives the [raiding of the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove).
-3. ↑ 3.0 3.1 3.2 Ethel is the earliest [trader](https://bg3.wiki/wiki/Trader) in [Act One](https://bg3.wiki/wiki/Act_One) who consistently stocks three [Elixirs of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) per long rest or character level-up. She initially trades at the Emerald Grove before relocating to the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse). Her shop becomes unavailable *for the rest of the game* once she first reveals her true hag form (for any reason), retreats into her [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), or is killed during the confrontation at the Riverside Teahouse.
-4. ↑ It is possible to kill Auntie Ethel before she escapes into the Overgrown Tunnel with enough damage. The spell [Command](https://bg3.wiki/wiki/Command) is very helpful in this. However, if she is killed before the cut-scene in her lair, [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair) cannot be obtained.
+2. ↑ Pandirna is initially located in the storage house next to the Emerald Grove jail. Her location later changes if she survives the [raiding of the Emerald Grove](../quests/raid-the-emerald-grove.md).
+3. ↑ 3.0 3.1 3.2 Ethel is the earliest [trader](../core-rules/traders.md) in [Act One](../quests/acts/act-one.md) who consistently stocks three [Elixirs of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md) per long rest or character level-up. She initially trades at the Emerald Grove before relocating to the [Riverside Teahouse](../locations/sunlit-wetlands.md). Her shop becomes unavailable *for the rest of the game* once she first reveals her true hag form (for any reason), retreats into her [Overgrown Tunnel](../locations/overgrown-tunnel.md), or is killed during the confrontation at the Riverside Teahouse.
+4. ↑ It is possible to kill Auntie Ethel before she escapes into the Overgrown Tunnel with enough damage. The spell [Command](../spells/level-1/command.md) is very helpful in this. However, if she is killed before the cut-scene in her lair, [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md) cannot be obtained.
 5. ↑ 5.0 5.1 Dialogue file: [Act1/Swamp/HAG_Hag_Dead](https://dialog.moxifer.com/dialog/Act1/Swamp/HAG_Hag_Dead.html)

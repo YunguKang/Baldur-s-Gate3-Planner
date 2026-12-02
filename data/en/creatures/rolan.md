@@ -52,7 +52,7 @@ Male
 
 ### Faction
 
-[Tiefling Refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling Refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
@@ -66,27 +66,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Evocation School](https://bg3.wiki/wiki/Evocation_School)
+[Evocation School](../classes/subclasses/evocation-school.md)
 
 - Balanced
 - Explorer
@@ -140,10 +140,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Explorer Difficulty Stats
 
@@ -197,10 +197,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Tactician Difficulty Stats
 
@@ -250,10 +250,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Technical
 
@@ -299,7 +299,7 @@ Male
 
 `None`
 
-**Rolan** is an aspiring [wizard](https://bg3.wiki/wiki/Wizard) who is first located in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He is bound for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with his two siblings, where a prestigious apprenticeship awaits.
+**Rolan** is an aspiring [wizard](../classes/wizard.md) who is first located in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He is bound for [Baldur's Gate](../locations/baldurs-gate.md) with his two siblings, where a prestigious apprenticeship awaits.
 
 > “ My Thunderwave will make quick work of any goblin - just you wait. „
 
@@ -309,7 +309,7 @@ Male
 
 ### Act One
 
-Rolan is first located in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) arguing with [Cal](https://bg3.wiki/wiki/Cal) and [Lia](https://bg3.wiki/wiki/Lia) on whether they should remain in the Grove to help the tiefling refugees or leave. Rolan believes they have no allegiance or responsibility toward the refugees and should leave for Baldur's Gate for their own safety. Lia fervently argues that they should help the refugees because it is the right thing to do. She accuses him of being selfish, only caring about his apprenticeship to [Lorroakan](https://bg3.wiki/wiki/Lorroakan) at Baldur's Gate. A party member can convince them to stay in the Grove or leave.[1]
+Rolan is first located in the [Emerald Grove](../locations/emerald-grove.md) arguing with [Cal](https://bg3.wiki/wiki/Cal) and [Lia](https://bg3.wiki/wiki/Lia) on whether they should remain in the Grove to help the tiefling refugees or leave. Rolan believes they have no allegiance or responsibility toward the refugees and should leave for Baldur's Gate for their own safety. Lia fervently argues that they should help the refugees because it is the right thing to do. She accuses him of being selfish, only caring about his apprenticeship to [Lorroakan](lorroakan.md) at Baldur's Gate. A party member can convince them to stay in the Grove or leave.[1]
 
 #### Convince to stay
 
@@ -337,9 +337,9 @@ The following options convince the trio to leave.
 
 All other options, or deciding not to interact with them causes them to leave on their own as well.
 
-If the party convinces the trio to stay, they can speak to Rolan again in the [Hollow](https://bg3.wiki/wiki/Hollow). He then explains that he has an apprenticeship under [Lorroakan](https://bg3.wiki/wiki/Lorroakan). If [Gale](https://bg3.wiki/wiki/Gale) is present, he asks Rolan to introduce them to Lorroakan.
+If the party convinces the trio to stay, they can speak to Rolan again in the [Hollow](../locations/the-hollow.md). He then explains that he has an apprenticeship under [Lorroakan](lorroakan.md). If [Gale](https://bg3.wiki/wiki/Gale) is present, he asks Rolan to introduce them to Lorroakan.
 
-If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), he attends the [Campsite](https://bg3.wiki/wiki/Campsite) [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) and performs a magic show for Cal and Lia.
+If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), he attends the [Campsite](../locations/campsite.md) [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) and performs a magic show for Cal and Lia.
 
 ## Rolan (Act Two)
 
@@ -366,8 +366,8 @@ If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
 
 ## Explorer Difficulty Stats
 
@@ -389,8 +389,8 @@ If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
 
 ## Technical
 
@@ -402,9 +402,9 @@ If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
 `LOW_SorcerousSundries_Trade`
 
-If Rolan stays at the grove and survives Act One, he moves to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) where he drowns his sorrows in alcohol. He angrily tells the party that his siblings were taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) as prisoners while he was defending the children of the tiefling refugees during an attack of The Cult of the [Absolute](https://bg3.wiki/wiki/Absolute). He is angry with the party because of his perception they are the reason his siblings were endangered and insists on going to find them himself. He then leaves to save his siblings after the party's first fast travel or long rest, starting [Find Rolan in the Shadows](https://bg3.wiki/wiki/Find_Rolan_in_the_Shadows).
+If Rolan stays at the grove and survives Act One, he moves to the [Last Light Inn](../locations/last-light-inn.md) where he drowns his sorrows in alcohol. He angrily tells the party that his siblings were taken to [Moonrise Towers](../locations/moonrise-towers.md) as prisoners while he was defending the children of the tiefling refugees during an attack of The Cult of the [Absolute](../unsorted/absolute.md). He is angry with the party because of his perception they are the reason his siblings were endangered and insists on going to find them himself. He then leaves to save his siblings after the party's first fast travel or long rest, starting [Find Rolan in the Shadows](https://bg3.wiki/wiki/Find_Rolan_in_the_Shadows).
 
-After departing, he undertakes a rescue mission at the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), on the eastern shore of the river, south of the bridge that leads to the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -54 Y: -111, about to be attacked by [Shadows](https://bg3.wiki/wiki/Shadow_(creature)). At this location, the party can choose to intervene and save him. Doing so grants the inspiration [Saving the Prodigious](https://bg3.wiki/wiki/Folk_Hero#Saving_the_Prodigious) to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background. If Rolan is not saved before long resting, he is overtaken by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) and dies.[3]
+After departing, he undertakes a rescue mission at the [Ruined Battlefield](../locations/ruined-battlefield.md), on the eastern shore of the river, south of the bridge that leads to the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -54 Y: -111, about to be attacked by [Shadows](shadow-creature.md). At this location, the party can choose to intervene and save him. Doing so grants the inspiration [Saving the Prodigious](../backgrounds/folk-hero.md) to party members with the [Folk Hero](../backgrounds/folk-hero.md) background. If Rolan is not saved before long resting, he is overtaken by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) and dies.[3]
 
 Saving Lia and Cal *before* finding Rolan at the Last Light Inn results in him already being gone on his futile rescue mission by the time the party arrives at the Inn.
 
@@ -416,19 +416,19 @@ If Rolan is not persuaded to stay at the Grove, he and his siblings do not appea
 
 ### Act Three
 
-If Rolan survives Act Two or leaves the Grove during Act One, he journeys to the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) and is at the front desk, in place of [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection), although his behaviour is stiff and the narrator notes that something seems wrong.
+If Rolan survives Act Two or leaves the Grove during Act One, he journeys to the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and is at the front desk, in place of [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection), although his behaviour is stiff and the narrator notes that something seems wrong.
 
 #### Confronting Lorroakan
 
-If the Nightsong goes to confront Lorroakan during [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), Rolan will also go up Ramazith's Tower. Whether Rolan sides with or against his master upon hearing his master's plans for [Dame Aylin](https://bg3.wiki/wiki/Aylin) depends on several factors:
+If the Nightsong goes to confront Lorroakan during [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), Rolan will also go up Ramazith's Tower. Whether Rolan sides with or against his master upon hearing his master's plans for [Dame Aylin](aylin.md) depends on several factors:
 
 - If both his siblings survive Act Two, he sides automatically against Lorroakan.
-- If only one of them survives Act Two, Rolan requires either a DC 20 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), or DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check).
+- If only one of them survives Act Two, Rolan requires either a DC 20 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), or DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md).
 - If neither of them are saved, he sides with Lorroakan; though he may also side with Lorroakan if his siblings were saved before the party's first visit at the Last Light Inn. This outcome also automatically happens whenever Rolan is not persuaded into staying at the grove during Act One, implying they did not survive the subsequent journey to Baldur's Gate.
 
-If Rolan dies during the confrontation, [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) can be used to learn more of his background, including that he is not biologically related to Cal and Lia.
+If Rolan dies during the confrontation, [Speak with Dead](../spells/level-3/speak-with-dead.md) can be used to learn more of his background, including that he is not biologically related to Cal and Lia.
 
-Lastly, if the party members attack Lorroakan themselves, Rolan instead confronts them after Lorroakan is defeated, demanding to know what happened. The talking party member must pass either a DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 18 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) or Rolan attacks.
+Lastly, if the party members attack Lorroakan themselves, Rolan instead confronts them after Lorroakan is defeated, demanding to know what happened. The talking party member must pass either a DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 18 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) or Rolan attacks.
 
 ## Rolan (Act Three)
 
@@ -455,8 +455,8 @@ Lastly, if the party members attack Lorroakan themselves, Rolan instead confront
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
 
 ## Explorer Difficulty Stats
 
@@ -478,8 +478,8 @@ Lastly, if the party members attack Lorroakan themselves, Rolan instead confront
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
 
 ## Technical
 
@@ -503,20 +503,20 @@ Gather Your Allies
 
 In addition, his spells change:
 
-- [Colour Spray](https://bg3.wiki/wiki/Colour_Spray) → [Rolan's Colour Spray](https://bg3.wiki/wiki/Rolan%27s_Colour_Spray)
-- [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) → [Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan%27s_Mage_Armour)
-- [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) → [Rolan's Magic Missile](https://bg3.wiki/wiki/Rolan%27s_Magic_Missile)
-- [Thunderwave](https://bg3.wiki/wiki/Thunderwave) → [Rolan's Thunderwave](https://bg3.wiki/wiki/Rolan%27s_Thunderwave)
+- [Colour Spray](../spells/level-1/colour-spray.md) → [Rolan's Colour Spray](https://bg3.wiki/wiki/Rolan's_Colour_Spray)
+- [Mage Armour](../spells/level-1/mage-armour.md) → [Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan's_Mage_Armour)
+- [Magic Missile](../spells/level-1/magic-missile.md) → [Rolan's Magic Missile](https://bg3.wiki/wiki/Rolan's_Magic_Missile)
+- [Thunderwave](../spells/level-1/thunderwave.md) → [Rolan's Thunderwave](https://bg3.wiki/wiki/Rolan's_Thunderwave)
 
 and he gains:
 
-[Rolan's Fireball](https://bg3.wiki/wiki/Rolan%27s_Fireball) (Action + Level 4 Spell Slot)
+[Rolan's Fireball](https://bg3.wiki/wiki/Rolan's_Fireball) (Action + Level 4 Spell Slot)
 
 Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity and [Heating](https://bg3.wiki/wiki/Heat_Metal_(condition)) metal weapons and armour caught in the flames.
 
 If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another and force the creature to let go or receive Disadvantage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
@@ -536,44 +536,44 @@ If [Gale](https://bg3.wiki/wiki/Gale) is present, asking Rolan to introduce them
 
 ### Spells and abilities
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Colour Spray](https://bg3.wiki/wiki/Colour_Spray) (Action + Level 1 Spell Slot)
+[Colour Spray](../spells/level-1/colour-spray.md) (Action + Level 1 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blinded) creatures up to a combined **33 Hit Points**.
+[Blind](../conditions/blinded.md) creatures up to a combined **33 Hit Points**.
 
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Mage Armour](https://bg3.wiki/wiki/Mage_Armour) (Action + Level 1 Spell Slot)
+[Mage Armour](../spells/level-1/mage-armour.md) (Action + Level 1 Spell Slot)
 
-Surround an unarmoured creature in a protective magical force. Its [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases to 13 + its [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart).
+Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
 This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
 
 - Melee: 1.5 m (5 ft)
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
@@ -581,23 +581,23 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 ### Loot
 
 - [Letter from Lorroakan (Rolan)](https://bg3.wiki/wiki/Letter_from_Lorroakan_(Rolan))
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
-- [Books](https://bg3.wiki/wiki/Books) loot table
-- [Scrolls](https://bg3.wiki/wiki/Scrolls) loot Table
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
+- [Books](../lore/books.md) loot table
+- [Scrolls](../items/consumables/scrolls.md) loot Table
 
 ## Related literature
 
 - [Letter from Lorroakan (Rolan)](https://bg3.wiki/wiki/Letter_from_Lorroakan_(Rolan))
-- [Rolan's Journal](https://bg3.wiki/wiki/Rolan%27s_Journal)
+- [Rolan's Journal](https://bg3.wiki/wiki/Rolan's_Journal)
 
 ## Related quests
 
 - [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 - [Find Rolan in the Shadows](https://bg3.wiki/wiki/Find_Rolan_in_the_Shadows)
 - [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
 - [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
 - [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
 
@@ -675,7 +675,7 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## Speak with Dead
 
-Rolan's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Rolan's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [5]
 

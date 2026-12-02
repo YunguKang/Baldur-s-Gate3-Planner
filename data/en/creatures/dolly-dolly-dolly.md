@@ -43,11 +43,11 @@ Female
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Pixie](https://bg3.wiki/wiki/Pixie)
+[Pixie](pixie.md)
 
 - Balanced
 
@@ -107,7 +107,7 @@ Female
 
 `Commoner_Child`
 
-**Dolly Dolly Dolly** or **Dolly Thrice** is a [pixie](https://bg3.wiki/wiki/Pixie) trapped in the [Moonlantern](https://bg3.wiki/wiki/Moonlantern) carried by [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), a drider travelling the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Dolly Dolly Dolly** or **Dolly Thrice** is a [pixie](pixie.md) trapped in the [Moonlantern](../equipment/weapons/moonlantern.md) carried by [Kar'niss](https://bg3.wiki/wiki/Kar'niss), a drider travelling the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Oh please, oh golly, me-oh-my, you must release me or I'll die! „
 
@@ -117,9 +117,9 @@ Female
 
 ### Act Two
 
-After travelling to the Shadow-Cursed Lands, the party can meet [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), who traverses the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) with the assistance of a Moonlantern. If Kar'niss is defeated, the party can collect and investigate the Moonlantern.
+After travelling to the Shadow-Cursed Lands, the party can meet [Kar'niss](https://bg3.wiki/wiki/Kar'niss), who traverses the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) with the assistance of a Moonlantern. If Kar'niss is defeated, the party can collect and investigate the Moonlantern.
 
-[Inspecting the Moonlantern](https://bg3.wiki/wiki/Inspect_Moonlantern) reveals the presence of Dolly and grants the inspiration [Trust and a Little Pixie Dust](https://bg3.wiki/wiki/Guild_Artisan#Trust_and_a_Little_Pixie_Dust) inspiration to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.[1] Dolly pleads with the inspecting party member to free her, and they can either release her gently, release her by smashing the lantern, torture her, or ignore her:[2]
+[Inspecting the Moonlantern](https://bg3.wiki/wiki/Inspect_Moonlantern) reveals the presence of Dolly and grants the inspiration [Trust and a Little Pixie Dust](../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background.[1] Dolly pleads with the inspecting party member to free her, and they can either release her gently, release her by smashing the lantern, torture her, or ignore her:[2]
 
 [3]
 
@@ -150,7 +150,7 @@ Releasing her by either means destroys the lantern, and Dolly asks the party wha
 - [OATHBREAKER] Everyone deserves their freedom - you owe me nothing.
 - [OATH OF THE CROWN] Prisons are for criminals; you were innocent. You owe me nothing.
 
-If the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) is chosen as [Origin](https://bg3.wiki/wiki/Origin), then they want to kill the pixie by crushing her between their fingers. Doing this yields no benefits, other than the inspiration [Fly-Swatter](https://bg3.wiki/wiki/Haunted_One#Fly-Swatter) and an Oathbreaking Action for [Paladins](https://bg3.wiki/wiki/Paladin), forcing the party to find another Moonlantern if they want to traverse the stronger areas of the Shadow Curse.
+If the [Dark Urge](the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), then they want to kill the pixie by crushing her between their fingers. Doing this yields no benefits, other than the inspiration [Fly-Swatter](../backgrounds/haunted-one.md) and an Oathbreaking Action for [Paladins](../classes/paladin.md), forcing the party to find another Moonlantern if they want to traverse the stronger areas of the Shadow Curse.
 
 Otherwise, regardless of the option chosen, Dolly rewards the party with the [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell). This bell grants the entire party the condition [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing), which gives full immunity from the Shadow Curse without the need to use a Moonlantern.[4] Releasing her by smashing the lantern causes her to curse the interacting party member with [A Clown in Town](https://bg3.wiki/wiki/A_Clown_in_Town), which gives them a clown's facepaint.
 
@@ -171,10 +171,10 @@ When used, Dolly appears and asks the party a riddle in prose. Depending on the 
 -
   - **Dolly Dolly Dolly**: You look like you want to say the magic words. Like they're right on the tip of your lips...
   - Dolly Dolly Dolly, Dolly; won't you save me from my folly? (Grants [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing))
-  - I'm afraid I don't know the magic words. Mind sharing them? (Inflicts [Toad Mode](https://bg3.wiki/wiki/Toad_Mode))
+  - I'm afraid I don't know the magic words. Mind sharing them? (Inflicts [Toad Mode](../conditions/toad-mode.md))
   - Oh, my lovely Dolly thrice who is so very sweet and nice - won't you assist your humble friend so I won't meet my cursèd end? (Grants [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing))
-  - We're living in a magical theatre show puppeteered by a madman. (Inflicts [Big Pig](https://bg3.wiki/wiki/Big_Pig))
-  - Snurl. (Inflicts [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle))
+  - We're living in a magical theatre show puppeteered by a madman. (Inflicts [Big Pig](../conditions/big-pig.md))
+  - Snurl. (Inflicts [Cattle Prattle](../conditions/cattle-prattle.md))
 
 ## Quotes
 
@@ -197,6 +197,6 @@ When used, Dolly appears and asks the party a riddle in prose. Depending on the 
 1. ↑ If the Moonlantern is not automatically inspected after picking it up, equipping it allows the party member to use the action [Inspect Moonlantern](https://bg3.wiki/wiki/Inspect_Moonlantern) to talk to Dolly. If the action is not in the quick action bar, it can be found in the Spellbook menu under "Common". The inspiration is granted only during the very first activation of this action.
 2. ↑ Dolly is one of the few characters who are able to break the "fourth wall" and acknowledge that she is part of a video game. When using the [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell), the talking party member has the option to tell her that the *"magic words"* are *"We're living in a magical theatre show puppeteered by a madman"*. Dolly then replies that they are not supposed to know that, and polymorphs them into a pig for two turns as punishment.
 3. ↑ 3.0 3.1 Dialogue file: [Act2/Shadowland/SCL_Pixie_InsideLantern](https://dialog.moxifer.com/dialog/Act2/Shadowland/SCL_Pixie_InsideLantern.html)
-4. ↑ Dolly's Pixie Blessing is removed if the party move between Act areas – for example if they travel back to the [Wilderness](https://bg3.wiki/wiki/Wilderness) ([Act One](https://bg3.wiki/wiki/Act_One)) from the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) ([Act Two](https://bg3.wiki/wiki/Act_Two)). Because of this, if the blessing is applied during Act Three, there is no way to remove it, because the party cannot leave Act Three.[*verify*]
-5. ↑ In this case, the Dark Urge characters earn their [Fly-Swatter](https://bg3.wiki/wiki/Haunted_One#Fly-Swatter) inspiration as soon as Kar'niss climbs up the Moonrise Towers' wall.
+4. ↑ Dolly's Pixie Blessing is removed if the party move between Act areas – for example if they travel back to the [Wilderness](https://bg3.wiki/wiki/Wilderness) ([Act One](../quests/acts/act-one.md)) from the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) ([Act Two](../quests/acts/act-two.md)). Because of this, if the blessing is applied during Act Three, there is no way to remove it, because the party cannot leave Act Three.[*verify*]
+5. ↑ In this case, the Dark Urge characters earn their [Fly-Swatter](../backgrounds/haunted-one.md) inspiration as soon as Kar'niss climbs up the Moonrise Towers' wall.
 6. ↑ Dialogue file: [Act2/Shadowland/SCL_PixieBell](https://dialog.moxifer.com/dialog/Act2/Shadowland/SCL_PixieBell.html)

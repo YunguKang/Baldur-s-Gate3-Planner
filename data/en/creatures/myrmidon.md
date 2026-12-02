@@ -15,27 +15,27 @@ wiki_categories:
 
 # Myrmidon
 
-**Myrmidons** are a type of [elemental](https://bg3.wiki/wiki/Elemental) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)* that are available to be transformed into via [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) and [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Myrmidons** are a type of [elemental](../races/elemental.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* that are available to be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md) and [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## About myrmidons
 
-Myrmidons are elementals bound in armour. They have immunity to poison, and resistance to slashing, piercing and bludgeoning damage. Myrmidons are [Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed), and as such cannot be disarmed. Air, fire and water myrmidons are also [Ethereal](https://bg3.wiki/wiki/Ethereal) so they cannot be [shoved](https://bg3.wiki/wiki/Shove), [thrown](https://bg3.wiki/wiki/Throw) or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon).
+Myrmidons are elementals bound in armour. They have immunity to poison, and resistance to slashing, piercing and bludgeoning damage. Myrmidons are [Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed), and as such cannot be disarmed. Air, fire and water myrmidons are also [Ethereal](https://bg3.wiki/wiki/Ethereal) so they cannot be [shoved](../features/actions/shove.md), [thrown](../features/actions/throw.md) or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md).
 
-Myrmidons can be transformed into by druids, or summoned by wizards, bards and druids. They can be found in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway), and during combat with [Lorroakan](https://bg3.wiki/wiki/Lorroakan) or [Ansur](https://bg3.wiki/wiki/Ansur).
+Myrmidons can be transformed into by druids, or summoned by wizards, bards and druids. They can be found in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway), and during combat with [Lorroakan](lorroakan.md) or [Ansur](ansur.md).
 
 ## Myrmidon enemy variants
 
-- [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon)
-- [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon)
-- [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon)
-- [Water Myrmidon](https://bg3.wiki/wiki/Water_Myrmidon)
+- [Air Myrmidon](air-myrmidon.md)
+- [Earth Myrmidon](earth-myrmidon.md)
+- [Fire Myrmidon](fire-myrmidon.md)
+- [Water Myrmidon](water-myrmidon.md)
 
 ### Combat Wild Shape action pages
 
-- [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon)
-- [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon)
-- [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon)
-- [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon)
+- [Wild Shape: Air Myrmidon](../features/actions/wild-shape-air-myrmidon.md)
+- [Wild Shape: Earth Myrmidon](../features/actions/wild-shape-earth-myrmidon.md)
+- [Wild Shape: Fire Myrmidon](../features/actions/wild-shape-fire-myrmidon.md)
+- [Wild Shape: Water Myrmidon](../features/actions/wild-shape-water-myrmidon.md)
 
 ### Conjure Elemental action pages
 

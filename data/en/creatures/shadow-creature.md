@@ -43,15 +43,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Shadow](https://bg3.wiki/wiki/Shadow)
+[Shadow](../races/shadow.md)
 
 - Balanced
 - Explorer
@@ -101,11 +101,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -151,11 +151,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -201,11 +201,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -229,13 +229,13 @@ wiki_categories:
 
 `None`
 
-A **Shadow** is an [undead](https://bg3.wiki/wiki/Undead) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+A **Shadow** is an [undead](../races/undead.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
 ### Act Two
 
-The generic Shadow creature can be commonly encountered in [Act Two](https://bg3.wiki/wiki/Act_Two). Due to their [Shadowblend](https://bg3.wiki/wiki/Shadowblend) passive feature, they cannot be seen unless illuminated by a light source.
+The generic Shadow creature can be commonly encountered in [Act Two](../quests/acts/act-two.md). Due to their [Shadowblend](https://bg3.wiki/wiki/Shadowblend) passive feature, they cannot be seen unless illuminated by a light source.
 
 ## Combat
 
@@ -256,11 +256,11 @@ Lash out with cursed claws.
 
 [Strength Drain](https://bg3.wiki/wiki/Strength_Drain) (Action)
 
-Claw a foe's heart and possibly leech its [Strength](https://bg3.wiki/wiki/Strength) by 3. The target dies if its Strength is reduced to 0.
+Claw a foe's heart and possibly leech its [Strength](../core-rules/abilities/strength.md) by 3. The target dies if its Strength is reduced to 0.
 
-If the target is in bright light or daylight, it makes its [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) with [Advantage](https://bg3.wiki/wiki/Advantage).
+If the target is in bright light or daylight, it makes its [Saving Throw](../core-rules/saving-throws.md) with [Advantage](../core-rules/advantage.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 
 ### Loot

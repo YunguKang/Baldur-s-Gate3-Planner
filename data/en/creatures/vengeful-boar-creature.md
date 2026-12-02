@@ -29,11 +29,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
@@ -83,14 +83,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
-- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](https://bg3.wiki/wiki/Fire) damage unless it is made [wet](https://bg3.wiki/wiki/Wet_(condition)).
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,14 +132,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
-- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](https://bg3.wiki/wiki/Fire) damage unless it is made [wet](https://bg3.wiki/wiki/Wet_(condition)).
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -181,14 +181,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
-- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](https://bg3.wiki/wiki/Fire) damage unless it is made [wet](https://bg3.wiki/wiki/Wet_(condition)).
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -212,11 +212,11 @@ wiki_categories:
 
 `None`
 
-**Vengeful Boars** are [fiends](https://bg3.wiki/wiki/Fiend) encountered in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). They are similar to, but technically distinct from, [hellsboars](https://bg3.wiki/wiki/Hellsboar).[1]
+**Vengeful Boars** are [fiends](../races/fiend.md) encountered in the [House of Hope](../locations/house-of-hope.md). They are similar to, but technically distinct from, [hellsboars](../races/hellsboar.md).[1]
 
 ## Involvement
 
-Vengeful Boars can be encountered after raising the alarm in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). The [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) in the House of Hope can turn into Vengeful Boars upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Merregons](https://bg3.wiki/wiki/Vengeful_Merregon) or [Vengeful Imps](https://bg3.wiki/wiki/Vengeful_Imp_(creature)) instead.
+Vengeful Boars can be encountered after raising the alarm in the [House of Hope](../locations/house-of-hope.md). The [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) in the House of Hope can turn into Vengeful Boars upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Merregons](vengeful-merregon.md) or [Vengeful Imps](vengeful-imp-creature.md) instead.
 
 ## Combat
 
@@ -236,4 +236,4 @@ Gore a target.
 
 ## Notes
 
-1. ↑ In terms of game mechanics, [vengeful boar](https://bg3.wiki/wiki/Vengeful_boar) is defined as its own race, directly inheriting from the [fiend](https://bg3.wiki/wiki/Fiend) type.
+1. ↑ In terms of game mechanics, [vengeful boar](https://bg3.wiki/wiki/Vengeful_boar) is defined as its own race, directly inheriting from the [fiend](../races/fiend.md) type.

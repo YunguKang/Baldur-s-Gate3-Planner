@@ -35,15 +35,15 @@ Gilded Imp
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Imp](https://bg3.wiki/wiki/Imp)
+[Imp](../races/imp.md)
 
 - Balanced
 
@@ -91,10 +91,10 @@ Gilded Imp
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,7 +228,7 @@ Gilded Imp
 
 `None`
 
-**Gilded Imps** are a rare variant of [Imps](https://bg3.wiki/wiki/Imp) with golden skin.
+**Gilded Imps** are a rare variant of [Imps](../races/imp.md) with golden skin.
 
 ## About Gilded Imps
 
@@ -238,13 +238,13 @@ Unlike normal Imps, this variant has a body with the appearance of gold and is s
 
 ### Act Three
 
-Gilded Imps are summoned by [Helsik](https://bg3.wiki/wiki/Helsik) in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
+Gilded Imps are summoned by [Helsik](helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
 
 ## Attacks and actions
 
 [Petrifying Sting](https://bg3.wiki/wiki/Petrifying_Sting) (Action)
 
-Mercilessly sting a foe and possibly inflict [Mammon's Hold](https://bg3.wiki/wiki/Mammon%27s_Hold), turning them temporarily to gold.
+Mercilessly sting a foe and possibly inflict [Mammon's Hold](https://bg3.wiki/wiki/Mammon's_Hold), turning them temporarily to gold.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

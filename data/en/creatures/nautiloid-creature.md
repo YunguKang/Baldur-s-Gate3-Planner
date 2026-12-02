@@ -30,7 +30,7 @@ wiki_categories:
 
 # Nautiloid (Creature)
 
-> For the location see: [Nautiloid](https://bg3.wiki/wiki/Nautiloid)
+> For the location see: [Nautiloid](../locations/nautiloid.md)
 
 ## Stats
 
@@ -170,7 +170,7 @@ Gargantuan
 
 `END_NautiloidHelper`
 
-The **Nautiloid** is a ship used by [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) to travel between worlds and through the Astral Plane. They can be encountered at several points during the events of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3); ridden on during the [Prologue](https://bg3.wiki/wiki/Prologue), sighted at the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), and as a combatant during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+The **Nautiloid** is a ship used by [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) to travel between worlds and through the Astral Plane. They can be encountered at several points during the events of [Baldur's Gate 3](../meta/baldurs-gate-3.md); ridden on during the [Prologue](../quests/escape-the-nautiloid.md), sighted at the [Mind Flayer Colony](../locations/mind-flayer-colony.md), and as a combatant during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 ## Attacks and actions
 
@@ -184,8 +184,8 @@ The nautiloid affixes itself aim to several targets for bombardment.
 
 A devastating airstrike from the illithid nautiloid in a 5m radius.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 
 [Mind Flayer Reinforcements](https://bg3.wiki/wiki/Mind_Flayer_Reinforcements)
 
-A pod containing a mind flayer plummets from the nautiloid. It creates a blast in a 2m radius, spawning one [mind flayer](https://bg3.wiki/wiki/Mind_flayers) and two [intellect devourers](https://bg3.wiki/wiki/Intellect_Devourer).
+A pod containing a mind flayer plummets from the nautiloid. It creates a blast in a 2m radius, spawning one [mind flayer](https://bg3.wiki/wiki/Mind_flayers) and two [intellect devourers](intellect-devourer.md).

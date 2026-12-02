@@ -36,29 +36,29 @@ Female
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 ### Background
 
-[Urchin](https://bg3.wiki/wiki/Urchin)
+[Urchin](../backgrounds/urchin.md)
 
 - Balanced
 
@@ -102,9 +102,9 @@ Female
 
 ## Features
 
-- [**Civil Militia**](https://bg3.wiki/wiki/Civil_Militia)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [spears](https://bg3.wiki/wiki/Spears), [pikes](https://bg3.wiki/wiki/Pikes), [halberds](https://bg3.wiki/wiki/Halberds), [glaives](https://bg3.wiki/wiki/Glaives), [light armour](https://bg3.wiki/wiki/Light_armour), and [shields](https://bg3.wiki/wiki/Shields).
-- [**Human Versatility**](https://bg3.wiki/wiki/Human_Versatility)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with an additional [skill](https://bg3.wiki/wiki/Skill), and [carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) increased by a quarter.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Civil Militia**](../features/passive/civil-militia.md)Has [proficiency](../core-rules/proficiency.md) with [spears](../equipment/other/spears.md), [pikes](../equipment/other/pikes.md), [halberds](../equipment/other/halberds.md), [glaives](../equipment/other/glaives.md), [light armour](../equipment/armour/armour.md), and [shields](../equipment/other/shields-equipment.md).
+- [**Human Versatility**](../features/passive/human-versatility.md)Has [proficiency](../core-rules/proficiency.md) with an additional [skill](../core-rules/abilities.md), and [carrying capacity](../core-rules/carrying-capacity.md) increased by a quarter.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -134,7 +134,7 @@ Female
 
 `HeroHumanFemale`
 
-**Maddala Deadeye** is a [Human](https://bg3.wiki/wiki/Human) [Rogue](https://bg3.wiki/wiki/Rogue). As a [hireling](https://bg3.wiki/wiki/Hirelings), she can be recruited at camp and respecced at any time.
+**Maddala Deadeye** is a [Human](../races/human.md) [Rogue](../classes/rogue.md). As a [hireling](../core-rules/hirelings.md), she can be recruited at camp and respecced at any time.
 
 ## Backstory
 
@@ -146,4 +146,4 @@ Maddala's blindness was cured by another True Soul passing through her village -
 
 ## Notes and references
 
-1. ↑ Although refered to as "They", the backstory given in-game says "her village" not "their village". "They", used in-game, is likely plural, referring to both Maddala and the other [True Soul](https://bg3.wiki/wiki/True_Soul).
+1. ↑ Although refered to as "They", the backstory given in-game says "her village" not "their village". "They", used in-game, is likely plural, referring to both Maddala and the other [True Soul](../unsorted/absolute.md).

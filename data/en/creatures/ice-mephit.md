@@ -41,7 +41,7 @@ Elemental
 
 ### Race
 
-[Mephit](https://bg3.wiki/wiki/Mephit)
+[Mephit](../races/mephit.md)
 
 - Balanced
 - Explorer
@@ -90,9 +90,9 @@ Elemental
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Cold**](https://bg3.wiki/wiki/Death_Burst:_Cold)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Cold**](https://bg3.wiki/wiki/Death_Burst:_Cold)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -138,11 +138,11 @@ Elemental
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Cold**](https://bg3.wiki/wiki/Death_Burst:_Cold)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Cold**](https://bg3.wiki/wiki/Death_Burst:_Cold)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Ice Mephits** are a type of [Elemental](https://bg3.wiki/wiki/Elemental) creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Ice Mephits** are a type of [Elemental](../races/elemental.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
@@ -164,13 +164,13 @@ Lash out with ice-cold claws.
 
 Exhale a cone of ice to damage foes.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
 [Chromatic Orb: Cold](https://bg3.wiki/wiki/Chromatic_Orb:_Cold) (Action)
 
-Hurl a sphere of energy that deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage and creates an [Ice](https://bg3.wiki/wiki/Ice) surface.
+Hurl a sphere of energy that deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage and creates an [Ice](../core-rules/surfaces/ice.md) surface.
 
 - Range: 18 m (60 ft)
 
@@ -178,11 +178,11 @@ Hurl a sphere of energy that deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage
 
 Explode in a burst of ice that damages all nearby creatures.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 

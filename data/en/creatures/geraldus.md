@@ -44,15 +44,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Male
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,11 +118,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,11 +176,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,11 +234,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Male
 
 `BG_Agent`
 
-**Geraldus** is a new recruit for the [Harpers](https://bg3.wiki/wiki/Harpers), who has been looking into the recent Bhaalist activity in the city on [Jaheira's](https://bg3.wiki/wiki/Jaheira) orders. He is in [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing).
+**Geraldus** is a new recruit for the [Harpers](https://bg3.wiki/wiki/Harpers), who has been looking into the recent Bhaalist activity in the city on [Jaheira's](jaheira.md) orders. He is in [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md).
 
 > “ I... I was hoping to greet the High Harper beneath Selûne's Tears. „
 
@@ -272,7 +272,7 @@ Male
 
 ### Bhaalist Resurgence
 
-After rumors of [Bhaalist activity](https://bg3.wiki/wiki/Bhaal) surfaced in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), [Jaheira](https://bg3.wiki/wiki/Jaheira) ordered her Harpers to look into the machinations of the Cult of Bhaal, letting them uncover as much information as possible while she led another force of Harpers into the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) to defeat [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). However, as Jaheira ordered the Harpers to concentrate their efforts in finding the [Rashemaar](https://bg3.wiki/wiki/Minsc), Geraldus' Harper cell was killed or captured by Bhaalist [doppelgangers](https://bg3.wiki/wiki/Doppelganger), only to be brought to [Orin](https://bg3.wiki/wiki/Orin).
+After rumors of [Bhaalist activity](bhaal.md) surfaced in [Baldur's Gate](../locations/baldurs-gate.md), [Jaheira](jaheira.md) ordered her Harpers to look into the machinations of the Cult of Bhaal, letting them uncover as much information as possible while she led another force of Harpers into the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) to defeat [Ketheric Thorm](ketheric-thorm.md). However, as Jaheira ordered the Harpers to concentrate their efforts in finding the [Rashemaar](minsc.md), Geraldus' Harper cell was killed or captured by Bhaalist [doppelgangers](../races/doppelganger.md), only to be brought to [Orin](orin.md).
 
 Geraldus was the only Harper left alive by the doppelgangers, to be used as live bait for Jaheira and the party to contact.
 
@@ -280,13 +280,13 @@ Geraldus was the only Harper left alive by the doppelgangers, to be used as live
 
 ### Act Three
 
-While in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) with Jaheira and following [The High Harper](https://bg3.wiki/wiki/The_High_Harper), she points out Danthelon's Dancing Axe, a store run by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon), and front for a Harper safe house. After Jaheira speaks with Entharl, he gives the party the key to a secret room beneath the store, where Geraldus and a group of impersonated [Harpers](https://bg3.wiki/wiki/Harpers) are waiting to give Jaheira new information from their scouting.
+While in [Wyrm's Crossing](../locations/wyrms-crossing.md) with Jaheira and following [The High Harper](../quests/the-high-harper.md), she points out Danthelon's Dancing Axe, a store run by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon), and front for a Harper safe house. After Jaheira speaks with Entharl, he gives the party the key to a secret room beneath the store, where Geraldus and a group of impersonated [Harpers](https://bg3.wiki/wiki/Harpers) are waiting to give Jaheira new information from their scouting.
 
-Once below, Geraldus greets the party, saying *"May [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) Tears shine on this meeting."* Jaheira immediately recognises the old Harper code, and tries to communicate to the player character that the Harpers present are traitors. Attacking the Harpers reveals all but Geraldus to be Bhaalist doppelgangers, their originals murdered, and Geraldus left alive as bait.
+Once below, Geraldus greets the party, saying *"May [Selûne's](selune.md) Tears shine on this meeting."* Jaheira immediately recognises the old Harper code, and tries to communicate to the player character that the Harpers present are traitors. Attacking the Harpers reveals all but Geraldus to be Bhaalist doppelgangers, their originals murdered, and Geraldus left alive as bait.
 
-If Geraldus dies during the fight, his corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), and informs the party about the doppelganger treachery from the cult of Bhaal, Orin and [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) war with each other, and that he was here to give Jaheira information on the Rashemaar.
+If Geraldus dies during the fight, his corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md), and informs the party about the doppelganger treachery from the cult of Bhaal, Orin and [Gortash's](enver-gortash.md) war with each other, and that he was here to give Jaheira information on the Rashemaar.
 
-If Geraldus survives the fight, and Jaheira is present, he explains the Harpers were searching for cultists of [Bhaal](https://bg3.wiki/wiki/Bhaal) in the city, and all was quiet until they began asking after the [Rashemaar](https://bg3.wiki/wiki/Minsc) on Jaheira's latest orders. The cult struck during the night, capturing the others and bringing them back to [Orin](https://bg3.wiki/wiki/Orin).
+If Geraldus survives the fight, and Jaheira is present, he explains the Harpers were searching for cultists of [Bhaal](bhaal.md) in the city, and all was quiet until they began asking after the [Rashemaar](minsc.md) on Jaheira's latest orders. The cult struck during the night, capturing the others and bringing them back to [Orin](orin.md).
 
 Jaheira then chastises Geraldus on bringing danger to Entharl's shop, and suggests that maybe he is not cut out for the job.
 
@@ -300,21 +300,21 @@ If Jaheira is not present, Geraldus gives them his report, assuming they were se
 
 ### Attacks and actions
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter's_Mark) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -322,8 +322,8 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)[1]
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)[1]
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Speak with Dead
 
@@ -381,7 +381,7 @@ The dialogue options change slightly but are otherwise the same:
 
 ## Related quests
 
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Related literature
 
@@ -389,5 +389,5 @@ The dialogue options change slightly but are otherwise the same:
 
 ## Notes and references
 
-1. ↑ Geraldus visually wears a set of armour identical to the [Scale Mail +1](https://bg3.wiki/wiki/Scale_Mail_%2B1) armour set, but with the shoulder pads from the [Scale Mail +2](https://bg3.wiki/wiki/Scale_Mail_%2B2) set. However he does not have any armour equipped.
+1. ↑ Geraldus visually wears a set of armour identical to the [Scale Mail +1](../equipment/armour/scale-mail-plus-1.md) armour set, but with the shoulder pads from the [Scale Mail +2](../equipment/armour/scale-mail-plus-2.md) set. However he does not have any armour equipped.
 2. ↑ 2.0 2.1 Dialogue file: [Act3/Wyrm/WYR_Axe_RealHarper_Dead.](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_Axe_RealHarper_Dead..html)

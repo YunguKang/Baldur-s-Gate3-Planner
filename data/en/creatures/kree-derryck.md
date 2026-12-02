@@ -42,37 +42,37 @@ Female
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 ### Subclass
 
-[The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One)
+[The Great Old One](../classes/subclasses/the-great-old-one.md)
 
 ### Background
 
-[Charlatan](https://bg3.wiki/wiki/Charlatan)
+[Charlatan](../backgrounds/charlatan.md)
 
 - Balanced
 
@@ -116,12 +116,12 @@ Female
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Combat Training**](https://bg3.wiki/wiki/Dwarven_Combat_Training)You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Battleaxes](https://bg3.wiki/wiki/Battleaxes), [Handaxes](https://bg3.wiki/wiki/Handaxes), [Light Hammers](https://bg3.wiki/wiki/Light_Hammers), and [Warhammers](https://bg3.wiki/wiki/Warhammers).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Mortal Reminder**](https://bg3.wiki/wiki/Mortal_Reminder)When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) against a creature,*[[See: Bugs](https://bg3.wiki/wiki/Mortal_Reminder#Bugs)]* that creature and any nearby enemies must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Frightened](https://bg3.wiki/wiki/Frightened) until the end of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Combat Training**](https://bg3.wiki/wiki/Dwarven_Combat_Training)You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Mortal Reminder**](../features/passive/mortal-reminder.md)When you land a [Critical Hit](../core-rules/critical-hit.md) against a creature,*[[See: Bugs](../features/passive/mortal-reminder.md)]* that creature and any nearby enemies must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or become [Frightened](../conditions/frightened.md) until the end of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -151,7 +151,7 @@ Female
 
 `HeroDwarfFemale`
 
-**Kree Derryck** is a [Duergar](https://bg3.wiki/wiki/Duergar) [Warlock](https://bg3.wiki/wiki/Warlock) who is pact-bound to [The Great Old One](https://bg3.wiki/wiki/The_Great_Old_One). As a [hireling](https://bg3.wiki/wiki/Hirelings), she can be recruited at camp and respecced at any time.
+**Kree Derryck** is a [Duergar](../races/dwarf.md) [Warlock](../classes/warlock.md) who is pact-bound to [The Great Old One](../classes/subclasses/the-great-old-one.md). As a [hireling](../core-rules/hirelings.md), she can be recruited at camp and respecced at any time.
 
 ## Backstory
 

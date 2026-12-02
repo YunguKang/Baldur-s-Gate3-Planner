@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 - Balanced
 - Explorer
@@ -93,8 +93,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,8 +144,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,8 +195,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -284,17 +284,17 @@ wiki_categories:
 
 `Mimic`
 
-**Mimics** are a type of [Monstrosity](https://bg3.wiki/wiki/Monstrosity) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They often resemble ordinary chests and devour unaware prey that attempt to open them.
+**Mimics** are a type of [Monstrosity](monstrosity.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They often resemble ordinary chests and devour unaware prey that attempt to open them.
 
 > “ There is no gold in here! „
 
-— [Minsc](https://bg3.wiki/wiki/Minsc), expressing his displeasure after exiting a Mimic
+— [Minsc](minsc.md), expressing his displeasure after exiting a Mimic
 
 ## About mimics
 
 Mimics can transform to take on the appearance of ordinary objects, often resembling that of treasure chests. They lie in wait and grow long tentacles and sharp teeth, only revealing them just before feasting on unaware prey that get too close.
 
-A total of five Mimics can be encountered in-game, three of them are at [Grymforge](https://bg3.wiki/wiki/Grymforge) guarding a Harper Stash and one is at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in what is presumably Isobel's old room. A fifth one is killed by [Minsc](https://bg3.wiki/wiki/Minsc) during a cut-scene in the [Counting House](https://bg3.wiki/wiki/Counting_House).
+A total of five Mimics can be encountered in-game, three of them are at [Grymforge](../locations/grymforge.md) guarding a Harper Stash and one is at [Moonrise Towers](../locations/moonrise-towers.md) in what is presumably Isobel's old room. A fifth one is killed by [Minsc](minsc.md) during a cut-scene in the [Counting House](../locations/the-counting-house.md).
 
 ## Combat
 
@@ -304,31 +304,31 @@ A total of five Mimics can be encountered in-game, three of them are at [Grymfor
 
 Bite a target and possibly swallow its weapon.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 [Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash) (Action)
 
-Lash out with a tongue-like appendage to reduce the target's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2 and pull it 6 m (20 ft) closer.
+Lash out with a tongue-like appendage to reduce the target's [Armour Class](../core-rules/armour-class.md) by 2 and pull it 6 m (20 ft) closer.
 
 - Range: 12 m (40 ft)
 - Pulls: 6 m (20 ft)
 
 ### Tactics
 
-Mimics are ambushers, using their ability to disguise to take their enemies by surprise. Upon approaching a Mimic while disguised, a DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) is made. If failed, that character is [Surprised](https://bg3.wiki/wiki/Surprised) as the fight begins.
+Mimics are ambushers, using their ability to disguise to take their enemies by surprise. Upon approaching a Mimic while disguised, a DC 20 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is made. If failed, that character is [Surprised](../conditions/surprised.md) as the fight begins.
 
-It is advisable to fight Mimics with ranged attacks, as they have only half the movement speed of most enemies, and most of their attacks are made at close range, where their [Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash) attacks can pull a party member down a chasm or off a cliff face (e.g., while fighting them in [Grymforge](https://bg3.wiki/wiki/Grymforge)). It is also wise to keep extra weapons on hand in case a character is eaten by their [Bite](https://bg3.wiki/wiki/Bite_(Mimic)) attack. Weapons eaten by mimics can be retrieved upon looting their bodies after killing them.
+It is advisable to fight Mimics with ranged attacks, as they have only half the movement speed of most enemies, and most of their attacks are made at close range, where their [Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash) attacks can pull a party member down a chasm or off a cliff face (e.g., while fighting them in [Grymforge](../locations/grymforge.md)). It is also wise to keep extra weapons on hand in case a character is eaten by their [Bite](https://bg3.wiki/wiki/Bite_(Mimic)) attack. Weapons eaten by mimics can be retrieved upon looting their bodies after killing them.
 
-Because of their low [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Charisma](https://bg3.wiki/wiki/Charisma), Mimics are vulnerable to the many spells involving such [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Because of their low [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md) and [Charisma](../core-rules/abilities/charisma.md), Mimics are vulnerable to the many spells involving such [Saving Throws](../core-rules/saving-throws.md).
 
 ### Loot
 
 - Gold
 - Random mix of common weapons, rings and gems
-- [Handaxe +1](https://bg3.wiki/wiki/Handaxe_%2B1) (Grymforge Mimic)
-- [Spineshudder Amulet](https://bg3.wiki/wiki/Spineshudder_Amulet) (Moonrise Towers Mimic)
-- [Wondrous Gloves](https://bg3.wiki/wiki/Wondrous_Gloves) (Grymforge Mimic)
+- [Handaxe +1](../equipment/weapons/handaxe-plus-1.md) (Grymforge Mimic)
+- [Spineshudder Amulet](../equipment/amulets/spineshudder-amulet.md) (Moonrise Towers Mimic)
+- [Wondrous Gloves](../equipment/handwear/wondrous-gloves.md) (Grymforge Mimic)
 
 ## Notes
 

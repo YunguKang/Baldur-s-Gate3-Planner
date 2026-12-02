@@ -34,29 +34,29 @@ Assistant Sniffer
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+[Sorcerer](../classes/sorcerer.md)
 
 ### Subclass
 
-[Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+[Draconic Bloodline](../classes/subclasses/draconic-bloodline.md)
 
 - Balanced
 - Explorer
@@ -114,14 +114,14 @@ Assistant Sniffer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Draconic Ancestry: Green (Poison)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Green_(Poison))At Level 6: [Poison](https://bg3.wiki/wiki/Poison) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Elemental Affinity: Damage**](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage.
-- [**Elemental Affinity: Resistance**](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance)When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to that damage type.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Draconic Ancestry: Green (Poison)**](../features/passive/draconic-ancestry-green-poison.md)At Level 6: [Poison](../core-rules/damage-types/poison.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
+- [**Elemental Affinity: Resistance**](../features/passive/elemental-affinity-resistance.md)When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](../core-rules/sorcery-point.md) to gain [Resistance](../core-rules/damage.md) to that damage type.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -175,14 +175,14 @@ Assistant Sniffer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Draconic Ancestry: Green (Poison)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Green_(Poison))At Level 6: [Poison](https://bg3.wiki/wiki/Poison) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Elemental Affinity: Damage**](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage.
-- [**Elemental Affinity: Resistance**](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance)When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to that damage type.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Draconic Ancestry: Green (Poison)**](../features/passive/draconic-ancestry-green-poison.md)At Level 6: [Poison](../core-rules/damage-types/poison.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
+- [**Elemental Affinity: Resistance**](../features/passive/elemental-affinity-resistance.md)When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](../core-rules/sorcery-point.md) to gain [Resistance](../core-rules/damage.md) to that damage type.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -236,14 +236,14 @@ Assistant Sniffer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Draconic Ancestry: Green (Poison)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Green_(Poison))At Level 6: [Poison](https://bg3.wiki/wiki/Poison) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Elemental Affinity: Damage**](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage.
-- [**Elemental Affinity: Resistance**](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance)When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point) to gain [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to that damage type.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Draconic Ancestry: Green (Poison)**](../features/passive/draconic-ancestry-green-poison.md)At Level 6: [Poison](../core-rules/damage-types/poison.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
+- [**Elemental Affinity: Resistance**](../features/passive/elemental-affinity-resistance.md)When you cast a spell that deals damage matching your draconic ancestry, you can spend a [Sorcery Point](../core-rules/sorcery-point.md) to gain [Resistance](../core-rules/damage.md) to that damage type.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -267,7 +267,7 @@ Assistant Sniffer
 
 `WYR_Circus_GenericPerformer`
 
-**Klaus** is a [wood elf](https://bg3.wiki/wiki/Wood_elf) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days). Along with [Benji](https://bg3.wiki/wiki/Benji), he is tasked with sniffing people out. If Benji smells blood, they do not allow entrance to the circus.
+**Klaus** is a [wood elf](../races/elf.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md). Along with [Benji](https://bg3.wiki/wiki/Benji), he is tasked with sniffing people out. If Benji smells blood, they do not allow entrance to the circus.
 
 > “ Welcome to the Circus of the Last Days - have fun, and be sure to catch the star of the show, Dribbles the Clown! „
 
@@ -302,46 +302,46 @@ One of the following dialogue options grants access to the circus.[1]
 
 Gaining access to the circus grounds may earn either or both of the following inspirations:
 
-- [The Right Oil for Any Situation](https://bg3.wiki/wiki/Noble#The_Right_Oil_for_Any_Situation) ([Noble](https://bg3.wiki/wiki/Noble) background) - gaining access by any means
-- [Seams of Lavender and Thyme](https://bg3.wiki/wiki/Charlatan#Seams_of_Lavender_and_Thyme) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) - gaining access via [Deception](https://bg3.wiki/wiki/Deception) options only
+- [The Right Oil for Any Situation](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - gaining access by any means
+- [Seams of Lavender and Thyme](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - gaining access via [Deception](../core-rules/skills/deception.md) options only
 
-If the party previously entered the circus' grounds through any alternative route (e.g., from the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) backyard), Klaus behaves as if they have already convinced him. Thus, none of these inspirations can be gained.
+If the party previously entered the circus' grounds through any alternative route (e.g., from the [Open Hand Temple](../locations/open-hand-temple.md) backyard), Klaus behaves as if they have already convinced him. Thus, none of these inspirations can be gained.
 
 ## Combat
 
 ### Attacks and actions
 
-[Poison Breath](https://bg3.wiki/wiki/Poison_Breath) (Action)
+[Poison Breath](../features/actions/poison-breath.md) (Action)
 
 Spew forth a cone of poison.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) (Action + Level 3 Spell Slot)
+[Stinking Cloud](../spells/level-3/stinking-cloud.md) (Action + Level 3 Spell Slot)
 
 Create a cloud of gas so nauseating it prevents creatures from taking actions.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Notes and references
 
-1. ↑ An [Invisible](https://bg3.wiki/wiki/Invisible) character can simply open the gates to the circus without breaking invisibility, allowing the party entrance with no need for skill checks or bribery.
+1. ↑ An [Invisible](../conditions/invisible.md) character can simply open the gates to the circus without breaking invisibility, allowing the party entrance with no need for skill checks or bribery.
 2. ↑ Dialogue file: [Act3/Wyrm/WYR_Circus_Checkpoint](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_Circus_Checkpoint.html)

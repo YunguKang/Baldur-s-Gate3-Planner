@@ -41,7 +41,7 @@ Ooze
 
 ### Race
 
-[Ooze](https://bg3.wiki/wiki/Ooze)
+[Ooze](ooze.md)
 
 - Balanced
 - Explorer
@@ -91,9 +91,9 @@ Ooze
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,9 +139,9 @@ Ooze
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,12 +187,12 @@ Ooze
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 
-**Greaseball** is an [Ooze](https://bg3.wiki/wiki/Ooze) creature and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), where they guard [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius).
+**Greaseball** is an [Ooze](ooze.md) creature and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), where they guard [Aelis Siryasius](aelis-siryasius.md).
 
 ## Combat
 
@@ -200,7 +200,7 @@ Ooze
 
 [Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(grease)) (Action)
 
-Spit out an acidic substance and create a [Grease](https://bg3.wiki/wiki/Grease_(surface)) surface on impact.
+Spit out an acidic substance and create a [Grease](../core-rules/surfaces/grease-surface.md) surface on impact.
 
 - Range: 18 m (60 ft)
 

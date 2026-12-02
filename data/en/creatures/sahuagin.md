@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 - Balanced
 - Explorer
@@ -85,7 +85,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Explorer Difficulty Stats
@@ -132,7 +132,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Tactician Difficulty Stats
@@ -179,7 +179,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Technical
@@ -204,11 +204,11 @@ wiki_categories:
 
 `Monster_Sahuagin`
 
-**Sahuagin** are a type of aquatic [humanoid](https://bg3.wiki/wiki/Humanoid) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Sahuagin** are a type of aquatic [humanoid](../races/humanoid.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-They are found near the docks that are east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion), in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) and in the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen%27s_Cellar).
+They are found near the docks that are east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion), in the [Iron Throne](../locations/iron-throne.md) and in the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen's_Cellar).
 
 ## Combat
 
@@ -218,7 +218,7 @@ They are found near the docks that are east of [Philgrave's Mansion](https://bg3
 
 The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy)!
 
-[Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) grants the sahuagin [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against any target that doesn't have all of its [hit points](https://bg3.wiki/wiki/Hit_Points), provided it's not a construct, an ooze, a plant or an elemental.
+[Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) grants the sahuagin [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against any target that doesn't have all of its [hit points](../core-rules/hit-points.md), provided it's not a construct, an ooze, a plant or an elemental.
 
 - Range: 12 m (40 ft)
 - Recharge: Per turn
@@ -229,7 +229,7 @@ Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Sahuagin Spear](https://bg3.wiki/wiki/Sahuagin_Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Sahuagin Spear](../equipment/weapons/sahuagin-spear.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -238,7 +238,7 @@ Make a melee attack with your equipped weapon.
 ### Loot
 
 - [Pearl](https://bg3.wiki/wiki/Pearl)
-- [Sahuagin Spear](https://bg3.wiki/wiki/Sahuagin_Spear)
+- [Sahuagin Spear](../equipment/weapons/sahuagin-spear.md)
 
 ## Sahuagin enemy variants
 
@@ -250,9 +250,9 @@ Make a melee attack with your equipped weapon.
 ## Notes
 
 - Counter-intuitively, Sahuagin are not defined as a race in game data. They are defined directly as Humanoids.
-- The Sahuagin encountered east of Philgrave's Mansion have the [Wet](https://bg3.wiki/wiki/Wet) condition applied to them on arrival.
-  - If the party drops the [Netherstones](https://bg3.wiki/wiki/Netherstones) in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) and leaves without them, they will be placed in the bodies of one of the Sahuagin.
+- The Sahuagin encountered east of Philgrave's Mansion have the [Wet](../conditions/wet.md) condition applied to them on arrival.
+  - If the party drops the [Netherstones](https://bg3.wiki/wiki/Netherstones) in the [Iron Throne](../locations/iron-throne.md) and leaves without them, they will be placed in the bodies of one of the Sahuagin.
 
 ## See also
 
-- [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+- [Kuo-toa](../races/kuo-toa.md)

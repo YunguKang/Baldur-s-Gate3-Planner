@@ -36,25 +36,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -112,9 +112,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,9 +164,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,9 +216,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,7 +242,7 @@ Female
 
 `WYR_Flophouse_GuestTrader`
 
-**Traveller Griska** is a tiefling trader at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Traveller Griska** is a tiefling trader at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Word to the wise - give that Ilmater temple a wide berth. Rude buggers. Certainly not bringing *my* trade there again. „
 
@@ -252,26 +252,26 @@ Female
 
 ### Act Three
 
-Griska warns the party that the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) has been turning away refugees.
+Griska warns the party that the [Open Hand Temple](../locations/open-hand-temple.md) has been turning away refugees.
 
-Although she operates as a fully functional [merchant](https://bg3.wiki/wiki/Traders), Griska is not marked as such on the minimap.
+Although she operates as a fully functional [merchant](../core-rules/traders.md), Griska is not marked as such on the minimap.
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Griska's Key](https://bg3.wiki/wiki/Griska%27s_Key)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Griska's Key](https://bg3.wiki/wiki/Griska's_Key)
 
 ## Store
 
 *Corresponds to `WYR_Flophouse_GuestTrader`*
 
-- [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation)
-- [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement)
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength)
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility)
-- [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed)
-- [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing)
-- [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
-- [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit)
+- [Elixir of Arcane Cultivation](../items/consumables/elixir-of-arcane-cultivation.md)
+- [Elixir of Guileful Movement](../items/consumables/elixir-of-guileful-movement.md)
+- [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md)
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
+- [Potion of Speed](../items/consumables/potion-of-speed.md)
+- [Potion of Superior Healing](../items/consumables/potion-of-superior-healing.md)
+- [Potion of Supreme Healing](../items/consumables/potion-of-supreme-healing.md)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
+- [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md)

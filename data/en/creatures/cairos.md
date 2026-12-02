@@ -37,33 +37,33 @@ Male
 
 ### Faction
 
-[Envoys of the Stone Lord](https://bg3.wiki/wiki/Rivington#Western_Beach)
+[Envoys of the Stone Lord](../locations/rivington.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -121,14 +121,14 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Indomitable**](https://bg3.wiki/wiki/Indomitable)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Indomitable**](../features/passive/indomitable.md)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -182,14 +182,14 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Indomitable**](https://bg3.wiki/wiki/Indomitable)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Indomitable**](../features/passive/indomitable.md)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -243,14 +243,14 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Indomitable**](https://bg3.wiki/wiki/Indomitable)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Indomitable**](../features/passive/indomitable.md)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -274,15 +274,15 @@ Male
 
 `BG_Bandit`
 
-**Caïros** is the envoy of the [Stone Lord](https://bg3.wiki/wiki/Minsc), and is in the middle of an argument with the [Guild](https://bg3.wiki/wiki/The_Guild) on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Caïros** is the envoy of the [Stone Lord](minsc.md), and is in the middle of an argument with the [Guild](../lore/the-guild.md) on the [Western Beach](../locations/western-beach.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ End of the line, Guildy - you shouldn't've trusted those mice you call men. „
 
-— Caïros, taunting [Farlin](https://bg3.wiki/wiki/Farlin) and her gang
+— Caïros, taunting [Farlin](farlin.md) and her gang
 
 ## Involvement
 
-Caïros is at the [Western Beach](https://bg3.wiki/wiki/Western_Beach) west of the South Span Checkpoint in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three) at X: -212 Y: Y:87. He and a group of members of the [Stone Lord's](https://bg3.wiki/wiki/Minsc) thugs are arguing with some members of the [Guild](https://bg3.wiki/wiki/Guild) near a docked ship from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), accessible by taking the western path between the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) and [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+Caïros is at the [Western Beach](../locations/western-beach.md) west of the South Span Checkpoint in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md) at X: -212 Y: Y:87. He and a group of members of the [Stone Lord's](minsc.md) thugs are arguing with some members of the [Guild](../lore/the-guild.md) near a docked ship from [Moonrise Towers](../locations/moonrise-towers.md), accessible by taking the western path between the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) and [Open Hand Temple](../locations/open-hand-temple.md).
 
 Upon approaching the two groups, Farlin asks for help fighting the Stone Lord's men, promising that the Guild will pay. The party can choose either of two sides, or confront both. If they agree to help Farlin, the Guilders join them in the fight against the Stone Lord's men. If the party declines to assist, appeals to Caïros, or prevents either side from fighting, both groups turn hostile. The party can also wait nearby for the fight to begin, join in, or wait for it to end.
 
@@ -290,56 +290,56 @@ If Minsc is present, he can try to explain that he is the Stone Lord, but Caïro
 
 Depending on the party's choice, some of the following inspirations may be granted:
 
-- [Backing the Established Players](https://bg3.wiki/wiki/Noble#Backing_the_Established_Players) ([Noble](https://bg3.wiki/wiki/Noble) background) - for supporting the Guild
-- [Cleaning up the Scum](https://bg3.wiki/wiki/Haunted_One#Cleaning_up_the_Scum) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for killing both groups[1]
-- [Easy Pickings](https://bg3.wiki/wiki/Criminal#Easy_Pickings) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for killing both groups
-- [Stacking the Deck](https://bg3.wiki/wiki/Criminal#Stacking_the_Deck) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for supporting the Guild [2]
+- [Backing the Established Players](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for supporting the Guild
+- [Cleaning up the Scum](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for killing both groups[1]
+- [Easy Pickings](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for killing both groups
+- [Stacking the Deck](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for supporting the Guild [2]
 
 ## Combat
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Grand Slam](https://bg3.wiki/wiki/Grand_Slam) (Action) – [Corpsegrinder](https://bg3.wiki/wiki/Corpsegrinder)
+[Grand Slam](../features/actions/grand-slam.md) (Action) – [Corpsegrinder](../equipment/weapons/corpsegrinder.md)
 
-Slam your weapon into the ground, dealing additional [Thunder](https://bg3.wiki/wiki/Thunder) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus), thunderously impacting nearby foes and possibly pushing them away.
+Slam your weapon into the ground, dealing additional [Thunder](../core-rules/damage-types/thunder.md) damage equal to your [proficiency bonus](../core-rules/proficiency.md), thunderously impacting nearby foes and possibly pushing them away.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 3 m (10 ft) Radius
-- Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Pushes: [Shove distance](../features/actions/shove.md)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Corpsegrinder](https://bg3.wiki/wiki/Corpsegrinder)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Corpsegrinder](../equipment/weapons/corpsegrinder.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Corpsegrinder](https://bg3.wiki/wiki/Corpsegrinder)
+- [Corpsegrinder](../equipment/weapons/corpsegrinder.md)
 - [Do Not Fail](https://bg3.wiki/wiki/Do_Not_Fail)
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 - [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
 
 ### Allies
@@ -356,4 +356,4 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 ## Notes and References
 
 1. ↑ This one does not trigger if the party turns on Farlin after killing Caïros' crew alongside her.
-2. ↑ The two inspirations for characters with the [Criminal](https://bg3.wiki/wiki/Criminal) background are mutually exclusive.
+2. ↑ The two inspirations for characters with the [Criminal](../backgrounds/criminal.md) background are mutually exclusive.

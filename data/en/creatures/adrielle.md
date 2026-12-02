@@ -44,27 +44,27 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[War Domain](https://bg3.wiki/wiki/War_Domain)
+[War Domain](../classes/subclasses/war-domain.md)
 
 ### Deity
 
-[Helm](https://bg3.wiki/wiki/Helm_(deity))
+[Helm](helm-deity.md)
 
 - Balanced
 - Explorer
@@ -126,11 +126,11 @@ Female
 
 ## Features
 
-- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Channel Divinity: War God's Blessing**](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**War Priest**](https://bg3.wiki/wiki/War_Priest)When you make an unarmed or weapon attack, you can spend a [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge) to make an additional attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
+- [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**War Priest**](../features/passive/war-priest.md)When you make an unarmed or weapon attack, you can spend a [War Priest Charge](../features/other/war-priest-charge.md) to make an additional attack as a [Bonus Action](../core-rules/resources.md).
 
 ## Explorer Difficulty Stats
 
@@ -188,11 +188,11 @@ Female
 
 ## Features
 
-- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Channel Divinity: War God's Blessing**](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**War Priest**](https://bg3.wiki/wiki/War_Priest)When you make an unarmed or weapon attack, you can spend a [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge) to make an additional attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
+- [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**War Priest**](../features/passive/war-priest.md)When you make an unarmed or weapon attack, you can spend a [War Priest Charge](../features/other/war-priest-charge.md) to make an additional attack as a [Bonus Action](../core-rules/resources.md).
 
 ## Tactician Difficulty Stats
 
@@ -250,11 +250,11 @@ Female
 
 ## Features
 
-- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Channel Divinity: War God's Blessing**](https://bg3.wiki/wiki/Channel_Divinity:_War_God%27s_Blessing)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**War Priest**](https://bg3.wiki/wiki/War_Priest)When you make an unarmed or weapon attack, you can spend a [War Priest Charge](https://bg3.wiki/wiki/War_Priest_Charge) to make an additional attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
+- [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**War Priest**](../features/passive/war-priest.md)When you make an unarmed or weapon attack, you can spend a [War Priest Charge](../features/other/war-priest-charge.md) to make an additional attack as a [Bonus Action](../core-rules/resources.md).
 
 ## Technical
 
@@ -278,7 +278,7 @@ Female
 
 `None`
 
-**Adrielle** is a human cleric of [Helm](https://bg3.wiki/wiki/Deities#Helm) who is in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three). She is part of the [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group), a group of people who have survived encounters with [hags](https://bg3.wiki/wiki/Hag).
+**Adrielle** is a human cleric of [Helm](../lore/deities.md) who is in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md). She is part of the [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group), a group of people who have survived encounters with [hags](../races/hag.md).
 
 > “ The hag is evil incarnate. Helm, let us not fall to such a monster, I beg of you. „
 
@@ -288,49 +288,49 @@ Female
 
 ### Act Three
 
-Upon entering Old Garlow's Place, the party finds Adrielle and the other members of the Anti-Hag Support Group. Adrielle initially threatens the party, believing them to be agents of a hag. She must be persuaded to back down through dialogue checks; if successfully pacified, she explains that the group is being menaced by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel). Otherwise, she and the Anti-Hag Support group attack the party; at this point, hitting [Jatlo](https://bg3.wiki/wiki/Jatlo) causes him to revert to his true form, and the other hag survivors then become hostile towards him and allied towards the party.
+Upon entering Old Garlow's Place, the party finds Adrielle and the other members of the Anti-Hag Support Group. Adrielle initially threatens the party, believing them to be agents of a hag. She must be persuaded to back down through dialogue checks; if successfully pacified, she explains that the group is being menaced by [Auntie Ethel](auntie-ethel.md). Otherwise, she and the Anti-Hag Support group attack the party; at this point, hitting [Jatlo](https://bg3.wiki/wiki/Jatlo) causes him to revert to his true form, and the other hag survivors then become hostile towards him and allied towards the party.
 
-If [Mayrina](https://bg3.wiki/wiki/Mayrina) died in [Act One](https://bg3.wiki/wiki/Act_One), then Adrielle is the group leader and directs the party to search the building for a cursed doll that the Hag had sent to threaten them. Upon destroying the doll, Jatlo is revealed to be a [Redcap](https://bg3.wiki/wiki/Redcap) spy working for Auntie Ethel and immediately engages the party in combat.
+If [Mayrina](https://bg3.wiki/wiki/Mayrina) died in [Act One](../quests/acts/act-one.md), then Adrielle is the group leader and directs the party to search the building for a cursed doll that the Hag had sent to threaten them. Upon destroying the doll, Jatlo is revealed to be a [Redcap](../races/redcap.md) spy working for Auntie Ethel and immediately engages the party in combat.
 
 If Mayrina survived Act One, then Adrielle refers to her as their leader. She explains that the hag somehow hexed Mayrina by turning her into a sheep, and the group is desperately trying to find a cure. Proceeding upstairs and destroying the cursed doll ends the curse and reveals Jatlo as a spy.
 
-After Jatlo is dealt with, either Adrielle or Mayrina directs the party to a nearby safe with instructions for creating [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane) and rewards them with [Staff of Interruption](https://bg3.wiki/wiki/Staff_of_Interruption). This initiates [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors).
+After Jatlo is dealt with, either Adrielle or Mayrina directs the party to a nearby safe with instructions for creating [Hag's Bane](../items/consumables/hags-bane.md) and rewards them with [Staff of Interruption](../equipment/weapons/staff-of-interruption.md). This initiates [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors).
 
-Once the party kills Ethel, they can return to Adrielle or Mayrina to complete the quest and be rewarded with [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet).
+Once the party kills Ethel, they can return to Adrielle or Mayrina to complete the quest and be rewarded with [Fey Semblance Amulet](../equipment/amulets/fey-semblance-amulet.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Divine Strike: Weapon (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Weapon_(Melee)) (Action) – [Flail](https://bg3.wiki/wiki/Flail)
+[Divine Strike: Weapon (Melee)](../features/actions/divine-strike-weapon-melee.md) (Action) – [Flail](../equipment/weapons/flail.md)
 
-Once per turn deal 1d8 [Weapon](https://bg3.wiki/wiki/Weapon) in addition to your melee weapon damage.
+Once per turn deal 1d8 [Weapon](../equipment/weapons/weapons.md) in addition to your melee weapon damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Flail](https://bg3.wiki/wiki/Flail)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Flail](../equipment/weapons/flail.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith) (Bonus Action + Level 1 Spell Slot)
+[Shield of Faith](../spells/level-1/shield-of-faith.md) (Bonus Action + Level 1 Spell Slot)
 
-Surround a creature with a shimmering field of magic that increases its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Surround a creature with a shimmering field of magic that increases its [Armour Class](../core-rules/armour-class.md) by 2.
 
 - Range: 18 m (60 ft)
 
@@ -338,8 +338,8 @@ Surround a creature with a shimmering field of magic that increases its [Armour 
 
 - [Calishem Awaits](https://bg3.wiki/wiki/Calishem_Awaits)
 - [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
-- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow%27s)
-- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag%27s_Bane)
+- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow's)
+- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag's_Bane)
 
 ## Related quests
 
@@ -348,4 +348,4 @@ Surround a creature with a shimmering field of magic that increases its [Armour 
 
 ## Quest rewards
 
-- [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet)
+- [Fey Semblance Amulet](../equipment/amulets/fey-semblance-amulet.md)

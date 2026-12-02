@@ -41,25 +41,25 @@ Bandit leader
 
 ### Faction
 
-[Overgrown Ruin Looters](https://bg3.wiki/wiki/Overgrown_Ruins)
+[Overgrown Ruin Looters](../locations/overgrown-ruins.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)[1]
+[Gnome](../races/gnome.md)[1]
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -117,9 +117,9 @@ Bandit leader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
@@ -174,9 +174,9 @@ Bandit leader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
@@ -231,9 +231,9 @@ Bandit leader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
@@ -258,7 +258,7 @@ Bandit leader
 
 `CHA_Exterior_Bandit_Leader`
 
-**Gimblebock** is a [gnome](https://bg3.wiki/wiki/Gnome) bandit leader looting the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Gimblebock** is a [gnome](../races/gnome.md) bandit leader looting the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 > “... You're both twice as tall as me but have half the bloody backbone! „
 
@@ -270,7 +270,7 @@ Bandit leader
 
 Gimblebock is at the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) with [Quelenna](https://bg3.wiki/wiki/Quelenna), [Taman](https://bg3.wiki/wiki/Taman), and [Warryn](https://bg3.wiki/wiki/Warryn). Upon approach by a party member, he automatically engages them in conversation and demands that they leave.[2]
 
-The party can attack the looters or use one of several [Ability Checks](https://bg3.wiki/wiki/Ability_Check) to convince Gimblebock and the others to leave peacefully:
+The party can attack the looters or use one of several [Ability Checks](../core-rules/abilities.md) to convince Gimblebock and the others to leave peacefully:
 
 [3]
 
@@ -287,7 +287,7 @@ The party can attack the looters or use one of several [Ability Checks](https://
 - [WARLOCK] That ship's full of poisonous vapours. Probably demonic. I'd stay away.
 - *Attack.* (begins combat)
 
-If the party meets Gimblebock after exiting the crypt while using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts), they learn he is wondering what happened to his crew inside the crypt – though he is more concerned with whether the player character has the upper hand than his allies' lives:
+If the party meets Gimblebock after exiting the crypt while using [Detect Thoughts](../spells/level-2/detect-thoughts.md), they learn he is wondering what happened to his crew inside the crypt – though he is more concerned with whether the player character has the upper hand than his allies' lives:
 
 [4]
 
@@ -299,7 +299,7 @@ If the party meets Gimblebock after exiting the crypt while using [Detect Though
 - [BARBARIAN] [INTIMIDATION] Mine now. *Leave.* (DC 10)
 - *Attack.*
 
-Resolving the situation peacefully rewards 50 [XP](https://bg3.wiki/wiki/Experience) and lays the condition to acquire [Cheese Your Way Through](https://bg3.wiki/wiki/Charlatan#Cheese_Your_Way_Through) for characters with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background (to obtain it the party must also trick the bandits inside the chapel to let them in). Triggering the encounter from the balcony with Warryn does not lead to any approval increase no matter which option is chosen. To gain approval, the encounter must be started from the lower area near Gimblebock and Taman. Fighting the bandits grants 70 XP and the opportunity to take all their gear. The party can also defeat the bandits after convincing them to leave, granting a total of 120 XP.
+Resolving the situation peacefully rewards 50 [XP](../core-rules/experience.md) and lays the condition to acquire [Cheese Your Way Through](../backgrounds/charlatan.md) for characters with the [Charlatan](../backgrounds/charlatan.md) background (to obtain it the party must also trick the bandits inside the chapel to let them in). Triggering the encounter from the balcony with Warryn does not lead to any approval increase no matter which option is chosen. To gain approval, the encounter must be started from the lower area near Gimblebock and Taman. Fighting the bandits grants 70 XP and the opportunity to take all their gear. The party can also defeat the bandits after convincing them to leave, granting a total of 120 XP.
 
 ## Companion approval
 
@@ -323,18 +323,18 @@ Choosing to attack:
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Allies
 
@@ -344,12 +344,12 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 - [Shovel](https://bg3.wiki/wiki/Shovel_(item))
-- [Gold](https://bg3.wiki/wiki/Gold)
-- Random [Gemstone](https://bg3.wiki/wiki/Valuables#Gemstones)
-- Random [Camp Supply](https://bg3.wiki/wiki/Camp_Supplies)
+- [Gold](../items/other/gold.md)
+- Random [Gemstone](../items/other/valuables.md)
+- Random [Camp Supply](../items/consumables/camp-supplies.md)
 
 ## Related quests
 
@@ -387,7 +387,7 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 
 ## Speak with Dead
 
-Gimblebock's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Gimblebock's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [6]
 
@@ -419,9 +419,9 @@ Gimblebock's corpse can be communed with using [Speak with Dead](https://bg3.wik
 
 - Do you have many people inside?
   -
-    - **Gimblebock**: Handful... [Andorn](https://bg3.wiki/wiki/Andorn) guarding the door. The rest searching...
+    - **Gimblebock**: Handful... [Andorn](andorn.md) guarding the door. The rest searching...
 
-- Did you know you were breaking into a chapel dedicated to [Jergal](https://bg3.wiki/wiki/Jergal)? *(If the party successfully identify the statue in the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt))*
+- Did you know you were breaking into a chapel dedicated to [Jergal](https://bg3.wiki/wiki/Jergal)? *(If the party successfully identify the statue in the [Dank Crypt](../locations/overgrown-ruins.md))*
   -
     - **Gimblebock**: No. Doesn't matter... if his loot's good...
 
@@ -431,7 +431,7 @@ Gimblebock's corpse can be communed with using [Speak with Dead](https://bg3.wik
 
 ## Notes and references
 
-1. ↑ As of [Patch 1](https://bg3.wiki/wiki/Patch_Notes#1), Gimblebock's race is simply "Gnome", without having a subrace specified (unlike his fellow bandit Warryn who is listed as a Rock Gnome). This may be a bug.
+1. ↑ As of [Patch 1](../meta/patch-notes.md), Gimblebock's race is simply "Gnome", without having a subrace specified (unlike his fellow bandit Warryn who is listed as a Rock Gnome). This may be a bug.
 2. ↑ Gimblebock chooses an unfortunate place to have idle banter with his fellow bandits. If party members get close enough without being seen, they can snap the coiled rope holding the foundation block above him.
 3. ↑ Dialogue file: [Act1/Chapel/CHA_Outside_BanditInteraction](https://dialog.moxifer.com/dialog/Act1/Chapel/CHA_Outside_BanditInteraction.html)
 4. ↑ Dialogue file: [Act1/Chapel/CHA_Outside_BanditBackInteraction_Spotted](https://dialog.moxifer.com/dialog/Act1/Chapel/CHA_Outside_BanditBackInteraction_Spotted.html)

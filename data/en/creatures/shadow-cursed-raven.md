@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 - Balanced
 - Explorer
@@ -181,8 +181,8 @@ wiki_categories:
 ## Features
 
 - [**Dazzling Blows**](https://bg3.wiki/wiki/Dazzling_Blows)Attacks from this creature can possibly [Blind](https://bg3.wiki/wiki/Blind) the target.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -198,15 +198,15 @@ wiki_categories:
 
 `Raven_ShadowCursed`
 
-**Shadow-Cursed Raven** is an undead enemy which can be found in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Shadow-Cursed Raven** is an undead enemy which can be found in the [Ruined Battlefield](../locations/ruined-battlefield.md) of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-A conspiracy of twelve ravens appear after interacting with a dead, ominously [cursed raven](https://bg3.wiki/wiki/Ruined_Battlefield#Animals_and_Creatures) at X: 30 Y: 114.
+A conspiracy of twelve ravens appear after interacting with a dead, ominously [cursed raven](../locations/ruined-battlefield.md) at X: 30 Y: 114.
 
-Shadow-Cursed Ravens also appear once [Halsin](https://bg3.wiki/wiki/Halsin) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow-Cursed Ravens, attempt to attack it.
+Shadow-Cursed Ravens also appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow-Cursed Ravens, attempt to attack it.
 
 ## Actions
 
@@ -216,7 +216,7 @@ Peck at a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 

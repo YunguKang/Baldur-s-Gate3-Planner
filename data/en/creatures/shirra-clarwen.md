@@ -31,25 +31,25 @@ wiki_categories:
 
 ### Faction
 
-[Church of Ilmater](https://bg3.wiki/wiki/Ilmater)
+[Church of Ilmater](ilmater.md)
 
 ### Family
 
-[Monk's Manifestation](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)) (grandfather)
+[Monk's Manifestation](../equipment/amulets/sentient-amulet-rare.md) (grandfather)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,7 +153,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,7 +203,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -227,13 +227,13 @@ wiki_categories:
 
 `WYR_OpenHand_Sarcophagus`
 
-**Sister Shirra Clarwen** is the dead granddaughter of the [Monk's Manifestation](https://bg3.wiki/wiki/Monk%27s_Manifestation) and follower of [Ilmater](https://bg3.wiki/wiki/Ilmater), who lived in the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Sister Shirra Clarwen** is the dead granddaughter of the [Monk's Manifestation](monks-manifestation.md) and follower of [Ilmater](ilmater.md), who lived in the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md).
 
 ## Involvement
 
-Upon reaching the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple), it is revealed that Shirra died the previous year, the year 1491 DR. Shirra was a sister and one of the trained deadspeakers at the Open Hand Temple. She was to endure the mania of her grandfather, the cursed monk of the [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)), as was Ilmater's wont.
+Upon reaching the [Open Hand Temple](../locations/open-hand-temple.md), it is revealed that Shirra died the previous year, the year 1491 DR. Shirra was a sister and one of the trained deadspeakers at the Open Hand Temple. She was to endure the mania of her grandfather, the cursed monk of the [Sentient Amulet](../equipment/amulets/sentient-amulet-rare.md), as was Ilmater's wont.
 
-Her corpse is in the [crypt](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) beneath the temple, accessed through a hatch in the kitchen. Shirra's corpse is inside the farthest sarcophagus on the left when entering the crypt. Inside is an inanimate zombie, now but a husk, her spirit having already departed.
+Her corpse is in the [crypt](../locations/open-hand-temple-underground-area.md) beneath the temple, accessed through a hatch in the kitchen. Shirra's corpse is inside the farthest sarcophagus on the left when entering the crypt. Inside is an inanimate zombie, now but a husk, her spirit having already departed.
 
 ## Combat
 
@@ -251,7 +251,7 @@ Hit a target with your bare fists.
 
 ## Related quests
 
-- [Help the Spirit of the Amulet](https://bg3.wiki/wiki/Help_the_Spirit_of_the_Amulet)
+- [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md)
 
 ## Related literature
 

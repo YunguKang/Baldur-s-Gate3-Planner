@@ -41,21 +41,21 @@ Female
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -63,7 +63,7 @@ Female
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -117,9 +117,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,9 +169,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,9 +221,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Female
 
 `DEN_DruidServant`
 
-**Apikusis** is a half-elven druid in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Apikusis** is a half-elven druid in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 > “ More follow Kagha every day. They are afraid and she offers a simple solution - eject the refugees and we will be safe. „
 
@@ -257,13 +257,13 @@ Female
 
 ### Act One
 
-Apikusis is in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool), whispering to a bird named [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq) and is apart from the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)). If passing a DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), she reveals that she disagrees with [Kagha](https://bg3.wiki/wiki/Kagha) and has just sent [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq) to search for their [First Druid Halsin](https://bg3.wiki/wiki/Halsin). If the party attack or harass the druids in any way, she does not join the party, and helps her companions instead. After completing [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), Apikusis is concerned for Kagha and relieved that the party prevented her actions.
+Apikusis is in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool), whispering to a bird named [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq) and is apart from the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)). If passing a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), she reveals that she disagrees with [Kagha](kagha.md) and has just sent [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq) to search for their [First Druid Halsin](halsin.md). If the party attack or harass the druids in any way, she does not join the party, and helps her companions instead. After completing [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), Apikusis is concerned for Kagha and relieved that the party prevented her actions.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 

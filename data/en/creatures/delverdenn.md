@@ -48,15 +48,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
@@ -64,7 +64,7 @@ Male
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 - Balanced
 - Explorer
@@ -126,11 +126,11 @@ Male
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) increases by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -188,11 +188,11 @@ Male
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) increases by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -250,11 +250,11 @@ Male
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) increases by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -270,7 +270,7 @@ Male
 
 `LOW_TheLodge_Warlock`
 
-**Delverdenn** is a [shield dwarven](https://bg3.wiki/wiki/Shield_Dwarf) [Warlock](https://bg3.wiki/wiki/Warlock) and member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance).
+**Delverdenn** is a [shield dwarven](../races/dwarf.md) [Warlock](../classes/warlock.md) and member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance).
 
 > “ So much Underdark strife comes from vying for scarce minerals. I seek to invent new, easier ways to find such ores. From plenty comes peace! „
 
@@ -278,33 +278,33 @@ Male
 
 ## Involvement
 
-Delverdenn is in the [Lodge](https://bg3.wiki/wiki/Lodge) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Delverdenn is in the [Lodge](https://bg3.wiki/wiki/Lodge) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (Action)
+[Eldritch Blast](../spells/level-0/eldritch-blast.md) (Action)
 
-Conjure a beam of crackling energy. Deals 1d10 [Force](https://bg3.wiki/wiki/Force) damage to a target.
+Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-types/force.md) damage to a target.
 
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -312,9 +312,9 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ### Notable loot
 
-- [Robe](https://bg3.wiki/wiki/Robe)
+- [Robe](../equipment/armour/robe.md)
 - [Silver Ingot](https://bg3.wiki/wiki/Silver_Ingot)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Bugs
 

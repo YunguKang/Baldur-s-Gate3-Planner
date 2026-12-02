@@ -35,9 +35,9 @@ The Blind God<br>The Maimed God
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Tyr**, also known as the *Blind God* and *Maimed God*, is the [god](https://bg3.wiki/wiki/Deities) of law and justice.
+**Tyr**, also known as the *Blind God* and *Maimed God*, is the [god](../lore/deities.md) of law and justice.
 
 > “ And it is justice that Tyr and Torm, Helm and Hoar demand. „
 
@@ -45,14 +45,14 @@ The Blind God<br>The Maimed God
 
 ## Overview
 
-Tyr is associated with the domains of Order and [War](https://bg3.wiki/wiki/War_Domain). This deity can be selected by a player character [Cleric](https://bg3.wiki/wiki/Cleric).
+Tyr is associated with the domains of Order and [War](../classes/subclasses/war-domain.md). This deity can be selected by a player character [Cleric](../classes/cleric.md).
 
-Tyr was once worshiped by [Anders](https://bg3.wiki/wiki/Anders), [Cyrel](https://bg3.wiki/wiki/Cyrel), [Trynn](https://bg3.wiki/wiki/Trynn), and an [unnamed](https://bg3.wiki/wiki/Refugee_(The_Risen_Road)) fourth companion. They eventually signed a pact with [Zariel](https://bg3.wiki/wiki/Zariel); who later ordered them to hunt down [Karlach](https://bg3.wiki/wiki/Karlach) and return her to [Avernus](https://bg3.wiki/wiki/Avernus).
+Tyr was once worshiped by [Anders](anders.md), [Cyrel](https://bg3.wiki/wiki/Cyrel), [Trynn](https://bg3.wiki/wiki/Trynn), and an [unnamed](https://bg3.wiki/wiki/Refugee_(The_Risen_Road)) fourth companion. They eventually signed a pact with [Zariel](zariel.md); who later ordered them to hunt down [Karlach](karlach.md) and return her to [Avernus](https://bg3.wiki/wiki/Avernus).
 
 ## Related Items
 
-- [Hammer of the Just](https://bg3.wiki/wiki/Hammer_of_the_Just)
-- [Sword of Justice](https://bg3.wiki/wiki/Sword_of_Justice)
+- [Hammer of the Just](../equipment/weapons/hammer-of-the-just.md)
+- [Sword of Justice](../equipment/weapons/sword-of-justice.md)
 
 ## Related literature
 
@@ -64,10 +64,10 @@ Tyr was once worshiped by [Anders](https://bg3.wiki/wiki/Anders), [Cyrel](https:
 
 > “ Your eyes glow with the fervor of one who seeks justice. You must be a priest of Tyr. „
 
-— [Humbletoes](https://bg3.wiki/wiki/Humbletoes), recognizing a cleric of Tyr
+— [Humbletoes](humbletoes.md), recognizing a cleric of Tyr
 
 > “ The Blind God rules over law and justice, encouraging valiant acts from his followers and relentlessly pursuing oathbreakers. „
 
 ## Notes
 
-- Tyr is allied with Ilmater, Torm and [Lathander](https://bg3.wiki/wiki/Lathander), and an enemy of [Bane](https://bg3.wiki/wiki/Bane_(deity)), [Bhaal](https://bg3.wiki/wiki/Bhaal), Cyric, Mask, Talona and Talos.
+- Tyr is allied with Ilmater, Torm and [Lathander](lathander.md), and an enemy of [Bane](https://bg3.wiki/wiki/Bane_(deity)), [Bhaal](bhaal.md), Cyric, Mask, Talona and Talos.

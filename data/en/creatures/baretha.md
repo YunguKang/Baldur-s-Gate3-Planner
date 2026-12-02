@@ -40,23 +40,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -110,14 +110,14 @@ Female
 
 ## Conditions
 
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](https://bg3.wiki/wiki/Reaction), and wield a [greatsword](https://bg3.wiki/wiki/Greatsword), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githborn Psionic Weapon**](https://bg3.wiki/wiki/Githborn_Psionic_Weapon)When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,14 +167,14 @@ Female
 
 ## Conditions
 
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](https://bg3.wiki/wiki/Reaction), and wield a [greatsword](https://bg3.wiki/wiki/Greatsword), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githborn Psionic Weapon**](https://bg3.wiki/wiki/Githborn_Psionic_Weapon)When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,18 +224,18 @@ Female
 
 ## Conditions
 
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](https://bg3.wiki/wiki/Reaction), and wield a [greatsword](https://bg3.wiki/wiki/Greatsword), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githborn Psionic Weapon**](https://bg3.wiki/wiki/Githborn_Psionic_Weapon)When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Female
 
 `CRE_Gith_Elite`
 
-**Sarth Baretha** can be found along the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Sarth Baretha** can be found along the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) during [Act One](../quests/acts/act-one.md).
 
 > “ No, look up. That was **your** last chance, istik. Now burn! „
 
@@ -269,7 +269,7 @@ Female
 
 ### Act One
 
-Baretha is part of a githyanki patrol searching the [Wilderness](https://bg3.wiki/wiki/Wilderness) for a powerful weapon. As the [*sarth*](https://bg3.wiki/wiki/Githyanki_vocabulary) in the group, she reports directly to [Kith'rak Voss](https://bg3.wiki/wiki/Voss). As the party approach Baretha and the githyanki patrol near the entrance to the Mountain Pass, they find a group of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) demanding they lay down their weapons. The Fists are swiftly defeated in a bath of [dragon](https://bg3.wiki/wiki/Dragon) flames.
+Baretha is part of a githyanki patrol searching the [Wilderness](https://bg3.wiki/wiki/Wilderness) for a powerful weapon. As the [*sarth*](https://bg3.wiki/wiki/Githyanki_vocabulary) in the group, she reports directly to [Kith'rak Voss](voss.md). As the party approach Baretha and the githyanki patrol near the entrance to the Mountain Pass, they find a group of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) demanding they lay down their weapons. The Fists are swiftly defeated in a bath of [dragon](../races/dragon.md) flames.
 
 Baretha and her squad become hostile to the party if provoked, or if the party fail to talk their way out of Kith'rak Voss' interrogation.
 
@@ -277,12 +277,12 @@ Baretha and her squad become hostile to the party if provoked, or if the party f
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 [Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
 
@@ -290,57 +290,57 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Githyanki Greatsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic))
+[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Githyanki Greatsword (Psionic)](../equipment/weapons/githyanki-greatsword-psionic.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) (Action)
+[Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md) (Action)
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../features/actions/jump.md) distance.
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword (Psionic)](../equipment/weapons/githyanki-greatsword-psionic.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Allies
 
-- [Gish For'reth](https://bg3.wiki/wiki/For%27reth)
+- [Gish For'reth](https://bg3.wiki/wiki/For'reth)
 - [Raider Chost](https://bg3.wiki/wiki/Chost)
 - [Raider Zastri](https://bg3.wiki/wiki/Zastri)
 
 ### Loot
 
 - [Elaborate Slate](https://bg3.wiki/wiki/Elaborate_Slate)
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) (if unused)
-- [Githyanki Greatsword (Psionic)](https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic))
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) (if unused)
+- [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md) (if unused)
+- [Githyanki Greatsword (Psionic)](../equipment/weapons/githyanki-greatsword-psionic.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) (if unused)
 
 ## Speak with Dead
 
-Baretha can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Baretha can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -350,12 +350,12 @@ Baretha can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak
 
 - What is your profession?
   -
-    - **Baretha**: Sarth... warrior of [Vlaakith](https://bg3.wiki/wiki/Vlaakith)...
+    - **Baretha**: Sarth... warrior of [Vlaakith](vlaakith.md)...
     - Who is Vlaakith?
       -
         - **Baretha**: My queen...
 
-- Do you know where the githyanki [crèche](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) is?
+- Do you know where the githyanki [crèche](../locations/creche-yllek.md) is?
   -
     - **Baretha**: Mountains...
     - Can I remove an illithid parasite at the crèche?

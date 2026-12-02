@@ -39,33 +39,33 @@ Female
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Background
 
-[Outlander](https://bg3.wiki/wiki/Outlander)
+[Outlander](../backgrounds/outlander.md)
 
 - Balanced
 
@@ -109,11 +109,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Combat Training**](https://bg3.wiki/wiki/Dwarven_Combat_Training)You have [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Battleaxes](https://bg3.wiki/wiki/Battleaxes), [Handaxes](https://bg3.wiki/wiki/Handaxes), [Light Hammers](https://bg3.wiki/wiki/Light_Hammers), and [Warhammers](https://bg3.wiki/wiki/Warhammers).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Combat Training**](https://bg3.wiki/wiki/Dwarven_Combat_Training)You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -143,7 +143,7 @@ Female
 
 `HeroDwarfFemale`
 
-**Eldra Luthrinnn** is a gold dwarven [Barbarian](https://bg3.wiki/wiki/Barbarian). As a [hireling](https://bg3.wiki/wiki/Hirelings), she can be recruited at camp and respecced at any time.
+**Eldra Luthrinnn** is a gold dwarven [Barbarian](../classes/barbarian.md). As a [hireling](../core-rules/hirelings.md), she can be recruited at camp and respecced at any time.
 
 ## Backstory
 

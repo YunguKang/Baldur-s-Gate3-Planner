@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Celestial](https://bg3.wiki/wiki/Celestial)
+[Celestial](../races/celestial.md)
 
 ### Race
 
-[Celestial](https://bg3.wiki/wiki/Celestial)
+[Celestial](../races/celestial.md)
 
 - Balanced
 - Explorer
@@ -89,7 +89,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
@@ -136,7 +136,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Technical
@@ -157,54 +157,54 @@ wiki_categories:
 
 ## Involvement
 
-Devas can be summoned to a spellcaster's aid with [Planar Ally](https://bg3.wiki/wiki/Planar_Ally) or [Sights of the Seelie: Summon Deva](https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva) from the [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion).
+Devas can be summoned to a spellcaster's aid with [Planar Ally](../spells/level-6/planar-ally.md) or [Sights of the Seelie: Summon Deva](../spells/level-6/sights-of-the-seelie-summon-deva.md) from the [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion).
 
 ## Combat
 
 ### Attacks and actions
 
-[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action) – [Deva Mace](https://bg3.wiki/wiki/Deva_Mace)
+[Concussive Smash](../features/actions/concussive-smash.md) (Action) – [Deva Mace](../equipment/weapons/deva-mace.md)
 
-Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Hit an enemy with all your might to deal damage and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Help](https://bg3.wiki/wiki/Help) (Action)
+[Help](../features/actions/help.md) (Action)
 
-Help up [Downed](https://bg3.wiki/wiki/Downed) characters, or remove Burning, Ensnared, Entangled, Enwebbed, Prone, and Sleeping.
+Help up [Downed](../conditions/downed.md) characters, or remove Burning, Ensnared, Entangled, Enwebbed, Prone, and Sleeping.
 
 - Range: 2 m (7 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Deva Mace](https://bg3.wiki/wiki/Deva_Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Deva Mace](../equipment/weapons/deva-mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Revivify](https://bg3.wiki/wiki/Revivify) (Action)
+[Revivify](../spells/level-3/revivify.md) (Action)
 
-Revive a companion. They return to life with 1 [hit point](https://bg3.wiki/wiki/Hit_Points).
+Revive a companion. They return to life with 1 [hit point](../core-rules/hit-points.md).
 
 - Range: 9 m (30 ft)
 - AoE: 9 m (30 ft) Radius
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite) (Action) – [Deva Mace](https://bg3.wiki/wiki/Deva_Mace)
+[Wrathful Smite](../spells/level-1/wrathful-smite.md) (Action) – [Deva Mace](../equipment/weapons/deva-mace.md)
 
-Your weapon absorbs your wrath as you strike, possibly [Frightening](https://bg3.wiki/wiki/Frightened) your target.
+Your weapon absorbs your wrath as you strike, possibly [Frightening](../conditions/frightened.md) your target.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ## Notes
 
-- A hostile Deva spawns if a character affected by [Castigated By Divinity](https://bg3.wiki/wiki/Castigated_By_Divinity) falls unconscious, is healed, rests, or has [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) cast on them. Natively hostile Devas have [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) and 162 HP.
+- A hostile Deva spawns if a character affected by [Castigated By Divinity](../conditions/castigated-by-divinity.md) falls unconscious, is healed, rests, or has [Remove Curse](../spells/level-3/remove-curse.md) cast on them. Natively hostile Devas have [Extra Attack](../features/passive/extra-attack.md) and 162 HP.
 - [Black Gauntlet Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt) can use [Planar Ally: Deva (Banite)](https://bg3.wiki/wiki/Planar_Ally:_Deva_(Banite)) to summon a unique Deva with red robes and black wings.

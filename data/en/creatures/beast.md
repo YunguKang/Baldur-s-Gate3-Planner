@@ -21,13 +21,13 @@ wiki_categories:
 
 ## Characteristics
 
-Most beasts, though not all of them, resemble common animals. Typically, beasts make frequent use of natural weapons like claws, teeth, and horns to inflict [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing) or [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. Some beasts, like spiders, have additional special (but still natural) abilities like creating webs.
+Most beasts, though not all of them, resemble common animals. Typically, beasts make frequent use of natural weapons like claws, teeth, and horns to inflict [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md) or [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. Some beasts, like spiders, have additional special (but still natural) abilities like creating webs.
 
 ## Types of beasts
 
 ### Alioramus
 
-> Main articles: [Alioramus](https://bg3.wiki/wiki/Alioramus) and [Alioramus](https://forgottenrealms.fandom.com/wiki/Alioramus) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Alioramus](../races/alioramus.md) and [Alioramus](https://forgottenrealms.fandom.com/wiki/Alioramus) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Alioramus are sedulous hunters, their broad jaws capable of crushing a knight's chest through a full inch of iron plate. „
 
@@ -42,7 +42,7 @@ Alioramus are a type of dinosaur beast found in the jungles of [Chult](https://f
 
 ### Badger
 
-> Main articles: [Badger](https://bg3.wiki/wiki/Badger) and [Badger](https://forgottenrealms.fandom.com/wiki/Badger) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Badger](badger.md) and [Badger](https://forgottenrealms.fandom.com/wiki/Badger) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Striped ponderous wanderers of the woods. „
 
@@ -56,7 +56,7 @@ Badgers are burrowing beasts characterized by white stripes, giant claws, and se
 
 ### Bat
 
-> Main articles: [Bat](https://bg3.wiki/wiki/Bat) and [Bat](https://forgottenrealms.fandom.com/wiki/Bat) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Bat](../races/bat.md) and [Bat](https://forgottenrealms.fandom.com/wiki/Bat) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Reliant upon echolocation, bats fill the caves of the world with shrieks like the ghoulish little winged mice they are. „
 
@@ -66,7 +66,7 @@ Bats are small mammalian beasts that fly mainly at night, and navigate and hunt 
 
 ### Bird
 
-> Main articles: [Bird](https://bg3.wiki/wiki/Bird) and [Bird](https://forgottenrealms.fandom.com/wiki/Bird) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Bird](../races/bird.md) and [Bird](https://forgottenrealms.fandom.com/wiki/Bird) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Their melodies fill the woods of Toril with a mellow sweetness, and their feathers paint brush strokes on even the dullest sky. „
 
@@ -82,7 +82,7 @@ Birds are winged creatures with feathers and a lightweight body that allow them 
 
 ### Boar
 
-> Main articles: [Boar](https://bg3.wiki/wiki/Boar) and [Boar](https://forgottenrealms.fandom.com/wiki/Boar) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Boar](../races/boar.md) and [Boar](https://forgottenrealms.fandom.com/wiki/Boar) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Bulky and tusked, wild boar are at their most dangerous during mating season, and can use those tusks and the muscle in their bodies to gore and crush. „
 
@@ -100,7 +100,7 @@ Boar are the wild cousins of the domesticated pig. They frequently use their tus
 
 ### Crab
 
-> Main articles: [Crab](https://bg3.wiki/wiki/Crab) and [Crab](https://forgottenrealms.fandom.com/wiki/Crab) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Crab](../races/crab.md) and [Crab](https://forgottenrealms.fandom.com/wiki/Crab) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ The member of nature's ecological club most likely to pinch your ankles. „
 
@@ -115,7 +115,7 @@ Crabs are multi-legged crustaceans that live in the sea and sport an armoured sh
 
 ### Displacer beast
 
-> Main articles: [Displacer beast](https://bg3.wiki/wiki/Displacer_beast) and [Displacer beast](https://forgottenrealms.fandom.com/wiki/Displacer_beast) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Displacer beast](../races/displacer-beast.md) and [Displacer beast](https://forgottenrealms.fandom.com/wiki/Displacer_beast) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ A displacer beast's coat is slick with illusory magic that can bend light, letting it project images of itself and turn invisible. Adventurers say you can never know a displacer beast's true location - until its claws sink into your belly, that is. „
 
@@ -130,7 +130,7 @@ Displacer beast are cat-like, six-legged magical creatures with a pair of tentac
 
 ### Frog
 
-> Main articles: [Frog](https://bg3.wiki/wiki/Frog) and [Frog](https://forgottenrealms.fandom.com/wiki/Frog) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Frog](../races/frog.md) and [Frog](https://forgottenrealms.fandom.com/wiki/Frog) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ These hopping fellows look terribly unfortunate, which isn't a problem, because they sound absolutely miserable, too. „
 
@@ -159,7 +159,7 @@ Giant Eagle are large carnivorous birds with much larger wingspans. Unlike regul
 
 ### Hyena
 
-> Main articles: [Hyena](https://bg3.wiki/wiki/Hyena) and [Hyena](https://forgottenrealms.fandom.com/wiki/Hyena) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Hyena](../races/hyena.md) and [Hyena](https://forgottenrealms.fandom.com/wiki/Hyena) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Of all subspecies of hyena, only the spotted ones emit that strange cackling giggle that raises the hairs on the neck of a savanna hunter. „
 
@@ -174,7 +174,7 @@ Hyenas are canine-like creatures, but are significantly more feral than dogs. Th
 
 ### Rat
 
-> Main articles: [Rat](https://bg3.wiki/wiki/Rat) and [Rat](https://forgottenrealms.fandom.com/wiki/Rat) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Rat](../races/rat.md) and [Rat](https://forgottenrealms.fandom.com/wiki/Rat) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Sure, they carry disease, but there's something inherently gossip-laden about the expression of a rat, as if they know all your secrets. „
 
@@ -191,7 +191,7 @@ Rats are small rodent creatures that typically reside in sewers, or places with 
 
 ### Raven
 
-> Main articles: [Raven](https://bg3.wiki/wiki/Raven) and [Raven](https://forgottenrealms.fandom.com/wiki/Raven) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Raven](../races/raven.md) and [Raven](https://forgottenrealms.fandom.com/wiki/Raven) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Ravens are often employed as messengers or decorative scene-setting by a certain kind of wizard (the kind that drinks out of skull goblets and owns dribbly candles). „
 
@@ -206,11 +206,11 @@ Ravens are relatively larger and more intelligent versions of birds; they have b
 - [Corvus Major](https://bg3.wiki/wiki/Corvus_Major)
 - [Quothe](https://bg3.wiki/wiki/Quothe)
 - [Raven (white)](https://bg3.wiki/wiki/Raven_(white))
-- [Shadow-Cursed Raven](https://bg3.wiki/wiki/Shadow-Cursed_Raven)
+- [Shadow-Cursed Raven](shadow-cursed-raven.md)
 
 ### Spider
 
-> Main articles: [Spider](https://bg3.wiki/wiki/Spider) and [Spider](https://forgottenrealms.fandom.com/wiki/Spider) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Spider](../races/spider.md) and [Spider](https://forgottenrealms.fandom.com/wiki/Spider) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Eight-legged, spindly, and generally awful. „
 
@@ -225,14 +225,14 @@ Spiders are eight-legged invertebrates that are characterized by their many legs
 - [Aranea Major](https://bg3.wiki/wiki/Aranea_Major)
 - [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata)
 - [Combustion Belly Spiderling](https://bg3.wiki/wiki/Combustion_Belly_Spiderling)
-- [Crag Spider](https://bg3.wiki/wiki/Crag_Spider)
+- [Crag Spider](crag-spider.md)
 - [Larger Giant Spider](https://bg3.wiki/wiki/Larger_Giant_Spider)
 - [Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider)
 - [Sword Spider](https://bg3.wiki/wiki/Sword_Spider)
 
 ### Wolf
 
-> Main articles: [Wolf](https://bg3.wiki/wiki/Wolf) and [Wolf](https://forgottenrealms.fandom.com/wiki/Wolf) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Wolf](../races/wolf.md) and [Wolf](https://forgottenrealms.fandom.com/wiki/Wolf) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Furtive pack animals roaming the wilderness, wolves are wary of attacking creatures unless driven to ferocity by territorialism or hunger. „
 
@@ -245,38 +245,38 @@ Wolves are wilder, larger versions of dogs. Although some of them can be loners,
 - [Lupus](https://bg3.wiki/wiki/Lupus)
 - [Lupus Major](https://bg3.wiki/wiki/Lupus_Major)
 - [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
-- [Dire Wolf](https://bg3.wiki/wiki/Dire_Wolf)
+- [Dire Wolf](dire-wolf.md)
 - [Dire Wolf (wild shape)](https://bg3.wiki/wiki/Dire_Wolf_(wild_shape))
 
 ### Other beasts
 
 - [Cat](https://bg3.wiki/wiki/Cat_(wild_shape))
 - [Chicken](https://bg3.wiki/wiki/Chicken)
-- [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9)
-- [Dilophosaurus](https://bg3.wiki/wiki/Dilophosaurus)
-- [Dog](https://bg3.wiki/wiki/Dog)
-- [Owlbear](https://bg3.wiki/wiki/Owlbear)
-- [Ox](https://bg3.wiki/wiki/Ox)
+- [Deep Rothé](deep-rothe.md)
+- [Dilophosaurus](dilophosaurus.md)
+- [Dog](dog.md)
+- [Owlbear](owlbear.md)
+- [Ox](../races/ox.md)
 - [Pig](https://bg3.wiki/wiki/Pig)
-- [Rabbit](https://bg3.wiki/wiki/Rabbit)
-- [Squirrel](https://bg3.wiki/wiki/Squirrel)
-- [Sheep](https://bg3.wiki/wiki/Sheep)
+- [Rabbit](rabbit.md)
+- [Squirrel](squirrel.md)
+- [Sheep](sheep.md)
 
 ## Related items
 
 - [Arrow of Beast Slaying](https://bg3.wiki/wiki/Arrow_of_Beast_Slaying) - consumable arrow which deals double damage against beast targets.
 - [Hoots' Hooch](https://bg3.wiki/wiki/Hoots'_Hooch) - [Hoots' Hooch: Beast Tongue](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) grants [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) checks and [Animal Handling](../core-rules/skills/animal-handling.md) checks against Beasts.
-- [Nature's Snare](https://bg3.wiki/wiki/Nature's_Snare) - [Ensnares](../conditions/ensnared-ensnaring-strike.md) targets only if they are not a plant or a beast.
-- [Rat Bat](https://bg3.wiki/wiki/Rat_Bat) - [Advantage](../core-rules/advantage.md) on attack rolls against beasts
-- [The Oak Father's Embrace](https://bg3.wiki/wiki/The_Oak_Father's_Embrace) - beasts that strike the wearer deal extra [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [Nature's Snare](../equipment/weapons/natures-snare.md) - [Ensnares](../conditions/ensnared-ensnaring-strike.md) targets only if they are not a plant or a beast.
+- [Rat Bat](../equipment/weapons/rat-bat.md) - [Advantage](../core-rules/advantage.md) on attack rolls against beasts
+- [The Oak Father's Embrace](../equipment/armour/the-oak-fathers-embrace.md) - beasts that strike the wearer deal extra [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Related spells and abilities
 
-- [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) - applies [Charmed](../conditions/charmed.md) to beasts
-- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - can only be used on [Monstrosities](https://bg3.wiki/wiki/Monstrosity), [Humanoids](https://bg3.wiki/wiki/Humanoid), or Beasts
+- [Animal Friendship](../spells/level-1/animal-friendship.md) - applies [Charmed](../conditions/charmed.md) to beasts
+- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - can only be used on [Monstrosities](monstrosity.md), [Humanoids](../races/humanoid.md), or Beasts
 - [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura) - beasts have [Disadvantage](../core-rules/advantage.md) on saving throws within 3 m (10 ft) of the creature with the aura
-- [Charm Animals and Plants](https://bg3.wiki/wiki/Charm_Animals_and_Plants) - applies [Charmed](../conditions/charmed.md) to all nearby beasts and plants
-- [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) - allows the caster to control a beast for up to 10 turns
+- [Charm Animals and Plants](../features/actions/charm-animals-and-plants.md) - applies [Charmed](../conditions/charmed.md) to all nearby beasts and plants
+- [Dominate Beast](../spells/level-4/dominate-beast.md) - allows the caster to control a beast for up to 10 turns
 - [Fear Aura](https://bg3.wiki/wiki/Fear_Aura) - Fear only applies to beasts and humanoids
-- [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) - can only be used on beasts and humanoids
-- [Speak with Animals](../spells/level-1/speak-with-animals.md), [Beast Speech](https://bg3.wiki/wiki/Beast_Speech), [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking) - allows speaking to most beasts
+- [Fungal Infestation](../features/actions/fungal-infestation.md) - can only be used on beasts and humanoids
+- [Speak with Animals](../spells/level-1/speak-with-animals.md), [Beast Speech](../features/passive/beast-speech.md), [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md) - allows speaking to most beasts

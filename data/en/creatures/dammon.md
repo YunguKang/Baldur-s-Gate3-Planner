@@ -43,11 +43,11 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Hometown
 
@@ -61,19 +61,19 @@ Smith<br>Infernal Mechanic
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -127,9 +127,9 @@ Smith<br>Infernal Mechanic
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -179,9 +179,9 @@ Smith<br>Infernal Mechanic
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,9 +231,9 @@ Smith<br>Infernal Mechanic
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -277,38 +277,38 @@ Smith<br>Infernal Mechanic
 
 ## Involvement
 
-Dammon is first located at his forge in the [Hollow](https://bg3.wiki/wiki/Hollow) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). He describes himself as a "bread-and-butter [tinsmith](https://en.wikipedia.org/wiki/Tinsmith)" before the events of [Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Descent_into_Avernus) and Elturel being pulled into the Hells.
+Dammon is first located at his forge in the [Hollow](../locations/the-hollow.md) in the [Emerald Grove](../locations/emerald-grove.md). He describes himself as a "bread-and-butter [tinsmith](https://en.wikipedia.org/wiki/Tinsmith)" before the events of [Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Descent_into_Avernus) and Elturel being pulled into the Hells.
 
 A few of his lines of dialogue reveal that, after Elturel's fall, Dammon spent a fair amount of time in the Hells working with Infernal machinery. He mentions that his captors were vicious, but thought him useful; they drafted him to an Infernal forge as a blacksmith. This is where much of his knowledge of Infernal metals comes from. The descriptions of several items contain quotes from Dammon about his time in the forge of [Carixim](https://bg3.wiki/wiki/Carixim).
 
-If Dammon survives throughout the story, he journeys to other locations in all acts of the game. As the only merchant reliably accessible through all three acts, he is an excellent candidate for an early investment in good [attitude](https://bg3.wiki/wiki/Trading_and_item_pricing). He is at:
+If Dammon survives throughout the story, he journeys to other locations in all acts of the game. As the only merchant reliably accessible through all three acts, he is an excellent candidate for an early investment in good [attitude](../core-rules/trading-and-item-pricing.md). He is at:
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow)[1] at X: 180 Y: 561 in [Act One](https://bg3.wiki/wiki/Act_One).
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)[2] at X: -35 Y: 169 in [Act Two](https://bg3.wiki/wiki/Act_Two).
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine)[3] at X: -2 Y: -8 in [Act Three](https://bg3.wiki/wiki/Act_Three).
-- [High Hall](https://bg3.wiki/wiki/High_Hall) as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies), although he cannot be traded with
+- [The Hollow](../locations/the-hollow.md)[1] at X: 180 Y: 561 in [Act One](../quests/acts/act-one.md).
+- [Last Light Inn](../locations/last-light-inn.md)[2] at X: -35 Y: 169 in [Act Two](../quests/acts/act-two.md).
+- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine)[3] at X: -2 Y: -8 in [Act Three](../quests/acts/act-three.md).
+- [High Hall](../locations/high-hall.md) as part of [Gather Your Allies](../quests/gather-your-allies-quest.md), although he cannot be traded with
 
 ### Fixing Karlach's heart
 
-Dammon is the only infernal mechanic in the game, and is part of [Karlach's](https://bg3.wiki/wiki/Karlach) personal quest, [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion%27s_Heart). It cannot be progressed any further if Dammon dies before its completion.
+Dammon is the only infernal mechanic in the game, and is part of [Karlach's](karlach.md) personal quest, [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart). It cannot be progressed any further if Dammon dies before its completion.
 
 ### Crafting special equipment
 
 Dammon can craft unique equipment for the party if given the right materials.
 
-- With [Devilfoil Masks](https://bg3.wiki/wiki/Devilfoil_Mask) he can craft:
+- With [Devilfoil Masks](../equipment/headwear/devilfoil-mask.md) he can craft:
   - [Orthon Explosive](https://bg3.wiki/wiki/Orthon_Explosive)
 
-- With [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) (or [Infernal Alloy](https://bg3.wiki/wiki/Infernal_Alloy)) he can craft items from the Flawed Helldusk equipment set:[4]
-  - [Flawed Helldusk Armour](https://bg3.wiki/wiki/Flawed_Helldusk_Armour)
+- With [Infernal Iron](../items/other/infernal-iron.md) (or [Infernal Alloy](https://bg3.wiki/wiki/Infernal_Alloy)) he can craft items from the Flawed Helldusk equipment set:[4]
+  - [Flawed Helldusk Armour](../equipment/armour/flawed-helldusk-armour.md)
   - [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
-  - [Flawed Helldusk Helmet](https://bg3.wiki/wiki/Flawed_Helldusk_Helmet)
+  - [Flawed Helldusk Helmet](../equipment/headwear/flawed-helldusk-helmet.md)
 
-Crafting any of these equipment for the first time grants the [Hellish Armaments](https://bg3.wiki/wiki/Guild_Artisan#Hellish_Armaments) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+Crafting any of these equipment for the first time grants the [Hellish Armaments](../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
 After Dammon crafts all of the pieces of the Helldusk set, the option of trading any additional Infernal Iron or Infernal Alloy is no longer available.
 
-Within Act Two, any special equipment can only be crafted before the party enters the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) in [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). After this, if Dammon survives, he remains at Last Light Inn, but only his trading menu is available.
+Within Act Two, any special equipment can only be crafted before the party enters the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) in [Gauntlet of Shar](../locations/gauntlet-of-shar.md). After this, if Dammon survives, he remains at Last Light Inn, but only his trading menu is available.
 
 ## Items sold
 
@@ -318,30 +318,30 @@ The items Dammon sells in Act One are available in all three acts.
 
 *Corresponds to `DEN_Weaponsmith_Trade`*
 
-- [Hunting Shortbow](https://bg3.wiki/wiki/Hunting_Shortbow)
+- [Hunting Shortbow](../equipment/weapons/hunting-shortbow.md)
 - [Safeguard Shield](https://bg3.wiki/wiki/Safeguard_Shield)
 
 ### Act Two
 
 *Corresponds to `HAV_Weaponsmith_Trade`*
 
-- [Charge-Bound Warhammer](https://bg3.wiki/wiki/Charge-Bound_Warhammer)
-- [Darkfire Shortbow](https://bg3.wiki/wiki/Darkfire_Shortbow)
-- [Harmonium Halberd](https://bg3.wiki/wiki/Harmonium_Halberd)
-- [Sword of Clutching Umbra](https://bg3.wiki/wiki/Sword_of_Clutching_Umbra)
-- [Sword of Life Stealing](https://bg3.wiki/wiki/Sword_of_Life_Stealing)
+- [Charge-Bound Warhammer](../equipment/weapons/charge-bound-warhammer.md)
+- [Darkfire Shortbow](../equipment/weapons/darkfire-shortbow.md)
+- [Harmonium Halberd](../equipment/weapons/harmonium-halberd.md)
+- [Sword of Clutching Umbra](../equipment/weapons/sword-of-clutching-umbra.md)
+- [Sword of Life Stealing](../equipment/weapons/sword-of-life-stealing.md)
 - [Swordmaster Gloves](https://bg3.wiki/wiki/Swordmaster_Gloves)
-- [Thermodynamo Axe](https://bg3.wiki/wiki/Thermodynamo_Axe)
-- [Thorn Blade](https://bg3.wiki/wiki/Thorn_Blade)
+- [Thermodynamo Axe](../equipment/weapons/thermodynamo-axe.md)
+- [Thorn Blade](../equipment/weapons/thorn-blade.md)
 
 ### Act Three
 
 *Corresponds to `LOW_Weaponsmith_Trade`*
 
-- [Armour of Persistence](https://bg3.wiki/wiki/Armour_of_Persistence)
-- [Boots of Persistence](https://bg3.wiki/wiki/Boots_of_Persistence)
+- [Armour of Persistence](../equipment/armour/armour-of-persistence.md)
+- [Boots of Persistence](../equipment/footwear/boots-of-persistence.md)
 - [Legacy of the Masters](https://bg3.wiki/wiki/Legacy_of_the_Masters)
-- [Unwanted Masterwork Scalemail](https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail)
+- [Unwanted Masterwork Scalemail](../equipment/armour/unwanted-masterwork-scalemail.md)
 
 ### Other
 
@@ -354,7 +354,7 @@ The items Dammon sells in Act One are available in all three acts.
 Items of following trader tables are possibly sold by Dammon:
 
 - [Adjusted Ranged Equipment Trader Table](https://bg3.wiki/wiki/Adjusted_Ranged_Equipment_Trader_Table)
-- [Armour Trader Table](https://bg3.wiki/wiki/Armour_Trader_Table)
+- [Armour Trader Table](../unsorted/armour-trader-table.md)
 - [Dye Subtable](https://bg3.wiki/wiki/Dye_Subtable)
 - [Magic Armour Trader Table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table)
 - [Melee Weapon Trader Table](https://bg3.wiki/wiki/Melee_Weapon_Trader_Table)
@@ -362,22 +362,22 @@ Items of following trader tables are possibly sold by Dammon:
 
 ## Loot
 
-Next to a part of the wares he sells, Dammon can also be looted for [The Forge Key](https://bg3.wiki/wiki/The_Forge_Key) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Next to a part of the wares he sells, Dammon can also be looted for [The Forge Key](https://bg3.wiki/wiki/The_Forge_Key) in [Act Three](../quests/acts/act-three.md).
 
 ## Related literature
 
-- [Dammon's Journal](https://bg3.wiki/wiki/Dammon%27s_Journal)
+- [Dammon's Journal](https://bg3.wiki/wiki/Dammon's_Journal)
 - [Letter from Dammon](https://bg3.wiki/wiki/Letter_from_Dammon)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
 - [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
-- [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion%27s_Heart)
+- [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart)
 
 ## Notes and References
 
 1. ↑ Dammon shares the fate of the other tiefling refugees in [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) and becomes unavailable between its conclusion and reaching Last Light Inn.
-2. ↑ Dammon becomes unavailable when the party enter the Mind Flayer Colony near the end of Act Two and only reappears in the [Lower City](https://bg3.wiki/wiki/Lower_City) in Act Three.
-3. ↑ A quest line involving Dammon and the Forge of the Nine appears to have been cut during development. See: [Cut and unimplemented content#Dammon](https://bg3.wiki/wiki/Cut_and_unimplemented_content#Dammon)
-4. ↑ Normally, asking Dammon to create one of the Flawed Helldusk items requires a piece of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron).
+2. ↑ Dammon becomes unavailable when the party enter the Mind Flayer Colony near the end of Act Two and only reappears in the [Lower City](../locations/lower-city.md) in Act Three.
+3. ↑ A quest line involving Dammon and the Forge of the Nine appears to have been cut during development. See: [Cut and unimplemented content#Dammon](../meta/cut-and-unimplemented-content.md)
+4. ↑ Normally, asking Dammon to create one of the Flawed Helldusk items requires a piece of [Infernal Iron](../items/other/infernal-iron.md).

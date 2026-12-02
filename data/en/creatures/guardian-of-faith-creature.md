@@ -40,7 +40,7 @@ Construct
 
 ### Race
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 - Balanced
 
@@ -88,23 +88,23 @@ Construct
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 - [**Retaliation**](https://bg3.wiki/wiki/Retaliation)Strike back at the next enemy that attacks you.
 
-**Guardian of Faith** is a summonable [Construct](https://bg3.wiki/wiki/Construct) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Guardian of Faith** is a summonable [Construct](construct.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Guardians of Faith can be summoned with the [level 4 Conjuration spell](https://bg3.wiki/wiki/Spells#Level_4_Spells), [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith).
+Guardians of Faith can be summoned with the [level 4 Conjuration spell](../spells/spells.md), [Guardian of Faith](../spells/level-4/guardian-of-faith.md).
 
-One Guardian of Faith can be found in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) guarding a pile of skeletons. The Cleric who summoned it, was one of those skeletons ([Last Notes of a Monk](https://bg3.wiki/wiki/Last_Notes_of_a_Monk)). The fact that it is a permanent Guardian is attributed to a blessing of [Lathander](https://bg3.wiki/wiki/Lathander).
+One Guardian of Faith can be found in the [Rosymorn Monastery](../locations/rosymorn-monastery.md) guarding a pile of skeletons. The Cleric who summoned it, was one of those skeletons ([Last Notes of a Monk](https://bg3.wiki/wiki/Last_Notes_of_a_Monk)). The fact that it is a permanent Guardian is attributed to a blessing of [Lathander](lathander.md).
 
 ## Combat
 
-Acting as immobile sentries, Guardians of Faith attack any enemies who get within range. Guardians of Faith take damage with every attack they make. The only action available to Guardians of Faith is [Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian) which deals equal [Radiant](https://bg3.wiki/wiki/Radiant) damage to the target and guardian. The guardian can trigger this attack in three different ways:
+Acting as immobile sentries, Guardians of Faith attack any enemies who get within range. Guardians of Faith take damage with every attack they make. The only action available to Guardians of Faith is [Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian) which deals equal [Radiant](../core-rules/damage-types/radiant.md) damage to the target and guardian. The guardian can trigger this attack in three different ways:
 
-- As a normal [Action](https://bg3.wiki/wiki/Resources#Action) on their turn (via [Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian))
+- As a normal [Action](../core-rules/resources.md) on their turn (via [Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian))
 - As an entirely free reaction when an enemy enters their 3 m (10 ft) attack range (via [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith_(passive_feature)))
 - As an entirely free reaction when an enemy in range attacks an ally (via [Divine Retaliation](https://bg3.wiki/wiki/Divine_Retaliation))
 
-Guardians of Faith do not have a traditional [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) and make reaction attacks against enemies entering their range rather than leaving it. Their reactions do not consume any [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource and are thus limited only by the amount of hit points the guardian has.
+Guardians of Faith do not have a traditional [Opportunity Attack](../features/passive/opportunity-attack.md) and make reaction attacks against enemies entering their range rather than leaving it. Their reactions do not consume any [Reaction](../core-rules/resources.md) resource and are thus limited only by the amount of hit points the guardian has.
 
 ### Attacks and actions
 
@@ -112,7 +112,7 @@ Guardians of Faith do not have a traditional [Opportunity Attack](https://bg3.wi
 
 Channel the power of your deity in your sword strike to protect the cleric that brought you into being.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
 [Divine Retaliation](https://bg3.wiki/wiki/Divine_Retaliation)

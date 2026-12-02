@@ -39,21 +39,21 @@ Male
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -61,11 +61,11 @@ Male
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 ### Background
 
-[Folk Hero](https://bg3.wiki/wiki/Folk_Hero)
+[Folk Hero](../backgrounds/folk-hero.md)
 
 - Balanced
 
@@ -109,9 +109,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -141,7 +141,7 @@ Male
 
 `HeroTieflingMale`
 
-**Danton** is a [Mephistopheles Tiefling](https://bg3.wiki/wiki/Mephistopheles_Tiefling) [Druid](https://bg3.wiki/wiki/Druid). As a [hireling](https://bg3.wiki/wiki/Hirelings), he can be recruited at camp and respecced at any time.
+**Danton** is a [Mephistopheles Tiefling](../races/tiefling.md) [Druid](../classes/druid.md). As a [hireling](../core-rules/hirelings.md), he can be recruited at camp and respecced at any time.
 
 ## Backstory
 

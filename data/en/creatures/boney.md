@@ -40,11 +40,11 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ### Family
 
@@ -58,11 +58,11 @@ Male
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Mephit](https://bg3.wiki/wiki/Mephit)
+[Mephit](../races/mephit.md)
 
 - Balanced
 - Tactician
@@ -107,9 +107,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -151,9 +151,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -173,7 +173,7 @@ Male
 
 `WYR_Circus_Sculptor`
 
-**Boney** is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+**Boney** is a [Mud Mephit](mud-mephit.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
 > “ Boney, at your service. That there is my darling wife Stoney. Is she not magnificent? „
 
@@ -183,12 +183,12 @@ Male
 
 Boney and his wife [Stoney](https://bg3.wiki/wiki/Stoney) run *Stoney and Boney's Bespoke Creations*, with Boney handling sales and Stoney sculpting. Boney is cheerful and very vocal about his absolute adoration for his talented wife.
 
-The player character can purchase a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur%27s_Gate) of themselves for 5000 gold. This statue will remain in camp and grant a permanent [Sweet Stone Features](https://bg3.wiki/wiki/Sweet_Stone_Features) to whomever it depicts. The player character can choose through dialogue to have the statue depicting them armed (including their head gear and instrument even if hidden), in their camp clothing, or in the nude. Boney thanks for their purchase and reveals that the funds going towards his and his wife's trip to the [Moonshae Isles](https://forgottenrealms.fandom.com/wiki/Moonshae_Isles).
+The player character can purchase a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur's_Gate) of themselves for 5000 gold. This statue will remain in camp and grant a permanent [Sweet Stone Features](../conditions/sweet-stone-features.md) to whomever it depicts. The player character can choose through dialogue to have the statue depicting them armed (including their head gear and instrument even if hidden), in their camp clothing, or in the nude. Boney thanks for their purchase and reveals that the funds going towards his and his wife's trip to the [Moonshae Isles](https://forgottenrealms.fandom.com/wiki/Moonshae_Isles).
 
 Ordering a statue may grant one or both of the following inspirations (regardless of which party member would be depicted by the mephit):
 
-- [Encouraging Local Artists](https://bg3.wiki/wiki/Guild_Artisan#Encouraging_Local_Artists) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background)
-- [First of Many](https://bg3.wiki/wiki/Haunted_One#First_of_Many) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
+- [Encouraging Local Artists](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
+- [First of Many](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
 
 When in conversation with Boney, the party can make a remark about Boney's wife Stoney.
 
@@ -203,7 +203,7 @@ Boney cannot be pickpocketed, and thus the 5000 gold is irretrievable without ki
 
 ## Combat
 
-As he is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit), he has the same abilities.
+As he is a [Mud Mephit](mud-mephit.md), he has the same abilities.
 
 ### Attacks and actions
 
@@ -211,11 +211,11 @@ As he is a [Mud Mephit](https://bg3.wiki/wiki/Mud_Mephit), he has the same abili
 
 Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy) and hurting them.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -225,7 +225,7 @@ Fly to a target position
 
 Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 

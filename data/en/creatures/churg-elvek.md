@@ -34,21 +34,21 @@ Male
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -110,8 +110,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,8 +165,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,8 +220,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -245,7 +245,7 @@ Male
 
 `BG_Bandit`
 
-**Churg Elvek** is a [Human](https://bg3.wiki/wiki/Human) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He is near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), fomenting a mob of people ready to bring [Volo](https://bg3.wiki/wiki/Volo) to "justice".
+**Churg Elvek** is a [Human](../races/human.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). He is near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), fomenting a mob of people ready to bring [Volo](volo.md) to "justice".
 
 > “ Today, citizens, we rid ourselves of this cankerous sore. Today, we burn away all falsehoods. Today, we will be divided no longer, for today we rise in TRUTH! „
 
@@ -255,9 +255,9 @@ Male
 
 ### Act Three
 
-As the party approach the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), they can come across Churg Elvek and his mob, as well as Volo who is tied up to several [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel). Upon approach, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can intervene or draw their weapons after which Churg and his mob attack.
+As the party approach the [Steel Watch Foundry](../locations/steel-watch-foundry.md), they can come across Churg Elvek and his mob, as well as Volo who is tied up to several [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel). Upon approach, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can intervene or draw their weapons after which Churg and his mob attack.
 
-If [Minsc](https://bg3.wiki/wiki/Minsc) is present, he comments on the situation and a fight begins.
+If [Minsc](minsc.md) is present, he comments on the situation and a fight begins.
 
 ## Combat
 
@@ -265,15 +265,15 @@ If [Minsc](https://bg3.wiki/wiki/Minsc) is present, he comments on the situation
 
 [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(action))
 
-Make nearby foes [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage, unless they are [Resistant](https://bg3.wiki/wiki/Resistant) or [Immune](https://bg3.wiki/wiki/Immune) to it.
+Make nearby foes [Vulnerable](../core-rules/resistances.md) to Piercing damage, unless they are [Resistant](../core-rules/resistances.md) or [Immune](../core-rules/resistances.md) to it.
 
-Creatures that can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) are immune to this aura.*[[See: Bugs](https://bg3.wiki/wiki/Aura_of_Murder_(action)#Bugs)]*
+Creatures that can't be [Frightened](../conditions/frightened.md) are immune to this aura.*[[See: Bugs](https://bg3.wiki/wiki/Aura_of_Murder_(action)#Bugs)]*
 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -281,9 +281,9 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Dagger](../equipment/weapons/dagger.md) - 3x
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ### Allies
 

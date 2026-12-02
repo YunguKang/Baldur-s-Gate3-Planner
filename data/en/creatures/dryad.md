@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 - Balanced
 - Explorer
@@ -87,9 +87,9 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Explorer Difficulty Stats
 
@@ -135,9 +135,9 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Tactician Difficulty Stats
 
@@ -183,9 +183,9 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Technical
 
@@ -215,11 +215,11 @@ wiki_categories:
 
 `Dryad_ConjureWoodlandBeings`
 
-**Dryads** are a non-playable [Fey](https://bg3.wiki/wiki/List_of_Creature_Types#Fey) creature found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Dryads** are a non-playable [Fey](../lists/list-of-creature-types.md) creature found in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## About Dryads
 
-Dryads channel powerful [druidic powers](https://bg3.wiki/wiki/Druid), allowing them to entangle their enemies and call forth [Wood Woads](https://bg3.wiki/wiki/Wood_Woad) for help. They can be summoned through the spell [Conjure Woodland Being](https://bg3.wiki/wiki/Conjure_Woodland_Being), a level four spell available to level 7 [Druids](https://bg3.wiki/wiki/Druid).
+Dryads channel powerful [druidic powers](../classes/druid.md), allowing them to entangle their enemies and call forth [Wood Woads](wood-woad.md) for help. They can be summoned through the spell [Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md), a level four spell available to level 7 [Druids](../classes/druid.md).
 
 ## Combat
 
@@ -227,30 +227,30 @@ Dryads channel powerful [druidic powers](https://bg3.wiki/wiki/Druid), allowing 
 
 [Entangle](https://bg3.wiki/wiki/Entangle_(Dryad)) (Action)
 
-Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled) them.
+Create a vine surface, slowing down creatures, possibly [Entangling](../conditions/entangled.md) them.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
 [Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) (Action)
 
-Summon a [Wood Woad](https://bg3.wiki/wiki/Wood_Woad) bound to your tree to fight alongside you.
+Summon a [Wood Woad](wood-woad.md) bound to your tree to fight alongside you.
 
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Spike Growth](https://bg3.wiki/wiki/Spike_Growth) (Action + Level 2 Spell Slot)
+[Spike Growth](../spells/level-2/spike-growth.md) (Action + Level 2 Spell Slot)
 
-Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage for every 1.5 m (5 ft) it moves.
+Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../core-rules/damage-types/piercing.md) damage for every 1.5 m (5 ft) it moves.
 
-The spikes are [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), halving a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+The spikes are [Difficult Terrain](../conditions/difficult-terrain.md), halving a creature's [Movement Speed](../core-rules/resources.md).
 
 - Range: 18 m (60 ft)
 
 [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) (Bonus Action)
 
-Your [staff](https://bg3.wiki/wiki/Quarterstaff) or [club](https://bg3.wiki/wiki/Club) becomes magical: it deals 4d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and uses your [Spellcasting Ability](https://bg3.wiki/wiki/Ability_Score_Modifier) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Your [staff](../equipment/weapons/quarterstaff.md) or [club](../equipment/weapons/club.md) becomes magical: it deals 4d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../core-rules/abilities.md) for [Attack Rolls](../core-rules/attacks.md).
 
 - Range: Self
 
@@ -264,6 +264,6 @@ Your [staff](https://bg3.wiki/wiki/Quarterstaff) or [club](https://bg3.wiki/wiki
 
 ## Notes
 
-- A dryad's default attack deals 3d6+1 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- In addition to [Grasp of the Forest](https://bg3.wiki/wiki/Grasp_of_the_Forest), both the default attack and [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) have also another passive which can [Entangle](https://bg3.wiki/wiki/Entangled) the target. It does not have a specific name, and the save in battle log is shown as *against Main Hand Attack*. It uses a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- A dryad's default attack deals 3d6+1 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
+- In addition to [Grasp of the Forest](https://bg3.wiki/wiki/Grasp_of_the_Forest), both the default attack and [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) have also another passive which can [Entangle](../conditions/entangled.md) the target. It does not have a specific name, and the save in battle log is shown as *against Main Hand Attack*. It uses a [DC](../core-rules/dice-rolls.md) 13 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
 - If spilt, dryad blood turns into [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) on the ground.

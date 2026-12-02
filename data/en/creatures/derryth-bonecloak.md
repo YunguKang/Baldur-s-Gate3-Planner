@@ -42,33 +42,33 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Family
 
-[Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) (husband)
+[Baelen Bonecloak](baelen-bonecloak.md) (husband)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 
@@ -124,9 +124,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -170,7 +170,7 @@ Female
 
 `LOW_Apothecary_Bonecloak_HasNobleStalk`
 
-**Derryth Bonecloak** is a [gold dwarf](https://bg3.wiki/wiki/Gold_dwarf) and [trader](https://bg3.wiki/wiki/Trader) in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto).
+**Derryth Bonecloak** is a [gold dwarf](../races/dwarf.md) and [trader](../core-rules/traders.md) in [Ebonlake Grotto](../unsorted/ebonlake-grotto.md).
 
 > “ Look at that. Got my useless old man back. „
 
@@ -180,13 +180,13 @@ Female
 
 ### Act One
 
-> Main article: [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+> Main article: [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 
-Derryth waits impatiently near the western entrance of the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) for her husband, [Baelen](https://bg3.wiki/wiki/Baelen_Bonecloak), to return from picking mushrooms. When a party member speaks to her for the first time, she asks if they have seen her husband. If not, they can ask about Baelen, which reveals – alongside her low opinion of him – that she sent Baelen on an errand he has yet to return from. She welcomes the party to find him, but refuses to pay a ransom if he is found and returned.
+Derryth waits impatiently near the western entrance of the [Myconid Colony](../unsorted/ebonlake-grotto.md) for her husband, [Baelen](baelen-bonecloak.md), to return from picking mushrooms. When a party member speaks to her for the first time, she asks if they have seen her husband. If not, they can ask about Baelen, which reveals – alongside her low opinion of him – that she sent Baelen on an errand he has yet to return from. She welcomes the party to find him, but refuses to pay a ransom if he is found and returned.
 
-If Baelen is rescued, Derryth rewards the party with the [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo). She begrudgingly thanks the party and explains that she and her husband arrived in the [Underdark](https://bg3.wiki/wiki/Underdark) to collect [Noblestalk](https://bg3.wiki/wiki/Noblestalk), a mushroom with incredible restorative abilities. She needs it to save their shop [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) because Baelen has nearly bankrupted the store to purchase alcohol. If the party obtains a Noblestalk, Derryth asks for the mushroom but offers nothing in return. If a party member gives Derryth the Noblestalk, she thanks them and encourages them to visit her at Bonecloak's Apothecary when they reach The Gate.[1]
+If Baelen is rescued, Derryth rewards the party with the [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo). She begrudgingly thanks the party and explains that she and her husband arrived in the [Underdark](../locations/underdark.md) to collect [Noblestalk](../items/other/noblestalk.md), a mushroom with incredible restorative abilities. She needs it to save their shop [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in [Baldur's Gate](../locations/baldurs-gate.md) because Baelen has nearly bankrupted the store to purchase alcohol. If the party obtains a Noblestalk, Derryth asks for the mushroom but offers nothing in return. If a party member gives Derryth the Noblestalk, she thanks them and encourages them to visit her at Bonecloak's Apothecary when they reach The Gate.[1]
 
-Alternatively, the party can withhold the mushroom from Derryth, asking her to beg. Selecting and passing one of the following options results in Derryth offering her wedding ring, a [Tarnished Ring](https://bg3.wiki/wiki/Tarnished_Ring):
+Alternatively, the party can withhold the mushroom from Derryth, asking her to beg. Selecting and passing one of the following options results in Derryth offering her wedding ring, a [Tarnished Ring](../equipment/rings/tarnished-ring.md):
 
 [2]
 
@@ -197,11 +197,11 @@ Alternatively, the party can withhold the mushroom from Derryth, asking her to b
 
 ### Act Three
 
-If Baelen is rescued in the Underdark, he and Derryth journey to [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+If Baelen is rescued in the Underdark, he and Derryth journey to [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in the [Lower City](../locations/lower-city.md).
 
 If Baelen is not rescued, then Derryth manages the store alone, melancholic of her late husband and lamenting that they both deserved better. She believes Baelen's soul found its way to The [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement), wasting away unclaimed as a faithless. The party can encourage one of three cats near the store – [Barsik](https://bg3.wiki/wiki/Barsik), [Malta](https://bg3.wiki/wiki/Malta), or [Myshka](https://bg3.wiki/wiki/Myshka) – to join Derryth in her shop so that she is less lonely.[3]
 
-If Derryth was given a Noblestalk in the Underdark, then she sells 2-3 Noblestalks in her shop, which are refreshed after every [long rest](https://bg3.wiki/wiki/Long_Rest). Unlike the Noblestalk found in the Underdark, the ones in her store cannot restore lost memories for [Shadowheart](https://bg3.wiki/wiki/Shadowheart) or the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge).
+If Derryth was given a Noblestalk in the Underdark, then she sells 2-3 Noblestalks in her shop, which are refreshed after every [long rest](../core-rules/resting.md). Unlike the Noblestalk found in the Underdark, the ones in her store cannot restore lost memories for [Shadowheart](shadowheart.md) or the [Dark Urge](the-dark-urge-origin.md).
 
 Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, he manages the store alone and has no Noblestalk to sell. Derryth then moves to the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), where she thanks the party for healing Baelen because it finally gave her the courage leave him forever. She comments that she does not have much to her name now, but the freedom and peace of mind are worth it.
 
@@ -213,45 +213,45 @@ Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, 
 
 **Accessories**
 
-- [Amulet of Restoration](https://bg3.wiki/wiki/Amulet_of_Restoration)
-- [Caustic Band](https://bg3.wiki/wiki/Caustic_Band)
-- [Ring of Jumping](https://bg3.wiki/wiki/Ring_of_Jumping)
+- [Amulet of Restoration](../equipment/amulets/amulet-of-restoration.md)
+- [Caustic Band](../equipment/rings/caustic-band.md)
+- [Ring of Jumping](../equipment/rings/ring-of-jumping.md)
 
 **Armour**
 
 - [Gloves of Hail of Thorns](https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns)
-- [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist%27s_Gloves)
+- [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist's_Gloves)
 
 **Consumables**
 
-- [Noblestalk](https://bg3.wiki/wiki/Noblestalk) - only in Act 3 and only if the party gave her the Noblestalk in Act 1
+- [Noblestalk](../items/other/noblestalk.md) - only in Act 3 and only if the party gave her the Noblestalk in Act 1
 - Various alchemical ingredients
 
 **Weapons**
 
-- [Corrosive Flail](https://bg3.wiki/wiki/Corrosive_Flail)
-- [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1)
-- [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
-- [Shortbow +1](https://bg3.wiki/wiki/Shortbow_%2B1)
+- [Corrosive Flail](../equipment/weapons/corrosive-flail.md)
+- [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md)
+- [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
+- [Shortbow +1](../equipment/weapons/shortbow-plus-1.md)
 
 ## Related literature
 
 - [A letter from the Healer](https://bg3.wiki/wiki/A_letter_from_the_Healer)
-- [Baelen's Alchemical Notes](https://bg3.wiki/wiki/Baelen%27s_Alchemical_Notes)
+- [Baelen's Alchemical Notes](https://bg3.wiki/wiki/Baelen's_Alchemical_Notes)
 - [Got the Shivering Fantods](https://bg3.wiki/wiki/Got_the_Shivering_Fantods)
 
 ### Written by Derryth
 
-- [Derryth's Journal](https://bg3.wiki/wiki/Derryth%27s_Journal)
+- [Derryth's Journal](https://bg3.wiki/wiki/Derryth's_Journal)
 - [To Glumbor from Derryth](https://bg3.wiki/wiki/To_Glumbor_from_Derryth)
 
 ## Related quests
 
-- [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+- [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 
 ## Speak with Dead
 
-Derryth Bonecloak's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Derryth Bonecloak's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [4]
 
@@ -288,7 +288,7 @@ Derryth Bonecloak's corpse can be communed with using [Speak with Dead](https://
 
 ## Notes and references
 
-1. ↑ After obtaining the [Noblestalk](https://bg3.wiki/wiki/Noblestalk), Derryth mentions she will be on her way and informs her husband that they are leaving. Despite this, they do not actually depart [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) while the party retains access to Act One.
+1. ↑ After obtaining the [Noblestalk](../items/other/noblestalk.md), Derryth mentions she will be on her way and informs her husband that they are leaving. Despite this, they do not actually depart [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) while the party retains access to Act One.
 2. ↑ Dialogue file: [Act1/Underdark/UND_MyconidCircle_DwarvenAlchemist](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_MyconidCircle_DwarvenAlchemist.html)
-3. ↑ Derryth has always had a secret desire for an unseen character named Glumbor as is mentioned in [To Glumbor from Derryth](https://bg3.wiki/wiki/To_Glumbor_from_Derryth) and [Derryth's Journal](https://bg3.wiki/wiki/Derryth%27s_Journal).
+3. ↑ Derryth has always had a secret desire for an unseen character named Glumbor as is mentioned in [To Glumbor from Derryth](https://bg3.wiki/wiki/To_Glumbor_from_Derryth) and [Derryth's Journal](https://bg3.wiki/wiki/Derryth's_Journal).
 4. ↑ Dialogue file: [Act1/Underdark/UND_Derryth_Dead](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_Derryth_Dead.html)

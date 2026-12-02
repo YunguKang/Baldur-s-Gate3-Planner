@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Dragon](https://bg3.wiki/wiki/Dragon)
+[Dragon](../races/dragon.md)
 
 ### Race
 
-[Dragon](https://bg3.wiki/wiki/Dragon)
+[Dragon](../races/dragon.md)
 
 - Balanced
 - Explorer
@@ -86,10 +86,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Great Wyrm's Scales**](https://bg3.wiki/wiki/Great_Wyrm%27s_Scales)All incoming damage is reduced by 2.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Great Wyrm's Scales**](https://bg3.wiki/wiki/Great_Wyrm's_Scales)All incoming damage is reduced by 2.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,9 +135,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -183,10 +183,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Greater Wyrm's Scales**](https://bg3.wiki/wiki/Greater_Wyrm%27s_Scales)All incoming damage is reduced by 4.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Greater Wyrm's Scales**](https://bg3.wiki/wiki/Greater_Wyrm's_Scales)All incoming damage is reduced by 4.
+- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -202,11 +202,11 @@ wiki_categories:
 
 `Dragon_AdultRed`
 
-**Red Dragons** are non-playable [dragon](https://bg3.wiki/wiki/Dragon) creatures in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They are large, confident, and generally evil dragons.
+**Red Dragons** are non-playable [dragon](../races/dragon.md) creatures in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are large, confident, and generally evil dragons.
 
 ## About red dragons
 
-Red dragons are distinguished by their very large size and wingspan, possibly the largest out of all the dragons, as well as their crimson red scales that can be recognized from afar. In combat, red dragons often unleash a deadly cone of fire on their enemies, melting flesh and metal alike. They are commonly used as mounts for high ranking [Githyanki](https://bg3.wiki/wiki/Githyanki) warriors, having been granted them by the goddess [Tiamat](https://bg3.wiki/wiki/Tiamat).
+Red dragons are distinguished by their very large size and wingspan, possibly the largest out of all the dragons, as well as their crimson red scales that can be recognized from afar. In combat, red dragons often unleash a deadly cone of fire on their enemies, melting flesh and metal alike. They are commonly used as mounts for high ranking [Githyanki](../races/githyanki.md) warriors, having been granted them by the goddess [Tiamat](../lore/deities.md).
 
 ## Red Dragon characters
 

@@ -44,15 +44,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -60,7 +60,7 @@ Male
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Tactician
@@ -117,10 +117,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -174,10 +174,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -193,7 +193,7 @@ Male
 
 `FlamingFist_Human_Ranger`
 
-**Fist 'Deadeye' Mibbs** is a [human](https://bg3.wiki/wiki/Human) [ranger](https://bg3.wiki/wiki/Ranger) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist 'Deadeye' Mibbs** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Leave! Before you have nothing left to go back to. „
 
@@ -201,32 +201,32 @@ Male
 
 ## Involvement
 
-Mibbs is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). He watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City) together with [Fist Healer Darbonna](https://bg3.wiki/wiki/Darbonna) and [Fist Granitdatter](https://bg3.wiki/wiki/Granitdatter). However, Darbonna actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around him but Darbonna, Mibbs is infected with a [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole).
+Mibbs is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). He watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City) together with [Fist Healer Darbonna](darbonna.md) and [Fist Granitdatter](https://bg3.wiki/wiki/Granitdatter). However, Darbonna actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around him but Darbonna, Mibbs is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md).
 
-Should the party make it to the end of the bridge and enact dialogue with Darbonna[1], Mibbs joins the conversation, stopping Darbonna and welcoming the party into the Upper City[2], while [The Emperor](https://bg3.wiki/wiki/The_Emperor) chimes in (as it repeatedly does while crossing the bridge), warning that the party are being fooled, and urging them to turn back at once.
+Should the party make it to the end of the bridge and enact dialogue with Darbonna[1], Mibbs joins the conversation, stopping Darbonna and welcoming the party into the Upper City[2], while [The Emperor](the-emperor.md) chimes in (as it repeatedly does while crossing the bridge), warning that the party are being fooled, and urging them to turn back at once.
 
-Passing a DC 15 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) reveals that Mibbs' behaviour is not his own, and he is being controlled (presumably by the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)).
+Passing a DC 15 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) reveals that Mibbs' behaviour is not his own, and he is being controlled (presumably by the [Netherbrain](the-netherbrain.md)).
 
-If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Mibbs is [Surprised](https://bg3.wiki/wiki/Surprised), but fights alongside the party. Once the Mind Flayers are dead, he and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
+If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Mibbs is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, he and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
 
 ## Combat
 
 ### Attacks and abilities[3]
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Volley](../features/actions/volley.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -235,12 +235,12 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 
 ## Notes and references
 
-1. ↑ Going on the bridge results in the [Netherbrain](https://bg3.wiki/wiki/Netherbrain) attempting to take over the party's mind, causing them to receive [Mindbroken](https://bg3.wiki/wiki/Mindbroken) or [Stunned](https://bg3.wiki/wiki/Stunned) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
+1. ↑ Going on the bridge results in the [Netherbrain](the-netherbrain.md) attempting to take over the party's mind, causing them to receive [Mindbroken](https://bg3.wiki/wiki/Mindbroken) or [Stunned](../conditions/stunned.md) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
 2. ↑ The implications behind Mibbs' and Darbonna's actions is that they are being possibly mind-controlled by the Netherbrain. The latter is trying to lure the party into the Upper City, so it can overwhelm the Emperor's defences and force the party's transformation
-3. ↑ Mibbs has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot), and three level 2 spell slots, despite having no spell to cast
+3. ↑ Mibbs has four level 1 [spell slots](../spells/spells.md), and three level 2 spell slots, despite having no spell to cast

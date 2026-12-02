@@ -28,11 +28,11 @@ wiki_categories:
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 - Balanced
 - Explorer
@@ -82,11 +82,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -132,11 +132,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -182,13 +182,13 @@ wiki_categories:
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](https://bg3.wiki/wiki/Constitution) increased to 20, base [AC](https://bg3.wiki/wiki/AC) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -234,7 +234,7 @@ wiki_categories:
 
 `None`
 
-**Gilded Minotaurs** are a rare variant of [Minotaur](https://bg3.wiki/wiki/Minotaur) with golden skin.
+**Gilded Minotaurs** are a rare variant of [Minotaur](minotaur.md) with golden skin.
 
 ## About Gilded Minotaurs
 
@@ -244,26 +244,26 @@ Unlike normal Minotaurs, this variant has a body with the appearance of gold and
 
 ### Act Three
 
-Gilded Minotaurs are summoned by [Helsik](https://bg3.wiki/wiki/Helsik) in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
+Gilded Minotaurs are summoned by [Helsik](helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
 
 ## Combat
 
 ### Attacks and actions
 
-[Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) (Bonus Action + Movement Speed)
+[Brutal Leap](../features/actions/brutal-leap.md) (Bonus Action + Movement Speed)
 
-Leap at a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
 [Charge](https://bg3.wiki/wiki/Charge_(Minotaur)) (Action + Movement Speed)
 
-Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - AoE: 12 m (40 ft) Line
 - Pushes: 2 m (7 ft)
 - Recharge: Per turn
@@ -272,11 +272,11 @@ Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) a
 
 Impale a target and push it back 2 m (7 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub (Minotaur)](https://bg3.wiki/wiki/Greatclub_(Minotaur))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub (Minotaur)](https://bg3.wiki/wiki/Greatclub_(Minotaur))
 
 Make a melee attack with your equipped weapon.
 
@@ -284,6 +284,6 @@ Make a melee attack with your equipped weapon.
 
 [Reckless Roar](https://bg3.wiki/wiki/Reckless_Roar) (Bonus Action)
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls). Attackers also gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you.
+Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Attackers also gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 - Recharge: Per turn

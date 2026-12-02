@@ -32,7 +32,7 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 
@@ -76,7 +76,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Technical
 
@@ -92,7 +92,7 @@ wiki_categories:
 
 `Squirrel`
 
-**Rabbits** are a type of [beast](https://bg3.wiki/wiki/Beast) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Rabbits** are a type of [beast](beast.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
@@ -100,4 +100,4 @@ Rabbits are a mammals, found across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn)
 
 ### Act Two
 
-Only two rabbits are known inside the game, the bodies of both are near a hanging bridge which connects the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). They are at X: -130 Y: -157 and X: -140 Y: -155.
+Only two rabbits are known inside the game, the bodies of both are near a hanging bridge which connects the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) to [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). They are at X: -130 Y: -157 and X: -140 Y: -155.

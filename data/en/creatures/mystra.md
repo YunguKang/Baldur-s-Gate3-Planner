@@ -41,9 +41,9 @@ The Lady of Mysteries<br>The Mother of Magic
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Mystra** is the [goddess](https://bg3.wiki/wiki/Deities) of magic. She is associated with the domains of Arcana and [Knowledge](https://bg3.wiki/wiki/Knowledge_Domain). Player character [clerics](https://bg3.wiki/wiki/Cleric) have the option to select Mystra as their patron deity.
+**Mystra** is the [goddess](../lore/deities.md) of magic. She is associated with the domains of Arcana and [Knowledge](../classes/subclasses/knowledge-domain.md). Player character [clerics](../classes/cleric.md) have the option to select Mystra as their patron deity.
 
 > “ Mystra, goddess of all mages. She proves and tends the weave. Revered by many through the ages; All magic we from her receive. „
 
@@ -53,30 +53,30 @@ The Lady of Mysteries<br>The Mother of Magic
 
 Mystra oversees the Weave and spreads arcane knowledge to mortal spellcasters. Her clerics preserve ancient lore and protect bastions of magical energy.
 
-Mystra plays a predominantly indirect, but major, role in [Gale's](https://bg3.wiki/wiki/Gale) story, whether he is chosen as an [origin](https://bg3.wiki/wiki/Origin) or a [companion](https://bg3.wiki/wiki/Companion). It is possible for Gale to be granted an audience with Mystra during Act 3. If this audience requested and attended, a non-origin Gale is allowed to view the event; only an origin Gale may control some of the dialogue.
+Mystra plays a predominantly indirect, but major, role in [Gale's](https://bg3.wiki/wiki/Gale) story, whether he is chosen as an [origin](../character-creation/origins.md) or a [companion](../characters/companions.md). It is possible for Gale to be granted an audience with Mystra during Act 3. If this audience requested and attended, a non-origin Gale is allowed to view the event; only an origin Gale may control some of the dialogue.
 
-[Elminster Aumar](https://bg3.wiki/wiki/Elminster) is Mystra's current champion during the events of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+[Elminster Aumar](elminster.md) is Mystra's current champion during the events of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 A character named [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) is referred to as a 'cleric of Mystra' by multiple item descriptions.
 
 ## Related locations
 
-- An Altar to Mystra can be found inside the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) in the Lower City area of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+- An Altar to Mystra can be found inside the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) in the Lower City area of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Related characters
 
-- [Elminster](https://bg3.wiki/wiki/Elminster)
+- [Elminster](elminster.md)
 - [Gale](https://bg3.wiki/wiki/Gale)
 - [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst)
 
 ## Related items
 
 - [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Mystra's Grace](https://bg3.wiki/wiki/Mystra%27s_Grace)
-- [Robe of the Weave](https://bg3.wiki/wiki/Robe_of_the_Weave)
+- [Mystra's Grace](../equipment/footwear/mystras-grace.md)
+- [Robe of the Weave](../equipment/armour/robe-of-the-weave.md)
 - [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves)
-- [Staff of Arcane Blessing](https://bg3.wiki/wiki/Staff_of_Arcane_Blessing)
-- [Uncovered Mysteries](https://bg3.wiki/wiki/Uncovered_Mysteries)
+- [Staff of Arcane Blessing](../equipment/weapons/staff-of-arcane-blessing.md)
+- [Uncovered Mysteries](../equipment/amulets/uncovered-mysteries.md)
 
 ## Related literature
 

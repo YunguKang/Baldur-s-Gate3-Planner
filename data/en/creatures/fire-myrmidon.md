@@ -24,7 +24,7 @@ wiki_categories:
 
 # Fire Myrmidon
 
-> For the [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form, see [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon).
+> For the [Combat Wild Shape](../features/actions/combat-wild-shape.md) form, see [Wild Shape: Fire Myrmidon](../features/actions/wild-shape-fire-myrmidon.md).
 
 ## Fire Myrmidon
 
@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -90,8 +90,8 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Hellish Rebuke**](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))React to your next attacker with flames that deal 2d10 [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Hellish Rebuke**](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
@@ -135,11 +135,11 @@ wiki_categories:
 ## Features
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Hellish Rebuke**](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))React to your next attacker with flames that deal 2d10 [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Hellish Rebuke**](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
-**Fire Myrmidons** are a type of [Elemental](https://bg3.wiki/wiki/Elemental) creature that can be transformed into via [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape), or summoned with the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Fire Myrmidons** are a type of [Elemental](../races/elemental.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## About Fire Myrmidons
 
@@ -149,29 +149,29 @@ Fire Myrmidons are created by conjuring and bonding elemental fire into ritually
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar of Cinder](https://bg3.wiki/wiki/Scimitar_of_Cinder)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar of Cinder](../equipment/weapons/scimitar-of-cinder.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Scorching Strike](https://bg3.wiki/wiki/Scorching_Strike) (Action) – [Scimitar of Cinder](https://bg3.wiki/wiki/Scimitar_of_Cinder)
+[Scorching Strike](../features/actions/scorching-strike.md) (Action) – [Scimitar of Cinder](../equipment/weapons/scimitar-of-cinder.md)
 
-Lash out with a blazing strike and possibly [Burn](https://bg3.wiki/wiki/Burning) your target.
+Lash out with a blazing strike and possibly [Burn](../conditions/burning.md) your target.
 
 - Melee: 1.5 m (5 ft)
 
-[Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon%27s_Immolation) (Action)
+[Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon's_Immolation) (Action)
 
-Ignite with incandescent, primordial flames that [Hasten](https://bg3.wiki/wiki/Hastened_(condition)) you.
+Ignite with incandescent, primordial flames that [Hasten](../conditions/hastened-condition.md) you.
 
 - Range: Self
 
-[Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe) (Action) – [Scimitar of Cinder](https://bg3.wiki/wiki/Scimitar_of_Cinder)
+[Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe) (Action) – [Scimitar of Cinder](../equipment/weapons/scimitar-of-cinder.md)
 
 Create a blooming cone of fire as you swipe at a foe.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 
 [Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
@@ -180,7 +180,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -188,4 +188,4 @@ Fly to a target position
 
 ## Notes
 
-- Fire Myrmidon creatures have a base [initiative](https://bg3.wiki/wiki/Initiative) of 4 instead of the usual 0. With a Dexterity modifier of 4, this gives +8 initiative total. This extra initiative does not apply to wild shape form.
+- Fire Myrmidon creatures have a base [initiative](../core-rules/initiative.md) of 4 instead of the usual 0. With a Dexterity modifier of 4, this gives +8 initiative total. This extra initiative does not apply to wild shape form.

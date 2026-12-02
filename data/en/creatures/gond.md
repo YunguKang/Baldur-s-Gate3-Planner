@@ -29,9 +29,9 @@ Nebelun the Meddler<br>Wonderbringer<br>Lord of All Smiths
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Gond** is the [God](https://bg3.wiki/wiki/God) of craft, smithing, and inventiveness, neutral (as Gond), chaotic good (as Nebelun). He is associated with the domains Forge (as Gond), [Knowledge](https://bg3.wiki/wiki/Knowledge_Domain), [Trickery](https://bg3.wiki/wiki/Trickery_Domain) (as Nebelun)
+**Gond** is the [God](../lore/deities.md) of craft, smithing, and inventiveness, neutral (as Gond), chaotic good (as Nebelun). He is associated with the domains Forge (as Gond), [Knowledge](../classes/subclasses/knowledge-domain.md), [Trickery](../classes/subclasses/trickery-domain.md) (as Nebelun)
 
 > “ The High House of Wonders! Temple to Gond, the Gearsmith and the Wonderbringer, the House is at the same time an elaborate collection of workshops, laboratories, and magicomanufactories - for what better way to worship the Lord of All Smiths than by making mechanisms in his name? „
 
@@ -39,15 +39,15 @@ Nebelun the Meddler<br>Wonderbringer<br>Lord of All Smiths
 
 ## Overview
 
-The Lord of All Smiths had many forms and names, and under all of them pushed for innovation and imaginativeness, sometimes to a dangerous degree, as a result of his short-sighted desire to create. Gond was also known as Nebelun among [Gnomes](https://bg3.wiki/wiki/Gnome) of the Realms, who venerated him alongside the other Lords of the Golden Hills (the Gnome pantheon).
+The Lord of All Smiths had many forms and names, and under all of them pushed for innovation and imaginativeness, sometimes to a dangerous degree, as a result of his short-sighted desire to create. Gond was also known as Nebelun among [Gnomes](../races/gnome.md) of the Realms, who venerated him alongside the other Lords of the Golden Hills (the Gnome pantheon).
 
 ## History
 
-Prior to the events of *Baldur's Gate 3*, many Gondian members of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) were forced into serving [Gortash](https://bg3.wiki/wiki/Enver_Gortash) and his Banite cultists, working on the construction of [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) inside the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). To ensure the Gondians would follow Gortash's bidding, they are forced to wear [Kill Collars](https://bg3.wiki/wiki/Kill_Collar), which can be detonated, killing them instantly. Gortash also ordered for the families of the Gondian engineers to be taken away to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+Prior to the events of *Baldur's Gate 3*, many Gondian members of [Baldur's Gate](../locations/baldurs-gate.md) were forced into serving [Gortash](enver-gortash.md) and his Banite cultists, working on the construction of [Steel Watchers](../races/steel-watcher.md) inside the [Steel Watch Foundry](../locations/steel-watch-foundry.md). To ensure the Gondians would follow Gortash's bidding, they are forced to wear [Kill Collars](../equipment/amulets/kill-collar.md), which can be detonated, killing them instantly. Gortash also ordered for the families of the Gondian engineers to be taken away to the [Iron Throne](../locations/iron-throne.md).
 
 ## Church of Gond
 
-Gond's followers are known as **The Church of Gond**. Gond is mostly worshipped by [Gnomes](https://bg3.wiki/wiki/Gnome).
+Gond's followers are known as **The Church of Gond**. Gond is mostly worshipped by [Gnomes](../races/gnome.md).
 
 ## Blessings
 
@@ -86,7 +86,7 @@ Gond's followers are known as **The Church of Gond**. Gond is mostly worshipped 
 
 ## Related literature
 
-- [A Tenday's Prayers to Gond](https://bg3.wiki/wiki/A_Tenday%27s_Prayers_to_Gond)
+- [A Tenday's Prayers to Gond](https://bg3.wiki/wiki/A_Tenday's_Prayers_to_Gond)
 - [Abandoned Journal (Lower City)](https://bg3.wiki/wiki/Abandoned_Journal_(Lower_City))
 - [Brainchant](https://bg3.wiki/wiki/Brainchant)
 - [Efficacious Brain Removal](https://bg3.wiki/wiki/Efficacious_Brain_Removal)
@@ -107,13 +107,13 @@ Gond's followers are known as **The Church of Gond**. Gond is mostly worshipped 
 
 ## Related locations
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry)
+- [Steel Watch Foundry](../locations/steel-watch-foundry.md)
 
 ## Related items
 
 - [Bronze Ingot](https://bg3.wiki/wiki/Bronze_Ingot)
 - [Gold Ingot](https://bg3.wiki/wiki/Gold_Ingot)
-- [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow)
+- [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md)
 - [Mithral Ingot](https://bg3.wiki/wiki/Mithral_Ingot)
 - [Silver Ingot](https://bg3.wiki/wiki/Silver_Ingot)
 

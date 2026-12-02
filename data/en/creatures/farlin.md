@@ -40,21 +40,21 @@ Female
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -62,7 +62,7 @@ Female
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -120,14 +120,14 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Gleamdance Dagger: Glowing**](https://bg3.wiki/wiki/Gleamdance_Dagger:_Glowing)This object shines with a glowing light in a radius of 6 m (20 ft).
-- [**Gleamdancer**](https://bg3.wiki/wiki/Gleamdancer)When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Gleamdance Dagger: Glowing**](../features/passive/gleamdance-dagger-glowing.md)This object shines with a glowing light in a radius of 6 m (20 ft).
+- [**Gleamdancer**](../features/passive/gleamdancer.md)When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](../core-rules/armour-class.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -181,14 +181,14 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Gleamdance Dagger: Glowing**](https://bg3.wiki/wiki/Gleamdance_Dagger:_Glowing)This object shines with a glowing light in a radius of 6 m (20 ft).
-- [**Gleamdancer**](https://bg3.wiki/wiki/Gleamdancer)When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Gleamdance Dagger: Glowing**](../features/passive/gleamdance-dagger-glowing.md)This object shines with a glowing light in a radius of 6 m (20 ft).
+- [**Gleamdancer**](../features/passive/gleamdancer.md)When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](../core-rules/armour-class.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -242,14 +242,14 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Gleamdance Dagger: Glowing**](https://bg3.wiki/wiki/Gleamdance_Dagger:_Glowing)This object shines with a glowing light in a radius of 6 m (20 ft).
-- [**Gleamdancer**](https://bg3.wiki/wiki/Gleamdancer)When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Gleamdance Dagger: Glowing**](../features/passive/gleamdance-dagger-glowing.md)This object shines with a glowing light in a radius of 6 m (20 ft).
+- [**Gleamdancer**](../features/passive/gleamdancer.md)When this dagger is wielded in the off-hand, the wielder gains a +1 bonus to [Armour Class](../core-rules/armour-class.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -273,7 +273,7 @@ Female
 
 `BG_Bandit`
 
-**Farlin** is a member of the [Guild](https://bg3.wiki/wiki/Guild) and envoy of [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene).
+**Farlin** is a member of the [Guild](../lore/the-guild.md) and envoy of [Nine-Fingers Keene](nine-fingers-keene.md).
 
 > “ Nine-Fingers sends her love, arsehole. Your Stone Lord's a dead man walking. „
 
@@ -281,7 +281,7 @@ Female
 
 ## Involvement
 
-Farlin is on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) west of the South Span Checkpoint in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three) at X: -212 Y: Y:87. She and a group of [Guild](https://bg3.wiki/wiki/Guild) members are arguing with the [Stone Lord's](https://bg3.wiki/wiki/Minsc) crew lead by [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros) near a docked ship from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), accessible by taking the western path between the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) and [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+Farlin is on the [Western Beach](../locations/western-beach.md) west of the South Span Checkpoint in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md) at X: -212 Y: Y:87. She and a group of [Guild](../lore/the-guild.md) members are arguing with the [Stone Lord's](minsc.md) crew lead by [Caïros](cairos.md) near a docked ship from [Moonrise Towers](../locations/moonrise-towers.md), accessible by taking the western path between the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) and [Open Hand Temple](../locations/open-hand-temple.md).
 
 Upon approaching the two groups, Farlin asks for help fighting the Stone Lord's men, promising that the Guild will pay. The party can choose either of two sides, or confront both. If they agree to help Farlin, the Guilders join them in the fight against the Stone Lord's men. If the party declines to assist, appeals to Caïros, or prevents either side from fighting, both groups turn hostile. The party can also wait nearby for the fight to begin, join in, or wait for it to end.
 
@@ -289,10 +289,10 @@ If Minsc is present, he can try to explain that he is the Stone Lord, but Caïro
 
 Depending on the party's choice, some of the following inspirations may be granted:
 
-- [Backing the Established Players](https://bg3.wiki/wiki/Noble#Backing_the_Established_Players) ([Noble](https://bg3.wiki/wiki/Noble) background) - for supporting the Guild
-- [Cleaning up the Scum](https://bg3.wiki/wiki/Haunted_One#Cleaning_up_the_Scum) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for killing both groups[1]
-- [Easy Pickings](https://bg3.wiki/wiki/Criminal#Easy_Pickings) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for killing both groups
-- [Stacking the Deck](https://bg3.wiki/wiki/Criminal#Stacking_the_Deck) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for supporting the Guild [2]
+- [Backing the Established Players](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for supporting the Guild
+- [Cleaning up the Scum](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for killing both groups[1]
+- [Easy Pickings](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for killing both groups
+- [Stacking the Deck](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for supporting the Guild [2]
 
 If the party sides with Farlin, she puts in a good word for them with [Tusgront](https://bg3.wiki/wiki/Tusgront)[3] who guards the entrance to the Guild. He then lets the party inside the [Guildhall](https://bg3.wiki/wiki/Guildhall) without requiring a dialogue check.
 
@@ -300,7 +300,7 @@ After the combat, if Farlin's side wins, Farlin claims everything in the area fo
 
 ## Speak with Dead
 
-If Farlin is killed, her corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead). She explains she was sent from the Guild to seize the Stone Lord's haul for [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), though she did not know what it was besides being a valuable item.
+If Farlin is killed, her corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md). She explains she was sent from the Guild to seize the Stone Lord's haul for [Nine-Fingers Keene](nine-fingers-keene.md), though she did not know what it was besides being a valuable item.
 
 [4]
 
@@ -328,50 +328,50 @@ If Farlin is killed, her corpse can be communed with using [Speak with Dead](htt
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) (Action + Level 2 Spell Slot)
+[Invisibility](../spells/level-2/invisibility-spell.md) (Action + Level 2 Spell Slot)
 
-Touch a creature to turn it [Invisible](https://bg3.wiki/wiki/Invisible). Attacks against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). It attacks with [Advantage](https://bg3.wiki/wiki/Advantage).
+Touch a creature to turn it [Invisible](../conditions/invisible.md). Attacks against it have [Disadvantage](../core-rules/advantage.md). It attacks with [Advantage](../core-rules/advantage.md).
 
-[Invisibility](https://bg3.wiki/wiki/Invisible_(condition)) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](https://bg3.wiki/wiki/Invisibility_(spell)#Notes)]*
+[Invisibility](../conditions/invisible.md) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](../spells/level-2/invisibility-spell.md)]*
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Gleamdance Dagger](https://bg3.wiki/wiki/Gleamdance_Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Gleamdance Dagger](../equipment/weapons/gleamdance-dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) (Bonus Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Off-Hand Attack (Melee)](../features/actions/off-hand-attack-melee.md) (Bonus Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your off-hand weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Gleamdance Dagger](https://bg3.wiki/wiki/Gleamdance_Dagger)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Gleamdance Dagger](../equipment/weapons/gleamdance-dagger.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Gleamdance Dagger](https://bg3.wiki/wiki/Gleamdance_Dagger)
-- [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle)
-- [Guildmaster's Orders](https://bg3.wiki/wiki/Guildmaster%27s_Orders)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Gleamdance Dagger](../equipment/weapons/gleamdance-dagger.md)
+- [Grease Bottle](../items/consumables/grease-bottle.md)
+- [Guildmaster's Orders](https://bg3.wiki/wiki/Guildmaster's_Orders)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Leather Helmet](../equipment/headwear/leather-helmet.md)
 
 ### Allies
 
@@ -386,6 +386,6 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 ## Notes and references
 
 1. ↑ This one does not trigger if the party turns on Farlin after killing Caïros' crew alongside her.
-2. ↑ The two inspirations for characters with the [Criminal](https://bg3.wiki/wiki/Criminal) background are mutually exclusive.
+2. ↑ The two inspirations for characters with the [Criminal](../backgrounds/criminal.md) background are mutually exclusive.
 3. ↑ Tusgront likes Farlin and describes Farlin as a "funny little gnome", always laughing even when she does not joke - oblivious to the fact that she is mocking him. Tusgront's dialogue: <br> **Tusgront**: *"Wait. You're Farlin's friend... She said to let you in."* <br> **Tusgront**: *"Funny little gnome, she is - always laughing at me. Even when I don't joke."* <br> **Devnote**: oblivious to the fact that she is mocking him. Thinks she’s just a good-natured little gnome.
 4. ↑ Dialogue file: [Act3/Wyrm/WYR_SmugglersCave_AttackersLeader_Dead](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_SmugglersCave_AttackersLeader_Dead.html)

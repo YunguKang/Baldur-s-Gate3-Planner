@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
@@ -147,7 +147,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Technical
@@ -164,17 +164,17 @@ wiki_categories:
 
 `Djinni_PlanarAlly`
 
-**Djinn** (singular: djinni) are a type of Elemental creature. They can be summoned to a spellcaster's aid with the spell [Planar Ally](https://bg3.wiki/wiki/Planar_Ally).
+**Djinn** (singular: djinni) are a type of Elemental creature. They can be summoned to a spellcaster's aid with the spell [Planar Ally](../spells/level-6/planar-ally.md).
 
 ## About Djinn
 
-All Djinn have immunity to [Lightning](https://bg3.wiki/wiki/Lightning) and [Thunder](https://bg3.wiki/wiki/Thunder) damage, as well as the ability to use [Thunderwave](https://bg3.wiki/wiki/Thunderwave) and [Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds). They are also all immune to the [Prone](https://bg3.wiki/wiki/Prone) and [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter) conditions.
+All Djinn have immunity to [Lightning](../core-rules/damage-types/lightning.md) and [Thunder](../core-rules/damage-types/thunder.md) damage, as well as the ability to use [Thunderwave](../spells/level-1/thunderwave.md) and [Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds). They are also all immune to the [Prone](../conditions/prone.md) and [Hideous Laughter](../conditions/hideous-laughter.md) conditions.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Djinni Scimitar](https://bg3.wiki/wiki/Djinni_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Djinni Scimitar](../equipment/weapons/djinni-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -182,9 +182,9 @@ Make a melee attack with your equipped weapon.
 
 [Drunken Inhale](https://bg3.wiki/wiki/Drunken_Inhale) (Action)
 
-Compel foes toward you with an intoxicating wind that makes them [Drunk](https://bg3.wiki/wiki/Drunk).
+Compel foes toward you with an intoxicating wind that makes them [Drunk](../conditions/drunk.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 - Pulls: 8 m (27 ft)
@@ -197,17 +197,17 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 [Sweetplum Gales](https://bg3.wiki/wiki/Sweetplum_Gales) (Action)
 
-Coalesce the air in a fragrant but vicious whirlwind that [Restrains](https://bg3.wiki/wiki/Restrained_(condition)) those within.
+Coalesce the air in a fragrant but vicious whirlwind that [Restrains](../conditions/restrained.md) those within.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
@@ -223,4 +223,4 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## Notes
 
-- While Djinn are considered a race in D&D lore, [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) simply labels their race as [Elemental](https://bg3.wiki/wiki/Elemental).
+- While Djinn are considered a race in D&D lore, [Baldur's Gate 3](../meta/baldurs-gate-3.md) simply labels their race as [Elemental](../races/elemental.md).

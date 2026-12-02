@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Hometown
 
-[The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove), [Underdark](https://bg3.wiki/wiki/Underdark)
+[The Festering Cove](../locations/the-festering-cove.md), [Underdark](../locations/underdark.md)
 
 ### Occupation
 
@@ -40,15 +40,15 @@ High priest
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+[Kuo-toa](../races/kuo-toa.md)
 
 - Balanced
 - Explorer
@@ -102,13 +102,13 @@ High priest
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
@@ -159,13 +159,13 @@ High priest
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
@@ -216,13 +216,13 @@ High priest
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
@@ -243,7 +243,7 @@ High priest
 
 `UND_KuoToa_Boss`
 
-**Pooldripp the Zealous** is a [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) in the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One), leading the worship of [BOOOAL](https://bg3.wiki/wiki/BOOOAL).
+**Pooldripp the Zealous** is a [Kuo-toa](../races/kuo-toa.md) in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md), leading the worship of [BOOOAL](boooal.md).
 
 > “ Our blood to fill your oceans, oh blessed BOOOAL! Our bones to build your temple in the deep! „
 
@@ -253,21 +253,21 @@ High priest
 
 ### Act One
 
-> Main article: [BOOOAL](https://bg3.wiki/wiki/BOOOAL)
+> Main article: [BOOOAL](boooal.md)
 
-Pooldripp is among other Kuo-toa in the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove), worshiping the alleged Kuo-toa God of Murder, BOOOAL.
+Pooldripp is among other Kuo-toa in the [Festering Cove](../locations/the-festering-cove.md), worshiping the alleged Kuo-toa God of Murder, BOOOAL.
 
-The player character can reveal BOOOAL's true identity, which angers him and starts a fight against only him. Killing BOOOAL [frightens](https://bg3.wiki/wiki/Conditions#Frightened) the Kuo-toa, and they quickly proclaim the player character to be *Mahkloompah*, their new god, and ask what to do next. The player character can tell the Kuo-toa to find a better name, build an army, stop their blood rituals, study the teachings of the player character's god, or carry on with what they were doing until then. Regardless of what is picked, Pooldripp attempts to comfort the player character stating the Kuo-toa will spread the player character's word *violently*. Additionally, the [Tipping the Scales](https://bg3.wiki/wiki/Acolyte#Tipping_the_Scales) inspiration is granted to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.
+The player character can reveal BOOOAL's true identity, which angers him and starts a fight against only him. Killing BOOOAL [frightens](../core-rules/conditions.md) the Kuo-toa, and they quickly proclaim the player character to be *Mahkloompah*, their new god, and ask what to do next. The player character can tell the Kuo-toa to find a better name, build an army, stop their blood rituals, study the teachings of the player character's god, or carry on with what they were doing until then. Regardless of what is picked, Pooldripp attempts to comfort the player character stating the Kuo-toa will spread the player character's word *violently*. Additionally, the [Tipping the Scales](../backgrounds/acolyte.md) inspiration is granted to party members with the [Acolyte](../backgrounds/acolyte.md) background.
 
 Should the party fail to reveal BOOOAL's true identity, the Kuo-toa aid BOOOAL in his fight against the party.
 
-Convincing Pooldripp to build an army leads to the party gaining [Kuo-Toa Acolytes](https://bg3.wiki/wiki/Kuo-Toa_Acolytes) during the final battle in [Act Three](https://bg3.wiki/wiki/Act_Three) as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(quest)).
+Convincing Pooldripp to build an army leads to the party gaining [Kuo-Toa Acolytes](https://bg3.wiki/wiki/Kuo-Toa_Acolytes) during the final battle in [Act Three](../quests/acts/act-three.md) as part of [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
@@ -275,4 +275,4 @@ Hurl a mote of fire.
 
 ### Loot
 
-- [Sickle of BOOOAL](https://bg3.wiki/wiki/Sickle_of_BOOOAL)
+- [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md)

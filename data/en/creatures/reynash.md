@@ -42,11 +42,11 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -117,7 +117,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
@@ -170,7 +170,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
@@ -223,7 +223,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
@@ -249,7 +249,7 @@ Male
 
 `BG_Guard`
 
-**Fist Reynash** is a [gnome](../races/gnome.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) in [Act Three](https://bg3.wiki/wiki/Act_Three).[1]
+**Fist Reynash** is a [gnome](../races/gnome.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).[1]
 
 > “ I'm no thief! I - I was going to pay it back. Eventually. „
 
@@ -280,7 +280,7 @@ In further dialogue, the player character may expose Reynash to other guards sle
     - Go ahead. I'll tell them you're funding a ferry ticket with their stolen belongings.
   - [OATHBREAKER] [PERSUASION] I can't go yet, I'm waiting on your explanation. Why were you stealing? (DC 10) *(If lockpick noticed)*
 
-If the party prefer to find out first the reason of Reynash’s thievery, they can try to [Persuade](../core-rules/skills/persuasion.md) him or [read his mind](https://bg3.wiki/wiki/Detect_Thoughts). Both options lead him to explain that he needs gold to desert the order ranks and take a ferry to return home, since he does not feel fit to be a soldier. Given that he is still present after a Long Rest and turns hostile if the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is destroyed, however, the veracity of this statement is dubious.
+If the party prefer to find out first the reason of Reynash’s thievery, they can try to [Persuade](../core-rules/skills/persuasion.md) him or [read his mind](../spells/level-2/detect-thoughts.md). Both options lead him to explain that he needs gold to desert the order ranks and take a ferry to return home, since he does not feel fit to be a soldier. Given that he is still present after a Long Rest and turns hostile if the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is destroyed, however, the veracity of this statement is dubious.
 
 Afterwards, the player character might choose to reason with Reynash, blackmail him or simply give him the needed sum of money.[3]
 
@@ -306,8 +306,8 @@ If choosing any peaceful course of dialogue with Reynash **except giving him mon
 
 The hidden stash whose location Reynash may reveal can also be found without his help. It's at the north-east corner of the rooftop, on a small lookout. It appears as a pile of building stones that reveal themselves to be an illusion once passing an Investigation Check.
 
-- [Carnelian Ring](https://bg3.wiki/wiki/Carnelian_Ring)
-- [Dagger +1](https://bg3.wiki/wiki/Dagger_%2B1)
+- [Carnelian Ring](../equipment/rings/carnelian-ring.md)
+- [Dagger +1](../equipment/weapons/dagger-plus-1.md)
 - [Music Box](https://bg3.wiki/wiki/Music_Box)
 - [Scroll of Tasha's Hideous Laughter](https://bg3.wiki/wiki/Scroll_of_Tasha's_Hideous_Laughter)
 - [Stashed Note](https://bg3.wiki/wiki/Stashed_Note)
@@ -336,7 +336,7 @@ Choosing some options to deal with Reynash invokes [Inspirational Events](../cor
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
@@ -344,40 +344,40 @@ Throw a bubble of acid that damages each creature it hits.
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental](../spells/level-5/conjure-elemental.md) (Action + Level 5 Spell Slot)
 
 Bend the barrier between the Planes until they disgorge an elemental ally to follow and fight for you.
 
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
 This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
@@ -388,12 +388,12 @@ Alter time around up to 6 enemies to Slow them. They won't get far, they can't d
 
 - 314 gp (or 614 gp if the party gave him 300 gp)
 - [Quarterstaff](../equipment/weapons/quarterstaff.md)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 - [Thieves' Tools](../items/consumables/thieves-tools.md) (if not handed over to you)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Notes and references
 
-1. ↑ Reynash is one of the few gnome members of the Flaming Fist that might be encountered in the game, along with [Edenosa](https://bg3.wiki/wiki/Edenosa) in [Lower City](https://bg3.wiki/wiki/Lower_City), and [Helena](https://bg3.wiki/wiki/Helena) and [Gretta](https://bg3.wiki/wiki/Gretta) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+1. ↑ Reynash is one of the few gnome members of the Flaming Fist that might be encountered in the game, along with [Edenosa](edenosa.md) in [Lower City](../locations/lower-city.md), and [Helena](https://bg3.wiki/wiki/Helena) and [Gretta](https://bg3.wiki/wiki/Gretta) in [Act Two](../quests/acts/act-two.md).
 2. ↑ 2.0 2.1 Dialogue file: [Act3/Wyrm/WYR_WyrmRock_BarracksGuard_003](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_WyrmRock_BarracksGuard_003.html)
 3. ↑ If given gold to escape the city, Reynash tells the party afterwards that they are always welcome in [Cloakwood](https://forgottenrealms.fandom.com/wiki/Cloakwood). Hence, this possibly might be his homeland.

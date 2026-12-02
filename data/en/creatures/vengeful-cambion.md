@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Cambion](https://bg3.wiki/wiki/Cambion)
+[Cambion](../races/cambion.md)
 
 - Balanced
 - Explorer
@@ -95,15 +95,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
-- [**Devilishly Strong**](https://bg3.wiki/wiki/Devilishly_Strong)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](https://bg3.wiki/wiki/Piercing). Advantage on Strength/Dexterity ability checks and attacks.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Devilishly Strong**](https://bg3.wiki/wiki/Devilishly_Strong)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md). Advantage on Strength/Dexterity ability checks and attacks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,14 +149,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,16 +202,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
-- [**Devilishly Strong**](https://bg3.wiki/wiki/Devilishly_Strong)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](https://bg3.wiki/wiki/Piercing). Advantage on Strength/Dexterity ability checks and attacks.
+- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Devilishly Strong**](https://bg3.wiki/wiki/Devilishly_Strong)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md). Advantage on Strength/Dexterity ability checks and attacks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stygian Empowerment**](https://bg3.wiki/wiki/Stygian_Empowerment)Affected entity's weapon attacks deal an additional 3d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage while within 18 m (60 ft) of Raphael
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stygian Empowerment**](https://bg3.wiki/wiki/Stygian_Empowerment)Affected entity's weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md) damage while within 18 m (60 ft) of Raphael
 
 ## Technical
 
@@ -253,7 +253,7 @@ wiki_categories:
 
 `LOW_HouseOfHope_Cambion`
 
-**Vengeful Cambions** are a type of [Fiend](https://bg3.wiki/wiki/Fiend) and non-playable race in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Vengeful Cambions** are a type of [Fiend](../races/fiend.md) and non-playable race in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Crafted from a soul indebted to Raphael, these cambions have pupils that dilate with devotion whenever he is near. „
 
@@ -261,13 +261,13 @@ wiki_categories:
 
 ## About Vengeful Cambions
 
-Typically found in the Hells, Vengeful Cambions are half-fiend, half-mortal, and are resistant to many types of damage. They assist [Raphael](https://bg3.wiki/wiki/Raphael) in defending the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+Typically found in the Hells, Vengeful Cambions are half-fiend, half-mortal, and are resistant to many types of damage. They assist [Raphael](https://bg3.wiki/wiki/Raphael) in defending the [House of Hope](../locations/house-of-hope.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action)
 
 Make a melee attack with your equipped weapon.
 
@@ -275,37 +275,37 @@ Make a melee attack with your equipped weapon.
 
 [Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)
 
-Hurl 3 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike) (Action)
+[Disarming Strike](../features/actions/disarming-strike.md) (Action)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action)
+[Piercing Strike](../features/actions/piercing-strike.md) (Action)
 
-Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds).
+Stab an enemy and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)
+[Rush Attack](../features/actions/rush-attack.md) (Action)
 
-Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](../conditions/off-balance.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 

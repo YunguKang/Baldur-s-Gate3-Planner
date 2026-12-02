@@ -39,11 +39,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 - Balanced
 - Explorer
@@ -93,7 +93,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -181,19 +181,19 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Worgs** are a type of [Monstrosity](https://bg3.wiki/wiki/Monstrosity) found throughout [Act One](https://bg3.wiki/wiki/Act_One) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.[1]
+**Worgs** are a type of [Monstrosity](monstrosity.md) found throughout [Act One](../quests/acts/act-one.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.[1]
 
 ## About Worgs
 
-Vicious yet intelligent, these wolf-like creatures are often enslaved and trained by [goblins](https://bg3.wiki/wiki/Goblin) to become savage warbeasts, guard dogs, trackers[2], and hunting companions.
+Vicious yet intelligent, these wolf-like creatures are often enslaved and trained by [goblins](../races/goblin.md) to become savage warbeasts, guard dogs, trackers[2], and hunting companions.
 
-Worgs are more sentient than the average animal and are capable of rudimentary speech without the need for [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). They are not considered especially intelligent, however. Similarly to goblins, worgs are rude to all races but drow, who they identify as their "master's master."[3] They're from the *Nordiland worgata* family.[4]
+Worgs are more sentient than the average animal and are capable of rudimentary speech without the need for [Speak with Animals](../spells/level-1/speak-with-animals.md). They are not considered especially intelligent, however. Similarly to goblins, worgs are rude to all races but drow, who they identify as their "master's master."[3] They're from the *Nordiland worgata* family.[4]
 
 Goblins use the catch-all term 'worg-meat' to describe any variety of meat fed to them. This often includes those who fall in battle with goblins[5] or are taken prisoner[6].
 
-The goblin tribe in [Act One](https://bg3.wiki/wiki/Act_One) have a pack of worgs, including [Klaw](https://bg3.wiki/wiki/Klaw) and her litter: [Small Klaw](https://bg3.wiki/wiki/Small_Klaw), [Ferr](https://bg3.wiki/wiki/Ferr), and [Tale](https://bg3.wiki/wiki/Tale). Ferr and Tale are in the Worg Pens in the cell next to [Halsin](https://bg3.wiki/wiki/Halsin) and are driven mad with excitement.[7]
+The goblin tribe in [Act One](../quests/acts/act-one.md) have a pack of worgs, including [Klaw](https://bg3.wiki/wiki/Klaw) and her litter: [Small Klaw](https://bg3.wiki/wiki/Small_Klaw), [Ferr](https://bg3.wiki/wiki/Ferr), and [Tale](https://bg3.wiki/wiki/Tale). Ferr and Tale are in the Worg Pens in the cell next to [Halsin](halsin.md) and are driven mad with excitement.[7]
 
 [Goblin Sharp-Eyes](https://bg3.wiki/wiki/Goblin_Sharp-Eye) can summon Worgs using the [Worg Companion](https://bg3.wiki/wiki/Worg_Companion) ability. These summoned variants disappear once the summoner is defeated.
 
@@ -209,7 +209,7 @@ Bite a target.
 
 ### Loot
 
-- [Worg Fang](https://bg3.wiki/wiki/Worg_Fang)
+- [Worg Fang](../items/other/worg-fang.md)
 
 ## Named Worgs
 
@@ -224,7 +224,7 @@ Bite a target.
 
 ## Notes and references
 
-1. ↑ Several apparent sayings include worgs thoughout the game, including: • Four: *"Sod off or I'll fetch my mum. She was tough as worg meat 'before' the Absolute came along."*<br>• Kobold Scout: *"Have some more wine, that'll sort you. Hair of the worg an' all that."*<br>• Truffles Smythe: *"I hear Lorroakan was a greedy old son of a worg. I wonder who got all his loot?"*<br>• Mask of Regret: *"True, but there's a reason it's a straw that breaks the worg's back. She needs help - and fast."* Also, one [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) line mentions worg-roast, an apparently greasy meal that does not exist in-game.
+1. ↑ Several apparent sayings include worgs thoughout the game, including: • Four: *"Sod off or I'll fetch my mum. She was tough as worg meat 'before' the Absolute came along."*<br>• Kobold Scout: *"Have some more wine, that'll sort you. Hair of the worg an' all that."*<br>• Truffles Smythe: *"I hear Lorroakan was a greedy old son of a worg. I wonder who got all his loot?"*<br>• Mask of Regret: *"True, but there's a reason it's a straw that breaks the worg's back. She needs help - and fast."* Also, one [Vicious Mockery](../spells/level-0/vicious-mockery.md) line mentions worg-roast, an apparently greasy meal that does not exist in-game.
 2. ↑ Lakrissa: Who knows, some of us might even make it to Baldur's Gate. Player character: With trained worgs on your scent? Not likely.
 3. ↑ Worg: Drow... master's master. No bite.
 4. ↑ Identified by the player character in dialogue with Sentinel Olak. Player character: Beautiful animal. Does she belong to the *Nordiland worgata* family? Sentinel Olak: How'd you know?

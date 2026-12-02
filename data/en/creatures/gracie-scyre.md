@@ -31,23 +31,23 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Kelemvor](https://bg3.wiki/wiki/Kelemvor)
+[Kelemvor](../lore/deities.md)
 
 - Balanced
 - Explorer
@@ -109,7 +109,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,7 +167,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,7 +225,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -249,7 +249,7 @@ wiki_categories:
 
 `BG_Guard`
 
-**Mortarch Gracie Scyre** is a human [cleric](https://bg3.wiki/wiki/Cleric) in the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). She is a devotee of [Kelemvor](https://bg3.wiki/wiki/Kelemvor) and manages the graveyard.
+**Mortarch Gracie Scyre** is a human [cleric](../classes/cleric.md) in the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). She is a devotee of [Kelemvor](../lore/deities.md) and manages the graveyard.
 
 > “ Breath it in - the damp. The decay. The smell is sweeter than roses - for death is a gift worth cherishing. „
 
@@ -257,7 +257,7 @@ wiki_categories:
 
 ## Involvement
 
-Gracie patrols the graveyard to prevent anyone from disturbing the dead. If a party member attempts to steal from or dig up the graves, she stops the party and loses [attitude](https://bg3.wiki/wiki/Attitude).
+Gracie patrols the graveyard to prevent anyone from disturbing the dead. If a party member attempts to steal from or dig up the graves, she stops the party and loses [attitude](../core-rules/attitude.md).
 
 She also reacts to other things which the party does in the graveyard:
 
@@ -269,7 +269,7 @@ She also reacts to other things which the party does in the graveyard:
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -279,9 +279,9 @@ Make a melee attack with your equipped weapon.
 
 Call forth spirits to protect the area around you.
 
-Nearby enemies take 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Lasts for 10 turns.
+Nearby enemies take 3d8 [Radiant](../core-rules/damage-types/radiant.md) damage per turn, and their [Movement Speed](../core-rules/resources.md) is halved. Lasts for 10 turns.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
@@ -292,21 +292,21 @@ Create a floating, spectral maul.
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Turn Undead](https://bg3.wiki/wiki/Turn_Undead) (Action + Channel Divinity Charge)
+[Turn Undead](../features/actions/turn-undead.md) (Action + Channel Divinity Charge)
 
-Pray to [Turn](https://bg3.wiki/wiki/Turned) all undead that can see you.
+Pray to [Turn](../conditions/turned.md) all undead that can see you.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
 ### Loot
 
 - [Ancient Mausoleum Key](https://bg3.wiki/wiki/Ancient_Mausoleum_Key)
-- [Breastplate](https://bg3.wiki/wiki/Breastplate)
+- [Breastplate](../equipment/armour/breastplate.md)
 - [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Related literature
 
-- [Kelemvor's Mercy](https://bg3.wiki/wiki/Kelemvor%27s_Mercy)
+- [Kelemvor's Mercy](https://bg3.wiki/wiki/Kelemvor's_Mercy)

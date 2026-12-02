@@ -38,15 +38,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 - Balanced
 - Explorer
@@ -84,17 +84,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invisible**](https://bg3.wiki/wiki/Invisible)Advantage on Attack Rolls and imposes Disadvantage on enemy Attack Rolls.
+- [**Invisible**](../conditions/invisible.md)Advantage on Attack Rolls and imposes Disadvantage on enemy Attack Rolls.
 
 ## Features
 
-- [**Careful Veil**](https://bg3.wiki/wiki/Careful_Veil)This creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while [Invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Careful Veil**](https://bg3.wiki/wiki/Careful_Veil)This creature has [Disadvantage](../core-rules/advantage.md) on Dexterity [Saving Throws](../core-rules/saving-throws.md) while [Invisible](../conditions/invisible.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Innate Invisibility**](https://bg3.wiki/wiki/Innate_Invisibility)[Invisible](https://bg3.wiki/wiki/Invisible_(condition)) by nature, this creature can only be seen through magical means.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unearthly**](https://bg3.wiki/wiki/Unearthly)This creature is [Immune](https://bg3.wiki/wiki/Immune) to Falling damage.
+- [**Innate Invisibility**](https://bg3.wiki/wiki/Innate_Invisibility)[Invisible](../conditions/invisible.md) by nature, this creature can only be seen through magical means.
+- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unearthly**](https://bg3.wiki/wiki/Unearthly)This creature is [Immune](../core-rules/resistances.md) to Falling damage.
 
 ## Explorer Difficulty Stats
 
@@ -128,17 +128,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invisible**](https://bg3.wiki/wiki/Invisible)Advantage on Attack Rolls and imposes Disadvantage on enemy Attack Rolls.
+- [**Invisible**](../conditions/invisible.md)Advantage on Attack Rolls and imposes Disadvantage on enemy Attack Rolls.
 
 ## Features
 
-- [**Careful Veil**](https://bg3.wiki/wiki/Careful_Veil)This creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while [Invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Careful Veil**](https://bg3.wiki/wiki/Careful_Veil)This creature has [Disadvantage](../core-rules/advantage.md) on Dexterity [Saving Throws](../core-rules/saving-throws.md) while [Invisible](../conditions/invisible.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Innate Invisibility**](https://bg3.wiki/wiki/Innate_Invisibility)[Invisible](https://bg3.wiki/wiki/Invisible_(condition)) by nature, this creature can only be seen through magical means.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unearthly**](https://bg3.wiki/wiki/Unearthly)This creature is [Immune](https://bg3.wiki/wiki/Immune) to Falling damage.
+- [**Innate Invisibility**](https://bg3.wiki/wiki/Innate_Invisibility)[Invisible](../conditions/invisible.md) by nature, this creature can only be seen through magical means.
+- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unearthly**](https://bg3.wiki/wiki/Unearthly)This creature is [Immune](../core-rules/resistances.md) to Falling damage.
 
 ## Tactician Difficulty Stats
 
@@ -172,17 +172,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invisible**](https://bg3.wiki/wiki/Invisible)Advantage on Attack Rolls and imposes Disadvantage on enemy Attack Rolls.
+- [**Invisible**](../conditions/invisible.md)Advantage on Attack Rolls and imposes Disadvantage on enemy Attack Rolls.
 
 ## Features
 
-- [**Careful Veil**](https://bg3.wiki/wiki/Careful_Veil)This creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while [Invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Careful Veil**](https://bg3.wiki/wiki/Careful_Veil)This creature has [Disadvantage](../core-rules/advantage.md) on Dexterity [Saving Throws](../core-rules/saving-throws.md) while [Invisible](../conditions/invisible.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Innate Invisibility**](https://bg3.wiki/wiki/Innate_Invisibility)[Invisible](https://bg3.wiki/wiki/Invisible_(condition)) by nature, this creature can only be seen through magical means.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unearthly**](https://bg3.wiki/wiki/Unearthly)This creature is [Immune](https://bg3.wiki/wiki/Immune) to Falling damage.
+- [**Innate Invisibility**](https://bg3.wiki/wiki/Innate_Invisibility)[Invisible](../conditions/invisible.md) by nature, this creature can only be seen through magical means.
+- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unearthly**](https://bg3.wiki/wiki/Unearthly)This creature is [Immune](../core-rules/resistances.md) to Falling damage.
 
 ## Technical
 
@@ -212,13 +212,13 @@ wiki_categories:
 
 ### Act Three
 
-Poltergeists can be encountered in the [Jannath Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate).
+Poltergeists can be encountered in the [Jannath Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -226,11 +226,11 @@ Fly to a target position
 
 [Forceful Throw](https://bg3.wiki/wiki/Forceful_Throw) (Action)
 
-Throw an item at a creature, wounding it and possibly knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Throw an item at a creature, wounding it and possibly knocking it [Prone](../conditions/prone.md).
 
 Heavier items deal more damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 1 m (3 ft) Radius
 
@@ -238,9 +238,9 @@ Heavier items deal more damage.
 
 Shove a target with your mind.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../core-rules/abilities/strength.md) and the target's weight.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - Pushes: 4 m (13 ft)
 
@@ -252,6 +252,6 @@ Touch a nearby creature and pour your fetid magic through its very soul.
 
 ### Tactics
 
-- Poltergeists initially have the condition [Invisible](https://bg3.wiki/wiki/Invisible), and cause damage by throwing furniture. If a party member has the condition [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)) or [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye_(passive_feature)), they become [Revealed](https://bg3.wiki/wiki/Revealed) for one turn.
+- Poltergeists initially have the condition [Invisible](../conditions/invisible.md), and cause damage by throwing furniture. If a party member has the condition [See Invisibility](../conditions/see-invisibility-condition.md) or [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)), they become [Revealed](https://bg3.wiki/wiki/Revealed) for one turn.
 - Poltergeists are only drawn into battle if they are revealed, otherwise they can be ignored entirely (although they continue throwing furniture).
 - They can fly down from the upper levels of the estate, so it may be best to wait for them to come closer rather then traversing into areas where [Cursed Skulls](https://bg3.wiki/wiki/Cursed_Skull) are still active.

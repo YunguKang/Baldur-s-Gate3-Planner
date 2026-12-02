@@ -44,23 +44,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -118,13 +118,13 @@ Male
 
 ## Features
 
-- [**Dig Deep**](https://bg3.wiki/wiki/Dig_Deep)Inflicts [Shattered](https://bg3.wiki/wiki/Shattered_(condition)) on hit.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Dig Deep**](../features/passive/dig-deep.md)Inflicts [Shattered](../conditions/shattered.md) on hit.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -178,13 +178,13 @@ Male
 
 ## Features
 
-- [**Dig Deep**](https://bg3.wiki/wiki/Dig_Deep)Inflicts [Shattered](https://bg3.wiki/wiki/Shattered_(condition)) on hit.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Dig Deep**](../features/passive/dig-deep.md)Inflicts [Shattered](../conditions/shattered.md) on hit.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -238,13 +238,13 @@ Male
 
 ## Features
 
-- [**Dig Deep**](https://bg3.wiki/wiki/Dig_Deep)Inflicts [Shattered](https://bg3.wiki/wiki/Shattered_(condition)) on hit.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Dig Deep**](../features/passive/dig-deep.md)Inflicts [Shattered](../conditions/shattered.md) on hit.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -268,7 +268,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Elder Brithvar** leads a group of duergar mercenaries in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One). The group was hired by [True Soul Nere](https://bg3.wiki/wiki/Nere) to locate the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)).[*verify*]
+**Elder Brithvar** leads a group of duergar mercenaries in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md). The group was hired by [True Soul Nere](nere.md) to locate the [Adamantine Forge](../locations/adamantine-forge-location.md).[*verify*]
 
 > “ Yet you got that Twat-Soul stench. If I didn't know better, I'd say a mind flayer shat a worm in your brain. Should split your head open and poke around in there if you lot don't pay up. „
 
@@ -278,53 +278,53 @@ Male
 
 ### Act One
 
-Brithvar is discussing events with his lieutenant [Kur](https://bg3.wiki/wiki/Kur) at the duergar encampment in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -624 Y: 355. Like many duergar at Grymforge, Brithvar holds no loyalty towards the Absolute and resents Nere for withholding their promised payment.
+Brithvar is discussing events with his lieutenant [Kur](https://bg3.wiki/wiki/Kur) at the duergar encampment in [Grymforge](../locations/grymforge.md) at X: -624 Y: 355. Like many duergar at Grymforge, Brithvar holds no loyalty towards the Absolute and resents Nere for withholding their promised payment.
 
-While initially suspicious of the player character, as his ability as a duergar to detect [Illithid](https://bg3.wiki/wiki/Illithid) presences makes him believe they are a [True Soul](https://bg3.wiki/wiki/True_Soul), he can be convinced otherwise and talked into leading a mutiny against Nere through advancing [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute), causing half the duergar to fight against Nere if the [drow](https://bg3.wiki/wiki/Drow) is freed.
+While initially suspicious of the player character, as his ability as a duergar to detect [Illithid](../races/mind-flayer.md) presences makes him believe they are a [True Soul](../unsorted/absolute.md), he can be convinced otherwise and talked into leading a mutiny against Nere through advancing [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute), causing half the duergar to fight against Nere if the [drow](../races/drow.md) is freed.
 
-If the party convinced Brithvar to act against Nere, characters with the [Criminal](https://bg3.wiki/wiki/Criminal) are awarded with the [Perfect Cut](https://bg3.wiki/wiki/Criminal#Perfect_Cut) inspiration after Nere and the duergar Absolutists are defeated, and the issue with the captive gnomes is resolved.
+If the party convinced Brithvar to act against Nere, characters with the [Criminal](../backgrounds/criminal.md) are awarded with the [Perfect Cut](../backgrounds/criminal.md) inspiration after Nere and the duergar Absolutists are defeated, and the issue with the captive gnomes is resolved.
 
 If Brithvar dies in the fight, a replacement character [Kirgrath](https://bg3.wiki/wiki/Kirgrath) takes his place to tie up all related quests.
 
-After leaving the area or taking a long rest, he and the surviving duergar leave Grymforge before [Absolute](https://bg3.wiki/wiki/Absolute) reinforcements arrive. He can be persuaded or intimidated into leaving the enslaved deep gnomes behind, allowing them to return to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[1]
+After leaving the area or taking a long rest, he and the surviving duergar leave Grymforge before [Absolute](../unsorted/absolute.md) reinforcements arrive. He can be persuaded or intimidated into leaving the enslaved deep gnomes behind, allowing them to return to [Baldur's Gate](../locations/baldurs-gate.md).[1]
 
 ## Combat
 
 ### Attacks and actions
 
-[Enlarge](https://bg3.wiki/wiki/Enlarge) (Action + Level 2 Spell Slot)
+[Enlarge](../spells/level-2/enlarge.md) (Action + Level 2 Spell Slot)
 
 Make a creature larger.
 
-Its weapons deal an extra **1d4** damage. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Its weapons deal an extra **1d4** damage. It has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Deep Delver](https://bg3.wiki/wiki/Deep_Delver)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Deep Delver](../equipment/weapons/deep-delver.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Deep Delver](https://bg3.wiki/wiki/Deep_Delver)
-- [Elder's Journal](https://bg3.wiki/wiki/Elder%27s_Journal)
+- [Deep Delver](../equipment/weapons/deep-delver.md)
+- [Elder's Journal](https://bg3.wiki/wiki/Elder's_Journal)
 - [Hammer](https://bg3.wiki/wiki/Hammer)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) (if unused)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Wooden Shield](https://bg3.wiki/wiki/Wooden_Shield)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) (if unused)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Wooden Shield](../equipment/shields/wooden-shield.md)
 
 ## Idle banter
 
@@ -385,13 +385,13 @@ The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property i
 
 ## Related literature
 
-- [Elder's Journal](https://bg3.wiki/wiki/Elder%27s_Journal)
+- [Elder's Journal](https://bg3.wiki/wiki/Elder's_Journal)
 
 ## Related quests
 
 - [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
+- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
 - [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
 

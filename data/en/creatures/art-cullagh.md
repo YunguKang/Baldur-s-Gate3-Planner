@@ -40,17 +40,17 @@ Male
 
 ### Hometown
 
-[Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+[Last Light Inn](../locations/last-light-inn.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -116,7 +116,7 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -175,7 +175,7 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -234,7 +234,7 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -259,7 +259,7 @@ Male
 
 `Gold_Meager`
 
-**Art Cullagh** is a Flaming Fist at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -67 Y: 167 abed, unresponsive, and singing about [Thaniel](https://bg3.wiki/wiki/Thaniel) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Art Cullagh** is a Flaming Fist at [Last Light Inn](../locations/last-light-inn.md) X: -67 Y: 167 abed, unresponsive, and singing about [Thaniel](https://bg3.wiki/wiki/Thaniel) during [Act Two](../quests/acts/act-two.md).
 
 > “ Know that my heart is full and happy, and I am grateful for my last moments. Do visit some day. And if you have time to stop by an old Flaming Fist's grave, I know I'd love to see you. „
 
@@ -269,19 +269,19 @@ Male
 
 ### Act Two
 
-> Main articles: [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and [Wake Art Cullagh](https://bg3.wiki/wiki/Wake_Art_Cullagh)
+> Main articles: [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and [Wake Art Cullagh](../quests/wake-art-cullagh.md)
 
-Over 100 years ago, Grand Duke Eltan assigned Art Cullagh with the mission to investigate the Thorm family and [Reithwin's](https://bg3.wiki/wiki/Reithwin) [House of Healing](https://bg3.wiki/wiki/House_of_Healing) to determine whether a [Sharran](../unsorted/shar.md) cult was being established in the town. However, once [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) unleashed the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), Art became trapped in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) for an extended period of time, causing his mental condition to deteriorate. Prior to the party's arrival, Art wandered out of the Shadowfell and was cared for by the [Harpers](https://bg3.wiki/wiki/Harpers) and [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). If the party rescued [Florrick](florrick.md) from the burning building in [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), [Fist J'ehlar](https://bg3.wiki/wiki/J'ehlar) is tending to Art's wounds.
+Over 100 years ago, Grand Duke Eltan assigned Art Cullagh with the mission to investigate the Thorm family and [Reithwin's](https://bg3.wiki/wiki/Reithwin) [House of Healing](https://bg3.wiki/wiki/House_of_Healing) to determine whether a [Sharran](../unsorted/shar.md) cult was being established in the town. However, once [Ketheric Thorm](ketheric-thorm.md) unleashed the [Shadow Curse](../lore/shadow-curse.md), Art became trapped in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) for an extended period of time, causing his mental condition to deteriorate. Prior to the party's arrival, Art wandered out of the Shadowfell and was cared for by the [Harpers](https://bg3.wiki/wiki/Harpers) and [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) at the [Last Light Inn](../locations/last-light-inn.md). If the party rescued [Florrick](florrick.md) from the burning building in [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), [Fist J'ehlar](https://bg3.wiki/wiki/J'ehlar) is tending to Art's wounds.
 
-The party can attempt to speak with Art as he lies unconscious and sings about [Thaniel](https://bg3.wiki/wiki/Thaniel). He remains unresponsive but bringing this information to [Halsin](https://bg3.wiki/wiki/Halsin) progresses [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and initiates [Wake Art Cullagh](https://bg3.wiki/wiki/Wake_Art_Cullagh). Halsin determines that the party must retrieve Art's [Battered Lute](https://bg3.wiki/wiki/Battered_Lute) from the House of Healing and play its music to wake him up.
+The party can attempt to speak with Art as he lies unconscious and sings about [Thaniel](https://bg3.wiki/wiki/Thaniel). He remains unresponsive but bringing this information to [Halsin](halsin.md) progresses [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and initiates [Wake Art Cullagh](../quests/wake-art-cullagh.md). Halsin determines that the party must retrieve Art's [Battered Lute](https://bg3.wiki/wiki/Battered_Lute) from the House of Healing and play its music to wake him up.
 
-If the Battered Lute is recovered from [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) and played for Art, he wakes and desperately asks for Halsin's help. Art explains that he met Thaniel in the Shadowfell and while he cannot pinpoint Thaniel's location, he recalls that it always *"smelled of lavender"* around him. This information allows the party to lift the Shadow Curse and grants one or more of the following inspirations:
+If the Battered Lute is recovered from [Malus Thorm](malus-thorm.md) and played for Art, he wakes and desperately asks for Halsin's help. Art explains that he met Thaniel in the Shadowfell and while he cannot pinpoint Thaniel's location, he recalls that it always *"smelled of lavender"* around him. This information allows the party to lift the Shadow Curse and grants one or more of the following inspirations:
 
 - [Favour for a Favour](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
 - [Strings of Fate](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 - [Waking the Sleeper](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 
-Alternatively, Art may die during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) if [Isobel](https://bg3.wiki/wiki/Isobel) is kidnapped or killed. Similarly, if Art is left unconscious before freeing the [Nightsong](aylin.md) and initiating the raid on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), he will be left for dead and alone in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). However, the party can still cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) to ask him about Thaniel, which skips Wake Art Cullagh and allows the party to lift the Shadow Curse anyway.
+Alternatively, Art may die during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) if [Isobel](isobel.md) is kidnapped or killed. Similarly, if Art is left unconscious before freeing the [Nightsong](aylin.md) and initiating the raid on [Moonrise Towers](../locations/moonrise-towers.md), he will be left for dead and alone in the [Last Light Inn](../locations/last-light-inn.md). However, the party can still cast [Speak with Dead](../spells/level-3/speak-with-dead.md) to ask him about Thaniel, which skips Wake Art Cullagh and allows the party to lift the Shadow Curse anyway.
 
 After the party complete [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm), Art can be found in Ketheric's throne room alongside several other characters. He thanks the party profusely if they successfully removed the Shadow Curse, but laments that his health is now rapidly deteriorating since it was sustained by the Shadowfell.
 
@@ -296,11 +296,11 @@ During the epilogue, the party can receive a [Letter from Art](https://bg3.wiki/
 ## Related quests
 
 - [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
-- [Wake Art Cullagh](https://bg3.wiki/wiki/Wake_Art_Cullagh)
+- [Wake Art Cullagh](../quests/wake-art-cullagh.md)
 
 ## Speak with Dead
 
-Art's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Art's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -323,7 +323,7 @@ Art's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/
         - **Art Cullagh**: Spirit... of the Land. In the... Shadowfell. Look for... lavender. He needs... he needs...
         - What does Thaniel need?
           -
-            - **Art Cullagh**: *[Halsin](https://bg3.wiki/wiki/Halsin).*
+            - **Art Cullagh**: *[Halsin](halsin.md).*
     - I'm looking for Thaniel. Where is he?
       -
         - **Art Cullagh**: Shadowfell... shifts... and changes. But where Thaniel is... always smells... of lavender...

@@ -37,7 +37,7 @@ Aberration
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Tactician
@@ -118,7 +118,7 @@ Aberration
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Tentacles** are [aberration](https://bg3.wiki/wiki/Aberration) [creatures](../core-rules/creatures.md) encountered in [Act Three](https://bg3.wiki/wiki/Act_Three). They are found [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), lurking in the grey matter to ambush characters who dare to reach the [Crown of Karsus](../items/other/crown-of-karsus.md).
+**Tentacles** are [aberration](../races/aberration.md) [creatures](../core-rules/creatures.md) encountered in [Act Three](../quests/acts/act-three.md). They are found [Atop the Netherbrain](../quests/confront-the-elder-brain.md), lurking in the grey matter to ambush characters who dare to reach the [Crown of Karsus](../items/other/crown-of-karsus.md).
 
 ## Involvement
 
@@ -134,7 +134,7 @@ Tentacles have an extended melee range of 3 m (10 ft).
 
 [Grapple](https://bg3.wiki/wiki/Grapple_(Tentacle)) (Action)
 
-Grapples a creature and deals 2d6 + Strength modifier [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+Grapples a creature and deals 2d6 + Strength modifier [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
 
 - Range: 2.5 m (8 ft)
 - Recharge: Per turn

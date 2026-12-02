@@ -42,21 +42,21 @@ Female
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -64,11 +64,11 @@ Female
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 ### Background
 
-[Entertainer](https://bg3.wiki/wiki/Entertainer)
+[Entertainer](../backgrounds/entertainer.md)
 
 - Balanced
 
@@ -100,11 +100,11 @@ Female
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Naturally Stealthy**](https://bg3.wiki/wiki/Naturally_Stealthy)Your nimble nature makes you skilled at concealment. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_Check).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Naturally Stealthy**](../features/passive/naturally-stealthy.md)Your nimble nature makes you skilled at concealment. You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) [Checks](../core-rules/abilities.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -134,11 +134,11 @@ Female
 
 `HeroHalflingFemale`
 
-**Brinna Brightsong** is a [Lightfoot Halfling](https://bg3.wiki/wiki/Lightfoot_Halfling) [Bard](https://bg3.wiki/wiki/Bard). As a [hireling](https://bg3.wiki/wiki/Hirelings), she can be recruited at camp and respecced at any time.
+**Brinna Brightsong** is a [Lightfoot Halfling](../races/halfling.md) [Bard](../classes/bard.md). As a [hireling](../core-rules/hirelings.md), she can be recruited at camp and respecced at any time.
 
 ## Backstory
 
-Brinna Brightsong's bawdy crooning was silenced by an [Absolute](https://bg3.wiki/wiki/Absolute) bloodbutcher after a controversial performance in a [Triel](https://forgottenrealms.fandom.com/wiki/Triel) tavern.
+Brinna Brightsong's bawdy crooning was silenced by an [Absolute](../unsorted/absolute.md) bloodbutcher after a controversial performance in a [Triel](https://forgottenrealms.fandom.com/wiki/Triel) tavern.
 
 ## Achievements
 

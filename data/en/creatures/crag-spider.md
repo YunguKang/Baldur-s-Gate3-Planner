@@ -33,11 +33,11 @@ Tiny
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Spider](https://bg3.wiki/wiki/Spider)
+[Spider](../races/spider.md)
 
 - Balanced
 - Explorer
@@ -83,9 +83,9 @@ Tiny
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -127,9 +127,9 @@ Tiny
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -171,13 +171,13 @@ Tiny
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
-**Crag Spider** is a unique type of spider summoned through the use of the [Spider Egg Sac](https://bg3.wiki/wiki/Spider_Egg_Sac). When [Thrown](https://bg3.wiki/wiki/Thrown) it breaks open and spawns five of these spiders which follow whoever used the egg sac. They disappear after a [long rest](https://bg3.wiki/wiki/Long_rest).
+**Crag Spider** is a unique type of spider summoned through the use of the [Spider Egg Sac](https://bg3.wiki/wiki/Spider_Egg_Sac). When [Thrown](../equipment/weapon-properties/thrown.md) it breaks open and spawns five of these spiders which follow whoever used the egg sac. They disappear after a [long rest](../core-rules/resting.md).
 
-While very lacking in damage or abilities, the spiders are useful as a distraction thanks to their numbers. Their [Web Walker](https://bg3.wiki/wiki/Web_Walker_(Passive_Feature)) passive also makes them quite useful for spider infested areas such as the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) in [Act One](https://bg3.wiki/wiki/Act_One).
+While very lacking in damage or abilities, the spiders are useful as a distraction thanks to their numbers. Their [Web Walker](https://bg3.wiki/wiki/Web_Walker_(Passive_Feature)) passive also makes them quite useful for spider infested areas such as the [Whispering Depths](../locations/whispering-depths.md) in [Act One](../quests/acts/act-one.md).
 
 ## Combat
 
@@ -185,7 +185,7 @@ While very lacking in damage or abilities, the spiders are useful as a distracti
 
 [Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
@@ -194,7 +194,7 @@ Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affec
 
 Bite a target.
 
-Deals 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4 [Piercing](../core-rules/damage-types/piercing.md) damage and possibly deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

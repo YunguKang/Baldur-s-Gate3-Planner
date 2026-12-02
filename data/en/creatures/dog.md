@@ -29,11 +29,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 
@@ -81,11 +81,11 @@ wiki_categories:
 
 `Dog`
 
-**Dogs** are a domesticated species of canine, bred for various purposes. They are often companions to [humanoids](https://bg3.wiki/wiki/Humanoid), or otherwise used for hunting or work.
+**Dogs** are a domesticated species of canine, bred for various purposes. They are often companions to [humanoids](../races/humanoid.md), or otherwise used for hunting or work.
 
 ## Involvement
 
-Dogs can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). [Scratch](https://bg3.wiki/wiki/Scratch) the dog is also available as a [camp follower](https://bg3.wiki/wiki/Camp_follower), after adopting him in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and receiving his item [Scratch's Ball](https://bg3.wiki/wiki/Scratch%27s_Ball).
+Dogs can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). [Scratch](scratch.md) the dog is also available as a [camp follower](../characters/camp-followers.md), after adopting him in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and receiving his item [Scratch's Ball](../items/other/scratchs-ball.md).
 
 ## Combat
 
@@ -101,7 +101,7 @@ Bite a target.
 
 - [Biscotti](https://bg3.wiki/wiki/Biscotti)
 - [Gustav](https://bg3.wiki/wiki/Gustav)
-- [Scratch](https://bg3.wiki/wiki/Scratch)
+- [Scratch](scratch.md)
 - [Sparky](https://bg3.wiki/wiki/Sparky)
 - [Zola](https://bg3.wiki/wiki/Zola)
 
@@ -120,9 +120,9 @@ Bite a target.
 
 ## Dog-themed items
 
-- [Bigboy's Chew Toy](https://bg3.wiki/wiki/Bigboy%27s_Chew_Toy)
-- [Dog Collar](https://bg3.wiki/wiki/Dog_Collar)
-- [Scratch's Ball](https://bg3.wiki/wiki/Scratch%27s_Ball)
+- [Bigboy's Chew Toy](../equipment/weapons/bigboys-chew-toy.md)
+- [Dog Collar](../equipment/amulets/dog-collar.md)
+- [Scratch's Ball](../items/other/scratchs-ball.md)
 
 ## See also
 

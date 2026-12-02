@@ -34,15 +34,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -92,10 +92,10 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,10 +141,10 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,31 +190,31 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Colossus Slayer**](https://bg3.wiki/wiki/Colossus_Slayer)Once per turn, your weapon attack deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage if the target is below its hit point maximum.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Colossus Slayer**](../features/passive/colossus-slayer.md)Once per turn, your weapon attack deals an extra 1d8 [Physical](../core-rules/damage.md)[DRS](../core-rules/damage-mechanics.md) damage if the target is below its hit point maximum.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Agile Guardians** are a type of Undead located in the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Agile Guardians** are a type of Undead located in the [Apothecary's Cellar](../locations/apothecarys-cellar.md) in the [Blighted Village](../meta/blighted-village.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Agile Guardians spawn from the caskets in the [Graverobber's Cavern](https://bg3.wiki/wiki/Apothecary%27s_Cellar#Graverobber's_Cave), fighting alongside [Robust Guardians](https://bg3.wiki/wiki/Robust_Guardian). Befitting of their name, they have extra movement speed and focus on reaching other caskets to wake up more undead. This can be especially hazardous if the [Ornate Mirror's](https://bg3.wiki/wiki/Ornate_Mirror) flaming trap is triggered.
+Agile Guardians spawn from the caskets in the [Graverobber's Cavern](../locations/apothecarys-cellar.md), fighting alongside [Robust Guardians](https://bg3.wiki/wiki/Robust_Guardian). Befitting of their name, they have extra movement speed and focus on reaching other caskets to wake up more undead. This can be especially hazardous if the [Ornate Mirror's](https://bg3.wiki/wiki/Ornate_Mirror) flaming trap is triggered.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -222,8 +222,8 @@ Make a ranged attack with your equipped weapon.
 
 ## Loot
 
-- [Longbow](https://bg3.wiki/wiki/Longbow) or [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Longbow](../equipment/weapons/longbow.md) or [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Notes
 
-- In [Tactician](https://bg3.wiki/wiki/Tactician) difficulty and above, Agile Guardians erroneously have the [Archery](https://bg3.wiki/wiki/Archery) passive applied twice, totalling to a bonus of +4 to ranged weapon attacks.
+- In [Tactician](../core-rules/difficulty.md) difficulty and above, Agile Guardians erroneously have the [Archery](../features/passive/archery.md) passive applied twice, totalling to a bonus of +4 to ranged weapon attacks.

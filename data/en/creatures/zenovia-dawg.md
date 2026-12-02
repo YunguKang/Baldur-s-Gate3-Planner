@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats), [The Guild](https://bg3.wiki/wiki/The_Guild)
+[Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats), [The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -59,11 +59,11 @@ Female
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -121,11 +121,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Second-Story Work: Falling**](https://bg3.wiki/wiki/Second-Story_Work:_Falling)You've mastered the art of falling and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Second-Story Work: Falling**](../features/passive/second-story-work-falling.md)You've mastered the art of falling and gain [Resistance](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md).
 
 ## Explorer Difficulty Stats
 
@@ -179,11 +179,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Second-Story Work: Falling**](https://bg3.wiki/wiki/Second-Story_Work:_Falling)You've mastered the art of falling and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Second-Story Work: Falling**](../features/passive/second-story-work-falling.md)You've mastered the art of falling and gain [Resistance](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md).
 
 ## Tactician Difficulty Stats
 
@@ -237,11 +237,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Second-Story Work: Falling**](https://bg3.wiki/wiki/Second-Story_Work:_Falling)You've mastered the art of falling and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Second-Story Work: Falling**](../features/passive/second-story-work-falling.md)You've mastered the art of falling and gain [Resistance](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md).
 
 ## Technical
 
@@ -265,7 +265,7 @@ Female
 
 `WYR_Thugs_Leader`
 
-**Zenovia Dawg** is a leader of the *Rivington Rats*,[1] a criminal gang affiliated to [The Guild](https://bg3.wiki/wiki/The_Guild). She is in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Zenovia Dawg** is a leader of the *Rivington Rats*,[1] a criminal gang affiliated to [The Guild](../lore/the-guild.md). She is in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Arfur, **sweetheart** - you paid me and my boys to be caravan guards, not cattle wranglers. If you want us to get our hands dirty, it'd be our **pleasure** - but that'll be extra. „
 
@@ -275,41 +275,41 @@ Female
 
 Zenovia is arguing with [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio), who hired her to bring him safely home. However, he now demands that she also eject the squatters from his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra.
 
-Zenovia is accompanied by her fellow Guild members: [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong), [Scarpers](https://bg3.wiki/wiki/Scarpers), and [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster).
+Zenovia is accompanied by her fellow Guild members: [Gleeful Clong](gleeful-clong.md), [Scarpers](https://bg3.wiki/wiki/Scarpers), and [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster).
 
-The party can help Arfur remove the squatters, or insist he leave them be. If they help the squatters, Arfur offers Zenovia's crew gold to attack the party. She can be [intimidated](https://bg3.wiki/wiki/Intimidation) to abandon Arfur's side and leave peacefully.
+The party can help Arfur remove the squatters, or insist he leave them be. If they help the squatters, Arfur offers Zenovia's crew gold to attack the party. She can be [intimidated](../core-rules/skills/intimidation.md) to abandon Arfur's side and leave peacefully.
 
-If a party member uses [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) they learn Arfur is afraid of something being discovered in his basement. If they then choose the dialogue option *"Mind if I take a look?"*, Arfur immediately pays Zenovia and she attacks without any [Intimidation](https://bg3.wiki/wiki/Intimidation) check, unless Arfur was pickpocketed before the cutscene started – in which case Zenovia departs as Arfur is unable to pay for her services.
+If a party member uses [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) they learn Arfur is afraid of something being discovered in his basement. If they then choose the dialogue option *"Mind if I take a look?"*, Arfur immediately pays Zenovia and she attacks without any [Intimidation](../core-rules/skills/intimidation.md) check, unless Arfur was pickpocketed before the cutscene started – in which case Zenovia departs as Arfur is unable to pay for her services.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Scimitar](../equipment/weapons/scimitar.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Allies
 
 - [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster)
-- [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong)
+- [Gleeful Clong](gleeful-clong.md)
 - [Scarpers](https://bg3.wiki/wiki/Scarpers)
 
 ### Loot
 
-- [Chain Shirt](https://bg3.wiki/wiki/Chain_Shirt)
-- [Peridot Ring](https://bg3.wiki/wiki/Peridot_Ring)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
+- [Chain Shirt](../equipment/armour/chain-shirt.md)
+- [Peridot Ring](../equipment/rings/peridot-ring.md)
+- [Scimitar](../equipment/weapons/scimitar.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
 
 ## Notes and references
 

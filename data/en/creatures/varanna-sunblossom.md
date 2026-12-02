@@ -42,21 +42,21 @@ Female
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -64,11 +64,11 @@ Female
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Background
 
-[Soldier](https://bg3.wiki/wiki/Soldier)
+[Soldier](../backgrounds/soldier.md)
 
 - Balanced
 
@@ -112,11 +112,11 @@ Female
 
 ## Features
 
-- [**Civil Militia**](https://bg3.wiki/wiki/Civil_Militia)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [spears](https://bg3.wiki/wiki/Spears), [pikes](https://bg3.wiki/wiki/Pikes), [halberds](https://bg3.wiki/wiki/Halberds), [glaives](https://bg3.wiki/wiki/Glaives), [light armour](https://bg3.wiki/wiki/Light_armour), and [shields](https://bg3.wiki/wiki/Shields).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Defence**](https://bg3.wiki/wiki/Defence)+1 to [AC](https://bg3.wiki/wiki/AC) while wearing [armour](https://bg3.wiki/wiki/Armour).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Civil Militia**](../features/passive/civil-militia.md)Has [proficiency](../core-rules/proficiency.md) with [spears](../equipment/other/spears.md), [pikes](../equipment/other/pikes.md), [halberds](../equipment/other/halberds.md), [glaives](../equipment/other/glaives.md), [light armour](../equipment/armour/armour.md), and [shields](../equipment/other/shields-equipment.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Defence**](../features/passive/defence.md)+1 to [AC](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -146,7 +146,7 @@ Female
 
 `HeroHalfElfFemale`
 
-**Varanna Sunblossom** is a [Wood Half-Elf](https://bg3.wiki/wiki/Wood_Half-Elf) [Fighter](https://bg3.wiki/wiki/Fighter) specialized in the [defence](https://bg3.wiki/wiki/Defence) fighting style. As a [hireling](https://bg3.wiki/wiki/Hirelings), she can be recruited at camp and respecced at any time.
+**Varanna Sunblossom** is a [Wood Half-Elf](../races/half-elf.md) [Fighter](../classes/fighter.md) specialized in the [defence](../features/passive/defence.md) fighting style. As a [hireling](../core-rules/hirelings.md), she can be recruited at camp and respecced at any time.
 
 ## Backstory
 

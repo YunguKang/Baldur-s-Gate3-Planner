@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](https://bg3.wiki/wiki/Fire). On a successful save, they still take half damage.
+- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](https://bg3.wiki/wiki/Fire). On a successful save, they still take half damage.
+- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
 
 ## Tactician Difficulty Stats
 
@@ -183,7 +183,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](https://bg3.wiki/wiki/Fire). On a successful save, they still take half damage.
+- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
 
 ## Technical
 
@@ -207,11 +207,11 @@ wiki_categories:
 
 `None`
 
-**Hell Spheres** are a type of Elemental creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Hell Spheres** are a type of Elemental creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Two Hell Spheres are summoned when the party trigger the alarm within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope); they accost the party until defeated.
+Two Hell Spheres are summoned when the party trigger the alarm within the [House of Hope](../locations/house-of-hope.md); they accost the party until defeated.
 
 ## Combat
 
@@ -221,24 +221,24 @@ Two Hell Spheres are summoned when the party trigger the alarm within the [House
 
 Slam into an enemy creature or object. On a successful save, the target still takes half damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Immunities
 
 Hell Spheres are immune to all conditions in the status group [SG_Condition](https://bg3.wiki/wiki/SG_Condition), which includes a large number of common conditions, including most debilitating spell effects. They also have explicit immunity to a few other conditions:
 
-- [Burning](https://bg3.wiki/wiki/Burning)
-- [Dazed](https://bg3.wiki/wiki/Dazed)
-- [Off Balance](https://bg3.wiki/wiki/Off_Balance)
-- [Shocked](https://bg3.wiki/wiki/Shocked)
+- [Burning](../conditions/burning.md)
+- [Dazed](../conditions/dazed.md)
+- [Off Balance](../conditions/off-balance.md)
+- [Shocked](../conditions/shocked.md)
 - [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition))
 
 ### Tactics
 
-- [Force](https://bg3.wiki/wiki/Force), [Thunder](https://bg3.wiki/wiki/Thunder), and [Cold](https://bg3.wiki/wiki/Cold) attacks are particularly useful against the Hell Spheres, being the only three categories of damage they do not have any resistance to.
+- [Force](../core-rules/damage-types/force.md), [Thunder](../core-rules/damage-types/thunder.md), and [Cold](../core-rules/damage-types/cold.md) attacks are particularly useful against the Hell Spheres, being the only three categories of damage they do not have any resistance to.
 - Since Hell Spheres do not make Opportunity Attacks, party members and allies can freely back away after making melee attacks, in order to avoid the effects of the [Hellish Sphere](https://bg3.wiki/wiki/Hellish_Sphere_(condition)) condition.
-- Hell Spheres are immune to certain conditions and spells including [Frightened](https://bg3.wiki/wiki/Frightened), [Prone](https://bg3.wiki/wiki/Prone), [Stunned](https://bg3.wiki/wiki/Stunned), [Command](https://bg3.wiki/wiki/Command), [Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition)), [Banishment](https://bg3.wiki/wiki/Banishment), [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles), [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter), [Cursed: Dread](https://bg3.wiki/wiki/Cursed:_Dread), [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition)).
-- [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance) and [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) do work against Hell Spheres.
-- [Telekinesis](https://bg3.wiki/wiki/Telekinesis) is effective.
-- Immune to Petrification but [Flesh to Stone](https://bg3.wiki/wiki/Flesh_to_Stone) restrains them for 3 turns.
+- Hell Spheres are immune to certain conditions and spells including [Frightened](../conditions/frightened.md), [Prone](../conditions/prone.md), [Stunned](../conditions/stunned.md), [Command](../spells/level-1/command.md), [Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition)), [Banishment](../spells/level-4/banishment.md), [Evard's Black Tentacles](../spells/level-4/evards-black-tentacles.md), [Hideous Laughter](../conditions/hideous-laughter.md), [Cursed: Dread](https://bg3.wiki/wiki/Cursed:_Dread), [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition)).
+- [Otto's Irresistible Dance](../spells/level-6/ottos-irresistible-dance.md) and [Planar Binding](../spells/level-5/planar-binding.md) do work against Hell Spheres.
+- [Telekinesis](../spells/level-5/telekinesis.md) is effective.
+- Immune to Petrification but [Flesh to Stone](../spells/level-6/flesh-to-stone.md) restrains them for 3 turns.

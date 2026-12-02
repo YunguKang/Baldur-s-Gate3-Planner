@@ -45,17 +45,17 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur's_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -124,13 +124,13 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](../core-rules/skills/stealth.md).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -146,29 +146,29 @@ Female
 
 `LOW_Guildhall_BossFriol`
 
-**Boss Friol** is the [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome) leader of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) found in [Act Three](https://bg3.wiki/wiki/Act_Three), if [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) had been killed earlier in the game.
+**Boss Friol** is the [Rock Gnome](../races/gnome.md) leader of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) found in [Act Three](../quests/acts/act-three.md), if [Roah Moonglow](roah-moonglow.md) had been killed earlier in the game.
 
-> “ A Guild under our control can do what [Nine-Fingers](https://bg3.wiki/wiki/Nine-Fingers) failed to - drive the [Absolute](../unsorted/absolute.md) out of the city, once and for all. „
+> “ A Guild under our control can do what [Nine-Fingers](nine-fingers-keene.md) failed to - drive the [Absolute](../unsorted/absolute.md) out of the city, once and for all. „
 
 — Boss Friol, trying to persuade the party to become an ally
 
 ## Overview
 
-She is found conspiring with [Bhaal](https://bg3.wiki/wiki/Bhaal) cultists and a brainwashed [Minsc](https://bg3.wiki/wiki/Minsc) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) after encountering Minsc in the [The Counting House](../locations/the-counting-house.md). She is immediately hostile to the party.
+She is found conspiring with [Bhaal](bhaal.md) cultists and a brainwashed [Minsc](minsc.md) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) after encountering Minsc in the [The Counting House](../locations/the-counting-house.md). She is immediately hostile to the party.
 
-Even though she says in dialogue that she must flee in order to launch a raid on [The Guild](https://bg3.wiki/wiki/The_Guild), she sometimes stays and fights the party.
+Even though she says in dialogue that she must flee in order to launch a raid on [The Guild](../lore/the-guild.md), she sometimes stays and fights the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action)
 
 Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
@@ -179,11 +179,11 @@ You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the tar
 
 ### Loot
 
-- [Leather Armour +1](https://bg3.wiki/wiki/Leather_Armour_%2B1)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
-- A pouch containing 10,000 [Gold](https://bg3.wiki/wiki/Gold), stolen from [The Counting House](../locations/the-counting-house.md) as part of the [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold) quest.
+- [Leather Armour +1](../equipment/armour/leather-armour-plus-1.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
+- A pouch containing 10,000 [Gold](../items/other/gold.md), stolen from [The Counting House](../locations/the-counting-house.md) as part of the [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold) quest.
 
 ## Related Quests
 
 - [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold)
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)

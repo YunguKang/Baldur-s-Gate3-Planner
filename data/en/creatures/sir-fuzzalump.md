@@ -42,21 +42,21 @@ Male
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -64,11 +64,11 @@ Male
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Background
 
-[Sage](https://bg3.wiki/wiki/Sage)
+[Sage](../backgrounds/sage.md)
 
 - Balanced
 
@@ -108,10 +108,10 @@ Male
 
 ## Features
 
-- [**Artificer's Lore**](https://bg3.wiki/wiki/Artificer%27s_Lore)Add twice your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) to [History](https://bg3.wiki/wiki/History) checks.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Artificer's Lore**](../features/passive/artificers-lore.md)Add twice your [Proficiency Bonus](../core-rules/proficiency.md) to [History](../core-rules/skills/history.md) checks.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -141,7 +141,7 @@ Male
 
 `HeroGnomeMale`
 
-**Sir Fuzzalump** is a [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome) [Wizard](https://bg3.wiki/wiki/Wizard). As a [hireling](https://bg3.wiki/wiki/Hirelings), he can be recruited at camp and respecced at any time.
+**Sir Fuzzalump** is a [Rock Gnome](../races/gnome.md) [Wizard](../classes/wizard.md). As a [hireling](../core-rules/hirelings.md), he can be recruited at camp and respecced at any time.
 
 ## Backstory
 

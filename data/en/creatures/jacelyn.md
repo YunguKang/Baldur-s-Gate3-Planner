@@ -38,21 +38,21 @@ Male
 
 ### Role
 
-[Hireling](https://bg3.wiki/wiki/Hireling)
+[Hireling](../core-rules/hirelings.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -60,15 +60,15 @@ Male
 
 ### Class
 
-[Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+[Sorcerer](../classes/sorcerer.md)
 
 ### Subclass
 
-[Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+[Draconic Bloodline](../classes/subclasses/draconic-bloodline.md)
 
 ### Background
 
-[Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan)
+[Guild Artisan](../backgrounds/guild-artisan.md)
 
 - Balanced
 
@@ -112,12 +112,12 @@ Male
 
 ## Features
 
-- [**Civil Militia**](https://bg3.wiki/wiki/Civil_Militia)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [spears](https://bg3.wiki/wiki/Spears), [pikes](https://bg3.wiki/wiki/Pikes), [halberds](https://bg3.wiki/wiki/Halberds), [glaives](https://bg3.wiki/wiki/Glaives), [light armour](https://bg3.wiki/wiki/Light_armour), and [shields](https://bg3.wiki/wiki/Shields).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Draconic Ancestry: Copper (Acid)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Copper_(Acid))At Level 6: [Acid](https://bg3.wiki/wiki/Acid) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Civil Militia**](../features/passive/civil-militia.md)Has [proficiency](../core-rules/proficiency.md) with [spears](../equipment/other/spears.md), [pikes](../equipment/other/pikes.md), [halberds](../equipment/other/halberds.md), [glaives](../equipment/other/glaives.md), [light armour](../equipment/armour/armour.md), and [shields](../equipment/other/shields-equipment.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Draconic Ancestry: Copper (Acid)**](../features/passive/draconic-ancestry-copper-acid.md)At Level 6: [Acid](../core-rules/damage-types/acid.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -147,7 +147,7 @@ Male
 
 `HeroHalfElfMale`
 
-**Jacelyn** is a [high half-elven](https://bg3.wiki/wiki/High_Half-Elf) [Sorcerer](https://bg3.wiki/wiki/Sorcerer) with the [Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline) subclass.[1] As a [hireling](https://bg3.wiki/wiki/Hirelings), he can be recruited at camp and respecced at any time.
+**Jacelyn** is a [high half-elven](../races/half-elf.md) [Sorcerer](../classes/sorcerer.md) with the [Draconic Bloodline](../classes/subclasses/draconic-bloodline.md) subclass.[1] As a [hireling](../core-rules/hirelings.md), he can be recruited at camp and respecced at any time.
 
 ## Backstory
 
@@ -159,4 +159,4 @@ Jacelyn was born a sorcerer, the seventh son of a seventh son. The agent of the 
 
 ## Notes and references
 
-1. ↑ Prior to Patch 8 his default subclass was [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(Sorcerer_subclass)). His backstory is one of many references to Terry Pratchett and his Discworld novels, specifically in reference to the novel Sorcery in which a Sourcerer is defined as being the eighth son of an eighth son of an eighth son, "a Wizard squared."
+1. ↑ Prior to Patch 8 his default subclass was [Wild Magic](../classes/subclasses/wild-magic-sorcerer-subclass.md). His backstory is one of many references to Terry Pratchett and his Discworld novels, specifically in reference to the novel Sorcery in which a Sourcerer is defined as being the eighth son of an eighth son of an eighth son, "a Wizard squared."

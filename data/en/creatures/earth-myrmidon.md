@@ -23,7 +23,7 @@ wiki_categories:
 
 # Earth Myrmidon
 
-> For the [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form, see [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon).
+> For the [Combat Wild Shape](../features/actions/combat-wild-shape.md) form, see [Wild Shape: Earth Myrmidon](../features/actions/wild-shape-earth-myrmidon.md).
 
 ## Earth Myrmidon
 
@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -88,7 +88,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
@@ -131,10 +131,10 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
 
-**Earth Myrmidons** are a type of [Elemental](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental) creature that can be transformed into via [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape), or summoned with the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Earth Myrmidons** are a type of [Elemental](../lists/list-of-creature-types.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## About Earth Myrmidons
 
@@ -146,7 +146,7 @@ Earth Myrmidons are created by conjuring and bonding elemental earth into ritual
 
 [Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) (Action)
 
-Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](../conditions/prone.md).
 
 - Melee: 1.5 m (5 ft)
 
@@ -154,7 +154,7 @@ Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone]
 
 Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
@@ -162,13 +162,13 @@ Overwhelm creatures with painfully heavy sludge, miring the area around yourself
 
 Let the ground swallow you up, only for you to re-emerge in a terrific burst of earth, damaging nearby foes.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 12 m (40 ft)
 - AoE: 3 m (10 ft) Radius
 
 [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) (Movement Speed)
 
-Harden your slippery body into a substance like steel, increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Harden your slippery body into a substance like steel, increasing your [Armour Class](../core-rules/armour-class.md) by 2.
 
 - Range: Self
 

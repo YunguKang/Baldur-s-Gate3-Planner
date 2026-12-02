@@ -48,27 +48,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+[Sorcerer](../classes/sorcerer.md)
 
 ### Subclass
 
-[Draconic Bloodline](https://bg3.wiki/wiki/Draconic_Bloodline)
+[Draconic Bloodline](../classes/subclasses/draconic-bloodline.md)
 
 - Balanced
 - Explorer
@@ -131,14 +131,14 @@ Male
 
 ## Features
 
-- [**Draconic Ancestry: Silver (Cold)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Silver_(Cold))At Level 6: [Cold](https://bg3.wiki/wiki/Cold) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Elemental Affinity: Damage**](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Draconic Ancestry: Silver (Cold)**](../features/passive/draconic-ancestry-silver-cold.md)At Level 6: [Cold](../core-rules/damage-types/cold.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -197,14 +197,14 @@ Male
 
 ## Features
 
-- [**Draconic Ancestry: Silver (Cold)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Silver_(Cold))At Level 6: [Cold](https://bg3.wiki/wiki/Cold) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Elemental Affinity: Damage**](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Draconic Ancestry: Silver (Cold)**](../features/passive/draconic-ancestry-silver-cold.md)At Level 6: [Cold](../core-rules/damage-types/cold.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -263,14 +263,14 @@ Male
 
 ## Features
 
-- [**Draconic Ancestry: Silver (Cold)**](https://bg3.wiki/wiki/Draconic_Ancestry:_Silver_(Cold))At Level 6: [Cold](https://bg3.wiki/wiki/Cold) spells deal more damage; gain [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance).
-- [**Draconic Resilience**](https://bg3.wiki/wiki/Draconic_Resilience)Without armour, base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Elemental Affinity: Damage**](https://bg3.wiki/wiki/Elemental_Affinity:_Damage)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Draconic Ancestry: Silver (Cold)**](../features/passive/draconic-ancestry-silver-cold.md)At Level 6: [Cold](../core-rules/damage-types/cold.md) spells deal more damage; gain [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md).
+- [**Draconic Resilience**](../features/passive/draconic-resilience.md)Without armour, base [Armour Class](../core-rules/armour-class.md) is 13.
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -286,7 +286,7 @@ Male
 
 `LOW_TheLodge_Havkelaag`
 
-**Havkelaag** is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) in the Lower City in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). He can be found at [The Lodge](https://bg3.wiki/wiki/The_Lodge) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Havkelaag** is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) in the Lower City in [Baldur's Gate 3](../meta/baldurs-gate-3.md). He can be found at [The Lodge](../locations/the-lodge.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You find yourself in the cradle of all knowledge relating to the Underdark: the *Society of Brilliance* „
 
@@ -294,58 +294,58 @@ Male
 
 ## Involvement
 
-In Baldur's Gate, he can be found inside [The Lodge](https://bg3.wiki/wiki/The_Lodge) just past the main door. If completing the [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg) quest and having the egg in the inventory, then Havkelaag offers to purchase it for 1000 gold to perform an experiment on raising a githyanki child from birth. If having given the egg to his colleague [Lady Esther](https://bg3.wiki/wiki/Esther), Havkelaag is dead along with the rest of the members of the Society of Brilliance, having been killed by [Ptaris](https://bg3.wiki/wiki/Ptaris) - the child he raised from the egg.
+In Baldur's Gate, he can be found inside [The Lodge](../locations/the-lodge.md) just past the main door. If completing the [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md) quest and having the egg in the inventory, then Havkelaag offers to purchase it for 1000 gold to perform an experiment on raising a githyanki child from birth. If having given the egg to his colleague [Lady Esther](esther.md), Havkelaag is dead along with the rest of the members of the Society of Brilliance, having been killed by [Ptaris](https://bg3.wiki/wiki/Ptaris) - the child he raised from the egg.
 
 According to the Sword Coast Couriers address book, Havkelaag has a 'philosophical objection' to postal service, and all letters must be address to [Golbraith](https://bg3.wiki/wiki/Golbraith_Stredivas) instead.
 
-The party can ask Havkelaag to become a member, however he will decline and say new memberships are on hold due to the [Absolute](https://bg3.wiki/wiki/Absolute). Party members with the [Sage](https://bg3.wiki/wiki/Sage) background will nevertheless gain the inspiration [Membership Admittance](https://bg3.wiki/wiki/Sage#Membership_Admittance).
+The party can ask Havkelaag to become a member, however he will decline and say new memberships are on hold due to the [Absolute](../unsorted/absolute.md). Party members with the [Sage](../backgrounds/sage.md) background will nevertheless gain the inspiration [Membership Admittance](../backgrounds/sage.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (Action + Level 4 Spell Slot)
+[Ice Storm](../spells/level-4/ice-storm.md) (Action + Level 4 Spell Slot)
 
-Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Cold](https://bg3.wiki/wiki/Cold) damage. It also creates an [Ice](https://bg3.wiki/wiki/Ice) surface that lasts 2 turns.
+Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Cold](../core-rules/damage-types/cold.md) damage. It also creates an [Ice](../core-rules/surfaces/ice.md) surface that lasts 2 turns.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
 ### Notable Loot
 
-- [Havkelaag's Key](https://bg3.wiki/wiki/Havkelaag%27s_Key)
-- [Quarterstaff +2](https://bg3.wiki/wiki/Quarterstaff_%2B2)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Havkelaag's Key](https://bg3.wiki/wiki/Havkelaag's_Key)
+- [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 - [The Ptarian Code](https://bg3.wiki/wiki/The_Ptarian_Code)
 
 ## Related literature
 
 - [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Havkelaag's Journal](https://bg3.wiki/wiki/Havkelaag%27s_Journal)
-- [Havkelaag's Notes](https://bg3.wiki/wiki/Havkelaag%27s_Notes)
+- [Havkelaag's Journal](https://bg3.wiki/wiki/Havkelaag's_Journal)
+- [Havkelaag's Notes](https://bg3.wiki/wiki/Havkelaag's_Notes)
 
 ## Speak with Dead
 

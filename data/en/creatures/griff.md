@@ -43,11 +43,11 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -117,9 +117,9 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -174,9 +174,9 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -231,9 +231,9 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -258,7 +258,7 @@ Female
 
 `BG_Guard`
 
-**Fist Griff** is a [human](../races/human.md) [ranger](../classes/ranger.md), a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and a [True Soul](https://bg3.wiki/wiki/True_Soul). She can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Griff** is a [human](../races/human.md) [ranger](../classes/ranger.md), a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and a [True Soul](../unsorted/absolute.md). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ What's going on here? Someone raised the- „
 
@@ -268,30 +268,30 @@ Female
 
 ### Act Three
 
-Griff can be encountered in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park), after the party defeated the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) waiting for them in ambush. She only appears if [Manip Edenosa](https://bg3.wiki/wiki/Edenosa) did not survive the battle.
+Griff can be encountered in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park), after the party defeated the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) waiting for them in ambush. She only appears if [Manip Edenosa](edenosa.md) did not survive the battle.
 
-Griff approaches the party immediately after resolving the battle, and the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three), as it would have done through Edenosa. Griff then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration event to any party member with the [Soldier](../backgrounds/soldier.md) background.
+Griff approaches the party immediately after resolving the battle, and the [Netherbrain](the-netherbrain.md) speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three), as it would have done through Edenosa. Griff then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration event to any party member with the [Soldier](../backgrounds/soldier.md) background.
 
-After death, Griff unlike Edenosa cannot be looted for a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen).
+After death, Griff unlike Edenosa cannot be looted for a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
 - [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Volley](../features/actions/volley.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -300,5 +300,5 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 - [Leather Armour](../equipment/armour/leather-armour.md)

@@ -25,7 +25,7 @@ wiki_categories:
 
 # Minsc
 
-| Overview | [Approval](https://bg3.wiki/wiki/Minsc/Approval) | [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval) | [Banter](https://bg3.wiki/wiki/Minsc/Banter) | [Location Remarks](https://bg3.wiki/wiki/Minsc/Location_Remarks) |
+| Overview | [Approval](https://bg3.wiki/wiki/Minsc/Approval) | [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval) | [Banter](../characters/banter/minsc-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Minsc/Location_Remarks) |
 |---|---|---|---|---|
 
 ## Minsc
@@ -50,7 +50,7 @@ Male
 
 ### Role
 
-[Companion](https://bg3.wiki/wiki/Companions)
+[Companion](../characters/companions.md)
 
 ### Family
 
@@ -58,33 +58,33 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)<br>[Rashemen](https://forgottenrealms.fandom.com/wiki/Rashemen), Unapproachable East (former)
+[Baldur's Gate](../locations/baldurs-gate.md)<br>[Rashemen](https://forgottenrealms.fandom.com/wiki/Rashemen), Unapproachable East (former)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Hunter](https://bg3.wiki/wiki/Hunter)
+[Hunter](../classes/subclasses/hunter.md)
 
 ### Background
 
-[Folk Hero](https://bg3.wiki/wiki/Folk_Hero)
+[Folk Hero](../backgrounds/folk-hero.md)
 
 - Balanced
 
@@ -128,11 +128,11 @@ Male
 
 ## Features
 
-- [**Defence**](https://bg3.wiki/wiki/Defence)+1 to [AC](https://bg3.wiki/wiki/AC) while wearing [armour](https://bg3.wiki/wiki/Armour).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Horde Breaker**](https://bg3.wiki/wiki/Horde_Breaker)Target two creatures standing close to each other, attacking them in quick succession.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Defence**](../features/passive/defence.md)+1 to [AC](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Horde Breaker**](../features/passive/horde-breaker.md)Target two creatures standing close to each other, attacking them in quick succession.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -178,11 +178,11 @@ Male
 
 `None`
 
-**Minsc of Rashemen** is a recruitable [Companion](https://bg3.wiki/wiki/Companion). He and [Jaheira](https://bg3.wiki/wiki/Jaheira) return from both *Baldur's Gate* and *Baldur's Gate II: Shadows of Amn* and are the only two recruitable companions who *cannot* be [romanced](https://bg3.wiki/wiki/Romance). He is a [Human](https://bg3.wiki/wiki/Human) and a [Hunter](https://bg3.wiki/wiki/Hunter) [Ranger](https://bg3.wiki/wiki/Ranger) with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+**Minsc of Rashemen** is a recruitable [Companion](../characters/companions.md). He and [Jaheira](jaheira.md) return from both *Baldur's Gate* and *Baldur's Gate II: Shadows of Amn* and are the only two recruitable companions who *cannot* be [romanced](../world/romance.md). He is a [Human](../races/human.md) and a [Hunter](../classes/subclasses/hunter.md) [Ranger](../classes/ranger.md) with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
-Minsc can first be found in [The Counting House](https://bg3.wiki/wiki/The_Counting_House), where he has been tadpole-converted by the [Absolute](https://bg3.wiki/wiki/Absolute) into a True Soul and criminal gang-leader known as the **Stone Lord**. He can be found again in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern); knocking him out in the ensuing fight allows him to be freed from his brainwashing.
+Minsc can first be found in [The Counting House](../locations/the-counting-house.md), where he has been tadpole-converted by the [Absolute](../unsorted/absolute.md) into a True Soul and criminal gang-leader known as the **Stone Lord**. He can be found again in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern); knocking him out in the ensuing fight allows him to be freed from his brainwashing.
 
-After spending nearly a century [Petrified](https://bg3.wiki/wiki/Petrified) together, Minsc and his beloved hamster sidekick [Boo](https://bg3.wiki/wiki/Boo) have finally been revived, and they seek a life of "butt-kicking" evil-doers to serve as a force of goodness, justice, and glory.
+After spending nearly a century [Petrified](../conditions/petrified.md) together, Minsc and his beloved hamster sidekick [Boo](https://bg3.wiki/wiki/Boo) have finally been revived, and they seek a life of "butt-kicking" evil-doers to serve as a force of goodness, justice, and glory.
 
 Minsc is also the *only* character with access to the spell [Find Familiar: Boo](https://bg3.wiki/wiki/Find_Familiar:_Boo).
 
@@ -196,30 +196,30 @@ Though voiced by Matthew Mercer, Minsc was motion-captured by other actors, Neil
 
 ### Starting class
 
-When first encountered, Minsc is a level 12 Ranger with the following [Ability Scores](https://bg3.wiki/wiki/Ability_Scores): 20 STR, 15 DEX, 15 CON, 6 INT, 8 WIS, 9 CHA. If recruited he reverts to a level 1 Ranger with the standard ability scores for that [Class](https://bg3.wiki/wiki/Class). His default subclass is [Hunter](https://bg3.wiki/wiki/Hunter). Minsc has the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+When first encountered, Minsc is a level 12 Ranger with the following [Ability Scores](../core-rules/abilities.md): 20 STR, 15 DEX, 15 CON, 6 INT, 8 WIS, 9 CHA. If recruited he reverts to a level 1 Ranger with the standard ability scores for that [Class](../classes/classes.md). His default subclass is [Hunter](../classes/subclasses/hunter.md). Minsc has the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 ### Personal quest
 
-Minsc does not have a personal quest, but he is directly tied to two others. First, he is the unwilling antagonist of [Jaheira's](https://bg3.wiki/wiki/Jaheira) companion quest [The High Harper](https://bg3.wiki/wiki/The_High_Harper), and completing this quest allows him to join the party. Second, his ending in the [Epilogue](https://bg3.wiki/wiki/Epilogue) is determined by the outcome of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke), namely a conversation with [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) afterward.
+Minsc does not have a personal quest, but he is directly tied to two others. First, he is the unwilling antagonist of [Jaheira's](jaheira.md) companion quest [The High Harper](../quests/the-high-harper.md), and completing this quest allows him to join the party. Second, his ending in the [Epilogue](https://bg3.wiki/wiki/Epilogue) is determined by the outcome of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke), namely a conversation with [Nine-Fingers Keene](nine-fingers-keene.md) afterward.
 
 ### Recruitment
 
-Minsc can be recruited during Act Three if Jaheira joined the party in Act Two. Progressing *The High Harper* leads to a fight with Minsc in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). To be recruited, he must be [knocked-out](https://bg3.wiki/wiki/Knocked_Out) on the final blow, otherwise Minsc [dies](https://bg3.wiki/wiki/Dead) without the possibility of being revived and Jaheira permanently leaves the party.
+Minsc can be recruited during Act Three if Jaheira joined the party in Act Two. Progressing *The High Harper* leads to a fight with Minsc in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). To be recruited, he must be [knocked-out](../conditions/knocked-out.md) on the final blow, otherwise Minsc [dies](../conditions/dead.md) without the possibility of being revived and Jaheira permanently leaves the party.
 
-[The Emperor](https://bg3.wiki/wiki/The_Emperor) argues the Rashemi is too stupid to be of use but can be persuaded to extend the mind shield of the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) in order to free Minsc from the [Absolute's](https://bg3.wiki/wiki/Absolute) influence:
+[The Emperor](the-emperor.md) argues the Rashemi is too stupid to be of use but can be persuaded to extend the mind shield of the [Mysterious Artefact](../items/other/mysterious-artefact.md) in order to free Minsc from the [Absolute's](../unsorted/absolute.md) influence:
 
 [1]
 
 - [HISTORY] *His chaos saved the city before. We need him.* (DC 15)
 - [INTIMIDATION] *You will do as I command, or I will find a way without you.* (DC 15)
 
-If Jaheira is dead, has not been recruited, or has left the party, the Emperor mentions he is "too far gone" and Minsc becomes hostile again with 1 [hit point](https://bg3.wiki/wiki/Hit_points). After killing Minsc in this way, when spoken to, party members behave as though Jaheira had just left, even if she has never been with the party since [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+If Jaheira is dead, has not been recruited, or has left the party, the Emperor mentions he is "too far gone" and Minsc becomes hostile again with 1 [hit point](../core-rules/hit-points.md). After killing Minsc in this way, when spoken to, party members behave as though Jaheira had just left, even if she has never been with the party since [Moonrise Towers](../locations/moonrise-towers.md).
 
 Approaching Minsc with the player character elsewhere and only Jaheira in the party may cause odd behaviour, possibly preventing him from being recruited.
 
 #### Leaving the party
 
-Minsc's recruitment is tied to [Jaheira](https://bg3.wiki/wiki/Jaheira) and anything that causes her to leave will take Minsc along with her. This includes sacrificing her to [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev), killing her children or accepting [Bhaal's](https://bg3.wiki/wiki/Bhaal) blessing as the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) (or intimidating her to leave if they obtained the [Slayer Form](https://bg3.wiki/wiki/Slayer) beforehand).
+Minsc's recruitment is tied to [Jaheira](jaheira.md) and anything that causes her to leave will take Minsc along with her. This includes sacrificing her to [Sarevok Anchev](sarevok-anchev.md), killing her children or accepting [Bhaal's](bhaal.md) blessing as the [Dark Urge](the-dark-urge-origin.md) (or intimidating her to leave if they obtained the [Slayer Form](slayer.md) beforehand).
 
 ### Approval
 
@@ -241,7 +241,7 @@ Minsc is an imposing [Rashemi](https://forgottenrealms.fandom.com/wiki/Rashemaar
 
 Minsc is a skilled warrior who is otherwise blissfully bereft of the burdens of Intellect. He believes his friend Boo is actually a [miniature giant space hamster](https://forgottenrealms.fandom.com/wiki/miniature_giant_space_hamster) and that he is the only one who can talk to him. He views the world in absolutes (no pun intended): if there is evil then it should be defeated.
 
-Despite her constant nagging, Minsc sees Jaheira as a dear friend and is very protective of her, going so far as to call her his honorary [Wychlaran](https://forgottenrealms.fandom.com/wiki/Wychlaran) upon their reunion in [Act Three](https://bg3.wiki/wiki/Act_Three). He intensely dislikes [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) and [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) because of his history with the latter and because they are evil.
+Despite her constant nagging, Minsc sees Jaheira as a dear friend and is very protective of her, going so far as to call her his honorary [Wychlaran](https://forgottenrealms.fandom.com/wiki/Wychlaran) upon their reunion in [Act Three](../quests/acts/act-three.md). He intensely dislikes [Viconia DeVir](viconia-devir.md) and [Sarevok Anchev](sarevok-anchev.md) because of his history with the latter and because they are evil.
 
 ## Backstory
 
@@ -251,7 +251,7 @@ Minsc is a Rashemaar berserker from a matriarchal nation of Rashemen. As a young
 
 ### The Iron Crisis
 
-In their travels, they became separated and Dynaheir was snatched by [gnolls](https://bg3.wiki/wiki/Gnoll). With the help of [Gorion's Ward](https://baldursgate.fandom.com/wiki/Gorion%27s_Ward) (the protagonist of the previous *Baldur's Gate* games) Minsc freed her and they travelled together, along with [Imoen](https://baldursgate.fandom.com/wiki/Imoen), [Jaheira](https://bg3.wiki/wiki/Jaheira) and [Khalid](https://bg3.wiki/wiki/Khalid).
+In their travels, they became separated and Dynaheir was snatched by [gnolls](../races/gnoll.md). With the help of [Gorion's Ward](https://baldursgate.fandom.com/wiki/Gorion%27s_Ward) (the protagonist of the previous *Baldur's Gate* games) Minsc freed her and they travelled together, along with [Imoen](https://baldursgate.fandom.com/wiki/Imoen), [Jaheira](jaheira.md) and [Khalid](https://bg3.wiki/wiki/Khalid).
 
 They resolved the [Iron Crisis](https://baldursgate.fandom.com/wiki/Iron_Crisis) and defeated the culprit - [Sarevok Anchev](https://baldursgate.fandom.com/wiki/Sarevok_Anchev).
 
@@ -271,21 +271,21 @@ Baldur's Gate
 
 . For a long time, Baldurians (including Jaheira) believed it was a statue, commissioned by a merchant to commemorate the city's renowned heroes. It became a popular landmark under the title "Beloved Ranger".
 
-80 years later, a wild mage named [Delina](https://forgottenrealms.fandom.com/wiki/Delina) tried to defend herself against a gargoyle and accidentally struck the statue with a [wild magic surge](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)). The surge dispelled the petrification, and Minsc and Boo returned to life, unaware of the passing of time. They joined forces and travelled together for a time.
+80 years later, a wild mage named [Delina](https://forgottenrealms.fandom.com/wiki/Delina) tried to defend herself against a gargoyle and accidentally struck the statue with a [wild magic surge](../features/passive/wild-magic-passive-feature.md). The surge dispelled the petrification, and Minsc and Boo returned to life, unaware of the passing of time. They joined forces and travelled together for a time.
 
-Approximately 10 years later, Minsc reunited with Jaheira. Together, they worked to uncover the mysterious [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) and were the first to reveal information about this threat. Unfortunately, Minsc's impulsive eagerness to fight resulted in his capture by the cultists and Jaheira, realising that they were severely unprepared and unarmed against this cult, decided to leave him in order to share news about this growing threat.
+Approximately 10 years later, Minsc reunited with Jaheira. Together, they worked to uncover the mysterious [Cult of the Absolute](../unsorted/absolute.md) and were the first to reveal information about this threat. Unfortunately, Minsc's impulsive eagerness to fight resulted in his capture by the cultists and Jaheira, realising that they were severely unprepared and unarmed against this cult, decided to leave him in order to share news about this growing threat.
 
-Captured by the cult, Minsc was infected with a [Tadpole](https://bg3.wiki/wiki/Tadpole) and brainwashed into following a [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) imitating [Jaheira](https://bg3.wiki/wiki/Jaheira). Under the tadpole's influence, he became a feared murderer under the moniker "Stone Lord". Minsc was also separated from Boo as the tadpole suppressed his memory of the hamster. Their latest crime is robbing the [Counting House](https://bg3.wiki/wiki/Counting_House).
+Captured by the cult, Minsc was infected with a [Tadpole](https://bg3.wiki/wiki/Tadpole) and brainwashed into following a [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) imitating [Jaheira](jaheira.md). Under the tadpole's influence, he became a feared murderer under the moniker "Stone Lord". Minsc was also separated from Boo as the tadpole suppressed his memory of the hamster. Their latest crime is robbing the [Counting House](../locations/the-counting-house.md).
 
 ## Involvement
 
 ### Act Three
 
-During Act Three, should the party arrive at the [Counting House](https://bg3.wiki/wiki/Counting_House) and delve into the vaults, they encounter Minsc accompanied by a doppelganger imitating Jaheira, with Minsc revealing himself by tearing his way out of the maw of a [Mimic](https://bg3.wiki/wiki/Mimic). When encountering Minsc in the Counting House he immediately leaves the building.
+During Act Three, should the party arrive at the [Counting House](../locations/the-counting-house.md) and delve into the vaults, they encounter Minsc accompanied by a doppelganger imitating Jaheira, with Minsc revealing himself by tearing his way out of the maw of a [Mimic](mimic.md). When encountering Minsc in the Counting House he immediately leaves the building.
 
 ### Epilogue
 
-Minsc's appearance and dialogue at the party depend on the outcome of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and the subsequent conversation with [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene). Ambient chatter from Minsc in either ending has him impressed with the quality of meat Withers provides, though neither he nor [Boo](https://bg3.wiki/wiki/Boo) knows where Withers sourced it.
+Minsc's appearance and dialogue at the party depend on the outcome of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and the subsequent conversation with [Nine-Fingers Keene](nine-fingers-keene.md). Ambient chatter from Minsc in either ending has him impressed with the quality of meat Withers provides, though neither he nor [Boo](https://bg3.wiki/wiki/Boo) knows where Withers sourced it.
 
 ##### Zhentarim Prisoner
 
@@ -293,13 +293,13 @@ If Minsc is not present for the conversation with Nine-Fingers, he refuses to ma
 
 ##### Berserker Lodge
 
-If Minsc agrees to help the Guild as their "berserker lodge", he appears well dressed and accompanied by a [halfling](https://bg3.wiki/wiki/Halfling) from the Guild, [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson), whom he was in the middle of terrorizing for looting corpses. Minsc commends the player character and their companions for being ideal heroic role models, the kind of people that Happy should strive to be more like. He also says that he no longer sleeps in "that" sewer; instead, he has found a much nicer sewer to sleep in.
+If Minsc agrees to help the Guild as their "berserker lodge", he appears well dressed and accompanied by a [halfling](../races/halfling.md) from the Guild, [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson), whom he was in the middle of terrorizing for looting corpses. Minsc commends the player character and their companions for being ideal heroic role models, the kind of people that Happy should strive to be more like. He also says that he no longer sleeps in "that" sewer; instead, he has found a much nicer sewer to sleep in.
 
 An additional line of ambient chatter from Minsc in this ending has him exclaiming to Boo that Happy must be treated nicely if he is to reform.
 
 ## Speak with Dead
 
-Minsc can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), although several dialogue options only show up based on if the player knows that information already. Mentioning Boo turns his focus towards that and nothing else.
+Minsc can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md), although several dialogue options only show up based on if the player knows that information already. Mentioning Boo turns his focus towards that and nothing else.
 
 If Minsc was not saved from the Absolute:
 
@@ -349,12 +349,12 @@ If Minsc was reunited with Boo:
 - [Domovoi Invocation](https://bg3.wiki/wiki/Domovoi_Invocation)
 - [Register of Goods Received](https://bg3.wiki/wiki/Register_of_Goods_Received)
 - [Stolen Property - Reward Offered!](https://bg3.wiki/wiki/Stolen_Property_-_Reward_Offered!)
-- [The Stone Lord's Sketches](https://bg3.wiki/wiki/The_Stone_Lord%27s_Sketches)
+- [The Stone Lord's Sketches](https://bg3.wiki/wiki/The_Stone_Lord's_Sketches)
 
 ## Related Quests
 
 - [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Loot
 
@@ -362,25 +362,25 @@ If Minsc is killed, then he has the same loot as his starting equipment except t
 
 ### Starting equipment
 
-- [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch)
+- [Alchemy Pouch](../items/other/alchemy-pouch.md)
 - [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
-- [Leather Boots](https://bg3.wiki/wiki/Leather_Boots)
+- [Leather Boots](../equipment/footwear/leather-boots.md)
 - [Leather Gloves](https://bg3.wiki/wiki/Leather_Gloves)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Minsc's Fantastical Relaxation Garb](https://bg3.wiki/wiki/Minsc%27s_Fantastical_Relaxation_Garb)
-- [Minsc's Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Minsc's Fantastical Relaxation Garb](https://bg3.wiki/wiki/Minsc's_Fantastical_Relaxation_Garb)
+- [Minsc's Leather Armour](../equipment/armour/leather-armour.md)
 - [Minsc's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Minsc's Underwear](https://bg3.wiki/wiki/Minsc%27s_Underwear)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
-- [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify) - 2x
+- [Minsc's Underwear](https://bg3.wiki/wiki/Minsc's_Underwear)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
+- [Scroll of Revivify](../items/consumables/scroll-of-revivify.md) - 2x
 
 ## Development
 
-Unlike other companions, Minsc, alongside [Jaheira](https://bg3.wiki/wiki/Jaheira), was revealed in a trailer at the Video Game Awards 2022. Minsc was[*verify*] initially slated to be a playable [origin](https://bg3.wiki/wiki/Origin). Tieflings in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) had special dialogue reactions to him and his hamster. See: [Cut and unimplemented content#Minsc](https://bg3.wiki/wiki/Cut_and_unimplemented_content#Minsc)
+Unlike other companions, Minsc, alongside [Jaheira](jaheira.md), was revealed in a trailer at the Video Game Awards 2022. Minsc was[*verify*] initially slated to be a playable [origin](../character-creation/origins.md). Tieflings in the [Emerald Grove](../locations/emerald-grove.md) had special dialogue reactions to him and his hamster. See: [Cut and unimplemented content#Minsc](../meta/cut-and-unimplemented-content.md)
 
 ### Changes from previous games
 
-Unlike Jaheira, whose stats remained fairly consistent through the games, Minsc's [Ability Scores](https://bg3.wiki/wiki/Ability_Scores) in *Baldur's Gate 3* differ heavily from his stats from *[Baldur's Gate 1 & 2](https://baldursgate.fandom.com/wiki/Minsc)*. In previous games, he is depicted as immensely strong, being able to punch through walls and break himself out of cages. However, his stats as a companion in *Baldur's Gate 3* do not reflect this. This is likely due to the fact that while previous games use stat rolling, *Baldur's Gate 3* uses 27 Point-Buy; it also allows his Ranger abilities to function more reliably due to his high Wisdom.
+Unlike Jaheira, whose stats remained fairly consistent through the games, Minsc's [Ability Scores](../core-rules/abilities.md) in *Baldur's Gate 3* differ heavily from his stats from *[Baldur's Gate 1 & 2](https://baldursgate.fandom.com/wiki/Minsc)*. In previous games, he is depicted as immensely strong, being able to punch through walls and break himself out of cages. However, his stats as a companion in *Baldur's Gate 3* do not reflect this. This is likely due to the fact that while previous games use stat rolling, *Baldur's Gate 3* uses 27 Point-Buy; it also allows his Ranger abilities to function more reliably due to his high Wisdom.
 
 If one seeks to emulate Minsc's ability scores from prior incarnations of the game, an arguably close approximation is: STR 17, DEX 15, CON 15, INT 8, WIS 8, CHA 10. This distribution leaves only STR and WIS as unattainable outliers at the start of the game, as his previous STR is 18, (requiring an ASI) and his WIS 6 - which would be problematic for a Ranger in Fifth Edition.
 
@@ -399,4 +399,4 @@ In Baldur's Gate 3, Minsc is voiced by [Matthew Mercer](https://www.imdb.com/nam
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games)
+- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games)

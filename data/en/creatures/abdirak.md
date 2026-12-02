@@ -40,23 +40,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Loviatar](https://bg3.wiki/wiki/Loviatar)
+[Loviatar](../lore/deities.md)
 
 - Balanced
 - Explorer
@@ -118,8 +118,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Willing Whip**](https://bg3.wiki/wiki/Willing_Whip)Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage to nearby targets, including the wielder.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Willing Whip**](../features/passive/willing-whip.md)Grants [Resistance](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage. Deals an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md)[DRS](../core-rules/damage-mechanics.md) damage to nearby targets, including the wielder.
 
 ## Explorer Difficulty Stats
 
@@ -177,8 +177,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Willing Whip**](https://bg3.wiki/wiki/Willing_Whip)Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage to nearby targets, including the wielder.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Willing Whip**](../features/passive/willing-whip.md)Grants [Resistance](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage. Deals an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md)[DRS](../core-rules/damage-mechanics.md) damage to nearby targets, including the wielder.
 
 ## Tactician Difficulty Stats
 
@@ -236,8 +236,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Willing Whip**](https://bg3.wiki/wiki/Willing_Whip)Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage to nearby targets, including the wielder.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Willing Whip**](../features/passive/willing-whip.md)Grants [Resistance](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage. Deals an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md)[DRS](../core-rules/damage-mechanics.md) damage to nearby targets, including the wielder.
 
 ## Technical
 
@@ -257,7 +257,7 @@ Male
 
 `GOB_PainPriest`
 
-**Abdirak** is a human servant of the Maiden of Pain, [Loviatar](https://bg3.wiki/wiki/Deities#Loviatar). He is at the [Bloodied Shrine](https://bg3.wiki/wiki/Bloodied_Shrine) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Abdirak** is a human servant of the Maiden of Pain, [Loviatar](../lore/deities.md). He is at the [Bloodied Shrine](https://bg3.wiki/wiki/Bloodied_Shrine) in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Let the sting of pain wash away your pain! „
 
@@ -267,24 +267,24 @@ Male
 
 ### Act One
 
-Abdirak resides inside the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) next to the torture room. He offers peace and serenity through pain. If the interacting party member accepts, Abdirak strikes them several times. If the player character is the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), unique dialogue options are also available, and Abdirak may show sympathy for their plight. Regardless, if he is pleased with their performance, he blesses them with the [permanent bonus](https://bg3.wiki/wiki/Permanent_bonuses) [Loviatar's Love](https://bg3.wiki/wiki/Loviatar%27s_Love), and the following inspiration:
+Abdirak resides inside the [Shattered Sanctum](../locations/shattered-sanctum.md) next to the torture room. He offers peace and serenity through pain. If the interacting party member accepts, Abdirak strikes them several times. If the player character is the [Dark Urge](the-dark-urge-origin.md), unique dialogue options are also available, and Abdirak may show sympathy for their plight. Regardless, if he is pleased with their performance, he blesses them with the [permanent bonus](../core-rules/permanent-bonuses.md) [Loviatar's Love](../conditions/loviatars-love.md), and the following inspiration:
 
-- [A Kiss Without Mercy](https://bg3.wiki/wiki/Acolyte#A_Kiss_Without_Mercy) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background)
-- [The Art of Agony](https://bg3.wiki/wiki/Entertainer#The_Art_of_Agony) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
+- [A Kiss Without Mercy](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
+- [The Art of Agony](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 
-The player character must endure several strikes, each time passing either [Performance](https://bg3.wiki/wiki/Performance) or [Intimidation](https://bg3.wiki/wiki/Intimidation) roll, or failing [Constitution](https://bg3.wiki/wiki/Constitution) roll. [Barbarians](https://bg3.wiki/wiki/Barbarian) have [advantage](https://bg3.wiki/wiki/Advantage) on the Intimidation rolls.
+The player character must endure several strikes, each time passing either [Performance](../core-rules/skills/performance.md) or [Intimidation](../core-rules/skills/intimidation.md) roll, or failing [Constitution](../core-rules/abilities/constitution.md) roll. [Barbarians](../classes/barbarian.md) have [advantage](../core-rules/advantage.md) on the Intimidation rolls.
 
 The rolls should not necessarily be of the same type, as long as each result of the roll is correct for the purposes of the trial.[1]
 
-If the interacting party member wishes to fail the Constitution rolls, they can [poison](https://bg3.wiki/wiki/Poisoned) themselves by eating rotten food (found in the room next door).
+If the interacting party member wishes to fail the Constitution rolls, they can [poison](../conditions/poisoned.md) themselves by eating rotten food (found in the room next door).
 
-If the participant removes their armour first, they are granted [Ardent Apostle](https://bg3.wiki/wiki/Ardent_Apostle) – a temporary condition which grants a +4 bonus to Performance and Intimidation checks.[2] This condition ends when Abdirak is done with the player character, regardless of the result.
+If the participant removes their armour first, they are granted [Ardent Apostle](../conditions/ardent-apostle.md) – a temporary condition which grants a +4 bonus to Performance and Intimidation checks.[2] This condition ends when Abdirak is done with the player character, regardless of the result.
 
-If a party member reads [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace), found on the nearby table, this unlocks the dialogue option, *"I saw your book. Let me try some of those techniques"*. This allows the party to choose which tool – mace, knife, or axe – Abdirak uses, and change the damage type inflicted to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), or [Slashing](https://bg3.wiki/wiki/Slashing) respectively. This can be used to reduce the damage taken. For example, selecting the axe option and casting [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) or equipping the [Amulet of the Unworthy](https://bg3.wiki/wiki/Amulet_of_the_Unworthy) to gain Slashing resistance. If all three ritual weapons are taken away, he casts [Bone Chill](https://bg3.wiki/wiki/Bone_Chill) instead.
+If a party member reads [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace), found on the nearby table, this unlocks the dialogue option, *"I saw your book. Let me try some of those techniques"*. This allows the party to choose which tool – mace, knife, or axe – Abdirak uses, and change the damage type inflicted to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), or [Slashing](../core-rules/damage-types/slashing.md) respectively. This can be used to reduce the damage taken. For example, selecting the axe option and casting [Blade Ward](../spells/level-0/blade-ward.md) or equipping the [Amulet of the Unworthy](../equipment/amulets/amulet-of-the-unworthy.md) to gain Slashing resistance. If all three ritual weapons are taken away, he casts [Bone Chill](../spells/level-0/bone-chill.md) instead.
 
 Afterwards, if present [Torturer Spike](https://bg3.wiki/wiki/Spike) bullies [Lookout Grush](https://bg3.wiki/wiki/Grush) into going up to the wall. Abdirak chooses a dagger, but gives up after two swings when Grush does not follow the ritual.
 
-Abdirak moves to leave the sanctum the first time he is loaded in after the party kill the goblin leaders or successfully defeat [Minthara](https://bg3.wiki/wiki/Minthara) at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). He is not brought into combat if the party members fight the goblins near him, instead opting to walk away. During the fight he moves in front of a burrow contemplating that he is too big to fit to escape. He carries the [Ritual Dagger](https://bg3.wiki/wiki/Ritual_Dagger) and [Ritual Axe](https://bg3.wiki/wiki/Ritual_Axe) on his person from the Bloodied Shrine. After leaving the Shattered Sanctum Abdirak, unlike most other fleeing characters, does not despawn for a very long time. It is possible to follow him all the way out of the goblin camp, through the bridge, until only a bit south from [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) where dirt road turns to stone, where he finally vanishes.
+Abdirak moves to leave the sanctum the first time he is loaded in after the party kill the goblin leaders or successfully defeat [Minthara](minthara.md) at the [Emerald Grove](../locations/emerald-grove.md). He is not brought into combat if the party members fight the goblins near him, instead opting to walk away. During the fight he moves in front of a burrow contemplating that he is too big to fit to escape. He carries the [Ritual Dagger](../equipment/weapons/ritual-dagger.md) and [Ritual Axe](../equipment/weapons/ritual-axe.md) on his person from the Bloodied Shrine. After leaving the Shattered Sanctum Abdirak, unlike most other fleeing characters, does not despawn for a very long time. It is possible to follow him all the way out of the goblin camp, through the bridge, until only a bit south from [Blighted Village](../meta/blighted-village.md) where dirt road turns to stone, where he finally vanishes.
 
 ## Dialogue
 
@@ -346,29 +346,29 @@ Agree to undergo penance.[4]
 
 ## Combat
 
-Abdirak can heal himself even though he is [Silenced](https://bg3.wiki/wiki/Silenced) or [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled).
+Abdirak can heal himself even though he is [Silenced](../conditions/silenced.md) or [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled).
 
 ### Attacks and actions
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)
+[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Loviatar's Scourge](https://bg3.wiki/wiki/Loviatar%27s_Scourge)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Loviatar's Scourge](../equipment/weapons/loviatars-scourge.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -376,7 +376,7 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Loviatar's Scourge](https://bg3.wiki/wiki/Loviatar%27s_Scourge)
+- [Loviatar's Scourge](../equipment/weapons/loviatars-scourge.md)
 - [Scroll of Hold Person](https://bg3.wiki/wiki/Scroll_of_Hold_Person)
 
 ## Related literature

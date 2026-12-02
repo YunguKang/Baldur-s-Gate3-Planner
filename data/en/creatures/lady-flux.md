@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -60,11 +60,11 @@ Female
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Wildheart](https://bg3.wiki/wiki/Wildheart)
+[Wildheart](../classes/subclasses/wildheart.md)
 
 - Balanced
 - Explorer
@@ -127,18 +127,18 @@ Female
 ## Features
 
 - [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Rage**](https://bg3.wiki/wiki/Relentless_Rage)Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of being [Downed](https://bg3.wiki/wiki/Downed_(condition)).
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Rage**](../features/passive/relentless-rage.md)Once per [Short Rest](../core-rules/resting.md), if you drop to 0 hit points while [Enraged](../conditions/rage-condition.md), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](../conditions/downed.md).
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -197,18 +197,18 @@ Female
 ## Features
 
 - [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Rage**](https://bg3.wiki/wiki/Relentless_Rage)Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of being [Downed](https://bg3.wiki/wiki/Downed_(condition)).
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Rage**](../features/passive/relentless-rage.md)Once per [Short Rest](../core-rules/resting.md), if you drop to 0 hit points while [Enraged](../conditions/rage-condition.md), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](../conditions/downed.md).
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -267,18 +267,18 @@ Female
 ## Features
 
 - [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Rage**](https://bg3.wiki/wiki/Relentless_Rage)Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of being [Downed](https://bg3.wiki/wiki/Downed_(condition)).
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Rage**](../features/passive/relentless-rage.md)Once per [Short Rest](../core-rules/resting.md), if you drop to 0 hit points while [Enraged](../conditions/rage-condition.md), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](../conditions/downed.md).
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -302,7 +302,7 @@ Female
 
 `None`
 
-**Lady Flux** is a member of the Ladies Court, one of [Nine-Fingers'](https://bg3.wiki/wiki/Nine-Fingers_Keene) elite bodyguards and part of the [Guild](https://bg3.wiki/wiki/The_Guild).[1]
+**Lady Flux** is a member of the Ladies Court, one of [Nine-Fingers'](nine-fingers-keene.md) elite bodyguards and part of the [Guild](../lore/the-guild.md).[1]
 
 > “ Bare hands. „
 
@@ -312,52 +312,52 @@ Female
 
 ### Act Three
 
-Flux is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Flux is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart) (Bonus Action + Rage Charge)
+[Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) (Bonus Action + Rage Charge)
 
 Enter a [Rage](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) so inciting it spurs on you allies.
 
-You can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl), and your allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against enemies within 2 m (7 ft) of you.
+You can use [Inciting Howl](../features/actions/inciting-howl.md), and your allies have [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action) – [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
-[Versatile Sneak Attack](https://bg3.wiki/wiki/Versatile_Sneak_Attack_(Melee)) (Action) – [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
+[Versatile Sneak Attack](https://bg3.wiki/wiki/Versatile_Sneak_Attack_(Melee)) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal extra damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
+- [Greataxe](../equipment/weapons/greataxe.md)
 
 ## Notes and references
 
-1. ↑ All Nine-Fingers' bodyguards have the [Thief](https://bg3.wiki/wiki/Thief) passive feature [Fast Hands](https://bg3.wiki/wiki/Fast_Hands), even if they are not [rogues](https://bg3.wiki/wiki/Rogue).
+1. ↑ All Nine-Fingers' bodyguards have the [Thief](../classes/subclasses/thief.md) passive feature [Fast Hands](../features/passive/fast-hands.md), even if they are not [rogues](../classes/rogue.md).
 2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)

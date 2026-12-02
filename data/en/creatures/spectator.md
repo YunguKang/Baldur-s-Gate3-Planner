@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Beholder](https://bg3.wiki/wiki/Beholder)
+[Beholder](../races/beholder.md)
 
 - Balanced
 - Explorer
@@ -97,8 +97,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,8 +147,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,8 +201,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -256,9 +256,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Legendary Action: Ocular Nightmare**](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare)After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -335,15 +335,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Beholder](https://bg3.wiki/wiki/Beholder)
+[Beholder](../races/beholder.md)
 
 - Balanced
 - Explorer
@@ -397,8 +397,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -447,8 +447,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -501,8 +501,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -556,8 +556,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -609,7 +609,7 @@ wiki_categories:
 
 `Gold_Combat_Leader_Strong`
 
-**Spectators** are a non-playable [aberration](https://bg3.wiki/wiki/Aberration) race in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They have four eyestalks that can each cast debilitating rays. The Spectator's multiple eyestalks allow it to cast up to two rays per turn.
+**Spectators** are a non-playable [aberration](../races/aberration.md) race in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They have four eyestalks that can each cast debilitating rays. The Spectator's multiple eyestalks allow it to cast up to two rays per turn.
 
 > “ Aggressive and greedy aberrations that believe their own forms to be the ideal, and hold all others - be it other beholders or 'lesser beings' - in contempt. „
 
@@ -617,22 +617,22 @@ wiki_categories:
 
 ## About
 
-Spectators are a lesser type of [beholder](https://bg3.wiki/wiki/Beholder). They are floating creatures with a single huge eye and four eyestalks from which they can cast damaging or debilitating ray attacks. They come in two varieties, a normal version and a stronger variant with increased stats and HP.
+Spectators are a lesser type of [beholder](../races/beholder.md). They are floating creatures with a single huge eye and four eyestalks from which they can cast damaging or debilitating ray attacks. They come in two varieties, a normal version and a stronger variant with increased stats and HP.
 
-As many as five spectators can be encountered throughout the game: One stalks near the petrified [drow](https://bg3.wiki/wiki/Drow) in the [Underdark](https://bg3.wiki/wiki/Underdark), one is trapped inside the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask), two guard [Hope's](https://bg3.wiki/wiki/Hope) prison in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), and one is in the courtyard of the [High Hall](https://bg3.wiki/wiki/High_Hall).
+As many as five spectators can be encountered throughout the game: One stalks near the petrified [drow](../races/drow.md) in the [Underdark](../locations/underdark.md), one is trapped inside the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask), two guard [Hope's](hope.md) prison in the [House of Hope](../locations/house-of-hope.md), and one is in the courtyard of the [High Hall](../locations/high-hall.md).
 
 ### Where to find
 
 - [Iron Flask](https://bg3.wiki/wiki/Iron_Flask)
-- [High Hall](https://bg3.wiki/wiki/High_Hall)
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
-- [Underdark](https://bg3.wiki/wiki/Underdark)
+- [High Hall](../locations/high-hall.md)
+- [House of Hope](../locations/house-of-hope.md)
+- [Underdark](../locations/underdark.md)
 
 ## Combat
 
 ### Attacks and actions
 
-Spectators use a special kind of resource for their actions called **[Eyestalk action](https://bg3.wiki/wiki/Eyestalk_Action)** and can perform two Eyestalk Actions per turn.
+Spectators use a special kind of resource for their actions called **[Eyestalk action](../core-rules/eyestalk-action.md)** and can perform two Eyestalk Actions per turn.
 
 [Bite](https://bg3.wiki/wiki/Bite_(Spectator)) (Action)
 
@@ -644,30 +644,30 @@ Bite a target.
 
 Shoot an eye ray that [Befuddles](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)) its target.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 [Fear Ray](https://bg3.wiki/wiki/Fear_Ray) (Eyestalk action)
 
-Shoot an eye ray that [Frightens](https://bg3.wiki/wiki/Frightened) its target.
+Shoot an eye ray that [Frightens](../conditions/frightened.md) its target.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray) (Eyestalk action)
 
-Shoot an eye ray that [Paralyses](https://bg3.wiki/wiki/Paralysed) its target.
+Shoot an eye ray that [Paralyses](../conditions/paralysed.md) its target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 [Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray) (Eyestalk action)
 
-Turn a [Petrified](https://bg3.wiki/wiki/Petrified) creature back to its organic form.
+Turn a [Petrified](../conditions/petrified.md) creature back to its organic form.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
@@ -675,19 +675,19 @@ Turn a [Petrified](https://bg3.wiki/wiki/Petrified) creature back to its organic
 
 Shoot an eye ray that deals immense damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Immunities
 
-- [Maimed](https://bg3.wiki/wiki/Maimed)
-- [Prone](https://bg3.wiki/wiki/Prone_(status_group)) conditions, such as [Prone](https://bg3.wiki/wiki/Prone) and [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter)
-- All [Surfaces](https://bg3.wiki/wiki/Surfaces)
+- [Maimed](../conditions/maimed.md)
+- [Prone](../conditions/technical/prone-status-group.md) conditions, such as [Prone](../conditions/prone.md) and [Hideous Laughter](../conditions/hideous-laughter.md)
+- All [Surfaces](../core-rules/surfaces/surfaces.md)
 
 ### Honour mode
 
-In [Patch #7](https://bg3.wiki/wiki/Patch_Notes), the Spectator gained a [Legendary Action](https://bg3.wiki/wiki/Legendary_actions). When struck, the Spectator accumulates stacks of [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams). When it reaches 5 stacks, it uses its reaction to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare). The Legendary Action can be avoided by removing stacks of Paranoid Dreams, either by waiting for it to cast a ray attack or by intentionally moving close to the Spectator to trigger [Panicked Sentinel](https://bg3.wiki/wiki/Panicked_Sentinel). Any ray attack reduces Paranoid Dreams counter by 1.
+In [Patch #7](../meta/patch-notes.md), the Spectator gained a [Legendary Action](../unsorted/legendary-actions.md). When struck, the Spectator accumulates stacks of [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams). When it reaches 5 stacks, it uses its reaction to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare). The Legendary Action can be avoided by removing stacks of Paranoid Dreams, either by waiting for it to cast a ray attack or by intentionally moving close to the Spectator to trigger [Panicked Sentinel](https://bg3.wiki/wiki/Panicked_Sentinel). Any ray attack reduces Paranoid Dreams counter by 1.
 
 [Legendary Action: Ocular Nightmare](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare)
 
@@ -697,20 +697,20 @@ After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_
 
 Possibly [Wound](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)), [Confuse](https://bg3.wiki/wiki/Confusion_Ray), [Paralyse](https://bg3.wiki/wiki/Paralysing_Ray) and [Frighten](https://bg3.wiki/wiki/Fear_Ray) all foes within 20 m (67 ft) with your flailing Eye Rays.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 20 m (67 ft) Radius
 
 ### Loot
 
-- [Burnished Ring](https://bg3.wiki/wiki/Burnished_Ring) - dropped by one of the Spectators located in *Hope's Prison* in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
-- [The Spectator Eyes](https://bg3.wiki/wiki/The_Spectator_Eyes) - dropped by the Spectator located in the [Underdark](https://bg3.wiki/wiki/Underdark).
+- [Burnished Ring](../equipment/rings/burnished-ring.md) - dropped by one of the Spectators located in *Hope's Prison* in the [House of Hope](../locations/house-of-hope.md).
+- [The Spectator Eyes](../equipment/amulets/the-spectator-eyes.md) - dropped by the Spectator located in the [Underdark](../locations/underdark.md).
 - [Severed Eye](https://bg3.wiki/wiki/Severed_Eye) - dropped by the Spectator located in the [Upper City](https://bg3.wiki/wiki/Upper_City).
 
 ## Notes
 
-- Some combinations, such as [Frightened](https://bg3.wiki/wiki/Frightened) and [Fog](https://bg3.wiki/wiki/Fog), cause the Spectator to [teleport](https://bg3.wiki/wiki/Misty_Step) even though there is no mention that they are able to do this. There is also no mention of this special movement in the combat log. However, if [Blinded](https://bg3.wiki/wiki/Blinded) (by, for example, using [Malice](https://bg3.wiki/wiki/Malice)) the Spectator does not teleport.
-- A Spectator contained inside the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) may be used to acquire the [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane) upon first entering the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) in Act One by use of this [guide](https://bg3.wiki/wiki/Guide:Early_Silver_Sword).
+- Some combinations, such as [Frightened](../conditions/frightened.md) and [Fog](https://bg3.wiki/wiki/Fog), cause the Spectator to [teleport](../spells/level-2/misty-step.md) even though there is no mention that they are able to do this. There is also no mention of this special movement in the combat log. However, if [Blinded](../conditions/blinded.md) (by, for example, using [Malice](../items/consumables/malice.md)) the Spectator does not teleport.
+- A Spectator contained inside the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) may be used to acquire the [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md) upon first entering the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) in Act One by use of this [guide](https://bg3.wiki/wiki/Guide:Early_Silver_Sword).
 
 ## Bugs
 
-- Contrary to the description of [Sanctuary](https://bg3.wiki/wiki/Sanctuary), Spectators can target characters protected by it.
+- Contrary to the description of [Sanctuary](../spells/level-1/sanctuary.md), Spectators can target characters protected by it.

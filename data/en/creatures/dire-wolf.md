@@ -32,11 +32,11 @@ Large
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Wolf](https://bg3.wiki/wiki/Wolf)
+[Wolf](../races/wolf.md)
 
 - Balanced
 - Explorer
@@ -89,8 +89,8 @@ Large
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -139,8 +139,8 @@ Large
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -189,8 +189,8 @@ Large
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -206,7 +206,7 @@ Large
 
 `Wolf_Dire`
 
-A **Dire Wolf** is an oversized [wolf](https://bg3.wiki/wiki/Wolf) which can be found throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+A **Dire Wolf** is an oversized [wolf](../races/wolf.md) which can be found throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Combat
 
@@ -221,7 +221,7 @@ Bite a target.
 ## Known dire wolves
 
 - [Bloodfang](https://bg3.wiki/wiki/Bloodfang)
-- [D'hak](https://bg3.wiki/wiki/D%27hak)
+- [D'hak](https://bg3.wiki/wiki/D'hak)
 - [Dire Wolf (wild shape)](https://bg3.wiki/wiki/Dire_Wolf_(wild_shape))
-- [Ur'uth](https://bg3.wiki/wiki/Ur%27uth)
+- [Ur'uth](https://bg3.wiki/wiki/Ur'uth)
 - [Whitemist](https://bg3.wiki/wiki/Whitemist)

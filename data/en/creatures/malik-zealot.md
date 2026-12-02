@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -47,15 +47,15 @@ Guard
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
@@ -63,11 +63,11 @@ Guard
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 ### Subclass
 
-[Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+[Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md)
 
 - Balanced
 - Explorer
@@ -130,15 +130,15 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Explorer Difficulty Stats
 
@@ -197,15 +197,15 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Tactician Difficulty Stats
 
@@ -264,15 +264,15 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Technical
 
@@ -296,7 +296,7 @@ Guard
 
 `MOO_Cultist`
 
-**Zealot Malik** is a [True Soul](https://bg3.wiki/wiki/True_Soul) zealot of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) in [Act Two](https://bg3.wiki/wiki/Act_Two). He is stationed at the stairs leading into [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), guarding the entrance from intruders and vetting any new arrival before they can enter the seat of the Absolute.
+**Zealot Malik** is a [True Soul](../unsorted/absolute.md) zealot of the [Cult of the Absolute](../unsorted/absolute.md) in [Act Two](../quests/acts/act-two.md). He is stationed at the stairs leading into [Moonrise Towers](../locations/moonrise-towers.md), guarding the entrance from intruders and vetting any new arrival before they can enter the seat of the Absolute.
 
 > “ Before the Absolute? I was nobody. „
 
@@ -308,25 +308,25 @@ Guard
 
 #### Moonrise Towers
 
-If party members are observed approaching the main entrance to Moonrise Towers for the first time, Malik stops them and psionically probes their tadpoles through the use of his [own](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen). Upon recognizing them as [True Souls](https://bg3.wiki/wiki/True_Soul), Malik asks for news from the field; the interacting party member can respond with a variety of dialogue options. If asked why he is on guard duty at the entrance, he reveals being tasked to recognize fellow True Souls.[1]
+If party members are observed approaching the main entrance to Moonrise Towers for the first time, Malik stops them and psionically probes their tadpoles through the use of his [own](../items/consumables/mind-flayer-parasite-specimen.md). Upon recognizing them as [True Souls](../unsorted/absolute.md), Malik asks for news from the field; the interacting party member can respond with a variety of dialogue options. If asked why he is on guard duty at the entrance, he reveals being tasked to recognize fellow True Souls.[1]
 
 ##### Minthara's escape
 
-> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara%27s_Fate)
+> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) is freed from the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the party can lead her out of Moonrise Towers through the main entrance. Passing by Malik and [Merim](https://bg3.wiki/wiki/Merim) results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party may leave peacefully;[2] otherwise Malik and Merin become hostile.
+If [Minthara](minthara.md) is freed from the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the party can lead her out of Moonrise Towers through the main entrance. Passing by Malik and [Merim](merim.md) results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party may leave peacefully;[2] otherwise Malik and Merin become hostile.
 
 ##### Defending Moonrise Towers
 
-If he is alive when the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Malik is killed during the subsequent battle. His corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -157 Y: -135.
+If he is alive when the [Nightsong](aylin.md) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Malik is killed during the subsequent battle. His corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -157 Y: -135.
 
 ## Combat
 
 ### Attacks and actions
 
-[Branding Smite](https://bg3.wiki/wiki/Branding_Smite) (Action + Bonus Action + Level 2 Spell Slot)
+[Branding Smite](../spells/level-2/branding-smite.md) (Action + Bonus Action + Level 2 Spell Slot)
 
-Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../conditions/invisible.md).
 
 - Range: Normal weapon range
 
@@ -342,56 +342,56 @@ Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb)
+[Throw](../features/actions/throw.md) (Action) – [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 #### Tactician and Honour mode
 
-[Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy) (Action + Channel Oath Charge)
+[Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
 - [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb) (if unused)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
+- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard's_Key)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Notes and references
 
 1. ↑ *"Ah, one blessed like myself. What news, True Soul?"* - Malik<br>*"I might ask the same. Why is one of our rank on guard duty?"*<br>*"Who better to suss out his like?"*
-2. ↑ If Minthara is recruited as a companion and returns to Moonrise Towers while [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is still alive, and she is not near the player character or another tadpole-infected companion, she (whether [disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)) or not) is attacked if seen by tower guards or other principal followers of the [Absolute](https://bg3.wiki/wiki/Absolute). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding a fight is desired, it is recommended that Minthara remains within sight of a tadpoled party member while in Moonrise Towers.
+2. ↑ If Minthara is recruited as a companion and returns to Moonrise Towers while [Ketheric Thorm](ketheric-thorm.md) is still alive, and she is not near the player character or another tadpole-infected companion, she (whether [disguised](../conditions/disguise-self-condition.md) or not) is attacked if seen by tower guards or other principal followers of the [Absolute](../unsorted/absolute.md). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding a fight is desired, it is recommended that Minthara remains within sight of a tadpoled party member while in Moonrise Towers.

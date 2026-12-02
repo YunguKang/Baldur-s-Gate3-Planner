@@ -35,9 +35,9 @@ The Crying God<br>The One Who Endures<br>The Broken God
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-Ilmater is the [god](https://bg3.wiki/wiki/God) of endurance and suffering. He is associated with the domains [Life](https://bg3.wiki/wiki/Life_Domain) and Twilight.
+Ilmater is the [god](../lore/deities.md) of endurance and suffering. He is associated with the domains [Life](../classes/subclasses/life-domain.md) and Twilight.
 
 > “ Above all else - the weary soul knows itself better than you can. Do not condescend, do not assume, do not impose. Simply avail yourself as a tool to the weary - let them know you can be used however they might need. „
 
@@ -47,23 +47,23 @@ Ilmater is the [god](https://bg3.wiki/wiki/God) of endurance and suffering. He i
 
 The Crying God[1] protects the oppressed and persecuted. His clergy the Church of Ilmater is sworn to alleviate suffering, even if that means taking on that pain personally.
 
-This deity can be selected by player character [Clerics](https://bg3.wiki/wiki/Cleric).
+This deity can be selected by player character [Clerics](../classes/cleric.md).
 
-In [Act Three](https://bg3.wiki/wiki/Act_Three), the party can visit a temple of Ilmater in [Rivington](https://bg3.wiki/wiki/Rivington). The [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) has recently lost its first cleric [Father Lorgan](https://bg3.wiki/wiki/Lorgan). He was murdered by a cruel killer who escaped undetected. The party can solve this murder case during [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders).
+In [Act Three](../quests/acts/act-three.md), the party can visit a temple of Ilmater in [Rivington](../locations/rivington.md). The [Open Hand Temple](../locations/open-hand-temple.md) has recently lost its first cleric [Father Lorgan](https://bg3.wiki/wiki/Lorgan). He was murdered by a cruel killer who escaped undetected. The party can solve this murder case during [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders).
 
 ## Related Items
 
 - [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater)[2]
-- [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare))
-- [Sentient Amulet (Very Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Very_Rare))
+- [Sentient Amulet (Rare)](../equipment/amulets/sentient-amulet-rare.md)
+- [Sentient Amulet (Very Rare)](../equipment/amulets/sentient-amulet-very-rare.md)
 
 ## Related Literature
 
-- ['Miracles' of the Outer City](https://bg3.wiki/wiki/%27Miracles%27_of_the_Outer_City)
+- ['Miracles' of the Outer City](https://bg3.wiki/wiki/'Miracles'_of_the_Outer_City)
 - [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
 - [A New Blasphemy: Bloodletting and Sanguine Arcana](https://bg3.wiki/wiki/A_New_Blasphemy:_Bloodletting_and_Sanguine_Arcana)
 - [An End to Suffering](https://bg3.wiki/wiki/An_End_to_Suffering)
-- [Colfax's Compendium of Consecrated Creatures](https://bg3.wiki/wiki/Colfax%27s_Compendium_of_Consecrated_Creatures)
+- [Colfax's Compendium of Consecrated Creatures](https://bg3.wiki/wiki/Colfax's_Compendium_of_Consecrated_Creatures)
 - [Confessions, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Confessions,_Vol._1,_Father_Lorgan)
 - [Credo of the Rack-Stricken Lord](https://bg3.wiki/wiki/Credo_of_the_Rack-Stricken_Lord)
 - [Divine Rapture of Ilmater](https://bg3.wiki/wiki/Divine_Rapture_of_Ilmater)
@@ -88,33 +88,33 @@ In [Act Three](https://bg3.wiki/wiki/Act_Three), the party can visit a temple of
 
 ## Related Characters
 
-- [Brother Bill](https://bg3.wiki/wiki/Bill)
-- [Brother Clements](https://bg3.wiki/wiki/Clements)
+- [Brother Bill](bill.md)
+- [Brother Clements](clements.md)
 - [Brother Donnick](https://bg3.wiki/wiki/Donnick)
 - [Novice Bramble](https://bg3.wiki/wiki/Bramble)
 - [Father Lorgan](https://bg3.wiki/wiki/Lorgan)
-- [Shirra Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen)
+- [Shirra Clarwen](shirra-clarwen.md)
 - [Sister Hegira](https://bg3.wiki/wiki/Hegira)
 - [Sister Rose the Penitent](https://bg3.wiki/wiki/Rose)
-- [Sister Yannis](https://bg3.wiki/wiki/Yannis)
+- [Sister Yannis](yannis.md)
 
 ## Related Creatures
 
 - [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
 - [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Shirra Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen)
+- [Shirra Clarwen](shirra-clarwen.md)
 - [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
 
 ## Related Locations
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple)
-- [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar)
-- [Under Temple Cave Area](https://bg3.wiki/wiki/Under_Temple_Cave_Area)
+- [Open Hand Temple](../locations/open-hand-temple.md)
+- [Open Hand Temple Cellar](../locations/open-hand-temple-underground-area.md)
+- [Under Temple Cave Area](../locations/open-hand-temple-underground-area.md)
 
 ## Related Quests
 
-- [Help the Cursed Monk](https://bg3.wiki/wiki/Help_the_Cursed_Monk)
-- [Help the Spirit of the Amulet](https://bg3.wiki/wiki/Help_the_Spirit_of_the_Amulet)
+- [Help the Cursed Monk](../quests/help-the-spirit-of-the-amulet.md)
+- [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md)
 - [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
 - [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
 
@@ -126,5 +126,5 @@ In [Act Three](https://bg3.wiki/wiki/Act_Three), the party can visit a temple of
 
 ## Notes
 
-1. ↑ Ilmater is allied with [Lathander](https://bg3.wiki/wiki/Lathander) and [Tyr](https://bg3.wiki/wiki/Tyr).
-2. ↑ This item was named by a cleric of [Loviatar](https://bg3.wiki/wiki/Loviatar). It is intended ironically.
+1. ↑ Ilmater is allied with [Lathander](lathander.md) and [Tyr](tyr.md).
+2. ↑ This item was named by a cleric of [Loviatar](../lore/deities.md). It is intended ironically.

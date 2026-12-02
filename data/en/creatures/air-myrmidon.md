@@ -25,7 +25,7 @@ wiki_categories:
 
 # Air Myrmidon
 
-> For the [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape) form, see [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon).
+> For the [Combat Wild Shape](../features/actions/combat-wild-shape.md) form, see [Wild Shape: Air Myrmidon](../features/actions/wild-shape-air-myrmidon.md).
 
 ## Air Myrmidon
 
@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 - Balanced
 - Explorer
@@ -92,8 +92,8 @@ wiki_categories:
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -137,10 +137,10 @@ wiki_categories:
 
 - [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
-**Air Myrmidons** are a type of [Elemental](https://bg3.wiki/wiki/Elemental) creature that can be transformed into via [Combat Wild Shape](https://bg3.wiki/wiki/Combat_Wild_Shape), or summoned with the spell [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental).
+**Air Myrmidons** are a type of [Elemental](../races/elemental.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
 ## About Air Myrmidons
 
@@ -150,21 +150,21 @@ Air Myrmidons are created when an elemental from the Plane of Air is conjured an
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Flail of the Vortex](https://bg3.wiki/wiki/Flail_of_the_Vortex)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Flail of the Vortex](../equipment/weapons/flail-of-the-vortex.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail) (Action) – [Flail of the Vortex](https://bg3.wiki/wiki/Flail_of_the_Vortex)
+[Electrified Flail](../features/actions/electrified-flail.md) (Action) – [Flail of the Vortex](../equipment/weapons/flail-of-the-vortex.md)
 
-Clout a foe with your lightning-suffused flail and [Stun](https://bg3.wiki/wiki/Stunned) them.
+Clout a foe with your lightning-suffused flail and [Stun](../conditions/stunned.md) them.
 
 - Melee: 1.5 m (5 ft)
 
 [Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex) (Action)
 
-Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn and [Silences](https://bg3.wiki/wiki/Silenced) creatures.
+Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../conditions/silenced.md) creatures.
 
 - Range: 18 m (60 ft)
 
@@ -173,7 +173,7 @@ Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](https:/
 Manipulate the currents of the air to make yourself undetectable.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 [Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
 
@@ -181,7 +181,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -189,4 +189,4 @@ Fly to a target position
 
 ## Notes
 
-- Air Myrmidon creatures have a base [initiative](https://bg3.wiki/wiki/Initiative) of 2 instead of the usual 0. With a Dexterity modifier of 2, this gives +4 initiative total. This extra initiative does not apply to wild shape form.
+- Air Myrmidon creatures have a base [initiative](../core-rules/initiative.md) of 2 instead of the usual 0. With a Dexterity modifier of 2, this gives +4 initiative total. This extra initiative does not apply to wild shape form.

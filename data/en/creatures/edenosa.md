@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)<br>[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)<br>[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -63,11 +63,11 @@ Female
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[War Domain](https://bg3.wiki/wiki/War_Domain)
+[War Domain](../classes/subclasses/war-domain.md)
 
 - Balanced
 - Explorer
@@ -129,10 +129,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
@@ -191,10 +191,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
@@ -253,10 +253,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 - [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
@@ -281,7 +281,7 @@ Female
 
 `BG_Guard`
 
-**Manip Edenosa** is a [gnome](https://bg3.wiki/wiki/Gnome) [cleric](https://bg3.wiki/wiki/Cleric), a Manip of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and a [True Soul](https://bg3.wiki/wiki/True_Soul). She can found in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Manip Edenosa** is a [gnome](../races/gnome.md) [cleric](../classes/cleric.md), a Manip of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and a [True Soul](../unsorted/absolute.md). She can found in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ *-- You **know** us - absolute WILL --- **Absolute power** ---* „
 
@@ -293,72 +293,72 @@ Female
 
 Edenosa initially is standing watch at the western entrance to the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park), while her subordinates, [Fist Pard](https://bg3.wiki/wiki/Pard) and [Fist Bella](https://bg3.wiki/wiki/Bella_(Bloomridge_Park)), patrol the area nearby.
 
-As a True Soul, she is quite aware of the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) preparing an ambush deeper in the park, but does not know that they have [Orin's](https://bg3.wiki/wiki/Orin) [personal orders](https://bg3.wiki/wiki/Strike_in_Bhaal%27s_Name!) to eliminate the party in the first place, and anyone else as collateral damage (and an offering to Bhaal). Depending on the party's previous actions, the dialogue with Edenosa might run in several ways.
+As a True Soul, she is quite aware of the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) preparing an ambush deeper in the park, but does not know that they have [Orin's](orin.md) [personal orders](https://bg3.wiki/wiki/Strike_in_Bhaal's_Name!) to eliminate the party in the first place, and anyone else as collateral damage (and an offering to Bhaal). Depending on the party's previous actions, the dialogue with Edenosa might run in several ways.
 
-- If the party members do not know about the cultists or failed the [Perception](https://bg3.wiki/wiki/Perception) check to spot an ambush, Edenosa warns them to leave the park, hinting that the area is a dangerous place right now. During the dialogue, the player character feels that Edenosa is infected with a tadpole. The Flaming Fist, in her turn, recognizes a fellow True Soul, tells them about *"the Absolute's warriors at work"* and asks not to interfere.
+- If the party members do not know about the cultists or failed the [Perception](../core-rules/skills/perception.md) check to spot an ambush, Edenosa warns them to leave the park, hinting that the area is a dangerous place right now. During the dialogue, the player character feels that Edenosa is infected with a tadpole. The Flaming Fist, in her turn, recognizes a fellow True Soul, tells them about *"the Absolute's warriors at work"* and asks not to interfere.
 
 - If the party members successfully spotted the ambush, but did not engage in the battle with the cultists, and try to report to Edenosa the suspicious activity in the park, she reveals herself as a True Soul to them, but agrees to look into the situation or confirms that she knows about the cultists (depending on whether the player character has spoken with her previously or not).
 
 Regardless of the course of the conversation, if the party members get into a fight with the cultists, Edenosa intervenes part way through the fight. The [leader of the cultists](https://bg3.wiki/wiki/Clotilde) calls her "defective", and the Flaming Fist joins the battle, siding with the party, along with any other Fist who patrols the park and spots the fight.
 
-If Edenosa survives the battle, the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) afterwards speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three). Edenosa then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](https://bg3.wiki/wiki/Soldier#Urgent_Communications) inspiration to characters with the [Soldier](https://bg3.wiki/wiki/Soldier) background. After death, Edenosa cannot be spoken with by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), but can be looted for a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen).
+If Edenosa survives the battle, the [Netherbrain](the-netherbrain.md) afterwards speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three). Edenosa then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration to characters with the [Soldier](../backgrounds/soldier.md) background. After death, Edenosa cannot be spoken with by using [Speak with Dead](../spells/level-3/speak-with-dead.md), but can be looted for a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md).
 
-If Edenosa dies during the ambush, then [Fist Griff](https://bg3.wiki/wiki/Griff) is used by the Netherbrain to communicate with the player character in her stead, allowing mostly the same conversation to take place. Speaking with Griff, though, *does not grant* the aforementioned inspiration.
+If Edenosa dies during the ambush, then [Fist Griff](griff.md) is used by the Netherbrain to communicate with the player character in her stead, allowing mostly the same conversation to take place. Speaking with Griff, though, *does not grant* the aforementioned inspiration.
 
 ## Combat
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action + Level 4 Spell Slot)
+[Aid](../spells/level-2/aid.md) (Action + Level 4 Spell Slot)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) (Action + Level 2 Spell Slot)
+[Calm Emotions](../spells/level-2/calm-emotions.md) (Action + Level 2 Spell Slot)
 
-[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened), or become enraged.*[[See: Bugs](https://bg3.wiki/wiki/Calm_Emotions#Bugs)]*
+[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](../conditions/charmed.md), [Frightened](../conditions/frightened.md), or become enraged.*[[See: Bugs](../spells/level-2/calm-emotions.md)]*
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
 [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) (Action + Level 4 Spell Slot)
+[Crusader's Mantle](../spells/level-3/crusaders-mantle.md) (Action + Level 4 Spell Slot)
 
-Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) (Action + Level 5 Spell Slot)
+[Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) (Action + Level 5 Spell Slot)
 
 Unleash a soothing hum of energy that heals you and nearby allies.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
 - [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Warhammer](../equipment/weapons/warhammer.md)

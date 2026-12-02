@@ -40,29 +40,29 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -124,11 +124,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -186,11 +186,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -248,11 +248,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -276,7 +276,7 @@ Male
 
 `BG_Guard`
 
-**Beorn Wunterbrood** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who appears in the Watch Citadel of [High Hall](https://bg3.wiki/wiki/High_Hall) during [Act 3](https://bg3.wiki/wiki/Act_3) to rally the forces of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) against the [Netherbrain](https://bg3.wiki/wiki/Netherbrain). He can be found alongside all the allies whom the player has gathered during the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) quest.[1]
+**Beorn Wunterbrood** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who appears in the Watch Citadel of [High Hall](../locations/high-hall.md) during [Act 3](https://bg3.wiki/wiki/Act_3) to rally the forces of [Baldur's Gate](../locations/baldurs-gate.md) against the [Netherbrain](the-netherbrain.md). He can be found alongside all the allies whom the player has gathered during the [Gather Your Allies](../quests/gather-your-allies-quest.md) quest.[1]
 
 > “ May your weapons sing through your enemy's throats. „
 
@@ -284,7 +284,7 @@ Male
 
 ## Involvement
 
-In the Watch Citadel within [High Hall](https://bg3.wiki/wiki/High_Hall), **Beorn Wunterbrood** is giving a speech to all characters gathered during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies). He urges all of them to put aside their differences and unite against the greatest threat that Baldur's Gate has ever faced, before being interrupted by the entrance of the player. He is initially suspicious of the [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) within the party (no matter whether they are the player character, [The Emperor](https://bg3.wiki/wiki/The_Emperor), [Karlach](https://bg3.wiki/wiki/Karlach), or [Orpheus](https://bg3.wiki/wiki/Orpheus)), but is convinced to trust them by [Withers](https://bg3.wiki/wiki/Withers). After allowing the gathered allies to speak, and the player character to give a short speech, he announces that all these forces will be ready to join the party in battle.
+In the Watch Citadel within [High Hall](../locations/high-hall.md), **Beorn Wunterbrood** is giving a speech to all characters gathered during [Gather Your Allies](../quests/gather-your-allies-quest.md). He urges all of them to put aside their differences and unite against the greatest threat that Baldur's Gate has ever faced, before being interrupted by the entrance of the player. He is initially suspicious of the [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) within the party (no matter whether they are the player character, [The Emperor](the-emperor.md), [Karlach](karlach.md), or [Orpheus](orpheus.md)), but is convinced to trust them by [Withers](withers.md). After allowing the gathered allies to speak, and the player character to give a short speech, he announces that all these forces will be ready to join the party in battle.
 
 [2]
 
@@ -292,7 +292,7 @@ In the Watch Citadel within [High Hall](https://bg3.wiki/wiki/High_Hall), **Beor
 - Our freedom depends on your bravery today. You are the guardians of the city!
 - The outcome of this battle is not predetermined. It will depend on your will to win.
 
-If the player character has become [full-illithid](https://bg3.wiki/wiki/Full-illithid) additional options are possible. Depending on which companions are brought along, the player character can redirect the speech to them or still try to encourage the allies themselves.
+If the player character has become [full-illithid](../races/full-illithid.md) additional options are possible. Depending on which companions are brought along, the player character can redirect the speech to them or still try to encourage the allies themselves.
 
 [2]
 
@@ -308,15 +308,15 @@ Alternatively, if the party has gathered no allies for the ensuing battles, Beor
 
 ## Loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin) x2
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Javelin](../equipment/weapons/javelin.md) x2
+- [Longsword](../equipment/weapons/longsword.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
 
 ## Related quests
 
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
 
 ## Notes and references
 
-1. ↑ Despite being present in the [High Hall](https://bg3.wiki/wiki/High_Hall) alongside summonable allies, **Beorn** does not take part in the final battle and cannot be summoned via [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)).
+1. ↑ Despite being present in the [High Hall](../locations/high-hall.md) alongside summonable allies, **Beorn** does not take part in the final battle and cannot be summoned via [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)).
 2. ↑ 2.0 2.1 Dialogue file: [Act3/EndGame/END_GatherYourAllies_GatheredAllies](https://dialog.moxifer.com/dialog/Act3/EndGame/END_GatherYourAllies_GatheredAllies.html)

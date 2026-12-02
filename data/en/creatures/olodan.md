@@ -43,15 +43,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -59,7 +59,7 @@ Female
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Tactician
@@ -116,9 +116,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -172,9 +172,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -194,7 +194,7 @@ Female
 
 `EQP_Shortbow_Dagger_Leather`
 
-**Olodan** is a halfling druid in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Olodan** is a halfling druid in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 > “ No one joins the Shadow Druids. Oh, no - their presence is requested. „
 
@@ -204,7 +204,7 @@ Female
 
 ### Personality
 
-Olodan is a prominent member of the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) and is conspiring with [Kagha](https://bg3.wiki/wiki/Kagha) to overtake the Emerald Grove in the name of their violent order. As a cold-hearted fanatic to the ideals of the Shadow Druids, Olodan views others as 'untouchables'. She does not share the same ideals on harmony as the druids of [Silvanus' Grove](https://bg3.wiki/wiki/Silvanus%27_Grove), and has no qualms in using underhanded methods to achieve her goals. In pursuing the Shadow Druids goal of taking control of the Grove, she beguiles Kagha into adopting violent views on protecting nature and convinces her to unleash the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) to seal off the Grove.
+Olodan is a prominent member of the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) and is conspiring with [Kagha](kagha.md) to overtake the Emerald Grove in the name of their violent order. As a cold-hearted fanatic to the ideals of the Shadow Druids, Olodan views others as 'untouchables'. She does not share the same ideals on harmony as the druids of [Silvanus' Grove](https://bg3.wiki/wiki/Silvanus'_Grove), and has no qualms in using underhanded methods to achieve her goals. In pursuing the Shadow Druids goal of taking control of the Grove, she beguiles Kagha into adopting violent views on protecting nature and convinces her to unleash the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) to seal off the Grove.
 
 Cruel as she is, she shows compassion towards Kagha if their plot is exposed and is open about their intentions. However, even if the party allows the shadow druids to overtake the Grove, she does not spare them for exposing her plot. If Kagha turns against her, Olodan displays bitterness at the acting Archdruid's last moment reversal.
 
@@ -212,7 +212,7 @@ Cruel as she is, she shows compassion towards Kagha if their plot is exposed and
 
 ### Act One
 
-Olodan is in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) with her fellow Shadow Druids [Pinta](https://bg3.wiki/wiki/Pinta) and [Wren](https://bg3.wiki/wiki/Wren), all of whom are [Wild Shaped](https://bg3.wiki/wiki/Wild_Shape) as rats. If the party interacts with them using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), they remain silent and non-threatening.
+Olodan is in the [Inner Sanctum](../locations/inner-sanctum.md) with her fellow Shadow Druids [Pinta](https://bg3.wiki/wiki/Pinta) and [Wren](https://bg3.wiki/wiki/Wren), all of whom are [Wild Shaped](../features/actions/wild-shape.md) as rats. If the party interacts with them using [Speak with Animals](../spells/level-1/speak-with-animals.md), they remain silent and non-threatening.
 
 When enough evidence of Kagha's schemes are revealed, Olodan and her druids reveal themselves and admit to their plans. She orders Kagha to join them in killing the party and taking over the druid circle. Unless Kagha is persuaded otherwise, she joins [Marcoryl](https://bg3.wiki/wiki/Marcoryl) and [Loic](https://bg3.wiki/wiki/Loic) against the party.
 
@@ -220,33 +220,33 @@ When enough evidence of Kagha's schemes are revealed, Olodan and her druids reve
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Multiattack (Shadow Druid)](https://bg3.wiki/wiki/Multiattack_(Shadow_Druid)) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Multiattack (Shadow Druid)](https://bg3.wiki/wiki/Multiattack_(Shadow_Druid)) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make an additional ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Wild Shape: Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger) (Action + Wild Shape Charge)
+[Wild Shape: Badger](../features/actions/wild-shape-badger.md) (Action + Wild Shape Charge)
 
-Assume the shape of a giant badger that can [Burrow](https://bg3.wiki/wiki/Burrow_(Badger)) into the ground. The badger has a starting health of 13 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of a giant badger that can [Burrow](../features/actions/burrow-badger.md) into the ground. The badger has a starting health of 13 [hit points](../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.
 
 ### Allies
 
@@ -255,11 +255,11 @@ When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), 
 
 ### Loot
 
-- [Arrow of Acid](https://bg3.wiki/wiki/Arrow_of_Acid) (if unused)
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) (if unused)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Arrow of Acid](../items/consumables/arrow-of-acid.md) (if unused)
+- [Basic Poison](../items/consumables/basic-poison.md) (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Related literature
 

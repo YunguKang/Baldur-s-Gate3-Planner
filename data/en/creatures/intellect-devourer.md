@@ -17,7 +17,7 @@ wiki_categories:
 
 # Intellect Devourer
 
-> To see the adjusted stats of the weakened version of this creature at the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach), see [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened))
+> To see the adjusted stats of the weakened version of this creature at the [Ravaged Beach](../locations/ravaged-beach.md), see [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened))
 
 ## Intellect Devourer
 
@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Explorer
@@ -82,9 +82,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -126,9 +126,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -170,9 +170,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -196,13 +196,13 @@ wiki_categories:
 
 `Monster_IntellectDevourer`
 
-**Intellect Devourers** are non-playable [aberrations](https://bg3.wiki/wiki/Aberration) created by [mind flayers](https://bg3.wiki/wiki/Mind_flayer). They are in various locations in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Intellect Devourers** are non-playable [aberrations](../races/aberration.md) created by [mind flayers](../races/mind-flayer.md). They are in various locations in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## About intellect devourers
 
-Intellect devourers resemble glistening brains with four short clawed legs. They are drawn to, and feed on, [Intelligence](https://bg3.wiki/wiki/Intelligence). Illithids breed intellect devourers by transforming the brain of a thrall. The subjected brain grows legs and becomes independent of its original body.
+Intellect devourers resemble glistening brains with four short clawed legs. They are drawn to, and feed on, [Intelligence](../core-rules/abilities/intelligence.md). Illithids breed intellect devourers by transforming the brain of a thrall. The subjected brain grows legs and becomes independent of its original body.
 
-Intellect devourers on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) have the passive [Weakened](https://bg3.wiki/wiki/Weakened), lowering [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5, [Hit Points](https://bg3.wiki/wiki/Hit_Points) by 6, and removing Darkvision. However, they can still be dangerous if they group up on a single character.
+Intellect devourers on the [Ravaged Beach](../locations/ravaged-beach.md) have the passive [Weakened](https://bg3.wiki/wiki/Weakened), lowering [Armour Class](../core-rules/armour-class.md) by 5, [Hit Points](../core-rules/hit-points.md) by 6, and removing Darkvision. However, they can still be dangerous if they group up on a single character.
 
 ## Combat
 
@@ -214,11 +214,11 @@ Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Devour Intellect](https://bg3.wiki/wiki/Devour_Intellect) (Action)
+[Devour Intellect](../features/actions/devour-intellect.md) (Action)
 
-Consume a creature's mind. If its [Intelligence](https://bg3.wiki/wiki/Intelligence) is below 4, it takes damage and is [Stunned](https://bg3.wiki/wiki/Stunned). Otherwise, its Intelligence is reduced by 3.
+Consume a creature's mind. If its [Intelligence](../core-rules/abilities/intelligence.md) is below 4, it takes damage and is [Stunned](../conditions/stunned.md). Otherwise, its Intelligence is reduced by 3.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 [Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge) (Action)
@@ -232,11 +232,11 @@ Expel a wave of telepathic energy.
 
 Chance to drop:
 
-- [Intellect Devourer Cerebellum](https://bg3.wiki/wiki/Intellect_Devourer_Cerebellum)
+- [Intellect Devourer Cerebellum](../items/other/intellect-devourer-cerebellum.md)
 
 ## Intellect devourer characters
 
-- [Us](https://bg3.wiki/wiki/Us)
+- [Us](us.md)
 
 ## Intellect devourer enemy variants
 

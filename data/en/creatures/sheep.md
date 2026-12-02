@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -170,17 +170,17 @@ wiki_categories:
 
 `Sheep`
 
-**Sheep** are a type of [beast](https://bg3.wiki/wiki/Beast) usually found in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)* via magical polymorph effects.
+**Sheep** are a type of [beast](beast.md) usually found in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* via magical polymorph effects.
 
 ## Combat
 
 ### Attacks and actions
 
-Sheep cannot attack. They can only [Dash](https://bg3.wiki/wiki/Dash) in combat.
+Sheep cannot attack. They can only [Dash](../features/actions/dash.md) in combat.
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 
@@ -190,4 +190,4 @@ Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wik
 
 ## Notable Sheep
 
-- [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature%27s_Vengeance))
+- [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature's_Vengeance))

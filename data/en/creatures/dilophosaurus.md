@@ -38,7 +38,7 @@ Beast
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Tactician
@@ -83,7 +83,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -125,13 +125,13 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Dilophosaurus**, or "double ridge lizard", is a type of [Beast](https://bg3.wiki/wiki/Beast) dinosaur creature found in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Dilophosaurus**, or "double ridge lizard", is a type of [Beast](beast.md) dinosaur creature found in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-They are cousins to [Alioramus](https://bg3.wiki/wiki/Alioramus) and party members can transform into one with [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus).
+They are cousins to [Alioramus](../races/alioramus.md) and party members can transform into one with [Wild Shape: Dilophosaurus](../features/actions/wild-shape-dilophosaurus.md).
 
 ## Combat
 
@@ -143,21 +143,21 @@ Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Corrosive Spit](https://bg3.wiki/wiki/Corrosive_Spit) (Action)
+[Corrosive Spit](../features/actions/corrosive-spit.md) (Action)
 
-Spray a target with corrosive fluids that slowly melt away its [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Spray a target with corrosive fluids that slowly melt away its [Armour Class](../core-rules/armour-class.md).
 
 The target's Armour Class decreases by 1 per turn, to a maximum penalty of -5. Water removes the spit and its effects.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 [Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) (Bonus Action + Movement Speed)
 
-Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and potentially knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
-- Range: [Jump](https://bg3.wiki/wiki/Jump) range
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
+- Range: [Jump](../features/actions/jump.md) range
 
 ## Known Dilophosaurus creatures
 

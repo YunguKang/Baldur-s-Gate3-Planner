@@ -47,23 +47,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -125,12 +125,12 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave_(Liara_Portyr))Grants Liara [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Brave**](https://bg3.wiki/wiki/Brave_(Liara_Portyr))Grants Liara [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Frightened](../conditions/frightened.md).
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -188,12 +188,12 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave_(Liara_Portyr))Grants Liara [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Brave**](https://bg3.wiki/wiki/Brave_(Liara_Portyr))Grants Liara [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Frightened](../conditions/frightened.md).
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -251,12 +251,12 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave_(Liara_Portyr))Grants Liara [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against being [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Brave**](https://bg3.wiki/wiki/Brave_(Liara_Portyr))Grants Liara [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Frightened](../conditions/frightened.md).
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -280,7 +280,7 @@ Female
 
 `BG_Guard`
 
-**Liara Portyr** is a high-ranking Blaze[1] of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) - often answering directly to Duke [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) himself - and the niece of Duke [Dillard Portyr](https://bg3.wiki/wiki/Dillard_Portyr).
+**Liara Portyr** is a high-ranking Blaze[1] of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) - often answering directly to Duke [Ulder Ravengard](ulder-ravengard.md) himself - and the niece of Duke [Dillard Portyr](https://bg3.wiki/wiki/Dillard_Portyr).
 
 > “ Commander Portyr, acting Marshal of the Fist. If you have a crime to report, please wait outside - we are currently at capacity. „
 
@@ -288,9 +288,9 @@ Female
 
 ## History
 
-Liara Portyr is a [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) patriar from the well-off and influential [Portyr](https://bg3.wiki/wiki/Portyr) patriar family. She was in command of Fort Beluarian in Chult, where she arranged a deal with local pirates that allowed for the safe passage of Baldurian trade vessels, as well as planning the search and acquisition of relics and treasure from the jungle.[2]
+Liara Portyr is a [Baldur's Gate](../locations/baldurs-gate.md) patriar from the well-off and influential [Portyr](https://bg3.wiki/wiki/Portyr) patriar family. She was in command of Fort Beluarian in Chult, where she arranged a deal with local pirates that allowed for the safe passage of Baldurian trade vessels, as well as planning the search and acquisition of relics and treasure from the jungle.[2]
 
-During the events of [Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Descent_into_Avernus), Liara Portyr was recalled to Baldur's Gate, where she served as the acting marshal of the Flaming Fist until [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) return. [Gortash](https://bg3.wiki/wiki/Enver_Gortash) eventually planned to make Liara Portyr subservient to the [Absolute](https://bg3.wiki/wiki/Absolute) by infecting her with a [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole), before threatening her uncle, Dillard Portyr, into resigning his seat on the Ducal Council in her favour.[3]
+During the events of [Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Descent_into_Avernus), Liara Portyr was recalled to Baldur's Gate, where she served as the acting marshal of the Flaming Fist until [Duke Ravengard's](ulder-ravengard.md) return. [Gortash](enver-gortash.md) eventually planned to make Liara Portyr subservient to the [Absolute](../unsorted/absolute.md) by infecting her with a [Mind Flayer Tadpole](mind-flayer-tadpole.md), before threatening her uncle, Dillard Portyr, into resigning his seat on the Ducal Council in her favour.[3]
 
 At the same time, [Raphael](https://bg3.wiki/wiki/Raphael) planned to elevate Liara Portyr into the spotlight and reinforce her power through a series of schemes that involved a religious leader,[4] the Flaming Fist commander of the [Seatower of Balduran](https://forgottenrealms.fandom.com/wiki/Seatower_of_Balduran),[5] and an unknown individual with a position in the Flaming Fist barracks.[6]
 
@@ -298,26 +298,26 @@ At the same time, [Raphael](https://bg3.wiki/wiki/Raphael) planned to elevate Li
 
 ### Act Three
 
-Upon entering the main office of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks),[7] [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) can be met, futilely attempting to explain to Flame Portyr that her daughter, [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz), has gone missing. Portyr seems to be having severe short-term memory issues and keeps forgetting what Lora has said only seconds earlier in the conversation. A successful [Arcana](https://bg3.wiki/wiki/Arcana) check reveals her memory has been magically tampered with. Speaking to Lora and Portyr allows the party to start the [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) quest.
+Upon entering the main office of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks),[7] [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) can be met, futilely attempting to explain to Flame Portyr that her daughter, [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz), has gone missing. Portyr seems to be having severe short-term memory issues and keeps forgetting what Lora has said only seconds earlier in the conversation. A successful [Arcana](../core-rules/skills/arcana.md) check reveals her memory has been magically tampered with. Speaking to Lora and Portyr allows the party to start the [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) quest.
 
-Through progressing the quest to save Vanra, it is revealed that [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) has bewitched Portyr to prevent her from investigating Vanra's disappearance. If the party kills Ethel and returns to Portyr, she will appear to have fully recovered save for some headaches and the vague memory of a "[Fey](https://bg3.wiki/wiki/Fey)-like creature".
+Through progressing the quest to save Vanra, it is revealed that [Auntie Ethel](auntie-ethel.md) has bewitched Portyr to prevent her from investigating Vanra's disappearance. If the party kills Ethel and returns to Portyr, she will appear to have fully recovered save for some headaches and the vague memory of a "[Fey](fey.md)-like creature".
 
 ### Epilogue
 
-If [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) is completed and Duke Ravengard is dead, and [Wyll](https://bg3.wiki/wiki/Wyll) chooses to ascend politically as the next Grand Duke of Baldur's Gate, Wyll will mention during the epilogue party that Liara Portyr is now Grand Duke of the Wilds, Sickle of Chult.[8]
+If [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) is completed and Duke Ravengard is dead, and [Wyll](wyll.md) chooses to ascend politically as the next Grand Duke of Baldur's Gate, Wyll will mention during the epilogue party that Liara Portyr is now Grand Duke of the Wilds, Sickle of Chult.[8]
 
 ## Combat
 
 ### Attacks and actions
 
-[Flaming Fury](https://bg3.wiki/wiki/Flaming_Fury) (Action) – [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
+[Flaming Fury](https://bg3.wiki/wiki/Flaming_Fury) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
 Attack with a weapon wreathed in righteous flames.
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -325,8 +325,8 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
+- [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 - [Office Storage Key](https://bg3.wiki/wiki/Office_Storage_Key)
 
 ## Related quests
@@ -341,7 +341,7 @@ Make a melee attack with your equipped weapon.
 - [Letter of complaint](https://bg3.wiki/wiki/Letter_of_complaint)
 - [Political Influence Plan](https://bg3.wiki/wiki/Political_Influence_Plan)
 - [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
-- [Squatters at Old Garlow's Place](https://bg3.wiki/wiki/Squatters_at_Old_Garlow%27s_Place)
+- [Squatters at Old Garlow's Place](https://bg3.wiki/wiki/Squatters_at_Old_Garlow's_Place)
 - [Steel Watcher Maintenance](https://bg3.wiki/wiki/Steel_Watcher_Maintenance)
 - [White Bishop - Orders](https://bg3.wiki/wiki/White_Bishop_-_Orders)
 - [White Knight - Orders](https://bg3.wiki/wiki/White_Knight_-_Orders)

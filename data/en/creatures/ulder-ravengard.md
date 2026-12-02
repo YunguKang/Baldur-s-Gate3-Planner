@@ -48,7 +48,7 @@ Male
 
 ### Role
 
-[Camp Follower](https://bg3.wiki/wiki/Camp_Follower), [Attached Follower](https://bg3.wiki/wiki/Attached_Follower)
+[Camp Follower](../characters/camp-followers.md), [Attached Follower](https://bg3.wiki/wiki/Attached_Follower)
 
 ### Faction
 
@@ -56,11 +56,11 @@ Male
 
 ### Family
 
-[Wyll](https://bg3.wiki/wiki/Wyll) (son)
+[Wyll](wyll.md) (son)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -70,23 +70,23 @@ Member of The Council of Four
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -143,14 +143,14 @@ Member of The Council of Four
 
 ## Features
 
-- [**Endurance by Fire**](https://bg3.wiki/wiki/Endurance_by_Fire)[Resistance](https://bg3.wiki/wiki/Resistance) to [fire](https://bg3.wiki/wiki/Fire) and +2 to [saving throws](https://bg3.wiki/wiki/Saving_throws).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-2))All incoming damage is reduced by 2.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Stirring Execution**](https://bg3.wiki/wiki/Stirring_Execution)Upon killing an enemy, allies within 9 m (30 ft) gain [temporary HP](https://bg3.wiki/wiki/Temporary_Hit_Points) based on [CHA](https://bg3.wiki/wiki/CHA).
+- [**Endurance by Fire**](../features/passive/endurance-by-fire.md)[Resistance](../core-rules/resistances.md) to [fire](../core-rules/damage-types/fire.md) and +2 to [saving throws](../core-rules/saving-throws.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Magical Plate**](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Stirring Execution**](../features/passive/stirring-execution.md)Upon killing an enemy, allies within 9 m (30 ft) gain [temporary HP](../core-rules/hit-points.md) based on [CHA](../core-rules/abilities/charisma.md).
 
 ## Explorer Difficulty Stats
 
@@ -208,14 +208,14 @@ Member of The Council of Four
 
 ## Features
 
-- [**Endurance by Fire**](https://bg3.wiki/wiki/Endurance_by_Fire)[Resistance](https://bg3.wiki/wiki/Resistance) to [fire](https://bg3.wiki/wiki/Fire) and +2 to [saving throws](https://bg3.wiki/wiki/Saving_throws).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-2))All incoming damage is reduced by 2.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Stirring Execution**](https://bg3.wiki/wiki/Stirring_Execution)Upon killing an enemy, allies within 9 m (30 ft) gain [temporary HP](https://bg3.wiki/wiki/Temporary_Hit_Points) based on [CHA](https://bg3.wiki/wiki/CHA).
+- [**Endurance by Fire**](../features/passive/endurance-by-fire.md)[Resistance](../core-rules/resistances.md) to [fire](../core-rules/damage-types/fire.md) and +2 to [saving throws](../core-rules/saving-throws.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Magical Plate**](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Stirring Execution**](../features/passive/stirring-execution.md)Upon killing an enemy, allies within 9 m (30 ft) gain [temporary HP](../core-rules/hit-points.md) based on [CHA](../core-rules/abilities/charisma.md).
 
 ## Technical
 
@@ -261,7 +261,7 @@ Member of The Council of Four
 
 `Gold_Pocket_Opulent`
 
-Grand Duke **Ulder Ravengard** is the [human](https://bg3.wiki/wiki/Human) Supreme Marshall of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and the father of [Wyll](https://bg3.wiki/wiki/Wyll). His story stretches through all three acts of *Baldur's Gate 3*, and he can become a [Camp Follower](https://bg3.wiki/wiki/Camp_Followers) late in the game.
+Grand Duke **Ulder Ravengard** is the [human](../races/human.md) Supreme Marshall of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and the father of [Wyll](wyll.md). His story stretches through all three acts of *Baldur's Gate 3*, and he can become a [Camp Follower](../characters/camp-followers.md) late in the game.
 
 Ulder Ravengard is a recurring character in the Forgotten Realms setting of *Dungeons and Dragons*, appearing in the 5e adventures: *[Murder in Baldur's Gate](https://forgottenrealms.fandom.com/wiki/Murder_in_Baldur%27s_Gate)*, *[The Rise of Tiamat](https://forgottenrealms.fandom.com/wiki/The_Rise_of_Tiamat)*, and *[Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus)*.
 
@@ -273,50 +273,50 @@ Ulder Ravengard is a recurring character in the Forgotten Realms setting of *Dun
 
 ### Act One
 
-Ulder Ravengard is mentioned first during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke), upon arriving at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest). He is suspected to be trapped inside the burning inn, but after rescuing [Counsellor Florrick](https://bg3.wiki/wiki/Florrick), she reveals that the Grand Duke has been kidnapped.
+Ulder Ravengard is mentioned first during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke), upon arriving at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest). He is suspected to be trapped inside the burning inn, but after rescuing [Counsellor Florrick](florrick.md), she reveals that the Grand Duke has been kidnapped.
 
 ### Act Two
 
-The party can learn he was taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) by the followers of the [Absolute](https://bg3.wiki/wiki/Absolute). In the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) underneath the Moonrise Towers there is an encounter with the Chosen Three - [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Orin the Red](https://bg3.wiki/wiki/Orin), and [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) along with Ulder Ravengard. The Three infect Ravengard with a mind flayer tadpole and then whisk him away to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[1]
+The party can learn he was taken to [Moonrise Towers](../locations/moonrise-towers.md) by the followers of the [Absolute](../unsorted/absolute.md). In the [Mind Flayer Colony](../locations/mind-flayer-colony.md) underneath the Moonrise Towers there is an encounter with the Chosen Three - [Ketheric Thorm](ketheric-thorm.md), [Orin the Red](orin.md), and [Enver Gortash](enver-gortash.md) along with Ulder Ravengard. The Three infect Ravengard with a mind flayer tadpole and then whisk him away to [Baldur's Gate](../locations/baldurs-gate.md).[1]
 
 ### Act Three
 
 #### Wyrm's Rock Fortress
 
-Upon entering [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) to attend Gortash's coronation, Ravengard is there in the Audience Chamber and officiates Gortash's swearing in as Archduke of Baldur's Gate. Immediately after the ceremony, Ravengard can be spoken with. If stating Florrick sent the party, he replies that she is a black widow who betrayed the city, and was punished. Choosing to connect with Ravengard's parasite for information about Florrick reveals that she is imprisoned in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison) and set to be executed, starting [Free Counselor Florrick](https://bg3.wiki/wiki/Free_Counselor_Florrick). Prodding Ravengard's mind further reveals his deep uncertainty and fear of an illithid invasion, indicating his mind has not yet been fully subjugated.
+Upon entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) to attend Gortash's coronation, Ravengard is there in the Audience Chamber and officiates Gortash's swearing in as Archduke of Baldur's Gate. Immediately after the ceremony, Ravengard can be spoken with. If stating Florrick sent the party, he replies that she is a black widow who betrayed the city, and was punished. Choosing to connect with Ravengard's parasite for information about Florrick reveals that she is imprisoned in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison) and set to be executed, starting [Free Counselor Florrick](https://bg3.wiki/wiki/Free_Counselor_Florrick). Prodding Ravengard's mind further reveals his deep uncertainty and fear of an illithid invasion, indicating his mind has not yet been fully subjugated.
 
-Once the coronation is complete, [Mizora](https://bg3.wiki/wiki/Mizora) appears and reveals that Duke Ravengard was already moved to another location to be disposed of. She refuses to elaborate further and tells the party to go to camp. After a [Long Rest](https://bg3.wiki/wiki/Long_Rest), Mizora appears before Wyll to present a new contract - an eternity of servitude for Zariel in exchange for rescuing the Duke. If Wyll signs the contract, she reveals that Duke Ravengard is in Gortash's underwater prison, the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), and promises to keep him from harm. Otherwise, if Wyll breaks the contract, Mizora states that Duke Ravenguard is as good as dead, and she plans to stick around to see what happens.
+Once the coronation is complete, [Mizora](mizora.md) appears and reveals that Duke Ravengard was already moved to another location to be disposed of. She refuses to elaborate further and tells the party to go to camp. After a [Long Rest](../core-rules/resting.md), Mizora appears before Wyll to present a new contract - an eternity of servitude for Zariel in exchange for rescuing the Duke. If Wyll signs the contract, she reveals that Duke Ravengard is in Gortash's underwater prison, the [Iron Throne](../locations/iron-throne.md), and promises to keep him from harm. Otherwise, if Wyll breaks the contract, Mizora states that Duke Ravenguard is as good as dead, and she plans to stick around to see what happens.
 
-If ignoring the coronation and moving to the [Lower City](https://bg3.wiki/wiki/Lower_City), Duke Ravengard remains in the Audience Hall with Gortash until the ceremony is completed. If completing the [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) without attending the coronation, the entirety of Wyrm's Rock Fortress becomes hostile, including Duke Ravengard. Clearing the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) before the coronation causes the coronation attendants to become hostile, even if the Steel Watch is not fully disabled.
+If ignoring the coronation and moving to the [Lower City](../locations/lower-city.md), Duke Ravengard remains in the Audience Hall with Gortash until the ceremony is completed. If completing the [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) without attending the coronation, the entirety of Wyrm's Rock Fortress becomes hostile, including Duke Ravengard. Clearing the [Iron Throne](../locations/iron-throne.md) before the coronation causes the coronation attendants to become hostile, even if the Steel Watch is not fully disabled.
 
 To ensure the Duke can be rescued and found in his intended location, it is advisable to attend the coronation, speak to Mizora, and then take a long rest.[2]
 
 #### The Iron Throne
 
-> See also: [Iron Throne](https://bg3.wiki/wiki/Iron_Throne)
+> See also: [Iron Throne](../locations/iron-throne.md)
 
-After the previous events, Duke Ravengard is moved to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), dead or alive. The party can find the Iron Throne by exploring the Lower City, or being led there as part of the quests [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch), [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands), or [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned).
+After the previous events, Duke Ravengard is moved to the [Iron Throne](../locations/iron-throne.md), dead or alive. The party can find the Iron Throne by exploring the Lower City, or being led there as part of the quests [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch), [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands), or [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned).
 
-Duke Ravengard is in the block of cells directly east from the ladder to the submersible. He is in the middle cell with only 35 current HP if alive. He also has the [Fiendish Obeisance](https://bg3.wiki/wiki/Fiendish_Obeisance) status, unless Wyll is not recruited to the party. Upon opening the door to his cell, the Duke becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower). If Wyll broke his pact with Mizora, she appears and attempts to kill the Duke: once he leaves the cell, she gives him the [Fiendish Obeisance: Kneel](https://bg3.wiki/wiki/Fiendish_Obeisance:_Kneel) status for one turn, preventing him from moving and giving him [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) saves, and summons multiple [Combustion Belly Spiderlings](https://bg3.wiki/wiki/Combustion_Belly_Spiderling) next to the Duke which self-destruct using [Spiderling Burst](https://bg3.wiki/wiki/Spiderling_Burst) on their turn or when killed. The Duke can be helped to survive or avoid the spiders by a variety of means including healing, granting protective effects such as [Fire Resistance](https://bg3.wiki/wiki/Resistances#Resistance) through [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire) or throwing an [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance) near him, [Shield of Thralls](https://bg3.wiki/wiki/Shield_of_Thralls), [Invisibility](https://bg3.wiki/wiki/Invisibility), [Sanctuary](https://bg3.wiki/wiki/Sanctuary) (though this doesn't protect against [Spiderling Burst](https://bg3.wiki/wiki/Spiderling_Burst)) or helping him escape quicker with mobility spells such as [Haste](https://bg3.wiki/wiki/Haste), [Dimension Door](https://bg3.wiki/wiki/Dimension_Door), [Arcane Gate](https://bg3.wiki/wiki/Arcane_Gate) or [Omeluum's](https://bg3.wiki/wiki/Omeluum) unique ability [Teleport to Submersible](https://bg3.wiki/wiki/Teleport_to_Submersible) (Omeluum can be found here only as part of [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)).
+Duke Ravengard is in the block of cells directly east from the ladder to the submersible. He is in the middle cell with only 35 current HP if alive. He also has the [Fiendish Obeisance](https://bg3.wiki/wiki/Fiendish_Obeisance) status, unless Wyll is not recruited to the party. Upon opening the door to his cell, the Duke becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower). If Wyll broke his pact with Mizora, she appears and attempts to kill the Duke: once he leaves the cell, she gives him the [Fiendish Obeisance: Kneel](https://bg3.wiki/wiki/Fiendish_Obeisance:_Kneel) status for one turn, preventing him from moving and giving him [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) saves, and summons multiple [Combustion Belly Spiderlings](https://bg3.wiki/wiki/Combustion_Belly_Spiderling) next to the Duke which self-destruct using [Spiderling Burst](https://bg3.wiki/wiki/Spiderling_Burst) on their turn or when killed. The Duke can be helped to survive or avoid the spiders by a variety of means including healing, granting protective effects such as [Fire Resistance](../core-rules/resistances.md) through [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire) or throwing an [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md) near him, [Shield of Thralls](../features/illithid-powers/shield-of-thralls.md), [Invisibility](../disambiguation/invisibility-disambiguation.md), [Sanctuary](../spells/level-1/sanctuary.md) (though this doesn't protect against [Spiderling Burst](https://bg3.wiki/wiki/Spiderling_Burst)) or helping him escape quicker with mobility spells such as [Haste](../spells/level-3/haste.md), [Dimension Door](../spells/level-4/dimension-door.md), [Arcane Gate](../spells/level-6/arcane-gate.md) or [Omeluum's](omeluum.md) unique ability [Teleport to Submersible](../spells/level-5/teleport-to-submersible.md) (Omeluum can be found here only as part of [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)).
 
 If Mizora and her witnesses [Cirrus](https://bg3.wiki/wiki/Cirrus) and [Feena](https://bg3.wiki/wiki/Feena) are not first spoken with at camp, the Duke is found dead. After escaping the Iron Throne, the party can make a deal with Mizora to resurrect the duke in exchange for renewing Wyll's pact, or reject the deal in order to break it. The availability of this option depends on Wyll's status and earlier choices.
 
-If saved, Duke Ravengard stays at camp under the protection of the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact). If Wyll is recruited to the active party, the pair can reconcile, and Ravengard asks the party to seek out [Ansur](https://bg3.wiki/wiki/Ansur), Baldur's Gate's guardian dragon who sleeps under the city. If [Wyll](https://bg3.wiki/wiki/Wyll) is killed (e.g., as a result of an altercation with [Karlach](https://bg3.wiki/wiki/Karlach) during [Act One](https://bg3.wiki/wiki/Act_One)), this detail is NOT shared with Ravengard when sharing the player character's memory via [The Emperor](https://bg3.wiki/wiki/The_Emperor).[3]
+If saved, Duke Ravengard stays at camp under the protection of the [Astral Prism](../items/other/mysterious-artefact.md). If Wyll is recruited to the active party, the pair can reconcile, and Ravengard asks the party to seek out [Ansur](ansur.md), Baldur's Gate's guardian dragon who sleeps under the city. If [Wyll](wyll.md) is killed (e.g., as a result of an altercation with [Karlach](karlach.md) during [Act One](../quests/acts/act-one.md)), this detail is NOT shared with Ravengard when sharing the player character's memory via [The Emperor](the-emperor.md).[3]
 
 ## Related literature
 
-- [A Father's Diary](https://bg3.wiki/wiki/A_Father%27s_Diary)
+- [A Father's Diary](https://bg3.wiki/wiki/A_Father's_Diary)
 - [Detainee Census](https://bg3.wiki/wiki/Detainee_Census)
 - [Flaming Fist History](https://bg3.wiki/wiki/Flaming_Fist_History)
-- [Florrick's Demotion Notice](https://bg3.wiki/wiki/Florrick%27s_Demotion_Notice)
+- [Florrick's Demotion Notice](https://bg3.wiki/wiki/Florrick's_Demotion_Notice)
 - [Hostage Census](https://bg3.wiki/wiki/Hostage_Census)
 - [Letter from Ravengard](https://bg3.wiki/wiki/Letter_from_Ravengard)
 - [Letter from Ulder Ravengard](https://bg3.wiki/wiki/Letter_from_Ulder_Ravengard)
 - [Orders from Duke Ravengard](https://bg3.wiki/wiki/Orders_from_Duke_Ravengard)
 - [Patriars Journal](https://bg3.wiki/wiki/Patriars_Journal)
 - [SPECIAL ORDER](https://bg3.wiki/wiki/SPECIAL_ORDER)
-- [The Dukes of Baldur's Gate](https://bg3.wiki/wiki/The_Dukes_of_Baldur%27s_Gate)
-- [U. R.: For the Absolute's Glory](https://bg3.wiki/wiki/U._R._:_For_the_Absolute%27s_Glory)
+- [The Dukes of Baldur's Gate](https://bg3.wiki/wiki/The_Dukes_of_Baldur's_Gate)
+- [U. R.: For the Absolute's Glory](https://bg3.wiki/wiki/U._R._:_For_the_Absolute's_Glory)
 - [Urgent Report for Duke Ravengard](https://bg3.wiki/wiki/Urgent_Report_for_Duke_Ravengard)
 
 ## Related quests
@@ -329,23 +329,23 @@ If saved, Duke Ravengard stays at camp under the protection of the [Astral Prism
 
 ### Actions and abilities
 
-[Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike) (Action + Bonus Action + Superiority Die)
+[Commander's Strike](../features/actions/commanders-strike.md) (Action + Bonus Action + Superiority Die)
 
-Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](https://bg3.wiki/wiki/Commander%27s_Strike_(Attack)).
+Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a [weapon attack](../features/actions/commanders-strike-attack.md).
 
 - Range: 9 m (30 ft)
 
-[Fire Shield](https://bg3.wiki/wiki/Fire_Shield) (Action) – [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal)
+[Fire Shield](../spells/level-4/fire-shield.md) (Action) – [Emblazoned Plate of the Marshal](../equipment/armour/emblazoned-plate-of-the-marshal.md)
 
-Wreathe your body in flames that shed light in a 3 m (10 ft) radius, provide [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) or [Cold](https://bg3.wiki/wiki/Cold) damage, and retaliate against melee attacks.
+Wreathe your body in flames that shed light in a 3 m (10 ft) radius, provide [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) or [Cold](../core-rules/damage-types/cold.md) damage, and retaliate against melee attacks.
 
 - Range: Self
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Duke Ravengard's Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword)
-- [Emblazoned Plate of the Marshal](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal)
+- [Duke Ravengard's Longsword](../equipment/weapons/duke-ravengards-longsword.md)
+- [Emblazoned Plate of the Marshal](../equipment/armour/emblazoned-plate-of-the-marshal.md)
 - [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
 
 ## Speak with Dead
@@ -391,14 +391,14 @@ The questions below highly depend on the current situation.
 
 ## Notes and references
 
-1. ↑ Datamining suggests that there was a point in development when Ulder Ravengard could be rescued during [Act Two](https://bg3.wiki/wiki/Act_Two). See Dialogs/Act2/Haven/HAV_Ravengard and Dialogs/Act2/MoonriseTowers/HAV_Minthara
-2. ↑ Attacking Ulder Ravenguard at any point causes Wyll to turn against the party. However, he can safely be deprived of his [sword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword) while Wyll is present if a party member casts [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) immediately after Gortash's installation as Grand Duke, provided the party remains undetected during the casting and acquisition (for example, by use of [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility)).
-3. ↑ Ravengard can be killed and his [Longsword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword), [Armour](https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal) and the [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur) can be looted from his corpse after the duke's release from the Iron Throne without making Wyll or the camp hostile under certain circumstances. Killing him through exposure to [Sapping Curse (condition)](https://bg3.wiki/wiki/Sapping_Curse_(condition)) from [Victoria](https://bg3.wiki/wiki/Victoria) is not considered an attack by the player character.
+1. ↑ Datamining suggests that there was a point in development when Ulder Ravengard could be rescued during [Act Two](../quests/acts/act-two.md). See Dialogs/Act2/Haven/HAV_Ravengard and Dialogs/Act2/MoonriseTowers/HAV_Minthara
+2. ↑ Attacking Ulder Ravenguard at any point causes Wyll to turn against the party. However, he can safely be deprived of his [sword](../equipment/weapons/duke-ravengards-longsword.md) while Wyll is present if a party member casts [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) immediately after Gortash's installation as Grand Duke, provided the party remains undetected during the casting and acquisition (for example, by use of [Greater Invisibility](../spells/level-4/greater-invisibility.md)).
+3. ↑ Ravengard can be killed and his [Longsword](../equipment/weapons/duke-ravengards-longsword.md), [Armour](../equipment/armour/emblazoned-plate-of-the-marshal.md) and the [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur) can be looted from his corpse after the duke's release from the Iron Throne without making Wyll or the camp hostile under certain circumstances. Killing him through exposure to [Sapping Curse (condition)](https://bg3.wiki/wiki/Sapping_Curse_(condition)) from [Victoria](https://bg3.wiki/wiki/Victoria) is not considered an attack by the player character.
 4. ↑ Dialogue file: [Act3/Wyrm/WYR_KillDirectorGortash_Ravengard_Dead](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_KillDirectorGortash_Ravengard_Dead.html)
 
 ## Bugs
 
-If the party acquires Ulder Ravangard's [sword](https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword), he is still shown with this weapon on his back at camp and during cutscenes.
+If the party acquires Ulder Ravangard's [sword](../equipment/weapons/duke-ravengards-longsword.md), he is still shown with this weapon on his back at camp and during cutscenes.
 
 ## Related links
 
