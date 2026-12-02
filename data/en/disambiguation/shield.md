@@ -18,6 +18,6 @@ wiki_categories: []
 **Shield** may refer to:
 
 - [Shield](https://bg3.wiki/wiki/Shield_(condition)), the condition gratned by the spell
-- [Shields (equipment)](https://bg3.wiki/wiki/Shields_(equipment)), a list of all shield items
+- [Shields (equipment)](../equipment/other/shields-equipment.md), a list of all shield items
 - [Shield (item)](https://bg3.wiki/wiki/Shield_(item)), the common equipment item
-- [Shield (spell)](https://bg3.wiki/wiki/Shield_(spell)), the spell used to increase the user's AC as a reaction
+- [Shield (spell)](../spells/level-1/shield-spell.md), the spell used to increase the user's AC as a reaction

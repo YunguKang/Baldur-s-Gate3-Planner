@@ -15,7 +15,7 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Weight** is a property of [creatures](https://bg3.wiki/wiki/Creatures) and [items](https://bg3.wiki/wiki/Items), and is displayed in either kg or lbs, depending on what setting is enabled in-game. Weight is involved in numerous mechanisms:
+**Weight** is a property of [creatures](../core-rules/creatures.md) and [items](../items/items.md), and is displayed in either kg or lbs, depending on what setting is enabled in-game. Weight is involved in numerous mechanisms:
 
-- [Creature size](https://bg3.wiki/wiki/Creature_size), which correlates with creature weight.
-- [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity), which and the related conditions [Encumbered](https://bg3.wiki/wiki/Encumbered) and [Heavily Encumbered](https://bg3.wiki/wiki/Heavily_Encumbered).
+- [Creature size](../core-rules/creature-size.md), which correlates with creature weight.
+- [Carrying capacity](../core-rules/carrying-capacity.md), which and the related conditions [Encumbered](../conditions/encumbered.md) and [Heavily Encumbered](../conditions/heavily-encumbered.md).

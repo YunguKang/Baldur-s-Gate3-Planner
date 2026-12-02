@@ -17,12 +17,12 @@ wiki_categories: []
 
 **Sneak Attack** may refer to:
 
-- [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)), the melee version used by most rogues
-- [Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)), the ranged version used by most rogues
-- [Sneak Attack (reaction)](https://bg3.wiki/wiki/Sneak_Attack_(reaction)), the reaction to trigger sneak attack damage after striking
+- [Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md), the melee version used by most rogues
+- [Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md), the ranged version used by most rogues
+- [Sneak Attack (reaction)](../features/actions/sneak-attack-reaction.md), the reaction to trigger sneak attack damage after striking
 - [Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Sneak_Attack_(Critical_Hit)), the reaction to trigger sneak attack damage on a critical hit
 - [Versatile Sneak Attack (Melee)](https://bg3.wiki/wiki/Versatile_Sneak_Attack_(Melee)), a special npc-only action
-- [Rakish Sneak Attack (Melee)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Melee)), a Swashbuckler rogue version of the standard melee action
-- [Rakish Sneak Attack (Ranged)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Ranged)), a Swashbuckler rogue version of the standard ranged action
+- [Rakish Sneak Attack (Melee)](../features/actions/rakish-sneak-attack-melee.md), a Swashbuckler rogue version of the standard melee action
+- [Rakish Sneak Attack (Ranged)](../features/actions/rakish-sneak-attack-ranged.md), a Swashbuckler rogue version of the standard ranged action
 - [Rakish Sneak Attack (reaction)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(reaction)), a Swashbuckler rogue version of the standard reaction
 - [Rakish Sneak Attack (Critical Hit)](https://bg3.wiki/wiki/Rakish_Sneak_Attack_(Critical_Hit)), a Swashbuckler rogue version of the reaction on critical hit

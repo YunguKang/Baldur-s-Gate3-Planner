@@ -17,7 +17,7 @@ wiki_categories: []
 
 **Gith** may refer to:
 
-- The mother [Gith](https://forgottenrealms.fandom.com/wiki/Gith), one of the leaders of the thrall rebellion and mother of [Orpheus](https://bg3.wiki/wiki/Orpheus), mentioned several times over the course of Baldur's Gate 3.
+- The mother [Gith](https://forgottenrealms.fandom.com/wiki/Gith), one of the leaders of the thrall rebellion and mother of [Orpheus](../creatures/orpheus.md), mentioned several times over the course of Baldur's Gate 3.
 - The race enslaved by the mind flayers, which later split into two different peoples:
-  - The [Githyanki](https://bg3.wiki/wiki/Githyanki), living in the Astral Plane
+  - The [Githyanki](../races/githyanki.md), living in the Astral Plane
   - The [Githzerai](https://bg3.wiki/wiki/Githzerai), living in the Limbo Plane

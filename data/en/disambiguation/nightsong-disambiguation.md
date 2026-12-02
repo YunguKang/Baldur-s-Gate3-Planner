@@ -18,10 +18,10 @@ wiki_categories: []
 **Nightsong** may refer to:
 
 - [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) - the quest to find an old 'relic'
-- [Nightsong](https://bg3.wiki/wiki/Aylin) - the 'relic'
-- [Nightsong's Prison](https://bg3.wiki/wiki/Nightsong%27s_Prison) - the location where the 'relic' can be found
-- [Nightsong Point](https://bg3.wiki/wiki/Nightsong_Point) - a game mechanic connected with [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
-- [Nightsong's Armour](https://bg3.wiki/wiki/Nightsong%27s_Armour) - an inaccessable item
-- [Nightsong Boots](https://bg3.wiki/wiki/Nightsong_Boots) - an inaccessable item
+- [Nightsong](../creatures/aylin.md) - the 'relic'
+- [Nightsong's Prison](https://bg3.wiki/wiki/Nightsong's_Prison) - the location where the 'relic' can be found
+- [Nightsong Point](https://bg3.wiki/wiki/Nightsong_Point) - a game mechanic connected with [Shadowheart](../creatures/shadowheart.md)
+- [Nightsong's Armour](../equipment/armour/nightsongs-armour.md) - an inaccessable item
+- [Nightsong Boots](../equipment/footwear/nightsong-boots.md) - an inaccessable item
 - [Nightsong Gloves](https://bg3.wiki/wiki/Nightsong_Gloves) - an inaccessable item
-- [Nightsong Helmet](https://bg3.wiki/wiki/Nightsong_Helmet) - an inaccessable item
+- [Nightsong Helmet](../equipment/headwear/nightsong-helmet.md) - an inaccessable item

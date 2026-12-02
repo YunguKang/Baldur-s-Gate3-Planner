@@ -15,11 +15,11 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-An [**attack**](https://bg3.wiki/wiki/Attacks) in *Baldur's Gate 3* is any [action](https://bg3.wiki/wiki/Action) that requires the acting creature to make an attack roll to attempt to hit the target.
+An [**attack**](../core-rules/attacks.md) in *Baldur's Gate 3* is any [action](../core-rules/resources.md) that requires the acting creature to make an attack roll to attempt to hit the target.
 
 **Attack(s)** may also refer to:
 
-- [Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack)
-- [Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack)
-- [Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee))
-- [Off-Hand Attack (Ranged)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged))
+- [Main Hand Attack](../features/actions/main-hand-attack.md)
+- [Ranged Attack](../features/actions/ranged-attack.md)
+- [Off-Hand Attack (Melee)](../features/actions/off-hand-attack-melee.md)
+- [Off-Hand Attack (Ranged)](../features/actions/off-hand-attack-ranged.md)

@@ -15,13 +15,13 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Adamantine** is a rare metal known for its unrivaled hardness, and appears in the game as the item [Adamantine Slag](https://bg3.wiki/wiki/Adamantine_Slag). The location [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) is named after this metal, as is the [similarly named quest](https://bg3.wiki/wiki/Adamantine_Forge_(quest)), which involves the creation of [adamantine equipment](https://bg3.wiki/wiki/Adamantine_set), albeit using [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore):
+**Adamantine** is a rare metal known for its unrivaled hardness, and appears in the game as the item [Adamantine Slag](https://bg3.wiki/wiki/Adamantine_Slag). The location [Adamantine Forge](../locations/adamantine-forge-location.md) is named after this metal, as is the [similarly named quest](https://bg3.wiki/wiki/Adamantine_Forge_(quest)), which involves the creation of [adamantine equipment](https://bg3.wiki/wiki/Adamantine_set), albeit using [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore):
 
-- [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword)
-- [Adamantine Mace](https://bg3.wiki/wiki/Adamantine_Mace)
-- [Adamantine Scale Mail](https://bg3.wiki/wiki/Adamantine_Scale_Mail)
-- [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar)
-- [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)
-- [Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour)
+- [Adamantine Longsword](../equipment/weapons/adamantine-longsword.md)
+- [Adamantine Mace](../equipment/weapons/adamantine-mace.md)
+- [Adamantine Scale Mail](../equipment/armour/adamantine-scale-mail.md)
+- [Adamantine Scimitar](../equipment/weapons/adamantine-scimitar.md)
+- [Adamantine Shield](../equipment/shields/adamantine-shield.md)
+- [Adamantine Splint Armour](../equipment/armour/adamantine-splint-armour.md)
 
-Adamantine weapons have the [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane) passive; if one is used to strike an object, the hit is always [critical](https://bg3.wiki/wiki/Critical_hit).
+Adamantine weapons have the [Diamondsbane](../features/passive/diamondsbane.md) passive; if one is used to strike an object, the hit is always [critical](../core-rules/critical-hit.md).

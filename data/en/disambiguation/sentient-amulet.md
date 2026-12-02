@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Sentient Amulet** is an amulet that comes in two varieties:
 
-- [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare))
-- [Sentient Amulet (Very Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Very_Rare))
+- [Sentient Amulet (Rare)](../equipment/amulets/sentient-amulet-rare.md)
+- [Sentient Amulet (Very Rare)](../equipment/amulets/sentient-amulet-very-rare.md)
