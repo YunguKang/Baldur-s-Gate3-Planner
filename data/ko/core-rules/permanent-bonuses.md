@@ -301,7 +301,7 @@ wiki_categories:
 
 #### 획득 방법
 
-2막에 [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)에서 상호작용하는 파티원의 피를 [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)에게 준 다음, 3막에 [수줍은 인어](https://bg3.wiki/wiki/The_Blushing_Mermaid) 동쪽에서 그녀를 다시 만나 한 번 더 돕는다. 그러면 그녀가 물약을 주는데, 이를 마시면 이 특성을 얻는다.
+2막에 [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)에서 상호작용하는 파티원의 피를 [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)에게 준 다음, 3막에 [얼굴 붉힌 인어](https://bg3.wiki/wiki/The_Blushing_Mermaid) 동쪽에서 그녀를 다시 만나 한 번 더 돕는다. 그러면 그녀가 물약을 주는데, 이를 마시면 이 특성을 얻는다.
 
 ### 뱀파이어
 

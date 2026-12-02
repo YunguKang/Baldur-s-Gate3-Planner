@@ -160,6 +160,13 @@ def align(apply: bool):
             new = f"{base['ko']} ({m_ko.group(2)})"
             pairs.append((r["ko"], new))
             r["ko"] = new
+    # "The X" takes the Korean of "X"
+    for k, r in g.items():
+        if k.startswith("the ") and "|" not in r["ko"] and r.get("status") != "verified":
+            base = g.get(k[4:])
+            if base and base["ko"] and "|" not in base["ko"] and base["ko"] != r["ko"]:
+                pairs.append((r["ko"], base["ko"]))
+                r["ko"] = base["ko"]
     # plurals
     for k, r in g.items():
         for sing in {re.sub(r"(?<=\w)s$", "", k), re.sub(r"(?<=\w)es$", "", k),

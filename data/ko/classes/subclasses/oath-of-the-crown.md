@@ -141,7 +141,7 @@ wiki_categories:
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)으로서, [이상한 황소](https://bg3.wiki/wiki/Strange_Ox)에게 플레이어 캐릭터의 타락상을 드러낸다
 - [이상한 황소](https://bg3.wiki/wiki/Strange_Ox)를 돕기로 한 뒤 그를 두고 도시에 들어간다
 
-[웜 교차로](https://bg3.wiki/wiki/Wyrm%27s_Crossing)/[웜스 록 요새](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+[웜 교차로](https://bg3.wiki/wiki/Wyrm%27s_Crossing)/[웜의 바위 요새](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
 
 - [아퍼 그레고리오](https://bg3.wiki/wiki/Arfur_Gregorio)가 난민을 위해 기부한 조작된 장난감에 대해 '잊어 주는' 대가로 금화를 받기로 한다
 - 서임식에서 팔라딘 캐릭터로 [고타쉬](https://bg3.wiki/wiki/Gortash)의 동맹 제안을 받아들인다

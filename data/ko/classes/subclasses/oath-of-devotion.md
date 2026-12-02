@@ -121,7 +121,7 @@ wiki_categories:
   - 또는 처형에 참여해 그녀를 지워 버리기([어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)의 경우 "그녀를 무(無)로 만든다" 선택지)
 - [복사 말스](https://bg3.wiki/wiki/Marls)를 설득해 부두에서 뛰어내리게 하기
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)으로, [강철발톱](https://bg3.wiki/wiki/Steelclaw)과 대화하며 플레이어 캐릭터가 이전에 한 일을 기억해 내려 하기
-- 도발받지 않았는데 교도관이나 문라이즈 경비병을 죽이기
+- 도발받지 않았는데 교도소장이나 문라이즈 경비병을 죽이기
 
 [샤의 시련장](https://bg3.wiki/wiki/Gauntlet_of_Shar)
 
@@ -147,7 +147,7 @@ wiki_categories:
 - 밀수꾼 동굴에서, [카이로스](https://bg3.wiki/wiki/Ca%C3%AFros)에 맞서 [팔린](https://bg3.wiki/wiki/Farlin)의 편을 들기[1]
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)으로, [이상한 황소](https://bg3.wiki/wiki/Strange_Ox)에게 플레이어 캐릭터의 타락상을 드러내기
 
-[웜 교차로](https://bg3.wiki/wiki/Wyrm%27s_Crossing)/[웜스 록 요새](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+[웜 교차로](https://bg3.wiki/wiki/Wyrm%27s_Crossing)/[웜의 바위 요새](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
 
 - 아퍼 그레고리오가 난민을 위해 기부한 조작된 장난감에 대해 '잊어 주는' 대가로 그에게서 금화를 받기로 하기
 - 서임식에서 [고타쉬](https://bg3.wiki/wiki/Gortash)의 동맹 제안을 받아들이기

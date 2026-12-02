@@ -154,7 +154,7 @@ wiki_categories:
 - [버려진 풍차](https://bg3.wiki/wiki/Abandoned_Windmill) 지하의 갓 태어난 마인드 플레이어에게 먹이로 시체를 주는 것
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))으로서, [이상한 황소](https://bg3.wiki/wiki/Strange_Ox)에게 플레이어 캐릭터의 타락한 본성을 드러내는 것
 
-[웜 교차로](https://bg3.wiki/wiki/Wyrm's_Crossing)/[웜스 록 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress)
+[웜 교차로](https://bg3.wiki/wiki/Wyrm's_Crossing)/[웜의 바위 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress)
 
 - 아퍼 그레고리오가 난민들에게 기부한 조작된 장난감에 대해 '잊어 주는' 대가로 그에게서 금화를 받기로 하는 것
 - 서임식에서 [고타쉬](https://bg3.wiki/wiki/Enver_Gortash)의 동맹 제안을 받아들이는 것

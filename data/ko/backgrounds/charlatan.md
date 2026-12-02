@@ -74,7 +74,7 @@ wiki_categories:
 | [지하 도시](https://bg3.wiki/wiki/Undercity) | 220 | **약속을 지키는 여자** | **[젠타림](https://bg3.wiki/wiki/Zhentarim)에 맞서 [아홉 손가락](../creatures/nine-fingers-keene.md) 편에 서라.** • 선택할 기회를 얻으려면 [로아 문글로우](../creatures/roah-moonglow.md)나 [보스 프리올](../creatures/friol.md)이 [버려진 저수조](https://bg3.wiki/wiki/Abandoned_Cistern)의 전투에서 살아남아야 한다. 그들이 죽으면 파티는 자동으로 길드 편에 서고, 전투가 시작될 때 고양감이 주어진다.<br>• 황금의 날개 달린 뱀, [그저 사업일 뿐](criminal.md)과 상호 배타적이다. |
 | [지하 도시](https://bg3.wiki/wiki/Undercity) | 220 | **황금의 날개 달린 뱀** | **아홉 손가락에 맞서 젠타림 편에 서라.** • 선택할 기회를 얻으려면 [로아 문글로우](../creatures/roah-moonglow.md)나 [보스 프리올](../creatures/friol.md)이 [버려진 저수조](https://bg3.wiki/wiki/Abandoned_Cistern)의 전투에서 살아남아야 한다.<br>• [도둑들 사이의 명예](criminal.md), 약속을 지키는 여자와 상호 배타적이다. |
 | [웜 교차로](../locations/wyrms-crossing.md) | 170 | **빈틈없는 알리바이** | **[불주먹](https://bg3.wiki/wiki/Elin)을 설득해 웜의 바위에 들여보내 주게 하라.** • 난이도 30의 능력 판정 중 아무것이나 성공하거나, 엘린에게 뇌물을 주거나, 아무 허가 문서나 보여 주어야 한다.[4]<br>• [구석구석을 지나](urchin.md), [절차 따위는 집어치워](noble.md)와 상호 배타적이다. |
-| [웜스 록 요새](../locations/wyrms-rock-fortress.md) | 135 | **팔지 않는 것은 없다** | **[불주먹 병참 장교](https://bg3.wiki/wiki/Arkleia_Oloril)를 설득해 거래하게 하라.** • 아무 능력 판정이나 쓰거나 그녀에게 뇌물을 주면 된다. |
+| [웜의 바위 요새](../locations/wyrms-rock-fortress.md) | 135 | **팔지 않는 것은 없다** | **[불주먹 병참 장교](https://bg3.wiki/wiki/Arkleia_Oloril)를 설득해 거래하게 하라.** • 아무 능력 판정이나 쓰거나 그녀에게 뇌물을 주면 된다. |
 
 ## 삭제되었거나 비활성인 출신 목표
 

@@ -263,7 +263,7 @@ wiki_categories:
 - [린셀라](https://bg3.wiki/wiki/Linsella)
 - [민스크](https://bg3.wiki/wiki/Minsc)
 - [루간](https://bg3.wiki/wiki/Rugan)
-- [교도관](https://bg3.wiki/wiki/The_Warden)
+- [교도소장](https://bg3.wiki/wiki/The_Warden)
 - [자리스](https://bg3.wiki/wiki/Zarys)
 
 ## 같이 보기

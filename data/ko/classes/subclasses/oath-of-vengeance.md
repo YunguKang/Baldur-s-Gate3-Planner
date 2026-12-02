@@ -132,7 +132,7 @@ wiki_categories:
 - [버려진 풍차](https://bg3.wiki/wiki/Abandoned_Windmill) 지하실에 있는 갓 태어난 마인드 플레이어에게 먹이로 시체를 준다.
 - [어둠의 충동](https://bg3.wiki/wiki/The_Dark_Urge)으로서, [이상한 황소](https://bg3.wiki/wiki/Strange_Ox)에게 플레이어 캐릭터의 타락상을 드러낸다.
 
-[웜 교차로](https://bg3.wiki/wiki/Wyrm%27s_Crossing)/[웜스 록 요새](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+[웜 교차로](https://bg3.wiki/wiki/Wyrm%27s_Crossing)/[웜의 바위 요새](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
 
 - [아퍼 그레고리오](https://bg3.wiki/wiki/Arfur_Gregorio)가 난민을 위해 기부한 조작된 장난감에 대해 '잊어 주는' 대가로 금화를 받기로 한다.
 - [울브렌](https://bg3.wiki/wiki/Wulbren)의 머리를 [마닙 팔카오](https://bg3.wiki/wiki/Manip_Falc%C3%A4o)에게 가져간다.

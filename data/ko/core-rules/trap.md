@@ -99,8 +99,8 @@ wiki_categories:
 | [바위 함정](https://bg3.wiki/wiki/The_Risen_Road#Trapped_in_cave) | - | [라이즌 로드](https://bg3.wiki/wiki/The_Risen_Road) | 큰 바위를 굴려 보내 함정 구역을 지나가게 하며, 경로에 있는 크리처에게 피해를 준다. | - |
 | [경보 장치](https://bg3.wiki/wiki/Alarm_Machine) | 15 | [회계소](https://bg3.wiki/wiki/The_Counting_House) <br> [회계소](https://bg3.wiki/wiki/The_Counting_House) 부두 | 발동되면 경보를 울려 근처의 크리처나 경비병에게 알린다. | - |
 | [아스카틀라의 형상](https://bg3.wiki/wiki/Aspect_of_Athkatla) | - | [라마지스의 탑](https://bg3.wiki/wiki/Ramazith's_Tower) | 연결된 방어 장치를 무력화하는 데 실패하면 [분해](https://bg3.wiki/wiki/Disintegrate)를 시전한다. | - |
-| [수류탄 발사기](https://bg3.wiki/wiki/Grenade_Impeller) | 10[*검증 필요*] | [웜스 록 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) | 요새 방어 장치의 일부로 수류탄을 발사한다. | - |
-| [소각 발사기](https://bg3.wiki/wiki/Incineration_Caster) | 10[*검증 필요*] | [웜스 록 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) | 요새 방어 장치의 일부로 강력한 화염 공격을 쏜다. | - |
+| [수류탄 발사기](https://bg3.wiki/wiki/Grenade_Impeller) | 10[*검증 필요*] | [웜의 바위 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) | 요새 방어 장치의 일부로 수류탄을 발사한다. | - |
+| [소각 발사기](https://bg3.wiki/wiki/Incineration_Caster) | 10[*검증 필요*] | [웜의 바위 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) | 요새 방어 장치의 일부로 강력한 화염 공격을 쏜다. | - |
 
 ## 비고 및 참조
 

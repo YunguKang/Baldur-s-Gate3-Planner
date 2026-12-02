@@ -187,7 +187,7 @@ uids:
 | 8 | COL_MindflayerColony | UUID `1e61e53c-3c83-48ae-8696-566904237c67` | - | SCL_Main_A | 6 | • [마인드 플레이어 군락지](https://bg3.wiki/wiki/Mind_Flayer_Colony) |
 | 9 | INT | UUID `1e61e53c-3c83-48ae-8696-566904237c67` | - | INT_Main_A | 1 |  |
 | 9 | WYR_WyrmsCrossing | UUID `e359a849-5032-4c15-adc5-10af78edeb85` | - | BGO_Main_A | 84 | • [웜 교차로](https://bg3.wiki/wiki/Wyrm's_Crossing) |
-| 9 | WYR_WyrmsRock | UUID `d1082b10-8440-47e1-9742-32bd97e3f865` | WYR_WyrmsCrossing | BGO_Main_A | 27 | • [웜스 록 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) |
+| 9 | WYR_WyrmsRock | UUID `d1082b10-8440-47e1-9742-32bd97e3f865` | WYR_WyrmsCrossing | BGO_Main_A | 27 | • [웜의 바위 요새](https://bg3.wiki/wiki/Wyrm's_Rock_Fortress) |
 | 10 | CMP_CTY_Elfsong | UUID `a4f39099-da53-4e84-a0e2-4c7c496745db` | - | CTY_Main_A | 0 | • [야영지](https://bg3.wiki/wiki/Campsite) |
 | 10 | CTY_ElfsongBasement | UUID `c326b55e-32ea-4327-aed2-3b2fbe4bd98c` | - | CTY_Main_A | 3 | • [엘프송 주점](https://bg3.wiki/wiki/Elfsong_Tavern) |
 | 10 | CTY_BaldursMouth_Basement | UUID `9fd595c0-5ed2-406a-b635-fa4b02f7ce29` | - | CTY_Main_A | 0 | • [발더스 마우스](https://bg3.wiki/wiki/Baldur's_Mouth) |
@@ -214,12 +214,12 @@ uids:
 | 10 | CTY_Tabernacle_Basement | UUID `1c21a150-eab0-40c6-b5b0-41c8a6a17d81` | CTY_LowerCity | CTY_Main_A | 0 | • [스톰쇼어 성막](https://bg3.wiki/wiki/Stormshore_Tabernacle) |
 | 10 | CTY_Thumbo_Basement | UUID `22f30832-2b96-48d6-b66a-72a87aadadcf` | CTY_LowerCity | CTY_Main_A | 0 | • [보네인의 집](https://bg3.wiki/wiki/Vonayn's_Home) |
 | 10 | CMP_Slums | UUID `81fbb859-b3f7-4e80-88eb-e14458e6bc75` | - | CTY_Main_A | 0 | • [야영지](https://bg3.wiki/wiki/Campsite) |
-| 11 | CTY_BlushingMermaidCellar | UUID `1f4ea69b-ec6a-4fdd-a3a1-b5bac41f5ebe` | - | CTY_Main_A | 6 | • [수줍은 인어](https://bg3.wiki/wiki/The_Blushing_Mermaid) |
+| 11 | CTY_BlushingMermaidCellar | UUID `1f4ea69b-ec6a-4fdd-a3a1-b5bac41f5ebe` | - | CTY_Main_A | 6 | • [얼굴 붉힌 인어](https://bg3.wiki/wiki/The_Blushing_Mermaid) |
 | 11 | CTY_DockwarehouseBasement | UUID `bb6ae7b3-b078-4cad-a57a-d21248fb6434` | - | CTY_Main_A | 0 | • [플림 화물](https://bg3.wiki/wiki/Flymm_Cargo) |
 | 11 | CTY_JaheiraBasement | UUID `115be7b7-8ba6-41db-a1b0-1e214c5e38c7` | - | CTY_Main_A | 0 | • [엘레라신의 집](https://bg3.wiki/wiki/Elerrathin's_Home) |
 | 11 | CTY_MurderTribunal | UUID `cf15ae3f-2811-4d4c-bffe-fe8b170be15b` | - | CTY_Main_A | 4 | • [칸둘할로우의 묘비](https://bg3.wiki/wiki/Candulhallow's_Tombstones) |
 | 11 | CTY_SharranGrotto | UUID `3123c265-bcc8-4431-9a44-585d81ec5747` | - | CTY_Main_A | 0 | • [비탄의 집](https://bg3.wiki/wiki/House_of_Grief) |
-| 11 | CTY_Sewers | UUID `52cba64e-747e-4e2a-a944-85a9292636a5` | - | CTY_Main_A | 2 | • [하층 도시 하수도](https://bg3.wiki/wiki/Lower_City_Sewers) |
+| 11 | CTY_Sewers | UUID `52cba64e-747e-4e2a-a944-85a9292636a5` | - | CTY_Main_A | 2 | • [하부 도시 하수도](https://bg3.wiki/wiki/Lower_City_Sewers) |
 | 11 | CTY_SteelWatchLabControlCenter | UUID `34843511-217f-4f5f-b8f8-f473ee6e19f3` | - | CTY_Main_A | 43 | • [강철 감시단 주조소](https://bg3.wiki/wiki/Steel_Watch_Foundry) |
 | 11 | CTY_WQH_Basement | UUID `d56754e9-3694-4ec7-89bc-871a1725f620` | - | CTY_Main_A | 11 | • [물의 여왕의 집](https://bg3.wiki/wiki/Water_Queen's_House) |
 | 11 | CTY_AncientLair | UUID `1bcba602-1572-4788-9464-6c390a7ab5d9` | CTY_Sewers | CTY_Main_A | 0 | • [고대의 은신처](https://bg3.wiki/wiki/Ancient_Lair) |

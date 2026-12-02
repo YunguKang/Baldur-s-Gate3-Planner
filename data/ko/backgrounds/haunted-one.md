@@ -68,7 +68,7 @@ wiki_categories:
 | 3막 | 3막 | 3막 | 3막 |
 | 3막의<br>여러 지역 | 170 | **모방자 솎아 내기** | **[암살자 지망생](../creatures/dolor.md)을 죽여라.** • 돌로어를 죽이는 곳이면 어디서든, 즉 [하이베리의 집](../locations/highberrys-home.md)이나 [페이스메이커의 부티크](https://bg3.wiki/wiki/Facemaker's_Boutique)에서 얻을 수 있다. |
 | 3막의<br>여러 지역 | 170 | **피의 자취** | **[드리블스](https://bg3.wiki/wiki/Find_Dribbles_the_Clown)의 조각을 모두 모아라.** • [루크레셔스](https://bg3.wiki/wiki/Lucretious)에게 보고하기 전에, 어느 것이든 7번째 시체 조각을 모으면 주어진다.<br>• 지하 도시 폐허로 가는 길을 연 뒤에만 얻을 수 있다. |
-| 3막의<br>여러 지역 | 170 | **피로 쓰인 약속** | **오린의 동맹 제안을 받아들여라.** • [하층 도시 하수도](https://bg3.wiki/wiki/Lower_City_Sewers)의 두 지점 또는 [야영지](../locations/campsite.md)에서 일어날 수 있다. |
+| 3막의<br>여러 지역 | 170 | **피로 쓰인 약속** | **오린의 동맹 제안을 받아들여라.** • [하부 도시 하수도](https://bg3.wiki/wiki/Lower_City_Sewers)의 두 지점 또는 [야영지](../locations/campsite.md)에서 일어날 수 있다. |
 | [바알 신전](../locations/bhaal-temple.md) | 275 | **바알스폰은 이제 그만** | **자신의 유산을 거부하라.** • 바알스폰의 귀환과 상호 배타적이며, 강제 은퇴를 아직 얻지 못했다면 그것과도 상호 배타적이다. |
 | [바알 신전](../locations/bhaal-temple.md) | 75 | **강제 은퇴** | **[자헤이라의](../creatures/jaheira.md) 경력을 영원히 끝내라.** • 어둠의 충동이 바알스폰의 유산을 받아들이고 자헤이라가 이 순간까지 살아 있다면 이 고양감을 여기서 얻을 수 있다. 이 경우 그녀는 (경우에 따라 [민스크](../creatures/minsc.md)도 함께) 신전을 나서는 파티를 막아선다. |
 | [바알 신전](../locations/bhaal-temple.md) | 220 | **귀향** | **발더스 게이트 지하의 바알 신전을 발견하라.** • 신전으로 통하는 견고한 문을 열면 주어진다.<br>• 다른 출신의 비슷한 고양감과 달리, 어둠의 충동은 [바알의 목걸이](../equipment/amulets/amulet-of-bhaal.md)를 얻지 않아도 문이 열린다. |
@@ -88,7 +88,7 @@ wiki_categories:
 | [리빙턴](../locations/rivington.md) | 135 | **뜻밖의 육아** | **갓 태어난 [마인드 플레이어](../creatures/mind-flayer-windmill.md)에게 뇌를 먹여라.** • 반드시 먹을 시체를 가져다주어야 한다. 스스로 먹이를 찾으라고 권하는 것은 인정되지 않는다.<br>• 어릴 때 죽여라와 상호 배타적이다. |
 | [상부 도시](https://bg3.wiki/wiki/Upper_City) | 220 | **얼마나 높은 데서 떨어지는가** | **자기중심적인 [불멸자 지망생](../creatures/lorroakan.md)을 죽여라.** • [에일린](../creatures/aylin.md)이 살아 있거나 그 자리에 있는지와 상관없이 로로아칸을 죽이는 것만으로 주어진다.<br>• [우리 시대의 카서스](sage.md)와 상호 배타적이다. |
 | [웜 교차로](../locations/wyrms-crossing.md) | 135 | **피를 뽑히는 황홀경** | **[니셔의](https://bg3.wiki/wiki/Naoise_Nallinto) 음란한 제안을 받아들여라.** • [주먹단원 자라](https://bg3.wiki/wiki/Jara)를 쓰러뜨린 뒤 니셔와 대화할 때 수동 [통찰](../core-rules/skills/insight.md) 판정에 성공해야 한다.<br>• 실제로 누가 니셔와 대화하든 어둠의 충동에게 발동한다. |
-| [웜스 록 요새](../locations/wyrms-rock-fortress.md) | 220 | **검은 손 부수기** | **[폭군 지망생](../creatures/enver-gortash.md)을 죽여라.** |
+| [웜의 바위 요새](../locations/wyrms-rock-fortress.md) | 220 | **검은 손 부수기** | **[폭군 지망생](../creatures/enver-gortash.md)을 죽여라.** |
 
 ## 비고 및 각주
 
