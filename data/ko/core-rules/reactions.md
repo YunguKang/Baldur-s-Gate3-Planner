@@ -89,7 +89,7 @@ wiki_categories:
 - [겁에 질림](https://bg3.wiki/wiki/Fearful) 같은 모든 [도주 상태](https://bg3.wiki/wiki/Fleeing_(status_group))
 - [인간형 포박](https://bg3.wiki/wiki/Hold_Person_(condition)) 같은 모든 [행동불능 상태](https://bg3.wiki/wiki/Incapacitated_(status_group))
 - 모든 [투명 상태](https://bg3.wiki/wiki/Invisible_(status_group)). [저주받은 유령](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)), [눈부신 매복](https://bg3.wiki/wiki/Blinding_Ambush_(melee)), [기묘한 마법 격동](https://bg3.wiki/wiki/Weird_Magic_Surge)을 제외한 모든 반응을 막는다
-- [변장](https://bg3.wiki/wiki/SG_Disguise)과 [별의 형상](https://bg3.wiki/wiki/Starry_Form)을 제외한 모든 [변이 상태](https://bg3.wiki/wiki/Polymorphed_(status_group)) *[참고: 버그]*
+- [변장](https://bg3.wiki/wiki/SG_Disguise)과 [별 형상](https://bg3.wiki/wiki/Starry_Form)을 제외한 모든 [변이 상태](https://bg3.wiki/wiki/Polymorphed_(status_group)) *[참고: 버그]*
 - [올가미에 걸림](https://bg3.wiki/wiki/Ensnared) 같은 모든 [포박 상태](https://bg3.wiki/wiki/Restrained_(status_group))
 - 모든 [기절 상태](https://bg3.wiki/wiki/Stunned_(status_group)), 즉 [기절](https://bg3.wiki/wiki/Stunned)
 - [넘어짐](https://bg3.wiki/wiki/Prone) 같은 모든 [의식 불명 상태](https://bg3.wiki/wiki/Unconscious_(status_group))
@@ -284,7 +284,7 @@ wiki_categories:
 ## 버그
 
 - 내성 굴림에 대한 반응은 [비틀거리는](https://bg3.wiki/wiki/Staggering_Smite), [천둥의](https://bg3.wiki/wiki/Thunderous_Smite), [분노의](https://bg3.wiki/wiki/Wrathful_Smite) 강타와 [큰 놈 쓰러뜨리기](https://bg3.wiki/wiki/Topple_the_Big_Folk)의 내성 굴림을 무시한다.
-- 대부분의 반응은 보통 [변이](https://bg3.wiki/wiki/Polymorphed)와 [야생 변신](https://bg3.wiki/wiki/Wild_Shape) 같은 형태 변화 상태에서 비활성화된다 (단, [변장](https://bg3.wiki/wiki/Disguise_Self_(condition))이나 [별 형상](https://bg3.wiki/wiki/Starry_Form)은 해당하지 않는다). 그러나 크리처가 변장이나 별의 형상 상태를 동시에 가지고 있으면 잘못 활성화된다.
+- 대부분의 반응은 보통 [변이](https://bg3.wiki/wiki/Polymorphed)와 [야생 변신](https://bg3.wiki/wiki/Wild_Shape) 같은 형태 변화 상태에서 비활성화된다 (단, [변장](https://bg3.wiki/wiki/Disguise_Self_(condition))이나 [별 형상](https://bg3.wiki/wiki/Starry_Form)은 해당하지 않는다). 그러나 크리처가 변장이나 별 형상 상태를 동시에 가지고 있으면 잘못 활성화된다.
 
 ## 비고 및 참고 자료
 

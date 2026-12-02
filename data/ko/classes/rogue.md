@@ -62,7 +62,7 @@ wiki_categories:
   - [민첩](../core-rules/abilities/dexterity.md): 물리 공격과 [방어력](../core-rules/armour-class.md)
   - [건강](../core-rules/abilities/constitution.md): 생명력
   - [지능](../core-rules/abilities/intelligence.md): 주문 (비전 괴도 전용)
-  - [매력](../core-rules/abilities/charisma.md): "더러운 수법" 능력 (칼잡이 전용), (모래 뿌리기는 예외)
+  - [매력](../core-rules/abilities/charisma.md): "더러운 속임수" 능력 (칼잡이 전용), (모래 뿌리기는 예외)
 - **주문 시전 능력치**: 아이템, 두루마리, 장비를 효과적으로 사용하는 데 [지능](../core-rules/abilities/intelligence.md)을 쓴다.
 
 ### 시작 숙련
@@ -123,7 +123,7 @@ wiki_categories:
 
 | [비전 괴도](https://bg3.wiki/wiki/Arcane_Trickster) | [암살자](https://bg3.wiki/wiki/Assassin) | [칼잡이](https://bg3.wiki/wiki/Swashbuckler) | [시프](https://bg3.wiki/wiki/Thief) |
 |---|---|---|---|
-| 1레벨 주문 슬롯 한 개 획득 • [주문](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) 1개 선택 ([환혹술](../lists/enchantment-school.md) 또는 [환영술](https://bg3.wiki/wiki/Illusion) 학파만) | (없음) | • [더러운 수법: 손목 튕기기](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o'_the_Wrist)<br>• [더러운 수법: 모래 뿌리기](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)<br>• [더러운 수법: 악랄한 조롱](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery) | (없음) |
+| 1레벨 주문 슬롯 한 개 획득 • [주문](https://bg3.wiki/wiki/Arcane_Trickster#Level_3) 1개 선택 ([환혹술](../lists/enchantment-school.md) 또는 [환영술](https://bg3.wiki/wiki/Illusion) 학파만) | (없음) | • [더러운 속임수: 손목 튕기기](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o'_the_Wrist)<br>• [더러운 속임수: 모래 뿌리기](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)<br>• [더러운 속임수: 악랄한 조롱](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery) | (없음) |
 
 ### 5레벨
 

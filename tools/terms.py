@@ -165,6 +165,9 @@ def align(apply: bool):
         with open(ROOT / ".cache" / "align_pairs.tsv", "w", encoding="utf-8") as f:
             for old, new in pairs:
                 f.write(f"{old}\t{new}\n")
+        with open(GLOSSARY.parent / "renames.tsv", "a", encoding="utf-8") as f:
+            for old, new in pairs:
+                f.write(f"{old}\t{new}\talign\n")
 
 
 def check():

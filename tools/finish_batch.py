@@ -39,6 +39,15 @@ def main(argv: list[str]) -> int:
                 run("tools/termfix.py", "replace", old, new, "--apply", str(KO),
                     *[str(STAGING / r) for r in rels if (STAGING / r).exists()])
     staged = [str(STAGING / r) for r in rels if (STAGING / r).exists()]
+    renames = ROOT / "data" / "glossary" / "renames.tsv"
+    if staged and renames.exists():
+        n = 0
+        for line in renames.read_text(encoding="utf-8").splitlines()[1:]:
+            old, new = (line.split("\t") + [""])[:2]
+            if old and new:
+                out = run("tools/termfix.py", "replace", old, new, "--apply", *staged)
+                n += int(out.splitlines()[-1].split()[0]) if out else 0
+        print(f"renames applied to staged pages: {n}")
     in_ko = [str(KO / r) for r in rels if (KO / r).exists() and not (STAGING / r).exists()]
     targets = staged + in_ko
     if not targets:

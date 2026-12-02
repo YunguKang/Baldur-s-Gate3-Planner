@@ -108,7 +108,7 @@ NPC만 사용할 수 있는 행동, 주문, 기타 특성은 나열하지 않는
 - [영원히 타는 검](https://bg3.wiki/wiki/Everburn_Blade)
 - [화염 검 (무기)](https://bg3.wiki/wiki/Flame_Blade_(weapon))
 - [골드 웜링 지팡이](https://bg3.wiki/wiki/Gold_Wyrmling_Staff)
-- [지옥불 대도끼](https://bg3.wiki/wiki/Hellfire_Greataxe)
+- [지옥불 대형 도끼](https://bg3.wiki/wiki/Hellfire_Greataxe)
 - [커윈의 소작기](https://bg3.wiki/wiki/Kurwin's_Cauteriser)
 - [등불](https://bg3.wiki/wiki/Lantern)
 - [역병빛 녹색 횃불](https://bg3.wiki/wiki/Plague-Green_Torch)
