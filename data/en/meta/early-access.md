@@ -13,11 +13,11 @@ wiki_categories:
 
 # Early Access
 
-> See also: Category:Legacy content and [Cut and unimplemented content](https://bg3.wiki/wiki/Cut_and_unimplemented_content)
+> See also: Category:Legacy content and [Cut and unimplemented content](cut-and-unimplemented-content.md)
 
 **Early Access**, frequently abbreviated as **EA**, is a funding and development model used by video games.
 
-As like their two previous releases, *Divinity: Original Sin* and *Divinity: Original Sin 2*, [Larian Studios](https://bg3.wiki/wiki/Larian_Studios) used the Early Access model for [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3), releasing an Early Access version of the game's [first act](https://bg3.wiki/wiki/Act_One) on October 6th 2020.
+As like their two previous releases, *Divinity: Original Sin* and *Divinity: Original Sin 2*, [Larian Studios](larian-studios.md) used the Early Access model for [Baldur's Gate 3](baldurs-gate-3.md), releasing an Early Access version of the game's [first act](../quests/acts/act-one.md) on October 6th 2020.
 
 Players could help with development by providing feedback or reporting bugs in-game.
 
@@ -63,7 +63,7 @@ Larian released multiple patches for Early Access, fixing bugs and changing or a
 
 - **February**
 
-**25**: [**Patch 4**](https://store.steampowered.com/news/app/1086940?updates=true&emclan=103582791464711919&emgid=3030330956943251733) is released. [Druid](https://bg3.wiki/wiki/Druid) class is added alongside an improvement on cinematics, stability and multiple *Quality of Life* features.
+**25**: [**Patch 4**](https://store.steampowered.com/news/app/1086940?updates=true&emclan=103582791464711919&emgid=3030330956943251733) is released. [Druid](../classes/druid.md) class is added alongside an improvement on cinematics, stability and multiple *Quality of Life* features.
 
 **26**: [Hotfix #7](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=760262#Post760262) is released.
 
@@ -99,7 +99,7 @@ Larian released multiple patches for Early Access, fixing bugs and changing or a
 
 **6**: **Early Access becomes one year old**.
 
-**14**: [**Patch 6**](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=792767#Post792767) is released. A patch bigger in size than the fifth one, this update added the [Sorcerer](https://bg3.wiki/wiki/Sorcerer) class alongside the [Grymforge](https://bg3.wiki/wiki/Grymforge) region and a big graphical update. Also, the typical bug-fixing and stability improvements.
+**14**: [**Patch 6**](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=792767#Post792767) is released. A patch bigger in size than the fifth one, this update added the [Sorcerer](../classes/sorcerer.md) class alongside the [Grymforge](../locations/grymforge.md) region and a big graphical update. Also, the typical bug-fixing and stability improvements.
 
 **21**: [Hotfix #16](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=795172#Post795172) is released.
 
@@ -117,7 +117,7 @@ Larian released multiple patches for Early Access, fixing bugs and changing or a
 
 - **February**
 
-**15**: [**Patch 7**](https://t.co/iJP0WYJDjb) is released. It adds the [Barbarian](https://bg3.wiki/wiki/Barbarian) class along with [Improvised Weapons](https://bg3.wiki/wiki/Improvised_Weapon_Attack), UI redesign, over 700 improved cinematics and more.
+**15**: [**Patch 7**](https://t.co/iJP0WYJDjb) is released. It adds the [Barbarian](../classes/barbarian.md) class along with [Improvised Weapons](https://bg3.wiki/wiki/Improvised_Weapon_Attack), UI redesign, over 700 improved cinematics and more.
 
 **22** [Hotfix #20](https://store.steampowered.com/news/app/1086940/view/3103546793469782939) is released.
 
@@ -133,7 +133,7 @@ Larian released multiple patches for Early Access, fixing bugs and changing or a
 
 - **July**
 
-**7**: **[Patch 8](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=818832#Post818832)** is released. Its main additions were the [Bard](https://bg3.wiki/wiki/Bard) class and [Gnome](https://bg3.wiki/wiki/Gnome) race.
+**7**: **[Patch 8](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=818832#Post818832)** is released. Its main additions were the [Bard](../classes/bard.md) class and [Gnome](../races/gnome.md) race.
 
 **8**: Hotfix #24 is released.
 
@@ -159,7 +159,7 @@ Larian released multiple patches for Early Access, fixing bugs and changing or a
 
 **8**: Larian Studios announces at the Video Game Awards the release date of the full game, **August 2023**: [Baldur's Gate 3 - The Game Awards Trailer](https://www.youtube.com/watch?v=NOWGnC3h9WQ)
 
-**14**: **[Patch 9](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=834832#Post834832)** is released. It adds the [Paladin](https://bg3.wiki/wiki/Paladin) class, a revamped Reaction system, and the level cap is increased to 5. It is revealed this to be the **last content update for Early Access** in preparation for the final release on August 2023.
+**14**: **[Patch 9](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=834832#Post834832)** is released. It adds the [Paladin](../classes/paladin.md) class, a revamped Reaction system, and the level cap is increased to 5. It is revealed this to be the **last content update for Early Access** in preparation for the final release on August 2023.
 
 **22**: Hotfix #30 is released.
 
@@ -177,4 +177,4 @@ Larian released multiple patches for Early Access, fixing bugs and changing or a
 
 - **June**
 
-**29**: The PC release date is moved to August 3, 2023 instead of August 31, while the PS5 date is delayed to September 6. The level cap is announced to be 12; [Dragonborn](https://bg3.wiki/wiki/Dragonborn), [Half-Orc](https://bg3.wiki/wiki/Half-Orc), and [Duergar](https://bg3.wiki/wiki/Dwarf#Duergar) are announced as playable races; [Monk](https://bg3.wiki/wiki/Monk) is announced as a playable class, and multiclass is confirmed; [Karlach](https://bg3.wiki/wiki/Karlach) is announced as a [Origin Character](https://bg3.wiki/wiki/Companions) while [Halsin](https://bg3.wiki/wiki/Halsin) and [Minthara](https://bg3.wiki/wiki/Minthara) are promoted to [Companions](https://bg3.wiki/wiki/Companions); new difficulty levels, [Spells](https://bg3.wiki/wiki/Spells), [Feats](https://bg3.wiki/wiki/Feats), and all release subclasses are announced.
+**29**: The PC release date is moved to August 3, 2023 instead of August 31, while the PS5 date is delayed to September 6. The level cap is announced to be 12; [Dragonborn](../races/dragonborn.md), [Half-Orc](../races/half-orc.md), and [Duergar](../races/dwarf.md) are announced as playable races; [Monk](../classes/monk.md) is announced as a playable class, and multiclass is confirmed; [Karlach](../creatures/karlach.md) is announced as a [Origin Character](../characters/companions.md) while [Halsin](../creatures/halsin.md) and [Minthara](../creatures/minthara.md) are promoted to [Companions](../characters/companions.md); new difficulty levels, [Spells](../spells/spells.md), [Feats](../feats/feats.md), and all release subclasses are announced.

@@ -100,7 +100,7 @@ where the goblins are storing their alcohol.
 
 ## Involvement
 
-If interacted with, a party member can [spike](https://bg3.wiki/wiki/Combining) it with a [Basic Poison](https://bg3.wiki/wiki/Basic_Poison), [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin), or [Drow Poison](https://bg3.wiki/wiki/Drow_Poison). It is best to try this in turn based mode while [Hiding](https://bg3.wiki/wiki/Hiding_(condition)) and / or having someone [Perform](https://bg3.wiki/wiki/Perform) as a distraction. If the party member interacting with the tub is noticed, they are confronted by goblins. A variety of skills checks can be passed to avoid combat:
+If interacted with, a party member can [spike](../core-rules/combining.md) it with a [Basic Poison](../items/consumables/basic-poison.md), [Wyvern Toxin](../items/consumables/wyvern-toxin.md), or [Drow Poison](../items/consumables/drow-poison.md). It is best to try this in turn based mode while [Hiding](../conditions/hiding.md) and / or having someone [Perform](../disambiguation/perform-disambiguation.md) as a distraction. If the party member interacting with the tub is noticed, they are confronted by goblins. A variety of skills checks can be passed to avoid combat:
 
 [1]
 
@@ -141,7 +141,7 @@ And subsequently, try to down the beer or avoid doing so:
 - [DECEPTION] After you! I shouldn't drink before the host. (DC 10)
 - [BARD] [PERFORMANCE] *Show off an elaborate bartending trick.* (DC 10)
 
-Downing the beer requires the player to pass a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid taking 1d6 [Poison](https://bg3.wiki/wiki/Poison) for Duration: 10 turns. [Dwarves](https://bg3.wiki/wiki/Dwarf) automatically pass the check.
+Downing the beer requires the player to pass a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to avoid taking 1d6 [Poison](../core-rules/damage-types/poison.md) for Duration: 10 turns. [Dwarves](../races/dwarf.md) automatically pass the check.
 
 Failing any of the checks above however, results in another chance to avoid suspicion:
 
@@ -157,15 +157,15 @@ Failing any of the checks above however, results in another chance to avoid susp
 
 If the party member avoids suspicion, the goblins all drink up. [Mirg](https://bg3.wiki/wiki/Mirg), [Grikka](https://bg3.wiki/wiki/Grikka), [Sul](https://bg3.wiki/wiki/Sul_(goblin)), [Puli](https://bg3.wiki/wiki/Puli), [Aggy](https://bg3.wiki/wiki/Aggy), [Gurk](https://bg3.wiki/wiki/Gurk) and [Breg](https://bg3.wiki/wiki/Breg) quickly die from the poison. A few others have their health halved.
 
-Successfully poisoning the goblins earns the following [inspirations](https://bg3.wiki/wiki/Inspiration):
+Successfully poisoning the goblins earns the following [inspirations](../core-rules/inspiration.md):
 
-- [Culling the Crowd](https://bg3.wiki/wiki/Criminal#Culling_the_Crowd) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Now It's a Party!](https://bg3.wiki/wiki/Haunted_One#Now_It's_a_Party!) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
-- [Spiked](https://bg3.wiki/wiki/Charlatan#Spiked) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
+- [Culling the Crowd](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Now It's a Party!](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
+- [Spiked](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background)
 
-Participating in the toast with poisoned beer grants as well the inspiration [Life of the Party](https://bg3.wiki/wiki/Entertainer#Life_of_the_Party) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background). If the party retreats far enough after tampering with the wine, this inspiration cannot be obtained anymore.
+Participating in the toast with poisoned beer grants as well the inspiration [Life of the Party](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background). If the party retreats far enough after tampering with the wine, this inspiration cannot be obtained anymore.
 
-If the player character later shares a drink with [Shadowheart](https://bg3.wiki/wiki/Shadowheart) during her first romance scene, a unique dialogue option referencing this event is available.
+If the player character later shares a drink with [Shadowheart](../creatures/shadowheart.md) during her first romance scene, a unique dialogue option referencing this event is available.
 
 After the goblins drop dead, the party gains experience as if they killed the seven goblins. The survivors swiftly accuse the party member for the poisoning, forcing them to attempt a few possible skill checks to avoid combat.
 

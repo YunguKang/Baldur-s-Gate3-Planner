@@ -13,7 +13,7 @@ wiki_categories:
 
 # Die designs
 
-A **die design** (or "dice skin") is a selectable cosmetic appearance for the twenty-sided dice used in [die rolls](https://bg3.wiki/wiki/Die_Rolls). The design is seen on the animated dice used for [Ability Checks](https://bg3.wiki/wiki/Ability_Check) (and sometimes [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)) initiated by player actions, like [dialogue](https://bg3.wiki/wiki/Dialogue) choices or [lockpicking](https://bg3.wiki/wiki/Sleight_of_Hand). The active design can be changed from the Ability Check overlay via a setting in the bottom left corner. The selected skin is for the player, rather than per save or character, but can be changed at any time.
+A **die design** (or "dice skin") is a selectable cosmetic appearance for the twenty-sided dice used in [die rolls](../core-rules/dice-rolls.md). The design is seen on the animated dice used for [Ability Checks](../core-rules/abilities.md) (and sometimes [Saving Throws](../core-rules/saving-throws.md)) initiated by player actions, like [dialogue](../world/dialogue.md) choices or [lockpicking](../core-rules/skills/sleight-of-hand.md). The active design can be changed from the Ability Check overlay via a setting in the bottom left corner. The selected skin is for the player, rather than per save or character, but can be changed at any time.
 
 ## Core designs
 
@@ -26,7 +26,7 @@ These die designs are available to all players on all platforms.
 
 These die designs are available to all players, but only if certain conditions are fulfilled.
 
-- Shining Honour - reward for completing the game in [Honour Mode](https://bg3.wiki/wiki/Honour_Mode) (added in Patch #5)
+- Shining Honour - reward for completing the game in [Honour Mode](../core-rules/difficulty.md) (added in Patch #5)
 
 ## Exclusive designs
 

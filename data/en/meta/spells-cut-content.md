@@ -31,7 +31,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-| [Cut Content](https://bg3.wiki/wiki/Cut_and_unimplemented_content) | [Backgrounds](https://bg3.wiki/wiki/Backgrounds/Cut_content) | Spells | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| [Cut Content](cut-and-unimplemented-content.md) | [Backgrounds](backgrounds-cut-content.md) | Spells | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
 |---|---|---|---|---|---|---|---|---|
 
 Some spells were at one point in development considered to be included in the game but ultimately were cut. The icons for them are present in the game files.
@@ -42,7 +42,7 @@ The following sections are ***recreations*** based on [D&D 5th edition SRD](http
 
 ## Arcane Eye
 
-**Arcane Eye** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). This spell lets you create an invisible magical spying eye to safely scout around.
+**Arcane Eye** is a [level 4 conjuration spell](../spells/spells.md). This spell lets you create an invisible magical spying eye to safely scout around.
 
 ## Description
 
@@ -64,7 +64,7 @@ Casting this spell at a higher level grants no additional benefit.
 
 Classes:
 
-- Class level 1: [Wizard](https://bg3.wiki/wiki/Wizard) and [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain)
+- Class level 1: [Wizard](../classes/wizard.md) and [Knowledge Domain](../classes/subclasses/knowledge-domain.md)
 
 ## Notes
 
@@ -73,7 +73,7 @@ Classes:
 
 ## Comprehend Languages
 
-**Comprehend Languages** is a [level 1 divination spell](https://bg3.wiki/wiki/Spells). This spell lets you understand any spoken or written language.
+**Comprehend Languages** is a [level 1 divination spell](../spells/spells.md). This spell lets you understand any spoken or written language.
 
 ## Description
 
@@ -85,7 +85,7 @@ This spell doesn't decode secret messages in a text or a glyph, such as an arcan
 
 - **Details**
   - Range: Self
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - [Ritual](../spells/spells.md)
 
 ## At higher levels
 
@@ -95,7 +95,7 @@ Casting this spell at a higher level grants no additional benefit.
 
 Classes:
 
-- Class level 1: [Wizard](https://bg3.wiki/wiki/Wizard), [Bard](https://bg3.wiki/wiki/Bard), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), and [Warlock](https://bg3.wiki/wiki/Warlock)
+- Class level 1: [Wizard](../classes/wizard.md), [Bard](../classes/bard.md), [Sorcerer](../classes/sorcerer.md), and [Warlock](../classes/warlock.md)
 
 ## Notes
 
@@ -104,7 +104,7 @@ Classes:
 
 ## Identify
 
-**Identify** is a [level 1 divination spell](https://bg3.wiki/wiki/Spells). This spell lets you learn everything about a magic item or magic effects on a creature.
+**Identify** is a [level 1 divination spell](../spells/spells.md). This spell lets you learn everything about a magic item or magic effects on a creature.
 
 ## Description
 
@@ -116,7 +116,7 @@ If you select a creature instead, you learn what spells, if any, are currently a
 
 - **Details**
   - Range: 1.5 m (5 ft)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - [Ritual](../spells/spells.md)
 
 ## At higher levels
 
@@ -126,7 +126,7 @@ Casting this spell at a higher level grants no additional benefit.
 
 Classes:
 
-- Class level 1: [Bard](https://bg3.wiki/wiki/Bard), [Wizard](https://bg3.wiki/wiki/Wizard), and [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain)
+- Class level 1: [Bard](../classes/bard.md), [Wizard](../classes/wizard.md), and [Knowledge Domain](../classes/subclasses/knowledge-domain.md)
 
 ## Notes
 
@@ -135,7 +135,7 @@ Classes:
 
 ## Levitate
 
-**Levitate** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). This spell makes a creature hover in the air.
+**Levitate** is a [level 2 transmutation spell](../spells/spells.md). This spell makes a creature hover in the air.
 
 ## Description
 
@@ -157,7 +157,7 @@ Casting this spell at a higher level grants no additional benefit.
 
 Classes:
 
-- Class level 1: [Wizard](https://bg3.wiki/wiki/Wizard) and [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 1: [Wizard](../classes/wizard.md) and [Sorcerer](../classes/sorcerer.md)
 
 ## Notes
 
@@ -165,13 +165,13 @@ Classes:
 
 ## Magic Circle
 
-**Magic Circle** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). This spell protects you from a creature type, or prevents a creature type from leaving it.
+**Magic Circle** is a [level 3 abjuration spell](../spells/spells.md). This spell protects you from a creature type, or prevents a creature type from leaving it.
 
 ## Description
 
 You create a 10-foot-radius, 20-foot-tall cylinder of magical energy centered on a point on the ground that you can see within range. Glowing runes appear wherever the cylinder intersects with the floor or other surface.
 
-Choose one type of a creature: [elementals](https://bg3.wiki/wiki/Elemental), [fiends](https://bg3.wiki/wiki/Fiend), or [undead](https://bg3.wiki/wiki/Undead).
+Choose one type of a creature: [elementals](../races/elemental.md), [fiends](../races/fiend.md), or [undead](../races/undead.md).
 
 The chosen creature type can’t willingly enter the cylinder, has disadvantage on attack rolls against targets within, targets within can’t be charmed, frightened, or possessed by this creature type.
 
@@ -185,7 +185,7 @@ When you cast this spell, you can elect to cause its magic to operate in the rev
 
 ## At higher levels
 
-[Upcast](https://bg3.wiki/wiki/Spells#Upcasting): Duration increases by 1 hour for each slot level above 3rd.
+[Upcast](../spells/spells.md): Duration increases by 1 hour for each slot level above 3rd.
 
 ## Variants
 
@@ -197,8 +197,8 @@ When you cast this spell, you can elect to cause its magic to operate in the rev
 
 Classes:
 
-- Class level 5: [Cleric](https://bg3.wiki/wiki/Cleric), [Warlock](https://bg3.wiki/wiki/Warlock), and [Wizard](https://bg3.wiki/wiki/Wizard)
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 5: [Cleric](../classes/cleric.md), [Warlock](../classes/warlock.md), and [Wizard](../classes/wizard.md)
+- Class level 9: [Paladin](../classes/paladin.md)
 
 ## Notes
 
@@ -207,15 +207,15 @@ Classes:
 
 ## Magic Jar
 
-**Magic Jar** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). It lets you posess a humanoid and control their body as your own.
+**Magic Jar** is a [level 6 necromancy spell](../spells/spells.md). It lets you posess a humanoid and control their body as your own.
 
 ## Description
 
 Your body falls into a catatonic state as your soul leaves it and enters the jar.
 
-You can attempt to possess any humanoid that you can see within 100 feet of your jar. The target must make a [Charisma](https://bg3.wiki/wiki/Charisma) [saving throw](https://bg3.wiki/wiki/Saving_throw). Upon success, this creature's soul is stuck in the jar and you have full control of their body.
+You can attempt to possess any humanoid that you can see within 100 feet of your jar. The target must make a [Charisma](../core-rules/abilities/charisma.md) [saving throw](../core-rules/saving-throws.md). Upon success, this creature's soul is stuck in the jar and you have full control of their body.
 
-Your game statistics are replaced by the statistics of the creature, though you retain your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores. You retain the benefit of your own class features. If the target has any class levels, you can't use any of its class features.
+Your game statistics are replaced by the statistics of the creature, though you retain your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores. You retain the benefit of your own class features. If the target has any class levels, you can't use any of its class features.
 
 Can only be used outside of combat.
 
@@ -231,7 +231,7 @@ Casting this spell at a higher level grants no additional benefit.
 
 Classes:
 
-- Class level 11: [Wizard](https://bg3.wiki/wiki/Wizard)
+- Class level 11: [Wizard](../classes/wizard.md)
 
 ## Notes
 
@@ -239,7 +239,7 @@ Classes:
 
 ## Mending
 
-**Mending** is a [cantrip (Transmutation)](https://bg3.wiki/wiki/Spells). This spell repairs a single break or tear in an object you touch.
+**Mending** is a [cantrip (Transmutation)](../spells/spells.md). This spell repairs a single break or tear in an object you touch.
 
 ## Description
 
@@ -257,7 +257,7 @@ Can only be used outside of combat.
 
 Classes:
 
-- Class level 1: [Wizard](https://bg3.wiki/wiki/Wizard) and [Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+- Class level 1: [Wizard](../classes/wizard.md) and [Sorcerer](../classes/sorcerer.md)
 
 ## Notes
 
@@ -265,7 +265,7 @@ Classes:
 
 ## True Seeing
 
-**True Seeing** is a [level 6 divination spell](https://bg3.wiki/wiki/Spells). This spell grants a creature truesight to see through illusions, invisibility and magical secret doors.
+**True Seeing** is a [level 6 divination spell](../spells/spells.md). This spell grants a creature truesight to see through illusions, invisibility and magical secret doors.
 
 ## Description
 
@@ -283,9 +283,9 @@ Casting this spell at a higher level grants no additional benefit.
 
 Classes:
 
-- Class level 11: [Wizard](https://bg3.wiki/wiki/Wizard), [Cleric](https://bg3.wiki/wiki/Cleric), [Sorcerer](https://bg3.wiki/wiki/Sorcerer), [Warlock](https://bg3.wiki/wiki/Warlock), and [Bard](https://bg3.wiki/wiki/Bard)
+- Class level 11: [Wizard](../classes/wizard.md), [Cleric](../classes/cleric.md), [Sorcerer](../classes/sorcerer.md), [Warlock](../classes/warlock.md), and [Bard](../classes/bard.md)
 
 ## Notes
 
-- This spell can reveal a lot of hidden information to the player, but it does require you to be level 11, so it would allow the players to immediately see through [Orin](https://bg3.wiki/wiki/Orin)'s disguises (as if it wasn't obvious enough) as well as through other shapeshifters like [Dolor](https://bg3.wiki/wiki/Dolor) and the other [Doppelgangers](https://bg3.wiki/wiki/Doppelganger), [Grisly](https://bg3.wiki/wiki/Grisly), [Jatlo](https://bg3.wiki/wiki/Jatlo). This probably interfered too much with the plot.
+- This spell can reveal a lot of hidden information to the player, but it does require you to be level 11, so it would allow the players to immediately see through [Orin](../creatures/orin.md)'s disguises (as if it wasn't obvious enough) as well as through other shapeshifters like [Dolor](../creatures/dolor.md) and the other [Doppelgangers](../races/doppelganger.md), [Grisly](https://bg3.wiki/wiki/Grisly), [Jatlo](https://bg3.wiki/wiki/Jatlo). This probably interfered too much with the plot.
 - [True Seeing](https://www.dndbeyond.com/spells/true-seeing) on D&D Beyond.

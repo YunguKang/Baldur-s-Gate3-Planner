@@ -35,7 +35,7 @@ Ghent, Belgium
 
 [https://larian.com/](https://larian.com/)
 
-**Larian Studios** is a Belgian video game developer and publisher founded in 1996 by Swen Vincke. It is the company that developed *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. Prior to Baldur's Gate, it was most known for the *Divinity* series of games, particularly *Divinity: Original Sin* and *Divinity: Original Sin II*, which earned over 300 awards in total. Larian began using the [Early Access](https://bg3.wiki/wiki/Early_Access) funding and development model with the first *Divinity: Original Sin* game and has continued using it with each of their titles since.
+**Larian Studios** is a Belgian video game developer and publisher founded in 1996 by Swen Vincke. It is the company that developed *[Baldur's Gate 3](baldurs-gate-3.md)*. Prior to Baldur's Gate, it was most known for the *Divinity* series of games, particularly *Divinity: Original Sin* and *Divinity: Original Sin II*, which earned over 300 awards in total. Larian began using the [Early Access](early-access.md) funding and development model with the first *Divinity: Original Sin* game and has continued using it with each of their titles since.
 
 As of 2026, Larian Studios has studios in Gent, Quebec, Dublin, Kuala Lumpur, Guildford, Barcelona, and Warsaw.
 

@@ -17,7 +17,7 @@ wiki_categories:
 
 > If you wish to update the last update on the main page, go to Template:LatestUpdate.
 
-This is the list of patch notes for [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+This is the list of patch notes for [Baldur's Gate 3](baldurs-gate-3.md).
 
 | Date | Game Version | Name | Full Details | Comments |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ This is the list of patch notes for [Baldur's Gate 3](https://bg3.wiki/wiki/Bald
 | 2025-05-20 | 4.1.1.6848561 | Hotfix #32 | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=957778), [Baldur's Gate 3 website](https://baldursgate3.game/news/community-update-34-connecting-with-cross-play-hotfix-32_141) |  |
 | 2025-05-14 | 4.1.1.6839938 | Hotfix #31 | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=957654), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-31-now-live_140) |  |
 | 2025-04-30 | 4.1.1.6805605 | Hotfix #30 | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=957394), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-30-now-live_139) |  |
-| 2025-04-15 | 4.1.1.6758295 | [Patch #8](https://bg3.wiki/wiki/Patch_notes/Patch_8) | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=956873), [Baldur's Gate 3 website](https://baldursgate3.game/news/the-final-patch-new-subclasses-photo-mode-and-cross-play_138) | [Baldur’s Gate 3: The Final Patch](https://www.youtube.com/watch?v=CwCyTt8fSAU) |
+| 2025-04-15 | 4.1.1.6758295 | [Patch #8](patch-notes-patch-8.md) | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=956873), [Baldur's Gate 3 website](https://baldursgate3.game/news/the-final-patch-new-subclasses-photo-mode-and-cross-play_138) | [Baldur’s Gate 3: The Final Patch](https://www.youtube.com/watch?v=CwCyTt8fSAU) |
 | 2025-03-20 | 4.1.1.6717761 | Stress Test Update 3 | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=956589), [Baldur's Gate 3 website](https://baldursgate3.game/news/stress-test-update-3_137) | Stress Test Only |
 | 2025-02-26 | 4.1.1.6639948 | Stress Test Update 2 | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=956332), [Baldur's Gate 3 website](https://baldursgate3.game/news/stress-test-update-2_136) | Stress Test Only |
 | 2025-02-06 | 4.1.1.6602609 | Stress Test Update 1 | [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=955885), [Baldur's Gate 3 website](https://baldursgate3.game/news/stress-test-update-1_135) | Stress Test Only |
@@ -58,7 +58,7 @@ This is the list of patch notes for [Baldur's Gate 3](https://bg3.wiki/wiki/Bald
 | 2023-12-15 | 4.1.1.4216792 | Hotfix #14 | [Steam](https://store.steampowered.com/news/app/1086940/view/6573630639599350936), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=928216), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-14-now-live_104) |  |
 | 2023-12-08 | 4.1.1.4145012 | Hotfix #13 | [Steam](https://store.steampowered.com/news/app/1086940/view/3907498939954055963), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=927711), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-13-now-live_101) |  |
 | 2023-12-02 | 4.1.1.4079877 | Hotfix #12 | [Steam](https://store.steampowered.com/news/app/1086940/view/3897365207680363092), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=926419), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-12-now-live_103) |  |
-| 2023-11-30 | 4.1.1.4061076 | [Patch #5](https://bg3.wiki/wiki/Patch_notes/Patch_5) | [Steam](https://store.steampowered.com/news/app/1086940/view/3897365207669538742), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=925782), [Baldur's Gate 3 website](https://baldursgate3.game/news/patch-5-now-live_99) |  |
+| 2023-11-30 | 4.1.1.4061076 | [Patch #5](../unsorted/patch-notes-patch-5.md) | [Steam](https://store.steampowered.com/news/app/1086940/view/3897365207669538742), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=925782), [Baldur's Gate 3 website](https://baldursgate3.game/news/patch-5-now-live_99) |  |
 | 2023-11-17 | 4.1.1.3956130 | Hotfix #11 | [Steam](https://store.steampowered.com/news/app/1086940/view/7166977361333463197), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=923242), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-11-now-live_98) |  |
 | 2023-11-09 | 4.1.1.3911062 | Hotfix #10 | [Steam](https://store.steampowered.com/news/app/1086940/view/3814046073273691469), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=921368), [Baldur's Gate 3 website](https://baldursgate3.game/news/hotfix-10-now-live_97) |  |
 | 2023-11-02 | 4.1.1.3882084 | Patch #4 | [Steam](https://store.steampowered.com/news/app/1086940/view/3729602945703684315), [Larian Forum](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=919516), [Baldur's Gate 3 website](https://baldursgate3.game/news/patch-4-now-live_96) |  |
