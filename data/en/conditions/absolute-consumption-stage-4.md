@@ -23,8 +23,8 @@ uids:
 
 **Absolute Consumption**
 
-- All of the creature's abilities are reduced by 8. When this effect ends, it drops [Prone](https://bg3.wiki/wiki/Prone)
-- Regain 8d10 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- All of the creature's abilities are reduced by 8. When this effect ends, it drops [Prone](prone.md)
+- Regain 8d10 [Hit Points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `MF_ABSORB_INTELLECT_4`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Condition: Absolute Consumption (stage 5)
 
-**[Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_5))**
+**[Absolute Consumption](absolute-consumption-stage-5.md)**
 
 Duration: 1 turn
 
-- All of the creature's abilities are reduced by 9. When this effect ends, it drops [Prone](https://bg3.wiki/wiki/Prone)
-- Regain 10d10 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- All of the creature's abilities are reduced by 9. When this effect ends, it drops [Prone](prone.md)
+- Regain 10d10 [Hit Points](../core-rules/hit-points.md)
 
 ## Sources of Absolute Consumption
 
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_3))
+- [Absolute Consumption](absolute-consumption-stage-3.md)

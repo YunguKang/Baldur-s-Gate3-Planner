@@ -24,11 +24,11 @@ uids:
 
 # Lightly Obscured
 
-> This article is about the condition. For an explanation of the entire game mechanic, see [Obscurity](https://bg3.wiki/wiki/Obscurity). For items that interact with it, see [Obscured set](https://bg3.wiki/wiki/Obscured_set).
+> This article is about the condition. For an explanation of the entire game mechanic, see [Obscurity](../core-rules/obscurity.md). For items that interact with it, see [Obscured set](https://bg3.wiki/wiki/Obscured_set).
 
 **Lightly Obscured**
 
-- Hiding in a Lightly [Obscured](https://bg3.wiki/wiki/Obscurity) area. Has to make a [Stealth](https://bg3.wiki/wiki/Stealth) check when caught.
+- Hiding in a Lightly [Obscured](../core-rules/obscurity.md) area. Has to make a [Stealth](../core-rules/skills/stealth.md) check when caught.
 
 ## Technical details
 
@@ -36,9 +36,9 @@ UID
 
 `SNEAKING_LIGHTLY_OBSCURED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OBSCURED`
+[Stack ID](../core-rules/conditions.md): `OBSCURED`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Conditions with the same stack ID
 
@@ -52,7 +52,7 @@ OBSCURED
 
 | Condition | Effects |
 |---|---|
-| [Clear Area](https://bg3.wiki/wiki/Clear_Area) | • Hiding in an [unobscured](https://bg3.wiki/wiki/Obscurity) area. Will be caught on sight. |
-| [Heavily Obscured](https://bg3.wiki/wiki/Heavily_Obscured) | • Hiding in a Heavily [Obscured](https://bg3.wiki/wiki/Obscurity) area. Will go undetected unless they get too close to another creature. |
-| Lightly Obscured | • Hiding in a Lightly [Obscured](https://bg3.wiki/wiki/Obscurity) area. Has to make a [Stealth](https://bg3.wiki/wiki/Stealth) check when caught. |
+| [Clear Area](clear-area.md) | • Hiding in an [unobscured](../core-rules/obscurity.md) area. Will be caught on sight. |
+| [Heavily Obscured](heavily-obscured.md) | • Hiding in a Heavily [Obscured](../core-rules/obscurity.md) area. Will go undetected unless they get too close to another creature. |
+| Lightly Obscured | • Hiding in a Lightly [Obscured](../core-rules/obscurity.md) area. Has to make a [Stealth](../core-rules/skills/stealth.md) check when caught. |
 | [Sneaking](https://bg3.wiki/wiki/Sneaking) | • Hiding in an unobscured area. Will be caught on sight. |

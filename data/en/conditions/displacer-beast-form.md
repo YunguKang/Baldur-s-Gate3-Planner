@@ -24,7 +24,7 @@ wiki_categories:
 
 - Affected entity has adopted the eldritch pantherlike form of a displace beast.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -32,7 +32,7 @@ wiki_categories:
 
 ## Creature: Displacer Beast (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) |
+| [STR](../core-rules/abilities/strength.md) **18** (+4) | [DEX](../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../core-rules/abilities/constitution.md) **16** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 85 |
 | Armour Class | Armour Class | 16 |
@@ -40,36 +40,36 @@ wiki_categories:
 
 - **[Dismiss Displacer Beast Shape](https://bg3.wiki/wiki/Dismiss_Displacer_Beast_Shape)**: Dismiss your displacer beast shape and change back to your original form.
 
-- **[Displace](https://bg3.wiki/wiki/Displace_(Displacer_Beast)) (Bonus Action)**: Teleport yourself and a target to a nearby location, shredding the target's mind and leaving behind an illusory copy of yourself.
+- **[Displace](../features/actions/displace-displacer-beast.md) (Bonus Action)**: Teleport yourself and a target to a nearby location, shredding the target's mind and leaving behind an illusory copy of yourself.
 
 - **[Illusory Copy](https://bg3.wiki/wiki/Illusory_Copy) (Action)**: Create an illusory displacer beast to attack nearby enemies.
 
 - **[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)**: Lash out with a sleek, spinous tentacle.
 
-- **[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)**: You can make an additional free attack after making an unarmed or weapon attack.
+- **[Extra Attack](../features/passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 
-- **[Improved Extra Attack](https://bg3.wiki/wiki/Improved_Extra_Attack)**: You can make two additional attacks after attacking with your main-hand weapon.
+- **[Improved Extra Attack](../features/passive/improved-extra-attack.md)**: You can make two additional attacks after attacking with your main-hand weapon.
 
-- **[Evasion](https://bg3.wiki/wiki/Evasion)**: Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it deals no damage if you succeed, and only half damage if you fail.
+- **[Evasion](../features/passive/evasion.md)**: Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md), it deals no damage if you succeed, and only half damage if you fail.
 
 ## Passive: Extra Attack
 
-[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)
+[Extra Attack](../features/passive/extra-attack.md)
 
 You can make an additional free attack after making an unarmed or weapon attack.
 
 ## Passive: Improved Extra Attack
 
-[Improved Extra Attack](https://bg3.wiki/wiki/Improved_Extra_Attack)
+[Improved Extra Attack](../features/passive/improved-extra-attack.md)
 
 You can make two additional attacks after attacking with your main-hand weapon.
 
 ## Passive: Evasion
 
-[Evasion](https://bg3.wiki/wiki/Evasion)
+[Evasion](../features/passive/evasion.md)
 
-Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), it deals no damage if you succeed, and only half damage if you fail.
+Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md), it deals no damage if you succeed, and only half damage if you fail.
 
 ## Sources of Displacer Beast Form
 
-- [Displacer Beast Shape](https://bg3.wiki/wiki/Displacer_Beast_Shape)
+- [Displacer Beast Shape](../features/illithid-powers/displacer-beast-shape.md)

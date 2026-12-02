@@ -27,7 +27,7 @@ uids:
 
 - Want to converse like a cow? Dolly Thrice will show you how.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `SCL_PIXIEBELL_DEEPROTHE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
 
 ## Creature: Deep Rothé
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **14** (+2) |
+| [STR](../core-rules/abilities/strength.md) **18** (+4) | [DEX](../core-rules/abilities/dexterity.md) **10** | [CON](../core-rules/abilities/constitution.md) **14** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 13 |
 | Armour Class | Armour Class | 10 |
 | Size | Size | Large |
 
-- **[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9)) (Bonus Action)**: Illuminate a 9 m / 30 ft radius.
+- **[Dancing Lights](../features/actions/dancing-lights-deep-rothe.md) (Bonus Action)**: Illuminate a 9 m / 30 ft radius.
 
 - **[Frenzied Charge](https://bg3.wiki/wiki/Frenzied_Charge) (Action)**: Charge forward, attacking all enemies in the way and pushing them back 3 m (10 ft). (Recharge: Per turn.)
 
@@ -77,10 +77,10 @@ POLYMORPH
 | [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur_(condition)) | • Transformed into a Minotaur in all the ways that matter. |
 | [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
 | [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
-| [Big Pig](https://bg3.wiki/wiki/Big_Pig) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
+| [Big Pig](big-pig.md) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
 | Cattle Prattle | • Want to converse like a cow? Dolly Thrice will show you how. |
 | [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
+| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
 | [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
-| [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) | • If you do not want to think, Dolly Thrice will make you shrink. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
+| [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

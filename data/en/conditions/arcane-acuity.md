@@ -24,7 +24,7 @@ uids:
 
 **Arcane Acuity**
 
-- Affected entity has a +1 bonus to its spell [Attack Rolls](../core-rules/attacks.md) and spell [Difficulty Class](https://bg3.wiki/wiki/Spell_save_DC) for each remaining turn.
+- Affected entity has a +1 bonus to its spell [Attack Rolls](../core-rules/attacks.md) and spell [Difficulty Class](../core-rules/dice-rolls.md) for each remaining turn.
 - Reduce the duration by 2 each time the entity takes damage.
 
 ## Technical details
@@ -33,13 +33,13 @@ UID
 
 `MAG_GISH_ARCANE_ACUITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GISH_ARCANE_ACUITY`
+[Stack ID](../core-rules/conditions.md): `MAG_GISH_ARCANE_ACUITY`
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
 [If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration)
+[More properties](../core-rules/conditions.md): [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md)
 
 ## Notes
 
@@ -47,12 +47,12 @@ UID
 
 ## Sources of Arcane Acuity
 
-- [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage's_Power)
+- [Elixir of Battlemage's Power](../items/consumables/elixir-of-battlemages-power.md)
 - [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage's_Power)
-- [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity)
-- [Hat of Storm Scion's Power](https://bg3.wiki/wiki/Hat_of_Storm_Scion's_Power)
-- [Helmet of Arcane Acuity](https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity)
-- [Battle Acuity](https://bg3.wiki/wiki/Battle_Acuity)
+- [Hat of Fire Acuity](../equipment/headwear/hat-of-fire-acuity.md)
+- [Hat of Storm Scion's Power](../equipment/headwear/hat-of-storm-scions-power.md)
+- [Helmet of Arcane Acuity](../equipment/headwear/helmet-of-arcane-acuity.md)
+- [Battle Acuity](../features/passive/battle-acuity.md)
 - [Battlemage's Power](https://bg3.wiki/wiki/Battlemage's_Power)
-- [Fire Acuity](https://bg3.wiki/wiki/Fire_Acuity)
-- [Thunderous Acuity](https://bg3.wiki/wiki/Thunderous_Acuity)
+- [Fire Acuity](../features/passive/fire-acuity.md)
+- [Thunderous Acuity](../features/passive/thunderous-acuity.md)

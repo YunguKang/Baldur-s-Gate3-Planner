@@ -33,18 +33,18 @@ UID
 
 `SHOCKED_SURFACE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHOCKED`
+[Stack ID](../core-rules/conditions.md): `SHOCKED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Electrocuted
 
 - [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam)
-- [Electrified Water](https://bg3.wiki/wiki/Electrified_Water)
+- [Electrified Water](../core-rules/surfaces/electrified-water.md)
 
 ## Conditions with the same stack ID
 
@@ -59,4 +59,4 @@ SHOCKED
 | Condition | Effects |
 |---|---|
 | Electrocuted | • Takes 1d4 [Lightning](../unsorted/lightning.md) damage at the start of each turn. |
-| [Shocked](https://bg3.wiki/wiki/Shocked) | • Cannot take [Reactions](../core-rules/resources.md) and has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using [Dexterity](../core-rules/abilities/dexterity.md). |
+| [Shocked](shocked.md) | • Cannot take [Reactions](../core-rules/resources.md) and has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Dexterity](../core-rules/abilities/dexterity.md). |

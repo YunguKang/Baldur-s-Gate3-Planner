@@ -23,9 +23,9 @@ uids:
 
 **Baleful Knowledge**
 
-- Dark whispers pervade the creature's mind. [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Check).
+- Dark whispers pervade the creature's mind. [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](https://bg3.wiki/wiki/Check).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -35,9 +35,9 @@ UID
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Baleful Knowledge
 
-- [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay)
-- [The Tharchiate Codex](https://bg3.wiki/wiki/The_Tharchiate_Codex)
+- [Necromancy of Thay](../items/books/necromancy-of-thay.md)
+- [The Tharchiate Codex](../items/books/the-tharchiate-codex.md)

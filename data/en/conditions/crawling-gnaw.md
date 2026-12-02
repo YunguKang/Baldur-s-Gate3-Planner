@@ -25,7 +25,7 @@ uids:
 **Crawling Gnaw**
 
 - Target is inflicted with zombie mucus. If the affected entity dies before the infection wears off, it will temporarily rise as a [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie).
-- Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](https://bg3.wiki/wiki/Hit_Points), and they have the condition [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie), causing them to take 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn.
+- Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](../core-rules/hit-points.md), and they have the condition [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie), causing them to take 1 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn.
 - Newborn Zombies will follow the original Summoned Zombie.
 
 [Diseased](../unsorted/diseased-status-group.md)
@@ -36,7 +36,7 @@ UID
 
 `CRAWLING_GNAW_SWITCH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRAWLING_GNAW_SWITCH`
+[Stack ID](../core-rules/conditions.md): `CRAWLING_GNAW_SWITCH`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 

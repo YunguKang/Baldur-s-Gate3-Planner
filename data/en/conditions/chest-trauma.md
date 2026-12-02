@@ -24,7 +24,7 @@ uids:
 
 **Chest Trauma**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and has one fewer action.
+- Has [Disadvantage](../core-rules/advantage.md) on Constitution [Saving Throws](../core-rules/saving-throws.md) and has one fewer action.
 - Removed by healing.
 
 ## Technical details
@@ -33,13 +33,13 @@ UID
 
 `CHEST_TRAUMA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHEST_TRAUMA`
+[Stack ID](../core-rules/conditions.md): `CHEST_TRAUMA`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -47,4 +47,4 @@ UID
 
 ## Sources of Chest Trauma
 
-- [Heartstopper](https://bg3.wiki/wiki/Heartstopper)
+- [Heartstopper](../features/actions/heartstopper.md)

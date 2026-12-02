@@ -24,10 +24,10 @@ uids:
 
 **Incapacitated**
 
-- Cannot take [Actions](https://bg3.wiki/wiki/Action) or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Lose [Concentration](https://bg3.wiki/wiki/Concentration), if maintaining a Concentration spell.
+- Cannot take [Actions](../core-rules/resources.md) or [Reactions](../core-rules/resources.md).
+- Lose [Concentration](../core-rules/concentration.md), if maintaining a Concentration spell.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -35,13 +35,13 @@ UID
 
 `INCAPACITATED_DND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INCAPACITATED_DND`
+[Stack ID](../core-rules/conditions.md): `INCAPACITATED_DND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
 ## Notes
 
-- The affected entity cannot perform *any* actions, including [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
+- The affected entity cannot perform *any* actions, including [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 - Incapacitated entities cannot move.
 
 ## Sources of Incapacitated

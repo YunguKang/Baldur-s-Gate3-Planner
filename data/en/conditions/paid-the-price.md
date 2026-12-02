@@ -24,7 +24,7 @@ uids:
 
 **Paid the Price**
 
-- You have a +1 bonus to [Intimidation](https://bg3.wiki/wiki/Intimidation) checks, but [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Perception](https://bg3.wiki/wiki/Perception) checks. Additionally, you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) when attacking Hags.
+- You have a +1 bonus to [Intimidation](../core-rules/skills/intimidation.md) checks, but [Disadvantage](../core-rules/advantage.md) on [Perception](../core-rules/skills/perception.md) checks. Additionally, you have [Disadvantage](../core-rules/advantage.md) when attacking Hags.
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 `HAG_HAGEYED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_HAGEYED`
+[Stack ID](../core-rules/conditions.md): `HAG_HAGEYED`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Paid the Price
 
@@ -42,5 +42,5 @@ UID
 
 ## Notes
 
-- This effect irrevocably changes the appearance of the chosen eye. It cannot be removed and its appearance cannot be changed with the [Magic Mirror](https://bg3.wiki/wiki/Magic_Mirror).
-- Mutually exclusive with [Volo's Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye_(passive_feature)) and [Wyll's](https://bg3.wiki/wiki/Wyll) stone eye, the player character may only sacrifice one eye to highly suspicious surgeries.
+- This effect irrevocably changes the appearance of the chosen eye. It cannot be removed and its appearance cannot be changed with the [Magic Mirror](../world/magic-mirror.md).
+- Mutually exclusive with [Volo's Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)) and [Wyll's](../creatures/wyll.md) stone eye, the player character may only sacrifice one eye to highly suspicious surgeries.

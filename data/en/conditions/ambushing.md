@@ -24,7 +24,7 @@ uids:
 
 **Ambushing**
 
-- Affected entity will attack as soon as its enemies are within reach. It can only be spotted with a successful [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Check).
+- Affected entity will attack as soon as its enemies are within reach. It can only be spotted with a successful [Perception](../core-rules/skills/perception.md) [Check](https://bg3.wiki/wiki/Check).
 
 ## Technical details
 
@@ -32,15 +32,15 @@ UID
 
 `AMBUSHING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AMBUSH`
+[Stack ID](../core-rules/conditions.md): `AMBUSH`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-- Affected entity will not react against [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion).
+- Affected entity will not react against [Minor Illusion](../spells/level-0/minor-illusion.md).
 
 ## Creatures with Ambushing
 
@@ -48,4 +48,4 @@ UID
 
 ## Brief preview
 
-Attacks as soon as its enemies are within reach. Can only be spotted with successful [Perception](https://bg3.wiki/wiki/Perception) check.
+Attacks as soon as its enemies are within reach. Can only be spotted with successful [Perception](../core-rules/skills/perception.md) check.

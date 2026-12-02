@@ -27,14 +27,14 @@ uids:
 **Gaseous Form**
 
 - Transformed into a cloud of mist.
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all non-magical damage.
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Resistant](../core-rules/damage.md) to all non-magical damage.
+- Has [Advantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md), [Dexterity](../core-rules/abilities/dexterity.md), and [Strength](../core-rules/abilities/strength.md) [Saving Throws](../core-rules/saving-throws.md).
 - Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.
 - Cannot attack, cast spells, or speak.
 - The target's Strength and Dexterity scores are set to 10 while in this form.
-- Immune to [Bleeding](https://bg3.wiki/wiki/Bleeding).
+- Immune to [Bleeding](bleeding.md).
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -44,38 +44,38 @@ UIDs
 
 `MIST_FORM_VAMPIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GASEOUS_FORM`
+[Stack ID](../core-rules/conditions.md): `GASEOUS_FORM`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Creature: Gaseous Form (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../core-rules/abilities/strength.md) **10** | [DEX](../core-rules/abilities/dexterity.md) **10** | [CON](../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
 - **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
 
 ## Passive: Ethereal
 
 [Ethereal](https://bg3.wiki/wiki/Ethereal)
 
-Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
 
 ## Sources of Gaseous Form
 
 - [Potion of Gaseous Form](https://bg3.wiki/wiki/Potion_of_Gaseous_Form)
 - [Scroll of Gaseous Form](https://bg3.wiki/wiki/Scroll_of_Gaseous_Form)
-- [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form)
-- [Mist Stance](https://bg3.wiki/wiki/Mist_Stance)
-- [Misty Escape (Vampire Ascendant)](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant))
-- [Ride the Winds](https://bg3.wiki/wiki/Ride_the_Winds)
-- [Wind Walk](https://bg3.wiki/wiki/Wind_Walk)
+- [Gaseous Form](../spells/level-3/gaseous-form.md)
+- [Mist Stance](../features/actions/mist-stance.md)
+- [Misty Escape (Vampire Ascendant)](../features/actions/misty-escape-vampire-ascendant.md)
+- [Ride the Winds](../spells/level-3/ride-the-winds.md)
+- [Wind Walk](../spells/level-6/wind-walk.md)
 
 ## Conditions with the same stack ID
 
@@ -90,4 +90,4 @@ GASEOUS_FORM
 | Condition | Effects |
 |---|---|
 | [Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane) | • Affected entity is in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), where it can't be harmed, seen, or affected.<br>• While in the Ethereal Plane, the entity can't move or interact with anything in the world. It can choose to teleport up to 6 m (20 ft).<br>• At the end of each turn, there is a chance it reappears in the Material Plane. When combat ends, so does this effect. |
-| Gaseous Form | • Transformed into a cloud of mist.<br>• [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all non-magical damage.<br>• Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.<br>• Cannot attack, cast spells, or speak.<br>• The target's Strength and Dexterity scores are set to 10 while in this form.<br>• Immune to [Bleeding](https://bg3.wiki/wiki/Bleeding). |
+| Gaseous Form | • Transformed into a cloud of mist.<br>• [Resistant](../core-rules/damage.md) to all non-magical damage.<br>• Has [Advantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md), [Dexterity](../core-rules/abilities/dexterity.md), and [Strength](../core-rules/abilities/strength.md) [Saving Throws](../core-rules/saving-throws.md).<br>• Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.<br>• Cannot attack, cast spells, or speak.<br>• The target's Strength and Dexterity scores are set to 10 while in this form.<br>• Immune to [Bleeding](bleeding.md). |

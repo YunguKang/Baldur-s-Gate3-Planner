@@ -23,8 +23,8 @@ uids:
 
 **Absorbed Intellect**
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) is being reduced by 1.
-- Regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- [Intelligence](../core-rules/abilities/intelligence.md) is being reduced by 1.
+- Regain 1d8 [Hit Points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 ## Condition: Absorbed Intellect (stage 2)
 
-**[Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_2))**
+**[Absorbed Intellect](absorbed-intellect-stage-2.md)**
 
 Duration: 1 turn
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) is being reduced by 2.
-- Regain 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- [Intelligence](../core-rules/abilities/intelligence.md) is being reduced by 2.
+- Regain 2d8 [Hit Points](../core-rules/hit-points.md)
 
 ## Sources of Absorbed Intellect
 
-- [Absorb Intellect](https://bg3.wiki/wiki/Absorb_Intellect)
+- [Absorb Intellect](../features/illithid-powers/absorb-intellect.md)

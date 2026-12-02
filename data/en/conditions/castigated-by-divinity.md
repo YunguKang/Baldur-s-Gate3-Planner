@@ -35,37 +35,37 @@ UID
 
 `LOW_STORMSHORETABERNACLE_GODCURSED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_STORMSHORETABERNACLE_GODCURSED`
+[Stack ID](../core-rules/conditions.md): `LOW_STORMSHORETABERNACLE_GODCURSED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 [Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Castigated By Divinity
 
-- Looting any item from the offering chests[1] in the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) basement
-- Killing [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes)
+- Looting any item from the offering chests[1] in the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) basement
+- Killing [Vicar Humbletoes](../creatures/humbletoes.md)
 
 ## Notes
 
-- This condition replaces [Anointed in Splendour](https://bg3.wiki/wiki/Anointed_in_Splendour) if the character has received it, though it can always be reapplied later.
+- This condition replaces [Anointed in Splendour](anointed-in-splendour.md) if the character has received it, though it can always be reapplied later.
 - Only transferring an item directly from a chest to the inventory of an active party member inflicts this condition.[2]
-- The *"terrible envoy of the offended deity"* is a [Deva](https://bg3.wiki/wiki/Deva), [Djinni](https://bg3.wiki/wiki/Djinni), or [Cambion](https://bg3.wiki/wiki/Cambion_(creature)) depending on the afflicted character:
+- The *"terrible envoy of the offended deity"* is a [Deva](../creatures/deva.md), [Djinni](../creatures/djinni.md), or [Cambion](https://bg3.wiki/wiki/Cambion_(creature)) depending on the afflicted character:
   - For non-[Clerics](../classes/cleric.md), the enemy is a Deva.[3]
   - For clerics, the type of enemy is dependent on the [deity](../lore/deities.md) they worship:
     - Good Deities[4] – **Devas**
     - Neutral Deities[5] –**Djinn**
     - Evil Deities[6] –**Cambions**
-- If the afflicted character dies or is cured via [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) or [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), one enemy is spawned; if they are healed, [short rest](https://bg3.wiki/wiki/Short_rest), [long rest](https://bg3.wiki/wiki/Long_rest), or die, two enemies are spawned.[*verify*]
+- If the afflicted character dies or is cured via [Remove Curse](../spells/level-3/remove-curse.md) or [Greater Restoration](../spells/level-5/greater-restoration.md), one enemy is spawned; if they are healed, [short rest](../core-rules/resting.md), [long rest](../core-rules/resting.md), or die, two enemies are spawned.[*verify*]
 - Nearby characters may become hostile to the summoned enemies, making them temporary allies of the party.[7] XP is still gained for any of the summons killed, and the party receives no penalty for NPC allies killed in this manner.
 
 ## Footnotes and references
 
 1. ↑ The curse is tied to the chest, not the items. Any item can be moved from the party's inventory to a chest and back to trigger it.
 2. ↑ Items can safely be sent to the inventory of a companion not in the active party or picked up off the ground after dragging them there or destroying the chest.
-3. ↑ Prior to patching, spawning a Deva with this curse used to be a common way to acquire the powerful [Deva Mace](https://bg3.wiki/wiki/Deva_Mace) they carry.
+3. ↑ Prior to patching, spawning a Deva with this curse used to be a common way to acquire the powerful [Deva Mace](../equipment/weapons/deva-mace.md) they carry.
 4. ↑ Bahamut, Corellon Larethian, Eilistraee, Garl Glittergold, Ilmater, Lathander, Mielikki, Moradin, Mystra, Selûne, Shar (if [Nightsong](../creatures/aylin.md) is freed, and the only non-good deity in this list), Tymora, Tyr, and Yondalla
 5. ↑ Tempus, Helm, Kelemvor, and Oghma
 6. ↑ Gruumsh, Laduguer, Lolth, Shar (if Nightsong is killed), Tiamat, Talos, and Vlaakith

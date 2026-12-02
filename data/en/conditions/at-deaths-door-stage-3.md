@@ -26,9 +26,9 @@ uids:
 
 **At Death's Door**
 
-- Advanced Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 6. The more the creature rests, the worse it feels.
+- Advanced Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 6. The more the creature rests, the worse it feels.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -36,11 +36,11 @@ UID
 
 `DEN_APPRENTICE_THORN_3`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEN_APPRENTICE_THORN`
+[Stack ID](../core-rules/conditions.md): `DEN_APPRENTICE_THORN`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Conditions with the same stack ID
 
@@ -54,6 +54,6 @@ DEN_APPRENTICE_THORN
 
 | Condition | Effects |
 |---|---|
-| [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_1)) | • Emergent Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 2. The more the creature rests, the worse it feels. |
-| [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_2)) | • Moderate Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 4. The more the creature rests, the worse it feels. |
-| At Death's Door | • Advanced Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 6. The more the creature rests, the worse it feels. |
+| [At Death's Door](at-deaths-door-stage-1.md) | • Emergent Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 2. The more the creature rests, the worse it feels. |
+| [At Death's Door](at-deaths-door-stage-2.md) | • Moderate Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 4. The more the creature rests, the worse it feels. |
+| At Death's Door | • Advanced Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 6. The more the creature rests, the worse it feels. |

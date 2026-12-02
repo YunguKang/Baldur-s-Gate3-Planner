@@ -56,13 +56,13 @@ UIDs
 
 `WYR_POTENTDRINK_SUNBLIND_BLINDED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLINDED`
+[Stack ID](../core-rules/conditions.md): `BLINDED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Blind](https://bg3.wiki/wiki/Status_properties/Blind), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -71,7 +71,7 @@ UIDs
 
 ## Sources of Blinded
 
-- [Darkness](https://bg3.wiki/wiki/Darkness_(cloud))
+- [Darkness](../core-rules/surfaces/darkness-cloud.md)
 - [Fog](https://bg3.wiki/wiki/Fog)
 - [Void](https://bg3.wiki/wiki/Void)
 - [Hoots' Hooch: Photosensitivity](https://bg3.wiki/wiki/Hoots'_Hooch:_Photosensitivity)
@@ -79,24 +79,24 @@ UIDs
 - [Lathander's Light](https://bg3.wiki/wiki/Lathander's_Light_(condition))
 - [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Blinding_Curse_(condition))
 - [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Restraining_Curse)
-- [Flashblinder](https://bg3.wiki/wiki/Flashblinder)
+- [Flashblinder](../items/consumables/flashblinder.md)
 - [Scroll of Colour Spray](https://bg3.wiki/wiki/Scroll_of_Colour_Spray)
-- [Absolute Night](https://bg3.wiki/wiki/Absolute_Night)
-- [Aspect of the Beast: Chimpanzee](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Chimpanzee)
+- [Absolute Night](../features/passive/absolute-night.md)
+- [Aspect of the Beast: Chimpanzee](../features/passive/aspect-of-the-beast-chimpanzee.md)
 - [Dazzling Blows](https://bg3.wiki/wiki/Dazzling_Blows)
-- [Shadow-Blinding](https://bg3.wiki/wiki/Shadow-Blinding)
-- [Dirty Trick: Sand Toss](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)
+- [Shadow-Blinding](../features/passive/shadow-blinding.md)
+- [Dirty Trick: Sand Toss](../features/actions/dirty-trick-sand-toss.md)
 - [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm)
 - [Flurry of Moths: Mighty Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Blinding_Swarm)
 - [Rend Vision (Dire Raven)](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven))
 - [Rend Vision (Murderous Crow)](https://bg3.wiki/wiki/Rend_Vision_(Murderous_Crow))
 - [Rend Vision (Raven Familiar)](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar))
 - [Wild Magic: Bolt of Light (Activate)](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light_(Activate))
-- [Arcane Shot: Shadow Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Shadow_Arrow)
+- [Arcane Shot: Shadow Arrow](../features/actions/arcane-shot-shadow-arrow.md)
 - [Blinding Ambush (melee)](../features/actions/blinding-ambush-melee.md)
 - [Blinding Ambush (ranged)](https://bg3.wiki/wiki/Blinding_Ambush_(ranged))
-- [Blinding Shot](https://bg3.wiki/wiki/Blinding_Shot)
-- [Dawnburst Strike](https://bg3.wiki/wiki/Dawnburst_Strike)
+- [Blinding Shot](../features/actions/blinding-shot.md)
+- [Dawnburst Strike](../features/actions/dawnburst-strike.md)
 
 ## Creatures with Blinded
 
@@ -114,6 +114,6 @@ BLINDED
 
 | Condition | Effects |
 |---|---|
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) | • The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). If successful, the condition is removed. |
+| [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) | • The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). If successful, the condition is removed. |
 | [Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam)) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |
 | Blinded | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |

@@ -23,7 +23,7 @@ uids:
 
 **Mystra's Blessing**
 
-- Gale is [Immune](https://bg3.wiki/wiki/Immune) to Fire, Acid, Cold, Force, and Thunder damage unless the damage dealt exceeds 10 points.
+- Gale is [Immune](../core-rules/resistances.md) to Fire, Acid, Cold, Force, and Thunder damage unless the damage dealt exceeds 10 points.
 
 ## Technical details
 
@@ -35,9 +35,9 @@ UID
 
 ## Sources of Mystra's Blessing
 
-- Origin [Gale](https://bg3.wiki/wiki/Gale) can choose to cleanse the Shadow Weave after defeating [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm), [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm) or [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- Origin [Gale](https://bg3.wiki/wiki/Gale) can choose to cleanse the Shadow Weave after defeating [Malus Thorm](../creatures/malus-thorm.md), [Gerringothe Thorm](../creatures/gerringothe-thorm.md) or [Thisobald Thorm](../creatures/thisobald-thorm.md)
 
 ## Notes
 
 - This condition can only be acquired once, and lasts until long rest.
-- Incompatible with the passive [Consumed Shadow Weave](https://bg3.wiki/wiki/Consumed_Shadow_Weave) and crafting the [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) during [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar%27s_Experiment) – see `ORI_GALE_MYSTRABLESSING_2` in `Script.GustavDev.Act2_ORI_Gale`
+- Incompatible with the passive [Consumed Shadow Weave](../features/passive/consumed-shadow-weave.md) and crafting the [Shadow Lantern](../equipment/weapons/shadow-lantern.md) during [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar's_Experiment) – see `ORI_GALE_MYSTRABLESSING_2` in `Script.GustavDev.Act2_ORI_Gale`

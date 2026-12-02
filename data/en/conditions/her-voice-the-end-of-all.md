@@ -27,7 +27,7 @@ uids:
 
 **Her Voice: the End of All**
 
-- Affected entity's brain is being tortured at the whim of the Absolute. It receives a -4 penalty to Intelligence, Wisdom, and Charisma [Abilities](https://bg3.wiki/wiki/Ability_Scores) and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage at the end of its turn.
+- Affected entity's brain is being tortured at the whim of the Absolute. It receives a -4 penalty to Intelligence, Wisdom, and Charisma [Abilities](../core-rules/abilities.md) and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage at the end of its turn.
 
 ## Technical details
 
@@ -35,17 +35,17 @@ UID
 
 `INT_ABSOLUTEPAIN_03`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INT_ABSOLUTEPAIN_01`
+[Stack ID](../core-rules/conditions.md): `INT_ABSOLUTEPAIN_01`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Notes
 
-- Acquired automatically by the party members at the [Wyrm's Lookout campsite](https://bg3.wiki/wiki/Campsite) on the last turn after Orpheus's honour guard attacks.
+- Acquired automatically by the party members at the [Wyrm's Lookout campsite](../locations/campsite.md) on the last turn after Orpheus's honour guard attacks.
 
 ## Conditions with the same stack ID
 
@@ -59,6 +59,6 @@ INT_ABSOLUTEPAIN_01
 
 | Condition | Effects |
 |---|---|
-| [Her Voice: Commanding](https://bg3.wiki/wiki/Her_Voice:_Commanding) | • Affected entity's brain is being tortured at the whim of the Absolute. It receives a -1 penalty to Intelligence, Wisdom, and Charisma [Abilities](https://bg3.wiki/wiki/Ability_Scores) and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage at the end of its turn. |
-| Her Voice: the End of All | • Affected entity's brain is being tortured at the whim of the Absolute. It receives a -4 penalty to Intelligence, Wisdom, and Charisma [Abilities](https://bg3.wiki/wiki/Ability_Scores) and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage at the end of its turn. |
-| [Her Voice: Transforming](https://bg3.wiki/wiki/Her_Voice:_Transforming) | • Affected entity's brain is being tortured at the whim of the Absolute. It receives a -2 penalty to Intelligence, Wisdom, and Charisma [Abilities](https://bg3.wiki/wiki/Ability_Scores) and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage at the end of its turn. |
+| [Her Voice: Commanding](her-voice-commanding.md) | • Affected entity's brain is being tortured at the whim of the Absolute. It receives a -1 penalty to Intelligence, Wisdom, and Charisma [Abilities](../core-rules/abilities.md) and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage at the end of its turn. |
+| Her Voice: the End of All | • Affected entity's brain is being tortured at the whim of the Absolute. It receives a -4 penalty to Intelligence, Wisdom, and Charisma [Abilities](../core-rules/abilities.md) and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage at the end of its turn. |
+| [Her Voice: Transforming](her-voice-transforming.md) | • Affected entity's brain is being tortured at the whim of the Absolute. It receives a -2 penalty to Intelligence, Wisdom, and Charisma [Abilities](../core-rules/abilities.md) and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage at the end of its turn. |

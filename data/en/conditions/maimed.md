@@ -25,8 +25,8 @@ uids:
 
 **Maimed**
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced to 0.
-- The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature's [Movement Speed](../core-rules/resources.md) is reduced to 0.
+- The affected creature has [Disadvantage](../core-rules/advantage.md) on Dexterity [Saving Throws](../core-rules/saving-throws.md).
 - The condition is removed by healing.
 
 ## Technical details
@@ -35,26 +35,26 @@ UID
 
 `CRIPPLED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRIPPLED`
+[Stack ID](../core-rules/conditions.md): `CRIPPLED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
 - This condition is known as `CRIPPLED` in the game files, but the display name is Maimed. It may have been renamed during development, as its localization string indicates "Maimed" is version 2 of that string.
-- [Ring of Free Action](https://bg3.wiki/wiki/Ring_of_Free_Action) grants immunity to maimed.
+- [Ring of Free Action](../equipment/rings/ring-of-free-action.md) grants immunity to maimed.
 
 ## Bugs
 
-- This condition lacks a proper [Status Group](https://bg3.wiki/wiki/Status_groups), such as [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), and thus can be applied to a creature that has [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)).
+- This condition lacks a proper [Status Group](https://bg3.wiki/wiki/Status_groups), such as [SG_Restrained](technical/restrained-status-group.md), and thus can be applied to a creature that has [Freedom of Movement](freedom-of-movement-condition.md).
 
 ## Sources of Maimed
 
-- [Aspect of the Beast: Wolverine](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Wolverine)
-- [Maiming Strike](https://bg3.wiki/wiki/Maiming_Strike)
+- [Aspect of the Beast: Wolverine](../features/passive/aspect-of-the-beast-wolverine.md)
+- [Maiming Strike](../features/actions/maiming-strike.md)
 - [Main Hand Attack (Steel Watcher)](https://bg3.wiki/wiki/Main_Hand_Attack_(Steel_Watcher))
 - [Multiattack (Steel Watcher Titan)](https://bg3.wiki/wiki/Multiattack_(Steel_Watcher_Titan))

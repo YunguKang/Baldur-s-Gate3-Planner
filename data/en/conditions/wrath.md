@@ -30,13 +30,13 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_VIOLENCE`
+[Stack ID](../core-rules/conditions.md): `MAG_VIOLENCE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration)
+[More properties](../core-rules/conditions.md): [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md)
 
 ## Notes
 
@@ -44,6 +44,6 @@ uids:
 
 ## Sources of Wrath
 
-- [Adrenaline Rush](https://bg3.wiki/wiki/Adrenaline_Rush)
-- [Grievous Retribution](https://bg3.wiki/wiki/Grievous_Retribution)
-- [Last Stand](https://bg3.wiki/wiki/Last_Stand)
+- [Adrenaline Rush](../features/passive/adrenaline-rush.md)
+- [Grievous Retribution](../features/passive/grievous-retribution.md)
+- [Last Stand](../features/passive/last-stand.md)

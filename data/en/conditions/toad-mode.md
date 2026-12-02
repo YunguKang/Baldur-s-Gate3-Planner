@@ -27,25 +27,25 @@ uids:
 
 - If you do not want to think, Dolly Thrice will make you shrink.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
 
 ## Creature: Conjured Frog
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **13** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../core-rules/abilities/strength.md) **2** (-4) | [DEX](../core-rules/abilities/dexterity.md) **13** (+1) | [CON](../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 1 |
 | Armour Class | Armour Class | 12 |
 | Size | Size | Tiny |
 
-- **[Bufotoxin](https://bg3.wiki/wiki/Bufotoxin) (Action)**: Touch a creature and possibly impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Bufotoxin](https://bg3.wiki/wiki/Bufotoxin) (Action)**: Touch a creature and possibly impose [Disadvantage](../core-rules/advantage.md) on its Dexterity [Saving Throws](../core-rules/saving-throws.md).
 
-- **[Jump](https://bg3.wiki/wiki/Jump_(Frog)) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+- **[Jump](https://bg3.wiki/wiki/Jump_(Frog)) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 ## Sources of Toad Mode
 
@@ -67,10 +67,10 @@ POLYMORPH
 | [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur_(condition)) | • Transformed into a Minotaur in all the ways that matter. |
 | [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
 | [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
-| [Big Pig](https://bg3.wiki/wiki/Big_Pig) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
-| [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle) | • Want to converse like a cow? Dolly Thrice will show you how. |
+| [Big Pig](big-pig.md) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
+| [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
 | [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
+| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
 | [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
 | Toad Mode | • If you do not want to think, Dolly Thrice will make you shrink. |

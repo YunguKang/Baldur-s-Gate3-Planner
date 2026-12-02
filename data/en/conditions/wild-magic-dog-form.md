@@ -28,17 +28,17 @@ uids:
 
 - Flickering, unreliable magic has polymorphed you into a dog.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WILDMAGIC_CAT`
+[Stack ID](../core-rules/conditions.md): `WILDMAGIC_CAT`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
 
 ## Creature: Dog
 
-| [STR](https://bg3.wiki/wiki/Strength) **13** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) |
+| [STR](../core-rules/abilities/strength.md) **13** (+1) | [DEX](../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../core-rules/abilities/constitution.md) **12** (+1) |
 |---|---|---|
 | Hit Points | Hit Points | 5 |
 | Armour Class | Armour Class | 14 |
@@ -57,5 +57,5 @@ WILDMAGIC_CAT
 
 | Condition | Effects |
 |---|---|
-| [Wild Magic: Cat Form](https://bg3.wiki/wiki/Wild_Magic:_Cat_Form) | • Flickering, unreliable magic has polymorphed you into a cat. |
+| [Wild Magic: Cat Form](wild-magic-cat-form.md) | • Flickering, unreliable magic has polymorphed you into a cat. |
 | Wild Magic: Dog Form | • Flickering, unreliable magic has polymorphed you into a dog. |

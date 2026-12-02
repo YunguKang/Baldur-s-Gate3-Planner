@@ -24,8 +24,8 @@ uids:
 
 **Patient Defence**
 
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against the affected entity have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- The entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Disadvantage](../core-rules/advantage.md).
+- The entity has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `PATIENT_DEFENCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DODGE`
+[Stack ID](../core-rules/conditions.md): `DODGE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Sources of Patient Defence
 
-- [Patient Defence](https://bg3.wiki/wiki/Patient_Defence)
+- [Patient Defence](../features/actions/patient-defence.md)

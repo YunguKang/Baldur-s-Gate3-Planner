@@ -24,16 +24,16 @@ uids:
 
 **Thoroughly Stuffed**
 
-- Immune to [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), and [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- All [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are made with [Advantage](https://bg3.wiki/wiki/Advantage)
-- Maximum [Hit Points](https://bg3.wiki/wiki/Hit_Points) are increased by 12
+- Immune to [Diseased](technical/diseased-status-group.md), [Poisoned](technical/poisoned-status-group.md), and [Frightened](technical/frightened-status-group.md)
+- All [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](../core-rules/saving-throws.md) are made with [Advantage](../core-rules/advantage.md)
+- Maximum [Hit Points](../core-rules/hit-points.md) are increased by 12
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HEROES_FEAST`
+[Stack ID](../core-rules/conditions.md): `HEROES_FEAST`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Sources of Thoroughly Stuffed
 
-- [Heroes' Feast](https://bg3.wiki/wiki/Heroes%27_Feast)
+- [Heroes' Feast](../spells/level-6/heroes-feast.md)

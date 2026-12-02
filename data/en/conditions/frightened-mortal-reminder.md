@@ -37,21 +37,21 @@ UID
 
 `CLARIFIED_MORTALITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FRIGHTENED`
+[Stack ID](../core-rules/conditions.md): `FRIGHTENED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
-- This condition is different from the regular [Frightened](frightened.md) condition because it lacks the [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource) property, and therefore loses duration on the Frightened creature's turn, rather than the source of the effect's turn.
+- This condition is different from the regular [Frightened](frightened.md) condition because it lacks the [TickingWithSource](technical/status-properties-tickingwithsource.md) property, and therefore loses duration on the Frightened creature's turn, rather than the source of the effect's turn.
 
 ## Sources of Frightened
 
-- [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder)
+- [Mortal Reminder](../features/passive/mortal-reminder.md)
 
 ## Conditions with the same stack ID
 

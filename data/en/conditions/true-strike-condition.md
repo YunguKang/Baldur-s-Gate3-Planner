@@ -24,19 +24,19 @@ uids:
 
 **True Strike**
 
-- The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- The spellcaster has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against this creature.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRUE_STRIKE`
+[Stack ID](../core-rules/conditions.md): `TRUE_STRIKE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of True Strike
 
-- [The Watcher's Guide](https://bg3.wiki/wiki/The_Watcher%27s_Guide)
-- [Death's Promise](https://bg3.wiki/wiki/Death%27s_Promise)
-- [True Strike Riposte](https://bg3.wiki/wiki/True_Strike_Riposte)
-- [True Strike](https://bg3.wiki/wiki/True_Strike)
+- [The Watcher's Guide](../equipment/weapons/the-watchers-guide.md)
+- [Death's Promise](../features/passive/deaths-promise.md)
+- [True Strike Riposte](../features/passive/true-strike-riposte.md)
+- [True Strike](../spells/level-0/true-strike.md)

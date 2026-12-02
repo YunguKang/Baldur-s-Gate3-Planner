@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/DisableImmunityOverhead
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **DisableImmunityOverhead** is a [status property](https://bg3.wiki/wiki/Status_property).
 
@@ -21,5 +21,5 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Banished](https://bg3.wiki/wiki/Banished) | • Banished from this plane of existence.<br>• Can't be targeted.<br>• Can't move or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction) |
-| [Ethereal Escape](https://bg3.wiki/wiki/Ethereal_Escape_(condition)) | • As a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to receiving damage, the incubus has travelled to the Ethereal Plane and can't be damaged or targeted until it returns at the start of its next turn. |
+| [Banished](../banished.md) | • Banished from this plane of existence.<br>• Can't be targeted.<br>• Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md) |
+| [Ethereal Escape](https://bg3.wiki/wiki/Ethereal_Escape_(condition)) | • As a [Reaction](../../core-rules/resources.md) to receiving damage, the incubus has travelled to the Ethereal Plane and can't be damaged or targeted until it returns at the start of its next turn. |

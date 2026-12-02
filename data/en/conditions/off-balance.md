@@ -22,12 +22,12 @@ uids:
 
 # Off Balance
 
-> *This page is for the condition applied by spells and the [Flourish](https://bg3.wiki/wiki/Flourish) and [Rush Attack](https://bg3.wiki/wiki/Rush_Attack) weapon actions. For Off Balance applied by [Gargantuan Cleave](https://bg3.wiki/wiki/Gargantuan_Cleave), see [Off Balance (Gargantuan Cleave)](https://bg3.wiki/wiki/Off_Balance_(Gargantuan_Cleave))*.
+> *This page is for the condition applied by spells and the [Flourish](../features/actions/flourish.md) and [Rush Attack](../features/actions/rush-attack.md) weapon actions. For Off Balance applied by [Gargantuan Cleave](../features/actions/gargantuan-cleave.md), see [Off Balance (Gargantuan Cleave)](off-balance-gargantuan-cleave.md)*.
 
 **Off Balance**
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Removed by taking damage or when [Helped](https://bg3.wiki/wiki/Help).
+- The affected entity has [Disadvantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Ability Checks](../core-rules/abilities.md), and [Attack Rolls](../core-rules/attacks.md) against the entity have [Advantage](../core-rules/advantage.md).
+- Removed by taking damage or when [Helped](../features/actions/help.md).
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `OFF_BALANCED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OFF_BALANCED`
+[Stack ID](../core-rules/conditions.md): `OFF_BALANCED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Off Balance
 
 - [Scroll of Gust of Wind](https://bg3.wiki/wiki/Scroll_of_Gust_of_Wind)
-- [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind)
-- [Rush of the Gale Spirits](https://bg3.wiki/wiki/Rush_of_the_Gale_Spirits)
-- [Flourish](https://bg3.wiki/wiki/Flourish)
-- [Rush Attack](https://bg3.wiki/wiki/Rush_Attack)
-- [Zephyr Break](https://bg3.wiki/wiki/Zephyr_Break)
+- [Gust of Wind](../spells/level-2/gust-of-wind.md)
+- [Rush of the Gale Spirits](../features/actions/rush-of-the-gale-spirits.md)
+- [Flourish](../features/actions/flourish.md)
+- [Rush Attack](../features/actions/rush-attack.md)
+- [Zephyr Break](../features/actions/zephyr-break.md)

@@ -23,11 +23,11 @@ uids:
 
 # Alcohol (condition)
 
-> This article is about the condition applied by consuming alcohol. For the equivalent condition applied though spells and other features, see [Drunk (condition)](https://bg3.wiki/wiki/Drunk_(condition)). For items that interact with it, see [Drunk set](https://bg3.wiki/wiki/Drunk_set).
+> This article is about the condition applied by consuming alcohol. For the equivalent condition applied though spells and other features, see [Drunk (condition)](drunk.md). For items that interact with it, see [Drunk set](https://bg3.wiki/wiki/Drunk_set).
 
 **Alcohol**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) checks.
+- Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks.
 
 ## Technical details
 
@@ -35,25 +35,25 @@ UID
 
 `DRINK_ALCOHOL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRINK`
+[Stack ID](../core-rules/conditions.md): `DRINK`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Notes
 
-- Duration: 2 turns turns of this condition are applied whenever consuming one of the many alcoholic [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).
-- [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple) grants immunity to the negative effects of this condition.
+- Duration: 2 turns turns of this condition are applied whenever consuming one of the many alcoholic [Camp Supplies](../items/consumables/camp-supplies.md).
+- [Cheeky Tipple](../features/passive/cheeky-tipple.md) grants immunity to the negative effects of this condition.
 
 ## Sources of Alcohol
 
 - [Amnian Dessert Wine](https://bg3.wiki/wiki/Amnian_Dessert_Wine)
 - [Arabellan Dry](https://bg3.wiki/wiki/Arabellan_Dry)
-- [Arkhen's Hoard](https://bg3.wiki/wiki/Arkhen%27s_Hoard)
+- [Arkhen's Hoard](https://bg3.wiki/wiki/Arkhen's_Hoard)
 - [Ashaba Dusk](https://bg3.wiki/wiki/Ashaba_Dusk)
 - [Baalor Ale](https://bg3.wiki/wiki/Baalor_Ale)
-- [Baldur's Grape](https://bg3.wiki/wiki/Baldur%27s_Grape)
+- [Baldur's Grape](https://bg3.wiki/wiki/Baldur's_Grape)
 - [Barrel-Aged Callidyrran](https://bg3.wiki/wiki/Barrel-Aged_Callidyrran)
 - [Blackstaff](https://bg3.wiki/wiki/Blackstaff)
 - [Blingdenstone Blush](https://bg3.wiki/wiki/Blingdenstone_Blush)
@@ -109,8 +109,8 @@ DRINK
 
 | Condition | Effects |
 |---|---|
-| Alcohol | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) checks. |
-| [Oily Sup](https://bg3.wiki/wiki/Oily_Sup) | • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
+| Alcohol | • Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks. |
+| [Oily Sup](https://bg3.wiki/wiki/Oily_Sup) | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
 
 ## Achievements
 

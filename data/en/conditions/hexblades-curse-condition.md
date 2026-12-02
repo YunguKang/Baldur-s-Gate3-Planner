@@ -24,7 +24,7 @@ uids:
 
 **Hexblade's Curse**
 
-- Cursed by a Hexblade warlock. The warlock who cursed this entity adds their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to damage rolls against them. The number they need to [roll](https://bg3.wiki/wiki/Attack_roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking this entity is also reduced by 1.
+- Cursed by a Hexblade warlock. The warlock who cursed this entity adds their [proficiency bonus](../core-rules/proficiency.md) to damage rolls against them. The number they need to [roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking this entity is also reduced by 1.
 
 ## Technical details
 
@@ -34,7 +34,7 @@ UID
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
@@ -42,5 +42,5 @@ UID
 
 ## Sources of Hexblade's Curse
 
-- [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon)
-- [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse)
+- [Hexed Weapon](hexed-weapon.md)
+- [Hexblade's Curse](../features/actions/hexblades-curse.md)

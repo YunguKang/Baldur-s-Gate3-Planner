@@ -21,11 +21,11 @@ uids:
 
 # Dark Lady's Erudition
 
-> See also: [Dark Lady's Awareness](https://bg3.wiki/wiki/Dark_Lady%27s_Awareness) and [Dark Lady's Grace](https://bg3.wiki/wiki/Dark_Lady%27s_Grace)
+> See also: [Dark Lady's Awareness](dark-ladys-awareness.md) and [Dark Lady's Grace](dark-ladys-grace.md)
 
 **Dark Lady's Erudition**
 
-- Has earned Shar's approval through an impressive display of wit. Has a +5 bonus to [Intelligence](https://bg3.wiki/wiki/Intelligence) until finishing a [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- Has earned Shar's approval through an impressive display of wit. Has a +5 bonus to [Intelligence](../core-rules/abilities/intelligence.md) until finishing a [Long Rest](../core-rules/resting.md)
 
 ## Technical details
 
@@ -35,9 +35,9 @@ UID
 
 ## Sources of Dark Lady's Erudition
 
-- Pass a DC 14 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the north-eastern statue.
+- Pass a DC 14 [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the north-eastern statue.
 
 ## Notes
 
 - This bonus is only applied to the character who interacts with the statue.
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart) can skip the saving throw with a unique dialogue option unless the party has freed the [Nightsong](https://bg3.wiki/wiki/Aylin), in which case she instead rolls with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Shadowheart](../creatures/shadowheart.md) can skip the saving throw with a unique dialogue option unless the party has freed the [Nightsong](../creatures/aylin.md), in which case she instead rolls with [Disadvantage](../core-rules/advantage.md).

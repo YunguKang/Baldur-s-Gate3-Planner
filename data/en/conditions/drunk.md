@@ -24,7 +24,7 @@ uids:
 
 # Drunk
 
-> This article is about the condition applied though spells and other features. For the equivalent condition applied by consuming alcohol, see [Alcohol (condition)](https://bg3.wiki/wiki/Alcohol_(condition)). For the version used by Way of the Drunken Master, see [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)).
+> This article is about the condition applied though spells and other features. For the equivalent condition applied by consuming alcohol, see [Alcohol (condition)](alcohol-condition.md). For the version used by Way of the Drunken Master, see [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)).
 
 **Drunk**
 
@@ -40,20 +40,20 @@ UIDs
 
 Failing Thisobald's drink check
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRUNK`
+[Stack ID](../core-rules/conditions.md): `DRUNK`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Notes
 
-- [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple) grants immunity to the negative effects of this condition.
+- [Cheeky Tipple](../features/passive/cheeky-tipple.md) grants immunity to the negative effects of this condition.
 
 ## Sources of Drunk
 
 - [Drunken Inhale](https://bg3.wiki/wiki/Drunken_Inhale)
-- [Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike)
+- [Intoxicating Strike](../features/actions/intoxicating-strike.md)
 - [Intoxicating Strike (Bonus Action)](https://bg3.wiki/wiki/Intoxicating_Strike_(Bonus_Action))
 
 ## Creatures with Drunk

@@ -37,7 +37,7 @@ UID
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -48,4 +48,4 @@ UID
 
 - [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))
 - [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion)
-- [Timmask Spores (class action)](https://bg3.wiki/wiki/Timmask_Spores_(class_action))
+- [Timmask Spores (class action)](../features/actions/timmask-spores-class-action.md)

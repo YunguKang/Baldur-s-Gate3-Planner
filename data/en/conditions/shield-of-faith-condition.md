@@ -25,7 +25,7 @@ uids:
 
 **Shield of Faith**
 
-- Receives +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- Receives +2 bonus to [Armour Class](../core-rules/armour-class.md).
 
 ## Technical details
 
@@ -37,18 +37,18 @@ UIDs
 
 Version used by Viconia
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHIELD_OF_FAITH`
+[Stack ID](../core-rules/conditions.md): `SHIELD_OF_FAITH`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Shield of Faith
 
-- [Shar's Aegis](https://bg3.wiki/wiki/Shar%27s_Aegis)
-- [Shield of Faith](https://bg3.wiki/wiki/Shield_of_Faith)
-- [Tyr's Protection](https://bg3.wiki/wiki/Tyr%27s_Protection)
+- [Shar's Aegis](../spells/level-1/shars-aegis.md)
+- [Shield of Faith](../spells/level-1/shield-of-faith.md)
+- [Tyr's Protection](../spells/level-1/tyrs-protection.md)
 
 ## Creatures with Shield of Faith
 
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Viconia DeVir](../creatures/viconia-devir.md)

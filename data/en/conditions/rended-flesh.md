@@ -33,7 +33,7 @@ UID
 
 `MAG_FLESHREND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FLESHREND`
+[Stack ID](../core-rules/conditions.md): `MAG_FLESHREND`
 
 ## Bugs
 
@@ -41,4 +41,4 @@ UID
 
 ## Sources of Rended Flesh
 
-- [Part the Flesh](https://bg3.wiki/wiki/Part_the_Flesh)
+- [Part the Flesh](../features/actions/part-the-flesh.md)

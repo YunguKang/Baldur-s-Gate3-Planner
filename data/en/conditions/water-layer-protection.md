@@ -25,25 +25,25 @@ uids:
 
 **Water Layer Protection**
 
-- Prevented from [Burning](https://bg3.wiki/wiki/Burning).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) +2
-- [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) +2
+- Prevented from [Burning](burning.md).
+- [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
+- [Armour Class](../core-rules/armour-class.md) +2
+- [Saving Throw](../core-rules/saving-throws.md) +2
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WATER_LAYER_PROTECTION`
+[Stack ID](../core-rules/conditions.md): `WATER_LAYER_PROTECTION`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Bugs
 
-- The description incorrectly uses the same description as [Wet](https://bg3.wiki/wiki/Wet), despite the two conditions having different effects.
+- The description incorrectly uses the same description as [Wet](wet.md), despite the two conditions having different effects.
 
 ## Sources of Water Layer Protection
 
-- [Wavemother's Cloak](https://bg3.wiki/wiki/Wavemother%27s_Cloak)
+- [Wavemother's Cloak](../equipment/cloaks/wavemothers-cloak.md)

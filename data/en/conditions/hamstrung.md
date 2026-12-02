@@ -24,7 +24,7 @@ uids:
 
 **Hamstrung**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) reduced by 50%.
+- [Movement Speed](../core-rules/resources.md) reduced by 50%.
 - Removed by healing.
 
 ## Technical details
@@ -33,13 +33,13 @@ UID
 
 `HAMSTRING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAMSTRING`
+[Stack ID](../core-rules/conditions.md): `HAMSTRING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Hamstrung
 
 - [Rush (Hellsboar)](https://bg3.wiki/wiki/Rush_(Hellsboar))
-- [Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot)
+- [Hamstring Shot](../features/actions/hamstring-shot.md)

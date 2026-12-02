@@ -23,8 +23,8 @@ uids:
 
 **Lethargic**
 
-- Consumed by exhaustion in the aftermath of [Haste](https://bg3.wiki/wiki/Haste).
-- Can't [move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Consumed by exhaustion in the aftermath of [Haste](../spells/level-3/haste.md).
+- Can't [move](../core-rules/resources.md) or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -34,16 +34,16 @@ UID
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
-- Becoming Lethargic does not break [Concentration](https://bg3.wiki/wiki/Concentration).
+- Becoming Lethargic does not break [Concentration](../core-rules/concentration.md).
 
 ## Sources of Lethargic
 
-- [Hastened](https://bg3.wiki/wiki/Hastened_(condition))
+- [Hastened](hastened-condition.md)
 - [The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters)
-- [Haste](https://bg3.wiki/wiki/Haste)
+- [Haste](../spells/level-3/haste.md)

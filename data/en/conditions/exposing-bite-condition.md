@@ -33,16 +33,16 @@ UID
 
 `EXPOSING_BITE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EXPOSING_BITE`
+[Stack ID](../core-rules/conditions.md): `EXPOSING_BITE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Bugs
 
-- This condition is removed after any attack roll against the affected creature within 3 m (10 ft), but the critical hit only applies if it is made within 2 m (7 ft). This means the effect will be wasted when attacking an affected creature with an [extra reach](https://bg3.wiki/wiki/Extra_reach) weapon from maximum range.
+- This condition is removed after any attack roll against the affected creature within 3 m (10 ft), but the critical hit only applies if it is made within 2 m (7 ft). This means the effect will be wasted when attacking an affected creature with an [extra reach](../equipment/weapon-properties/extra-reach.md) weapon from maximum range.
 
 ## Sources of Exposing Bite
 
-- [Exposing Bite](https://bg3.wiki/wiki/Exposing_Bite)
+- [Exposing Bite](../features/actions/exposing-bite.md)

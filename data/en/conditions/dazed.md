@@ -26,7 +26,7 @@ uids:
 
 **Dazed**
 
-- Has [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](../core-rules/resources.md), and loses the [Dexterity](../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../core-rules/armour-class.md).
+- Has [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](../core-rules/saving-throws.md), can't take [Reactions](../core-rules/resources.md), and loses the [Dexterity](../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../core-rules/armour-class.md).
 - Removed if an ally [Helps](../features/actions/help.md) this creature.
 
 ## Technical details
@@ -35,13 +35,13 @@ UID
 
 `DAZED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DAZED`
+[Stack ID](../core-rules/conditions.md): `DAZED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -49,12 +49,12 @@ UID
 
 ## Sources of Dazed
 
-- [Ring of Spiteful Thunder](https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder)
-- [Thunderskin Cloak](https://bg3.wiki/wiki/Thunderskin_Cloak)
-- [Dazing Echo](https://bg3.wiki/wiki/Dazing_Echo)
-- [Dazing Smite](https://bg3.wiki/wiki/Dazing_Smite)
+- [Ring of Spiteful Thunder](../equipment/rings/ring-of-spiteful-thunder.md)
+- [Thunderskin Cloak](../equipment/cloaks/thunderskin-cloak.md)
+- [Dazing Echo](../features/passive/dazing-echo.md)
+- [Dazing Smite](../features/passive/dazing-smite.md)
 - [Inquisitor's Might](https://bg3.wiki/wiki/Inquisitor's_Might_(passive_feature))
-- [Spiteful Thunder](https://bg3.wiki/wiki/Spiteful_Thunder)
+- [Spiteful Thunder](../features/passive/spiteful-thunder.md)
 - [Concussive Smash (Spiritual Weapon)](https://bg3.wiki/wiki/Concussive_Smash_(Spiritual_Weapon))
 - [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip)
 - [Let the Slaughter Begin](https://bg3.wiki/wiki/Let_the_Slaughter_Begin)
@@ -62,6 +62,6 @@ UID
 - [Rolan's Magic Missile](https://bg3.wiki/wiki/Rolan's_Magic_Missile)
 - [Spiritual Weapon: Maul](https://bg3.wiki/wiki/Spiritual_Weapon:_Maul)
 - [Throat Punch](https://bg3.wiki/wiki/Throat_Punch)
-- [Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash)
-- [Headcrack](https://bg3.wiki/wiki/Headcrack)
-- [Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike)
+- [Concussive Smash](../features/actions/concussive-smash.md)
+- [Headcrack](../features/actions/headcrack.md)
+- [Pommel Strike](../features/actions/pommel-strike.md)

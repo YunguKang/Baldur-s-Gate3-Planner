@@ -24,13 +24,13 @@ uids:
 
 # Poisoned
 
-> This article is about the main condition. For the status group, see [Poisoned (status group)](https://bg3.wiki/wiki/Poisoned_(status_group)). For other uses, see [Poisoned (disambiguation)](https://bg3.wiki/wiki/Poisoned_(disambiguation)).
+> This article is about the main condition. For the status group, see [Poisoned (status group)](technical/poisoned-status-group.md). For other uses, see [Poisoned (disambiguation)](https://bg3.wiki/wiki/Poisoned_(disambiguation)).
 
 **Poisoned**
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -42,28 +42,28 @@ UIDs
 
 Failing Thisobald's drink check
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISONED`
+[Stack ID](../core-rules/conditions.md): `POISONED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
 - A [Cup of Oil](https://bg3.wiki/wiki/Cup_of_Oil) can be drunk to inflict the almost identical condition of [Oily Sup](https://bg3.wiki/wiki/Oily_Sup).
-- All rotten consumables will inflict this condition when consumed, making them a reliable source of triggering [Aspect of the Beast: Honey Badger's](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Honey_Badger) passive ability.
+- All rotten consumables will inflict this condition when consumed, making them a reliable source of triggering [Aspect of the Beast: Honey Badger's](../features/passive/aspect-of-the-beast-honey-badger.md) passive ability.
 
 ## Sources of Poisoned
 
-- [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud)
-- [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Blinding_Curse_(condition))
-- [Mystic Carrion's Poisoned Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Poisoned_Curse)
-- [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Restraining_Curse)
-- [Vessel for Kereska's Poison](https://bg3.wiki/wiki/Vessel_for_Kereska%27s_Poison)
-- [Handmaiden's Mace](https://bg3.wiki/wiki/Handmaiden%27s_Mace)
-- [Hellbeard Halberd](https://bg3.wiki/wiki/Hellbeard_Halberd)
-- [Infernal Mace](https://bg3.wiki/wiki/Infernal_Mace)
-- [Infernal Spear](https://bg3.wiki/wiki/Infernal_Spear)
+- [Poison Cloud](../core-rules/surfaces/poison-cloud.md)
+- [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Blinding_Curse_(condition))
+- [Mystic Carrion's Poisoned Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Poisoned_Curse)
+- [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Restraining_Curse)
+- [Vessel for Kereska's Poison](https://bg3.wiki/wiki/Vessel_for_Kereska's_Poison)
+- [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md)
+- [Hellbeard Halberd](../equipment/weapons/hellbeard-halberd.md)
+- [Infernal Mace](../equipment/weapons/infernal-mace.md)
+- [Infernal Spear](../equipment/weapons/infernal-spear.md)
 - [Rotten Banana](https://bg3.wiki/wiki/Rotten_Banana)
 - [Rotten Beregost Blue Wedge](https://bg3.wiki/wiki/Rotten_Beregost_Blue_Wedge)
 - [Rotten Beregost Blue Wheel](https://bg3.wiki/wiki/Rotten_Beregost_Blue_Wheel)
@@ -77,13 +77,13 @@ Failing Thisobald's drink check
 - [Scroll of Ray of Sickness](https://bg3.wiki/wiki/Scroll_of_Ray_of_Sickness)
 - [Suspicious Poison](https://bg3.wiki/wiki/Suspicious_Poison)
 - [Envenom](https://bg3.wiki/wiki/Envenom)
-- [Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon)
-- [Nature's Vengeance](https://bg3.wiki/wiki/Nature%27s_Vengeance)
-- [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel%27s_Ray_of_Sickness)
+- [Infernal Weapon](../features/passive/infernal-weapon.md)
+- [Nature's Vengeance](../features/passive/natures-vengeance.md)
+- [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel's_Ray_of_Sickness)
 - [Infernal Dagger](https://bg3.wiki/wiki/Infernal_Dagger)
 - [Multiattack (Ettercap)](https://bg3.wiki/wiki/Multiattack_(Ettercap))
-- [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness)
-- [This Won't Hurt A Bit](https://bg3.wiki/wiki/This_Won%27t_Hurt_A_Bit)
+- [Ray of Sickness](../spells/level-1/ray-of-sickness.md)
+- [This Won't Hurt A Bit](https://bg3.wiki/wiki/This_Won't_Hurt_A_Bit)
 - [Venomous Bite (Phase Spider Matriarch)](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider_Matriarch))
 - [Venomous Bite (Phase Spider)](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider))
 - [Venomous Bite (Spider Wild Shape)](https://bg3.wiki/wiki/Venomous_Bite_(Spider_Wild_Shape))
@@ -94,7 +94,7 @@ Failing Thisobald's drink check
 - [Venomous Guilt](https://bg3.wiki/wiki/Venomous_Guilt)
 - [Venomous Overflow](https://bg3.wiki/wiki/Venomous_Overflow)
 - [Venomous Regurgitation](https://bg3.wiki/wiki/Venomous_Regurgitation)
-- [Inject Nostrum](https://bg3.wiki/wiki/Inject_Nostrum)
+- [Inject Nostrum](../features/actions/inject-nostrum.md)
 
 ## Conditions with the same stack ID
 
@@ -108,8 +108,8 @@ POISONED
 
 | Condition | Effects |
 |---|---|
-| [Assassin's Blood](https://bg3.wiki/wiki/Assassin%27s_Blood_(condition)) | • Creature must succeed a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d12 [Poison](https://bg3.wiki/wiki/Poison) and get Poisoned until the next Long Rest.<br>• On a successful save, it still takes half damage. |
-| [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)) | • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) each turn. It must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take an additional 2d4 [Poison](https://bg3.wiki/wiki/Poison), taking half damage in a success. |
-| Poisoned | • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
-| [Poisonous Fumes](https://bg3.wiki/wiki/Poisonous_Fumes) | • Takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage per turn.<br>• Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
+| [Assassin's Blood](https://bg3.wiki/wiki/Assassin's_Blood_(condition)) | • Creature must succeed a Constitution [Saving Throw](../core-rules/saving-throws.md) or take 1d12 [Poison](../core-rules/damage-types/poison.md) and get Poisoned until the next Long Rest.<br>• On a successful save, it still takes half damage. |
+| [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)) | • Affected entity takes 1d4 [Poison](../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../core-rules/damage-types/poison.md), taking half damage in a success. |
+| Poisoned | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
+| [Poisonous Fumes](https://bg3.wiki/wiki/Poisonous_Fumes) | • Takes 1d4 [Poison](../core-rules/damage-types/poison.md) damage per turn.<br>• Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
 | [Sickly](https://bg3.wiki/wiki/Sickly) | • Feeling extremely off - suspiciously so. |

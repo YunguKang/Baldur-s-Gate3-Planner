@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/IsChanneled
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **IsChanneled** is a [status property](https://bg3.wiki/wiki/Status_property).
 

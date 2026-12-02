@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/NonExtendable
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **NonExtendable** is a [status property](https://bg3.wiki/wiki/Status_property).
 
@@ -21,8 +21,8 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Dash](https://bg3.wiki/wiki/Dash_(condition)) | • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled. |
-| [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition)) | • [Dash](https://bg3.wiki/wiki/Dash) available as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action). |
+| [Dash](https://bg3.wiki/wiki/Dash_(condition)) | • [Movement Speed](../../core-rules/resources.md) is doubled. |
+| [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition)) | • [Dash](../../features/actions/dash.md) available as a [Bonus Action](../../core-rules/resources.md). |
 | [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(source,_condition)) | • Can attack a second creature close to its first target. |
 | [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(target,_condition)) | • Creature is open to a follow-up attack. |
-| [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow_(condition)) | • Affected entity takes 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of their turn. |
+| [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf's_Acid_Arrow_(condition)) | • Affected entity takes 2d4 [Acid](../../core-rules/damage-types/acid.md) damage at the end of their turn. |

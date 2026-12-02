@@ -25,7 +25,7 @@ uids:
 
 **Crystal Skin**
 
-- Affected entity has [Resistance](https://bg3.wiki/wiki/Resistances) to all elemental damage.*[See: Bugs]*
+- Affected entity has [Resistance](../core-rules/resistances.md) to all elemental damage.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `CRYSTALSKIN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRYSTALSKIN`
+[Stack ID](../core-rules/conditions.md): `CRYSTALSKIN`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Bugs
 
-- This condition only gives resistance to [Fire](https://bg3.wiki/wiki/Fire), [Cold](https://bg3.wiki/wiki/Cold), and [Lightning](https://bg3.wiki/wiki/Lightning) rather than all elemental damage types.
+- This condition only gives resistance to [Fire](../core-rules/damage-types/fire.md), [Cold](../core-rules/damage-types/cold.md), and [Lightning](../core-rules/damage-types/lightning.md) rather than all elemental damage types.
 
 ## Sources of Crystal Skin
 

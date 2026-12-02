@@ -24,8 +24,8 @@ uids:
 
 **Numbed**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against the affected entity.
-- Removed by [Help](https://bg3.wiki/wiki/Help), or when hit by the spellcaster.
+- [Movement Speed](../core-rules/resources.md) halved. The spellcaster has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against the affected entity.
+- Removed by [Help](../features/actions/help.md), or when hit by the spellcaster.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `MOO_MAG_KETHERIC_STUPEFIED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_MAG_KETHERIC_STUPEFIED`
+[Stack ID](../core-rules/conditions.md): `MOO_MAG_KETHERIC_STUPEFIED`
 
 ## Sources of Numbed
 
-- [Howl of the Dead](https://bg3.wiki/wiki/Howl_of_the_Dead)
+- [Howl of the Dead](../spells/level-0/howl-of-the-dead.md)

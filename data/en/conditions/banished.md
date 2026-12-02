@@ -30,9 +30,9 @@ uids:
 
 - Banished from this plane of existence.
 - Can't be targeted.
-- Can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](https://bg3.wiki/wiki/Reaction)
+- Can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md)
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -46,15 +46,15 @@ UIDs
 
 `LOW_BANISHED_HOPE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableImmunityOverhead](https://bg3.wiki/wiki/Status_properties/DisableImmunityOverhead), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableImmunityOverhead](technical/status-properties-disableimmunityoverhead.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Banished
 
-- [Banishing Smite](https://bg3.wiki/wiki/Banishing_Smite)
+- [Banishing Smite](../spells/level-5/banishing-smite.md)
 - [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee))
 - [Banishing Smite (Ranged)](https://bg3.wiki/wiki/Banishing_Smite_(Ranged))
-- [Banishment](https://bg3.wiki/wiki/Banishment)
-- [Revoke Guest Status](https://bg3.wiki/wiki/Revoke_Guest_Status)
-- [Arcane Shot: Banishing Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Banishing_Arrow)
+- [Banishment](../spells/level-4/banishment.md)
+- [Revoke Guest Status](../spells/level-5/revoke-guest-status.md)
+- [Arcane Shot: Banishing Arrow](../features/actions/arcane-shot-banishing-arrow.md)

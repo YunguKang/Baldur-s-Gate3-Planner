@@ -24,7 +24,7 @@ uids:
 
 **Life Essence**
 
-- Affected entity has absorbed a creature's essence. It can use that essence to cast any [Necromancy spell](https://bg3.wiki/wiki/Necromancy) without consuming a [spell slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- Affected entity has absorbed a creature's essence. It can use that essence to cast any [Necromancy spell](../lists/necromancy.md) without consuming a [spell slot](../spells/spells.md).
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `MAG_GREATER_NECROMANCY_LIFE_ESSENCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GREATER_NECROMANCY_LIFE_ESSENCE`
+[Stack ID](../core-rules/conditions.md): `MAG_GREATER_NECROMANCY_LIFE_ESSENCE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [FreezeDuration](https://bg3.wiki/wiki/Status_properties/FreezeDuration)
+[More properties](../core-rules/conditions.md): [FreezeDuration](technical/status-properties-freezeduration.md)
 
 ## Passive: Consume Life Essence
 
 [Consume Life Essence](https://bg3.wiki/wiki/Consume_Life_Essence)
 
-Consume the life essence that you have collected to cast any Necromancy spell without consuming a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+Consume the life essence that you have collected to cast any Necromancy spell without consuming a [spell slot](../spells/spells.md).
 
 - Toggleable
 
@@ -52,4 +52,4 @@ Consume the life essence that you have collected to cast any Necromancy spell wi
 
 ## Sources of Life Essence
 
-- [Life Essence Harvest](https://bg3.wiki/wiki/Life_Essence_Harvest)
+- [Life Essence Harvest](../features/passive/life-essence-harvest.md)

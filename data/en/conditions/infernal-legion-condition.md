@@ -25,7 +25,7 @@ uids:
 **Infernal Legion**
 
 - You are one, you are legion, without personality or individuality - born only to fight.
-- When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](https://bg3.wiki/wiki/Strength) increases by 1 and [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) decrease by 1 per nearby mask.
+- When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](../core-rules/abilities/strength.md) increases by 1 and [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) decrease by 1 per nearby mask.
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UIDs
 
 `UNI_MERREGONMASK_EFFECT_TECHNICAL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Infernal Legion
 
-- [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask)
-- [Infernal Legion](https://bg3.wiki/wiki/Infernal_Legion)
+- [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md)
+- [Infernal Legion](../features/passive/infernal-legion.md)
 
 ## Creatures with Infernal Legion
 
@@ -48,4 +48,4 @@ UIDs
 
 ## Brief preview
 
-When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](https://bg3.wiki/wiki/Strength) increases by 1 and [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) decrease by 1 per nearby mask.
+When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](../core-rules/abilities/strength.md) increases by 1 and [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) decrease by 1 per nearby mask.

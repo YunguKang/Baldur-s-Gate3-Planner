@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/Burning
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **Burning** is a [status property](https://bg3.wiki/wiki/Status_property).
 
@@ -21,11 +21,11 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) | • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Burning](https://bg3.wiki/wiki/Burning) | • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely) | • Takes 1d10 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Heat](https://bg3.wiki/wiki/Heat) | • Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).<br>• **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.<br>• **Heat** has a maximum Duration: 7 turns. |
-| [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. |
-| [Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning) | • Affected entity takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage on their turn and cannot recover [hit points](https://bg3.wiki/wiki/Hit_points). |
-| [Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)) | • Takes 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage at the start of each turn. |
+| [Burning](../burning-orthonic.md) | • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning](../burning.md) | • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning Fiercely](../burning-fiercely.md) | • Takes 1d10 [Fire](../../core-rules/damage-types/fire.md) damage per turn. |
+| [Heat](../heat.md) | • Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).<br>• **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.<br>• **Heat** has a maximum Duration: 7 turns. |
+| [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](../../core-rules/damage-types/radiant.md) damage per turn. |
+| [Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning) | • Affected entity takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage on their turn and cannot recover [hit points](../../core-rules/hit-points.md). |
+| [Roiling Hellfire](../roiling-hellfire.md) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn. |
+| [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)) | • Takes 1d6 [Fire](../../core-rules/damage-types/fire.md) damage at the start of each turn. |

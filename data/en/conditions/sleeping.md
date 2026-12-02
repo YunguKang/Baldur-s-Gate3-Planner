@@ -25,19 +25,19 @@ wiki_categories:
 **Sleeping**
 
 - A sleeping creature cannot move or act.
-- Moreover, the creature automatically fails [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Moreover, the creature automatically fails [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
 - [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), and any attack that hits the creature is a [critical hit](../core-rules/critical-hit.md) if the attacker is within 1.5 m (5 ft) of the creature.
 - Removed by taking damage, becoming [Wet](wet.md), receiving [Help](../features/actions/help.md) or being [Shoved](../features/actions/shove.md).
 
-[Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Sleeping](https://bg3.wiki/wiki/SG_Sleeping)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Sleeping](technical/sg-sleeping.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Sleeping
 
@@ -47,15 +47,15 @@ wiki_categories:
 - [Glyph of Warding: Sleep](https://bg3.wiki/wiki/Glyph_of_Warding:_Sleep)
 - [Mummy's Lullaby](https://bg3.wiki/wiki/Mummy's_Lullaby)
 - [Narcoleptic Burst](https://bg3.wiki/wiki/Narcoleptic_Burst)
-- [Selûne's Dream](https://bg3.wiki/wiki/Sel%C3%BBne's_Dream)
-- [Sleep](https://bg3.wiki/wiki/Sleep)
+- [Selûne's Dream](../spells/level-0/selunes-dream.md)
+- [Sleep](../spells/level-1/sleep.md)
 
 ## Creatures with Sleeping
 
 - [Breva Brightmoon](https://bg3.wiki/wiki/Breva_Brightmoon)
 - [Culk](https://bg3.wiki/wiki/Culk)
 - [Dullwill](https://bg3.wiki/wiki/Dullwill)
-- [Mind Flayer (windmill)](https://bg3.wiki/wiki/Mind_Flayer_(windmill))
+- [Mind Flayer (windmill)](../creatures/mind-flayer-windmill.md)
 - [Raagg](https://bg3.wiki/wiki/Raagg)
 - [Scrawny Bugbear](https://bg3.wiki/wiki/Scrawny_Bugbear)
 - [Stimk](https://bg3.wiki/wiki/Stimk)

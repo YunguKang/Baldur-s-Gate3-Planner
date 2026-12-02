@@ -37,7 +37,7 @@ UID
 
 `CHARMED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHARMED`
+[Stack ID](../core-rules/conditions.md): `CHARMED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Charmed_Subtle](https://bg3.wiki/wiki/SG_Charmed_Subtle)
 
@@ -52,17 +52,17 @@ UID
 
 - [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)
 - [Scroll of Charm Person](https://bg3.wiki/wiki/Scroll_of_Charm_Person)
-- [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm)
+- [Instinctive Charm](../features/passive/instinctive-charm.md)
 - [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration_(passive_feature))
-- [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship)
-- [Charm Person](https://bg3.wiki/wiki/Charm_Person)
+- [Animal Friendship](../spells/level-1/animal-friendship.md)
+- [Charm Person](../spells/level-1/charm-person.md)
 - [Fey Presence: Beguiling](https://bg3.wiki/wiki/Fey_Presence:_Beguiling)
 - [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm)
-- [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration)
-- [Panache](https://bg3.wiki/wiki/Panache)
+- [Mantle of Inspiration](../features/actions/mantle-of-inspiration.md)
+- [Panache](../features/actions/panache.md)
 - [Tadpole Charm](https://bg3.wiki/wiki/Tadpole_Charm)
 - [Umberlee's Praise](https://bg3.wiki/wiki/Umberlee's_Praise)
-- [Arcane Shot: Beguiling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Beguiling_Arrow)
+- [Arcane Shot: Beguiling Arrow](../features/actions/arcane-shot-beguiling-arrow.md)
 
 ## Creatures with Charmed
 

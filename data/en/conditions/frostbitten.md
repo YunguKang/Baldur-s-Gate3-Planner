@@ -30,7 +30,7 @@ uids:
 
 **Frostbitten**
 
-- Affected entity takes 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage when attacking with a weapon.
+- Affected entity takes 1d4 [Cold](../core-rules/damage-types/cold.md) damage when attacking with a weapon.
 
 ## Technical details
 
@@ -38,8 +38,8 @@ UID
 
 `MAG_FROSTBITE_CREATURE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FROSTBITE_CREATURE`
+[Stack ID](../core-rules/conditions.md): `MAG_FROSTBITE_CREATURE`
 
 ## Sources of Frostbitten
 
-- [Frigid Blade](https://bg3.wiki/wiki/Frigid_Blade)
+- [Frigid Blade](../features/actions/frigid-blade.md)

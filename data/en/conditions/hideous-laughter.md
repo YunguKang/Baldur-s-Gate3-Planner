@@ -23,11 +23,11 @@ uids:
 
 **Hideous Laughter**
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
+- Can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md), and has [Disadvantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
 - At the end of its turn or when it takes damage, the entity can try to shake off the effect.
 
-[Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Prone](technical/prone-status-group.md), [Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `HIDEOUS_LAUGHTER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](https://bg3.wiki/wiki/SG_Prone), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](technical/prone-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](technical/unconscious-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- Hideous Laughter uses [Prone](https://bg3.wiki/wiki/Prone) as a parent status, and as such inherits the following status groups: `SG_Prone, SG_Condition, SG_Unconscious`. [Legendary Resistance: Incapacitation](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation), via the script `AppliesCrowdControlStatus()`, checks for `SG_Prone` and `SG_Unconscious` and as such correctly triggers on cast attempts for Hideous Laughter.
-- Unlike ordinary prone, this condition cannot be cleared with the [Help](https://bg3.wiki/wiki/Help) action.
+- Hideous Laughter uses [Prone](prone.md) as a parent status, and as such inherits the following status groups: `SG_Prone, SG_Condition, SG_Unconscious`. [Legendary Resistance: Incapacitation](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation), via the script `AppliesCrowdControlStatus()`, checks for `SG_Prone` and `SG_Unconscious` and as such correctly triggers on cast attempts for Hideous Laughter.
+- Unlike ordinary prone, this condition cannot be cleared with the [Help](../features/actions/help.md) action.
 
 ## Sources of Hideous Laughter
 
-- [Scroll of Tasha's Hideous Laughter](https://bg3.wiki/wiki/Scroll_of_Tasha%27s_Hideous_Laughter)
-- [Grim Irony](https://bg3.wiki/wiki/Grim_Irony)
-- [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter)
+- [Scroll of Tasha's Hideous Laughter](https://bg3.wiki/wiki/Scroll_of_Tasha's_Hideous_Laughter)
+- [Grim Irony](../features/passive/grim-irony.md)
+- [Tasha's Hideous Laughter](../spells/level-1/tashas-hideous-laughter.md)

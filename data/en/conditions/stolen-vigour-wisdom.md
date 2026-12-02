@@ -24,9 +24,9 @@ uids:
 
 **Stolen Vigour**
 
-- Your Wisdom [score](https://bg3.wiki/wiki/Abilities) has been reduced by 2.
+- Your Wisdom [score](../core-rules/abilities.md) has been reduced by 2.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `LOW_WISDOMSACRIFICE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_WISDOMSACRIFICE`
+[Stack ID](../core-rules/conditions.md): `LOW_WISDOMSACRIFICE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Stolen Vigour
 
-- This curse is received when letting go of some wisdoms that time has bestowed upon you to the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss).
+- This curse is received when letting go of some wisdoms that time has bestowed upon you to the [Mirror of Loss](../meta/mirror-of-loss.md).

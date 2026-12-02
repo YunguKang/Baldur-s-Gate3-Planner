@@ -33,17 +33,17 @@ UID
 
 `LIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LIGHT`
+[Stack ID](../core-rules/conditions.md): `LIGHT`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Sources of Light
 
-- [Gleamdance Dagger: Glowing](https://bg3.wiki/wiki/Gleamdance_Dagger:_Glowing)
-- [Gontr Mael: Glowing](https://bg3.wiki/wiki/Gontr_Mael:_Glowing)
-- [Moonlight Glaive: Glowing](https://bg3.wiki/wiki/Moonlight_Glaive:_Glowing)
-- [Nyrulna: Glowing](https://bg3.wiki/wiki/Nyrulna:_Glowing)
-- [Light](https://bg3.wiki/wiki/Light)
+- [Gleamdance Dagger: Glowing](../features/passive/gleamdance-dagger-glowing.md)
+- [Gontr Mael: Glowing](../features/passive/gontr-mael-glowing.md)
+- [Moonlight Glaive: Glowing](../features/passive/moonlight-glaive-glowing.md)
+- [Nyrulna: Glowing](../features/passive/nyrulna-glowing.md)
+- [Light](../spells/level-0/light.md)
 
 ## Conditions with the same stack ID
 

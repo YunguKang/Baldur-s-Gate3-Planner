@@ -27,9 +27,9 @@ uids:
 
 **Cheater's Folly**
 
-- Affected entity has all [Ability Scores](https://bg3.wiki/wiki/Ability_Scores) reduced by 1 for attacking a reflection that's not their own. This effect can be applied thrice more.
+- Affected entity has all [Ability Scores](../core-rules/abilities.md) reduced by 1 for attacking a reflection that's not their own. This effect can be applied thrice more.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -43,13 +43,13 @@ UIDs
 
 `SHA_TORTURETRIAL_SHAR_DEBUFF_4`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHA_TORTURETRIAL_SHAR_DEBUFF`
+[Stack ID](../core-rules/conditions.md): `SHA_TORTURETRIAL_SHAR_DEBUFF`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -59,4 +59,4 @@ UIDs
 
 ## Sources of Cheater's Folly
 
-- [Shar's Rules](https://bg3.wiki/wiki/Shar%27s_Rules)
+- [Shar's Rules](https://bg3.wiki/wiki/Shar's_Rules)

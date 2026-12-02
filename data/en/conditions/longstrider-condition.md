@@ -25,7 +25,7 @@ uids:
 
 **Longstrider**
 
-- Increase a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+- Increase a creature's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 ## Technical details
 
@@ -37,16 +37,16 @@ UIDs
 
 The version provided by equipment
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LONGSTRIDER`
+[Stack ID](../core-rules/conditions.md): `LONGSTRIDER`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Sources of Longstrider
 
-- [Blackguard's Greaves](https://bg3.wiki/wiki/Blackguard%27s_Greaves)
-- [Boots of Persistence](https://bg3.wiki/wiki/Boots_of_Persistence)
+- [Blackguard's Greaves](../equipment/footwear/blackguards-greaves.md)
+- [Boots of Persistence](../equipment/footwear/boots-of-persistence.md)
 - [Scroll of Longstrider](https://bg3.wiki/wiki/Scroll_of_Longstrider)
-- [Longstrider](https://bg3.wiki/wiki/Longstrider)
+- [Longstrider](../spells/level-1/longstrider.md)
 
 ## Creatures with Longstrider
 

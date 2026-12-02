@@ -40,18 +40,18 @@ UIDs
 
 `MAG_THE_THORNS_WEAPON_BOND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WEAPON_BOND`
+[Stack ID](../core-rules/conditions.md): `WEAPON_BOND`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Bugs
 
-- This condition lacks the `Attributed(InventoryBound)` code that is otherwise found on [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon) and [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon). Although this was (apparently) done to allow a bound weapon to be [Thrown](../unsorted/thrown.md), it also has the side effect of allowing an [Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight) to give their bound weapon to any other character to use to the same effect. Thus, others can equip a bound weapon and use it as if they had bound it themselves, even if they are not an Eldritch Knight. For example, one can use an Eldritch Knight [Hireling](https://bg3.wiki/wiki/Hireling) to cast [Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond) on a weapon, give it to another character, and then remove the hireling from the active party and / or dismiss them. In this way a bound weapon can be used by any party member – until the next [long rest](https://bg3.wiki/wiki/Long_rest).
+- This condition lacks the `Attributed(InventoryBound)` code that is otherwise found on [Bind Pact Weapon](../features/actions/bind-pact-weapon.md) and [Bind Hexed Weapon](../features/actions/bind-hexed-weapon.md). Although this was (apparently) done to allow a bound weapon to be [Thrown](../unsorted/thrown.md), it also has the side effect of allowing an [Eldritch Knight](../classes/subclasses/eldritch-knight.md) to give their bound weapon to any other character to use to the same effect. Thus, others can equip a bound weapon and use it as if they had bound it themselves, even if they are not an Eldritch Knight. For example, one can use an Eldritch Knight [Hireling](../core-rules/hirelings.md) to cast [Weapon Bond](../features/actions/weapon-bond.md) on a weapon, give it to another character, and then remove the hireling from the active party and / or dismiss them. In this way a bound weapon can be used by any party member – until the next [long rest](../core-rules/resting.md).
 
 ## Sources of Bound Weapon
 
-- [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst)
-- [Netherstone-Pommelled Bloodthirst](https://bg3.wiki/wiki/Netherstone-Pommelled_Bloodthirst)
+- [Bloodthirst](../equipment/weapons/bloodthirst.md)
+- [Netherstone-Pommelled Bloodthirst](../equipment/weapons/netherstone-pommelled-bloodthirst.md)
 - [Shield of Returning](https://bg3.wiki/wiki/Shield_of_Returning)
-- [Woe](https://bg3.wiki/wiki/Woe)
-- [Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond)
+- [Woe](../equipment/weapons/woe.md)
+- [Weapon Bond](../features/actions/weapon-bond.md)

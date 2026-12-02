@@ -26,7 +26,7 @@ uids:
 
 **Legendary Resistance**
 
-- Affected entity has a +10 bonus to its next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). This can be used 3 times.
+- Affected entity has a +10 bonus to its next [Saving Throw](../core-rules/saving-throws.md). This can be used 3 times.
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 `LEGENDARY_RESISTANCE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Reaction: Legendary Resistance
 
 Legendary Resistance
 
-Increase your [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) result by 10.
+Increase your [Saving Throw](../core-rules/saving-throws.md) result by 10.
 
 - UID `Interrupt_LegendaryResistance`
 
@@ -54,18 +54,18 @@ Increase your [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) result by 10.
 
 ## Creatures with Legendary Resistance
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
-- [Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- [Balthazar](../creatures/balthazar.md)
+- [Cazador Szarr](../creatures/cazador-szarr.md)
+- [Enver Gortash](../creatures/enver-gortash.md)
+- [Har'rak](../creatures/harrak.md)
 - [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
-- [Manifestation of Tyranny](https://bg3.wiki/wiki/Manifestation_of_Tyranny)
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Manifestation of Tyranny](../creatures/manifestation-of-tyranny.md)
+- [Mystic Carrion](../creatures/mystic-carrion.md)
 - [Ptaris](https://bg3.wiki/wiki/Ptaris)
-- [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
-- [Tska'an](https://bg3.wiki/wiki/Tska%27an)
-- [W'wargaz](https://bg3.wiki/wiki/W%27wargaz)
+- [Sarevok Anchev](../creatures/sarevok-anchev.md)
+- [Tska'an](../creatures/tskaan.md)
+- [W'wargaz](https://bg3.wiki/wiki/W'wargaz)
 
 ## Brief preview
 
-+10 to next 3 [saving throws](https://bg3.wiki/wiki/Saving_throw)
++10 to next 3 [saving throws](../core-rules/saving-throws.md)

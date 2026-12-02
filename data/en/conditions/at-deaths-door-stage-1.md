@@ -26,9 +26,9 @@ uids:
 
 **At Death's Door**
 
-- Emergent Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 2. The more the creature rests, the worse it feels.
+- Emergent Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 2. The more the creature rests, the worse it feels.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -36,15 +36,15 @@ UID
 
 `DEN_APPRENTICE_THORN_1`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEN_APPRENTICE_THORN`
+[Stack ID](../core-rules/conditions.md): `DEN_APPRENTICE_THORN`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- This condition is inflicted during [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) by [Nettie](https://bg3.wiki/wiki/Nettie) when she attack you with [Kelemvor's Kiss Branch](https://bg3.wiki/wiki/Kelemvor%27s_Kiss_Branch).
+- This condition is inflicted during [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) by [Nettie](../creatures/nettie.md) when she attack you with [Kelemvor's Kiss Branch](https://bg3.wiki/wiki/Kelemvor's_Kiss_Branch).
 - While themed to be cured by the [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus) which Nettie carries, all [methods](https://bg3.wiki/wiki/SG_Poisoned#Removal) that target the poisoned status group are effective.
 
 ## Conditions with the same stack ID
@@ -59,6 +59,6 @@ DEN_APPRENTICE_THORN
 
 | Condition | Effects |
 |---|---|
-| At Death's Door | • Emergent Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 2. The more the creature rests, the worse it feels. |
-| [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_2)) | • Moderate Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 4. The more the creature rests, the worse it feels. |
-| [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_3)) | • Advanced Toxic Infection. [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), [Constitution](https://bg3.wiki/wiki/Constitution), [Intelligence](https://bg3.wiki/wiki/Intelligence), [Charisma](https://bg3.wiki/wiki/Charisma), and [Wisdom](https://bg3.wiki/wiki/Wisdom) are reduced by 6. The more the creature rests, the worse it feels. |
+| At Death's Door | • Emergent Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 2. The more the creature rests, the worse it feels. |
+| [At Death's Door](at-deaths-door-stage-2.md) | • Moderate Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 4. The more the creature rests, the worse it feels. |
+| [At Death's Door](at-deaths-door-stage-3.md) | • Advanced Toxic Infection. [Strength](../core-rules/abilities/strength.md), [Dexterity](../core-rules/abilities/dexterity.md), [Constitution](../core-rules/abilities/constitution.md), [Intelligence](../core-rules/abilities/intelligence.md), [Charisma](../core-rules/abilities/charisma.md), and [Wisdom](../core-rules/abilities/wisdom.md) are reduced by 6. The more the creature rests, the worse it feels. |

@@ -28,7 +28,7 @@ uids:
 
 **Bloodrender**
 
-- Affected entity deals an additional 1d4 [piercing](https://bg3.wiki/wiki/Piercing) on all hits while taking 1d4 [piercing](https://bg3.wiki/wiki/Piercing) per turn.
+- Affected entity deals an additional 1d4 [piercing](../core-rules/damage-types/piercing.md) on all hits while taking 1d4 [piercing](../core-rules/damage-types/piercing.md) per turn.
 
 ## Technical details
 
@@ -36,12 +36,12 @@ UID
 
 `MAG_BLOODREND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BLOODREND`
+[Stack ID](../core-rules/conditions.md): `MAG_BLOODREND`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Bloodrender
 
-- [Bloodrender](https://bg3.wiki/wiki/Bloodrender)
+- [Bloodrender](../features/actions/bloodrender.md)

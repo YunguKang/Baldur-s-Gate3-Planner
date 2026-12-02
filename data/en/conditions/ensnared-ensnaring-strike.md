@@ -22,12 +22,12 @@ uids:
 
 # Ensnared (Ensnaring Strike)
 
-> This article is about the condition applied by [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike). For the condition applied by the class action [Net](https://bg3.wiki/wiki/Net), see [Ensnared (Net)](https://bg3.wiki/wiki/Ensnared_(Net)). For the Ensnared condition applied by [Dryads](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)), see [Ensnared](https://bg3.wiki/wiki/Ensnared).
+> This article is about the condition applied by [Ensnaring Strike](../spells/level-1/ensnaring-strike.md). For the condition applied by the class action [Net](https://bg3.wiki/wiki/Net), see [Ensnared (Net)](https://bg3.wiki/wiki/Ensnared_(Net)). For the Ensnared condition applied by [Dryads](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)), see [Ensnared](https://bg3.wiki/wiki/Ensnared).
 
 **Ensnared**
 
-- Cannot move and takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn.
-- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](../core-rules/advantage.md).
+- Cannot move and takes 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage per turn.
+- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
 - Remove when [Helped](../features/actions/help.md).
 
 ## Technical details
@@ -36,9 +36,9 @@ UID
 
 `ENSNARING_STRIKE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ENSNARING_STRIKE`
+[Stack ID](../core-rules/conditions.md): `ENSNARING_STRIKE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
 ## Notes
 
@@ -46,8 +46,8 @@ UID
 
 ## Sources of Ensnared
 
-- [Fly Trap](https://bg3.wiki/wiki/Fly_Trap)
-- [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike)
-- [Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee))
-- [Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged))
+- [Fly Trap](../features/passive/fly-trap.md)
+- [Ensnaring Strike](../spells/level-1/ensnaring-strike.md)
+- [Ensnaring Strike (Melee)](../spells/level-1/ensnaring-strike-melee.md)
+- [Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md)
 - [Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad's_Ensnaring_Strike)

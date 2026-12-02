@@ -23,9 +23,9 @@ uids:
 
 **Whispers of Madness**
 
-- Dark whispers pervade the creature's mind. [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Check).
+- Dark whispers pervade the creature's mind. [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](https://bg3.wiki/wiki/Check).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -41,4 +41,4 @@ Removed after long rest.
 
 ## Sources of Whispers of Madness
 
-- [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay)
+- [Necromancy of Thay](../items/books/necromancy-of-thay.md)

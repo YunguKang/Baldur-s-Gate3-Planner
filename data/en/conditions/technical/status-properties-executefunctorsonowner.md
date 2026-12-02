@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/ExecuteFunctorsOnOwner
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **ExecuteFunctorsOnOwner** is a [status property](https://bg3.wiki/wiki/Status_property).
 

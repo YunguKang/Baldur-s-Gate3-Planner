@@ -24,18 +24,18 @@ uids:
 
 **Devoured Intellect**
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) has been reduced by 1 per turn.
+- [Intelligence](../core-rules/abilities/intelligence.md) has been reduced by 1 per turn.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEVOURED_INT`
+[Stack ID](../core-rules/conditions.md): `DEVOURED_INT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Devoured Intellect
 
-- [Devour Intellect](https://bg3.wiki/wiki/Devour_Intellect)
+- [Devour Intellect](../features/actions/devour-intellect.md)

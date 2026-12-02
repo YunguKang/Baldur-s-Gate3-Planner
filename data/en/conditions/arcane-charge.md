@@ -33,7 +33,7 @@ UID
 
 `MAG_GISH_ARCANE_CHARGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GISH_ARCANE_CHARGE`
+[Stack ID](../core-rules/conditions.md): `MAG_GISH_ARCANE_CHARGE`
 
 ## Notes
 
@@ -46,8 +46,8 @@ UID
 
 ## Sources of Arcane Charge
 
-- [Bided Time](https://bg3.wiki/wiki/Bided_Time)
-- [Boots of Arcane Bolstering](https://bg3.wiki/wiki/Boots_of_Arcane_Bolstering)
+- [Bided Time](../equipment/armour/bided-time.md)
+- [Boots of Arcane Bolstering](../equipment/footwear/boots-of-arcane-bolstering.md)
 - [Accretion](https://bg3.wiki/wiki/Accretion)
-- [Rapid Caster](https://bg3.wiki/wiki/Rapid_Caster)
-- [Time Thoroughly Bided](https://bg3.wiki/wiki/Time_Thoroughly_Bided)
+- [Rapid Caster](../features/passive/rapid-caster.md)
+- [Time Thoroughly Bided](../features/passive/time-thoroughly-bided.md)

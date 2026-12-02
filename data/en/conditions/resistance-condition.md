@@ -25,7 +25,7 @@ uids:
 
 **Resistance**
 
-- Gains a **+1d4** bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a **+1d4** bonus to [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -37,13 +37,13 @@ UIDs
 
 The version used by equipment
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RESISTANCE`
+[Stack ID](../core-rules/conditions.md): `RESISTANCE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Resistance
 
-- [Armour of Persistence](https://bg3.wiki/wiki/Armour_of_Persistence)
-- [Resistance (cantrip)](https://bg3.wiki/wiki/Resistance_(cantrip))
+- [Armour of Persistence](../equipment/armour/armour-of-persistence.md)
+- [Resistance (cantrip)](../spells/level-0/resistance-cantrip.md)

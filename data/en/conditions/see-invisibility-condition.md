@@ -27,30 +27,30 @@ uids:
 
 **See Invisibility**
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SEE_INVISIBILITY`
+[Stack ID](../core-rules/conditions.md): `SEE_INVISIBILITY`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Sources of See Invisibility
 
 - [Scroll of See Invisibility](https://bg3.wiki/wiki/Scroll_of_See_Invisibility)
-- [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye_(passive_feature))
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility)
-- [See Invisibility (class action)](https://bg3.wiki/wiki/See_Invisibility_(class_action))
+- [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature))
+- [See Invisibility](../spells/level-2/see-invisibility.md)
+- [See Invisibility (class action)](../features/actions/see-invisibility-class-action.md)
 - [Seeker Matrix](https://bg3.wiki/wiki/Seeker_Matrix)
-- [Third Eye: See Invisibility](https://bg3.wiki/wiki/Third_Eye:_See_Invisibility)
+- [Third Eye: See Invisibility](../features/actions/third-eye-see-invisibility.md)
 
 ## Creatures with See Invisibility
 
-- [Assassin's Folly](https://bg3.wiki/wiki/Assassin%27s_Folly)
+- [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly)
 - [Inquisitor of the Absolute](https://bg3.wiki/wiki/Inquisitor_of_the_Absolute)
 - [Phase Spider (creature)](https://bg3.wiki/wiki/Phase_Spider_(creature))
-- [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+- [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md)
 - [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature))
 
 ## Conditions with the same stack ID
@@ -65,8 +65,8 @@ SEE_INVISIBILITY
 
 | Condition | Effects |
 |---|---|
-| [Detecting Presence](https://bg3.wiki/wiki/Detecting_Presence) | • Searching for [Invisible](https://bg3.wiki/wiki/Invisible) creatures within 3 m (10 ft) that must make a [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) or be [Revealed](https://bg3.wiki/wiki/Revealed). |
-| See Invisibility | • Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility. |
+| [Detecting Presence](https://bg3.wiki/wiki/Detecting_Presence) | • Searching for [Invisible](invisible.md) creatures within 3 m (10 ft) that must make a [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) or be [Revealed](https://bg3.wiki/wiki/Revealed). |
+| See Invisibility | • Can see [Invisible](invisible.md) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) or lose their Invisibility. |
 
 ## Brief preview
 

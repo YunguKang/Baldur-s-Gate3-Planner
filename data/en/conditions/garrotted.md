@@ -28,7 +28,7 @@ uids:
 
 **Garrotted**
 
-- Affected entity is being strangled by a garrotte. It is [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.
+- Affected entity is being strangled by a garrotte. It is [Silenced](silenced.md) and takes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn.
 - Both the entity and the garrotter can't move until the condition ends.
 - If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends.
 
@@ -44,15 +44,15 @@ UIDs
 
 `MAG_GARROTE_TARGET_HUMANOID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SILENCED`
+[Stack ID](../core-rules/conditions.md): `SILENCED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_Restrained](technical/restrained-status-group.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Garrotted
 
@@ -73,6 +73,6 @@ SILENCED
 
 | Condition | Effects |
 |---|---|
-| Garrotted | • Affected entity is being strangled by a garrotte. It is [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
-| [Silenced](silenced.md) | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
+| Garrotted | • Affected entity is being strangled by a garrotte. It is [Silenced](silenced.md) and takes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
+| [Silenced](silenced.md) | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../core-rules/damage-types/thunder.md) damage. |
 | [Singing](https://bg3.wiki/wiki/Singing) | • The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |

@@ -24,7 +24,7 @@ uids:
 
 **Ability Drain: Intelligence**
 
-- Intelligence reduced by [Ability Drain](https://bg3.wiki/wiki/Ability_Drain).
+- Intelligence reduced by [Ability Drain](../features/illithid-powers/ability-drain.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `TAD_DRAIN_ABILITY_INTELLIGENCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TAD_DRAIN_ABILITY_INTELLIGENCE`
+[Stack ID](../core-rules/conditions.md): `TAD_DRAIN_ABILITY_INTELLIGENCE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [FreezeDuration](https://bg3.wiki/wiki/Status_properties/FreezeDuration), [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [FreezeDuration](technical/status-properties-freezeduration.md), [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md)
 
 ## Sources of Ability Drain: Intelligence
 
-- [Ability Drain](https://bg3.wiki/wiki/Ability_Drain)
+- [Ability Drain](../features/illithid-powers/ability-drain.md)

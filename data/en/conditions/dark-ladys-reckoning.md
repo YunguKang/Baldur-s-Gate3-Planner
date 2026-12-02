@@ -23,7 +23,7 @@ uids:
 
 **Dark Lady's Reckoning**
 
-- Has earned Shar's condemnation by showing a lack of judgement. Has a -5 penalty to [Wisdom](https://bg3.wiki/wiki/Wisdom) until finishing a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Has earned Shar's condemnation by showing a lack of judgement. Has a -5 penalty to [Wisdom](../core-rules/abilities/wisdom.md) until finishing a [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 

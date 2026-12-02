@@ -24,7 +24,7 @@ uids:
 
 **Mystra's Blessing**
 
-- +1d4 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) made with spells
+- +1d4 to [Attack Rolls](../core-rules/attacks.md) made with spells
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 `UND_BLESS_STAFF_MYSTRA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_BLESS_STAFF_MYSTRA`
+[Stack ID](../core-rules/conditions.md): `UND_BLESS_STAFF_MYSTRA`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
@@ -42,12 +42,12 @@ The in-game description of this condition is incorrect, and reads as follows:
 
 > *Additional 1d4 to Saving Throws and weapon attack rolls, and an additional 2d4 to spell attack rolls.*
 
-In truth, the only effect is a 1d4 bonus to spell attack rolls. The full effects listed in the description correspond to the *cumulative* effects of the regular [Bless condition](https://bg3.wiki/wiki/Bless_(condition)) coupled with this additional effect.
+In truth, the only effect is a 1d4 bonus to spell attack rolls. The full effects listed in the description correspond to the *cumulative* effects of the regular [Bless condition](bless-condition.md) coupled with this additional effect.
 
-It's possible to lose the regular Bless condition (due to the caster losing [concentration](https://bg3.wiki/wiki/Concentration)) while retaining Mystra's Blessing. In this case, the creature will be left with a 1d4 bonus to spell attack rolls and no other bonus.
+It's possible to lose the regular Bless condition (due to the caster losing [concentration](../core-rules/concentration.md)) while retaining Mystra's Blessing. In this case, the creature will be left with a 1d4 bonus to spell attack rolls and no other bonus.
 
-See also the notes for the [Mystra's Blessing passive effect](https://bg3.wiki/wiki/Mystra%27s_Blessing), which is the source of this condition.
+See also the notes for the [Mystra's Blessing passive effect](../features/passive/mystras-blessing.md), which is the source of this condition.
 
 ## Sources of Mystra's Blessing
 
-- [Mystra's Blessing](https://bg3.wiki/wiki/Mystra%27s_Blessing)
+- [Mystra's Blessing](../features/passive/mystras-blessing.md)

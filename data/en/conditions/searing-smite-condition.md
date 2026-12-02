@@ -24,8 +24,8 @@ uids:
 
 **Searing Smite**
 
-- Takes 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
-- The condition ends if target succeeds a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 1d6 [Fire](../core-rules/damage-types/fire.md) damage per turn.
+- The condition ends if target succeeds a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,16 +33,16 @@ UID
 
 `SEARING_SMITE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SEARING_SMITE`
+[Stack ID](../core-rules/conditions.md): `SEARING_SMITE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Searing Smite
 
 - [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite)
-- [Searing Smite](https://bg3.wiki/wiki/Searing_Smite)
+- [Searing Smite](../spells/level-1/searing-smite.md)
 - [Searing Smite (Azer)](https://bg3.wiki/wiki/Searing_Smite_(Azer))

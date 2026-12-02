@@ -25,7 +25,7 @@ uids:
 
 **Anointed in Splendour**
 
-- Has a +2 bonus to all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a +2 bonus to all [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `LOW_STORMSHORETABERNACLE_GODBLESSED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_STORMSHORETABERNACLE_GODBLESSED`
+[Stack ID](../core-rules/conditions.md): `LOW_STORMSHORETABERNACLE_GODBLESSED`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Obtained by making an offering to one of the deities at [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle).
-  - [Gale](https://bg3.wiki/wiki/Gale) can acquire this condition without donation during his personal quest [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) if he meets with [Mystra](https://bg3.wiki/wiki/Mystra) and asks her for forgiveness.
-- Will be replaced by [Castigated By Divinity](https://bg3.wiki/wiki/Castigated_By_Divinity) if an affected character does anything to acquire the curse. After the curse is lifted, this condition returns only after the affected character prays again at a shrine at the Stormshore Tabernacle.
+- Obtained by making an offering to one of the deities at [Stormshore Tabernacle](../locations/stormshore-tabernacle.md).
+  - [Gale](https://bg3.wiki/wiki/Gale) can acquire this condition without donation during his personal quest [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) if he meets with [Mystra](../creatures/mystra.md) and asks her for forgiveness.
+- Will be replaced by [Castigated By Divinity](castigated-by-divinity.md) if an affected character does anything to acquire the curse. After the curse is lifted, this condition returns only after the affected character prays again at a shrine at the Stormshore Tabernacle.
 - As of Patch 6, this condition persists through long rests without needing to return to the Tabernacle to pray.

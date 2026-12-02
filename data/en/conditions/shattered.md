@@ -26,7 +26,7 @@ uids:
 
 - Imbued with the gnawing exhaustion of endless labour.
 
-- Receives an additional 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) when struck by the war pick [Deep Delver](https://bg3.wiki/wiki/Deep_Delver).
+- Receives an additional 1d4 [Piercing](../core-rules/damage-types/piercing.md) when struck by the war pick [Deep Delver](../equipment/weapons/deep-delver.md).
 
 ## Technical details
 
@@ -34,10 +34,10 @@ UID
 
 `UND_HARDWORK_TARGET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_HARDWORK_TARGET`
+[Stack ID](../core-rules/conditions.md): `UND_HARDWORK_TARGET`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Shattered
 
-- [Dig Deep](https://bg3.wiki/wiki/Dig_Deep)
+- [Dig Deep](../features/passive/dig-deep.md)

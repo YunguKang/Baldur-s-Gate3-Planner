@@ -26,7 +26,7 @@ uids:
 
 **Shell of Resistance**
 
-- Gortash has [Immunity](https://bg3.wiki/wiki/Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage, [Resistance](https://bg3.wiki/wiki/Resistance) to physical and elemental damage for one turn,*[See: Bugs]* an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and 3 m (10 ft) extra [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed).
+- Gortash has [Immunity](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage, [Resistance](../core-rules/resistances.md) to physical and elemental damage for one turn,*[See: Bugs]* an extra [Bonus Action](../core-rules/resources.md) and 3 m (10 ft) extra [Movement Speed](../core-rules/resources.md).
 
 ## Technical details
 
@@ -34,24 +34,24 @@ UID
 
 `WYR_GORTASH_SHIELD_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_GORTASH_SHIELD`
+[Stack ID](../core-rules/conditions.md): `WYR_GORTASH_SHIELD`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
 ## Notes
 
 - Gortash receives:
-  - Immunity to [Fire](https://bg3.wiki/wiki/Fire) and [Thunder](https://bg3.wiki/wiki/Thunder) damage.
-  - Resistance to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), [Slashing](https://bg3.wiki/wiki/Slashing), [Cold](https://bg3.wiki/wiki/Cold), [Lightning](https://bg3.wiki/wiki/Lightning), [Poison](https://bg3.wiki/wiki/Poison), [Necrotic](https://bg3.wiki/wiki/Necrotic), and [Radiant](https://bg3.wiki/wiki/Radiant) damage.
-- Although it's often referred to as "elemental damage," Gortash does not receive resistance to [Acid](https://bg3.wiki/wiki/Acid) damage.
+  - Immunity to [Fire](../core-rules/damage-types/fire.md) and [Thunder](../core-rules/damage-types/thunder.md) damage.
+  - Resistance to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), [Slashing](../core-rules/damage-types/slashing.md), [Cold](../core-rules/damage-types/cold.md), [Lightning](../core-rules/damage-types/lightning.md), [Poison](../core-rules/damage-types/poison.md), [Necrotic](../core-rules/damage-types/necrotic.md), and [Radiant](../core-rules/damage-types/radiant.md) damage.
+- Although it's often referred to as "elemental damage," Gortash does not receive resistance to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Bugs
 
-- Gortash becomes immune to [Fire](https://bg3.wiki/wiki/Fire) damage as well, despite not being mentioned in the tooltip. This may be related to `WYR_GORTASH_SHIELD_BUFF_TACTICIAN` which is a condition that exists in the game files but is never applied and seems to have an incomplete definition. It was presumably meant to grant Gortash immunity to Thunder and Fire on Tactician and Honour [difficulties](https://bg3.wiki/wiki/Difficulty) only; instead, both immunities are granted by the regular version, which is applied across all difficulty modes.
+- Gortash becomes immune to [Fire](../core-rules/damage-types/fire.md) damage as well, despite not being mentioned in the tooltip. This may be related to `WYR_GORTASH_SHIELD_BUFF_TACTICIAN` which is a condition that exists in the game files but is never applied and seems to have an incomplete definition. It was presumably meant to grant Gortash immunity to Thunder and Fire on Tactician and Honour [difficulties](../core-rules/difficulty.md) only; instead, both immunities are granted by the regular version, which is applied across all difficulty modes.
 
 ## Sources of Shell of Resistance
 
@@ -69,5 +69,5 @@ WYR_GORTASH_SHIELD
 
 | Condition | Effects |
 |---|---|
-| [Malfunctioning Shell of Resistance](https://bg3.wiki/wiki/Malfunctioning_Shell_of_Resistance_(condition)) | • The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](https://bg3.wiki/wiki/Vulnerable) to elemental damage for one turn. |
-| Shell of Resistance | • Gortash has [Immunity](https://bg3.wiki/wiki/Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage, [Resistance](https://bg3.wiki/wiki/Resistance) to physical and elemental damage for one turn,*[See: Bugs]* an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and 3 m (10 ft) extra [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed). |
+| [Malfunctioning Shell of Resistance](malfunctioning-shell-of-resistance-condition.md) | • The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](../core-rules/resistances.md) to elemental damage for one turn. |
+| Shell of Resistance | • Gortash has [Immunity](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage, [Resistance](../core-rules/resistances.md) to physical and elemental damage for one turn,*[See: Bugs]* an extra [Bonus Action](../core-rules/resources.md) and 3 m (10 ft) extra [Movement Speed](../core-rules/resources.md). |

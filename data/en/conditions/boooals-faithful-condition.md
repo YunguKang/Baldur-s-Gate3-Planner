@@ -43,7 +43,7 @@ Chance to apply Bleeding to targets.
 
 - [Kuo-Toa (creature)](https://bg3.wiki/wiki/Kuo-Toa_(creature))
 - [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter)
-- [Pooldripp](https://bg3.wiki/wiki/Pooldripp)
+- [Pooldripp](../creatures/pooldripp.md)
 
 ## Brief preview
 

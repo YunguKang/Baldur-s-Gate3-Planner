@@ -25,7 +25,7 @@ uids:
 
 **Ruptured**
 
-- Take 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) for each 1 m (3 ft) movement. Each time the damage is triggered, reduce the condition duration by 1.
+- Take 1d4 [Piercing](../core-rules/damage-types/piercing.md) for each 1 m (3 ft) movement. Each time the damage is triggered, reduce the condition duration by 1.
 
 ## Technical details
 
@@ -33,19 +33,19 @@ UID
 
 `BARBED_ARROW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BARBED_ARROW`
+[Stack ID](../core-rules/conditions.md): `BARBED_ARROW`
 
 ## Notes
 
 - The damage is only triggered by normal movement. Other forms of movement like teleporting, jumping, or being shoved do not activate the effect.
-- Creatures ordinarily immune to similar effects like [Bleeding](https://bg3.wiki/wiki/Bleeding) or [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) (such as [Undead](https://bg3.wiki/wiki/Undead) or [Constructs](https://bg3.wiki/wiki/Constructs)) are *still affected* by **Ruptured**.
+- Creatures ordinarily immune to similar effects like [Bleeding](bleeding.md) or [Gaping Wounds](gaping-wounds.md) (such as [Undead](../races/undead.md) or [Constructs](https://bg3.wiki/wiki/Constructs)) are *still affected* by **Ruptured**.
 
 ## Bugs
 
-- Some damage riders such as [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges), radiant damage from the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring) and [Psionic Overload](https://bg3.wiki/wiki/Psionic_Overload) increase the self-damage a character receives when moving.
+- Some damage riders such as [Lightning Charges](lightning-charges.md), radiant damage from the [Callous Glow Ring](../equipment/rings/callous-glow-ring.md) and [Psionic Overload](../features/illithid-powers/psionic-overload.md) increase the self-damage a character receives when moving.
 
 ## Sources of Ruptured
 
 - [Barbed Arrow](https://bg3.wiki/wiki/Barbed_Arrow)
-- [Hunter's Dagger](https://bg3.wiki/wiki/Hunter%27s_Dagger)
-- [Rupturing](https://bg3.wiki/wiki/Rupturing)
+- [Hunter's Dagger](../equipment/weapons/hunters-dagger.md)
+- [Rupturing](../features/passive/rupturing.md)

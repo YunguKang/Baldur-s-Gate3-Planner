@@ -24,8 +24,8 @@ uids:
 
 **Aid**
 
-- Hit point maximum increased by 5 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- Hit point maximum increases by a further 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) for every [Spell Slot Level](https://bg3.wiki/wiki/Spells#Spell_Slot_Levels) above 2 used.
+- Hit point maximum increased by 5 [Hit Points](../core-rules/hit-points.md).
+- Hit point maximum increases by a further 5 [Hit Points](../core-rules/hit-points.md) for every [Spell Slot Level](../spells/spells.md) above 2 used.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 `AID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AID`
+[Stack ID](../core-rules/conditions.md): `AID`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
@@ -44,7 +44,7 @@ UID
 ## Sources of Aid
 
 - [Scroll of Aid](https://bg3.wiki/wiki/Scroll_of_Aid)
-- [Absolute's Talisman: Aid](https://bg3.wiki/wiki/Absolute%27s_Talisman:_Aid)
-- [Aid](https://bg3.wiki/wiki/Aid)
-- [Khalid's Gift: Aid](https://bg3.wiki/wiki/Khalid%27s_Gift:_Aid)
+- [Absolute's Talisman: Aid](../spells/level-2/absolutes-talisman-aid.md)
+- [Aid](../spells/level-2/aid.md)
+- [Khalid's Gift: Aid](../spells/level-3/khalids-gift-aid.md)
 - [Shield of Devotion: Aid](https://bg3.wiki/wiki/Shield_of_Devotion:_Aid)

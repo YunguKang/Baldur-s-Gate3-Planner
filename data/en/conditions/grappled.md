@@ -31,9 +31,9 @@ uids:
 
 **Grappled**
 
-- Affected entity is [incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)) and cannot be damaged while held within the grapple. [Help](../features/actions/help.md) it to free it!
+- Affected entity is [incapacitated](technical/incapacitated-status-group.md) and cannot be damaged while held within the grapple. [Help](../features/actions/help.md) it to free it!
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -41,9 +41,9 @@ UID
 
 `GRAPPLED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Bugs
 

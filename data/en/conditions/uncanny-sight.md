@@ -26,12 +26,12 @@ wiki_categories:
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Allows the party to pass through the locked vine doors, including the one in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) at X: -351 Y: 581, behind which lies an alternative entrance to the [Underdark](https://bg3.wiki/wiki/Underdark). Only one party member needs to wear a mask to lead the whole party through the locked vine doors.
+- Allows the party to pass through the locked vine doors, including the one in the [Overgrown Tunnel](../locations/overgrown-tunnel.md) at X: -351 Y: 581, behind which lies an alternative entrance to the [Underdark](../locations/underdark.md). Only one party member needs to wear a mask to lead the whole party through the locked vine doors.
 
 ## Sources of Uncanny Sight
 
-- [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask)
+- [Whispering Mask](../equipment/headwear/whispering-mask.md)

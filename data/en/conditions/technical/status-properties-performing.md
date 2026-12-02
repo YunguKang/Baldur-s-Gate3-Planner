@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/Performing
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **Performing** is a [status property](https://bg3.wiki/wiki/Status_property).
 
@@ -27,10 +27,10 @@ wiki_categories:
 | [Divine Performance: New Light](https://bg3.wiki/wiki/Divine_Performance:_New_Light) | • Playing a thoughtful song, a reminder that even in darkness, light can shine through. |
 | [Divine Performance: Streets and Faces](https://bg3.wiki/wiki/Divine_Performance:_Streets_and_Faces) | • Playing a rich and warm song, a reminder of bustling streets. |
 | [Divine Performance: We Live Another Day](https://bg3.wiki/wiki/Divine_Performance:_We_Live_Another_Day) | • Playing a nostalgic and gentle song, evoking fond memories of time on the road. |
-| [Performing 'Bard Dance'](https://bg3.wiki/wiki/Performing_%27Bard_Dance%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Of Divinity and Sin'](https://bg3.wiki/wiki/Performing_%27Of_Divinity_and_Sin%27) | • Playing a mysterious tune. Perform the same song nearby to join in. |
-| [Performing 'Old Time Battles'](https://bg3.wiki/wiki/Performing_%27Old_Time_Battles%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Sing for Me'](https://bg3.wiki/wiki/Performing_%27Sing_for_Me%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Power'](https://bg3.wiki/wiki/Performing_%27The_Power%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Queen's High Seas'](https://bg3.wiki/wiki/Performing_%27The_Queen%27s_High_Seas%27) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Bard Dance'](https://bg3.wiki/wiki/Performing_'Bard_Dance') | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Of Divinity and Sin'](https://bg3.wiki/wiki/Performing_'Of_Divinity_and_Sin') | • Playing a mysterious tune. Perform the same song nearby to join in. |
+| [Performing 'Old Time Battles'](https://bg3.wiki/wiki/Performing_'Old_Time_Battles') | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Sing for Me'](https://bg3.wiki/wiki/Performing_'Sing_for_Me') | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Power'](https://bg3.wiki/wiki/Performing_'The_Power') | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Queen's High Seas'](https://bg3.wiki/wiki/Performing_'The_Queen's_High_Seas') | • Playing a tune. Perform the same song nearby to join in. |
 | [Poor Performance](https://bg3.wiki/wiki/Poor_Performance) | • Maybe you'd better stop, before anyone starts throwing rocks. |

@@ -25,8 +25,8 @@ uids:
 
 **Pact Weapon**
 
-- The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficiency) with it. The weapon's damage is magical.
-- The weapon uses the caster's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and damage rolls.
+- The warlock bound to this weapon is always [Proficient](../core-rules/proficiency.md) with it. The weapon's damage is magical.
+- The weapon uses the caster's [Charisma modifier](../core-rules/abilities.md) for [Attack Rolls](../core-rules/attacks.md) and damage rolls.
 - Prevents the weapon from being dropped or otherwise disarmed.
 
 ## Technical details
@@ -35,21 +35,21 @@ UID
 
 `PACT_BLADE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PACT_BLADE`
+[Stack ID](../core-rules/conditions.md): `PACT_BLADE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Pact Weapon
 
-- [Pactbound Battleaxe](https://bg3.wiki/wiki/Pactbound_Battleaxe)
-- [Pactbound Glaive](https://bg3.wiki/wiki/Pactbound_Glaive)
-- [Pactbound Greatsword](https://bg3.wiki/wiki/Pactbound_Greatsword)
-- [Pactbound Rapier](https://bg3.wiki/wiki/Pactbound_Rapier)
-- [Pactbound Trident](https://bg3.wiki/wiki/Pactbound_Trident)
-- [Pactbound Warhammer](https://bg3.wiki/wiki/Pactbound_Warhammer)
-- [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon)
+- [Pactbound Battleaxe](../equipment/weapons/pactbound-battleaxe.md)
+- [Pactbound Glaive](../equipment/weapons/pactbound-glaive.md)
+- [Pactbound Greatsword](../equipment/weapons/pactbound-greatsword.md)
+- [Pactbound Rapier](../equipment/weapons/pactbound-rapier.md)
+- [Pactbound Trident](../equipment/weapons/pactbound-trident.md)
+- [Pactbound Warhammer](../equipment/weapons/pactbound-warhammer.md)
+- [Bind Pact Weapon](../features/actions/bind-pact-weapon.md)
 
 ## Conditions with the same stack ID
 
@@ -63,5 +63,5 @@ PACT_BLADE
 
 | Condition | Effects |
 |---|---|
-| [Hexed Weapon](https://bg3.wiki/wiki/Hexed_Weapon) | • The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficient) with it.<br>• The weapon's damage is magical and uses the warlock's [Charisma](https://bg3.wiki/wiki/Charisma) modifier.<br>• When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) will be applied to the target. |
-| Pact Weapon | • The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficiency) with it. The weapon's damage is magical.<br>• The weapon uses the caster's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and damage rolls.<br>• Prevents the weapon from being dropped or otherwise disarmed. |
+| [Hexed Weapon](hexed-weapon.md) | • The warlock bound to this weapon is always [Proficient](../core-rules/proficiency.md) with it.<br>• The weapon's damage is magical and uses the warlock's [Charisma](../core-rules/abilities/charisma.md) modifier.<br>• When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](hexblades-curse-condition.md) will be applied to the target. |
+| Pact Weapon | • The warlock bound to this weapon is always [Proficient](../core-rules/proficiency.md) with it. The weapon's damage is magical.<br>• The weapon uses the caster's [Charisma modifier](../core-rules/abilities.md) for [Attack Rolls](../core-rules/attacks.md) and damage rolls.<br>• Prevents the weapon from being dropped or otherwise disarmed. |

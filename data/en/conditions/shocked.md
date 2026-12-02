@@ -25,7 +25,7 @@ uids:
 
 **Shocked**
 
-- Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction) and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using [Dexterity](https://bg3.wiki/wiki/Dexterity).
+- Cannot take [Reactions](../core-rules/resources.md) and has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Dexterity](../core-rules/abilities/dexterity.md).
 
 ## Technical details
 
@@ -33,20 +33,20 @@ UID
 
 `SHOCKED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHOCKED`
+[Stack ID](../core-rules/conditions.md): `SHOCKED`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- [Resistance](https://bg3.wiki/wiki/Resistance) to lightning damage does not prevent a creature from being shocked. However, the condition [Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance) does.
-- Only blocks usage of the reaction resource, other [Reactions](https://bg3.wiki/wiki/Reactions) that don't use the resource are not blocked.
+- [Resistance](../core-rules/resistances.md) to lightning damage does not prevent a creature from being shocked. However, the condition [Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance) does.
+- Only blocks usage of the reaction resource, other [Reactions](../core-rules/reactions.md) that don't use the resource are not blocked.
 
 ## Sources of Shocked
 
-- [Countershock](https://bg3.wiki/wiki/Countershock)
+- [Countershock](../features/passive/countershock.md)
 - [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting)
 - [Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting)
 - [Lightning Breath (Ansur)](https://bg3.wiki/wiki/Lightning_Breath_(Ansur))
@@ -67,5 +67,5 @@ SHOCKED
 
 | Condition | Effects |
 |---|---|
-| [Electrocuted](https://bg3.wiki/wiki/Electrocuted) | • Takes 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage at the start of each turn. |
-| Shocked | • Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction) and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using [Dexterity](https://bg3.wiki/wiki/Dexterity). |
+| [Electrocuted](electrocuted.md) | • Takes 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage at the start of each turn. |
+| Shocked | • Cannot take [Reactions](../core-rules/resources.md) and has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Dexterity](../core-rules/abilities/dexterity.md). |

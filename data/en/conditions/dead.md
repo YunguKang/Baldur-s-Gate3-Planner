@@ -33,7 +33,7 @@ wiki_categories:
 
 ## Notes
 
-- If a fallen player character, [companion](../characters/companions.md), or [hireling](https://bg3.wiki/wiki/Hireling) dies and its body is unavailable, a [Soul Echo](https://bg3.wiki/wiki/Soul_Echo) appears instead.
+- If a fallen player character, [companion](../characters/companions.md), or [hireling](../core-rules/hirelings.md) dies and its body is unavailable, a [Soul Echo](https://bg3.wiki/wiki/Soul_Echo) appears instead.
 - This condition can be removed from hirelings, the player character, and their companions with [Revivify](../spells/level-3/revivify.md), a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md), the [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection) or through [Withers'](../creatures/withers.md) services.
   - Non-playable characters cannot be revived after dying.
   - In most cases, companions who die before recruitment – or during certain [plot events](../characters/companions.md) – cannot be revived.

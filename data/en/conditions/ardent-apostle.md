@@ -33,8 +33,8 @@ UID
 
 ## Sources of Ardent Apostle
 
-- Removing [Armour](../equipment/armour/armour.md) before letting [Abdirak](https://bg3.wiki/wiki/Abdirak) hit a party member in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum).
+- Removing [Armour](../equipment/armour/armour.md) before letting [Abdirak](../creatures/abdirak.md) hit a party member in the [Shattered Sanctum](../locations/shattered-sanctum.md).
 
 ## Notes
 
-- This condition is temporary and is removed once [Loviatar's Love](https://bg3.wiki/wiki/Loviatar's_Love) is obtained.[*verify*]
+- This condition is temporary and is removed once [Loviatar's Love](loviatars-love.md) is obtained.[*verify*]

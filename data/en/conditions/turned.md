@@ -27,16 +27,16 @@ uids:
 - A turned creature must spend its turns trying to move as far away from the creature which turned it as possible.
 - It cannot willingly move to a space within 9 m (30 ft) of that creature.
 - It also cannot take [Reactions](../core-rules/resources.md).
-- For its [Actions](../core-rules/resources.md), it can use only the [Dash](https://bg3.wiki/wiki/Dash) action or try to escape from an effect that prevents it from moving.
+- For its [Actions](../core-rules/resources.md), it can use only the [Dash](../features/actions/dash.md) action or try to escape from an effect that prevents it from moving.
 - **The condition ends upon taking damage.**
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TURNED`
+[Stack ID](../core-rules/conditions.md): `TURNED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Fleeing](https://bg3.wiki/wiki/SG_Fleeing)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Fleeing](technical/fleeing-status-group.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -44,8 +44,8 @@ uids:
 
 ## Sources of Turned
 
-- [Sanctified Weapon](https://bg3.wiki/wiki/Sanctified_Weapon)
-- [Turn the Faithless](https://bg3.wiki/wiki/Turn_the_Faithless)
-- [Turn the Unholy](https://bg3.wiki/wiki/Turn_the_Unholy)
-- [Turn Undead](https://bg3.wiki/wiki/Turn_Undead)
-- [Sacred Munitions](https://bg3.wiki/wiki/Sacred_Munitions)
+- [Sanctified Weapon](../features/passive/sanctified-weapon.md)
+- [Turn the Faithless](../features/actions/turn-the-faithless.md)
+- [Turn the Unholy](../features/actions/turn-the-unholy.md)
+- [Turn Undead](../features/actions/turn-undead.md)
+- [Sacred Munitions](../features/actions/sacred-munitions.md)

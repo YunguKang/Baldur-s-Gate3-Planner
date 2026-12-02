@@ -33,11 +33,11 @@ UID
 
 `MADNESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MADNESS`
+[Stack ID](../core-rules/conditions.md): `MADNESS`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Mad](https://bg3.wiki/wiki/SG_Mad)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -45,8 +45,8 @@ UID
 
 ## Sources of Madness
 
-- [Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu%27s_Gift_(condition))
-- [Flail of Dread Skulls](https://bg3.wiki/wiki/Flail_of_Dread_Skulls)
+- [Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu's_Gift_(condition))
+- [Flail of Dread Skulls](../equipment/weapons/flail-of-dread-skulls.md)
 - [Toxic Secretions](https://bg3.wiki/wiki/Toxic_Secretions)
 - [Multiattack (Flind)](https://bg3.wiki/wiki/Multiattack_(Flind))
 - [Flail of Madness](https://bg3.wiki/wiki/Flail_of_Madness)
@@ -64,5 +64,5 @@ MADNESS
 | Condition | Effects |
 |---|---|
 | [Confused](https://bg3.wiki/wiki/Confused) | • Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
-| [Insanity's Kiss](https://bg3.wiki/wiki/Insanity%27s_Kiss_(condition)) | • [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration. |
+| [Insanity's Kiss](https://bg3.wiki/wiki/Insanity's_Kiss_(condition)) | • [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration. |
 | Madness | • [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity. |

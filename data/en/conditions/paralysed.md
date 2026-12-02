@@ -25,21 +25,21 @@ wiki_categories:
 - Affected entity can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 - Attacks against the entity are always [critical hits](../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
 - Attack rolls against the entity have [Advantage](../core-rules/advantage.md).
-- Affected entity automatically fails all [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity automatically fails all [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](https://bg3.wiki/wiki/SG_Paralyzed)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](technical/paralyzed-status-group.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Paralysed
 
 - [Ingested Karabasan's Gift](https://bg3.wiki/wiki/Ingested_Karabasan's_Gift)
 - [Caustic Strikes](https://bg3.wiki/wiki/Caustic_Strikes)
-- [Paralysing Critical](https://bg3.wiki/wiki/Paralysing_Critical)
+- [Paralysing Critical](../features/passive/paralysing-critical.md)
 - [Choking Wail](https://bg3.wiki/wiki/Choking_Wail)
 - [Claws (Animate Dead Ghoul)](https://bg3.wiki/wiki/Claws_(Animate_Dead_Ghoul))
 - [Claws (Danse Macabre)](https://bg3.wiki/wiki/Claws_(Danse_Macabre))
@@ -48,10 +48,10 @@ wiki_categories:
 - [Claws (Ghast)](https://bg3.wiki/wiki/Claws_(Ghast))
 - [Claws (Ghoul)](https://bg3.wiki/wiki/Claws_(Ghoul))
 - [Claws (Meenlock)](https://bg3.wiki/wiki/Claws_(Meenlock))
-- [Ghoulish Touch](https://bg3.wiki/wiki/Ghoulish_Touch)
+- [Ghoulish Touch](../spells/level-1/ghoulish-touch.md)
 - [Multiattack (Flind)](https://bg3.wiki/wiki/Multiattack_(Flind))
 - [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray)
-- [Paralyzing Ray](https://bg3.wiki/wiki/Paralyzing_Ray)
+- [Paralyzing Ray](../spells/level-3/paralyzing-ray.md)
 - [Flail of Paralysis](https://bg3.wiki/wiki/Flail_of_Paralysis)
 
 ## Creatures with Paralysed

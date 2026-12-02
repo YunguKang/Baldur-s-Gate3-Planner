@@ -25,7 +25,7 @@ uids:
 
 **Malfunctioning Shell of Resistance**
 
-- The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](https://bg3.wiki/wiki/Vulnerable) to elemental damage for one turn.
+- The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](../core-rules/resistances.md) to elemental damage for one turn.
 
 ## Technical details
 
@@ -33,18 +33,18 @@ UID
 
 `WYR_GORTASH_SHIELD_DEBUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_GORTASH_SHIELD`
+[Stack ID](../core-rules/conditions.md): `WYR_GORTASH_SHIELD`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Notes
 
-- Gortash receives vulnerability to [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), [Thunder](https://bg3.wiki/wiki/Thunder), [Poison](https://bg3.wiki/wiki/Poison), [Necrotic](https://bg3.wiki/wiki/Necrotic), and [Radiant](https://bg3.wiki/wiki/Radiant) damage.
-  - Although often referred to as "elemental damage", Gortash does not receive vulnerability to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- Gortash receives vulnerability to [Cold](../core-rules/damage-types/cold.md), [Fire](../core-rules/damage-types/fire.md), [Lightning](../core-rules/damage-types/lightning.md), [Thunder](../core-rules/damage-types/thunder.md), [Poison](../core-rules/damage-types/poison.md), [Necrotic](../core-rules/damage-types/necrotic.md), and [Radiant](../core-rules/damage-types/radiant.md) damage.
+  - Although often referred to as "elemental damage", Gortash does not receive vulnerability to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Sources of Malfunctioning Shell of Resistance
 
@@ -62,5 +62,5 @@ WYR_GORTASH_SHIELD
 
 | Condition | Effects |
 |---|---|
-| Malfunctioning Shell of Resistance | • The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](https://bg3.wiki/wiki/Vulnerable) to elemental damage for one turn. |
-| [Shell of Resistance](https://bg3.wiki/wiki/Shell_of_Resistance_(condition)) | • Gortash has [Immunity](https://bg3.wiki/wiki/Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage, [Resistance](https://bg3.wiki/wiki/Resistance) to physical and elemental damage for one turn,*[[See: Bugs](https://bg3.wiki/wiki/Shell_of_Resistance_(condition)#Bugs)]* an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and 3 m (10 ft) extra [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed). |
+| Malfunctioning Shell of Resistance | • The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](../core-rules/resistances.md) to elemental damage for one turn. |
+| [Shell of Resistance](shell-of-resistance-condition.md) | • Gortash has [Immunity](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage, [Resistance](../core-rules/resistances.md) to physical and elemental damage for one turn,*[[See: Bugs](shell-of-resistance-condition.md)]* an extra [Bonus Action](../core-rules/resources.md) and 3 m (10 ft) extra [Movement Speed](../core-rules/resources.md). |

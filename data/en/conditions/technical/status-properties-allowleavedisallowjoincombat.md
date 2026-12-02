@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/AllowLeaveDisallowJoinCombat
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **AllowLeaveDisallowJoinCombat** is a [status property](https://bg3.wiki/wiki/Status_property).
 
@@ -21,4 +21,4 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | • Has sunk into a magical coma deep enough to imitate death<br>• [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage, and Disease and Poison no longer have any effect<br>• Removed when [Helped](https://bg3.wiki/wiki/Help) |
+| [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | • Has sunk into a magical coma deep enough to imitate death<br>• [Resistant](../../core-rules/damage.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage, and Disease and Poison no longer have any effect<br>• Removed when [Helped](../../features/actions/help.md) |

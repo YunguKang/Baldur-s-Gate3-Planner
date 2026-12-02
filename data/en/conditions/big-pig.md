@@ -27,7 +27,7 @@ uids:
 
 - Pigs are smart and pigs are fun - that's why Dolly made you one!
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,13 +35,13 @@ UID
 
 `SCL_PIXIEBELL_BOAR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
 
 ## Creature: Boar
 
-| [STR](https://bg3.wiki/wiki/Strength) **13** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **11** | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) |
+| [STR](../core-rules/abilities/strength.md) **13** (+1) | [DEX](../core-rules/abilities/dexterity.md) **11** | [CON](../core-rules/abilities/constitution.md) **12** (+1) |
 |---|---|---|
 | Hit Points | Hit Points | 11 |
 | Armour Class | Armour Class | 11 |
@@ -71,9 +71,9 @@ POLYMORPH
 | [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
 | [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
 | Big Pig | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
-| [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle) | • Want to converse like a cow? Dolly Thrice will show you how. |
+| [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
 | [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
+| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
 | [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
-| [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) | • If you do not want to think, Dolly Thrice will make you shrink. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
+| [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

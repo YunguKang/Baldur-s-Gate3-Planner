@@ -21,11 +21,11 @@ uids:
 
 # Dark Lady's Grace
 
-> See also: [Dark Lady's Awareness](https://bg3.wiki/wiki/Dark_Lady%27s_Awareness) and [Dark Lady's Erudition](https://bg3.wiki/wiki/Dark_Lady%27s_Erudition)
+> See also: [Dark Lady's Awareness](dark-ladys-awareness.md) and [Dark Lady's Erudition](dark-ladys-erudition.md)
 
 **Dark Lady's Grace**
 
-- Has earned Shar's approval through their charming nature. Has a +5 bonus to [Charisma](https://bg3.wiki/wiki/Charisma) until finishing a [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- Has earned Shar's approval through their charming nature. Has a +5 bonus to [Charisma](../core-rules/abilities/charisma.md) until finishing a [Long Rest](../core-rules/resting.md)
 
 ## Technical details
 
@@ -35,9 +35,9 @@ UID
 
 ## Sources of Dark Lady's Grace
 
-- Pass a DC 14 [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the center statue.
+- Pass a DC 14 [Charisma](../core-rules/abilities/charisma.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the center statue.
 
 ## Notes
 
 - This bonus is only applied to the character who interacts with the statue.
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart) can skip the saving throw with a unique dialogue option unless the party has freed the [Nightsong](https://bg3.wiki/wiki/Aylin), in which case she instead rolls with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Shadowheart](../creatures/shadowheart.md) can skip the saving throw with a unique dialogue option unless the party has freed the [Nightsong](../creatures/aylin.md), in which case she instead rolls with [Disadvantage](../core-rules/advantage.md).

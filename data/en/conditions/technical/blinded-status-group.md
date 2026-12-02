@@ -13,56 +13,56 @@ wiki_categories:
 
 # Blinded (status group)
 
-> This page is about the status group. For the condition, see [Blinded (condition)](https://bg3.wiki/wiki/Blinded_(condition)).
+> This page is about the status group. For the condition, see [Blinded (condition)](../blinded.md).
 
-**Blinded** is a [status group](https://bg3.wiki/wiki/Status_group). This group includes vision-impairing status similar to [Blinded](https://bg3.wiki/wiki/Blinded). While blinded by one of these conditions, many [reactions](https://bg3.wiki/wiki/Reaction) will be unavailable such as [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke), or [Deflect Missiles](https://bg3.wiki/wiki/Deflect_Missiles). Creatures who do not rely on vision will generally be immune to all blinding conditions.
+**Blinded** is a [status group](https://bg3.wiki/wiki/Status_group). This group includes vision-impairing status similar to [Blinded](../blinded.md). While blinded by one of these conditions, many [reactions](../../core-rules/resources.md) will be unavailable such as [Opportunity Attack](../../features/passive/opportunity-attack.md), [Hellish Rebuke](../../spells/level-1/hellish-rebuke.md), or [Deflect Missiles](../../features/passive/deflect-missiles.md). Creatures who do not rely on vision will generally be immune to all blinding conditions.
 
 ## Removal
 
 The following items remove all conditions in this status group:
 
-- [Remedial Potion](https://bg3.wiki/wiki/Remedial_Potion)
-- [Arrow of Salving](https://bg3.wiki/wiki/Arrow_of_Salving)
-- [Noblestalk](https://bg3.wiki/wiki/Noblestalk)
-- [Jhannyl's Gloves](https://bg3.wiki/wiki/Jhannyl%27s_Gloves)
+- [Remedial Potion](../../items/consumables/remedial-potion.md)
+- [Arrow of Salving](../../items/consumables/arrow-of-salving.md)
+- [Noblestalk](../../items/other/noblestalk.md)
+- [Jhannyl's Gloves](https://bg3.wiki/wiki/Jhannyl's_Gloves)
 
 The following spells/actions remove all conditions in this status group:
 
-- [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration)
-- [Heal](https://bg3.wiki/wiki/Heal)
+- [Lesser Restoration](../../spells/level-2/lesser-restoration.md)
+- [Heal](../../spells/level-6/heal.md)
 
 ## Immunity
 
 The following items grant immunity to all conditions in this status group:
 
-- [Eversight Ring](https://bg3.wiki/wiki/Eversight_Ring)
-- [Steelwatcher Helmet](https://bg3.wiki/wiki/Steelwatcher_Helmet)
-- [Helldusk Helmet](https://bg3.wiki/wiki/Helldusk_Helmet)
-- [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening)
+- [Eversight Ring](../../equipment/rings/eversight-ring.md)
+- [Steelwatcher Helmet](../../equipment/headwear/steelwatcher-helmet.md)
+- [Helldusk Helmet](../../equipment/headwear/helldusk-helmet.md)
+- [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md)
 
 The following passive features grant immunity to all conditions in this status group:
 
-- [Blindsight](https://bg3.wiki/wiki/Blindsight)
+- [Blindsight](../../features/passive/blindsight.md)
 - [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness)
-- [Shar's Sight](https://bg3.wiki/wiki/Shar%27s_Sight)
+- [Shar's Sight](https://bg3.wiki/wiki/Shar's_Sight)
 
 The following creatures possess immunity to all conditions in this status group:
 
 - [Bat](https://bg3.wiki/wiki/Bat_(creature))
 - [Dryad (Conjure Woodland Being)](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being))
-- [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith_(creature))
+- [Guardian of Faith](../../creatures/guardian-of-faith-creature.md)
 - [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon_(greataxe))
 - [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian)
 - [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice)
 - [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry)
-- [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)
-- [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper)
+- [Dark Justiciar](../../races/dark-justiciar.md)
+- [Shadow Creeper](../../creatures/shadow-creeper.md)
 - [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight)
 - [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound)
 - [Shadow-Cursed Vine Blight](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
-- [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer)
-- [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
-- [Tentacle](https://bg3.wiki/wiki/Tentacle)
+- [Intellect Devourer](../../creatures/intellect-devourer.md)
+- [The Netherbrain](../../creatures/the-netherbrain.md)
+- [Tentacle](../../creatures/tentacle.md)
 
 The following conditions grant immunity to all conditions in this status group:
 
@@ -72,11 +72,11 @@ The following conditions grant immunity to all conditions in this status group:
 
 | Condition | Effects |
 |---|---|
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) | • The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• At the end of each turn, the affected creature makes a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). If successful, the condition is removed. |
-| [Blinded](https://bg3.wiki/wiki/Blinded) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| [Blindness](https://bg3.wiki/wiki/Blindness_(condition)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• At the end of each turn, the affected creature rolls a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against the [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) of the caster. If successful, the condition is removed. |
-| [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft). • Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| [Miasmic Mists Aura](https://bg3.wiki/wiki/Miasmic_Mists_Aura) | • At the start of Cazador's turns, this creature may become [Blinded](https://bg3.wiki/wiki/Blinded) and take 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) while within 4 m (13 ft) of the vampire. |
-| [Stricken With Blinding Sickness](https://bg3.wiki/wiki/Stricken_With_Blinding_Sickness) | • Fingernails of searing pain dig into the affected entity's eyes. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and is also [Blinded](https://bg3.wiki/wiki/Blinded_(condition)). |
-| [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | • Affected entity is Blinded and Poisoned.<br>• Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and its range of attacks and spells is reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Checks). |
+| [Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam)) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md). |
+| [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) | • The affected creature has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). If successful, the condition is removed. |
+| [Blinded](../blinded.md) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md). |
+| [Blindness](https://bg3.wiki/wiki/Blindness_(condition)) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).<br>• At the end of each turn, the affected creature rolls a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) against the [Spell Save DC](../../core-rules/dice-rolls.md) of the caster. If successful, the condition is removed. |
+| [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft). • Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md). |
+| [Miasmic Mists Aura](https://bg3.wiki/wiki/Miasmic_Mists_Aura) | • At the start of Cazador's turns, this creature may become [Blinded](../blinded.md) and take 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) while within 4 m (13 ft) of the vampire. |
+| [Stricken With Blinding Sickness](https://bg3.wiki/wiki/Stricken_With_Blinding_Sickness) | • Fingernails of searing pain dig into the affected entity's eyes. It has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md), and is also [Blinded](../blinded.md). |
+| [Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice) | • Affected entity is Blinded and Poisoned.<br>• Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).<br>• Suffers [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md). |

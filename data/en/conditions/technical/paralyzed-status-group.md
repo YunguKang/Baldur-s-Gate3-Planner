@@ -19,31 +19,31 @@ wiki_categories:
 
 The following items remove all conditions in this status group:
 
-- [Arrow of Salving](https://bg3.wiki/wiki/Arrow_of_Salving)
-- [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement)
-- [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer)
-- [Remedial Potion](https://bg3.wiki/wiki/Remedial_Potion)
-- [Jhannyl's Gloves](https://bg3.wiki/wiki/Jhannyl%27s_Gloves)
+- [Arrow of Salving](../../items/consumables/arrow-of-salving.md)
+- [Elixir of Guileful Movement](../../items/consumables/elixir-of-guileful-movement.md)
+- [Orphic Hammer](../../equipment/weapons/orphic-hammer.md)
+- [Remedial Potion](../../items/consumables/remedial-potion.md)
+- [Jhannyl's Gloves](https://bg3.wiki/wiki/Jhannyl's_Gloves)
 
 The following spells/actions remove all conditions in this status group:
 
-- [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration)
-- [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike)
+- [Lesser Restoration](../../spells/level-2/lesser-restoration.md)
+- [Unshackling Strike](../../features/actions/unshackling-strike.md)
 
 ## Immunity
 
 The following items grant immunity to all conditions in this status group:
 
-- [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement)
-- [Ring of Free Action](https://bg3.wiki/wiki/Ring_of_Free_Action)
+- [Elixir of Guileful Movement](../../items/consumables/elixir-of-guileful-movement.md)
+- [Ring of Free Action](../../equipment/rings/ring-of-free-action.md)
 
 The following spells/actions grant immunity to all conditions in this status group:
 
-- [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
+- [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)
 
 The following passive features grant immunity to all conditions in this status group:
 
-- [Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step)
+- [Nature's Step](https://bg3.wiki/wiki/Nature's_Step)
 
 The following conditions grant immunity to all conditions in this status group:
 
@@ -53,16 +53,16 @@ The following conditions grant immunity to all conditions in this status group:
 
 | Condition | Effects |
 |---|---|
-| [Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition)) | • Cannot move.<br>• Cannot take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction). |
-| [Gossamer Tomb](https://bg3.wiki/wiki/Gossamer_Tomb_(condition)) | • This creature is entombed in [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)) spider silk, and cannot move or take actions. Unless the silk is removed with [Acid](https://bg3.wiki/wiki/Acid) or [Fire](https://bg3.wiki/wiki/Fire) damage, it will explode, dealing 10d8 [Poison](https://bg3.wiki/wiki/Poison)*[[See: Bugs](https://bg3.wiki/wiki/Gossamer_Tomb_(condition)#Bugs)]* to the entombed creature. |
-| [Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition)) | • Affected entity can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).<br>• Attacks against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• Attacks against the entity are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) if the attacker is within 3 m (10 ft).<br>• Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• At the end of each turn, the affected entity makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a successful save, the condition is removed. |
-| [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition)) | • Affected entity can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).<br>• Attacks against the entity automatically succeed their [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).<br>• Attacks against the entity are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) if the attacker is within Range: 3 m (10 ft).<br>• Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• At the end of each turn, the affected entity makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a successful save, the condition is removed. |
+| [Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition)) | • Cannot move.<br>• Cannot take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md). |
+| [Gossamer Tomb](https://bg3.wiki/wiki/Gossamer_Tomb_(condition)) | • This creature is entombed in [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)) spider silk, and cannot move or take actions. Unless the silk is removed with [Acid](../../core-rules/damage-types/acid.md) or [Fire](../../core-rules/damage-types/fire.md) damage, it will explode, dealing 10d8 [Poison](../../core-rules/damage-types/poison.md)*[[See: Bugs](https://bg3.wiki/wiki/Gossamer_Tomb_(condition)#Bugs)]* to the entombed creature. |
+| [Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition)) | • Affected entity can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).<br>• Attacks against the entity have [Advantage](../../core-rules/advantage.md).<br>• Attacks against the entity are always [Critical Hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).<br>• Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• At the end of each turn, the affected entity makes a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). On a successful save, the condition is removed. |
+| [Hold Person](../hold-person-condition.md) | • Affected entity can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).<br>• Attacks against the entity automatically succeed their [Attack Roll](../../core-rules/attacks.md).<br>• Attacks against the entity are always [Critical Hits](../../core-rules/critical-hit.md) if the attacker is within Range: 3 m (10 ft).<br>• Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• At the end of each turn, the affected entity makes a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). On a successful save, the condition is removed. |
 | [Infernal Stun](https://bg3.wiki/wiki/Infernal_Stun) | • This creature cannot move or act, and Raphael can [Soul Drain](https://bg3.wiki/wiki/Soul_Drain) it at will. |
-| [Paralysed](https://bg3.wiki/wiki/Paralysed_(Karabasan%27s_Gift)) | • Creature is [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition))<br>• [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.<br>• Automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)<br>• Any Attack Roll made against this creature by an attacker within 3 m (10 ft) automatically hits and is an automatic [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) |
-| [Paralysed](https://bg3.wiki/wiki/Paralysed) | • Affected entity can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).<br>• Attacks against the entity are always [critical hits](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 3 m (10 ft).<br>• Attack rolls against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Soul Caged](https://bg3.wiki/wiki/Soul_Caged_(Mind_Flayer_Colony)) | • A Soul Cage binds the [Nightsong](https://bg3.wiki/wiki/Aylin) as an engine for Ketheric's [Immunity](https://bg3.wiki/wiki/Immunity) to all damage.<br>• The Nightsong can be [Helped](https://bg3.wiki/wiki/Help) out of the Soul Cage. |
-| [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | • Affected entity is [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Paralysed](https://bg3.wiki/wiki/Paralysed)<br>• Lasts until affected entity has made a successful [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
+| [Paralysed](https://bg3.wiki/wiki/Paralysed_(Karabasan's_Gift)) | • Creature is [Incapacitated](../incapacitated-condition.md)<br>• [Vulnerable](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.<br>• Automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md)<br>• Any Attack Roll made against this creature by an attacker within 3 m (10 ft) automatically hits and is an automatic [Critical Hit](../../core-rules/critical-hit.md) |
+| [Paralysed](../paralysed.md) | • Affected entity can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).<br>• Attacks against the entity are always [critical hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).<br>• Attack rolls against the entity have [Advantage](../../core-rules/advantage.md).<br>• Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md). |
+| [Soul Caged](https://bg3.wiki/wiki/Soul_Caged_(Mind_Flayer_Colony)) | • A Soul Cage binds the [Nightsong](../../creatures/aylin.md) as an engine for Ketheric's [Immunity](../../core-rules/resistances.md) to all damage.<br>• The Nightsong can be [Helped](../../features/actions/help.md) out of the Soul Cage. |
+| [Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) | • Affected entity is [Poisoned](../poisoned.md) and [Paralysed](../paralysed.md)<br>• Lasts until affected entity has made a successful [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). |
 
 ## Notes
 
-- The [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement) can prevent paralysis, but its ability to remove it needs verification.
+- The [Elixir of Guileful Movement](../../items/consumables/elixir-of-guileful-movement.md) can prevent paralysis, but its ability to remove it needs verification.

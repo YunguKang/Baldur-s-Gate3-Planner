@@ -23,7 +23,7 @@ uids:
 
 **A Most Bloody Inheritance**
 
-- The Dread Lord Bhaal looks favourably on his chosen. You can cast [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) and your [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) requirement is reduced by 2. This effect can stack.
+- The Dread Lord Bhaal looks favourably on his chosen. You can cast [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) and your [Critical Hit](../core-rules/critical-hit.md) [Attack Roll](../core-rules/attacks.md) requirement is reduced by 2. This effect can stack.
 
 ## Technical details
 
@@ -31,14 +31,14 @@ UID
 
 `END_ALLYABILITIES_BHAALBUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Grants:
 
-- **[Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (Bonus Action)**: Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned_(Condition)) until the end of its next turn. **Tactician difficulty:** This action does not require [concentration](https://bg3.wiki/wiki/Concentration). (Recharge: Per turn.)
+- **[Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (Bonus Action)**: Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be [Stunned](stunned.md) until the end of its next turn. **Tactician difficulty:** This action does not require [concentration](../core-rules/concentration.md). (Recharge: Per turn.)
 
 ## Sources of A Most Bloody Inheritance
 
-- This condition is granted to the full party upon reaching [High Hall](https://bg3.wiki/wiki/High_Hall) during the final stages of the quest [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), as a reward to [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) for defeating [Orin](https://bg3.wiki/wiki/Orin) and becoming Bhaal's chosen.
+- This condition is granted to the full party upon reaching [High Hall](../locations/high-hall.md) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward to [The Dark Urge](../creatures/the-dark-urge-origin.md) for defeating [Orin](../creatures/orin.md) and becoming Bhaal's chosen.

@@ -33,6 +33,6 @@ UID
 
 `PLANT_GROWTH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PLANT_GROWTH`
+[Stack ID](../core-rules/conditions.md): `PLANT_GROWTH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_DifficultTerrain](https://bg3.wiki/wiki/SG_DifficultTerrain)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)

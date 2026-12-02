@@ -32,10 +32,10 @@ UID
 
 `END_ALLYBUFF_HALSIN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `END_ALLYBUFF_HALSIN`
+[Stack ID](../core-rules/conditions.md): `END_ALLYBUFF_HALSIN`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Spirit of the Land
 
-- Granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), as a reward for completing [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and gaining [Halsin](https://bg3.wiki/wiki/Halsin) as an ally during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+- Granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward for completing [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and gaining [Halsin](../creatures/halsin.md) as an ally during [Gather Your Allies](../quests/gather-your-allies-quest.md).

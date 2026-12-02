@@ -26,9 +26,9 @@ uids:
 
 **Hexed Weapon**
 
-- The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficient) with it.
-- The weapon's damage is magical and uses the warlock's [Charisma](https://bg3.wiki/wiki/Charisma) modifier.
-- When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) will be applied to the target.
+- The warlock bound to this weapon is always [Proficient](../core-rules/proficiency.md) with it.
+- The weapon's damage is magical and uses the warlock's [Charisma](../core-rules/abilities/charisma.md) modifier.
+- When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](hexblades-curse-condition.md) will be applied to the target.
 
 ## Technical details
 
@@ -36,29 +36,29 @@ UID
 
 `HEXBLADE_BIND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PACT_BLADE`
+[Stack ID](../core-rules/conditions.md): `PACT_BLADE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Hexblade's Curse
 
-**[Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition))**
+**[Hexblade's Curse](hexblades-curse-condition.md)**
 
-- Cursed by a Hexblade warlock. The warlock who cursed this entity adds their [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) to damage rolls against them. The number they need to [roll](https://bg3.wiki/wiki/Attack_roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking this entity is also reduced by 1.
+- Cursed by a Hexblade warlock. The warlock who cursed this entity adds their [proficiency bonus](../core-rules/proficiency.md) to damage rolls against them. The number they need to [roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking this entity is also reduced by 1.
 
 ## Notes
 
-- The roll to apply Hexblade's Curse is a d20 with no modifiers which must roll at least 17. This means it has a fixed 20% chance to apply and is unaffected by anything that adjusts dice rolls such as [Advantage](https://bg3.wiki/wiki/Advantage).
+- The roll to apply Hexblade's Curse is a d20 with no modifiers which must roll at least 17. This means it has a fixed 20% chance to apply and is unaffected by anything that adjusts dice rolls such as [Advantage](../core-rules/advantage.md).
 - The duration for Hexblade's Curse cannot be refreshed by attacking with a Hexed Weapon. It can only be applied to targets that are not currently cursed.
 
 ## Sources of Hexed Weapon
 
-- [Pactbound Flail](https://bg3.wiki/wiki/Pactbound_Flail)
-- [Pactbound Maul](https://bg3.wiki/wiki/Pactbound_Maul)
-- [Pactbound Sickle](https://bg3.wiki/wiki/Pactbound_Sickle)
-- [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon)
+- [Pactbound Flail](../equipment/weapons/pactbound-flail.md)
+- [Pactbound Maul](../equipment/weapons/pactbound-maul.md)
+- [Pactbound Sickle](../equipment/weapons/pactbound-sickle.md)
+- [Bind Hexed Weapon](../features/actions/bind-hexed-weapon.md)
 - [Pact of the Blade: Flail](https://bg3.wiki/wiki/Pact_of_the_Blade:_Flail)
 - [Pact of the Blade: Maul](https://bg3.wiki/wiki/Pact_of_the_Blade:_Maul)
 - [Pact of the Blade: Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle)
@@ -75,5 +75,5 @@ PACT_BLADE
 
 | Condition | Effects |
 |---|---|
-| Hexed Weapon | • The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficient) with it.<br>• The weapon's damage is magical and uses the warlock's [Charisma](https://bg3.wiki/wiki/Charisma) modifier.<br>• When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](https://bg3.wiki/wiki/Hexblade%27s_Curse_(condition)) will be applied to the target. |
-| [Pact Weapon](https://bg3.wiki/wiki/Pact_Weapon) | • The warlock bound to this weapon is always [Proficient](https://bg3.wiki/wiki/Proficiency) with it. The weapon's damage is magical.<br>• The weapon uses the caster's [Charisma modifier](https://bg3.wiki/wiki/Abilities#Ability_score_modifiers) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and damage rolls.<br>• Prevents the weapon from being dropped or otherwise disarmed. |
+| Hexed Weapon | • The warlock bound to this weapon is always [Proficient](../core-rules/proficiency.md) with it.<br>• The weapon's damage is magical and uses the warlock's [Charisma](../core-rules/abilities/charisma.md) modifier.<br>• When the warlock attacks with this weapon, there is a chance that [Hexblade's Curse](hexblades-curse-condition.md) will be applied to the target. |
+| [Pact Weapon](pact-weapon.md) | • The warlock bound to this weapon is always [Proficient](../core-rules/proficiency.md) with it. The weapon's damage is magical.<br>• The weapon uses the caster's [Charisma modifier](../core-rules/abilities.md) for [Attack Rolls](../core-rules/attacks.md) and damage rolls.<br>• Prevents the weapon from being dropped or otherwise disarmed. |

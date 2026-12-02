@@ -24,9 +24,9 @@ uids:
 
 **Curse of the Sired**
 
-- Cursed by a victim he brought to Cazador many years ago, Astarion receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Cursed by a victim he brought to Cazador many years ago, Astarion receives [Disadvantage](../core-rules/advantage.md) on all [Saving Throws](../core-rules/saving-throws.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)

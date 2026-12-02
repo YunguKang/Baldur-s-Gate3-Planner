@@ -23,9 +23,9 @@ uids:
 
 **Harm**
 
-- Affected entity's maximum [hit points](https://bg3.wiki/wiki/Hit_points) have been reduced by the damage inflicted by the [Harm](https://bg3.wiki/wiki/Harm) spell.
+- Affected entity's maximum [hit points](../core-rules/hit-points.md) have been reduced by the damage inflicted by the [Harm](../spells/level-6/harm.md) spell.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -35,10 +35,10 @@ UID
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Harm
 
-- [Harm](https://bg3.wiki/wiki/Harm)
+- [Harm](../spells/level-6/harm.md)

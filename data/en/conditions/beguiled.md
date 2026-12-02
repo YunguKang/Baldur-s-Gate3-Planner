@@ -25,7 +25,7 @@ uids:
 
 # Beguiled
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Beguiled**
 
@@ -37,7 +37,7 @@ UID
 
 `LOW_RAPHAEL_CHARMED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHARMED`
+[Stack ID](../core-rules/conditions.md): `CHARMED`
 
 ## Bugs
 

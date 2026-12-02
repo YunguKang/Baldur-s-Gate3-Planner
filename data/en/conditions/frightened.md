@@ -37,32 +37,32 @@ UID
 
 `FRIGHTENED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FRIGHTENED`
+[Stack ID](../core-rules/conditions.md): `FRIGHTENED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Notes
 
-- [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) applies a [variant](frightened-mortal-reminder.md) of this condition, which loses duration on the Frightened creature's turn rather than the source of the effect's turn.
+- [Mortal Reminder](../features/passive/mortal-reminder.md) applies a [variant](frightened-mortal-reminder.md) of this condition, which loses duration on the Frightened creature's turn rather than the source of the effect's turn.
 
 ## Sources of Frightened
 
 - [Form of Dread](https://bg3.wiki/wiki/Form_of_Dread_(condition))
 - [Meenlock Fear](https://bg3.wiki/wiki/Meenlock_Fear)
 - [Wrathful Spirits](https://bg3.wiki/wiki/Wrathful_Spirits)
-- [Bow of the Banshee](https://bg3.wiki/wiki/Bow_of_the_Banshee)
+- [Bow of the Banshee](../equipment/weapons/bow-of-the-banshee.md)
 - [Spider Egg Sac](https://bg3.wiki/wiki/Spider_Egg_Sac)
 - [Skittish](https://bg3.wiki/wiki/Skittish)
 - [Bane's Wrath](https://bg3.wiki/wiki/Bane's_Wrath)
 - [Blind Terror](https://bg3.wiki/wiki/Blind_Terror)
 - [Conquering Presence](https://bg3.wiki/wiki/Conquering_Presence)
 - [Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror)
-- [Dissonant Whispers](https://bg3.wiki/wiki/Dissonant_Whispers)
-- [Dreadful Aspect](https://bg3.wiki/wiki/Dreadful_Aspect)
+- [Dissonant Whispers](../spells/level-1/dissonant-whispers.md)
+- [Dreadful Aspect](../features/actions/dreadful-aspect.md)
 - [Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare)
 - [Fear Ray](https://bg3.wiki/wiki/Fear_Ray)
 - [Fey Presence: Disturbing](https://bg3.wiki/wiki/Fey_Presence:_Disturbing)
@@ -75,16 +75,16 @@ UID
 - [Mapped Terror: Powerlessness](https://bg3.wiki/wiki/Mapped_Terror:_Powerlessness)
 - [Mapped Terror: Spiders](https://bg3.wiki/wiki/Mapped_Terror:_Spiders)
 - [Moan](https://bg3.wiki/wiki/Moan)
-- [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear)
+- [Ray of Fear](../spells/level-3/ray-of-fear.md)
 - [Scare](https://bg3.wiki/wiki/Scare)
 - [Terrifying Howl](https://bg3.wiki/wiki/Terrifying_Howl)
 - [Terrifying Visage](https://bg3.wiki/wiki/Terrifying_Visage)
 - [Terrifying Visage (Tactician)](https://bg3.wiki/wiki/Terrifying_Visage_(Tactician))
 - [Terror Trepan](https://bg3.wiki/wiki/Terror_Trepan)
 - [Unsettling Visage](https://bg3.wiki/wiki/Unsettling_Visage)
-- [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite)
-- [Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light)
-- [Menacing Attack (Bonespike Helmet)](https://bg3.wiki/wiki/Menacing_Attack_(Bonespike_Helmet))
+- [Wrathful Smite](../spells/level-1/wrathful-smite.md)
+- [Bolt of Celestial Light](../features/actions/bolt-of-celestial-light.md)
+- [Menacing Attack (Bonespike Helmet)](../features/actions/menacing-attack-bonespike-helmet.md)
 - [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee))
 - [Menacing Attack (Ranged)](https://bg3.wiki/wiki/Menacing_Attack_(Ranged))
 

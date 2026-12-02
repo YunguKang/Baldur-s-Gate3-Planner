@@ -23,7 +23,7 @@ uids:
 
 **Dark Lady's Fool**
 
-- Has earned Shar's condemnation while failing to impress her with their wit. Has a -5 penalty to [Intelligence](https://bg3.wiki/wiki/Intelligence) until finishing a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Has earned Shar's condemnation while failing to impress her with their wit. Has a -5 penalty to [Intelligence](../core-rules/abilities/intelligence.md) until finishing a [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 

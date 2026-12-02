@@ -25,15 +25,15 @@ uids:
 
 **Difficult Terrain: Vines**
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- [Movement speed](../core-rules/resources.md) halved.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIFFICULT_TERRAIN`
+[Stack ID](../core-rules/conditions.md): `DIFFICULT_TERRAIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_DifficultTerrain](https://bg3.wiki/wiki/SG_DifficultTerrain)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Difficult Terrain: Vines
 
@@ -52,10 +52,10 @@ DIFFICULT_TERRAIN
 
 | Condition | Effects |
 |---|---|
-| [Difficult Terrain](difficult-terrain.md) | • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved |
-| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| Difficult Terrain: Vines | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered. |
+| [Difficult Terrain](difficult-terrain.md) | • [Movement Speed](../core-rules/resources.md) halved |
+| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](../core-rules/resources.md) halved. |
+| Difficult Terrain: Vines | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](../core-rules/resources.md) is quartered. |

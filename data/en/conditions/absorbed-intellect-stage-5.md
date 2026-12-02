@@ -23,8 +23,8 @@ uids:
 
 **Absorbed Intellect**
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) is being reduced by 5.
-- Regain 5d8 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- [Intelligence](../core-rules/abilities/intelligence.md) is being reduced by 5.
+- Regain 5d8 [Hit Points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 ## Sources of Absorbed Intellect
 
-- [Absorbed Intellect](https://bg3.wiki/wiki/Absorbed_Intellect_(stage_4))
+- [Absorbed Intellect](absorbed-intellect-stage-4.md)

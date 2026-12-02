@@ -23,12 +23,12 @@ uids:
 
 # Ptarian Pacifism
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Ptarian Pacifism**
 
 - Affected entity's Strength, Dexterity and Constitution scores have been reduced by 4.
-- It and nearby allies are [Pacified](https://bg3.wiki/wiki/Pacified_(Ptaris)). Unless the 50 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.
+- It and nearby allies are [Pacified](https://bg3.wiki/wiki/Pacified_(Ptaris)). Unless the 50 [temporary hit points](../core-rules/hit-points.md) granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.
 
 ## Technical details
 
@@ -36,7 +36,7 @@ UID
 
 `LOW_GITHYANKIPRODIGY_PACIFIED_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_GITHYANKIPRODIGY_PACIFIED_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_GITHYANKIPRODIGY_PACIFIED_AURA`
 
 ## Condition: Pacified (Ptaris)
 

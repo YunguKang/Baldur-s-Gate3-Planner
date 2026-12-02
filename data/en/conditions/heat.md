@@ -27,8 +27,8 @@ uids:
 
 **Heat**
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
-- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](https://bg3.wiki/wiki/Fire) damage on their next fire spell or attack.
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## Technical details
@@ -37,37 +37,37 @@ UID
 
 `MAG_FIRE_HEAT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FIRE_HEAT`
+[Stack ID](../core-rules/conditions.md): `MAG_FIRE_HEAT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Burning](https://bg3.wiki/wiki/Status_properties/Burning), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [Burning](technical/status-properties-burning.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Passive: Heat Convergence
 
 [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence)
 
-Consume your [Heat](https://bg3.wiki/wiki/Heat_(condition)) to fuel a powerful attack.
+Consume your [Heat](heat.md) to fuel a powerful attack.
 
-The next time you deal Fire damage, you deal an additional 1 [Fire](https://bg3.wiki/wiki/Fire) damage for every turn of [Heat](https://bg3.wiki/wiki/Heat_(condition)) remaining.
+The next time you deal Fire damage, you deal an additional 1 [Fire](../core-rules/damage-types/fire.md) damage for every turn of [Heat](heat.md) remaining.
 
 - Toggleable
 
 ## Bugs
 
 - Depending on the source of the Heat status, some damage riders increase the damage a character receives each turn, including:
-  - [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
-  - [Radiant](https://bg3.wiki/wiki/Radiant) damage from the [Callous Glow Ring](https://bg3.wiki/wiki/Callous_Glow_Ring)
-  - [Psionic Overload](https://bg3.wiki/wiki/Psionic_Overload)
+  - [Lightning Charges](lightning-charges.md)
+  - [Radiant](../core-rules/damage-types/radiant.md) damage from the [Callous Glow Ring](../equipment/rings/callous-glow-ring.md)
+  - [Psionic Overload](../features/illithid-powers/psionic-overload.md)
 
 ## Sources of Heat
 
-- [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska%27s_Flame)
-- [Thermodynamo Axe](https://bg3.wiki/wiki/Thermodynamo_Axe)
+- [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska's_Flame)
+- [Thermodynamo Axe](../equipment/weapons/thermodynamo-axe.md)
 - [Arcane Ashes](https://bg3.wiki/wiki/Arcane_Ashes)
-- [Cinders](https://bg3.wiki/wiki/Cinders)
-- [Fervent Flames](https://bg3.wiki/wiki/Fervent_Flames)
-- [Thermodynamo](https://bg3.wiki/wiki/Thermodynamo)
-- [Self Immolation](https://bg3.wiki/wiki/Self_Immolation)
+- [Cinders](../features/passive/cinders.md)
+- [Fervent Flames](../features/passive/fervent-flames.md)
+- [Thermodynamo](../features/passive/thermodynamo.md)
+- [Self Immolation](../features/actions/self-immolation.md)

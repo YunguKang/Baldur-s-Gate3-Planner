@@ -26,7 +26,7 @@ uids:
 
 **Gaping Wounds**
 
-- Successful attacks against the creature deal an additional 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Successful attacks against the creature deal an additional 2 [Piercing](../core-rules/damage-types/piercing.md) damage.
 - Removed by healing.
 
 ### Honour mode
@@ -39,17 +39,17 @@ UID
 
 `GAPING_WOUND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GAPING_WOUND`
+[Stack ID](../core-rules/conditions.md): `GAPING_WOUND`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
-- The 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage does not trigger effects requiring piercing damage, such as [Prophecy: A Little Prick](https://bg3.wiki/wiki/Prophecy:_A_Little_Prick), because the piercing damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger such effects.
+- The 2 [Piercing](../core-rules/damage-types/piercing.md) damage does not trigger effects requiring piercing damage, such as [Prophecy: A Little Prick](https://bg3.wiki/wiki/Prophecy:_A_Little_Prick), because the piercing damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger such effects.
 - Honour Mode changes the effect of this condition to a simple +2 to damage rolls, to ensure that it doesn't trigger [damage riders](https://bg3.wiki/wiki/Damage_rider). This causes it to adopt the original damage type of the attack, instead of always inflicting +2 piercing damage.
   - This additional damage also lacks a check for attack rolls, and thus adds damage to *any* source of damage.
 
@@ -60,6 +60,6 @@ UID
 - [Multiattack (Cloaker)](https://bg3.wiki/wiki/Multiattack_(Cloaker))
 - [Spiritual Weapon: Spear](https://bg3.wiki/wiki/Spiritual_Weapon:_Spear)
 - [Spiritual Weapon: Trident](https://bg3.wiki/wiki/Spiritual_Weapon:_Trident)
-- [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot)
-- [Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike)
+- [Piercing Shot](../features/actions/piercing-shot.md)
+- [Piercing Strike](../features/actions/piercing-strike.md)
 - [Piercing Strike (Spiritual Weapon)](https://bg3.wiki/wiki/Piercing_Strike_(Spiritual_Weapon))

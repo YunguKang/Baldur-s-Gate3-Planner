@@ -25,7 +25,7 @@ uids:
 
 - Knocked Prone out of sheer elation. Sides splitting, lungs gasping for air - you're enjoying yourself, aren't you?
 
-[Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Prone](technical/prone-status-group.md), [Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `UND_MONKAMULET_MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](https://bg3.wiki/wiki/SG_Prone), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](technical/prone-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](technical/unconscious-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Hysterical
 
-- [High Spirits](https://bg3.wiki/wiki/High_Spirits)
+- [High Spirits](high-spirits.md)

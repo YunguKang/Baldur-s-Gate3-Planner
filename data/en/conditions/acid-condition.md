@@ -26,7 +26,7 @@ uids:
 
 **Acid**
 
-- Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- Reduces [Armour Class](../core-rules/armour-class.md) by 2.
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 `ACID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ACID`
+[Stack ID](../core-rules/conditions.md): `ACID`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -48,9 +48,9 @@ UID
 
 ## Sources of Acid
 
-- [Acid](https://bg3.wiki/wiki/Acid_(surface))
-- [Elements of an Epoch](https://bg3.wiki/wiki/Elements_of_an_Epoch)
-- [Nature's Vengeance](https://bg3.wiki/wiki/Nature%27s_Vengeance)
+- [Acid](../core-rules/surfaces/acid-surface.md)
+- [Elements of an Epoch](../features/passive/elements-of-an-epoch.md)
+- [Nature's Vengeance](../features/passive/natures-vengeance.md)
 - [Bite (Bulette)](https://bg3.wiki/wiki/Bite_(Bulette))
 - [Caustic Overflow](https://bg3.wiki/wiki/Caustic_Overflow)
 - [Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash)

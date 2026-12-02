@@ -23,11 +23,11 @@ uids:
 
 **Stunned**
 
-- Affected creatures cannot move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Affected creatures automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed by [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration), [Unshackling Strike](https://bg3.wiki/wiki/Unshackling_Strike).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Breaks [Concentration](https://bg3.wiki/wiki/Concentration) of target when applied
+- Affected creatures cannot move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
+- Affected creatures automatically fail [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
+- Removed by [Freedom of Movement](../spells/level-4/freedom-of-movement.md), [Greater Restoration](../spells/level-5/greater-restoration.md), [Unshackling Strike](../features/actions/unshackling-strike.md).
+- Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).
+- Breaks [Concentration](../core-rules/concentration.md) of target when applied
 
 ## Technical details
 
@@ -37,28 +37,28 @@ UID
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Stunned
 
 - [Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield)
-- [Imperial Retaliation](https://bg3.wiki/wiki/Imperial_Retaliation)
-- [Overcharge](https://bg3.wiki/wiki/Overcharge)
+- [Imperial Retaliation](../features/passive/imperial-retaliation.md)
+- [Overcharge](../features/passive/overcharge.md)
 - [Slimy Doom: Stunned](https://bg3.wiki/wiki/Slimy_Doom:_Stunned)
-- [Staff of the Ram](https://bg3.wiki/wiki/Staff_of_the_Ram_(passive_feature))
-- [Augmented Shield of Thralls](https://bg3.wiki/wiki/Augmented_Shield_of_Thralls)
+- [Staff of the Ram](../features/passive/staff-of-the-ram-passive-feature.md)
+- [Augmented Shield of Thralls](../features/illithid-powers/augmented-shield-of-thralls.md)
 - [Awaken Crawling Claws](https://bg3.wiki/wiki/Awaken_Crawling_Claws)
-- [Devour Intellect](https://bg3.wiki/wiki/Devour_Intellect)
+- [Devour Intellect](../features/actions/devour-intellect.md)
 - [Electrified Regurgitation](https://bg3.wiki/wiki/Electrified_Regurgitation)
-- [Mind Blast](https://bg3.wiki/wiki/Mind_Blast)
-- [Shield of Thralls](https://bg3.wiki/wiki/Shield_of_Thralls)
+- [Mind Blast](../features/illithid-powers/mind-blast.md)
+- [Shield of Thralls](../features/illithid-powers/shield-of-thralls.md)
 - [Static Overdrive](https://bg3.wiki/wiki/Static_Overdrive)
 - [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze)
-- [Stunning Strike (Melee)](https://bg3.wiki/wiki/Stunning_Strike_(Melee))
-- [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed))
-- [Tentacle Whip (Full-illithid)](https://bg3.wiki/wiki/Tentacle_Whip_(Full-illithid))
+- [Stunning Strike (Melee)](../features/actions/stunning-strike-melee.md)
+- [Stunning Strike (Unarmed)](../features/actions/stunning-strike-unarmed.md)
+- [Tentacle Whip (Full-illithid)](../features/actions/tentacle-whip-full-illithid.md)
 - [Tentacle Whip (Mind Flayer)](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer))
-- [Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail)
-- [Soulbreaker](https://bg3.wiki/wiki/Soulbreaker)
+- [Electrified Flail](../features/actions/electrified-flail.md)
+- [Soulbreaker](../features/actions/soulbreaker.md)

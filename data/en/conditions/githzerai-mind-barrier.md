@@ -25,7 +25,7 @@ uids:
 
 **Githzerai Mind Barrier**
 
-Having assimilated a splinter of [githzerai](https://bg3.wiki/wiki/Githzerai) knowledge, mental barriers have been erected in the affected entity's mind. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Having assimilated a splinter of [githzerai](https://bg3.wiki/wiki/Githzerai) knowledge, mental barriers have been erected in the affected entity's mind. It has [Advantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `COL_GITHZERAI_MIND_TECHNIQUE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COL_GITHZERAI_MIND_TECHNIQUE`
+[Stack ID](../core-rules/conditions.md): `COL_GITHZERAI_MIND_TECHNIQUE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Insert the [Waking Mind](https://bg3.wiki/wiki/Waking_Mind) (found at X: 750 Y: -139 after the brain connect puzzle in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony)) into the nearby Mind-Archive Interface, speak to the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head), and agree to purge or consume its mind.
+- Insert the [Waking Mind](../items/other/waking-mind.md) (found at X: 750 Y: -139 after the brain connect puzzle in the [Mind Flayer Colony](../locations/mind-flayer-colony.md)) into the nearby Mind-Archive Interface, speak to the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head), and agree to purge or consume its mind.
 - The condition is lost upon character death, even after being Revivified.

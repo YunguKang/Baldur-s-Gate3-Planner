@@ -24,7 +24,7 @@ uids:
 
 **Shocking Grasp**
 
-- Cannot take [Reactions](https://bg3.wiki/wiki/Reactions).
+- Cannot take [Reactions](../core-rules/reactions.md).
 
 ## Technical details
 
@@ -32,19 +32,19 @@ UID
 
 `SHOCKING_GRASP`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHOCKING_GRASP`
+[Stack ID](../core-rules/conditions.md): `SHOCKING_GRASP`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- Shocking Grasp prevents the spending of [Reaction](https://bg3.wiki/wiki/Resources#Reaction) points. Reactions which do not require Reaction points are still usable by affected creatures.
+- Shocking Grasp prevents the spending of [Reaction](../core-rules/resources.md) points. Reactions which do not require Reaction points are still usable by affected creatures.
 
 ## Sources of Shocking Grasp
 
-- [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber)
-- [Shocking Sting](https://bg3.wiki/wiki/Shocking_Sting)
-- [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp)
-- [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm)
+- [Lightning Jabber](../equipment/weapons/lightning-jabber.md)
+- [Shocking Sting](../features/passive/shocking-sting.md)
+- [Shocking Grasp](../spells/level-0/shocking-grasp.md)
+- [Touch of the Storm](../features/actions/touch-of-the-storm.md)

@@ -34,7 +34,7 @@ UID
 
 `CATS_GRACE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CATS_GRACE`
+[Stack ID](../core-rules/conditions.md): `CATS_GRACE`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
@@ -42,7 +42,7 @@ UID
 
 ## Sources of Cat's Grace
 
-- [Cat's Grace](https://bg3.wiki/wiki/Cat's_Grace)
+- [Cat's Grace](../spells/level-2/cats-grace.md)
 
 ## Conditions with the same stack ID
 

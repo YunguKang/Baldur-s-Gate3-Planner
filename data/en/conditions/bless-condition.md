@@ -25,7 +25,7 @@ uids:
 
 **Bless**
 
-- Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,20 +33,20 @@ UID
 
 `BLESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLESS`
+[Stack ID](../core-rules/conditions.md): `BLESS`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- There are two functionally identical conditions that can stack with Bless: [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism_(condition)) and [Singing Sword: Song](https://bg3.wiki/wiki/Singing_Sword:_Song) from [Phalar Aluve](https://bg3.wiki/wiki/Phalar_Aluve).
+- There are two functionally identical conditions that can stack with Bless: [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism_(condition)) and [Singing Sword: Song](https://bg3.wiki/wiki/Singing_Sword:_Song) from [Phalar Aluve](../equipment/weapons/phalar-aluve.md).
 
 ## Sources of Bless
 
-- [Blessed Mercy](https://bg3.wiki/wiki/Blessed_Mercy)
-- [Bless](https://bg3.wiki/wiki/Bless)
+- [Blessed Mercy](../features/passive/blessed-mercy.md)
+- [Bless](../spells/level-1/bless.md)
 - [Vengeful Father](https://bg3.wiki/wiki/Vengeful_Father)
 
 ## Creatures with Bless
@@ -55,7 +55,7 @@ UID
 - [Fairwise](https://bg3.wiki/wiki/Fairwise)
 - [Foharell](https://bg3.wiki/wiki/Foharell)
 - [Goldwake](https://bg3.wiki/wiki/Goldwake)
-- [Humbletoes](https://bg3.wiki/wiki/Humbletoes)
+- [Humbletoes](../creatures/humbletoes.md)
 
 ## Conditions with the same stack ID
 
@@ -69,11 +69,11 @@ BLESS
 
 | Condition | Effects |
 |---|---|
-| Bless | • Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Lieges of the Underdark Blessing](https://bg3.wiki/wiki/Lieges_of_the_Underdark_Blessing) | • Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Sweet Stone Features](https://bg3.wiki/wiki/Sweet_Stone_Features) | • Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). |
-| [The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden%27s_Blessing_(condition)) | • Gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| Bless | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [Lieges of the Underdark Blessing](https://bg3.wiki/wiki/Lieges_of_the_Underdark_Blessing) | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [Sweet Stone Features](sweet-stone-features.md) | • Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition)) | • Gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
 
 ## Brief preview
 
-Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)

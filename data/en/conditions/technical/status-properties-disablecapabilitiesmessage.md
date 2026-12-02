@@ -13,7 +13,7 @@ wiki_categories:
 
 # Status properties/DisableCapabilitiesMessage
 
-> See also [Status properties](https://bg3.wiki/wiki/Status_properties).
+> See also [Status properties](../../core-rules/conditions.md).
 
 **DisableCapabilitiesMessage** is a [status property](https://bg3.wiki/wiki/Status_property).
 

@@ -24,7 +24,7 @@ uids:
 
 **Ironwood Harmony**
 
-- Deals an additional 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage while imbued with the druidic magic of [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)).
+- Deals an additional 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage while imbued with the druidic magic of [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_DRUID_SHILLELAGH_SUPPORT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DRUID_SHILLELAGH_SUPPORT`
+[Stack ID](../core-rules/conditions.md): `MAG_DRUID_SHILLELAGH_SUPPORT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Ironwood Harmony
 
-- [Ironwood Club](https://bg3.wiki/wiki/Ironwood_Club)
+- [Ironwood Club](../equipment/weapons/ironwood-club.md)

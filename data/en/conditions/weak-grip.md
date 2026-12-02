@@ -24,18 +24,18 @@ uids:
 
 **Weak Grip**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Strength](../core-rules/abilities/strength.md) [Saving Throws](../core-rules/saving-throws.md).
+- Removed if an ally [Helps](../features/actions/help.md) this creature.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HINDERED`
+[Stack ID](../core-rules/conditions.md): `HINDERED`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Weak Grip
 
 - [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip)
-- [Weakening Strike](https://bg3.wiki/wiki/Weakening_Strike)
+- [Weakening Strike](../features/actions/weakening-strike.md)

@@ -26,8 +26,8 @@ uids:
 
 **Mental Fatigue**
 
-- Affected entity has a -1 penalty to [Wisdom](https://bg3.wiki/wiki/Wisdom), [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Charisma](https://bg3.wiki/wiki/Charisma) [saving throws](https://bg3.wiki/wiki/Saving_throws) for every turn remaining.
-- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage and is no longer mentally fatigued.
+- Affected entity has a -1 penalty to [Wisdom](../core-rules/abilities/wisdom.md), [Intelligence](../core-rules/abilities/intelligence.md) and [Charisma](../core-rules/abilities/charisma.md) [saving throws](../core-rules/saving-throws.md) for every turn remaining.
+- When it fails a Wisdom, Intelligence, or Charisma saving throw while having 5 or more turns of this condition remaining, the entity takes 1d4 [Psychic](../core-rules/damage-types/psychic.md)[DRS](../core-rules/damage-mechanics.md) damage and is no longer mentally fatigued.
 - Mental Fatigue has a maximum Duration: 7 turns.
 
 ## Technical details
@@ -36,11 +36,11 @@ UID
 
 `MAG_PSYCHIC_MENTAL_FATIGUE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_PSYCHIC_MENTAL_FATIGUE`
+[Stack ID](../core-rules/conditions.md): `MAG_PSYCHIC_MENTAL_FATIGUE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration)
+[More properties](../core-rules/conditions.md): [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md)
 
 ## Notes
 
@@ -52,9 +52,9 @@ UID
 
 ## Sources of Mental Fatigue
 
-- [Braindrain Cape](https://bg3.wiki/wiki/Braindrain_Cape)
+- [Braindrain Cape](../equipment/cloaks/braindrain-cape.md)
 - [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves)
-- [Ring of Mental Inhibition](https://bg3.wiki/wiki/Ring_of_Mental_Inhibition)
+- [Ring of Mental Inhibition](../equipment/rings/ring-of-mental-inhibition.md)
 - [Mental Debilitation](https://bg3.wiki/wiki/Mental_Debilitation)
-- [Mental Inhibition](https://bg3.wiki/wiki/Mental_Inhibition)
+- [Mental Inhibition](../features/passive/mental-inhibition.md)
 - [Mental Interference](https://bg3.wiki/wiki/Mental_Interference)

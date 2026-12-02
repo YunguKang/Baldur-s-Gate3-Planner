@@ -27,17 +27,17 @@ uids:
 
 - Flickering, unreliable magic has polymorphed you into a cat.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WILDMAGIC_CAT`
+[Stack ID](../core-rules/conditions.md): `WILDMAGIC_CAT`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
 
 ## Creature: Cat
 
-| [STR](https://bg3.wiki/wiki/Strength) **6** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../core-rules/abilities/strength.md) **6** (-2) | [DEX](../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 2 |
 | Armour Class | Armour Class | 12 |
@@ -45,11 +45,11 @@ uids:
 
 - **[Claws](https://bg3.wiki/wiki/Claws_(Cat)) (Action)**: Lash out with deadly claws.
 
-- **[Meow](https://bg3.wiki/wiki/Meow) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
+- **[Meow](../features/actions/meow.md) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
 
 ## Sources of Wild Magic: Cat Form
 
-- [Wild Magic: Cats and Dogs](https://bg3.wiki/wiki/Wild_Magic:_Cats_and_Dogs)
+- [Wild Magic: Cats and Dogs](../features/actions/wild-magic-cats-and-dogs.md)
 
 ## Conditions with the same stack ID
 
@@ -64,4 +64,4 @@ WILDMAGIC_CAT
 | Condition | Effects |
 |---|---|
 | Wild Magic: Cat Form | • Flickering, unreliable magic has polymorphed you into a cat. |
-| [Wild Magic: Dog Form](https://bg3.wiki/wiki/Wild_Magic:_Dog_Form) | • Flickering, unreliable magic has polymorphed you into a dog. |
+| [Wild Magic: Dog Form](wild-magic-dog-form.md) | • Flickering, unreliable magic has polymorphed you into a dog. |

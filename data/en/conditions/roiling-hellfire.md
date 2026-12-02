@@ -26,9 +26,9 @@ uids:
 
 **Roiling Hellfire**
 
-- Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+- Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../core-rules/damage-types/fire.md) damage per turn.
 
-Hellfire ignores [resistance](https://bg3.wiki/wiki/Resistance) and [immunity](https://bg3.wiki/wiki/Immunity) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hellfire ignores [resistance](../core-rules/resistances.md) and [immunity](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
@@ -36,15 +36,15 @@ UID
 
 `BURNING_HELLFIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BURNING`
+[Stack ID](../core-rules/conditions.md): `BURNING`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Light](https://bg3.wiki/wiki/SG_Light)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Burning](https://bg3.wiki/wiki/Status_properties/Burning), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Burning](technical/status-properties-burning.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
@@ -52,9 +52,9 @@ UID
 
 ## Sources of Roiling Hellfire
 
-- [Hellfire](https://bg3.wiki/wiki/Hellfire)
+- [Hellfire](../core-rules/surfaces/hellfire.md)
 - [Hellfire Exhaust](https://bg3.wiki/wiki/Hellfire_Exhaust)
-- [Hellflame Cleave](https://bg3.wiki/wiki/Hellflame_Cleave)
+- [Hellflame Cleave](../spells/level-0/hellflame-cleave.md)
 
 ## Conditions with the same stack ID
 
@@ -68,10 +68,10 @@ BURNING
 
 | Condition | Effects |
 |---|---|
-| [Burning](https://bg3.wiki/wiki/Burning) | • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) | • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely) | • Takes 1d10 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. |
-| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| Roiling Hellfire | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage unless it is made [Wet](https://bg3.wiki/wiki/Wet). |
+| [Burning](burning.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning](burning-orthonic.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. |
+| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| Roiling Hellfire | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../core-rules/damage-types/fire.md) damage unless it is made [Wet](wet.md). |

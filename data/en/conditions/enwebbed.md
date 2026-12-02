@@ -25,7 +25,7 @@ uids:
 **Enwebbed**
 
 - Cannot move.
-- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are rolled with [Disadvantage](../core-rules/advantage.md).
+- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) are rolled with [Disadvantage](../core-rules/advantage.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `WEB`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WEB`
+[Stack ID](../core-rules/conditions.md): `WEB`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained)
+[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Restrained](technical/restrained-status-group.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -48,5 +48,5 @@ UID
 
 ## Sources of Enwebbed
 
-- [Web](https://bg3.wiki/wiki/Web_(surface))
-- [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands)
+- [Web](../core-rules/surfaces/web-surface.md)
+- [Ensnaring Strands](../spells/level-1/ensnaring-strands.md)

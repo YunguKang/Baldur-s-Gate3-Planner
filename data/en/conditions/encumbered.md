@@ -34,13 +34,13 @@ UID
 
 `ENCUMBERED_LIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ENCUMBERED`
+[Stack ID](../core-rules/conditions.md): `ENCUMBERED`
 
 [Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Encumbered
 
@@ -64,4 +64,4 @@ ENCUMBERED
 | Condition | Effects |
 |---|---|
 | Encumbered | • Carrying too much weight.<br>• [Movement Speed](../core-rules/resources.md) is reduced, and [Jump](../features/actions/jump.md) distance is halved. |
-| [Heavily Encumbered](heavily-encumbered.md) | • Carrying far too much weight.<br>• [Movement Speed](../core-rules/resources.md) heavily reduced, and you can no longer climb or [Jump](../features/actions/jump.md). You also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| [Heavily Encumbered](heavily-encumbered.md) | • Carrying far too much weight.<br>• [Movement Speed](../core-rules/resources.md) heavily reduced, and you can no longer climb or [Jump](../features/actions/jump.md). You also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), as well as Strength, Dexterity, and Constitution [Saving Throws](../core-rules/saving-throws.md). |

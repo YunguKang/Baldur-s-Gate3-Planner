@@ -26,8 +26,8 @@ uids:
 
 **Freedom of Movement**
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)), spells or magical effects.
-- The affected creature cannot be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](technical/difficult-terrain-status-group.md), spells or magical effects.
+- The affected creature cannot be [Paralyzed](technical/paralyzed-status-group.md) or [Restrained](technical/restrained-status-group.md).
 
 ## Technical details
 
@@ -37,19 +37,19 @@ UIDs
 
 `MAG_FREEDOM_OF_MOVEMENT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FREEDOM_OF_MOVEMENT`
+[Stack ID](../core-rules/conditions.md): `FREEDOM_OF_MOVEMENT`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
 ## Sources of Freedom of Movement
 
-- [Boots of Persistence](https://bg3.wiki/wiki/Boots_of_Persistence)
+- [Boots of Persistence](../equipment/footwear/boots-of-persistence.md)
 - [Oil of Slipperiness](https://bg3.wiki/wiki/Oil_of_Slipperiness)
-- [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
+- [Freedom of Movement](../spells/level-4/freedom-of-movement.md)
 
 ## Creatures with Freedom of Movement
 
-- [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
+- [Aelis Siryasius](../creatures/aelis-siryasius.md)
 - [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric)
 - [Leafsong](https://bg3.wiki/wiki/Leafsong)
 - [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
@@ -67,9 +67,9 @@ FREEDOM_OF_MOVEMENT
 
 | Condition | Effects |
 |---|---|
-| Freedom of Movement | • The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)), spells or magical effects.<br>• The affected creature cannot be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)). |
-| [Weavewalker](https://bg3.wiki/wiki/Weavewalker) | • One must remove all obstacles to follow one's destiny - [Arabella's](https://bg3.wiki/wiki/Arabella) favour grants affected creatures the benefits of Freedom of Movement.<br>• The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or magical effects.<br>• The affected creature cannot be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)). |
+| Freedom of Movement | • The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](technical/difficult-terrain-status-group.md), spells or magical effects.<br>• The affected creature cannot be [Paralyzed](technical/paralyzed-status-group.md) or [Restrained](technical/restrained-status-group.md). |
+| [Weavewalker](https://bg3.wiki/wiki/Weavewalker) | • One must remove all obstacles to follow one's destiny - [Arabella's](../creatures/arabella.md) favour grants affected creatures the benefits of Freedom of Movement.<br>• The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](difficult-terrain.md), spells or magical effects.<br>• The affected creature cannot be [Paralysed](paralysed.md) or [Restrained](restrained.md). |
 
 ## Brief preview
 
-The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+The affected creature can neither be slowed by [Difficult Terrain](difficult-terrain.md), spells or effects nor be [Paralyzed](technical/paralyzed-status-group.md) or [Restrained](technical/restrained-status-group.md).

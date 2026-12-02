@@ -24,7 +24,7 @@ uids:
 
 **Bane**
 
-- Has a **-1d4** penalty to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `BANE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BANE`
+[Stack ID](../core-rules/conditions.md): `BANE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Bane
 
 - [Coated in Oil of Bane](https://bg3.wiki/wiki/Coated_in_Oil_of_Bane)
 - [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power)
 - [Absolute's Bane](https://bg3.wiki/wiki/Absolute's_Bane)
-- [Baneful Bond](https://bg3.wiki/wiki/Baneful_Bond)
-- [Haroldish Doom](https://bg3.wiki/wiki/Haroldish_Doom)
-- [The Scourge Mistress' Bane](https://bg3.wiki/wiki/The_Scourge_Mistress'_Bane)
+- [Baneful Bond](../features/passive/baneful-bond.md)
+- [Haroldish Doom](../features/passive/haroldish-doom.md)
+- [The Scourge Mistress' Bane](../features/passive/the-scourge-mistress-bane.md)
 - [Bane (spell)](../spells/level-1/bane-spell.md)
 - [Hordestrike](https://bg3.wiki/wiki/Hordestrike)
-- [Profane Scourge](https://bg3.wiki/wiki/Profane_Scourge)
+- [Profane Scourge](../features/actions/profane-scourge.md)

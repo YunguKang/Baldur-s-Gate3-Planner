@@ -28,11 +28,11 @@ uids:
 
 - Appearance is entirely changed.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DISGUISE_SELF`
+[Stack ID](../core-rules/conditions.md): `DISGUISE_SELF`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Disguise](https://bg3.wiki/wiki/SG_Disguise), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
@@ -42,21 +42,21 @@ uids:
 
 ## Notes
 
-- Disguised [companions](https://bg3.wiki/wiki/Companions) and [hirelings](https://bg3.wiki/wiki/Hirelings) revert to their normal form upon leaving the active party.
+- Disguised [companions](../characters/companions.md) and [hirelings](../core-rules/hirelings.md) revert to their normal form upon leaving the active party.
 
 ## Bugs
 
-- Disguise Self disables effects which require the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute) to trigger, such as [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power).
-- As of Patch 5, Hotfix 17, it is possible to give the caster racial equipment bonuses for longer than intended by using the [Mask of the Shapeshifter](https://bg3.wiki/wiki/Mask_of_the_Shapeshifter), taking the mask off, and long resting without removing the disguise. On waking up, the disguise is gone, but the racial bonuses on the equipment still affect the character. This only works for racial equipment bonuses, not racial dialogue options.
-- If the player character is disguised as a [githyanki](https://bg3.wiki/wiki/Githyanki) when talking to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) for the first time on the beach at the start of [Act One](https://bg3.wiki/wiki/Act_One) they are awarded an extra 30 xp.
-- If a [companion](https://bg3.wiki/wiki/Companions) is disguised while at [camp](https://bg3.wiki/wiki/Campsite), they will remain where they were last placed when another companion or player character is selected, rather than automatically moving back to their tent, until they are moved again or a [long rest](https://bg3.wiki/wiki/Resting#Long_rest) is taken. This can be useful when seeking to apply [conditions](https://bg3.wiki/wiki/Conditions) or [spells](https://bg3.wiki/wiki/Spells) with a limited radius, such as [Aid](https://bg3.wiki/wiki/Aid).
-- While disguised, [hirelings](https://bg3.wiki/wiki/Hirelings) cannot be spoken with.
+- Disguise Self disables effects which require the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md) to trigger, such as [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power).
+- As of Patch 5, Hotfix 17, it is possible to give the caster racial equipment bonuses for longer than intended by using the [Mask of the Shapeshifter](../equipment/headwear/mask-of-the-shapeshifter.md), taking the mask off, and long resting without removing the disguise. On waking up, the disguise is gone, but the racial bonuses on the equipment still affect the character. This only works for racial equipment bonuses, not racial dialogue options.
+- If the player character is disguised as a [githyanki](../races/githyanki.md) when talking to [Shadowheart](../creatures/shadowheart.md) for the first time on the beach at the start of [Act One](../quests/acts/act-one.md) they are awarded an extra 30 xp.
+- If a [companion](../characters/companions.md) is disguised while at [camp](../locations/campsite.md), they will remain where they were last placed when another companion or player character is selected, rather than automatically moving back to their tent, until they are moved again or a [long rest](../core-rules/resting.md) is taken. This can be useful when seeking to apply [conditions](../core-rules/conditions.md) or [spells](../spells/spells.md) with a limited radius, such as [Aid](../spells/level-2/aid.md).
+- While disguised, [hirelings](../core-rules/hirelings.md) cannot be spoken with.
 
 ## Sources of Disguise Self
 
 - [Scroll of Disguise Self](https://bg3.wiki/wiki/Scroll_of_Disguise_Self)
 - [Adjust Seeming](https://bg3.wiki/wiki/Adjust_Seeming)
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
+- [Disguise Self](../spells/level-1/disguise-self.md)
 - [Disguise Self: Femme Dragonborn](https://bg3.wiki/wiki/Disguise_Self:_Femme_Dragonborn)
 - [Disguise Self: Femme Drow](https://bg3.wiki/wiki/Disguise_Self:_Femme_Drow)
 - [Disguise Self: Femme Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Femme_Dwarf)

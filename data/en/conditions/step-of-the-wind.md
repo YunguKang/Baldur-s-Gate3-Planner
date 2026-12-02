@@ -25,7 +25,7 @@ uids:
 
 **Step of the Wind**
 
-- [Jumping](https://bg3.wiki/wiki/Jump) no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- [Jumping](../features/actions/jump.md) no longer requires a [Bonus Action](../core-rules/resources.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `Step of the Wind`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STEP_OF_THE_WIND`
+[Stack ID](../core-rules/conditions.md): `STEP_OF_THE_WIND`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Step of the Wind
 
-- [Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash)
-- [Step of the Wind: Disengage](https://bg3.wiki/wiki/Step_of_the_Wind:_Disengage)
+- [Step of the Wind: Dash](../features/actions/step-of-the-wind-dash.md)
+- [Step of the Wind: Disengage](../features/actions/step-of-the-wind-disengage.md)

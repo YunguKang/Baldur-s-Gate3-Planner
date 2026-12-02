@@ -23,8 +23,8 @@ uids:
 
 **Absolute Consumption**
 
-- All of the creature's abilities are reduced by 9. When this effect ends, it drops [Prone](https://bg3.wiki/wiki/Prone)
-- Regain 10d10 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- All of the creature's abilities are reduced by 9. When this effect ends, it drops [Prone](prone.md)
+- Regain 10d10 [Hit Points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `MF_ABSORB_INTELLECT_5`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](prone.md)**
 
 Duration: 1 turn
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md), and has [Disadvantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Sources of Absolute Consumption
 
-- [Absolute Consumption](https://bg3.wiki/wiki/Absolute_Consumption_(stage_4))
+- [Absolute Consumption](absolute-consumption-stage-4.md)

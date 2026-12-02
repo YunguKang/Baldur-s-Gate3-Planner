@@ -25,7 +25,7 @@ uids:
 
 **High Spirits**
 
-- The amulet's spirit lingers, making everything seem just a little more vibrant. Must succeed a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) when using the amulet's power, or become [Hysterical](https://bg3.wiki/wiki/Hysterical).
+- The amulet's spirit lingers, making everything seem just a little more vibrant. Must succeed a Wisdom [Saving Throw](../core-rules/saving-throws.md) when using the amulet's power, or become [Hysterical](hysterical.md).
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `UND_MONKAMULET_HAUNTED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_MONKAMULET_HAUNTED`
+[Stack ID](../core-rules/conditions.md): `UND_MONKAMULET_HAUNTED`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Hysterical
 
-**[Hysterical](https://bg3.wiki/wiki/Hysterical)**
+**[Hysterical](hysterical.md)**
 
 - Knocked Prone out of sheer elation. Sides splitting, lungs gasping for air - you're enjoying yourself, aren't you?

@@ -23,7 +23,7 @@ uids:
 
 **Psionic Drain**
 
-- Your Intelligence, Wisdom, and Charisma [scores](https://bg3.wiki/wiki/Abilities) are reduced by 2 while Ptaris drains your mind to form a Mental Image. If any ability score reaches 0, you die. Destroying the Mental Image releases the psionic energy and ends this effect.
+- Your Intelligence, Wisdom, and Charisma [scores](../core-rules/abilities.md) are reduced by 2 while Ptaris drains your mind to form a Mental Image. If any ability score reaches 0, you die. Destroying the Mental Image releases the psionic energy and ends this effect.
 
 ## Technical details
 

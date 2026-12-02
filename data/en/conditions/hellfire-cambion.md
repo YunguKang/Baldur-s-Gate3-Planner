@@ -23,11 +23,11 @@ uids:
 
 # Hellfire Cambion
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Hellfire Cambion**
 
-- This cambion's attacks deal Hellfire damage, ignoring [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immunity) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- This cambion's attacks deal Hellfire damage, ignoring [Resistance](../core-rules/resistances.md) and [Immunity](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
@@ -35,13 +35,13 @@ UID
 
 `LOW_RAPHAEL_ASCENDEDCAMBION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_ASCENDEDCAMBION`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_ASCENDEDCAMBION`
 
 ## Passive: Infernal Weapon
 
-[Infernal Weapon](https://bg3.wiki/wiki/Infernal_Weapon)
+[Infernal Weapon](../features/passive/infernal-weapon.md)
 
-On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
+On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](poisoned.md) its target.
 
 ## Sources of Hellfire Cambion
 

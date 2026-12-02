@@ -32,14 +32,14 @@ UID
 
 `MAG_GISH_ARCANE_SYNERGY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GISH_ARCANE_SYNERGY`
+[Stack ID](../core-rules/conditions.md): `MAG_GISH_ARCANE_SYNERGY`
 
 ## Notes
 
-- Only applies on weapon attack rolls – e.g., [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) is treated as a spell attack roll, and so does not apply.
-- This applies in addition to the standard damage modifier, so the spellcasting ability can increase damage multiple times if [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier), [Sylvan Scimitar](https://bg3.wiki/wiki/Sylvan_Scimitar), [Shillelagh](../spells/level-0/shillelagh.md), [Pact of the Blade](https://bg3.wiki/wiki/Pact_of_the_Blade), or similar effects are in use.
+- Only applies on weapon attack rolls – e.g., [Flame Blade](../spells/level-2/flame-blade.md) is treated as a spell attack roll, and so does not apply.
+- This applies in addition to the standard damage modifier, so the spellcasting ability can increase damage multiple times if [Infernal Rapier](../equipment/weapons/infernal-rapier.md), [Sylvan Scimitar](../equipment/weapons/sylvan-scimitar.md), [Shillelagh](../spells/level-0/shillelagh.md), [Pact of the Blade](../features/actions/pact-of-the-blade.md), or similar effects are in use.
 
 ## Sources of Arcane Synergy
 
-- [Synergetic Cantrips](https://bg3.wiki/wiki/Synergetic_Cantrips)
-- [Synergetic Moments](https://bg3.wiki/wiki/Synergetic_Moments)
+- [Synergetic Cantrips](../features/passive/synergetic-cantrips.md)
+- [Synergetic Moments](../features/passive/synergetic-moments.md)

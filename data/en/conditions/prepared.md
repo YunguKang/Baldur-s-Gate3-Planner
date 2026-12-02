@@ -25,7 +25,7 @@ uids:
 
 **Prepared**
 
-- Deals an additional [Strength modifier] [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage with melee attacks.
+- Deals an additional [Strength modifier] [Slashing](../core-rules/damage-types/slashing.md)[DRS](../core-rules/damage-mechanics.md) damage with melee attacks.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `FULL_SWING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FULLSWING`
+[Stack ID](../core-rules/conditions.md): `FULLSWING`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Prepared
 
-- [Prepare](https://bg3.wiki/wiki/Prepare)
+- [Prepare](../features/actions/prepare.md)

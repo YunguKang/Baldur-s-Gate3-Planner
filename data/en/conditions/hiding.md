@@ -26,7 +26,7 @@ uids:
 **Hiding**
 
 - Affected entity is invisible to enemies until it crosses their cone of sight.
-- The entity has [Advantage](https://bg3.wiki/wiki/Advantage) on all [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The entity has [Advantage](../core-rules/advantage.md) on all [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -34,14 +34,14 @@ UID
 
 `SNEAKING`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Hiding
 
-- [Cunning Action: Hide](https://bg3.wiki/wiki/Cunning_Action:_Hide)
+- [Cunning Action: Hide](../features/actions/cunning-action-hide.md)
 - [Darkness Cloak](https://bg3.wiki/wiki/Darkness_Cloak)
-- [Dread Ambusher: Hide](https://bg3.wiki/wiki/Dread_Ambusher:_Hide)
-- [Hide](https://bg3.wiki/wiki/Hide)
+- [Dread Ambusher: Hide](../features/actions/dread-ambusher-hide.md)
+- [Hide](../features/actions/hide.md)
 - [Inkblot](https://bg3.wiki/wiki/Inkblot)
-- [Shadow Arts: Hide](https://bg3.wiki/wiki/Shadow_Arts:_Hide)
+- [Shadow Arts: Hide](../features/actions/shadow-arts-hide.md)
 - [Twilit Shroud](https://bg3.wiki/wiki/Twilit_Shroud)

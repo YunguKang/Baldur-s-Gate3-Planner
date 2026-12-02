@@ -23,7 +23,7 @@ uids:
 
 **Dark Lady's Ire**
 
-- Has earned Shar's condemnation due to a poor display of charm. Has a -5 penalty to [Charisma](https://bg3.wiki/wiki/Charisma) until finishing a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Has earned Shar's condemnation due to a poor display of charm. Has a -5 penalty to [Charisma](../core-rules/abilities/charisma.md) until finishing a [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 

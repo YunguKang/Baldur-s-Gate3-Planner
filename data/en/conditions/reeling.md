@@ -24,7 +24,7 @@ uids:
 
 **Reeling**
 
-- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every turn remaining.
+- Recovering from receiving a terrible blow or hitting a strong metal. Has a -1 penalty to [Attack Rolls](../core-rules/attacks.md) for every turn remaining.
 - Reeling has a maximum Duration: 10 turns.
 
 ## Technical details
@@ -33,24 +33,24 @@ UID
 
 `MAG_ATTACK_DEBUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ATTACK_DEBUFF`
+[Stack ID](../core-rules/conditions.md): `MAG_ATTACK_DEBUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration)
+[More properties](../core-rules/conditions.md): [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md)
 
 ## Notes
 
-- All remaining stacks of Reeling are removed on the next attack made by the Reeling creature, whether or not it hits. Consequently, [Giantbreaker](https://bg3.wiki/wiki/Giantbreaker) is the only item capable of adding additional stacks; to receive Reeling from any of the [adamantine](https://bg3.wiki/wiki/Adamantine) items, a creature has to attack, clearing any previous stacks before gaining new ones. `MAG_ATTACK_DEBUFF` contains `"RemoveConditions" "IsAttack()"` and `"RemoveEvents" "OnAttack"`. The target of the attack makes no difference.
+- All remaining stacks of Reeling are removed on the next attack made by the Reeling creature, whether or not it hits. Consequently, [Giantbreaker](../equipment/weapons/giantbreaker.md) is the only item capable of adding additional stacks; to receive Reeling from any of the [adamantine](../disambiguation/adamantine.md) items, a creature has to attack, clearing any previous stacks before gaining new ones. `MAG_ATTACK_DEBUFF` contains `"RemoveConditions" "IsAttack()"` and `"RemoveEvents" "OnAttack"`. The target of the attack makes no difference.
 - If a creature has a [Multiattack](https://bg3.wiki/wiki/Multiattack) action, the attack penalty applies to all attacks in the Multiattack before the duration changes.
 
 ## Sources of Reeling
 
-- [Adamantine Backlash](https://bg3.wiki/wiki/Adamantine_Backlash)
+- [Adamantine Backlash](../features/passive/adamantine-backlash.md)
 - [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature))
-- [Heavy Hitter](https://bg3.wiki/wiki/Heavy_Hitter)
-- [Intense Adamantine Backlash](https://bg3.wiki/wiki/Intense_Adamantine_Backlash)
+- [Heavy Hitter](../features/passive/heavy-hitter.md)
+- [Intense Adamantine Backlash](../features/passive/intense-adamantine-backlash.md)

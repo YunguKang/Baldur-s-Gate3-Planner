@@ -19,18 +19,18 @@ wiki_categories:
 
 The following items grant immunity to all conditions in this status group:
 
-- [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement)
-- [Ring of Free Action](https://bg3.wiki/wiki/Ring_of_Free_Action)
+- [Elixir of Guileful Movement](../../items/consumables/elixir-of-guileful-movement.md)
+- [Ring of Free Action](../../equipment/rings/ring-of-free-action.md)
 
 The following spells/actions grant immunity to all conditions in this status group:
 
-- [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement)
+- [Freedom of Movement](../../spells/level-4/freedom-of-movement.md)
 
 The following passive features grant immunity to all conditions in this status group:
 
-- [Advanced Unarmoured Movement](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)
-- [Land's Stride: Difficult Terrain](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)
-- [Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step)
+- [Advanced Unarmoured Movement](../../features/passive/advanced-unarmoured-movement.md)
+- [Land's Stride: Difficult Terrain](../../features/passive/lands-stride-difficult-terrain.md)
+- [Nature's Step](https://bg3.wiki/wiki/Nature's_Step)
 
 The following conditions grant immunity to all conditions in this status group:
 
@@ -41,13 +41,13 @@ The following conditions grant immunity to all conditions in this status group:
 
 | Condition | Effects |
 |---|---|
-| [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) | • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved |
-| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved. |
-| [Haunted Approach](https://bg3.wiki/wiki/Haunted_Approach) | • This creature's [Movement speed](https://bg3.wiki/wiki/Movement_speed) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull) |
-| [Overgrown Foliage](https://bg3.wiki/wiki/Overgrown_Foliage) | • Creatures move at quarter speed in the overgrown foliage. |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered. |
-| [Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune%27s_Blessing:_Moonsnare) | • [Movement speed](https://bg3.wiki/wiki/Movement_speed) halved. |
+| [Difficult Terrain](../difficult-terrain.md) | • [Movement Speed](../../core-rules/resources.md) halved |
+| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Vines](../difficult-terrain-vines.md) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Haunted Approach](https://bg3.wiki/wiki/Haunted_Approach) | • This creature's [Movement speed](../../core-rules/resources.md) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull) |
+| [Overgrown Foliage](../overgrown-foliage.md) | • Creatures move at quarter speed in the overgrown foliage. |
+| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](../../core-rules/resources.md) is quartered. |
+| [Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune's_Blessing:_Moonsnare) | • [Movement speed](../../core-rules/resources.md) halved. |

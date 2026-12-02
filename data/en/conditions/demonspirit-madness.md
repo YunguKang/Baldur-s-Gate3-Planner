@@ -25,19 +25,19 @@ uids:
 **Demonspirit Madness**
 
 - Affected entity has been driven to a frenzy by magical madness. It will attack the nearest creature on its turn.
-- At the end of each turn, the affected entity makes a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a successful save, the condition is removed.
+- At the end of each turn, the affected entity makes a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md). On a successful save, the condition is removed.
 
 [Charmed](../unsorted/charmed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ZHENTARIM_DEMONSPIRIT_MADNESS`
+[Stack ID](../core-rules/conditions.md): `MAG_ZHENTARIM_DEMONSPIRIT_MADNESS`
 
 [Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Mad](https://bg3.wiki/wiki/SG_Mad)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
