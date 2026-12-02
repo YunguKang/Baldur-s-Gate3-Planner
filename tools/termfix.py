@@ -98,6 +98,26 @@ def clean(s: str) -> str:
     return re.sub(r"[*_`]", "", s).strip()
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import links as linkmod  # noqa: E402
+
+_MAPS = None
+
+
+def _maps():
+    global _MAPS
+    if _MAPS is None:
+        _MAPS = linkmod.load_maps()
+    return _MAPS
+
+
+def _norm(s: str) -> str:
+    """Compare link text with a page title: case, underscores, a trailing
+    "(...)" qualifier and plural endings are ignored."""
+    s = re.sub(r"\s*\([^)]*\)\s*$", "", s.replace("_", " ")).strip().lower()
+    return re.sub(r"(es|s)$", "", s)
+
+
 def files(args: list[str]) -> list[Path]:
     paths = [Path(a).resolve() for a in args] or [KO]
     out = []
@@ -115,10 +135,15 @@ def cmd_links(args, apply):
             continue
         _, en_body = body_split(en.read_text(encoding="utf-8"))
         head, ko_body = body_split(ko.read_text(encoding="utf-8"))
-        # expected Korean text per (url, occurrence index); compare by target title
+        # expected Korean text per (url, occurrence index). Only enforce the
+        # glossary when the English link text names the page it points to
+        # (so "Turn" linking to the Turned condition is left alone).
+        rel_dir = str(rel_of(ko).parent)
         expected = defaultdict(list)
         for text, url in LINK_RE.findall(en_body):
-            expected[url.split("#")[0].rsplit("/", 1)[-1]].append(clean(text))
+            tt = linkmod.target_title(url, rel_dir, *_maps()[1:])
+            same = tt is not None and _norm(clean(text)) == _norm(tt[0])
+            expected[url.split("#")[0].rsplit("/", 1)[-1]].append(clean(text) if same else None)
         seen = defaultdict(int)
         out, pos, changed = [], 0, 0
         for m in LINK_RE.finditer(ko_body):
@@ -126,7 +151,7 @@ def cmd_links(args, apply):
             i = seen[key]
             seen[key] += 1
             en_texts = expected.get(key, [])
-            want = g.get(en_texts[i].lower()) if i < len(en_texts) else None
+            want = g.get(en_texts[i].lower()) if i < len(en_texts) and en_texts[i] else None
             cur = m.group(1)
             if not want or clean(cur) == want or want in cur:
                 continue

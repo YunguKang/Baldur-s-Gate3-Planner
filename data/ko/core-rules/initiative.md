@@ -107,15 +107,15 @@ wiki_categories:
 
 ### 투명 상태에서 기습당함 일으키기
 
-적을 기습하는 가장 확실한 방법은 투명 상태가 되어 공격하는 것이다. 이 투명은 어떤 출처에서 와도 된다(예: [투명 물약](https://bg3.wiki/wiki/Potion_of_Invisibility), [투명](https://bg3.wiki/wiki/Invisibility_(spell)), [상급 투명](https://bg3.wiki/wiki/Greater_Invisibility), [멘조베란잔의 그림자](https://bg3.wiki/wiki/Shadow_of_Menzoberranzan)). 펫인 [콰짓](https://bg3.wiki/wiki/Quasit)과 [임프](https://bg3.wiki/wiki/Imp)도 통하며, [야생 변신: 표범](https://bg3.wiki/wiki/Wild_Shape:_Panther)도 마찬가지다.
+적을 기습하는 가장 확실한 방법은 투명 상태가 되어 공격하는 것이다. 이 투명은 어떤 출처에서 와도 된다(예: [투명 물약](https://bg3.wiki/wiki/Potion_of_Invisibility), [투명](https://bg3.wiki/wiki/Invisibility_(spell)), [상급 투명](https://bg3.wiki/wiki/Greater_Invisibility), [멘조베란잔의 그림자](https://bg3.wiki/wiki/Shadow_of_Menzoberranzan)). 펫인 [쿼짓](https://bg3.wiki/wiki/Quasit)과 [임프](https://bg3.wiki/wiki/Imp)도 통하며, [야생 변신: 표범](https://bg3.wiki/wiki/Wild_Shape:_Panther)도 마찬가지다.
 
 ## 참가자가 기습당하는 전투 목록
 
 ### 1막
 
-- [수풀이 무성한 폐허의 식당](../locations/overgrown-ruins.md)에 몰래 들어가면 [안도른](https://bg3.wiki/wiki/Andorn)이 기습당한다.
+- [수풀이 무성한 폐허의 식당](../locations/overgrown-ruins.md)에 몰래 들어가면 [안돈](https://bg3.wiki/wiki/Andorn)이 기습당한다.
 - [나디라](https://bg3.wiki/wiki/Nadira)에게 다가가면 그녀를 습격하려던 [버그베어 암살자](https://bg3.wiki/wiki/Bugbear_Assassin)가 기습당한다.
-- [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar) 안쪽 동굴에 있는 특정 관과 상호작용하면 [날렵한 수호자](https://bg3.wiki/wiki/Agile_Guardian)가 튀어나와 파티를 기습한다.
+- [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar) 안쪽 동굴에 있는 특정 관과 상호작용하면 [민첩한 수호자](https://bg3.wiki/wiki/Agile_Guardian)가 튀어나와 파티를 기습한다.
 - [라이즌 로드](https://bg3.wiki/wiki/Risen_Road)에 있는 배가 부푼 [하이에나](https://bg3.wiki/wiki/Hyena)를 공격하면 하이에나들이 기습당한다.
 - [언더다크](https://bg3.wiki/wiki/Underdark)에서 [석화된 전장](https://bg3.wiki/wiki/Underdark#Petrified_Battlefield)에 다가가면 [스펙테이터](https://bg3.wiki/wiki/Spectator)와의 전투가 시작되며, 컷신이 재생되고 파티원들이 기습당한다.
 - [언더다크 해변](https://bg3.wiki/wiki/Underdark#Beach)에 다가가면 두에르가와의 대화가 시작된다. 즉시 공격하면 해변의 모든 두에르가가 기습당한다. [게크 콜](https://bg3.wiki/wiki/Gekh_Coal)을 불러 그가 적대적으로 변하면 대신 파티원들이 기습당한다.
@@ -124,11 +124,11 @@ wiki_categories:
 
 ### 2막
 
-- [그림자 저주가 내린 땅](https://bg3.wiki/wiki/Shadow-Cursed_Lands)에서는 [블라이트](https://bg3.wiki/wiki/Blight_(race))와의 서로 다른 전투 세 곳에서 파티원들이 너무 가까이 다가가면 기습당할 수 있다.
+- [그림자 저주를 받은 땅](https://bg3.wiki/wiki/Shadow-Cursed_Lands)에서는 [블라이트](https://bg3.wiki/wiki/Blight_(race))와의 서로 다른 전투 세 곳에서 파티원들이 너무 가까이 다가가면 기습당할 수 있다.
 - [문라이즈 탑](https://bg3.wiki/wiki/Moonrise_Towers)에서 [미믹](https://bg3.wiki/wiki/Mimic)은 변장한 형태일 때 상호작용하여 공격하면 항상 파티원들이 기습당한다. 원거리에서 공격하면 기습당하지 않고 전투가 시작된다.
 - [폐허가 된 전장](https://bg3.wiki/wiki/Ruined_Battlefield)의 X: -43 Y: 7에서 마주치는 [미젤](https://bg3.wiki/wiki/Meazel)은 난이도 18 포착 판정을 통과하지 못하면 파티를 기습한다.
 
 ### 3막
 
 - [최후의 날 서커스](https://bg3.wiki/wiki/Circus_of_the_Last_Days)에서 "[드리블스](https://bg3.wiki/wiki/Dribbles)"의 공연이 끝날 때, 수동 [포착](skills/perception.md) 판정으로 매복을 알아차리지 못하면 파티원들이 기습당한다. 알아차리면 대신 매복자들이 기습당한다.
-- [엔사를의 지하실](https://bg3.wiki/wiki/Danthelon's_Dancing_Axe)에서는 [하퍼 고위 인사](https://bg3.wiki/wiki/The_High_Harper) 퀘스트 중에 하퍼로 위장한 [도플갱어](https://bg3.wiki/wiki/Doppelganger) 무리와 대화할 수 있다. 대화 판정과 선택지의 조합에 따라 파티원들이나 매복자들 중 한쪽이 기습당할 수 있다.
+- [엔사를의 지하실](https://bg3.wiki/wiki/Danthelon's_Dancing_Axe)에서는 [하이 하퍼](https://bg3.wiki/wiki/The_High_Harper) 퀘스트 중에 하퍼로 위장한 [도플갱어](https://bg3.wiki/wiki/Doppelganger) 무리와 대화할 수 있다. 대화 판정과 선택지의 조합에 따라 파티원들이나 매복자들 중 한쪽이 기습당할 수 있다.

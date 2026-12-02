@@ -35,13 +35,13 @@ wiki_categories:
 
 ### 재료 찾기
 
-재료는 탐험 중 야생에서 찾거나 일부 상인에게서 살 수 있다. 필드에서 한 번 채집한 재료는 다시 생기지 않는다. 재료를 찾기 좋은 곳으로는 [1막](../unsorted/act-one.md)의 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village)에 있는 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village#Apothecary)과 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar), [2막](https://bg3.wiki/wiki/Act_Two)의 [기우는 달](https://bg3.wiki/wiki/The_Waning_Moon), [3막](https://bg3.wiki/wiki/Act_Three)의 [본클로크의 약제상](https://bg3.wiki/wiki/Bonecloak's_Apothecary)과 지하실이 있다.
+재료는 탐험 중 야생에서 찾거나 일부 상인에게서 살 수 있다. 필드에서 한 번 채집한 재료는 다시 생기지 않는다. 재료를 찾기 좋은 곳으로는 [1막](../unsorted/act-one.md)의 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village)에 있는 [황폐한 마을](https://bg3.wiki/wiki/Blighted_Village#Apothecary)과 [약제사의 지하실](https://bg3.wiki/wiki/Apothecary's_Cellar), [2막](https://bg3.wiki/wiki/Act_Two)의 [기우는 달](https://bg3.wiki/wiki/The_Waning_Moon), [3막](https://bg3.wiki/wiki/Act_Three)의 [본클록의 약방](https://bg3.wiki/wiki/Bonecloak's_Apothecary)과 지하실이 있다.
 
 ### 연금술 상인
 
 | 1막 | 2막 | 3막 |
 |---|---|---|
-| • [에델 아주머니](https://bg3.wiki/wiki/Auntie_Ethel)<br>• [블러그](https://bg3.wiki/wiki/Blurg)<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)<br>• [발타자르](https://bg3.wiki/wiki/Balthazar)<br>• [과거의 그](https://bg3.wiki/wiki/He_Who_Was)<br>• [리드윈 수녀](https://bg3.wiki/wiki/Anna_Lidwin) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)[3]<br>• [블러그](https://bg3.wiki/wiki/Blurg)[4]<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) 또는 [베일런 본클로크](../creatures/baelen-bonecloak.md)[5]<br>• [미스틱 캐리언](https://bg3.wiki/wiki/Mystic_Carrion)<br>• [올리버 테포코](https://bg3.wiki/wiki/Oliver_Tefoco)<br>• [멋쟁이 호르스트](https://bg3.wiki/wiki/Horst)<br>• [여행자 그리스카](https://bg3.wiki/wiki/Griska) |
+| • [에델 아주머니](https://bg3.wiki/wiki/Auntie_Ethel)<br>• [블러그](https://bg3.wiki/wiki/Blurg)<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)<br>• [발타자르](https://bg3.wiki/wiki/Balthazar)<br>• [과거의 그](https://bg3.wiki/wiki/He_Who_Was)<br>• [리드윈 수녀](https://bg3.wiki/wiki/Anna_Lidwin) | • [아라즈 오블로드라](https://bg3.wiki/wiki/Araj_Oblodra)[3]<br>• [블러그](https://bg3.wiki/wiki/Blurg)[4]<br>• [데리스 본클로크](https://bg3.wiki/wiki/Derryth_Bonecloak) 또는 [베일런 본클로크](../creatures/baelen-bonecloak.md)[5]<br>• [신비술사 캐리온](https://bg3.wiki/wiki/Mystic_Carrion)<br>• [올리버 테포코](https://bg3.wiki/wiki/Oliver_Tefoco)<br>• [멋쟁이 호르스트](https://bg3.wiki/wiki/Horst)<br>• [여행자 그리스카](https://bg3.wiki/wiki/Griska) |
 
 ## 소모품 제조법
 
@@ -107,7 +107,7 @@ wiki_categories:
 |---|---|---|---|---|---|---|
 | [연금술사의 불](https://bg3.wiki/wiki/Alchemist's_Fire) | [화염 호박 재](https://bg3.wiki/wiki/Ashes_of_Fire_Amber) | [화염 호박](https://bg3.wiki/wiki/Fire_Amber) | 소금 | 1 | 1 | 1.08 |
 | [섬광 실명탄](https://bg3.wiki/wiki/Flashblinder) | [베히르 비늘 승화물](https://bg3.wiki/wiki/Sublimate_of_Behir_Scales) | [베히르 비늘](https://bg3.wiki/wiki/Behir_Scales) | 재 | 9 | 1[9] | 1.13 |
-| [균류 혼란탄](https://bg3.wiki/wiki/Fungal_Bamboozler) | [팀마스크 포자 정수](https://bg3.wiki/wiki/Essence_of_Timmask_Spores) | [팀마스크 포자](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)) | 소금 | 6 |  | 1.33 |
+| [균류 현혹탄](https://bg3.wiki/wiki/Fungal_Bamboozler) | [팀마스크 포자 정수](https://bg3.wiki/wiki/Essence_of_Timmask_Spores) | [팀마스크 포자](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)) | 소금 | 6 |  | 1.33 |
 | [해그의 파멸](https://bg3.wiki/wiki/Hag's_Bane) | [말린 요정 꽃 재](https://bg3.wiki/wiki/Ashes_of_Dried_Fey_Flower) |  | 정수 |  |  | [10] |
 | [가속 포자 수류탄](https://bg3.wiki/wiki/Haste_Spore_Grenade) | [가속 포자 승화물](https://bg3.wiki/wiki/Sublimate_of_Haste_Spores) | [가속시키는 포자](https://bg3.wiki/wiki/Hastening_Spores) | 정수 | 6 |  | 1.39 |
 | [화롯불 폭탄](https://bg3.wiki/wiki/Hearthlight_Bomb) | [야광 정수](https://bg3.wiki/wiki/Essence_of_Nightlight) | [야광 잎](https://bg3.wiki/wiki/Nightlight_Frond) | 현탁액 | 1 | 1[9] | 0.87 |
@@ -132,7 +132,7 @@ wiki_categories:
 | [퍼플 웜 독소](https://bg3.wiki/wiki/Purple_Worm_Toxin) | [퍼플 웜 점액 현탁액](https://bg3.wiki/wiki/Suspension_of_Purple_Worm_Slime) | [퍼플 웜 식도](https://bg3.wiki/wiki/Purple_Worm_Gullet) | 황산염 | 9 | 6 | 1.07 |
 | [뱀 송곳니 독소](https://bg3.wiki/wiki/Serpent_Fang_Toxin) | [뱀독 현탁액](https://bg3.wiki/wiki/Suspension_of_Snake_Venom) | [독니](https://bg3.wiki/wiki/Venomous_Fang) | 황산염 | 6 | 6 | 0.83 |
 | [단순한 독소](https://bg3.wiki/wiki/Simple_Toxin) | [불리워그 트럼펫 현탁액](https://bg3.wiki/wiki/Suspension_of_Bullywug_Trumpet) | [불리워그 트럼펫](https://bg3.wiki/wiki/Bullywug_Trumpet) | 승화물 | 1 | 1 | 0.93 |
-| [티소볼드의 양조 배앓이주](https://bg3.wiki/wiki/Thisobald's_Brewed-Up_Bellyglummer) | [시체 장미 소금](https://bg3.wiki/wiki/Salts_of_Corpse_Rose) | [시체 장미](https://bg3.wiki/wiki/Corpse_Rose) | 현탁액 | 9 |  | 0.37 |
+| [티소볼드의 양조된 벨리글러머](https://bg3.wiki/wiki/Thisobald's_Brewed-Up_Bellyglummer) | [시체 장미 소금](https://bg3.wiki/wiki/Salts_of_Corpse_Rose) | [시체 장미](https://bg3.wiki/wiki/Corpse_Rose) | 현탁액 | 9 |  | 0.37 |
 | [위저드 파멸의 기름](https://bg3.wiki/wiki/Wizardsbane_Oil) | [그레미슈카 꼬리 정수](https://bg3.wiki/wiki/Essence_of_Gremishka_Tail) | [그레미슈카 꼬리](https://bg3.wiki/wiki/Gremishka_Tail) | 현탁액 |  | 1 | 0.95 |
 | [와이번 독소](https://bg3.wiki/wiki/Wyvern_Toxin) | [와이번 독침 재](https://bg3.wiki/wiki/Ashes_of_Wyvern_Stinger) | [와이번 독침](https://bg3.wiki/wiki/Wyvern_Stinger) | 소금 | 6 | 6 | 1.14 |
 

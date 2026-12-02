@@ -43,7 +43,7 @@ wiki_categories:
 
 피해나 내성 굴림에 발동되는 반응은 대체로 행동의 즉각적인 내장 효과에만 발동된다.[2] 피해와 내성 굴림이 다음에서 비롯된 경우 반응 시스템은 이를 무시한다.
 
-- 상태. 지면 효과와 그 밖의 [범위](areas.md) 효과 포함 (예: [연소](../conditions/burning.md) 피해, 얼음에서 미끄러지지 않기 위한 내성, [인간형 포박](https://bg3.wiki/wiki/Hold_Person)을 일찍 끝내기 위한 내성은 무시된다)
+- 상태. 지면 효과와 그 밖의 [지역](areas.md) 효과 포함 (예: [연소](../conditions/burning.md) 피해, 얼음에서 미끄러지지 않기 위한 내성, [인간형 포박](https://bg3.wiki/wiki/Hold_Person)을 일찍 끝내기 위한 내성은 무시된다)
 - 수류탄, 통, 그 밖의 아이템의 폭발. 화살과 발사된 폭죽은 제외
 - 공격이나 주문이 아닌 대부분의 반응 (예: [기회 공격](../features/passive/opportunity-attack.md)과 [지옥의 질책](https://bg3.wiki/wiki/Hellish_Rebuke)은 반응을 발동시킬 수 있지만 [끈기](https://bg3.wiki/wiki/Tenacity) 피해는 그렇지 않다)[3]
 - 지속 효과 특성 (아래에 적은 경우 제외)

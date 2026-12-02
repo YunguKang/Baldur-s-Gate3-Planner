@@ -30,7 +30,7 @@ wiki_categories:
 - **중첩**: 새 상태가 따로 적용되어, 같은 상태가 여러 개 있을 수 있다.
 - **무시**: 새 상태는 적용되지 않고, 기존 상태가 현재 지속 시간을 유지한 채 그대로 남는다. 장비에서 오는 상태에 자주 쓰인다. 예를 들어 캐릭터가 긴 휴식까지 지속되는 [나무껍질 피부](https://bg3.wiki/wiki/Barkskin_(condition))를 가진 채 [나무껍질 갑옷](https://bg3.wiki/wiki/Barkskin_Armour)을 장착해도, 갑옷에서 오는 상태가 긴 휴식까지 지속되는 상태를 대체하지 않는다.
 - **덮어쓰기**: 기존 상태가 새 상태로 대체된다. 예를 들어 캐릭터가 [신속의 물약](https://bg3.wiki/wiki/Potion_of_Speed)을 마셔 [신속](https://bg3.wiki/wiki/Hastened_(condition)) 상태인 채 하나를 더 마시면, 현재 가진 상태가 대체되면서 즉시 [무기력](https://bg3.wiki/wiki/Lethargic) 상태가 된다.
-- **가산**: 새 상태의 지속 시간이 기존 상태의 지속 시간에 더해진다. 따라서 크리처에게 [발광 구체](https://bg3.wiki/wiki/Radiating_Orb)가 1턴 남아 있을 때 2턴짜리를 다시 받으면 3턴이 남게 된다.
+- **가산**: 새 상태의 지속 시간이 기존 상태의 지속 시간에 더해진다. 따라서 크리처에게 [광휘 구체](https://bg3.wiki/wiki/Radiating_Orb)가 1턴 남아 있을 때 2턴짜리를 다시 받으면 3턴이 남게 된다.
 
 ## 지속 시간
 
@@ -44,7 +44,7 @@ wiki_categories:
 
 틱 유형은 다음과 같다:
 
-- **StartTurn**: 상태가 크리처의 턴 시작 시 지속 시간을 잃으며, 이것이 기본 동작이다. 이 틱 유형의 상태는 사실상 명시된 지속 시간보다 한 턴 짧게 지속된다. 예를 들어 지속 시간 1턴인 [빙결](https://bg3.wiki/wiki/Frozen) 효과([냉기](../conditions/chilled.md)에서 발생)는 빙결된 크리처의 턴 시작 시 곧바로 끝나서, 그 크리처를 한 턴도 무력화하지 못한다. 2턴인 [빙결](https://bg3.wiki/wiki/Frozen) 효과([서리로 뒤덮임](../conditions/encrusted-with-frost.md)에서 발생)도 같은 이유로 사실상 1턴만 지속된다.
+- **StartTurn**: 상태가 크리처의 턴 시작 시 지속 시간을 잃으며, 이것이 기본 동작이다. 이 틱 유형의 상태는 사실상 명시된 지속 시간보다 한 턴 짧게 지속된다. 예를 들어 지속 시간 1턴인 [빙결](https://bg3.wiki/wiki/Frozen) 효과([오한](../conditions/chilled.md)에서 발생)는 빙결된 크리처의 턴 시작 시 곧바로 끝나서, 그 크리처를 한 턴도 무력화하지 못한다. 2턴인 [빙결](https://bg3.wiki/wiki/Frozen) 효과([서리로 뒤덮임](../conditions/encrusted-with-frost.md)에서 발생)도 같은 이유로 사실상 1턴만 지속된다.
 - **EndTurn**: 상태가 크리처의 턴 종료 시 지속 시간을 잃는다. [칼날 보호](https://bg3.wiki/wiki/Blade_Ward_(condition))가 그 예다. 크리처가 이런 상태를 1턴 동안 자신에게 적용하면 턴을 끝내는 즉시 상태를 잃는다. [행동 연쇄](https://bg3.wiki/wiki/Action_Surge)를 사용하는 경우가 그 예다.
 - **StartRound**: 상태가 라운드 *시작* 시 지속 시간을 잃는다. 라운드 시작은 우선권 순서의 첫 번째 크리처가 턴을 시작하기 전이다.
 - **EndRound**: 상태가 라운드 *종료* 시 지속 시간을 잃는다. 라운드 종료는 우선권 순서의 마지막 크리처가 턴을 끝낸 뒤다.
@@ -107,7 +107,7 @@ wiki_categories:
 | [매혹](../unsorted/charmed-status-group.md) | [매혹](../conditions/charmed.md) | [선악 퇴치: 환혹술 해제](https://bg3.wiki/wiki/Dispel_Evil_And_Good:_Break_Enchantment) [정신의 고요](https://bg3.wiki/wiki/Stillness_of_Mind) [(더 보기)](../unsorted/charmed-status-group.md) | [현혹 방어](../features/passive/beguiling-defences.md) [감정 진정](https://bg3.wiki/wiki/Calm_Emotions) [요정 혈통](https://bg3.wiki/wiki/Fey_Ancestry) [2] [(더 보기)](../unsorted/charmed-status-group.md) |
 | [저주](../unsorted/cursed-status-group.md) | *(없음)* | [상급 회복](https://bg3.wiki/wiki/Greater_Restoration) [저주 해제](https://bg3.wiki/wiki/Remove_Curse) [(더 보기)](../unsorted/cursed-status-group.md) | [(더 보기)](../unsorted/cursed-status-group.md) |
 | [질병](../unsorted/diseased-status-group.md) | *(없음)* | [치유](https://bg3.wiki/wiki/Heal) [치유의 손길](https://bg3.wiki/wiki/Lay_on_Hands) [하급 회복](https://bg3.wiki/wiki/Lesser_Restoration) [(더 보기)](../unsorted/diseased-status-group.md) | [신성한 건강](https://bg3.wiki/wiki/Divine_Health) [신체의 순수](https://bg3.wiki/wiki/Purity_of_Body) [(더 보기)](../unsorted/diseased-status-group.md) |
-| [공포](../unsorted/frightened-status-group.md) | [공포](../conditions/frightened.md) | [선악 퇴치](../spells/level-5/dispel-evil-and-good.md) [정신의 고요](https://bg3.wiki/wiki/Stillness_of_Mind) [(더 보기)](../unsorted/frightened-status-group.md) | [용기의 오라](https://bg3.wiki/wiki/Aura_of_Courage) [감정 진정](https://bg3.wiki/wiki/Calm_Emotions) [영웅심](https://bg3.wiki/wiki/Heroism) [자연의 보호](https://bg3.wiki/wiki/Nature's_Ward) [3] [(더 보기)](../unsorted/frightened-status-group.md) |
+| [공포](../unsorted/frightened-status-group.md) | [공포](../conditions/frightened.md) | [선악 퇴치](../spells/level-5/dispel-evil-and-good.md) [정신의 고요](https://bg3.wiki/wiki/Stillness_of_Mind) [(더 보기)](../unsorted/frightened-status-group.md) | [용기의 오라](https://bg3.wiki/wiki/Aura_of_Courage) [감정 진정](https://bg3.wiki/wiki/Calm_Emotions) [영웅심](https://bg3.wiki/wiki/Heroism) [자연의 수호](https://bg3.wiki/wiki/Nature's_Ward) [3] [(더 보기)](../unsorted/frightened-status-group.md) |
 | [행동 불능](https://bg3.wiki/wiki/Incapacitated_(status_group)) | [행동 불능](https://bg3.wiki/wiki/Incapacitated_(condition)) | [(더 보기)](https://bg3.wiki/wiki/Incapacitated_(Condition_Type)#Removal) | [(더 보기)](https://bg3.wiki/wiki/Incapacitated_(Condition_Type)#Immunity) |
 | [마비](https://bg3.wiki/wiki/Paralyzed_(status_group)) | [마비](../conditions/paralysed.md) | [연고의 화살](https://bg3.wiki/wiki/Arrow_of_Salving) [하급 회복](https://bg3.wiki/wiki/Lesser_Restoration) [(더 보기)](https://bg3.wiki/wiki/Paralyzed_(Condition_Type)#Removal) | [교활한 이동의 영약](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement) [자유 행동의 반지](https://bg3.wiki/wiki/Ring_of_Free_Action) [이동의 자유](https://bg3.wiki/wiki/Freedom_of_Movement) [(더 보기)](https://bg3.wiki/wiki/Paralyzed_(Condition_Type)#Immunity) |
 | [석화](https://bg3.wiki/wiki/Petrified_(status_group)) | [석화](https://bg3.wiki/wiki/Petrified) | [바실리스크 기름](https://bg3.wiki/wiki/Basilisk_Oil) [상급 회복](https://bg3.wiki/wiki/Greater_Restoration) [(더 보기)](https://bg3.wiki/wiki/Petrified_(Condition_Type)#Removal) |  |
