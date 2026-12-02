@@ -32,7 +32,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 ### 주문
 
-- [더러운 수법: 악랄한 조롱](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery)
+- [더러운 속임수: 악랄한 조롱](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery)
 - [불협화음의 속삭임](https://bg3.wiki/wiki/Dissonant_Whispers)
 - [환영 살해자](https://bg3.wiki/wiki/Phantasmal_Killer)
 - [그림자 검](https://bg3.wiki/wiki/Shadow_Blade)

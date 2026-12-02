@@ -48,7 +48,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [태양 광선 재시전](https://bg3.wiki/wiki/Recast_Sunbeam)
 - [신성한 불길](https://bg3.wiki/wiki/Sacred_Flame)
 - [영혼 수호자 (광휘)](https://bg3.wiki/wiki/Spirit_Guardians_(Radiant))
-- [별자리 지도: 인도의 화살](https://bg3.wiki/wiki/Star_Map:_Guiding_Bolt)
+- [별 지도: 유도 화살](https://bg3.wiki/wiki/Star_Map:_Guiding_Bolt)
 - [태양 광선](https://bg3.wiki/wiki/Sunbeam)
 
 ### 클래스 행동

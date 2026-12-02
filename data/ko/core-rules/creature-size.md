@@ -59,7 +59,7 @@ wiki_categories:
 | [야생 변신: 거대 거미](https://bg3.wiki/wiki/Wild_Shape:_Giant_Spider_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 다이어 울프](https://bg3.wiki/wiki/Wild_Shape:_Dire_Wolf_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 다이어 레이븐](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven_(condition)) | 소형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
-| [야생 변신: 딥 로테](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9_(condition)) | 대형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
+| [야생 변신: 딥 로데](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9_(condition)) | 대형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 표범](https://bg3.wiki/wiki/Wild_Shape:_Panther_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 아울베어](https://bg3.wiki/wiki/Wild_Shape:_Owlbear_(condition)) | 대형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 검치호](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
@@ -67,7 +67,7 @@ wiki_categories:
 | [야생 변신: 공기 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon_(condition)) | 소형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 대지 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [야생 변신: 화염 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon_(condition)) | 소형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
-| [야생 변신: 물 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
+| [야생 변신: 물의 미르미돈](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon_(condition)) | 중형 | [야생 변신](../features/actions/wild-shape.md) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 초소형 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 초소형 | [안개 자세](https://bg3.wiki/wiki/Mist_Stance) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |
 | [기체 형상](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | 초소형 | [바람 걸음](https://bg3.wiki/wiki/Wind_Walk) | 지속 시간: [긴 휴식](https://bg3.wiki/wiki/Long_rest)까지 |

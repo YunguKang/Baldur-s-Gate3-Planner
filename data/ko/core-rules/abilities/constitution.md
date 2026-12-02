@@ -109,7 +109,7 @@ wiki_categories:
 
 다음 클래스 특성은 [집중](https://bg3.wiki/wiki/Concentration) 내성 굴림의 d20 굴림에서 최소 10을 보장한다:
 
-- [별의 형상: 용](https://bg3.wiki/wiki/Starry_Form:_Dragon)
+- [별 형상: 드래곤](https://bg3.wiki/wiki/Starry_Form:_Dragon)
 
 다음 재주는 [집중](https://bg3.wiki/wiki/Concentration) 내성 굴림에 [이점](https://bg3.wiki/wiki/Advantage)을 부여한다:
 
