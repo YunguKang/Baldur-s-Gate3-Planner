@@ -18,7 +18,7 @@ Chosen during [character creation](character-creation.md), each of the seven ori
 
 ## Overview
 
-Every origin, except the Dark Urge, has a set name, [background](../backgrounds/backgrounds.md), [race](https://bg3.wiki/wiki/Race), gender, and appearance that *cannot* be changed. The name, gender, and appearance of custom and Dark Urge characters can be changed during character creation and in-game with the [Magic Mirror](../world/magic-mirror.md), but once character creation is completed and the game begins, the body type of custom and Dark Urge characters can no longer be changed. The [background](../backgrounds/backgrounds.md) of Dark Urge characters is *always* [Haunted One](../backgrounds/haunted-one.md), while the background of a custom character can be chosen during character creation.
+Every origin, except the Dark Urge, has a set name, [background](../backgrounds/backgrounds.md), [race](../races/races.md), gender, and appearance that *cannot* be changed. The name, gender, and appearance of custom and Dark Urge characters can be changed during character creation and in-game with the [Magic Mirror](../world/magic-mirror.md), but once character creation is completed and the game begins, the body type of custom and Dark Urge characters can no longer be changed. The [background](../backgrounds/backgrounds.md) of Dark Urge characters is *always* [Haunted One](../backgrounds/haunted-one.md), while the background of a custom character can be chosen during character creation.
 
 The appearance of the other six origins cannot be altered in character creation or with the Magic Mirror, although certain items and spells may do so temporarily. While the default [classes](../classes/classes.md) and [ability scores](../core-rules/abilities.md) of the origins can be changed through [Withers](../creatures/withers.md), once he arrives at the [campsite](../locations/campsite.md), the game proceeds with their storylines and quests as if they are their default assignments.
 
@@ -44,21 +44,21 @@ The appearance of the other six origins cannot be altered in character creation 
 
 > Main article: [Karlach](../creatures/karlach.md)
 
-> “ Fresh-escaped from Hell, Karlach is finally free of the archdevil [Zariel](https://bg3.wiki/wiki/Zariel) - but not from the infernal engine Zariel planted in her chest. With her first taste of freedom in ten years, Karlach is eager to find a fix for the engine that's burning hotter and hotter before it burns her out completely. But even more premier in her mind? Exploring, finding like-minded travellers, falling in love (or lust)... and taking revenge on the man who sold her to Zariel all those years ago. „
+> “ Fresh-escaped from Hell, Karlach is finally free of the archdevil [Zariel](../creatures/zariel.md) - but not from the infernal engine Zariel planted in her chest. With her first taste of freedom in ten years, Karlach is eager to find a fix for the engine that's burning hotter and hotter before it burns her out completely. But even more premier in her mind? Exploring, finding like-minded travellers, falling in love (or lust)... and taking revenge on the man who sold her to Zariel all those years ago. „
 
 — official description from [baldursgate3.game](https://baldursgate3.game/)
 
 ### Lae'zel
 
-> Main article: [Lae'zel](https://bg3.wiki/wiki/Lae'zel)
+> Main article: [Lae'zel](../creatures/laezel.md)
 
-> “ Crashed down to the Sword Coast from the stars, Lae'zel is a fierce warrior, even by the standards of militant [githyanki](../races/githyanki.md) society. When faced with the possibility of becoming a [mind flayer](https://bg3.wiki/wiki/Mind_flayer), the monster she has dedicated her life to defeating, she must prove her worth and earn the right to rejoin her people -- if they don't execute her first. Will Lae'zel's strength and determination be enough to prove herself to Queen [Vlaakith](../creatures/vlaakith.md), or must she walk another path in exile? „
+> “ Crashed down to the Sword Coast from the stars, Lae'zel is a fierce warrior, even by the standards of militant [githyanki](../races/githyanki.md) society. When faced with the possibility of becoming a [mind flayer](../races/mind-flayer.md), the monster she has dedicated her life to defeating, she must prove her worth and earn the right to rejoin her people -- if they don't execute her first. Will Lae'zel's strength and determination be enough to prove herself to Queen [Vlaakith](../creatures/vlaakith.md), or must she walk another path in exile? „
 
 — official description from [baldursgate3.game](https://baldursgate3.game/)
 
 ### Shadowheart
 
-> Main article: [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+> Main article: [Shadowheart](../creatures/shadowheart.md)
 
 > “ A devoted cleric of [Shar](../unsorted/shar.md), goddess of darkness and loss, Shadowheart agreed to have her memories wiped as part of a holy mission. Now its sole survivor, she must deliver a powerful relic back to her kin in order to win Shar's love and have her memories restored – but all the while, she is tormented by a strange, painful magic that she struggles to understand. „
 
@@ -66,15 +66,15 @@ The appearance of the other six origins cannot be altered in character creation 
 
 ### Wyll
 
-> Main article: [Wyll](https://bg3.wiki/wiki/Wyll)
+> Main article: [Wyll](../creatures/wyll.md)
 
-> “ From a scion of a famed Baldurian house to a life of adventure on the road, Wyll’s life as the monster hunter called the Blade of Frontiers has made him one of the beating hearts of the Sword Coast. While he has done great deeds for the Coast’s people, the source of his power remains secret. The cambion [Mizora](https://bg3.wiki/wiki/Mizora) drew Wyll into a warlock’s pact in a moment with many lives at stake, and cursed him with the duty of hunting her enemies. Mizora only asks Wyll to sacrifice devilish creatures to her, but a cambion’s ambitions are ever fickle, and Wyll wishes to escape the pact before its price grows too cruel. „
+> “ From a scion of a famed Baldurian house to a life of adventure on the road, Wyll’s life as the monster hunter called the Blade of Frontiers has made him one of the beating hearts of the Sword Coast. While he has done great deeds for the Coast’s people, the source of his power remains secret. The cambion [Mizora](../creatures/mizora.md) drew Wyll into a warlock’s pact in a moment with many lives at stake, and cursed him with the duty of hunting her enemies. Mizora only asks Wyll to sacrifice devilish creatures to her, but a cambion’s ambitions are ever fickle, and Wyll wishes to escape the pact before its price grows too cruel. „
 
 — official description from [baldursgate3.game](https://baldursgate3.game/)
 
 ### The Dark Urge
 
-> Main article: [The Dark Urge (origin)](https://bg3.wiki/wiki/The_Dark_Urge_(origin))
+> Main article: [The Dark Urge (origin)](../creatures/the-dark-urge-origin.md)
 
 > “ You remember nothing but a path paved with blood. Unimaginable cruelty whispers to you from within. Can you escape it? Would you even want to? „
 
@@ -90,4 +90,4 @@ Custom characters are a blank slate with a race, class, and background chosen by
 
 ## Notes and references
 
-1. ↑ Tav is short for Gustav, the name of one of [Larian](https://bg3.wiki/wiki/Larian) CEO Swen Vincke's dogs. In early development, Baldur's Gate 3 was known as Project Gustav.
+1. ↑ Tav is short for Gustav, the name of one of [Larian](../meta/larian-studios.md) CEO Swen Vincke's dogs. In early development, Baldur's Gate 3 was known as Project Gustav.

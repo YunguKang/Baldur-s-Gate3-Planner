@@ -13,19 +13,19 @@ wiki_categories:
 
 # Character creation
 
-When the player starts a new game, they are presented with the **character creation** screen, where they can either select an [origin character](https://bg3.wiki/wiki/Origin_characters), or create a custom one.
+When the player starts a new game, they are presented with the **character creation** screen, where they can either select an [origin character](origins.md), or create a custom one.
 
 > *"Who are you?"*
 
 ## Origins
 
-> See also: [Origin](https://bg3.wiki/wiki/Origin)
+> See also: [Origin](origins.md)
 
 Origins provide a selection of premade characters, each with their own path that ties into the plot of the game. Each origin character is a unique experience with a unique quest and dialogue; some origins have access to unique [features](../core-rules/features.md) or [equipment](../equipment/equipment.md).
 
 Origin characters have a starting class that can be changed at any time past a certain point early in the game.
 
-For a fully customisable character, options include Custom and the special origin [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge).
+For a fully customisable character, options include Custom and the special origin [The Dark Urge](../creatures/the-dark-urge-origin.md).
 
 - **Origin characters**
 
@@ -47,7 +47,7 @@ Classes provide characters with most of their features. Past a certain point ear
 
 > See also: [Backgrounds](../backgrounds/backgrounds.md)
 
-Custom characters choose a background, while [Origin](https://bg3.wiki/wiki/Origin) characters have pre-selected backgrounds which cannot be changed. The backgrounds for custom characters cannot be changed after character creation.
+Custom characters choose a background, while [Origin](origins.md) characters have pre-selected backgrounds which cannot be changed. The backgrounds for custom characters cannot be changed after character creation.
 
 Backgrounds provide [Proficiencies](../core-rules/proficiency.md) and opportunities to gain [Inspiration](../core-rules/inspiration.md). They do not impact dialogue or quests.
 
@@ -69,7 +69,7 @@ At certain class levels (4, 8, and 12 for most classes), ability scores can be i
 
 ## Skills
 
-> See also: [Skills](https://bg3.wiki/wiki/Skills)
+> See also: [Skills](../core-rules/abilities.md)
 
 [Proficiency](../core-rules/proficiency.md) with a skill allows a creature to add their proficiency bonus to any [ability checks](../core-rules/abilities.md) made using that skill.
 
@@ -95,7 +95,7 @@ Proficiencies do not stack – there is no benefit to having proficiency in the 
 
 ## Appearance
 
-A customisable appearance is available to custom and Dark Urge origins. Custom, Dark Urge, and [Hirelings](https://bg3.wiki/wiki/Hirelings) can change their appearance and character name at camp by using the [Magic Mirror](../world/magic-mirror.md).
+A customisable appearance is available to custom and Dark Urge origins. Custom, Dark Urge, and [Hirelings](../core-rules/hirelings.md) can change their appearance and character name at camp by using the [Magic Mirror](../world/magic-mirror.md).
 
 The items below are grouped in sub-menus listed on the right edge of the screen.
 
