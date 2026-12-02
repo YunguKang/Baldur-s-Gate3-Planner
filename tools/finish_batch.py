@@ -28,7 +28,27 @@ def run(*args: str) -> str:
 def main(argv: list[str]) -> int:
     batch = Path(argv[0])
     rels = [l.strip()[len("data/en/"):] for l in batch.read_text().splitlines() if l.strip()]
+    staged_now = [str(STAGING / r) for r in rels if (STAGING / r).exists()]
     if len(argv) > 1 and Path(argv[1]).exists():
+        # reconcile: a "new" term that another batch already put in the glossary
+        # with a different Korean name is rewritten to the glossary's name
+        import csv
+        gl = {}
+        with (ROOT / "data" / "glossary" / "terms.tsv").open(encoding="utf-8") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                gl[row["en"].lower()] = row["ko"]
+        fixes = 0
+        for line in Path(argv[1]).read_text(encoding="utf-8").splitlines():
+            parts = line.split("\t")
+            if len(parts) < 2:
+                continue
+            en, ko = parts[0].strip().lower(), parts[1].strip()
+            want = gl.get(en)
+            if want and ko and want != ko and "|" not in want and len(ko) >= 5 \
+                    and (" " in ko or len(ko) >= 7) and staged_now:
+                out = run("tools/termfix.py", "replace", ko, want, "--apply", *staged_now)
+                fixes += int(out.splitlines()[-1].split()[0]) if out else 0
+        print(f"reconciled with existing glossary: {fixes}")
         print(run("tools/terms.py", "merge", argv[1]).splitlines()[-1])
     print("align:", run("tools/terms.py", "align", "--apply").splitlines()[-1])
     pairs = ROOT / ".cache" / "align_pairs.tsv"
