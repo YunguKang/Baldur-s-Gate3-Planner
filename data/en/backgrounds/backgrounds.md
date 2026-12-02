@@ -14,9 +14,9 @@ wiki_categories:
 
 # Backgrounds
 
-**Backgrounds** are a trait which describes a character's life outside of their career as an adventurer. Each background grants characters two [skill proficiencies](https://bg3.wiki/wiki/Skills) and determines what [inspires](../core-rules/inspiration.md) them. Backgrounds also have narrative effects, including options in dialogue and the opinions or attitude of others towards the character.
+**Backgrounds** are a trait which describes a character's life outside of their career as an adventurer. Each background grants characters two [skill proficiencies](../core-rules/abilities.md) and determines what [inspires](../core-rules/inspiration.md) them. Backgrounds also have narrative effects, including options in dialogue and the opinions or attitude of others towards the character.
 
-Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the [Dark Urge](../characters/the-dark-urge-origin.md), has a pre-selected background that cannot be changed. Custom characters select a background on [character creation](../character-creation/character-creation.md). A character may only have one background, and it cannot be changed once the game is started.
+Each [origin character](../character-creation/origins.md), including the [Dark Urge](../characters/the-dark-urge-origin.md), has a pre-selected background that cannot be changed. Custom characters select a background on [character creation](../character-creation/character-creation.md). A character may only have one background, and it cannot be changed once the game is started.
 
 ## Acolyte
 
@@ -25,7 +25,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You have spent your life in service to a temple, learning sacred rites and providing sacrifices to the god or gods you worship. Serving the gods and discovering their sacred works will guide you to greatness. „
 
 - *Skill proficiencies: [Insight](../core-rules/skills/insight.md), [Religion](../core-rules/skills/religion.md)*
-- *Characters: [Shadowheart](https://bg3.wiki/wiki/Shadowheart), [Zenith Feur'sel](https://bg3.wiki/wiki/Zenith_Feur'sel)*
+- *Characters: [Shadowheart](../creatures/shadowheart.md), [Zenith Feur'sel](../creatures/zenith-feursel.md)*
 
 ## Charlatan
 
@@ -34,7 +34,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You're an expert in manipulation, prone to exaggeration and more than happy to profit from it. Bending the truth and turning allies against each other will lead to greater success down the road. „
 
 - *Skill proficiencies: [Deception](../core-rules/skills/deception.md), [Sleight of Hand](../core-rules/skills/sleight-of-hand.md)*
-- *Characters: [Astarion](../creatures/astarion.md), [Kree Derryck](https://bg3.wiki/wiki/Kree_Derryck)*
+- *Characters: [Astarion](../creatures/astarion.md), [Kree Derryck](../creatures/kree-derryck.md)*
 
 ## Criminal
 
@@ -43,7 +43,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You have a history of breaking the law and survive by leveraging less-than-legal connections. Profiting from criminal enterprise will lead to greater opportunities in the future. „
 
 - *Skill proficiencies: [Deception](../core-rules/skills/deception.md), [Stealth](../core-rules/skills/stealth.md)*
-- *Characters: [Ver'yll Wenkiir](https://bg3.wiki/wiki/Ver'yll_Wenkiir)*
+- *Characters: [Ver'yll Wenkiir](../creatures/veryll-wenkiir.md)*
 
 ## Entertainer
 
@@ -51,7 +51,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 
 > “ You live to sway and subvert your audience, engaging common crowds and high society alike. Preserving art and bringing joy to the hapless and downtrodden heightens your charismatic aura. „
 
-*Improves: [Acrobatics](../core-rules/skills/acrobatics.md), [Performance](../core-rules/skills/performance.md)* *Characters: [Brinna Brightsong](https://bg3.wiki/wiki/Brinna_Brightsong), [Alfira](../creatures/alfira.md)*
+*Improves: [Acrobatics](../core-rules/skills/acrobatics.md), [Performance](../core-rules/skills/performance.md)* *Characters: [Brinna Brightsong](../creatures/brinna-brightsong.md), [Alfira](../creatures/alfira.md)*
 
 ## Folk Hero
 
@@ -60,7 +60,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You're a champion of the common people, challenging tyrants and monsters to protect the helpless. Saving innocents in imminent danger will make your legend grow. „
 
 - *Skill proficiencies: [Animal Handling](../core-rules/skills/animal-handling.md), [Survival](../core-rules/skills/survival.md)*
-- *Characters: [Minsc](https://bg3.wiki/wiki/Minsc), [Wyll](https://bg3.wiki/wiki/Wyll), [Danton](https://bg3.wiki/wiki/Danton)*
+- *Characters: [Minsc](../creatures/minsc.md), [Wyll](../creatures/wyll.md), [Danton](../creatures/danton.md)*
 
 ## Guild Artisan
 
@@ -69,7 +69,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ Your skill in a particular craft has earned you membership in a mercantile guild, offering privileges and protection while engaging in your art. Repairing and discovering rare crafts will bring new inspiration. „
 
 - *Skill proficiencies: [Insight](../core-rules/skills/insight.md), [Persuasion](../core-rules/skills/persuasion.md)*
-- *Characters: [Jacelyn](https://bg3.wiki/wiki/Jacelyn)*
+- *Characters: [Jacelyn](../creatures/jacelyn.md)*
 
 ## Haunted One (Dark Urge only)
 
@@ -78,7 +78,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ A wicked moment, person, or thing that cannot be slain by sword or spell haunts your mind and flickers in your peripheral vision. You carry it wherever your adventure takes you - or perhaps it carries you. „
 
 - *Skill proficiencies: [Medicine](../core-rules/skills/medicine.md), [Intimidation](../core-rules/skills/intimidation.md)*
-- *Characters: [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge)*
+- *Characters: [The Dark Urge](../creatures/the-dark-urge-origin.md)*
 
 ## Noble
 
@@ -87,7 +87,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You were raised in a family among the social elite, accustomed to power and privilege. Accumulating renown, power, and loyalty will raise your status. „
 
 - *Skill proficiencies: [History](../core-rules/skills/history.md), [Persuasion](../core-rules/skills/persuasion.md)*
-- *Characters: [Minthara](https://bg3.wiki/wiki/Minthara), [Kerz](https://bg3.wiki/wiki/Kerz)*
+- *Characters: [Minthara](../creatures/minthara.md), [Kerz](../creatures/kerz.md)*
 
 ## Outlander
 
@@ -96,7 +96,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You grew up in the wilds, learning to survive far from the comforts of civilisation. Surviving unusual hazards of the wild will enhance your prowess and understanding. „
 
 - *Skill proficiencies: [Athletics](../core-rules/skills/athletics.md), [Survival](../core-rules/skills/survival.md)*
-- *Characters: [Halsin](https://bg3.wiki/wiki/Halsin), [Karlach](../creatures/karlach.md), [Eldra Luthrinn](https://bg3.wiki/wiki/Eldra_Luthrinn), [Sina'zith](https://bg3.wiki/wiki/Sina'zith)*
+- *Characters: [Halsin](../creatures/halsin.md), [Karlach](../creatures/karlach.md), [Eldra Luthrinn](../creatures/eldra-luthrinn.md), [Sina'zith](../creatures/sinazith.md)*
 
 ## Sage
 
@@ -105,7 +105,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You are curious and well-read, with an unending thirst for knowledge. Learning about rare lore of the world will inspire you to put this knowledge to greater purpose. „
 
 - *Skill proficiencies: [Arcana](../core-rules/skills/arcana.md), [History](../core-rules/skills/history.md)*
-- *Characters: [Gale](https://bg3.wiki/wiki/Gale), [Sir Fuzzalump](https://bg3.wiki/wiki/Sir_Fuzzalump)*
+- *Characters: [Gale](https://bg3.wiki/wiki/Gale), [Sir Fuzzalump](../creatures/sir-fuzzalump.md)*
 
 ## Soldier
 
@@ -114,7 +114,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ You are trained in battlefield tactics and combat, having served in a militia, mercenary company, or officer corps. Show smart tactics and bravery on the battlefield to enhance your prowess. „
 
 - *Skill proficiencies: [Athletics](../core-rules/skills/athletics.md), [Intimidation](../core-rules/skills/intimidation.md)*
-- *Characters: [Jaheira](https://bg3.wiki/wiki/Jaheira), [Lae'zel](https://bg3.wiki/wiki/Lae'zel), [Varanna Sunblossom](https://bg3.wiki/wiki/Varanna_Sunblossom)*
+- *Characters: [Jaheira](../creatures/jaheira.md), [Lae'zel](../creatures/laezel.md), [Varanna Sunblossom](../creatures/varanna-sunblossom.md)*
 
 ## Urchin
 
@@ -123,7 +123,7 @@ Each [origin character](https://bg3.wiki/wiki/Origin_characters), including the 
 > “ After surviving a poor and bleak childhood, you know how to make the most out of very little. Using your street smarts bolsters your spirit for the journey ahead. „
 
 - *Skill proficiencies: [Sleight of Hand](../core-rules/skills/sleight-of-hand.md), [Stealth](../core-rules/skills/stealth.md)*
-- *Characters: [Maddala Deadeye](https://bg3.wiki/wiki/Maddala_Deadeye)*
+- *Characters: [Maddala Deadeye](../creatures/maddala-deadeye.md)*
 
 ## Removed and unused
 
