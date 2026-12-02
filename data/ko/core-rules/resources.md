@@ -147,7 +147,7 @@ wiki_categories:
 
 - **[마술 점수](https://bg3.wiki/wiki/Sorcery_Point)**
   - 마술 점수는 소서러가 지닌 힘의 중요한 한 축이다. 주문을 강화하거나 더 높은 레벨의 주문 슬롯을 얻는 데 쓸 수 있다.
-  - [소서러](../classes/sorcerer.md)가 얻어 사용한다. [변형 마법](https://bg3.wiki/wiki/Metamagic) 선택지, [주문 슬롯 생성](https://bg3.wiki/wiki/Create_Spell_Slot), 일부 하위 클래스 특성에 쓸 수 있다. 2레벨부터 충전 수는 소서러 레벨과 같다. 주문 슬롯을 소모해 [마법 점수 생성](https://bg3.wiki/wiki/Create_Sorcery_Points)으로 점수를 더 만들 수 있다.
+  - [소서러](../classes/sorcerer.md)가 얻어 사용한다. [변형 마법](https://bg3.wiki/wiki/Metamagic) 선택지, [주문 슬롯 생성](https://bg3.wiki/wiki/Create_Spell_Slot), 일부 하위 클래스 특성에 쓸 수 있다. 2레벨부터 충전 수는 소서러 레벨과 같다. 주문 슬롯을 소모해 [마술 점수 생성](https://bg3.wiki/wiki/Create_Sorcery_Points)으로 점수를 더 만들 수 있다.
 
 - **[별 지도](https://bg3.wiki/wiki/Star_Map)**
   - [유도 화살](https://bg3.wiki/wiki/Star_Map:_Guiding_Bolt)을 시전하는 데 쓸 수 있는 별의 지도.
