@@ -68,7 +68,7 @@ wiki_categories:
 | [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 비틀기: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 지능 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Intelligence_Disadvantage) | 불리점 | 모든 지능 능력 판정 |
-| [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
+| [마법 강화: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
 | [전염: 정신 발화](https://bg3.wiki/wiki/Contagion:_Mindfire) | 불리점 | 모든 지능 능력 판정 |
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
 | [신랄한 말](https://bg3.wiki/wiki/Cutting_Words) | -1d6 | 모든 능력 판정 |

@@ -13,6 +13,13 @@
       Glossary rows whose English term occurs in any file listed in batch.txt
       (so a translator only needs to read the relevant part).
 
+  python3 tools/terms.py align [--apply]
+      Unify name families: "Prefix: X" entries share the prefix's Korean
+      (the prefix's own entry wins, else the most common form) and plural
+      entries take their singular's Korean. Prints old→new Korean pairs;
+      with --apply, updates the glossary and writes the pairs to
+      .cache/align_pairs.tsv for tools/termfix.py replace.
+
   python3 tools/terms.py merge new_terms.tsv
       Merge en<TAB>ko<TAB>confidence[<TAB>note] rows into terms.tsv
       Adds new terms only; with --update, also replaces existing draft rows
@@ -117,6 +124,49 @@ def subset(batch: str, out: str):
     print(f"{len(rows)} of {len(g)} glossary rows -> {out}")
 
 
+def align(apply: bool):
+    from collections import Counter
+    g = load()
+    pairs = []
+    # colon families
+    fam: dict[str, list] = {}
+    for k, r in g.items():
+        if r["en"].count(": ") == 1 and r["ko"].count(": ") == 1 and "|" not in r["ko"]:
+            a = r["en"].split(": ")[0].lower()
+            fam.setdefault(a, []).append(r)
+    for a, rs in fam.items():
+        base = g.get(a)
+        if base and base["ko"] and "|" not in base["ko"]:
+            want = base["ko"]
+        else:
+            want = Counter(r["ko"].split(": ")[0] for r in rs).most_common(1)[0][0]
+            if len(rs) > 1 and a not in g:
+                g[a] = {"en": rs[0]["en"].split(": ")[0], "ko": want, "status": "draft",
+                        "confidence": "low", "note": "family base (align)"}
+        for r in rs:
+            ka, kb = r["ko"].split(": ")
+            if ka != want:
+                pairs.append((r["ko"], f"{want}: {kb}"))
+                r["ko"] = f"{want}: {kb}"
+    # plurals
+    for k, r in g.items():
+        for sing in {re.sub(r"(?<=\w)s$", "", k), re.sub(r"(?<=\w)es$", "", k),
+                     k.replace("dice", "die")}:
+            sr = g.get(sing)
+            if sing != k and sr and sr["ko"] and "|" not in sr["ko"] and "|" not in r["ko"] \
+                    and sr["ko"] != r["ko"] and r.get("status") != "verified":
+                pairs.append((r["ko"], sr["ko"]))
+                r["ko"] = sr["ko"]
+    for old, new in pairs:
+        print(f"{old} -> {new}")
+    print(f"{len(pairs)} changes")
+    if apply:
+        save(g)
+        with open(ROOT / ".cache" / "align_pairs.tsv", "w", encoding="utf-8") as f:
+            for old, new in pairs:
+                f.write(f"{old}\t{new}\n")
+
+
 def check():
     g = load()
     base = {k: v for k, v in g.items() if 1 <= len(k.split()) <= 3 and len(k) >= 4}
@@ -137,6 +187,8 @@ if __name__ == "__main__":
         candidates(sys.argv[2])
     elif cmd == "subset":
         subset(sys.argv[2], sys.argv[3])
+    elif cmd == "align":
+        align("--apply" in sys.argv)
     elif cmd == "check":
         check()
     elif cmd == "merge":

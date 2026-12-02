@@ -75,7 +75,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 
 다음 장비는 착용자의 공격에 번개 피해를 더하거나 다른 방식으로 번개 피해를 준다.
 
-- [전하 결속 전쟁 망치](https://bg3.wiki/wiki/Charge-Bound_Warhammer): [워락](../../classes/warlock.md) 또는 [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight)에게 [결속](https://bg3.wiki/wiki/Bind)된 동안 +1d6 번개 피해를 준다.
+- [전하 결속 전쟁망치](https://bg3.wiki/wiki/Charge-Bound_Warhammer): [워락](../../classes/warlock.md) 또는 [비술 기사](https://bg3.wiki/wiki/Eldritch_Knight)에게 [결속](https://bg3.wiki/wiki/Bind)된 동안 +1d6 번개 피해를 준다.
 - [번개 찌르개](https://bg3.wiki/wiki/Lightning_Jabber): [투척](https://bg3.wiki/wiki/Throw) 시 +1d4 번개 피해를 준다.
 - [폭발 펜던트](https://bg3.wiki/wiki/The_Blast_Pendant): [번개 폭발](https://bg3.wiki/wiki/Lightning_Blast) 참고.
 - [진짜 스파키 스파크스월](https://bg3.wiki/wiki/The_Real_Sparky_Sparkswall): [번개 오라](https://bg3.wiki/wiki/Lightning_Aura) 참고.

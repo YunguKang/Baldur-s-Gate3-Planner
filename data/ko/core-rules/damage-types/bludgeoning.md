@@ -44,4 +44,4 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [대형 망치](https://bg3.wiki/wiki/Mauls)
 - [육척봉](https://bg3.wiki/wiki/Quarterstaves)
 - [슬링](https://bg3.wiki/wiki/Slings)
-- [전쟁 망치](https://bg3.wiki/wiki/Warhammers)
+- [전쟁망치](https://bg3.wiki/wiki/Warhammers)

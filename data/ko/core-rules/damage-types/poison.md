@@ -74,7 +74,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [지옥의 철퇴](https://bg3.wiki/wiki/Infernal_Mace)
 - [지옥의 철퇴 (고급)](https://bg3.wiki/wiki/Infernal_Mace_(Uncommon))
 - [지옥의 창](https://bg3.wiki/wiki/Infernal_Spear)
-- [지옥의 전쟁 망치](https://bg3.wiki/wiki/Infernal_Warhammer) - *획득 불가*
+- [지옥의 전쟁망치](https://bg3.wiki/wiki/Infernal_Warhammer) - *획득 불가*
 
 ### 장비
 

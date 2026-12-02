@@ -78,7 +78,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 다음 무기는 일반 공격의 일부로 정신 피해를 준다.
 
 - [억압받는 영혼의 검](https://bg3.wiki/wiki/Blade_of_Oppressed_Souls)
-- [케더릭의 전쟁 망치](https://bg3.wiki/wiki/Ketheric's_Warhammer)
+- [케더릭의 전쟁망치](https://bg3.wiki/wiki/Ketheric's_Warhammer)
 - [정신 분쇄 단검](https://bg3.wiki/wiki/Mind_Sundering_Dagger) - *획득 불가*
 - [그림자 검 (무기)](https://bg3.wiki/wiki/Shadow_Blade_(weapon))
 - [비명의 검](https://bg3.wiki/wiki/Sword_of_Screams)

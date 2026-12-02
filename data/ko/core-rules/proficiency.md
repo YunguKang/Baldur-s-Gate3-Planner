@@ -47,7 +47,7 @@ wiki_categories:
 | 종족 무기 숙련 | 종족 무기 숙련 |
 |---|---|
 | [드로우](https://bg3.wiki/wiki/Drow) | [레이피어](https://bg3.wiki/wiki/Rapiers), [소검](https://bg3.wiki/wiki/Shortswords), [핸드 크로스보우](https://bg3.wiki/wiki/Hand_Crossbows) |
-| [드워프](https://bg3.wiki/wiki/Dwarf) | [전투 도끼](https://bg3.wiki/wiki/Battleaxes), [손도끼](https://bg3.wiki/wiki/Handaxes), [가벼운 망치](https://bg3.wiki/wiki/Light_Hammers), [전쟁 망치](https://bg3.wiki/wiki/Warhammers) |
+| [드워프](https://bg3.wiki/wiki/Dwarf) | [전투 도끼](https://bg3.wiki/wiki/Battleaxes), [손도끼](https://bg3.wiki/wiki/Handaxes), [가벼운 망치](https://bg3.wiki/wiki/Light_Hammers), [전쟁망치](https://bg3.wiki/wiki/Warhammers) |
 | [엘프](https://bg3.wiki/wiki/Elf) | [장검](https://bg3.wiki/wiki/Longswords), [소검](https://bg3.wiki/wiki/Shortswords), [장궁](https://bg3.wiki/wiki/Longbows), [단궁](https://bg3.wiki/wiki/Shortbows) |
 | [기스양키](https://bg3.wiki/wiki/Githyanki) | [대검](https://bg3.wiki/wiki/Greatswords), [장검](https://bg3.wiki/wiki/Longswords), [소검](https://bg3.wiki/wiki/Shortswords) |
 | [하프엘프](https://bg3.wiki/wiki/Half-elf), [인간](https://bg3.wiki/wiki/Human) | [파이크](https://bg3.wiki/wiki/Pikes), [창](https://bg3.wiki/wiki/Spears), [미늘창](https://bg3.wiki/wiki/Halberds), [글레이브](https://bg3.wiki/wiki/Glaives) |

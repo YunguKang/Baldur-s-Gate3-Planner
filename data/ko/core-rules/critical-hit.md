@@ -112,7 +112,7 @@ wiki_categories:
 - [광대 망치](https://bg3.wiki/wiki/Clown_Hammer)는 치명타 시 대상과 사용자 모두에게 [끔찍한 웃음](https://bg3.wiki/wiki/Hideous_Laughter)을 부여한다.
 - [분화구 살점 장갑](https://bg3.wiki/wiki/Craterflesh_Gloves)은 치명타에 1d6 [역장](damage-types/force.md)을 더하며, 추가 피해 주사위를 더하는 것이므로 이 주사위도 두 배가 된다.
 - [돌로르 아마루스](https://bg3.wiki/wiki/Dolor_Amarus)는 치명타에 고정 피해 7을 더한다.
-- [완고한 전쟁 망치](https://bg3.wiki/wiki/Intransigent_Warhammer)는 치명타 시 반경 안의 크리처를 넘어뜨린다.
+- [완고한 전쟁망치](https://bg3.wiki/wiki/Intransigent_Warhammer)는 치명타 시 반경 안의 크리처를 넘어뜨린다.
 - [주문 도둑](https://bg3.wiki/wiki/Spellthief)은 치명타 시 레벨 1 주문 슬롯 하나를 회복시킨다.
 - [생명력 강탈의 검](https://bg3.wiki/wiki/Sword_of_Life_Stealing)은 치명타에 고정 피해를 더하고 [임시 생명력](hit-points.md)을 준다.
 - [흉포한 전투 도끼](https://bg3.wiki/wiki/Vicious_Battleaxe)는 치명타에 고정 피해 7을 더한다.

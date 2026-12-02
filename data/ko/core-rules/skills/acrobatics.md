@@ -63,7 +63,7 @@ wiki_categories:
 | [행운 비틀기: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [행운 비틀기: 능력 판정 페널티](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty) | -1d4 | 모든 능력 판정 |
 | [저주 부여: 민첩 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Dexterity_Disadvantage) | 불리점 | 모든 민첩 능력 판정 |
-| [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
+| [마법 강화: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
 | [고양이의 우아함](https://bg3.wiki/wiki/Cat's_Grace) | 이점 | 모든 민첩 능력 판정 |
 | [전염: 발작](https://bg3.wiki/wiki/Contagion:_Seizure) | 불리점 | 모든 민첩 능력 판정 |
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
@@ -83,6 +83,6 @@ wiki_categories:
 | [취함](https://bg3.wiki/wiki/Drunk) | 불리점 | 모든 민첩 능력 판정 |
 | [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련되지 않은 모든 기술 |
 | [균형 상실](https://bg3.wiki/wiki/Off_Balance) | 불리점 | 모든 민첩 능력 판정 |
-| [비범한 운동선수: 숙련](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | 숙련 보너스/2 | 숙련되지 않은 모든 근력/민첩/건강 기술 |
+| [뛰어난 운동선수: 숙련](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | 숙련 보너스/2 | 숙련되지 않은 모든 근력/민첩/건강 기술 |
 | [감전](https://bg3.wiki/wiki/Shocked) | 불리점 | 모든 민첩 능력 판정 |
 | [약간 취함](https://bg3.wiki/wiki/Slightly_Drunk) | 불리점 | 모든 민첩 능력 판정 |

@@ -79,7 +79,7 @@ wiki_categories:
 | [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 비틀기: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |
 | [저주 부여: 근력 불리점](https://bg3.wiki/wiki/Bestow_Curse:_Strength_Disadvantage) | 불리점 | 모든 근력 능력 판정 |
-| [강화 마법: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
+| [마법 강화: 은총](https://bg3.wiki/wiki/Bolstering_Magic:_Boon) | +1d4 | 모든 능력 판정 |
 | [황소의 힘](https://bg3.wiki/wiki/Bull's_Strength) | 이점 | 모든 근력 능력 판정 |
 | [전염: 오물열](https://bg3.wiki/wiki/Contagion:_Filth_Fever) | 불리점 | 모든 근력 능력 판정 |
 | [우주의 징조: 능력 판정](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | 모든 능력 판정 |
@@ -103,7 +103,7 @@ wiki_categories:
 
 | 이름 | 보너스 또는<br> 페널티 | 비고 |
 |---|---|---|
-| [야수의 면모: 곰](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Bear) | 이점 | 모든 근력 능력 판정 |
+| [야수의 형상: 곰](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Bear) | 이점 | 모든 근력 능력 판정 |
 | [가능성의 오라](https://bg3.wiki/wiki/Aura_of_Possibility_(condition)) | +10 | 모든 능력 판정 |
 | [환희의 포자](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | 모든 능력 판정 |
 | [흡혈 질환](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | 모든 능력 판정 |
@@ -111,5 +111,5 @@ wiki_categories:
 | [어둠의 존재의 행운](https://bg3.wiki/wiki/Dark_One's_Own_Luck) | +1d10 | 짧은 휴식마다 한 번, 모든 능력 판정 |
 | [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades) | 숙련 보너스/2 | 숙련이 없는 모든 기술 |
 | [균형 상실](https://bg3.wiki/wiki/Off_Balance) | 불리점 | 모든 근력 능력 판정 |
-| [비범한 운동선수: 숙련](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | 숙련 보너스/2 | 숙련이 없는 모든 근력/민첩/건강 기술 |
+| [뛰어난 운동선수: 숙련](https://bg3.wiki/wiki/Remarkable_Athlete:_Proficiency) | 숙련 보너스/2 | 숙련이 없는 모든 근력/민첩/건강 기술 |
 | [약한 악력](https://bg3.wiki/wiki/Weak_Grip) | 불리점 | 모든 근력 능력 판정 |
