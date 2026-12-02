@@ -125,7 +125,7 @@ def check():
         for bk, brow in base.items():
             if bk == k or not brow["ko"]:
                 continue
-            if re.search(rf"(?<![a-z]){re.escape(bk)}(?![a-z])", k) and brow["ko"] not in row["ko"]:
+            if bk in k and re.search(rf"(?<![a-z]){re.escape(bk)}(?![a-z])", k) and brow["ko"] not in row["ko"]:
                 print(f"{row['en']} = {row['ko']}\t<- '{brow['en']}' is '{brow['ko']}'")
                 issues += 1
     print(f"{issues} possible inconsistencies")
