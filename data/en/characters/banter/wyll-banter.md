@@ -15,14 +15,14 @@ wiki_categories:
 # Wyll/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Wyll)<br>• [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance)
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/wyll.md)<br>• [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Wyll) | [Approval](https://bg3.wiki/wiki/Wyll/Approval) | [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Wyll/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Wyll/Romance) | [Cinematics](https://bg3.wiki/wiki/Wyll/Cinematics) |
+| [Overview](../../creatures/wyll.md) | [Approval](https://bg3.wiki/wiki/Wyll/Approval) | [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Wyll/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Wyll/Romance) | [Cinematics](https://bg3.wiki/wiki/Wyll/Cinematics) |
 |---|---|---|---|---|---|---|
 
-A collection of [Wyll's](https://bg3.wiki/wiki/Wyll) remarks and overhead conversations with other characters.
+A collection of [Wyll's](../../creatures/wyll.md) remarks and overhead conversations with other characters.
 
 ## Greetings
 
@@ -699,7 +699,7 @@ Partnered
 
 ---
 
-*(After encountering [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel))*
+*(After encountering [Auntie Ethel](../../creatures/auntie-ethel.md))*
 
 - **Wyll**: Ethel mentioned Netherese magic. What in blazes does that mean?
 - **Gale**: Magic from the fallen empire of Netheril. Ancient, exceedingly dangerous, and quite unrivalled.
@@ -707,7 +707,7 @@ Partnered
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Astarion**: Spent much time in the Underdark?
 
@@ -723,7 +723,7 @@ Partnered
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Astarion**: I used to be agog at everything when I first walked in the sun. Perhaps I'm adjusting to this new life.
 - **Wyll**: It's when you use words like 'agog' that I remember you're actually two centuries old.
@@ -731,7 +731,7 @@ Partnered
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Fisherman's Hut)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Fisherman's Hut)
 
 - **Wyll**: To think how vibrant this place must have once been. Children playing, merchants hawking. Real people living real lives.
 - **Astarion**: I know, can you imagine the noise? This is much more peaceful.
@@ -740,7 +740,7 @@ Partnered
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Wyll**: Finally, we're approaching Moonrise Towers.
 - **Astarion**: Nothing escapes the Blade of Frontiers' keen senses, I see.
@@ -749,7 +749,7 @@ Partnered
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) [Oubliette](https://bg3.wiki/wiki/Oubliette))
+(At [Moonrise Towers](../../locations/moonrise-towers.md) [Oubliette](../../locations/oubliette.md))
 
 - **Astarion**: Admittedly, I don't care for most people, but this is a terrible waste.
 - **Wyll**: Because their lives were cut brutally short, you mean.
@@ -757,7 +757,7 @@ Partnered
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Wyll**: The city fell under Gortash's charms without him casting nary a spell.
 - **Astarion**: Well, most people are idiots, Wyll. You can lure them into a dragon's maw if you promise a bag of sweets.
@@ -783,7 +783,7 @@ Partnered
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Wyll**: Ah - the memories. The Blushing Mermaid's where fifteen-year-old Wyll snuck his first kiss.
 - **Astarion**: You didn't kiss anyone until you were fifteen? Gods, what a tragic, sheltered life...
@@ -876,7 +876,7 @@ Partnered
 
 ---
 
-*(After encountering [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel))*
+*(After encountering [Auntie Ethel](../../creatures/auntie-ethel.md))*
 
 - **Wyll**: Ethel mentioned Netherese magic. What in blazes does that mean?
 - **Gale**: Magic from the fallen empire of Netheril. Ancient, exceedingly dangerous, and quite unrivalled.
@@ -884,7 +884,7 @@ Partnered
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Gale**: These cragged hillls make for weary soles. I see why most headed inland prefer the smooth sailing of the Chionthar.
 - **Wyll**: More importantly, the land west of here suffers under a terrible curse.
@@ -894,7 +894,7 @@ Partnered
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Wyll**: What a dismal forest. Monsters could be lurking behind any and every tree.
 - **Gale**: We'd be wise to fear the trees themselves. It feels like the forest itself longs for our destruction.
@@ -919,7 +919,7 @@ Partnered
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Gale**: The masons here thought they were building something to last. How wrong they were.
 - **Wyll**: Perhaps it's a blessing that none of them survived to see it fall to the shadows.
@@ -938,7 +938,7 @@ Partnered
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Gale**: Moonrise Towers lies ahead. We're nearing the Heart of the Absolute, I'm certain of it.
 - **Wyll**: Then let us push forward, heads high, weapons in hand, and turn this tower to rubble.
@@ -946,7 +946,7 @@ Partnered
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Wyll**: This is no aimless horde - the Absolute's forces are organised. What do you make of it, Gale?
 - **Gale**: All enemies have some chink in their armour, no matter how much they like to believe themselves invulnerable. That's what we must find.
@@ -978,14 +978,14 @@ Partnered
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 - **Wyll**: This is it, Gale - today, we annihilate the heart of the Absolute's power. The bards will sing of our victory here.
 - **Gale**: Entirely unnecessary. Though if they are so inclined, I might be convinced to share a stanza or two of my own for inspiration.
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Gale**: The history of the city itself is captured in the archives here - a fascinating resource.
 - **Wyll**: I wonder what those archives will reveal about us a hundred years hence.
@@ -1059,7 +1059,7 @@ Partnered
 
 ### Wyll and Karlach
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's protected*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's protected*)
 
 - **Karlach**: Think the bar is open?
 - **Wyll**: I intend to find out. But we should scout around first, see who's in need of help.
@@ -1075,7 +1075,7 @@ Partnered
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Karlach**: You know, even devils like a good joke. Why are Sharrans so... dour?
 - **Wyll**: Their belief is grounded in loss. Hardly a laughing matter.
@@ -1083,7 +1083,7 @@ Partnered
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington) riverbank)
+(At [Rivington](../../locations/rivington.md) riverbank)
 
 - **Karlach**: Care for a dip, Wyll?
 - **Wyll**: It would be my pleasure, Karlach - once the Absolute's been crushed for good.
@@ -1109,7 +1109,7 @@ Partnered
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Karlach**: Feel that? Guards are giving us the stink-eye.
 - **Karlach**: Think they recognise you?
@@ -1246,7 +1246,7 @@ Partnered
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Wyll**: Lae'zel, are you sure of the greeting we'll find at this crèche of yours?
 - **Lae'zel**: Of course I'll be welcomed. And if you behave, you may keep your head too.
@@ -1255,7 +1255,7 @@ Partnered
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Lae'zel**: How I have longed for these familiar sounds and sights.
 - **Wyll**: Well I'll be. So even the ferocious Lae'zel has a soft side.
@@ -1263,7 +1263,7 @@ Partnered
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Wyll**: Lae'zel - did you ever fight illithid creatures in your training days?
 - **Lae'zel**: Never. The ghaik aboard the nautiloid was the first I ever witnessed in flesh.
@@ -1273,7 +1273,7 @@ Partnered
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Wyll**: When I was a child, father sent me to Sharess' Caress to deliver messages.
 - **Wyll**: How was I to know what went on behind its closed doors?
@@ -1301,7 +1301,7 @@ Partnered
 
 ---
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Wyll**: Labour is the lifeblood of every city. Baldur's Gate would perish without its workers.
 - **Lae'zel**: So it is with the githyanki. Without the mlar's swords and ships, and the gardens of our g'lathk, the empire couldn't thrive.[13]
@@ -1411,7 +1411,7 @@ Partnered
 
 ---
 
-(At [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(At [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Wyll**: 'The Mysteries of the Monastery'. 'The Secret of the Crags'.
 - **Shadowheart**: What was that? I really can't abide mumbling, Wyll.
@@ -1421,7 +1421,7 @@ Partnered
 
 ---
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) Graveyard)
+(At [Last Light Inn](../../locations/last-light-inn.md) Graveyard)
 
 - **Wyll**: Tombstones. I'd half-expect to get a glimpse of Withers here.
 - **Shadowheart**: Don't even joke about it. Bad enough that he's haunting our camp, with his cryptic asides and his... overall mustiness...
@@ -1430,7 +1430,7 @@ Partnered
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Shadowheart**: All this stonework has me thinking - would you ever want a statue of yourself, Wyll?[14]
 - **Wyll**: It seems a rather... vain notion to me. But I can't say I haven't thought about it. How about you?
@@ -1439,7 +1439,7 @@ Partnered
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Docks)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Docks)
 
 - **Wyll**: We're not taking a boat to Baldur's Gate, surely.
 - **Shadowheart**: A nice, leisurely voyage? The idea seems pleasant enough... but knowing our luck, we'd probably end up as easy targets the whole away.
@@ -1447,7 +1447,7 @@ Partnered
 
 ---
 
-(*After defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)*)
+(*After defeating [Ketheric Thorm](../../creatures/ketheric-thorm.md)*)
 
 - **Shadowheart**: Sobering, to think that we've got even tougher battles yet to come.
 - **Wyll**: We've chipped away a piece of the Absolute. It will take all our might, all our will, to fully shatter it.
@@ -1455,7 +1455,7 @@ Partnered
 
 ---
 
-(*While south of [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)*)
+(*While south of [Wyrm's Crossing](../../locations/wyrms-crossing.md)*)
 
 - **Shadowheart**: You know, I'm starting to remember that Wyrm's Crossing has a bit of a reputation, doesn't it? A tad mercenary, a tad sordid. Anything and anyone for a price...
 - **Wyll**: Ah, but to little harm. Shouldn't we all be allowed to stoke a few fires from time to time?
@@ -1524,7 +1524,7 @@ Partnered
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Shadowheart**: Umberlee - a brutal goddess, from what I understand. Without even the slightest touch of subtlety to her.
 - **Wyll**: Subtlety isn't exactly your forte, given how you've strolled about wearing a circlet inset with Shar's symbol.
@@ -1590,7 +1590,7 @@ Partnered
 
 ### Wyll and Halsin
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Wyll**: My boyhood texts claimed bodies from this battle drifted downriver for a week.
 - **Halsin**: Many who deserved an honourable burial had to be abandoned. The shadow curse inspired great haste.
@@ -1599,7 +1599,7 @@ Partnered
 
 ---
 
-(At [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) Shrine)
+(At [Last Light Inn - Cellar](../../locations/last-light-inn.md) Shrine)
 
 - **Halsin**: A shrine of Selûne, tucked away like an unsprouted seed.
 - **Wyll**: Another nature metaphor? I admire your consistency, Halsin.
@@ -1607,7 +1607,7 @@ Partnered
 
 ---
 
-(At [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon))
+(At [The Waning Moon](../../locations/the-waning-moon.md))
 
 - **Halsin**: The scent of hops and barley is most persistent here, even after all this time.
 - **Wyll**: Enough to make me thirsty, even. I've always preferred wine to whiskey and ale, but I certainly wouldn't turn away a full flagon right about now.
@@ -1625,7 +1625,7 @@ Partnered
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Wyll**: The statuary in here is so triumphal. Even the worst of us can see ourselves as heroes.
 - **Halsin**: That is a truth that can evade minds far older than yours, Wyll. You are wise beyond your years.
@@ -1642,7 +1642,7 @@ Partnered
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) Tadpoling Centre)
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md) Tadpoling Centre)
 
 - **Halsin**: So many unfortunates must have been infected in this place. Imagine the horrors...
 - **Wyll**: I don't need to imagine. I've got the souvenir in my skull to prove it.
@@ -1650,7 +1650,7 @@ Partnered
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion))
+(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
 
 - **Wyll**: Father always shooed me away from this place. 'More rats than a Waterdeep dungeon.'
 - **Halsin**: It is most unfair to pour such scorn on rats - they have their place in nature, same as you or I.
@@ -1730,7 +1730,7 @@ Partnered
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Wyll**: I was barely eight years of age when I heard the Counting House held mythical treasure.
 - **Wyll**: So curious little Wyll tried to slip in. The guard spotted me straight away and dragged me by the collar back to my father.
@@ -1748,7 +1748,7 @@ Partnered
 
 ### Wyll and Minsc
 
-(At [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe))
+(At [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md))
 
 - **Minsc**: Danthelon's Dancing Axe...? Minsc would sooner fight with a sword - even an annoying one, which talks out of turn.[15]
 - **Wyll**: I'm surprised you're so fond of swords. A battleaxe would seem more suitable for a man of your... stature.
@@ -1757,7 +1757,7 @@ Partnered
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Minsc**: Who is this large man of sternness and stone? Boo mislikes his look - as if he is knowing things that Minsc is not.
 
@@ -1773,7 +1773,7 @@ Partnered
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Minsc**: Who adorned these walls? Better to have hung a mirror, and taken a good long look at themselves.
 - **Wyll**: A bloody display of murderous power. Bhaal means to stoke fear, make us cower.
@@ -1811,5 +1811,5 @@ Partnered
 11. ↑ Referring to [Khelben "Blackstaff" Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun), a powerful archmage from Waterdeep.
 12. ↑ See [wildspace](https://forgottenrealms.fandom.com/wiki/wildspace) for more information.
 13. ↑ See [githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki%23Society) for more information about different castes in the githyanki society.
-14. ↑ A possible foreshadowing of the opportunity to commission a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur%27s_Gate) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+14. ↑ A possible foreshadowing of the opportunity to commission a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur's_Gate) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).
 15. ↑ Likely a reference to [Lilarcor](https://baldursgate.fandom.com/wiki/Lilarcor) – a talking sword from *Baldur's Gate 2*. It is worth noting that Minsc was the only one who would respond to its remarks, and the sword could express a preference to be wielded by him.

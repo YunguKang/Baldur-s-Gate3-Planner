@@ -15,14 +15,14 @@ wiki_categories:
 # Astarion/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Astarion)<br>• [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance)
-- **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/astarion.md)<br>• [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance)
+- **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Astarion) | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
+| [Overview](../../creatures/astarion.md) | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
 |---|---|---|---|---|---|---|
 
-A collection of [Astarion's](https://bg3.wiki/wiki/Astarion) responses, reactions and overhead conversations with other characters.
+A collection of [Astarion's](../../creatures/astarion.md) responses, reactions and overhead conversations with other characters.
 
 ## Greetings
 
@@ -90,7 +90,7 @@ Spawn - Partnered:
 
 ### Dark Urge exclusive
 
-Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) origin. He will only say these once:
+Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/the-dark-urge-origin.md) origin. He will only say these once:
 
 - "You have a manner of irresistible desperation about you. I like it." (first meeting)
 - "My dagger-happy friend. What troubles you?" (Act One after killing Alfira or Quil Grootslang)
@@ -172,7 +172,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 - Why do beautiful people taste better? It hardly seems fair on the ugly - they have such wonderful personalities.
 - Ugh. Strahd[1] wouldn't put up with this shit.
-- More like [Drizzt](https://bg3.wiki/wiki/Drizzt_Do%27Urden) *Don't'*Urden - no. No that's not funny.
+- More like [Drizzt](https://bg3.wiki/wiki/Drizzt_Do'Urden) *Don't'*Urden - no. No that's not funny.
 - Villains! Dissemble no more, I admit the deed! Tear up the floor - here, here! It is the beating of his hideous hea- oh, no, that's his brain. Where did I leave that heart?[2]
 
 *Sneaking*
@@ -938,14 +938,14 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(After dispelling the illusion at [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands))
+(After dispelling the illusion at [Sunlit Wetlands](../../locations/sunlit-wetlands.md))
 
 - **Astarion**: From sweet woodland to stinking swamp. Can you do tricks like that, Gale?
 - **Gale**: Easiest thing in the world. Though I'd do it the other way around.
 
 ---
 
-*(After encountering [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel))*
+*(After encountering [Auntie Ethel](../../creatures/auntie-ethel.md))*
 
 - **Wyll**: Ethel mentioned Netherese magic. What in blazes does that mean?
 - **Gale**: Magic from the fallen empire of Netheril. Ancient, exceedingly dangerous, and quite unrivalled.
@@ -953,7 +953,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Astarion**: Another ruined temple, full of foul-smelling beasts, spoiling for a fight.
 - **Gale**: No mere temple. This was a monastery, devoted as much to study as to worship.
@@ -963,7 +963,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Gale**: I knew I should've attended the Blackstaff's[6] lectures on githyanki tir'su.
 - **Gale**: If I understood their script, who knows what secrets their texts would surrender...
@@ -971,7 +971,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) Rebel Hideout)
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
 
 - **Astarion**: What's this? A clever little hideaway?
 - **Gale**: Not just clever - rather ingenious. Somehow its construction keeps the Shadow Curse at bay.
@@ -979,7 +979,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Astarion**: Moonlanterns to keep the curse back, burly guards to fight off any monsters - I could get used to this place.
 - **Gale**: Don't get too comfortable. We shouldn't overstay our welcome in such a place.
@@ -987,7 +987,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Astarion**: Can't say I love what they've done with the place.
 - **Gale**: Unsurprising, really. Fanatical cultists tend to care more for ambience than aesthetics.
@@ -995,7 +995,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Astarion**: It's enough to put you off tentacles for life.
 - **Gale**: You had a taste for tentacles?
@@ -1003,7 +1003,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Astarion**: Gods - we're not back, are we?
 - **Gale**: On the nautiloid? No, this is a different nursery - similar, but not identical. There's likely one in every colony.
@@ -1020,7 +1020,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Basilisk Gate](https://bg3.wiki/wiki/Lower_City#Waypoints))
+(At [Basilisk Gate](../../locations/lower-city.md))
 
 - **Gale**: Mystra has a shrine within the city. Located in the Stormshore Tabernacle, if my memory serves me.
 - **Astarion**: Do whatever you need to, but I shan't be paying my respects to any of the gods on show.
@@ -1104,7 +1104,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands))
+(At [Sunlit Wetlands](../../locations/sunlit-wetlands.md))
 
 - **Astarion**: Transforming into a mind flayer might have its perks. At least then I could float over this muck.
 - **Karlach**: Not one for roughing it, I see.
@@ -1113,7 +1113,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Grymforge](https://bg3.wiki/wiki/Grymforge))
+(At [Grymforge](../../locations/grymforge.md))
 
 - **Karlach**: Ho. He-llo! Hey!
 - **Astarion**: So... are you greeting invisible beings or just losing your mind?
@@ -1122,7 +1122,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Astarion**: Gods, how are we not there yet? My feet are killing me.
 - **Karlach**: Want me to carry you?
@@ -1132,7 +1132,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) Graveyard)
+(At [Last Light Inn](../../locations/last-light-inn.md) Graveyard)
 
 - **Astarion**: The graveyard's ancient, but the graves are fresh.
 - **Karlach**: Feeling at home?
@@ -1141,7 +1141,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Karlach**: Nice to be in a crowd of normal people for once.
 - **Astarion**: Really? I prefer my company extraordinary.
@@ -1153,7 +1153,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Astarion**: Probably best if I keep a low profile. They used to know me all too well in the Elfsong.
 - **Karlach**: Wonder if our paths ever crossed in the before-times. Were you always so sneaky?
@@ -1171,7 +1171,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](https://bg3.wiki/w
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Karlach**: Oh man! WHIZBANGS!
 - **Astarion**: Keep calm, Karlach. One bad flare and you could blow this whole place.
@@ -1285,7 +1285,7 @@ Lady Jannath's Estate
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Astarion**: Do we have to spend so long poking about down here?
 - **Astarion**: I'd much rather be outside, with the sun on my skin.
@@ -1294,7 +1294,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Lae'zel**: We are permitted to walk so freely. Such a lack of discipline would be punished severely in K'liir.
 - **Astarion**: Walk freely? This place is as tight as a patriar's purse.
@@ -1303,7 +1303,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Astarion**: It's all very grand, but so austere.
 - **Lae'zel**: Did you expect anything else? This is how your gods project power.
@@ -1322,7 +1322,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon))
+(At [The Waning Moon](../../locations/the-waning-moon.md))
 
 - **Astarion**: Ah, beer. Not really my drink, you know.
 - **Lae'zel**: I know, Astarion. You prefer blood.
@@ -1331,7 +1331,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Lae'zel**: 'Mason's Guild'. The githyanki would call this a or'mlar: an alliance of mlar.[7]
 - **Astarion**: And what is a 'mlar', exactly?
@@ -1340,7 +1340,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Docks)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Docks)
 
 - **Astarion**: The boat's heading to Baldur's Gate. I'm almost tempted to stow away.
 - **Lae'zel**: Chk. Try to abandon us and it won't go well for you.
@@ -1348,7 +1348,7 @@ Lady Jannath's Estate
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 - **Lae'zel**: At last, we wash our weapons in Absolute blood.
 - **Astarion**: I like this bloodlust look on you. Very flattering.
@@ -1356,7 +1356,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Lae'zel**: We must be ready to confront the elder brain. One presides over every ghaik colony.
 - **Astarion**: No problem. And what does this old brain look like?
@@ -1365,7 +1365,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Astarion**: I used to like this neighbourhood. It was quieter than inside the walls - darker too.
 - **Lae'zel**: A good hunting ground, then?
@@ -1373,7 +1373,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Astarion**: Ah. This place never changes.
 - **Lae'zel**: Perhaps it should. All I see are carousing fools.
@@ -1381,7 +1381,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 - **Astarion**: I expected a temple to murder would be more fun. A little joyous, even.
 - **Lae'zel**: There's no greater pleasure than battle. You face your enemy and conquer them, blade to blade, spell to spell.
@@ -1390,7 +1390,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Lae'zel**: These Steel Watchers are impressive achievements. Worthy opponents, even for githyanki.
 - **Astarion**: In that case, I'll leave fighting them to you. So I can observe your technique.
@@ -1532,7 +1532,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands))
+(At [Sunlit Wetlands](../../locations/sunlit-wetlands.md))
 
 - **Shadowheart**: Ugh, I hate swamps. The place reeks - probably full of bloodsuckers as well.
 
@@ -1551,7 +1551,7 @@ Lady Jannath's Estate
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Shadowheart**: Such depth to the shadows... I don't care what others say about the Underdark - it's beautiful down here.
 
@@ -1565,7 +1565,7 @@ Lady Jannath's Estate
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Shadowheart**: I didn't exactly dress for hiking mountains. Shame we couldn't procure some pack mules, or horses.
 - **Astarion**: Horses? Perish the thought - those ill-tempered beasts are prone to biting.
@@ -1574,7 +1574,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Astarion**: These woods feel unsettling - like they're dangling on the edge between life and death.
 - **Shadowheart**: Isn't that how you feel all the time, Astarion? I thought you'd find it comforting.
@@ -1582,7 +1582,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Shadowheart**: Imagine what this place was like, on the day of the battle. The ground must have been covered with the dead...
 - **Astarion**: A tragedy - just think of all that wasted blood.
@@ -1591,7 +1591,7 @@ Lady Jannath's Estate
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's protected*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's protected*)
 
 - **Astarion**: Gods, whoever thought I'd be happy to see the Flaming Fist?
 - **Astarion**: Being in a land of cursed, angry shadows, you start to see things in a new light.
@@ -1617,7 +1617,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Astarion**: I do like it down here. It's nice. Homey.
 
@@ -1631,7 +1631,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Shadowheart**: You're uncharacteristically quiet, Astarion. Awed into silence?
 - **Astarion**: Awed? By this? Please - size isn't everything. At least when it comes to temples.
@@ -1640,7 +1640,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Shadowheart**: This must have been quite a place, in its heyday. Could you ever picture yourself living here, Astarion? You know, assuming the riff-raff were cleared out?
 - **Astarion**: Tempting, but it's not really for me.
@@ -1667,7 +1667,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion))
+(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
 
 - **Shadowheart**: A distinct whiff of undeath to this place... though curious, I can't say I've ever noticed the same about you, Astarion.
 - **Astarion**: My 'whiff' is very faint, thank you - nothing a little bergamot, rosemary, and a hint of aged brandy can't hide.
@@ -1676,7 +1676,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Shadowheart**: I don't suppose you really have much use for gold, do you, Astarion?
 - **Astarion**: It's not required, but it is nice to have. It buys any number of ways to keep life interesting.
@@ -1685,7 +1685,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Shadowheart**: So, Astarion. Vampire dens - what should I expect?
 - **Astarion**: Vampires would be a safe bet.
@@ -1826,7 +1826,7 @@ Lady Jannath's Estate
 
 ---
 
-*(After encountering [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel))*
+*(After encountering [Auntie Ethel](../../creatures/auntie-ethel.md))*
 
 - **Wyll**: Ethel mentioned Netherese magic. What in blazes does that mean?
 - **Gale**: Magic from the fallen empire of Netheril. Ancient, exceedingly dangerous, and quite unrivalled.
@@ -1834,7 +1834,7 @@ Lady Jannath's Estate
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Astarion**: Spent much time in the Underdark?
 
@@ -1850,7 +1850,7 @@ Lady Jannath's Estate
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Astarion**: I used to be agog at everything when I first walked in the sun. Perhaps I'm adjusting to this new life.
 - **Wyll**: It's when you use words like 'agog' that I remember you're actually two centuries old.
@@ -1858,7 +1858,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Fisherman's Hut)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Fisherman's Hut)
 
 - **Wyll**: To think how vibrant this place must have once been. Children playing, merchants hawking. Real people living real lives.
 - **Astarion**: I know, can you imagine the noise? This is much more peaceful.
@@ -1867,7 +1867,7 @@ Lady Jannath's Estate
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Wyll**: Finally, we're approaching Moonrise Towers.
 - **Astarion**: Nothing escapes the Blade of Frontiers' keen senses, I see.
@@ -1876,7 +1876,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) [Oubliette](https://bg3.wiki/wiki/Oubliette))
+(At [Moonrise Towers](../../locations/moonrise-towers.md) [Oubliette](../../locations/oubliette.md))
 
 - **Astarion**: Admittedly, I don't care for most people, but this is a terrible waste.
 - **Wyll**: Because their lives were cut brutally short, you mean.
@@ -1884,7 +1884,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Wyll**: The city fell under Gortash's charms without him casting nary a spell.
 - **Astarion**: Well, most people are idiots, Wyll. You can lure them into a dragon's maw if you promise a bag of sweets.
@@ -1910,7 +1910,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Wyll**: Ah - the memories. The Blushing Mermaid's where fifteen-year-old Wyll snuck his first kiss.
 - **Astarion**: You didn't kiss anyone until you were fifteen? Gods, what a tragic, sheltered life...
@@ -2006,7 +2006,7 @@ Lady Jannath's Estate
 
 ### Astarion and Minthara
 
-(In [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(In [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Minthara**: The shadows have lingered here so long, the land itself is corroded. A most persistent curse.
 - **Astarion**: I think I know a thing or two about persistent curses, thank you.
@@ -2014,7 +2014,7 @@ Lady Jannath's Estate
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's cursed*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's cursed*)
 
 - **Minthara**: Devoured by the darkness. They should have retreated while they had the chance.
 - **Astarion**: And yet here we stand. We're either very clever or very lucky.
@@ -2030,7 +2030,7 @@ Lady Jannath's Estate
 
 ---
 
-(*After defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)*)
+(*After defeating [Ketheric Thorm](../../creatures/ketheric-thorm.md)*)
 
 - **Minthara**: Did you expect to survive Myrkul's wrath, little spawn?
 - **Astarion**: You'd be surprised, drow. I've survived a lot of things.
@@ -2038,7 +2038,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Astarion**: So many dark nooks and crannies - this fortress is a lurker's paradise.
 - **Minthara**: Would you not prefer basking in the sun like a lizard now that it no longer blisters your pretty skin?
@@ -2046,7 +2046,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Astarion**: No, this place feels all too 'Underdark'y for me.
 - **Minthara**: You are speaking of my home, spawn. It is pleasant to be reminded of it.
@@ -2055,7 +2055,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Minthara**: Ominous, yet austere. This place has its charms.
 - **Astarion**: We're both learning a lot. Cazador kept this place all to himself.
@@ -2063,7 +2063,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) Waypoint)
+(At [Baldur's Gate](../../locations/baldurs-gate.md) Waypoint)
 
 - **Minthara**: Our illithid warns us away from what lies beyond that gate, but perhaps it underestimates us.
 - **The Emperor**: You should listen to your illithid. It knows your weaknesses as well as it knows the brain's strengths.
@@ -2219,7 +2219,7 @@ Lady Jannath's Estate
 
 1. ↑ [Strahd von Zarovich](https://forgottenrealms.fandom.com/wiki/Strahd_von_Zarovich) is a dark lord of Barovia, and one of the most prominent vampires in the lore of Dungeons & Dragons, believed by many sages to be the first vampire.
 2. ↑ The first part of this remark (up until the second hyphen) is a direct quote from Edgar Allan Poe's short story titled *The Tell-Tale Heart*, available to read [here](https://www.eapoe.org/works/reading/pt043r1.htm).
-3. ↑ Alternative name for deep [gnomes](https://bg3.wiki/wiki/Gnome).
+3. ↑ Alternative name for deep [gnomes](../../races/gnome.md).
 4. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Astarion prompts a single-line cinematic dialogue
 5. ↑ These lines appear if Astarion is another avatar's companion
 6. ↑ Referring to [Khelben "Blackstaff" Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun), a powerful archmage from [Waterdeep](https://bg3.wiki/wiki/Waterdeep).

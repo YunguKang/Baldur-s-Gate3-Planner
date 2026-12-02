@@ -15,20 +15,20 @@ wiki_categories:
 # Halsin/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Halsin)<br>• [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance)
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/halsin.md)<br>• [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Halsin) | [Approval](https://bg3.wiki/wiki/Halsin/Approval) | [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Halsin/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Halsin/Romance) | [Cinematics](https://bg3.wiki/wiki/Halsin/Cinematics) |
+| [Overview](../../creatures/halsin.md) | [Approval](../../unsorted/halsin-approval.md) | [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Halsin/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Halsin/Romance) | [Cinematics](https://bg3.wiki/wiki/Halsin/Cinematics) |
 |---|---|---|---|---|---|---|
 
-A collection of [Halsin](https://bg3.wiki/wiki/Halsin)'s remarks and overhead conversations with other characters.
+A collection of [Halsin](../../creatures/halsin.md)'s remarks and overhead conversations with other characters.
 
 ## Greetings
 
 ### Regular greetings
 
-Depending on their [approval](https://bg3.wiki/wiki/Halsin/approval) rating, Halsin may greet the player with:
+Depending on their [approval](../../unsorted/halsin-approval.md) rating, Halsin may greet the player with:
 
 Negative (<0):
 
@@ -779,7 +779,7 @@ Healing a party member
 
 ### Halsin and Gale
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn))
+(At [Last Light Inn](../../locations/last-light-inn.md))
 
 - **Halsin**: Last Light Inn - hearth aglow and lanterns lit, just like a hundred years ago!
 - **Gale**: I imagine the vista was more idyllic back then. As were its patrons' chances of surviving the walk home.
@@ -787,7 +787,7 @@ Healing a party member
 
 ---
 
-(At an abandoned house in [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(At an abandoned house in [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Gale**: Home and hearth, reduced to ruins. The shadow curse stole more than the light from this place.
 - **Halsin**: That is why it must be stopped. Imagine, a whole century of life and love, denied the chance to ever take place.
@@ -812,7 +812,7 @@ Healing a party member
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Halsin**: Brickwork and stonework - this place is far out of balance with nature. But the Oak Father will reclaim this all, eventually.
 - **Gale**: Not too soon, I hope. I've a craving for a soft bed, a hot bath and a large glass of [Arabellan Dry](https://bg3.wiki/wiki/Arabellan_Dry) - none of which I've ever found hidden under a log.
@@ -840,7 +840,7 @@ Healing a party member
 
 ### Halsin and Karlach
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Karlach**: I can almost reconstruct this battle in my mind. Unfortunately.
 - **Halsin**: At least you were not present. Grim as it is now, it was worse on the day of the battle. A vivid wound upon my memory.
@@ -849,7 +849,7 @@ Healing a party member
 
 ---
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) Graveyard)
+(At [Last Light Inn](../../locations/last-light-inn.md) Graveyard)
 
 - **Karlach**: Well, well. Who's buried here?
 - **Halsin**: Flaming Fists, Harpers, refugees, perhaps... The shadow curse has indiscriminate taste in victims.
@@ -858,7 +858,7 @@ Healing a party member
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's cursed*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's cursed*)
 
 - **Halsin**: All gone... devoured by the shadows. Oak Father preserve us, it's just like a hundred years ago.
 - **Karlach**: Stay strong, bear man. We're still here.
@@ -866,7 +866,7 @@ Healing a party member
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Halsin**: I knew one of Reithwin's head masons. She was a good woman, and strong as an ox.
 - **Karlach**: Really? Are strong women your type, Halsin?
@@ -875,7 +875,7 @@ Healing a party member
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Halsin**: This fortress was a seat of the [High Heralds](https://bg3.wiki/wiki/High_Heralds), I believe. Long gone from here, of course.
 - **Karlach**: The who now?
@@ -884,7 +884,7 @@ Healing a party member
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Throne Room)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Throne Room)
 
 (*If the shadowcurse hasn't been lifted*)
 
@@ -901,7 +901,7 @@ Healing a party member
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 - **Karlach**: Take no prisoners.
 - **Halsin**: I doubt many will seek to surrender. But if they do... mercy costs us nothing, Karlach.
@@ -909,7 +909,7 @@ Healing a party member
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Halsin**: There is an admirable harmony to the Society of Brilliance. Beings of all sorts, united in the pursuit of intellect...
 - **Karlach**: The pursuit of intellect. Fun.
@@ -918,7 +918,7 @@ Healing a party member
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Halsin**: You and I may struggle to go unnoticed in such environs, Karlach.
 - **Karlach**: True enough. Hard to hide pretty under a bushel.
@@ -935,7 +935,7 @@ Healing a party member
 
 ---
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Halsin**: This place reminds me of a magpie's nest. Random baubles, doodahs, and what-have-yous, all jumbled together without a care.
 - **Karlach**: Fun, right? Who knows what you could find.
@@ -970,7 +970,7 @@ Healing a party member
 
 ### Halsin and Lae'zel
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Halsin**: Such hoarding of wealth. A tomb for riches that could be put to better use.
 - **Lae'zel**: I've heard the same said of bears - the kind you take the shape of. They hoard, gorge, and hibernate through hard times.
@@ -987,7 +987,7 @@ Healing a party member
 
 ### Halsin and Shadowheart
 
-(In [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(In [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Halsin**: Once, you could hear nature's symphony in this place. Now it is quiet. Quiet and dead.
 - **Shadowheart**: I can make some animal noises, if it'll make you feel more at home.
@@ -995,7 +995,7 @@ Healing a party member
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 (*If Shadowheart is still loyal to Shar*)
 
@@ -1019,7 +1019,7 @@ Healing a party member
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 (*If Shadowheart is still loyal to Shar*)
 
@@ -1037,7 +1037,7 @@ Healing a party member
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 (*If Shadowheart is still loyal to Shar*)
 
@@ -1054,7 +1054,7 @@ Healing a party member
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Shadowheart**: This place is like some moist, unappealing maze. Can your nose guide us, Halsin?
 - **Halsin**: I fear not. The vapours in this alien cloaca are most bizarre.
@@ -1062,7 +1062,7 @@ Healing a party member
 
 ---
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Halsin**: The birthing ground of those steel monstrosities. I would feel little sorrow if this place should close forever.
 - **Shadowheart**: Oh come on, you have to be at least a little impressed by the craftsmanship. There's only so much you can do with wood.
@@ -1097,7 +1097,7 @@ Healing a party member
 
 ### Halsin and Wyll
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Wyll**: My boyhood texts claimed bodies from this battle drifted downriver for a week.
 - **Halsin**: Many who deserved an honourable burial had to be abandoned. The shadow curse inspired great haste.
@@ -1106,7 +1106,7 @@ Healing a party member
 
 ---
 
-(At [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) Shrine)
+(At [Last Light Inn - Cellar](../../locations/last-light-inn.md) Shrine)
 
 - **Halsin**: A shrine of Selûne, tucked away like an unsprouted seed.
 - **Wyll**: Another nature metaphor? I admire your consistency, Halsin.
@@ -1114,7 +1114,7 @@ Healing a party member
 
 ---
 
-(At [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon))
+(At [The Waning Moon](../../locations/the-waning-moon.md))
 
 - **Halsin**: The scent of hops and barley is most persistent here, even after all this time.
 - **Wyll**: Enough to make me thirsty, even. I've always preferred wine to whiskey and ale, but I certainly wouldn't turn away a full flagon right about now.
@@ -1132,7 +1132,7 @@ Healing a party member
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Wyll**: The statuary in here is so triumphal. Even the worst of us can see ourselves as heroes.
 - **Halsin**: That is a truth that can evade minds far older than yours, Wyll. You are wise beyond your years.
@@ -1149,7 +1149,7 @@ Healing a party member
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) Tadpoling Centre)
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md) Tadpoling Centre)
 
 - **Halsin**: So many unfortunates must have been infected in this place. Imagine the horrors...
 - **Wyll**: I don't need to imagine. I've got the souvenir in my skull to prove it.
@@ -1157,7 +1157,7 @@ Healing a party member
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion))
+(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
 
 - **Wyll**: Father always shooed me away from this place. 'More rats than a Waterdeep dungeon.'
 - **Halsin**: It is most unfair to pour such scorn on rats - they have their place in nature, same as you or I.
@@ -1199,7 +1199,7 @@ Healing a party member
 
 ### Halsin and Minsc
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Minsc**: See, Boo? They have made their repairs. The owner once used Boo to mop up her ale, and she and Minsc had a discussion on the matter.
 - **Halsin**: Trouble seems to seek you out, Minsc. I know the feeling - the larger you are, the more likely someone wishes to test themselves against you.
@@ -1209,7 +1209,7 @@ Healing a party member
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Minsc**: Bah. Boo says the many colours remind him of home, but Minsc has never enjoyed these fireworks.
 - **Halsin**: They may have their purposes. You could cast fireballs of sorts, without having to spend years studying magic tomes.

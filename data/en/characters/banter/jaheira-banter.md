@@ -15,14 +15,14 @@ wiki_categories:
 # Jaheira/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Jaheira)<br>• [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• Banter
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/jaheira.md)<br>• [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• Banter
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Jaheira) | [Approval](https://bg3.wiki/wiki/Jaheira/Approval) | [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Jaheira/Location_Remarks) |
+| [Overview](../../creatures/jaheira.md) | [Approval](https://bg3.wiki/wiki/Jaheira/Approval) | [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Jaheira/Location_Remarks) |
 |---|---|---|---|---|
 
-A collection of [Jaheira's](https://bg3.wiki/wiki/Jaheira) remarks and overhead conversations with other characters.
+A collection of [Jaheira's](../../creatures/jaheira.md) remarks and overhead conversations with other characters.
 
 ## Greetings
 
@@ -718,7 +718,7 @@ High (40+):
 
 ### Jaheira and Gale
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 - **Gale**: Gods, who knew such a vile abcess lurked in the bedrock of the city. The very stone reeks of misery and despair.
 - **Jaheira**: A sad shrine kept by the lunatic and the lost. The last time I was here, I promised myself I would die beneath open sky. I have not changed my mind.
@@ -735,7 +735,7 @@ High (40+):
 
 ### Jaheira and Karlach
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Karlach**: These Steel Watchers are big as hell.
 - **Jaheira**: All the more cracks and crevices for a wild-shape to ferret into - gum up the works a little.
@@ -743,7 +743,7 @@ High (40+):
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Karlach**: So, erm, Jaheira. Do you like to... that is, what do you like to do?
 - **Jaheira**: As in... hobbies? Oh. Well... I like to play music, I suppose?
@@ -753,7 +753,7 @@ High (40+):
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Karlach**: This place is so peaceful. Maybe I should convert.
 - **Jaheira**: I've done my share of praying to her, though not for the cause of peace. My faith was suddenly found on choppy seas.
@@ -787,7 +787,7 @@ High (40+):
 
 ### Jaheira and Shadowheart
 
-(*While south of [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)*)
+(*While south of [Wyrm's Crossing](../../locations/wyrms-crossing.md)*)
 
 - **Jaheira**: Wyrm's Crossing. This place has been a haven, when Harpers were less than welcome in the city proper.
 
@@ -865,7 +865,7 @@ High (40+):
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Wyll**: I was barely eight years of age when I heard the Counting House held mythical treasure.
 - **Wyll**: So curious little Wyll tried to slip in. The guard spotted me straight away and dragged me by the collar back to my father.
@@ -925,7 +925,7 @@ High (40+):
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Minsc**: Jaheira, Minsc's memory of his last time in this taproom is a little... fuzzy. Did he...?
 - **Jaheira**: Fear not, Rashemaar. It has never been your way to over-indulge.
@@ -935,7 +935,7 @@ High (40+):
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Minsc**: If Minsc had any hairs on his head, this place would set them all a-standing. And look how Boo's bunches his hackles!
 - **Jaheira**: We three have come through darker places than this together, Minsc.
@@ -945,12 +945,12 @@ High (40+):
 ## Notes
 
 1. ↑ 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 These lines are direct references to [the same lines](https://baldursgate.fandom.com/wiki/Jaheira/Quotes) she had in previous Baldur's Gate games. Some of they are word for word, the others slightly differ but are spoke in the same manner.
-2. ↑ Presumably referring to [Minsc](https://bg3.wiki/wiki/Minsc).
+2. ↑ Presumably referring to [Minsc](../../creatures/minsc.md).
 3. ↑ [Malar](https://forgottenrealms.fandom.com/wiki/Malar) is a lesser deity, also called "The Beast of Beasts".
-4. ↑ 4.0 4.1 4.2 [Eldath](https://forgottenrealms.fandom.com/wiki/Eldath) is a goddess of peace and calm water, a servant of [Silvanus](https://bg3.wiki/wiki/Silvanus) who considers [Mielikki](https://bg3.wiki/wiki/Mielikki) to be her divine sister.
+4. ↑ 4.0 4.1 4.2 [Eldath](https://forgottenrealms.fandom.com/wiki/Eldath) is a goddess of peace and calm water, a servant of [Silvanus](https://bg3.wiki/wiki/Silvanus) who considers [Mielikki](../../lore/deities.md) to be her divine sister.
 5. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Jaheira prompts a single-line cinematic dialogue
-6. ↑ The term [eladrin](https://forgottenrealms.fandom.com/wiki/eladrin) has multiple meanings – here, Jaheira refers to her [high elven](https://bg3.wiki/wiki/Elf#High_elf) ancestry.
+6. ↑ The term [eladrin](https://forgottenrealms.fandom.com/wiki/eladrin) has multiple meanings – here, Jaheira refers to her [high elven](../../races/elf.md) ancestry.
 7. ↑ Referring to her first meeting with the player character, during which she offered them wine spiked with Klauthgrass – a herb meant to elicit the truth.
-8. ↑ [Spelljammers](https://forgottenrealms.fandom.com/wiki/Spelljammer) are magically powered ships capable of travelling through wildspace, and even through the phlogiston between the [crystal spheres](https://forgottenrealms.fandom.com/wiki/crystal_sphere). Some of them can also travel between planes of existence. The [nautiloid](https://bg3.wiki/wiki/Nautiloid) is an example of such a vessel.
+8. ↑ [Spelljammers](https://forgottenrealms.fandom.com/wiki/Spelljammer) are magically powered ships capable of travelling through wildspace, and even through the phlogiston between the [crystal spheres](https://forgottenrealms.fandom.com/wiki/crystal_sphere). Some of them can also travel between planes of existence. The [nautiloid](../../locations/nautiloid.md) is an example of such a vessel.
 9. ↑ [Tu'narath](https://forgottenrealms.fandom.com/wiki/Tu%27narath) is the githyanki capital city built on a corpse of a dead deity in the Astral Plane.
 10. ↑ Referring to [the Triad](https://forgottenrealms.fandom.com/wiki/the_Triad), a divine alliance of three lawful good deities (Ilmater, Torm, Tyr) – this is probably the only time in the game when Minsc expresses any kind of religious faith.

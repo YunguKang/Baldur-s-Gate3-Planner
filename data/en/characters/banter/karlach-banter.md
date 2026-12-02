@@ -15,14 +15,14 @@ wiki_categories:
 # Karlach/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Karlach)<br>• [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance)
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/karlach.md)<br>• [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Karlach) | [Approval](https://bg3.wiki/wiki/Karlach/Approval) | [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Karlach/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Karlach/Romance) | [Cinematics](https://bg3.wiki/wiki/Karlach/Cinematics) |
+| [Overview](../../creatures/karlach.md) | [Approval](https://bg3.wiki/wiki/Karlach/Approval) | [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Karlach/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Karlach/Romance) | [Cinematics](https://bg3.wiki/wiki/Karlach/Cinematics) |
 |---|---|---|---|---|---|---|
 
-A collection of [Karlach's](https://bg3.wiki/wiki/Karlach) responds, reactions and overhead conversations with other characters.
+A collection of [Karlach's](../../creatures/karlach.md) responds, reactions and overhead conversations with other characters.
 
 ## Greetings
 
@@ -834,7 +834,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands))
+(At [Sunlit Wetlands](../../locations/sunlit-wetlands.md))
 
 - **Astarion**: Transforming into a mind flayer might have its perks. At least then I could float over this muck.
 - **Karlach**: Not one for roughing it, I see.
@@ -843,7 +843,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Grymforge](https://bg3.wiki/wiki/Grymforge))
+(At [Grymforge](../../locations/grymforge.md))
 
 - **Karlach**: Ho. He-llo! Hey!
 - **Astarion**: So... are you greeting invisible beings or just losing your mind?
@@ -852,7 +852,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Astarion**: Gods, how are we not there yet? My feet are killing me.
 - **Karlach**: Want me to carry you?
@@ -862,7 +862,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) Graveyard)
+(At [Last Light Inn](../../locations/last-light-inn.md) Graveyard)
 
 - **Astarion**: The graveyard's ancient, but the graves are fresh.
 - **Karlach**: Feeling at home?
@@ -871,7 +871,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Karlach**: Nice to be in a crowd of normal people for once.
 - **Astarion**: Really? I prefer my company extraordinary.
@@ -883,7 +883,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Astarion**: Probably best if I keep a low profile. They used to know me all too well in the Elfsong.
 - **Karlach**: Wonder if our paths ever crossed in the before-times. Were you always so sneaky?
@@ -901,7 +901,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Karlach**: Oh man! WHIZBANGS!
 - **Astarion**: Keep calm, Karlach. One bad flare and you could blow this whole place.
@@ -1006,7 +1006,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Blighted Village](https://bg3.wiki/wiki/Blighted_Village))
+(At [Blighted Village](../../meta/blighted-village.md))
 
 - **Karlach**: Looks like this town was ransacked - by soldiers, if my eyes don't deceive me.
 - **Gale**: Quite cruelly, too.
@@ -1015,7 +1015,7 @@ Lady Jannath's Estate
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Karlach**: Just when I was getting used to the sky again...
 - **Gale**: Fear not, Karlach. Sun, moon and stars will still be there waiting for us.
@@ -1024,7 +1024,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Grymforge](https://bg3.wiki/wiki/Grymforge))
+(At [Grymforge](../../locations/grymforge.md))
 
 - **Gale**: The architects who built this must have been remarkable. A pity their vision didn't stand the test of time.
 - **Karlach**: All's not lost. I mean, just look at this place.
@@ -1033,7 +1033,7 @@ Lady Jannath's Estate
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Karlach**: Man, adventuring is thirsty work.
 - **Gale**: There used to be a monastery in this region known for producing a wonderful ale.
@@ -1043,7 +1043,7 @@ Lady Jannath's Estate
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Gale**: Do you feel that? A darkness, pulling at the strands of the Weave.
 - **Karlach**: You'll still be able to do your wizard thing, though, right?
@@ -1052,7 +1052,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Karlach**: Doing all right, Gale?
 - **Gale**: Oh, you know... Still alive and kicking, despite being surrounded on all sides by an endless manifestation of darkness and decay...
@@ -1060,14 +1060,14 @@ Lady Jannath's Estate
 
 ---
 
-(At [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) Shrine)
+(At [Last Light Inn - Cellar](../../locations/last-light-inn.md) Shrine)
 
 - **Gale**: A hidden shrine, dedicated to the Moon Maiden herself. Even amidst this darkness, Selunites are stubborn enough to cling on.
 - **Karlach**: Pretty beautiful, isn't it?
 
 ---
 
-(At [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon))
+(At [The Waning Moon](../../locations/the-waning-moon.md))
 
 - **Karlach**: Huh. A brewery. Why does Reithwin Ale ring a bell?
 - **Gale**: It was known to be quite the tipple - a cask or two still exists, if you know the right alekeep...
@@ -1085,7 +1085,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Gale**: Even shaped by shadow as it is, Sharran architecture has a kind of beauty to it.
 - **Karlach**: Beautifully intimidating. This place was meant to scare people into submission.
@@ -1096,7 +1096,7 @@ Lady Jannath's Estate
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Karlach**: Ready to enter the belly of the beast?
 - **Gale**: It's the stairs I'm dreading. I shall close my eyes, and pretend I'm climbing my own, far superior tower in Waterdeep.
@@ -1104,7 +1104,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Docks)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Docks)
 
 - **Karlach**: We're not taking a boat to Baldur's Gate, right?
 - **Gale**: And give the Absolute free reign to use us as target practice from the banks? I think not.
@@ -1112,7 +1112,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Gale**: It strikes me that, for a mind flayer colony, there are remarkably few mind flayers about the place...
 - **Karlach**: Squiddies have gone to war, is my guess.
@@ -1120,7 +1120,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Karlach**: Man, it's good to be home. First round on who?
 - **Gale**: She who thirsts buys drinks the first.
@@ -1129,7 +1129,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Gale**: Look around you. Indulge your curiosity. Sorcerous Sundries is the finest purveyor of magical miscellany for miles around.
 - **Karlach**: Where's the axes?
@@ -1138,14 +1138,14 @@ Lady Jannath's Estate
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Karlach**: Oof. Karlach and explosives, not a good mix.
 - **Gale**: You and I both. Let's just stay very calm, very serene. The last thing we need is to set this place off.
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Gale**: They say wealth offers a form of magic. Alas, it's one I've rarely dabbled in.
 - **Karlach**: Nor I. Never had more than a few coppers in the city, and any soul coins in Avernus went straight to Zariel.
@@ -1153,7 +1153,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe))
+(At [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md))
 
 - **Karlach**: Wouldn't mind a dancing axe of my own.
 - **Gale**: A simple movement charm wouldn't be too hard to apply to such an object. I could conjure one up for you if you like?
@@ -1239,7 +1239,7 @@ Lady Jannath's Estate
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Karlach**: Beautiful. Lethal. The Underdark is everything I thought it'd be.
 - **Lae'zel**: And I. This environ seems worthy of a githyanki warrior's estimation.
@@ -1248,7 +1248,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(At [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Karlach**: What a sight. We should stop for a nice little lunch, take it all in.
 - **Lae'zel**: Is the worm gnawing at your grey matter? We must find a crèche and be purified.
@@ -1256,7 +1256,7 @@ Lady Jannath's Estate
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Karlach**: Lae'zel, do you want to talk about what happened at the crèche?
 - **Lae'zel**: Trust me. You'll know when I'm ready to discuss it.
@@ -1265,7 +1265,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Karlach**: Do I see light? Or am I delusional?
 - **Lae'zel**: Just a mirage. There's not a spot in sight that the gloom hasn't touched.
@@ -1273,7 +1273,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Lae'zel**: Bones. Rusted weapons. A great battle was fought here.
 - **Karlach**: An extra vicious one, I think. No one buried their dead.
@@ -1281,7 +1281,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Karlach**: Look at all this mucus. Wonder if our nautiloid came from down here.
 - **Lae'zel**: It's a possibility. This is no mere mind flayer colony, but an entire ghaik bastion.
@@ -1289,7 +1289,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Lae'zel**: A kith'rak's red dragon would have this place down around Gortash's ears in moments.
 - **Karlach**: I'd love to see that. I've always hated this place.
@@ -1297,7 +1297,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Karlach**: You know, I've always kind of hated this place. Such ado about a damned bridge.
 - **Lae'zel**: It's just a bridge. Is it really worth all that ire?
@@ -1307,7 +1307,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate))
+(At [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate))
 
 - **Karlach**: Phew! Wouldn't mind shacking up in a place like this.
 - **Lae'zel**: Yes - and quite an attractive target for githyanki raiders. They'd plunder the village and fly off with the spoils.
@@ -1317,7 +1317,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [House of Hope](https://bg3.wiki/wiki/House_of_Hope))
+(At [House of Hope](../../locations/house-of-hope.md))
 
 - **Karlach**: Damn. I swore I'd never come back to the Hells, and here I am.
 - **Lae'zel**: Fate has a way of pulling us along with or without our approval.
@@ -1390,7 +1390,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Blighted Village](https://bg3.wiki/wiki/Blighted_Village))
+(At [Blighted Village](../../meta/blighted-village.md))
 
 - **Shadowheart**: The whole village is falling to pieces. These goblins aren't exactly house-proud, as occupiers go...
 - **Karlach**: Wouldn't blame the gobs. Place looks like it's been abandoned a good while.
@@ -1400,7 +1400,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands))
+(At [Sunlit Wetlands](../../locations/sunlit-wetlands.md))
 
 - **Karlach**: Hey! Something bit me.
 - **Shadowheart**: Just an insect - I'm sure you'll survive. Besides, it probably figured you for a tasty treat.
@@ -1408,7 +1408,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Grymforge](https://bg3.wiki/wiki/Grymforge))
+(At [Grymforge](../../locations/grymforge.md))
 
 - **Shadowheart**: This place is hard to bear. I hope we're able to continue on our way before too long.
 - **Karlach**: I know what you mean. Everyone is so... unhappy.
@@ -1418,7 +1418,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(At [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Shadowheart**: A remote spot for a monastery. I suppose they wanted to make sure the monks avoided temptation.
 - **Karlach**: Yeah but look at these mountains. The height of temptation.
@@ -1428,7 +1428,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Karlach**: Gotta respect these gith. They don't fool around.
 
@@ -1443,7 +1443,7 @@ Lady Jannath's Estate
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Shadowheart**: We've had some close calls already. There could be even tougher days ahead...
 - **Karlach**: Cheer up. It might be all downhill from here.
@@ -1467,7 +1467,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) Rebel Hideout)
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
 
 - **Shadowheart**: I love a nice secret hideaway, don't you?
 - **Karlach**: I mean... I guess.
@@ -1476,7 +1476,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Karlach**: Never knew Sharrans to be so... military.
 - **Shadowheart**: It shouldn't surprise you. We have been at war with Selûne since before most of history was written. An eternal conflict, from the viewpoint of mortals...
@@ -1486,7 +1486,7 @@ Lady Jannath's Estate
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Shadowheart**: Moonrise Towers. There used to be more than one tower, of course. The other must have been destroyed.
 
@@ -1502,7 +1502,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Karlach**: I'm sweating bullets. What if I blow our cover?
 - **Shadowheart**: Simplicity is the key to a good deception. If in doubt, try thinking less.
@@ -1510,7 +1510,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) [Oubliette](https://bg3.wiki/wiki/Oubliette))
+(At [Moonrise Towers](../../locations/moonrise-towers.md) [Oubliette](../../locations/oubliette.md))
 
 - **Karlach**: Dark enough for you, Shadowheart?
 - **Shadowheart**: Nothing wrong with a nice subdued ambience. It can help flatter even the homeliest of faces.
@@ -1526,7 +1526,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Karlach**: I wouldn't mind doing a little shopping in the city.
 
@@ -1606,7 +1606,7 @@ Lady Jannath's Estate
 
 ### Karlach and Wyll
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's protected*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's protected*)
 
 - **Karlach**: Think the bar is open?
 - **Wyll**: I intend to find out. But we should scout around first, see who's in need of help.
@@ -1622,7 +1622,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Karlach**: You know, even devils like a good joke. Why are Sharrans so... dour?
 - **Wyll**: Their belief is grounded in loss. Hardly a laughing matter.
@@ -1630,7 +1630,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington) riverbank)
+(At [Rivington](../../locations/rivington.md) riverbank)
 
 - **Karlach**: Care for a dip, Wyll?
 - **Wyll**: It would be my pleasure, Karlach - once the Absolute's been crushed for good.
@@ -1656,7 +1656,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Karlach**: Feel that? Guards are giving us the stink-eye.
 - **Karlach**: Think they recognise you?
@@ -1719,7 +1719,7 @@ Lady Jannath's Estate
 
 ### Karlach and Halsin
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Karlach**: I can almost reconstruct this battle in my mind. Unfortunately.
 - **Halsin**: At least you were not present. Grim as it is now, it was worse on the day of the battle. A vivid wound upon my memory.
@@ -1728,7 +1728,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) Graveyard)
+(At [Last Light Inn](../../locations/last-light-inn.md) Graveyard)
 
 - **Karlach**: Well, well. Who's buried here?
 - **Halsin**: Flaming Fists, Harpers, refugees, perhaps... The shadow curse has indiscriminate taste in victims.
@@ -1737,7 +1737,7 @@ Lady Jannath's Estate
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's cursed*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's cursed*)
 
 - **Halsin**: All gone... devoured by the shadows. Oak Father preserve us, it's just like a hundred years ago.
 - **Karlach**: Stay strong, bear man. We're still here.
@@ -1745,7 +1745,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Halsin**: I knew one of Reithwin's head masons. She was a good woman, and strong as an ox.
 - **Karlach**: Really? Are strong women your type, Halsin?
@@ -1754,7 +1754,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Halsin**: This fortress was a seat of the [High Heralds](https://bg3.wiki/wiki/High_Heralds), I believe. Long gone from here, of course.
 - **Karlach**: The who now?
@@ -1763,7 +1763,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Throne Room)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Throne Room)
 
 (*If the shadowcurse hasn't been lifted*)
 
@@ -1780,7 +1780,7 @@ Lady Jannath's Estate
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 - **Karlach**: Take no prisoners.
 - **Halsin**: I doubt many will seek to surrender. But if they do... mercy costs us nothing, Karlach.
@@ -1788,7 +1788,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Halsin**: There is an admirable harmony to the Society of Brilliance. Beings of all sorts, united in the pursuit of intellect...
 - **Karlach**: The pursuit of intellect. Fun.
@@ -1797,7 +1797,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Halsin**: You and I may struggle to go unnoticed in such environs, Karlach.
 - **Karlach**: True enough. Hard to hide pretty under a bushel.
@@ -1814,7 +1814,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Halsin**: This place reminds me of a magpie's nest. Random baubles, doodahs, and what-have-yous, all jumbled together without a care.
 - **Karlach**: Fun, right? Who knows what you could find.
@@ -1896,7 +1896,7 @@ Lady Jannath's Estate
 
 ### Karlach and Jaheira
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Karlach**: These Steel Watchers are big as hell.
 - **Jaheira**: All the more cracks and crevices for a wild-shape to ferret into - gum up the works a little.
@@ -1904,7 +1904,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Karlach**: So, erm, Jaheira. Do you like to... that is, what do you like to do?
 - **Jaheira**: As in... hobbies? Oh. Well... I like to play music, I suppose?
@@ -1914,7 +1914,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Karlach**: This place is so peaceful. Maybe I should convert.
 - **Jaheira**: I've done my share of praying to her, though not for the cause of peace. My faith was suddenly found on choppy seas.
@@ -1965,7 +1965,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 - **Karlach**: What a pesthole! Can't wait to clear this place out.
 - **Minsc**: There will be much trading of threats and insults, no doubt. But Minsc will be ready when it is time for boot to meet butt.
@@ -1996,5 +1996,5 @@ Lady Jannath's Estate
 1. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Karlach prompts a single-line cinematic dialogue
 2. ↑ These lines appear if Karlach is another avatar's companion
 3. ↑ Translates to "Disgusting..." – see [githyanki vocabulary](https://bg3.wiki/wiki/Githyanki_vocabulary) for more words and phrases.
-4. ↑ Translates to "Damn." in the [Drow](https://bg3.wiki/wiki/Drow) language.
+4. ↑ Translates to "Damn." in the [Drow](../../races/drow.md) language.
 5. ↑ [House Vandree](https://forgottenrealms.fandom.com/wiki/House_Vandree) is one of the drow noble houses of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan), the members of which are unusually interested in surface world affairs and frequently like to collect trophies from there.

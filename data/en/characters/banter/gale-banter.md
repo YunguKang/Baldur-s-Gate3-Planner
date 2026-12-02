@@ -16,7 +16,7 @@ wiki_categories:
 
 - Party interactions
 - • [Overview](https://bg3.wiki/wiki/Gale)<br>• [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance)
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
 | [Overview](https://bg3.wiki/wiki/Gale) | [Approval](https://bg3.wiki/wiki/Gale/Approval) | [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Gale/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Gale/Romance) | [Cinematics](https://bg3.wiki/wiki/Gale/Cinematics) |
@@ -955,14 +955,14 @@ Broken up:
 
 ---
 
-(After dispelling the illusion at [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands))
+(After dispelling the illusion at [Sunlit Wetlands](../../locations/sunlit-wetlands.md))
 
 - **Astarion**: From sweet woodland to stinking swamp. Can you do tricks like that, Gale?
 - **Gale**: Easiest thing in the world. Though I'd do it the other way around.
 
 ---
 
-*(After encountering [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel))*
+*(After encountering [Auntie Ethel](../../creatures/auntie-ethel.md))*
 
 - **Wyll**: Ethel mentioned Netherese magic. What in blazes does that mean?
 - **Gale**: Magic from the fallen empire of Netheril. Ancient, exceedingly dangerous, and quite unrivalled.
@@ -970,7 +970,7 @@ Broken up:
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Astarion**: Another ruined temple, full of foul-smelling beasts, spoiling for a fight.
 - **Gale**: No mere temple. This was a monastery, devoted as much to study as to worship.
@@ -980,7 +980,7 @@ Broken up:
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Gale**: I knew I should've attended the Blackstaff's[9] lectures on githyanki tir'su.
 - **Gale**: If I understood their script, who knows what secrets their texts would surrender...
@@ -988,7 +988,7 @@ Broken up:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) Rebel Hideout)
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
 
 - **Astarion**: What's this? A clever little hideaway?
 - **Gale**: Not just clever - rather ingenious. Somehow its construction keeps the Shadow Curse at bay.
@@ -996,7 +996,7 @@ Broken up:
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Astarion**: Moonlanterns to keep the curse back, burly guards to fight off any monsters - I could get used to this place.
 - **Gale**: Don't get too comfortable. We shouldn't overstay our welcome in such a place.
@@ -1004,7 +1004,7 @@ Broken up:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Astarion**: Can't say I love what they've done with the place.
 - **Gale**: Unsurprising, really. Fanatical cultists tend to care more for ambience than aesthetics.
@@ -1012,7 +1012,7 @@ Broken up:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Astarion**: It's enough to put you off tentacles for life.
 - **Gale**: You had a taste for tentacles?
@@ -1020,7 +1020,7 @@ Broken up:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Astarion**: Gods - we're not back, are we?
 - **Gale**: On the nautiloid? No, this is a different nursery - similar, but not identical. There's likely one in every colony.
@@ -1121,7 +1121,7 @@ Broken up:
 
 ---
 
-(At [Blighted Village](https://bg3.wiki/wiki/Blighted_Village))
+(At [Blighted Village](../../meta/blighted-village.md))
 
 - **Karlach**: Looks like this town was ransacked - by soldiers, if my eyes don't deceive me.
 - **Gale**: Quite cruelly, too.
@@ -1130,7 +1130,7 @@ Broken up:
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Karlach**: Just when I was getting used to the sky again...
 - **Gale**: Fear not, Karlach. Sun, moon and stars will still be there waiting for us.
@@ -1139,7 +1139,7 @@ Broken up:
 
 ---
 
-(At [Grymforge](https://bg3.wiki/wiki/Grymforge))
+(At [Grymforge](../../locations/grymforge.md))
 
 - **Gale**: The architects who built this must have been remarkable. A pity their vision didn't stand the test of time.
 - **Karlach**: All's not lost. I mean, just look at this place.
@@ -1148,7 +1148,7 @@ Broken up:
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Karlach**: Man, adventuring is thirsty work.
 - **Gale**: There used to be a monastery in this region known for producing a wonderful ale.
@@ -1158,7 +1158,7 @@ Broken up:
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Gale**: Do you feel that? A darkness, pulling at the strands of the Weave.
 - **Karlach**: You'll still be able to do your wizard thing, though, right?
@@ -1167,7 +1167,7 @@ Broken up:
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Karlach**: Doing all right, Gale?
 - **Gale**: Oh, you know... Still alive and kicking, despite being surrounded on all sides by an endless manifestation of darkness and decay...
@@ -1175,14 +1175,14 @@ Broken up:
 
 ---
 
-(At [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) Shrine)
+(At [Last Light Inn - Cellar](../../locations/last-light-inn.md) Shrine)
 
 - **Gale**: A hidden shrine, dedicated to the Moon Maiden herself. Even amidst this darkness, Selunites are stubborn enough to cling on.
 - **Karlach**: Pretty beautiful, isn't it?
 
 ---
 
-(At [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon))
+(At [The Waning Moon](../../locations/the-waning-moon.md))
 
 - **Karlach**: Huh. A brewery. Why does Reithwin Ale ring a bell?
 - **Gale**: It was known to be quite the tipple - a cask or two still exists, if you know the right alekeep...
@@ -1200,7 +1200,7 @@ Broken up:
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Karlach**: Ready to enter the belly of the beast?
 - **Gale**: It's the stairs I'm dreading. I shall close my eyes, and pretend I'm climbing my own, far superior tower in Waterdeep.
@@ -1208,7 +1208,7 @@ Broken up:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Docks)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Docks)
 
 - **Karlach**: We're not taking a boat to Baldur's Gate, right?
 - **Gale**: And give the Absolute free reign to use us as target practice from the banks? I think not.
@@ -1216,7 +1216,7 @@ Broken up:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Gale**: It strikes me that, for a mind flayer colony, there are remarkably few mind flayers about the place...
 - **Karlach**: Squiddies have gone to war, is my guess.
@@ -1224,7 +1224,7 @@ Broken up:
 
 ---
 
-(At [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe))
+(At [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md))
 
 - **Karlach**: Wouldn't mind a dancing axe of my own.
 - **Gale**: A simple movement charm wouldn't be too hard to apply to such an object. I could conjure one up for you if you like?
@@ -1233,7 +1233,7 @@ Broken up:
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Karlach**: Man, it's good to be home. First round on who?
 - **Gale**: She who thirsts buys drinks the first.
@@ -1242,7 +1242,7 @@ Broken up:
 
 ---
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Gale**: Look around you. Indulge your curiosity. Sorcerous Sundries is the finest purveyor of magical miscellany for miles around.
 - **Karlach**: Where's the axes?
@@ -1251,14 +1251,14 @@ Broken up:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Karlach**: Oof. Karlach and explosives, not a good mix.
 - **Gale**: You and I both. Let's just stay very calm, very serene. The last thing we need is to set this place off.
 
 ---
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Gale**: They say wealth offers a form of magic. Alas, it's one I've rarely dabbled in.
 - **Karlach**: Nor I. Never had more than a few coppers in the city, and any soul coins in Avernus went straight to Zariel.
@@ -1319,7 +1319,7 @@ Broken up:
 ### Gale and Lae'zel
 
 - **Gale**: Tell me, Lae'zel, when you say we might be 'purified' at your crèche, what does that mean exactly?
-- **Lae'zel**: A ghustil[10] will affix the [zaith'isk](https://bg3.wiki/wiki/Zaith%27isk), the purifier, to our heads.
+- **Lae'zel**: A ghustil[10] will affix the [zaith'isk](https://bg3.wiki/wiki/Zaith'isk), the purifier, to our heads.
 - **Lae'zel**: Its magic will quell the parasite in an instant.
 
 ---
@@ -1377,7 +1377,7 @@ Broken up:
 
 ---
 
-(In [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(In [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Gale**: I hoped Moonrise would give me answers, but at every twist of its corridors I find only more questions...
 - **Lae'zel**: Our goal is clear, is it not? We defeat the remaining Chosen and the elder brain they control.
@@ -1385,7 +1385,7 @@ Broken up:
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Gale**: No day, no night. It's as though time itself has abandoned this place.
 - **Gale**: Similar to the Astral Plane in some ways, wouldn't you say, Lae'zel?
@@ -1402,7 +1402,7 @@ Broken up:
 
 ---
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Gale**: Blast scars. Spell and sword alike were used to ravage this battlefield.
 - **Lae'zel**: Imagine the glorious din of it all - the streaming banners, the charging knights, the piles of severed limbs and heads.
@@ -1410,7 +1410,7 @@ Broken up:
 
 ---
 
-(At an abandoned house in [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(At an abandoned house in [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Lae'zel**: What is this...? This place makes me feel sad. Melancholy.
 - **Gale**: Ah, so you're susceptible to the tragedy of a broken home. Maybe you've more in common with us weaker beings than you thought...
@@ -1418,7 +1418,7 @@ Broken up:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Gale**: Not to diminish our efforts, but it was rather simple getting here in the end, wasn't it?
 - **Lae'zel**: The obstacles ahead of us promise to be higher still -
@@ -1426,7 +1426,7 @@ Broken up:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) [Oubliette](https://bg3.wiki/wiki/Oubliette))
+(At [Moonrise Towers](../../locations/moonrise-towers.md) [Oubliette](../../locations/oubliette.md))
 
 - **Lae'zel**: The right of these prisoners to die in mortal combat was stolen from them.
 - **Gale**: Hardly the worst atrocity the Absolute's committed.
@@ -1434,7 +1434,7 @@ Broken up:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) Tadpoling Centre)
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md) Tadpoling Centre)
 
 - **Lae'zel**: A tadpole nursery, as on the nautiloid. We must not leave it intact.
 - **Gale**: Quite right. So long as the attempt won't leave us similarly dismantled...
@@ -1442,7 +1442,7 @@ Broken up:
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Lae'zel**: Cowards at every turn in this community. In githyanki society, they would be retrained - or culled.
 - **Gale**: Condoning the slaughter of the weak? Not the most charitable perspective to take.
@@ -1450,7 +1450,7 @@ Broken up:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Lae'zel**: Drink, dance, and song. Tu'narath's[12] residents are known to partake in all three. Substantially.
 - **Gale**: Is that so? I assumed there to be little time for frivolity amongst all the fighting.
@@ -1469,7 +1469,7 @@ Broken up:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Lae'zel**: Fireworks - a particularly gnomish field of art, no?
 - **Gale**: Indeed. More than simple craft, it's a way of life for some of them.
@@ -1479,7 +1479,7 @@ Broken up:
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion))
+(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
 
 - **Gale**: There's magic here, but it's of a rancid, impure form. Nothing like the true Weave at all.
 - **Lae'zel**: This is why I appreciate a sharp blade to a ball of fire or a bolt of lightning. The Weave is inconsistent, unruly.
@@ -1497,7 +1497,7 @@ Broken up:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Lae'zel**: Githyanki [gish](https://bg3.wiki/wiki/Gish) sail skiffs[14] through the Astral Sea, an ocean far larger than Umberlee's.
 - **Gale**: Does the Astral Sea come with an equally irritable goddess?
@@ -1512,7 +1512,7 @@ Broken up:
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Gale**: I always wondered what a vampire's lair would look like. Can't say I pictured it being quite this... theatrical.
 - **Lae'zel**: I find it surprisingly similar to Queen Vlaakith's aesthetic.
@@ -1610,7 +1610,7 @@ Broken up:
 
 ---
 
-(At [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove))
+(At [Emerald Grove](../../locations/emerald-grove.md))
 
 - **Gale**: The road to Baldur's Gate is a long one. Who knows how long it'll take these folks to get there on foot?
 - **Shadowheart**: If they make it. They're slow, vulnerable. Half or more will die long before Basilisk Gate.
@@ -1619,7 +1619,7 @@ Broken up:
 
 ---
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn))
+(At [Last Light Inn](../../locations/last-light-inn.md))
 
 - **Gale**: Whatever I expected to find lurking in this cursed gloom, it certainly wasn't this. A glimmer of hope amidst the darkness.
 - **Shadowheart**: That's one way of looking at it. You could also say it's a prime target - the one pocket of light in the gloom.
@@ -1627,7 +1627,7 @@ Broken up:
 
 ---
 
-(At [Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) Shrine)
+(At [Last Light Inn - Cellar](../../locations/last-light-inn.md) Shrine)
 
 (*If Shadowheart is still loyal to Shar*)
 
@@ -1650,7 +1650,7 @@ Broken up:
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Gale**: Even shaped by shadow as it is, Sharran architecture has a kind of beauty to it.
 - **Karlach**: Beautifully intimidating. This place was meant to scare people into submission.
@@ -1661,7 +1661,7 @@ Broken up:
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Gale**: The Society of Brilliance has quite the reputation. Even Waterdhavian academics refer to their works from time to time.
 - **Shadowheart**: They talk a great deal but do very little. Which may be for the best.
@@ -1670,7 +1670,7 @@ Broken up:
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Shadowheart**: Not too downmarket of an establishment for you I hope, Gale?
 - **Gale**: Not at all. Why, some of the finest artists and musicians began their careers amidst stale beer and sticky floors.
@@ -1679,7 +1679,7 @@ Broken up:
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Gale**: My, my. Well I'll say this for the Bonecloaks - they know their mushrooms.
 - **Shadowheart**: Perhaps they should expand their horizons - too much time obsessing over fungi seems to leave a bit... well, like them.
@@ -1687,7 +1687,7 @@ Broken up:
 
 ---
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 (*If Shadowheart is still loyal to Shar*)
 
@@ -1702,7 +1702,7 @@ Broken up:
 
 ---
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Gale**: Gondian artificers might lack a certain worldly wisdom, but there's no doubting they're masters of their craft.
 - **Shadowheart**: You're a child at heart, Gale, admiring wind-up toys and clockwork trinkets.
@@ -1807,7 +1807,7 @@ Broken up:
 
 ---
 
-*(After encountering [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel))*
+*(After encountering [Auntie Ethel](../../creatures/auntie-ethel.md))*
 
 - **Wyll**: Ethel mentioned Netherese magic. What in blazes does that mean?
 - **Gale**: Magic from the fallen empire of Netheril. Ancient, exceedingly dangerous, and quite unrivalled.
@@ -1815,7 +1815,7 @@ Broken up:
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Gale**: These cragged hillls make for weary soles. I see why most headed inland prefer the smooth sailing of the Chionthar.
 - **Wyll**: More importantly, the land west of here suffers under a terrible curse.
@@ -1825,7 +1825,7 @@ Broken up:
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Wyll**: What a dismal forest. Monsters could be lurking behind any and every tree.
 - **Gale**: We'd be wise to fear the trees themselves. It feels like the forest itself longs for our destruction.
@@ -1850,7 +1850,7 @@ Broken up:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Gale**: The masons here thought they were building something to last. How wrong they were.
 - **Wyll**: Perhaps it's a blessing that none of them survived to see it fall to the shadows.
@@ -1869,7 +1869,7 @@ Broken up:
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Gale**: Moonrise Towers lies ahead. We're nearing the Heart of the Absolute, I'm certain of it.
 - **Wyll**: Then let us push forward, heads high, weapons in hand, and turn this tower to rubble.
@@ -1877,7 +1877,7 @@ Broken up:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Wyll**: This is no aimless horde - the Absolute's forces are organised. What do you make of it, Gale?
 - **Gale**: All enemies have some chink in their armour, no matter how much they like to believe themselves invulnerable. That's what we must find.
@@ -1909,14 +1909,14 @@ Broken up:
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 - **Wyll**: This is it, Gale - today, we annihilate the heart of the Absolute's power. The bards will sing of our victory here.
 - **Gale**: Entirely unnecessary. Though if they are so inclined, I might be convinced to share a stanza or two of my own for inspiration.
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Gale**: The history of the city itself is captured in the archives here - a fascinating resource.
 - **Wyll**: I wonder what those archives will reveal about us a hundred years hence.
@@ -1990,7 +1990,7 @@ Broken up:
 
 ### Gale and Halsin
 
-(At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn))
+(At [Last Light Inn](../../locations/last-light-inn.md))
 
 - **Halsin**: Last Light Inn - hearth aglow and lanterns lit, just like a hundred years ago!
 - **Gale**: I imagine the vista was more idyllic back then. As were its patrons' chances of surviving the walk home.
@@ -1998,7 +1998,7 @@ Broken up:
 
 ---
 
-(At an abandoned house in [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(At an abandoned house in [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Gale**: Home and hearth, reduced to ruins. The shadow curse stole more than the light from this place.
 - **Halsin**: That is why it must be stopped. Imagine, a whole century of life and love, denied the chance to ever take place.
@@ -2023,7 +2023,7 @@ Broken up:
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Halsin**: Brickwork and stonework - this place is far out of balance with nature. But the Oak Father will reclaim this all, eventually.
 - **Gale**: Not too soon, I hope. I've a craving for a soft bed, a hot bath and a large glass of [Arabellan Dry](https://bg3.wiki/wiki/Arabellan_Dry) - none of which I've ever found hidden under a log.
@@ -2051,7 +2051,7 @@ Broken up:
 
 ### Gale and Minthara
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Gale**: Pigeons, gulls, sparrows - these streets make a fine hunting ground for a tressym like Tara.
 - **Minthara**: In the Underdark, we have packs of winged hounds to deal with vermin like your precious Tara.
@@ -2094,7 +2094,7 @@ Broken up:
 
 ### Gale and Jaheira
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 - **Gale**: Gods, who knew such a vile abcess lurked in the bedrock of the city. The very stone reeks of misery and despair.
 - **Jaheira**: A sad shrine kept by the lunatic and the lost. The last time I was here, I promised myself I would die beneath open sky. I have not changed my mind.
@@ -2111,7 +2111,7 @@ Broken up:
 
 ### Gale and Minsc
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Minsc**: Minsc has never trusted places such as this. Too much of a wizard's power can be simply packaged and picked up.
 - **Minsc**: Well, picked up by all but Minsc. When he touches the many delicate little jars, oh how the wizards shout and stare!
@@ -2120,7 +2120,7 @@ Broken up:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Minsc**: Umberlee - her clerics possess a nasty streak as wide as her oceans.
 - **Gale**: So their reputation suggests - especially among the good folk of Waterdeep. I'm curious to learn how you fell foul of them...
@@ -2129,7 +2129,7 @@ Broken up:
 
 ---
 
-(At [House of Hope](https://bg3.wiki/wiki/House_of_Hope))
+(At [House of Hope](../../locations/house-of-hope.md))
 
 - **Minsc**: Gale! You will perhaps able to explain where Boo has not - what exactly is the difference between a devil and a demon?
 - **Gale**: A fascinating question, one that boils down to which criteria we choose to apply. Are we speaking about the physiological? Theological? Etymological?

@@ -15,14 +15,14 @@ wiki_categories:
 # Minthara/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Minthara)<br>• [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance)
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/minthara.md)<br>• [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Minthara) | [Approval](https://bg3.wiki/wiki/Minthara/Approval) | [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Minthara/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Minthara/Romance) | [Combat](https://bg3.wiki/wiki/Minthara/Combat) | [Zombie](https://bg3.wiki/wiki/Minthara/Zombie) |
+| [Overview](../../creatures/minthara.md) | [Approval](https://bg3.wiki/wiki/Minthara/Approval) | [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Minthara/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Minthara/Romance) | [Combat](https://bg3.wiki/wiki/Minthara/Combat) | [Zombie](https://bg3.wiki/wiki/Minthara/Zombie) |
 |---|---|---|---|---|---|---|---|
 
-A collection of [Minthara's](https://bg3.wiki/wiki/Minthara) remarks and overhead conversations with other characters.
+A collection of [Minthara's](../../creatures/minthara.md) remarks and overhead conversations with other characters.
 
 ## Greetings
 
@@ -135,7 +135,7 @@ If spoken to by someone other than the player character:
 *Sneaking*
 
 - Like a shadow.
-- Quiet as a [cloaker](https://bg3.wiki/wiki/Cloaker).
+- Quiet as a [cloaker](../../races/cloaker.md).
 - Soft as silk.
 - I see a path.
 - Like a whisper.
@@ -574,7 +574,7 @@ If spoken to by someone other than the player character:
 
 ### Minthara and Astarion
 
-(In [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(In [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Minthara**: The shadows have lingered here so long, the land itself is corroded. A most persistent curse.
 - **Astarion**: I think I know a thing or two about persistent curses, thank you.
@@ -582,7 +582,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's cursed*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's cursed*)
 
 - **Minthara**: Devoured by the darkness. They should have retreated while they had the chance.
 - **Astarion**: And yet here we stand. We're either very clever or very lucky.
@@ -598,7 +598,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(*After defeating [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)*)
+(*After defeating [Ketheric Thorm](../../creatures/ketheric-thorm.md)*)
 
 - **Minthara**: Did you expect to survive Myrkul's wrath, little spawn?
 - **Astarion**: You'd be surprised, drow. I've survived a lot of things.
@@ -606,7 +606,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Astarion**: So many dark nooks and crannies - this fortress is a lurker's paradise.
 - **Minthara**: Would you not prefer basking in the sun like a lizard now that it no longer blisters your pretty skin?
@@ -614,7 +614,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Astarion**: No, this place feels all too 'Underdark'y for me.
 - **Minthara**: You are speaking of my home, spawn. It is pleasant to be reminded of it.
@@ -623,7 +623,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Minthara**: Ominous, yet austere. This place has its charms.
 - **Astarion**: We're both learning a lot. Cazador kept this place all to himself.
@@ -689,7 +689,7 @@ If spoken to by someone other than the player character:
 
 ### Minthara and Gale
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Gale**: Pigeons, gulls, sparrows - these streets make a fine hunting ground for a tressym like Tara.
 - **Minthara**: In the Underdark, we have packs of winged hounds to deal with vermin like your precious Tara.
@@ -779,7 +779,7 @@ If spoken to by someone other than the player character:
 
 ### Minthara and Lae'zel
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Lae'zel**: Difficult terrain, cursed or not. Gith dragon-riders prefer flat land and open skies.
 - **Minthara**: Ketheric's undead legions carve paths through the foliage when they pass. It grows back stronger though.
@@ -788,7 +788,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's protected*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's protected*)
 
 - **Minthara**: These people seem soldiers by their bearing. What say you, Lae'zel?
 - **Lae'zel**: The enforcers of order - unmistakable in their vigilant bearing. So it goes across all the planes and their peoples.
@@ -796,7 +796,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) Rebel Hideout)
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
 
 - **Minthara**: How curious. The shadow curse has not touched this place.
 - **Lae'zel**: And by the looks of it, its riches have gone unplundered.
@@ -822,7 +822,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Lae'zel**: A ghaik colony. Illithids are certainly the driving force behind this Absolute cult.
 - **Minthara**: The hierarchy of command is not yet clear, child. Can you be sure the illithids are in control?
@@ -847,7 +847,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Minthara**: The Society of Brilliance! These preposterous fools love to meddle in Underdark affairs - they are most amusing.
 - **Lae'zel**: Amusing? Wherein lies the humour?
@@ -904,7 +904,7 @@ If spoken to by someone other than the player character:
 
 ### Minthara and Shadowheart
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's cursed*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's cursed*)
 
 - **Shadowheart**: Gone. Swallowed up by the shadow curse.
 - **Minthara**: Not before time. They hoped to stand against Ketheric with little more than a trick of the light to protect them.
@@ -936,7 +936,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) Tadpoling Centre)
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md) Tadpoling Centre)
 
 - **Shadowheart**: Ugh. This place brings back unwelcome memories of a tadpole slipping behind my eye...
 - **Minthara**: Appalling. I am glad my memories of the infection are not so clear.
@@ -945,7 +945,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Minthara**: The excess of refugees outside the city walls could easily become a surplus of labourers.
 - **Shadowheart**: Careful, Minthara. As a drow exile, you could be classed as a refugee yourself. Not volunteering, I take it?
@@ -962,7 +962,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Minthara**: Amusing as it is to provide children with such lethal toys, surely there are better uses for this powder?
 - **Shadowheart**: Plenty. They can make for excellent distractions, should you need to make a quick exit.
@@ -971,7 +971,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Minthara**: I must admit, some of the items here are quite marvellous.
 - **Shadowheart**: Baldur's Gate prices, though. Not worth it, if you ask me.

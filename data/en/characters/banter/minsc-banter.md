@@ -15,14 +15,14 @@ wiki_categories:
 # Minsc/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Minsc)<br>• [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• Banter
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](https://bg3.wiki/wiki/Lae%27zel)** • [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Lae%27zel/Banter)<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter)
+- • [Overview](../../creatures/minsc.md)<br>• [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• Banter
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Minsc) | [Approval](https://bg3.wiki/wiki/Minsc/Approval) | [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Minsc/Location_Remarks) |
+| [Overview](../../creatures/minsc.md) | [Approval](https://bg3.wiki/wiki/Minsc/Approval) | [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Minsc/Location_Remarks) |
 |---|---|---|---|---|
 
-A collection of [Minsc's](https://bg3.wiki/wiki/Minsc) remarks and overhead conversations with other characters.
+A collection of [Minsc's](../../creatures/minsc.md) remarks and overhead conversations with other characters.
 
 ## Greetings
 
@@ -636,7 +636,7 @@ Neutral and above (0+) - In party
 
 ### Minsc and Gale
 
-(At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries))
+(At [Sorcerous Sundries](../../locations/sorcerous-sundries.md))
 
 - **Minsc**: Minsc has never trusted places such as this. Too much of a wizard's power can be simply packaged and picked up.
 - **Minsc**: Well, picked up by all but Minsc. When he touches the many delicate little jars, oh how the wizards shout and stare!
@@ -645,7 +645,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Minsc**: Umberlee - her clerics possess a nasty streak as wide as her oceans.
 - **Gale**: So their reputation suggests - especially among the good folk of Waterdeep. I'm curious to learn how you fell foul of them...
@@ -654,7 +654,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [House of Hope](https://bg3.wiki/wiki/House_of_Hope))
+(At [House of Hope](../../locations/house-of-hope.md))
 
 - **Minsc**: Gale! You will perhaps able to explain where Boo has not - what exactly is the difference between a devil and a demon?
 - **Gale**: A fascinating question, one that boils down to which criteria we choose to apply. Are we speaking about the physiological? Theological? Etymological?
@@ -706,7 +706,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 - **Karlach**: What a pesthole! Can't wait to clear this place out.
 - **Minsc**: There will be much trading of threats and insults, no doubt. But Minsc will be ready when it is time for boot to meet butt.
@@ -774,7 +774,7 @@ Neutral and above (0+) - In party
 
 ### Minsc and Wyll
 
-(At [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe))
+(At [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md))
 
 - **Minsc**: Danthelon's Dancing Axe...? Minsc would sooner fight with a sword - even an annoying one, which talks out of turn.[5]
 - **Wyll**: I'm surprised you're so fond of swords. A battleaxe would seem more suitable for a man of your... stature.
@@ -783,7 +783,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Minsc**: Who is this large man of sternness and stone? Boo mislikes his look - as if he is knowing things that Minsc is not.
 
@@ -799,7 +799,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement))
+(At [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement))
 
 - **Minsc**: Who adorned these walls? Better to have hung a mirror, and taken a good long look at themselves.
 - **Wyll**: A bloody display of murderous power. Bhaal means to stoke fear, make us cower.
@@ -824,7 +824,7 @@ Neutral and above (0+) - In party
 
 ### Minsc and Halsin
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Minsc**: See, Boo? They have made their repairs. The owner once used Boo to mop up her ale, and she and Minsc had a discussion on the matter.
 - **Halsin**: Trouble seems to seek you out, Minsc. I know the feeling - the larger you are, the more likely someone wishes to test themselves against you.
@@ -834,7 +834,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Minsc**: Bah. Boo says the many colours remind him of home, but Minsc has never enjoyed these fireworks.
 - **Halsin**: They may have their purposes. You could cast fireballs of sorts, without having to spend years studying magic tomes.
@@ -877,7 +877,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Minsc**: Jaheira, Minsc's memory of his last time in this taproom is a little... fuzzy. Did he...?
 - **Jaheira**: Fear not, Rashemaar. It has never been your way to over-indulge.
@@ -887,7 +887,7 @@ Neutral and above (0+) - In party
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Minsc**: If Minsc had any hairs on his head, this place would set them all a-standing. And look how Boo's bunches his hackles!
 - **Jaheira**: We three have come through darker places than this together, Minsc.

@@ -15,14 +15,14 @@ wiki_categories:
 # Lae'zel/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Lae%27zel)<br>• [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance)
-- **[Astarion](https://bg3.wiki/wiki/Astarion)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Astarion/Banter)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Gale/Banter)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](https://bg3.wiki/wiki/Karlach)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Karlach/Banter)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Shadowheart](https://bg3.wiki/wiki/Shadowheart)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Shadowheart/Banter)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](https://bg3.wiki/wiki/Wyll)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Wyll/Banter)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](https://bg3.wiki/wiki/Halsin)** • [Approval](https://bg3.wiki/wiki/Halsin/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Halsin/Banter)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](https://bg3.wiki/wiki/Minthara)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minthara/Banter)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](https://bg3.wiki/wiki/Jaheira)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Jaheira/Banter) **[Minsc](https://bg3.wiki/wiki/Minsc)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](https://bg3.wiki/wiki/Minsc/Banter)
+- • [Overview](../../creatures/laezel.md)<br>• [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Lae%27zel) | [Approval](https://bg3.wiki/wiki/Lae%27zel/Approval) | [Disapproval](https://bg3.wiki/wiki/Lae%27zel/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Lae%27zel/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Lae%27zel/Romance) | [Cinematics](https://bg3.wiki/wiki/Lae%27zel/Cinematics) |
+| [Overview](../../creatures/laezel.md) | [Approval](https://bg3.wiki/wiki/Lae'zel/Approval) | [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Lae'zel/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) | [Cinematics](https://bg3.wiki/wiki/Lae'zel/Cinematics) |
 |---|---|---|---|---|---|---|
 
-A collection of [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) responds, reactions and overhead conversations with other characters.
+A collection of [Lae'zel's](../../creatures/laezel.md) responds, reactions and overhead conversations with other characters.
 
 ## Greetings
 
@@ -636,7 +636,7 @@ Partnered - Low approval:
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Astarion**: Do we have to spend so long poking about down here?
 - **Astarion**: I'd much rather be outside, with the sun on my skin.
@@ -645,7 +645,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Lae'zel**: We are permitted to walk so freely. Such a lack of discipline would be punished severely in K'liir.
 - **Astarion**: Walk freely? This place is as tight as a patriar's purse.
@@ -654,7 +654,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar))
+(At [Gauntlet of Shar](../../locations/gauntlet-of-shar.md))
 
 - **Astarion**: It's all very grand, but so austere.
 - **Lae'zel**: Did you expect anything else? This is how your gods project power.
@@ -673,7 +673,7 @@ Partnered - Low approval:
 
 ---
 
-(At [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon))
+(At [The Waning Moon](../../locations/the-waning-moon.md))
 
 - **Astarion**: Ah, beer. Not really my drink, you know.
 - **Lae'zel**: I know, Astarion. You prefer blood.
@@ -682,7 +682,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild))
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
 
 - **Lae'zel**: 'Mason's Guild'. The githyanki would call this a or'mlar: an alliance of mlar.[4]
 - **Astarion**: And what is a 'mlar', exactly?
@@ -691,7 +691,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) Docks)
+(At [Moonrise Towers](../../locations/moonrise-towers.md) Docks)
 
 - **Astarion**: The boat's heading to Baldur's Gate. I'm almost tempted to stow away.
 - **Lae'zel**: *Chk.* Try to abandon us and it won't go well for you.
@@ -699,7 +699,7 @@ Partnered - Low approval:
 
 ---
 
-(*While assaulting [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)*)
+(*While assaulting [Moonrise Towers](../../locations/moonrise-towers.md)*)
 
 - **Lae'zel**: At last, we wash our weapons in Absolute blood.
 - **Astarion**: I like this bloodlust look on you. Very flattering.
@@ -707,7 +707,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Lae'zel**: We must be ready to confront the elder brain. One presides over every *ghaik* colony.
 - **Astarion**: No problem. And what does this old brain look like?
@@ -716,7 +716,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Astarion**: I used to like this neighbourhood. It was quieter than inside the walls - darker too.
 - **Lae'zel**: A good hunting ground, then?
@@ -724,7 +724,7 @@ Partnered - Low approval:
 
 ---
 
-(At [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid))
+(At [The Blushing Mermaid](../../locations/the-blushing-mermaid.md))
 
 - **Astarion**: Ah. This place never changes.
 - **Lae'zel**: Perhaps it should. All I see are carousing fools.
@@ -732,7 +732,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple))
+(At [Bhaal Temple](../../locations/bhaal-temple.md))
 
 - **Astarion**: I expected a temple to murder would be more fun. A little joyous, even.
 - **Lae'zel**: There's no greater pleasure than battle. You face your enemy and conquer them, blade to blade, spell to spell.
@@ -741,7 +741,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Lae'zel**: These Steel Watchers are impressive achievements. Worthy opponents, even for githyanki.
 - **Astarion**: In that case, I'll leave fighting them to you. So I can observe your technique.
@@ -807,7 +807,7 @@ Partnered - Low approval:
 ### Lae'zel and Gale
 
 - **Gale**: Tell me, Lae'zel, when you say we might be 'purified' at your crèche, what does that mean exactly?
-- **Lae'zel**: A ghustil[4] will affix the [zaith'isk](https://bg3.wiki/wiki/Zaith%27isk), the purifier, to our heads.
+- **Lae'zel**: A ghustil[4] will affix the [zaith'isk](https://bg3.wiki/wiki/Zaith'isk), the purifier, to our heads.
 - **Lae'zel**: Its magic will quell the parasite in an instant.
 
 ---
@@ -865,7 +865,7 @@ Partnered - Low approval:
 
 ---
 
-(In [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(In [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Gale**: I hoped Moonrise would give me answers, but at every twist of its corridors I find only more questions...
 - **Lae'zel**: Our goal is clear, is it not? We defeat the remaining Chosen and the elder brain they control.
@@ -873,7 +873,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Gale**: No day, no night. It's as though time itself has abandoned this place.
 - **Gale**: Similar to the Astral Plane in some ways, wouldn't you say, Lae'zel?
@@ -890,7 +890,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Gale**: Blast scars. Spell and sword alike were used to ravage this battlefield.
 - **Lae'zel**: Imagine the glorious din of it all - the streaming banners, the charging knights, the piles of severed limbs and heads.
@@ -898,7 +898,7 @@ Partnered - Low approval:
 
 ---
 
-(At an abandoned house in [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(At an abandoned house in [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Lae'zel**: What is this...? This place makes me feel sad. Melancholy.
 - **Gale**: Ah, so you're susceptible to the tragedy of a broken home. Maybe you've more in common with us weaker beings than you thought...
@@ -906,7 +906,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Gale**: Not to diminish our efforts, but it was rather simple getting here in the end, wasn't it?
 - **Lae'zel**: The obstacles ahead of us promise to be higher still -
@@ -914,7 +914,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) [Oubliette](https://bg3.wiki/wiki/Oubliette))
+(At [Moonrise Towers](../../locations/moonrise-towers.md) [Oubliette](../../locations/oubliette.md))
 
 - **Lae'zel**: The right of these prisoners to die in mortal combat was stolen from them.
 - **Gale**: Hardly the worst atrocity the Absolute's committed.
@@ -922,7 +922,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) Tadpoling Centre)
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md) Tadpoling Centre)
 
 - **Lae'zel**: A tadpole nursery, as on the nautiloid. We must not leave it intact.
 - **Gale**: Quite right. So long as the attempt won't leave us similarly dismantled...
@@ -930,7 +930,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Lae'zel**: Cowards at every turn in this community. In githyanki society, they would be retrained - or culled.
 - **Gale**: Condoning the slaughter of the weak? Not the most charitable perspective to take.
@@ -938,7 +938,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth))
+(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
 
 - **Lae'zel**: Drink, dance, and song. Tu'narath's[13] residents are known to partake in all three. Substantially.
 - **Gale**: Is that so? I assumed there to be little time for frivolity amongst all the fighting.
@@ -957,7 +957,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks))
+(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
 
 - **Lae'zel**: Fireworks - a particularly gnomish field of art, no?
 - **Gale**: Indeed. More than simple craft, it's a way of life for some of them.
@@ -967,7 +967,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion))
+(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
 
 - **Gale**: There's magic here, but it's of a rancid, impure form. Nothing like the true Weave at all.
 - **Lae'zel**: This is why I appreciate a sharp blade to a ball of fire or a bolt of lightning. The Weave is inconsistent, unruly.
@@ -985,7 +985,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House))
+(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
 
 - **Lae'zel**: Githyanki [gish](https://bg3.wiki/wiki/Gish) sail skiffs[15] through the Astral Sea, an ocean far larger than Umberlee's.
 - **Gale**: Does the Astral Sea come with an equally irritable goddess?
@@ -1000,7 +1000,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace))
+(At [Szarr Palace](../../locations/szarr-palace.md))
 
 - **Gale**: I always wondered what a vampire's lair would look like. Can't say I pictured it being quite this... theatrical.
 - **Lae'zel**: I find it surprisingly similar to Queen Vlaakith's aesthetic.
@@ -1082,7 +1082,7 @@ Partnered - Low approval:
 
 ---
 
-(In the [Underdark](https://bg3.wiki/wiki/Underdark))
+(In the [Underdark](../../locations/underdark.md))
 
 - **Karlach**: Beautiful. Lethal. The Underdark is everything I thought it'd be.
 - **Lae'zel**: And I. This environ seems worthy of a githyanki warrior's estimation.
@@ -1091,7 +1091,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(At [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Karlach**: What a sight. We should stop for a nice little lunch, take it all in.
 - **Lae'zel**: Is the worm gnawing at your grey matter? We must find a crèche and be purified.
@@ -1099,7 +1099,7 @@ Partnered - Low approval:
 
 ---
 
-(On the road to [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands))
+(On the road to [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
 
 - **Karlach**: Lae'zel, do you want to talk about what happened at the crèche?
 - **Lae'zel**: Trust me. You'll know when I'm ready to discuss it.
@@ -1108,7 +1108,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Karlach**: Do I see light? Or am I delusional?
 - **Lae'zel**: Just a mirage. There's not a spot in sight that the gloom hasn't touched.
@@ -1116,7 +1116,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield))
+(At [Ruined Battlefield](../../locations/ruined-battlefield.md))
 
 - **Lae'zel**: Bones. Rusted weapons. A great battle was fought here.
 - **Karlach**: An extra vicious one, I think. No one buried their dead.
@@ -1124,7 +1124,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Karlach**: Look at all this mucus. Wonder if our nautiloid came from down here.
 - **Lae'zel**: It's a possibility. This is no mere mind flayer colony, but an entire *ghaik* bastion.
@@ -1132,7 +1132,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Lae'zel**: A kith'rak's red dragon would have this place down around Gortash's ears in moments.
 - **Karlach**: I'd love to see that. I've always hated this place.
@@ -1140,7 +1140,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress))
+(At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Karlach**: You know, I've always kind of hated this place. Such ado about a damned bridge.
 - **Lae'zel**: It's just a bridge. Is it really worth all that ire?
@@ -1150,7 +1150,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate))
+(At [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate))
 
 - **Karlach**: Phew! Wouldn't mind shacking up in a place like this.
 - **Lae'zel**: Yes - and quite an attractive target for githyanki raiders. They'd plunder the village and fly off with the spoils.
@@ -1160,7 +1160,7 @@ Partnered - Low approval:
 
 ---
 
-(At [House of Hope](https://bg3.wiki/wiki/House_of_Hope))
+(At [House of Hope](../../locations/house-of-hope.md))
 
 - **Karlach**: Damn. I swore I'd never come back to the Hells, and here I am.
 - **Lae'zel**: Fate has a way of pulling us along with or without our approval.
@@ -1307,7 +1307,7 @@ Partnered - Low approval:
 
 ---
 
-(*In the [Underdark](https://bg3.wiki/wiki/Underdark), and before you've settled their fight over the artifact*)
+(*In the [Underdark](../../locations/underdark.md), and before you've settled their fight over the artifact*)
 
 - **Shadowheart**: Careful Lae'zel, it's dark around here. Would be a terrible shame to lose you forever.
 - **Lae'zel**: Yes, do keep your wits, Shadowheart. Should a dagger suddenly slice your neck, we may never know who's to blame.
@@ -1316,13 +1316,13 @@ Partnered - Low approval:
 
 (*After the confrontation with the Githyanki at [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)*)
 
-- **Lae'zel**: The [traitor kith'rak](https://bg3.wiki/wiki/Voss) takes great interest in this relic of yours, Shadowheart. Or should I say... weapon.
+- **Lae'zel**: The [traitor kith'rak](../../creatures/voss.md) takes great interest in this relic of yours, Shadowheart. Or should I say... weapon.
 - **Lae'zel**: What are you hiding?
 - **Shadowheart**: Nothing. I assume your kin are just as misguided as you are.
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Lae'zel**: I believe we're approaching the crèche. Once we're inside, let me do the talking.
 - **Shadowheart**: Just to be clear - you're going to lead us into a nest of githyanki marauders, and we're supposed to trust that will end well for us?
@@ -1331,7 +1331,7 @@ Partnered - Low approval:
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's cursed*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's cursed*)
 
 - **Lae'zel**: Last Light's defenders - slaughtered, every last one.
 - **Shadowheart**: They didn't deserve this.
@@ -1339,7 +1339,7 @@ Partnered - Low approval:
 
 ---
 
-(Approaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(Approaching [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Lae'zel**: Moonrise Towers at last. Make no mistake - I will have answers about these *ghaik* tadpoles.
 - **Shadowheart**: Easy, Lae'zel - we need answers, yes, but you catch more flies with honey than vinegar...
@@ -1348,7 +1348,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))
+(At [Moonrise Towers](../../locations/moonrise-towers.md))
 
 - **Lae'zel**: I itch to draw my weapon and gut every last one of these cultists.
 - **Shadowheart**: You're keen. Just don't get carried away - some of those guts might be of more use to us unspilled, at least for a while.
@@ -1520,7 +1520,7 @@ Partnered - Low approval:
 
 ---
 
-(Near [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery))
+(Near [Rosymorn Monastery](../../locations/rosymorn-monastery.md))
 
 - **Wyll**: Lae'zel, are you sure of the greeting we'll find at this crèche of yours?
 - **Lae'zel**: Of course I'll be welcomed. And if you behave, you may keep your head too.
@@ -1529,7 +1529,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek))
+(At [Crèche Y'llek](../../locations/creche-yllek.md))
 
 - **Lae'zel**: How I have longed for these familiar sounds and sights.
 - **Wyll**: Well I'll be. So even the ferocious Lae'zel has a soft side.
@@ -1537,7 +1537,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Wyll**: Lae'zel - did you ever fight illithid creatures in your training days?
 - **Lae'zel**: Never. The *ghaik* aboard the nautiloid was the first I ever witnessed in flesh.
@@ -1547,7 +1547,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Rivington](https://bg3.wiki/wiki/Rivington))
+(At [Rivington](../../locations/rivington.md))
 
 - **Wyll**: When I was a child, father sent me to Sharess' Caress to deliver messages.
 - **Wyll**: How was I to know what went on behind its closed doors?
@@ -1575,7 +1575,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry))
+(At [Steel Watch Foundry](../../locations/steel-watch-foundry.md))
 
 - **Wyll**: Labour is the lifeblood of every city. Baldur's Gate would perish without its workers.
 - **Lae'zel**: So it is with the githyanki. Without the mlar's swords and ships, and the gardens of our g'lathk, the empire couldn't thrive.[4]
@@ -1626,7 +1626,7 @@ Partnered - Low approval:
 
 ### Lae'zel and Halsin
 
-(At [The Counting House](https://bg3.wiki/wiki/The_Counting_House))
+(At [The Counting House](../../locations/the-counting-house.md))
 
 - **Halsin**: Such hoarding of wealth. A tomb for riches that could be put to better use.
 - **Lae'zel**: I've heard the same said of bears - the kind you take the shape of. They hoard, gorge, and hibernate through hard times.
@@ -1643,7 +1643,7 @@ Partnered - Low approval:
 
 ### Lae'zel and Minthara
 
-(At [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) Forest)
+(At [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) Forest)
 
 - **Lae'zel**: Difficult terrain, cursed or not. Gith dragon-riders prefer flat land and open skies.
 - **Minthara**: Ketheric's undead legions carve paths through the foliage when they pass. It grows back stronger though.
@@ -1652,7 +1652,7 @@ Partnered - Low approval:
 
 ---
 
-(*At [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), if it's protected*)
+(*At [Last Light Inn](../../locations/last-light-inn.md), if it's protected*)
 
 - **Minthara**: These people seem soldiers by their bearing. What say you, Lae'zel?
 - **Lae'zel**: The enforcers of order - unmistakable in their vigilant bearing. So it goes across all the planes and their peoples.
@@ -1660,7 +1660,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) Rebel Hideout)
+(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
 
 - **Minthara**: How curious. The shadow curse has not touched this place.
 - **Lae'zel**: And by the looks of it, its riches have gone unplundered.
@@ -1686,7 +1686,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony))
+(At [Mind Flayer Colony](../../locations/mind-flayer-colony.md))
 
 - **Lae'zel**: A *ghaik* colony. Illithids are certainly the driving force behind this Absolute cult.
 - **Minthara**: The hierarchy of command is not yet clear, child. Can you be sure the illithids are in control?
@@ -1711,7 +1711,7 @@ Partnered - Low approval:
 
 ---
 
-(At [The Lodge](https://bg3.wiki/wiki/The_Lodge))
+(At [The Lodge](../../locations/the-lodge.md))
 
 - **Minthara**: The Society of Brilliance! These preposterous fools love to meddle in Underdark affairs - they are most amusing.
 - **Lae'zel**: Amusing? Wherein lies the humour?
@@ -1814,4 +1814,4 @@ Partnered - Low approval:
 19. ↑ Translates to "idiot".
 20. ↑ See [wildspace](https://forgottenrealms.fandom.com/wiki/wildspace) for more information.
 21. ↑ See [Stardock](https://forgottenrealms.fandom.com/wiki/Stardock) for more information.
-22. ↑ [Spelljammers](https://forgottenrealms.fandom.com/wiki/Spelljammer) are magically powered ships capable of travelling through wildspace, and even through the phlogiston between the [crystal spheres](https://forgottenrealms.fandom.com/wiki/crystal_sphere). Some of them can also travel between planes of existence. The [nautiloid](https://bg3.wiki/wiki/Nautiloid) is an example of such a vessel.
+22. ↑ [Spelljammers](https://forgottenrealms.fandom.com/wiki/Spelljammer) are magically powered ships capable of travelling through wildspace, and even through the phlogiston between the [crystal spheres](https://forgottenrealms.fandom.com/wiki/crystal_sphere). Some of them can also travel between planes of existence. The [nautiloid](../../locations/nautiloid.md) is an example of such a vessel.
