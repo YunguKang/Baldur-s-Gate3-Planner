@@ -52,12 +52,14 @@ A Wounded Open Heart	상처 입은 열린 마음	draft	low	inspiration
 Aasimar	아시마르	draft	medium	race
 Abandoned Cistern	버려진 저수조	draft	low	location
 Abandoned Windmill	버려진 풍차	draft	low	location
+Abdel's Trusted Shield	압델의 믿음직한 방패	draft	low	item
 Abdirak	압디락	draft	low	character
 Abeir	아비어	draft	medium	location
 aberration	기괴체	draft	low	race
 Aberration Hunters' Amulet	기형체 사냥꾼의 목걸이	draft	low	item
 aberrations	기괴체	draft	medium	creature
 Abilities	능력치	draft	medium	rule
+Ability	능력	draft	medium	rule
 ability check	능력 판정	draft	medium	rule
 Ability Checks	능력 판정	draft	high	rule
 Ability Drain	능력치 흡수	draft	medium	feature
@@ -84,6 +86,7 @@ Absolute Devastation	절대적 파괴	draft	low	feature
 Absolute Power	절대적인 힘	draft	low	action
 Absolute Questioner	절대자 심문관	draft	low	character
 Absolute''s Talisman: Aid	절대자의 부적: 원조	draft	low	spell
+Absolute's Protector	절대자의 수호자	draft	low	item
 Absolute's Talisman	절대자의 부적	draft	medium	item
 Absolute's Talisman: Aid	절대자의 부적: 원조	draft	low	spell
 Absorb Elements	원소 흡수	draft	medium	spell
@@ -190,6 +193,7 @@ Ambushing	매복	draft	medium	condition
 Amek	아멕	draft	low	character
 Amulet of Bhaal	바알의 목걸이	draft	low	item
 Amulet of Greater Health	상급 건강의 목걸이	draft	low	item
+Amulet of Misty Step	안개 걸음 목걸이	draft	medium	item
 Amulet of the Devout	독실한 자의 목걸이	draft	low	item
 Amulet of the Harpers	하퍼의 목걸이	draft	low	item
 Amulet of Windrider	바람 타는 자의 목걸이	draft	low	item
@@ -954,6 +958,7 @@ Chult Alioramus Colossa	출트 알리오라무스 콜로사	draft	low	character
 Churg Elvek	처그 엘벡	draft	low	character
 Cindermoth Cloak	불나방 망토	draft	low	item
 Cinderous Swipe	불씨 후려치기	draft	low	feature
+Cindersnap Gloves	불씨 튀는 장갑	draft	low	item
 Cindersnap Reflexes	불씨 튀는 반사 신경	draft	low	feature
 Circle of Bones	뼈의 원	draft	low	feature
 Circle of Death	죽음의 원	draft	medium	spell
@@ -1877,6 +1882,7 @@ Exploit Weakness	약점 공략	draft	low	feature
 Explorer	탐험가	draft	medium	other; 난이도
 Explorer's Ring	탐험가의 반지	draft	low	item
 Explosion	폭발	draft	medium	feature
+Explosion Imminent!	폭발 임박!	draft	low	condition
 Explosive Artistry	폭발적인 예술성	draft	low	inspiration
 Explosive Healing	폭발적 치유	draft	low	feature
 Explosive Icicle	폭발성 고드름	draft	low	spell
@@ -2047,6 +2053,7 @@ Fist of Unbroken Air	끊기지 않는 대기의 주먹	draft	low	spell
 Fist Rowan	주먹단원 로완	draft	low	character
 Fixed Save DC	고정 내성 난이도	draft	low	rule
 Fizban's Treasury of Dragons	피즈밴의 드래곤 보고	draft	low	rule
+Flail of Ages	시대의 도리깨	draft	low	item
 Flail of Pain	고통의 도리깨	draft	low	action
 Flail of the Vortex	소용돌이의 도리깨	draft	low	item
 Flails	도리깨	draft	medium	item
@@ -2530,6 +2537,7 @@ Heartwrench	심장 비틀기	draft	low	feature
 Heat	열기	draft	medium	condition
 Heat Metal	금속 가열	draft	medium	spell
 Heat Metal: Disadvantage	금속 가열: 불리점	draft	low	condition
+Heat Metal: Reapply	금속 가열: 재적용	draft	medium	spell
 Heat Metal: Reapply Damage	금속 가열: 피해 재적용	draft	low	spell
 Heavily Armoured	중갑 숙련	draft	medium	feat family: align with Lightly/Moderately Armoured (경갑/평갑 숙련)
 Heavily Encumbered	심한 과적	draft	low	condition
@@ -2712,6 +2720,7 @@ Hyena	하이에나	draft	high	creature
 Hyena Ear	하이에나 귀	draft	medium	item
 Hypnotic Gaze	최면 응시	draft	medium	feature
 Hypnotic Pattern	최면 문양	draft	medium	spell
+Hypnotised	최면	draft	medium	condition
 I Ain't Afraid of No Shadows	그림자 따위 무섭지 않아	draft	low	feature
 I've Had Worse	더한 것도 마셔 봤지	draft	low	feature
 Ice	얼음	draft	medium	other
@@ -3647,6 +3656,7 @@ Next Generation of Pockets	다음 세대의 주머니	draft	low	feature
 Nickels	니켈스	draft	low	character
 Night Hag	나이트 해그	draft	medium	race
 Night Orchid	밤난초	draft	low	item
+Nightbringer	밤을 부르는 자	draft	low	character
 Nightlight	야광버섯	draft	low	item
 Nightlight Fronds	밤빛 엽상체	draft	low	item
 Nightsinger's Favour	밤의 가수의 호의	draft	low	condition
@@ -4363,6 +4373,7 @@ Rivington Rats	리빙턴 쥐떼	draft	low	other
 Roadside Cliffs	길가 절벽	draft	low	location
 Roah	로아	draft	medium	character
 Roah Moonglow	로아 문글로우	draft	medium	character
+Roaring Belch	포효하는 트림	draft	low	feature
 Roasted Dwarf Belly	구운 드워프 뱃살	draft	low	item
 Roasted Dwarf Leg	구운 드워프 다리	draft	low	item
 Roasted Dwarf Ribs	구운 드워프 갈비	draft	low	item
@@ -4499,6 +4510,7 @@ Scroll of Animate Dead	망자 조종 두루마리	draft	medium	item
 Scroll of Arcane Eye	비전 눈 두루마리	draft	medium	Scroll family = 두루마리
 Scroll of Armour of Agathys	아가시스의 갑옷 두루마리	draft	medium	item
 Scroll of Artistry of War	전쟁의 기예 두루마리	draft	medium	item
+Scroll of Bane	억압 두루마리	draft	medium	item
 Scroll of Barkskin	나무껍질 피부 두루마리	draft	low	item
 Scroll of Bestial Communion	야수와의 교감 두루마리	draft	low	item
 Scroll of Bestow Curse	저주 부여 두루마리	draft	medium	item
@@ -4529,6 +4541,7 @@ Scroll of Feign Death	죽음 가장 두루마리	draft	low	item
 Scroll of Find Familiar	패밀리어 찾기 두루마리	draft	medium	Scroll family = 두루마리
 Scroll of Fire Bolt	화염살 두루마리	draft	medium	item
 Scroll of Fire Shield: Chill	화염 방패: 냉기 두루마리	draft	medium	Scroll family = 두루마리
+Scroll of Fireball	화염구 두루마리	draft	medium	item
 Scroll of Flame Blade	화염 검 두루마리	draft	medium	Scroll family = 두루마리
 Scroll of Flaming Sphere	화염 구체 두루마리	draft	medium	item
 Scroll of Flesh to Stone	살점을 돌로 두루마리	draft	low	item
@@ -4545,6 +4558,7 @@ Scroll of Haste	가속 두루마리	draft	medium	item
 Scroll of Heat Metal	금속 가열 두루마리	draft	medium	item
 Scroll of Hold Monster	괴물 포박 두루마리	draft	low	item
 Scroll of Hold Person	인간형 포박 두루마리	draft	medium	item
+Scroll of Hypnotic Pattern	최면 문양 두루마리	draft	medium	item
 Scroll of Ice Knife	얼음 칼 두루마리	draft	medium	item
 Scroll of Ice Storm	얼음 폭풍 두루마리	draft	medium	item
 Scroll of Invisibility	투명 두루마리	draft	medium	item
@@ -4561,12 +4575,15 @@ Scroll of Phantasmal Force	환영의 힘 두루마리	draft	medium	Scroll family
 Scroll of Phantasmal Killer	환영 살해자 두루마리	draft	low	item
 Scroll of Protection from Evil and Good	선악으로부터의 보호 두루마리	draft	medium	item
 Scroll of Protection from Poison	독으로부터의 보호 두루마리	draft	low	item
+Scroll of Ray of Enfeeblement	쇠약 광선 두루마리	draft	medium	item
 Scroll of Ray of Frost	서리 광선 두루마리	draft	medium	item
+Scroll of Ray of Sickness	질병 광선 두루마리	draft	medium	item
 Scroll of Revivify	소생 두루마리	draft	medium	Scroll family = 두루마리
 Scroll of Scorching Ray	작열 광선 두루마리	draft	low	item
 Scroll of Seeming	외견 변화 두루마리	draft	low	item
 Scroll of Shatter	분쇄 두루마리	draft	medium	item
 Scroll of Shield	방패 두루마리	draft	medium	item
+Scroll of Shield of Faith	신앙의 방패 두루마리	draft	medium	item
 Scroll of Shocking Grasp	전격의 손아귀 두루마리	draft	low	item
 Scroll of Sleet Storm	진눈깨비 폭풍 두루마리	draft	medium	item
 Scroll of Slow	감속 두루마리	draft	medium	item
@@ -4719,6 +4736,7 @@ Shaping of the Ice	얼음 빚기	draft	low	spell
 Shar	샤	draft	high	character
 Shar's Aegis	샤의 보호막	draft	low	spell
 Shar's Darkness	샤의 어둠	draft	medium	spell
+Shar's Protection	샤의 보호	draft	low	feature
 Shar's Spear of Evening	샤의 저녁의 창	draft	low	item
 Shar's Sting	샤의 침	draft	low	item
 Shar's trials	샤의 시련	draft	low	location
@@ -5230,6 +5248,7 @@ Sword Coast	소드 코스트	draft	high	location
 Sword Coast Adventurer's Guide	소드 코스트 모험자 안내서	draft	low	rule
 Sword Coast Couriers	소드 코스트 배달부	draft	low	other
 Sword of Chaos	혼돈의 검	draft	low	item
+Sword of Justice	정의의 검	draft	medium	item
 Sword of Life Stealing	생명력 강탈의 검	draft	low	item
 Sword of Screams	비명의 검	draft	low	item
 Sword Spider	검 거미	draft	low	creature
@@ -5588,6 +5607,7 @@ Two-Toes Rischer	두 발가락 리셔	draft	low	character
 Two-Weapon Fighting	쌍수 전투	draft	low	feature
 Tymanther	타이맨서	draft	low	location
 Tymora	티모라	draft	medium	character
+Type	유형	draft	medium	rule
 Tyr	티르	draft	high	character
 Tyr's Protection	티르의 보호	draft	low	spell
 Tyrannical Branding	폭군의 낙인	draft	low	feature
