@@ -430,6 +430,7 @@ Balsam	발삼	draft	low	item
 Balthazar	발타자르	draft	medium	character
 Balthazar's	발타자르의	draft	medium	character
 Balthazar's chambers	발타자르의 방	draft	low	location
+Band of the Mystic Scoundrel	신비한 악당의 반지	draft	low	item
 Bane	억압	draft	low	spell
 Bane (deity)	베인	draft	medium	character
 Bane (spell)	억압 (주문)	draft	low	spell
@@ -595,6 +596,7 @@ Blighted Troubador	황폐화된 음유시인	draft	low	creature
 Blighted Village	황폐한 마을	draft	medium	location
 Blind	실명	draft	medium	condition
 Blinded	실명	draft	medium	condition
+Blinded (Sunbeam)	실명 (태양 광선)	draft	medium	condition
 Blinding Ambush	눈부신 매복	draft	low	feature
 Blinding Smite	실명의 강타	draft	medium	spell
 Blinding Swarm	실명의 무리	draft	low	feature
@@ -939,6 +941,7 @@ class action	클래스 행동	draft	medium	rule
 class change (Respec)	클래스 변경	draft	low	rule
 Class changes	클래스 변경점	draft	medium	rule
 class feature	클래스 특성	draft	medium	rule
+Class level	클래스 레벨	draft	high	rule
 Class Progression	클래스 성장	draft	low	rule
 Classes	클래스	draft	high	class
 Claws	발톱	draft	medium	feature
@@ -1057,6 +1060,7 @@ Conjure Minor Elemental: Azer	하급 원소 소환: 아제르	draft	low	spell
 Conjure Minor Elemental: Ice Mephits	하급 원소 소환: 얼음 메핏	draft	low	spell
 Conjure Minor Elemental: Mud Mephits	하급 원소 소환: 진흙 메핏	draft	low	spell
 Conjure Shadow Lantern Wraith	그림자 등불 망령 소환	draft	low	spell
+Conjure Us	어스 소환	draft	low	spell
 Conjure Woodland Being	숲의 존재 소환	draft	low	spell
 Conjured Cat	소환된 고양이	draft	low	character
 Conjured Crab	소환된 게	draft	low	creature
@@ -1189,6 +1193,7 @@ Cure Wounds	상처 치료	draft	medium	spell
 Curriculum of Strategy: Artistry of War	전략 교과: 전쟁의 기예	draft	low	spell
 Curse of Regret	후회의 저주	draft	low	spell
 Curse of Strahd	스트라드의 저주	draft	medium	rule
+Curse of Terror	공포의 저주	draft	low	spell
 Curse of the Sired	권속의 저주	draft	low	condition
 Cursebreaker	저주 파괴자	draft	low	feature
 Cursed	저주	draft	medium	condition
@@ -1910,6 +1915,7 @@ Fiendish Resilience	악마의 회복력	draft	low	feature
 Fiendish Vigour	악마의 활력	draft	medium	feature
 fiends	악마	draft	medium	creature
 Fierce Perilous Stakes	맹렬한 위험한 내기	draft	low	feature
+Fiery Bolt	불타는 화살	draft	low	spell
 Fiery Regurgitation	불타는 역류	draft	low	action
 Figaro Pennygood	피가로 페니굿	draft	medium	character
 Figaro's	피가로의	draft	low	character
@@ -1975,6 +1981,7 @@ Flail of Pain	고통의 도리깨	draft	low	action
 Flail of the Vortex	소용돌이의 도리깨	draft	low	item
 Flails	도리깨	draft	medium	item
 Flame Blade	화염 검	draft	medium	spell
+Flame Blade (weapon)	화염 검 (무기)	draft	medium	item
 Flame of Wrath	분노의 불꽃	draft	low	spell
 Flame Strike	화염 강타	draft	medium	spell
 Flames of Avernus (spell)	아베르누스의 불길 (주문)	draft	low	spell
@@ -2557,6 +2564,7 @@ Honing the Darkness	어둠 연마	draft	low	feature
 Honour	명예	draft	medium	other; Honour Mode (명예 모드)
 Honour Among Thieves	도둑들 사이의 명예	draft	low	background goal
 Honour Mode	명예 모드	draft	high	other; 난이도
+Hood of the Weave	위브의 두건	draft	medium	item
 Hook horror	후크 호러	draft	medium	creature
 Hoots Hooligan	후츠 훌리건	draft	low	character
 Hoots' Hooch: Beast Tongue	후츠의 밀주: 야수의 언어	draft	low	condition
@@ -2666,6 +2674,7 @@ In Need of a Hero	영웅이 필요할 때	draft	low	inspiration
 In the Palm of My Hand	내 손바닥 안에	draft	low	feature
 In Working Order	정상 작동	draft	low	feature
 In-game racial description	게임 내 종족 설명	draft	low	rule
+incantation	주문 영창	draft	low	rule
 Incapacitated	행동 불능	draft	medium	condition
 Incinerate	소각	draft	low	action
 Incineration Caster	소각 발사기	draft	low	item
@@ -3025,6 +3034,7 @@ List of Paladin spells	팔라딘 주문 목록	draft	medium	rule
 List of Ranger spells	레인저 주문 목록	draft	low	other
 List of Ritual spells	의식 주문 목록	draft	low	other
 List of Sorcerer spells	소서러 주문 목록	draft	low	other
+List of summoned familiars	소환 패밀리어 목록	draft	low	rule
 List of Warlock spells	워락 주문 목록	draft	low	other
 List of Wizard spells	위저드 주문 목록	draft	low	other
 Listelia Dryselis	리스텔리아 드라이셀리스	draft	low	character
@@ -3129,6 +3139,7 @@ Magic Allergy: Ice Bloom	마법 알레르기: 얼음 개화	draft	low	spell
 Magic Arrow	마법 화살	draft	low	feature
 Magic Awareness	마법 감지	draft	low	feature
 Magic Initiate	마법 입문자	draft	low	feature
+Magic Initiate: Wizard	마법 입문자: 위저드	draft	medium	feature
 Magic Mirror	마법 거울	draft	medium	other
 Magic Missile	마법 화살	draft	high	spell
 Magic Missile (Illithid Arcanist)	마법 화살 (일리시드 비전술사)	draft	low	spell
@@ -3181,6 +3192,7 @@ Marcus'	마커스의	draft	low	character
 Mark of Putrefaction	부패의 표식	draft	low	spell
 Markoheshkir	마코헤시키르	draft	medium	item
 Marshal Undead	언데드 통솔	draft	low	feature
+Martial	군용	draft	medium	rule
 Martial Adept	전투 숙련자	draft	low	feat
 Martial Advantage	전투 이점	draft	low	feature
 Martial Arts	무술	draft	medium	feature
@@ -3598,6 +3610,7 @@ One For The Ages	길이 남을 한 판	draft	low	feature
 One of Us	우리 중 하나	draft	low	background goal
 One with Shadows	그림자와 하나	draft	low	feature
 One-Eyed	외눈	draft	low	feature
+One-handed	한손	draft	medium	rule
 one-third caster	3분의 1 시전자	draft	low	rule
 ooze	점액	draft	low	race
 Open for a Surprise	열면 놀랄 물건	draft	low	feature
@@ -4009,6 +4022,7 @@ Rays of Fire	화염 광선	draft	low	spell
 Rays of Fire (Cantrip)	화염 광선 (소마법)	draft	low	spell
 Re-tasting the Kill	살해를 다시 맛보다	draft	low	background goal
 Reach	긴 간격	draft	low	other; 무기 속성
+Reach from Beyond	저 너머의 손길	draft	low	spell
 reaction	반응	draft	high	rule
 Reactions	반응	draft	high	rule
 Read Thoughts	생각 읽기	draft	low	feature
@@ -4082,6 +4096,7 @@ Render of Scrumptious Flesh	맛있는 살점의 분쇄자	draft	low	item
 Rennaissant Ingenuity	르네상스적 창의성	draft	low	inspiration
 Repelling Blast	격퇴의 파동	draft	medium	feature
 Replacement Spell	주문 교체	draft	low	rule
+Replacement Spell Feature	주문 교체 특성	draft	low	feature
 Reporting for Duty	임무 보고	draft	low	feature
 Repulsion Mine	척력 지뢰	draft	low	item
 Repulsor	반발	draft	low	feature
@@ -4314,6 +4329,7 @@ Scroll of Revivify	소생 주문서	draft	medium	item
 Scroll of Scorching Ray	작열 광선 두루마리	draft	low	item
 Scroll of Speak with Dead	망자와 대화 주문서	draft	medium	item
 Scroll of Summon Quasit	쿼짓 소환 주문서	draft	low	item
+Scroll of Sunbeam	태양 광선 주문서	draft	medium	item
 Scroll of True Resurrection	진정한 부활 주문서	draft	medium	item
 Scrolls	두루마리	draft	high	item
 Scrying Eye	감시의 눈	draft	medium	character
@@ -4592,6 +4608,7 @@ Slightly Drunk	약간 취함	draft	low	condition
 Slinging Shoes	투척의 신발	draft	low	item
 Slings	슬링	draft	low	item
 Slippery Chain Shirt	미끄러운 사슬 셔츠	draft	low	item
+slot level	슬롯 레벨	draft	medium	rule
 Slow	감속	draft	medium	spell
 Slow (speed)	느림	draft	low	rule
 Slow Fall	느린 낙하	draft	medium	feature
@@ -4681,6 +4698,7 @@ spectre	유령	draft	medium	creature
 spell	주문	draft	high	rule
 spell attack	주문 공격	draft	medium	rule
 spell attack roll	주문 명중 굴림	draft	medium	rule
+spell attack roll (melee)	근접 주문 명중 굴림	draft	medium	rule
 Spell changes	주문 변경점	draft	medium	rule
 spell flag	주문 플래그	draft	low	rule
 Spell levels	주문 레벨	draft	high	rule
@@ -4761,6 +4779,7 @@ Stalker Svignee	추적자 스비그니	draft	low	character
 Stalker's Flurry	추적자의 연타	draft	low	feature
 Stallion	종마	draft	medium	feature
 Stalwart Heart	굳센 마음	draft	low	feature
+Stand Like Stone	바위처럼 버티기	draft	low	spell
 Standard (speed)	표준	draft	low	rule
 Star Map	별 지도	draft	low	feature
 Star Map: Guiding Bolt	별 지도: 유도 화살	draft	low	align compound parts (was 별자리 지도: 인도의 화살)
@@ -4861,6 +4880,7 @@ Subtle Spell	은밀한 주문	draft	medium	feature
 Succubus	서큐버스	draft	high	race
 Succubus & Incubus	서큐버스 & 인큐버스	draft	medium	creature
 Sumera	수메라	draft	low	character
+Summon Companion	동료 소환	draft	low	feature
 Summon Eternal Debtor	영원한 채무자 소환	draft	low	spell
 Summon Gilded Hellsboar	금빛 지옥멧돼지 소환	draft	low	spell
 Summon Mephit	메핏 소환	draft	medium	feature
@@ -4870,6 +4890,7 @@ Summoned (area)	소환됨	draft	low	rule
 summoned creature	소환된 크리처	draft	medium	rule
 summons	소환수	draft	medium	rule
 Sunbeam	태양 광선	draft	medium	spell
+Sunbeam (condition)	태양 광선 (상태)	draft	medium	condition
 Sunder the Heretical	이단 분쇄	draft	low	action
 Sunlight Hypersensitivity	햇빛 과민증	draft	low	feature
 Sunlight Sensitivity	햇빛 민감성	draft	medium	feature
@@ -5371,6 +5392,7 @@ Varrl	바를	draft	low	character
 Varsh Ko'kuu	바쉬 코쿠	draft	low	character
 Varsh Ko'kuu's Boots	바쉬 코쿠의 장화	draft	low	item
 Veil of the Morning	아침의 장막	draft	low	item
+Veil of the Weird	기묘함의 장막	draft	low	spell
 Veil of the Wind	바람의 장막	draft	low	feature
 Vellioth	벨리오스	draft	low	character
 Vengeful Boar	복수심에 찬 멧돼지	draft	low	creature
@@ -5405,6 +5427,7 @@ Vicar Humbletoes	험블토스 주임 사제	draft	low	character
 Vicious Battleaxe	흉포한 전투 도끼	draft	low	item
 Vicious Dragon Breath	흉포한 용의 숨결	draft	low	feature
 Vicious Mockery	악랄한 조롱	draft	medium	spell
+Vicious Mockery (Auntie Ethel)	악랄한 조롱 (에델 아주머니)	draft	low	spell
 Vicious Mockery (disambiguation)	악랄한 조롱 (동음이의)	draft	low	other
 Vicious Mockery (Milil)	악랄한 조롱 (밀릴)	draft	low	spell
 Vicious Shortbow	흉포한 단궁	draft	low	item

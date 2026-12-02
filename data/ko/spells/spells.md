@@ -15,12 +15,12 @@ wiki_categories:
 
 # 주문 (Spells)
 
-| 개요 | [전체 주문](list-of-all-spells.md) | [소마법](lists/list-of-cantrips.md) | [1레벨](lists/list-of-1st-level-spells.md) | [2레벨](lists/list-of-2nd-level-spells.md) | [3레벨](lists/list-of-3rd-level-spells.md) | [4레벨](lists/list-of-4th-level-spells.md) | [5레벨](lists/list-of-5th-level-spells.md) | [6레벨](lists/list-of-6th-level-spells.md) |
+| 개요 | [모든 주문](list-of-all-spells.md) | [소마법](lists/list-of-cantrips.md) | [1레벨](lists/list-of-1st-level-spells.md) | [2레벨](lists/list-of-2nd-level-spells.md) | [3레벨](lists/list-of-3rd-level-spells.md) | [4레벨](lists/list-of-4th-level-spells.md) | [5레벨](lists/list-of-5th-level-spells.md) | [6레벨](lists/list-of-6th-level-spells.md) |
 |---|---|---|---|---|---|---|---|---|
 
 - 주문
 - 레벨별 주문 목록
-- • [전체 주문](list-of-all-spells.md)<br>• [소마법](lists/list-of-cantrips.md)<br>• [1레벨](lists/list-of-1st-level-spells.md)<br>• [2레벨](lists/list-of-2nd-level-spells.md)<br>• [3레벨](lists/list-of-3rd-level-spells.md)<br>• [4레벨](lists/list-of-4th-level-spells.md)<br>• [5레벨](lists/list-of-5th-level-spells.md)<br>• [6레벨](lists/list-of-6th-level-spells.md)
+- • [모든 주문](list-of-all-spells.md)<br>• [소마법](lists/list-of-cantrips.md)<br>• [1레벨](lists/list-of-1st-level-spells.md)<br>• [2레벨](lists/list-of-2nd-level-spells.md)<br>• [3레벨](lists/list-of-3rd-level-spells.md)<br>• [4레벨](lists/list-of-4th-level-spells.md)<br>• [5레벨](lists/list-of-5th-level-spells.md)<br>• [6레벨](lists/list-of-6th-level-spells.md)
 - 학파별 주문 목록
 - • [방호술](../lists/abjuration.md)<br>• [소환술](../lists/conjuration.md)<br>• [예지술](../lists/divination.md)<br>• [환혹술](../lists/enchantment-school.md)<br>• [방출술](../lists/evocation.md)<br>• [환영술](../lists/illusion.md)<br>• [사령술](../lists/necromancy.md)<br>• [변환술](../lists/transmutation.md)
 - 클래스별 주문 목록
@@ -250,7 +250,7 @@ d20 + 숙련 보너스 + 주문 시전 능력치 수정치
 
 ## 참고
 
-- [전체 주문 목록](list-of-all-spells.md)
+- [모든 주문 목록](list-of-all-spells.md)
 - [D&D 5e 주문 변경점](../core-rules/d-and-d-5e-spell-changes.md)
 - [구현되지 않은 주문](../meta/spells-cut-content.md)
 

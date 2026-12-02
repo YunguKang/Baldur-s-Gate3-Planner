@@ -14,11 +14,11 @@ wiki_categories:
 - Lists of spells
 ---
 
-# 전체 주문 목록 (List of all spells)
+# 모든 주문 목록 (List of all spells)
 
 - [주문](spells.md)
 - 레벨별 주문 목록
-- • 전체 주문<br>• [소마법](lists/list-of-cantrips.md)<br>• [1레벨](lists/list-of-1st-level-spells.md)<br>• [2레벨](lists/list-of-2nd-level-spells.md)<br>• [3레벨](lists/list-of-3rd-level-spells.md)<br>• [4레벨](lists/list-of-4th-level-spells.md)<br>• [5레벨](lists/list-of-5th-level-spells.md)<br>• [6레벨](lists/list-of-6th-level-spells.md)
+- • 모든 주문<br>• [소마법](lists/list-of-cantrips.md)<br>• [1레벨](lists/list-of-1st-level-spells.md)<br>• [2레벨](lists/list-of-2nd-level-spells.md)<br>• [3레벨](lists/list-of-3rd-level-spells.md)<br>• [4레벨](lists/list-of-4th-level-spells.md)<br>• [5레벨](lists/list-of-5th-level-spells.md)<br>• [6레벨](lists/list-of-6th-level-spells.md)
 - 학파별 주문 목록
 - • [방호술](../lists/abjuration.md)<br>• [소환술](../lists/conjuration.md)<br>• [예지술](../lists/divination.md)<br>• [환혹술](../lists/enchantment-school.md)<br>• [방출술](../lists/evocation.md)<br>• [환영술](../lists/illusion.md)<br>• [사령술](../lists/necromancy.md)<br>• [변환술](../lists/transmutation.md)
 - 클래스별 주문 목록
@@ -27,7 +27,7 @@ wiki_categories:
 - • [상위 시전 가능 주문](../core-rules/upcasting.md)<br>• [치유 주문](lists/list-of-healing-spells.md)<br>• [NPC 주문](../lists/list-of-npc-spells.md)<br>• [의식 주문](lists/list-of-ritual-spells.md)<br>• [두루마리](../items/consumables/scrolls.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Spells)<br>• e
 
-| [개요](spells.md) | 전체 주문 | [소마법](lists/list-of-cantrips.md) | [1레벨](lists/list-of-1st-level-spells.md) | [2레벨](lists/list-of-2nd-level-spells.md) | [3레벨](lists/list-of-3rd-level-spells.md) | [4레벨](lists/list-of-4th-level-spells.md) | [5레벨](lists/list-of-5th-level-spells.md) | [6레벨](lists/list-of-6th-level-spells.md) |
+| [개요](spells.md) | 모든 주문 | [소마법](lists/list-of-cantrips.md) | [1레벨](lists/list-of-1st-level-spells.md) | [2레벨](lists/list-of-2nd-level-spells.md) | [3레벨](lists/list-of-3rd-level-spells.md) | [4레벨](lists/list-of-4th-level-spells.md) | [5레벨](lists/list-of-5th-level-spells.md) | [6레벨](lists/list-of-6th-level-spells.md) |
 |---|---|---|---|---|---|---|---|---|
 
 *발더스 게이트 3*의 모든 [주문](spells.md) 목록이다.
@@ -343,5 +343,5 @@ wiki_categories:
 
 ## 참고
 
-- [전체 주문 목록 (정렬 가능)](../lists/list-of-all-spells-sortable.md)
+- [모든 주문 목록 (정렬 가능)](../lists/list-of-all-spells-sortable.md)
 - [미구현 주문](../meta/spells-cut-content.md)
