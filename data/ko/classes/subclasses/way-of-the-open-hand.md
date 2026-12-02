@@ -29,7 +29,7 @@ wiki_categories:
 
 - **[연타: 넘어뜨리기](https://bg3.wiki/wiki/Flurry_of_Blows:_Topple) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [넘어짐](https://bg3.wiki/wiki/Prone) 상태로 만들 수 있다.
 
-- **[연타: 비틀거리게 하기](https://bg3.wiki/wiki/Flurry_of_Blows:_Stagger) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [비틀거리게](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered_(Condition)) 하여 [반응](../../core-rules/resources.md)을 사용할 수 없게 만든다.
+- **[연타: 비틀거림](https://bg3.wiki/wiki/Flurry_of_Blows:_Stagger) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 [비틀거리게](https://bg3.wiki/wiki/Open_Hand_Technique:_Staggered_(Condition)) 하여 [반응](../../core-rules/resources.md)을 사용할 수 없게 만든다.
 
 - **[연타: 밀어내기](https://bg3.wiki/wiki/Flurry_of_Blows:_Push) (추가 행동 + 기 점수)**: 빠르게 두 번 연속으로 주먹을 날려 대상을 5 m (17 ft) 밀어낼 수 있다.
 

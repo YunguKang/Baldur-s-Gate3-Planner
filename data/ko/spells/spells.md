@@ -250,7 +250,7 @@ d20 + 숙련 보너스 + 주문 시전 능력치 수정치
 
 ## 참고
 
-- [모든 주문 목록](list-of-all-spells.md)
+- [전체 주문 목록](list-of-all-spells.md)
 - [D&D 5e 주문 변경점](../core-rules/d-and-d-5e-spell-changes.md)
 - [구현되지 않은 주문](../meta/spells-cut-content.md)
 

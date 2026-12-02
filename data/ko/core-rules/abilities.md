@@ -206,7 +206,7 @@ wiki_categories:
 
 근력은 크리처가 물리적인 힘을 쓰는 능력을 나타내며, [바바리안](https://bg3.wiki/wiki/Barbarian)과 [파이터](https://bg3.wiki/wiki/Fighter)에게 게임이 추천하는 주 능력치다.
 
-- **명중 및 피해 굴림**: 크리처는 대부분의 근접 무기의 [명중](attacks.md) 및 [피해](damage.md) 굴림 결과에 근력 수정치를 더한다.
+- **명중 및 피해 굴림**: 크리처는 대부분의 근접 무기의 [공격](attacks.md) 및 [피해](damage.md) 굴림 결과에 근력 수정치를 더한다.
 - **도약 거리**: 크리처가 [도약](https://bg3.wiki/wiki/Jump)할 수 있는 거리는 근력 수치로 결정된다.
 - **운반 한도**: [운반 한도](carrying-capacity.md)는 크리처의 근력 수치를 사용해 [과적](https://bg3.wiki/wiki/Encumbered) 상태가 되기 전까지 운반할 수 있는 무게를 정한다.
 - **던지기**: 크리처가 [던지기](https://bg3.wiki/wiki/Throw)할 수 있는 최대 [무게](https://bg3.wiki/wiki/Weight)는 근력 수치로 결정된다.
