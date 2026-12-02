@@ -48,6 +48,9 @@ RULES: list[tuple[str, list[str]]] = [
     ("classes/subclasses", [r"^Subclasses$", r"^(Barbarian|Bard|Cleric|Druid|Fighter|Monk|"
                             r"Paladin|Ranger|Rogue|Sorcerer|Warlock|Wizard) subclasses$"]),
     ("feats", [r"^Feats$"]),
+    ("conditions/technical", [r"^Status properties$", r"^Status groups$"]),
+    ("equipment/weapon-properties", [r"^Weapon Property$", r"^Weapon properties$"]),
+    ("core-rules/damage-types", [r"^Damage type pages$"]),
     ("races", [r"^Races$", r"^Subraces$", r"^Playable races$"]),
     ("backgrounds", [r"^Backgrounds$"]),
     ("conditions", [r"^Conditions$"]),
@@ -76,9 +79,10 @@ RULES: list[tuple[str, list[str]]] = [
     ("items/other", [r"^Items$", r"^Common items$", r"^Story items$",
                      r"^Miscellaneous items$", r"^Keys$", r"^Alchemical ingredients$",
                      r"^Valuables$"]),
-    ("creatures", [r"^Creatures$", r"^Bestiary$", r"(Beasts|Monstrosities|Undead|Fiends|"
+    ("creatures", [r"^Creatures$", r"^Bestiary$", r"^Creature pages with", r"(Beasts|Monstrosities|Undead|Fiends|"
                    r"Humanoids|Aberrations|Constructs|Celestials|Dragons|Elementals|Fey|"
                    r"Giants|Oozes|Plants)$"]),
+    ("characters/banter", [r"^Banter subpages$"]),
     ("characters", [r"^Characters$", r"^Companions$", r"^Non-player characters$",
                     r"^NPCs$", r"^Camp followers$"]),
     ("quests", [r"^Quests$", r"^(Act One|Act Two|Act Three|Prologue|Epilogue) [Qq]uests$",
@@ -91,7 +95,12 @@ RULES: list[tuple[str, list[str]]] = [
                     r"^Ability Scores$", r"^Resources$", r"^Character creation$",
                     r"^Spellcasting$", r"^Statistics$", r"^Skills$", r"^Damage types$"]),
     ("lists", [r"^Lists$", r"^Lists of ", r"lists$"]),
-    ("lore", [r"^Lore$", r"^Deities$", r"^Factions$", r"^Organisations$"]),
+    ("lore/deities", [r"^Gods$", r"^Deities$"]),
+    ("lore", [r"^Lore$", r"^Factions$", r"^Organisations$"]),
+    ("quests/acts", [r"^Acts$", r"^Inspiration subpages$"]),
+    ("meta", [r"^Game content$", r"^Larian$", r"^Legacy$", r"^Achievements$",
+              r"^Cut content subpages$", r"^Transcripts$"]),
+    ("disambiguation", [r"^Disambiguation pages$"]),
     ("world", [r"^Environmental objects$", r"^Containers$", r"^Dialogue$",
                r"^Party interactions$", r"^Approval system$", r"^Camp Events"]),
 ]
@@ -103,6 +112,14 @@ def assign(title: str, categories: list[str] | None) -> str:
     if title in TITLE_OVERRIDES:
         return TITLE_OVERRIDES[title]
     cats = categories or []
+    if title.endswith("_(feat)"):
+        return "feats"
+    if title.endswith("_(weapon_property)"):
+        return "equipment/weapon-properties"
+    if title.endswith("_(status_group)"):
+        return "conditions/technical"
+    if "/" in title and title.split("/", 1)[1].startswith("List_("):
+        return "lists"
     if title.startswith("List_of_"):
         # Spell lists stay with spells; others go to lists/
         if any(c in ("Lists of spells", "Spell-related lists") for c in cats):
